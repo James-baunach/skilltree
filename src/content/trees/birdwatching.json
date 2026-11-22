@@ -1,0 +1,189 @@
+{
+  "hobby": "birdwatching",
+  "nodes": [
+    {
+      "id": "binocular-use", "name": "Using Binoculars", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up and use binoculars so you can find a bird quickly and see it clearly.",
+      "steps": ["Adjust the hinge to your eye width and set the diopter for your weaker eye.", "Fix your eyes on the bird first, then raise the binoculars without looking away.", "Use a neck strap or harness and keep both eyes open.", "Focus on a landmark (a branch or post) near the bird to find it again."],
+      "drills": ["Find and focus on 10 fixed targets at varying distances in under 5 seconds each.", "Locate a bird on a tree using a described landmark."],
+      "mastery": "You get a bird in view within 3 seconds in 8 of 10 attempts and can hold it steady.",
+      "mistakes": ["Searching for the bird through the binoculars.", "Leaving the diopter unset.", "Gripping so hard the image shakes."]
+    },
+    {
+      "id": "field-guide-basics", "name": "Using a Field Guide or App", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Navigate a field guide or an ID app to narrow down a bird by shape, colour and range.",
+      "steps": ["Learn the layout of the guide: groups, range maps and similar species.", "Note size, shape, bill, colour and behaviour before looking things up.", "Check the range map and season before deciding.", "Use an app such as Merlin Bird ID as a prompt, then verify against what you saw."],
+      "drills": ["Identify 10 birds from photographs using only the guide.", "Look up 5 garden birds before seeing them and then confirm in the field."],
+      "mastery": "You identify 10 unfamiliar photos by looking up only the group, then a page, within 2 minutes each.",
+      "mistakes": ["Flicking through pages at random.", "Ignoring the range map.", "Trusting an app suggestion without checking features."]
+    },
+    {
+      "id": "common-local-birds", "name": "Knowing Your Common Local Birds", "tier": 1, "requires": ["field-guide-basics"], "hours": 6,
+      "summary": "Learn the 20 most common birds near you so that anything unusual stands out.",
+      "steps": ["List the common species for your area from a local checklist.", "Watch a feeder, park or garden for short sessions.", "Learn each bird's key marks and normal behaviour.", "Tick them off as you see them."],
+      "drills": ["Identify 15 of the 20 species in one outing.", "Sketch or describe one key mark for each in a notebook."],
+      "mastery": "You name 20 common local birds on sight without a book.",
+      "mistakes": ["Ignoring common birds for rarities.", "Not noting female and juvenile plumages.", "Skipping notes."]
+    },
+    {
+      "id": "bird-topography", "name": "Bird Parts and Topography", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the names of a bird's parts so you can describe and compare what you see.",
+      "steps": ["Learn terms: crown, supercilium, eye-ring, wing bars, rump, tail, primaries.", "Label a diagram from a field guide.", "Describe a bird out loud by these parts.", "Practise on photos before the field."],
+      "drills": ["Label 15 parts on a diagram from memory.", "Describe 5 birds using at least 4 parts each."],
+      "mastery": "You describe a bird in 6 key marks so another birder can identify it from your words alone.",
+      "mistakes": ["Using vague terms like 'brown bird'.", "Mixing up the wing and back.", "Describing colour only."]
+    },
+    {
+      "id": "recording-sightings", "name": "Recording Your Sightings", "tier": 1, "requires": ["common-local-birds"], "hours": 4,
+      "summary": "Keep a list so you build a record of what you see, where and when.",
+      "steps": ["Create a free account on eBird or use a notebook.", "Record date, place, start time, duration and species counts.", "Submit complete checklists where you note every species you can identify.", "Review your life, year and local lists."],
+      "drills": ["Submit 5 checklists in a month.", "Count a flock by tens."],
+      "mastery": "You have 10 complete checklists with times, locations and counts.",
+      "mistakes": ["Recording only the exciting birds.", "Guessing counts without method.", "Skipping location details."]
+    },
+    {
+      "id": "bird-families", "name": "Recognising Bird Families", "tier": 2, "requires": ["bird-topography", "common-local-birds"], "hours": 10,
+      "summary": "Place a bird in its family from shape and behaviour before looking at detail.",
+      "steps": ["Learn the main groups: ducks, waders, gulls, raptors, thrushes, finches, tits, warblers.", "Notice structure: bill shape, leg length, posture.", "Practise with silhouettes and flight shapes.", "Use the family to narrow the search in the guide."],
+      "drills": ["Sort 40 photos into families in 10 minutes.", "Name the family of every bird seen in one outing."],
+      "mastery": "You place 90 percent of birds you see into the right family before checking detail.",
+      "mistakes": ["Going straight to colour.", "Treating similar-sized birds as the same group.", "Ignoring behaviour."]
+    },
+    {
+      "id": "habitat-behaviour", "name": "Habitat and Behaviour", "tier": 2, "requires": ["common-local-birds"], "hours": 10,
+      "summary": "Predict which birds live where and how they behave, using it as an ID clue.",
+      "steps": ["Visit woodland, wetland, farmland and coast and list the birds in each.", "Note feeding style, flocking and flight pattern.", "Learn which birds are shy and which tolerate people.", "Choose the best time of day for each habitat."],
+      "drills": ["Compare species lists from two habitats.", "Watch one species for 15 minutes and log 5 behaviours."],
+      "mastery": "Before reaching a new habitat, you predict 5 species that you then find.",
+      "mistakes": ["Walking noisily.", "Visiting at midday only.", "Ignoring edges and transitions."]
+    },
+    {
+      "id": "song-basics", "name": "Song and Call Basics", "tier": 2, "requires": ["common-local-birds"], "hours": 12,
+      "summary": "Learn the sounds of the commonest birds, since most birds are heard before they are seen.",
+      "steps": ["Learn 10 common songs using a recording app or xeno-canto.", "Describe each sound in words (rhythm, pitch, repeated phrases).", "Go out at dawn in spring and match what you hear.", "Use Merlin Sound ID as a check, not as the answer."],
+      "drills": ["Identify 8 of 10 songs from recordings.", "Spend 20 minutes at dawn and list the singers."],
+      "mastery": "You identify 10 common local songs by ear in the field without a prompt.",
+      "mistakes": ["Learning songs only from apps.", "Going out late in the morning.", "Confusing mimics."]
+    },
+    {
+      "id": "seasons-migration", "name": "Seasons and Migration", "tier": 2, "requires": ["habitat-behaviour"], "hours": 8,
+      "summary": "Know which birds arrive, leave and pass through your area at which times of year.",
+      "steps": ["Read your local checklist's bar chart of seasonal abundance.", "Mark first spring arrival dates and last autumn dates.", "Learn the winter visitors and summer visitors.", "Visit a coast or headland in migration season."],
+      "drills": ["Write a calendar of 12 species with arrival dates.", "Compare your sightings month by month."],
+      "mastery": "You list for each month of the year 5 birds you expect and then find at least 3.",
+      "mistakes": ["Expecting summer birds in winter.", "Missing peak migration days.", "Ignoring weather and wind."]
+    },
+    {
+      "id": "field-notes-sketches", "name": "Field Notes and Sketches", "tier": 2, "requires": ["bird-topography"], "hours": 8,
+      "summary": "Record key features in notes or quick sketches so you can identify a bird later.",
+      "steps": ["Draw a simple outline and label the main marks.", "Write colour, size relative to a known bird, bill and behaviour.", "Note the voice and location.", "Compare against the guide after the bird is gone."],
+      "drills": ["Make 10 field sketches under 2 minutes each.", "Identify one bird from notes alone."],
+      "mastery": "You identify an unknown bird correctly from your own sketch and notes an hour later.",
+      "mistakes": ["Trusting memory.", "Drawing a perfect picture instead of marks.", "Writing no size comparison."]
+    },
+    {
+      "id": "apps-ebird-tools", "name": "Using eBird and Rare Bird Alerts", "tier": 2, "requires": ["recording-sightings"], "hours": 5,
+      "summary": "Use online tools to find hotspots, recent sightings and alerts for your area.",
+      "steps": ["Explore eBird hotspots and recent sighting maps.", "Subscribe to alerts for your county or region.", "Check bar charts before visiting a site.", "Respect any site rules and private land."],
+      "drills": ["Plan one outing using a hotspot's recent list.", "Set up one alert."],
+      "mastery": "You plan an outing around a hotspot's list and find at least 3 of the target species.",
+      "mistakes": ["Trespassing for a rarity.", "Believing every unconfirmed report.", "Not recording back."]
+    },
+    {
+      "id": "song-by-ear", "name": "Identifying Songs and Calls by Ear", "tier": 3, "requires": ["song-basics"], "hours": 25,
+      "summary": "Identify 50 or more species by sound, including calls and alarm notes.",
+      "steps": ["Learn songs in groups of five, mixing similar species.", "Practise call notes and flight calls, not only songs.", "Use a recorder in the field and compare later.", "Test yourself with unlabelled recordings."],
+      "drills": ["Pass a 20-clip unlabelled quiz with 80 percent accuracy.", "Identify 15 species in one dawn walk by sound only."],
+      "mastery": "You identify 40 species by sound alone in the field in spring.",
+      "mistakes": ["Learning only the loudest songs.", "Trusting an app over your ears.", "Skipping call notes."]
+    },
+    {
+      "id": "flight-id", "name": "Identification in Flight", "tier": 3, "requires": ["bird-families"], "hours": 15,
+      "summary": "Identify distant or fast birds from silhouette, wingbeat and flight pattern.",
+      "steps": ["Learn silhouettes of raptors, ducks, waders and gulls.", "Note wingbeat rhythm, glide and undulation.", "Watch a raptor migration or a coastal seawatch.", "Photograph or sketch to review later."],
+      "drills": ["Identify 10 birds in flight from shape alone.", "Practise on a hawk watch or sea watch for 2 hours."],
+      "mastery": "You identify 8 of 10 birds seen only in flight, confirmed by a more experienced birder or photo.",
+      "mistakes": ["Depending on colour in poor light.", "Ignoring tail and wing shape.", "Giving up on distant birds."]
+    },
+    {
+      "id": "waders-waterfowl", "name": "Ducks, Waders and Waterbirds", "tier": 3, "requires": ["bird-families", "habitat-behaviour"], "hours": 20,
+      "summary": "Separate the similar duck and wader species, including eclipse and winter plumages.",
+      "steps": ["Learn drake plumage and the dull eclipse plumage.", "Compare bill length, leg colour and posture on waders.", "Visit an estuary or reservoir on a rising tide.", "Use a scope or good photos to study fine detail."],
+      "drills": ["Separate 5 look-alike wader species by 3 features each.", "Identify 10 ducks in eclipse."],
+      "mastery": "You correctly identify 12 species of ducks and waders at a wetland, including at least 3 in non-breeding plumage.",
+      "mistakes": ["Looking only at colour.", "Visiting at high tide when waders are away.", "Counting without a method."]
+    },
+    {
+      "id": "local-patch", "name": "Working a Local Patch", "tier": 3, "requires": ["seasons-migration", "recording-sightings"], "hours": 30,
+      "summary": "Visit one site repeatedly to learn its birds and spot changes and rarities.",
+      "steps": ["Choose a site within easy reach and visit at least weekly.", "Keep a patch list and record first and last dates of each species.", "Note weather, tides and habitat changes.", "Share records with a local group."],
+      "drills": ["Visit your patch 20 times in a year and record each.", "Reach 80 species on the patch list."],
+      "mastery": "You compile a patch year-list with arrival dates and spot at least one species new to the patch.",
+      "mistakes": ["Visiting only on good days.", "Not recording zeros.", "Ignoring habitat changes."]
+    },
+    {
+      "id": "scope-use", "name": "Using a Spotting Scope", "tier": 3, "requires": ["binocular-use", "bird-families"], "hours": 8,
+      "summary": "Set up and use a telescope to study distant birds in detail.",
+      "steps": ["Set the tripod to eye level and mount the scope securely.", "Find the bird with binoculars, then line up the scope using a landmark.", "Use low magnification first and increase only if the image is bright.", "Clean the lenses and protect from rain."],
+      "drills": ["Find and study 10 distant birds, noting 3 marks each.", "Digiscope a bird with a phone adapter."],
+      "mastery": "You find a distant bird with the scope in under 15 seconds and describe fine detail.",
+      "mistakes": ["Using maximum zoom in heat haze.", "Poor tripod height.", "Not scanning with binoculars first."]
+    },
+    {
+      "id": "confusing-groups", "name": "Confusing Groups: Gulls, Warblers and Raptors", "tier": 4, "requires": ["flight-id", "waders-waterfowl"], "hours": 40,
+      "summary": "Work through the difficult groups where species look alike and need combinations of features.",
+      "steps": ["Choose one group and learn its key features rather than every species.", "Study structure, then plumage, then voice.", "Photograph birds and compare with reference images.", "Ask experienced birders to review your IDs."],
+      "drills": ["Separate Common, Herring and Lesser Black-backed Gulls in all ages.", "Identify 5 warbler species by song and structure."],
+      "mastery": "You correctly identify a mixed group of 10 gulls or warblers, confirmed by photos or an expert.",
+      "mistakes": ["Naming from one feature.", "Ignoring age variation.", "Stretching an ID to fit a rarity."]
+    },
+    {
+      "id": "ageing-moult", "name": "Ageing, Sexing and Moult", "tier": 4, "requires": ["field-notes-sketches", "waders-waterfowl"], "hours": 25,
+      "summary": "Read a bird's age and sex from feather patterns, moult limits and bare parts.",
+      "steps": ["Learn the standard plumage terms: juvenile, first-winter, adult, eclipse.", "Study moult limits, wear and contrast in wing coverts.", "Compare photos of known-age birds.", "Use references such as the Collins Bird Guide or Sibley Guide."],
+      "drills": ["Age 10 gulls or passerines from photos.", "Record plumage details in your notes for every bird this month."],
+      "mastery": "You age and sex 10 birds from photographs correctly as verified by a ringer or guide.",
+      "mistakes": ["Assuming all birds look like the adult picture.", "Ignoring wear.", "Mixing the sexes."]
+    },
+    {
+      "id": "rarity-finding", "name": "Finding and Documenting Rarities", "tier": 4, "requires": ["local-patch", "confusing-groups"], "hours": 40,
+      "summary": "Recognise a bird that does not belong and document it so a records committee can accept it.",
+      "steps": ["Know the local status of each species so an anomaly stands out.", "Take detailed notes and photos before checking a guide.", "Rule out the commoner species systematically.", "Submit a full description to the records committee."],
+      "drills": ["Write a full description for one scarce bird.", "Learn the 30 scarcest species in your region."],
+      "mastery": "You submit a rarity record with notes and photos that a county or national committee accepts.",
+      "mistakes": ["Looking in the book first and seeing what it says.", "Not taking notes before the bird flies.", "Sharing a rumour as fact."]
+    },
+    {
+      "id": "survey-contribution", "name": "Surveys and Citizen Science", "tier": 4, "requires": ["local-patch", "apps-ebird-tools"], "hours": 40,
+      "summary": "Contribute to monitoring schemes with standardised counts.",
+      "steps": ["Join a scheme such as the BTO Breeding Bird Survey, Wetland Bird Survey or the Great Backyard Bird Count.", "Learn the survey protocol and count methods.", "Complete visits on time and submit data.", "Check your results against previous years."],
+      "drills": ["Complete a transect or point count survey of 2 visits.", "Submit full checklists weekly for a season."],
+      "mastery": "You complete a full season of a recognised survey with data accepted by the organiser.",
+      "mistakes": ["Counting inconsistently.", "Changing methods mid-season.", "Skipping bad-weather visits without a note."]
+    },
+    {
+      "id": "global-birding", "name": "Birding Abroad and Trip Planning", "tier": 5, "requires": ["song-by-ear", "confusing-groups"], "hours": 100,
+      "summary": "Plan and carry out a birding trip in a new region and identify unfamiliar species efficiently.",
+      "steps": ["Research target species, seasons and sites using trip reports and eBird.", "Learn the key families and sounds before you go.", "Hire a local guide for the first days.", "Keep daily checklists and note new species."],
+      "drills": ["Pre-learn 30 sounds and 50 photos for the trip.", "Make a checklist of 100 species in a week."],
+      "mastery": "You identify at least 100 species on a trip to a region new to you, with 30 or more new species.",
+      "mistakes": ["Not learning the main families first.", "Over-scheduling.", "Disturbing nesting birds for photos."]
+    },
+    {
+      "id": "record-sound-id", "name": "Sound Recording and Expert Voice ID", "tier": 5, "requires": ["song-by-ear", "rarity-finding"], "hours": 80,
+      "summary": "Use recordings and sonograms to confirm difficult identifications by voice.",
+      "steps": ["Learn to use a directional microphone and recorder.", "Record with minimal wind and background noise.", "Analyse sonograms in software such as Raven or Audacity.", "Share recordings with xeno-canto and cross-check."],
+      "drills": ["Record and label 20 species.", "Separate two similar species using sonograms."],
+      "mastery": "You publish recordings of at least 10 species to a public archive with correct IDs.",
+      "mistakes": ["Playing back calls too often to lure birds.", "Poor labelling.", "Ignoring wind noise."]
+    },
+    {
+      "id": "mentor-lead", "name": "Leading and Teaching Others", "tier": 5, "requires": ["survey-contribution", "ageing-moult"], "hours": 60,
+      "summary": "Lead walks that help beginners see and identify birds, and share what you know.",
+      "steps": ["Plan a route with good chances of 20-30 species.", "Brief the group on binocular use and quiet behaviour.", "Point birds out by clock position and landmark.", "Keep the group's welfare, pace and the birds' welfare first."],
+      "drills": ["Lead 3 walks for beginners.", "Teach 5 newcomers to find a bird with binoculars."],
+      "mastery": "You lead a 2-hour public walk in which most participants see and identify at least 10 species.",
+      "mistakes": ["Talking too much and not looking.", "Pushing too close to nests.", "Using jargon."]
+    }
+  ]
+}

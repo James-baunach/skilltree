@@ -1,0 +1,173 @@
+{
+  "hobby": "graphic-design",
+  "nodes": [
+    {
+      "id": "design-seeing", "name": "Seeing Design", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Good designers notice why a poster, label or sign works. Analysing existing work trains your eye before you touch software.",
+      "steps": ["Collect ten designs you like, from posters, packaging and websites.", "For each, write what you see first, second and third.", "Note the typefaces, colours and how much empty space there is.", "State in one sentence what the design wants the viewer to do."],
+      "drills": ["Analyse five pieces of design in writing, 5 minutes each.", "Sketch the layout of three designs as boxes and lines."],
+      "mastery": "You can take any poster and explain its hierarchy, colour scheme and purpose in a short paragraph.",
+      "mistakes": ["Copying surface style without understanding structure.", "Saying you like something without saying why.", "Only looking at work in your own niche."]
+    },
+    {
+      "id": "software-setup", "name": "Tools and File Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Choose one vector and one raster tool and learn how documents, units and colour modes work before you start designing.",
+      "steps": ["Pick a vector tool (Inkscape, Affinity Designer, Adobe Illustrator, Figma) and a layout or raster tool (Affinity Photo, Photoshop, GIMP or Canva).", "Create a document in millimetres or pixels as needed, with correct size and orientation.", "Understand RGB for screen and CMYK for print, and 72 or 96 ppi for screen versus 300 ppi for print.", "Save a working file and a flattened export such as PNG or PDF."],
+      "drills": ["Set up three documents: an A4 print, a 1080 by 1080 social post, and a business card with 3 mm bleed.", "Export each in the right format."],
+      "mastery": "You can set up a document with the correct size, colour mode, resolution and bleed for print or screen without help.",
+      "mistakes": ["Designing for print in RGB at 72 ppi.", "Forgetting bleed.", "Using many tools at once and learning none."]
+    },
+    {
+      "id": "shapes-and-pen", "name": "Shapes, Paths and the Pen Tool", "tier": 1, "requires": ["software-setup"], "hours": 6,
+      "summary": "Vector shapes and Bezier paths are the building blocks of logos, icons and illustrations, and the pen tool is the hardest part to learn.",
+      "steps": ["Draw rectangles, ellipses and polygons and combine them with union, subtract and intersect.", "Place anchor points with the pen tool, using as few as possible.", "Drag handles to make smooth curves, with handles about one third of the segment length.", "Trace a simple shape such as a leaf or a heart."],
+      "drills": ["Trace five simple outlines with the pen tool using the fewest points possible.", "Build a house icon only from basic shapes and boolean operations."],
+      "mastery": "You can redraw a simple logo, such as a bird or a leaf, as a clean vector with smooth curves and minimal anchor points.",
+      "mistakes": ["Using too many anchor points.", "Pulling handles in the wrong direction.", "Using auto-trace without cleaning the result."]
+    },
+    {
+      "id": "alignment-grids", "name": "Alignment, Grids and Spacing", "tier": 1, "requires": ["software-setup"], "hours": 5,
+      "summary": "Consistent alignment and spacing make a layout look ordered and professional before any style is added.",
+      "steps": ["Use guides, snapping and the align panel instead of dragging by eye.", "Set a margin and a column grid, such as 12 columns for the web or 4 for a flyer.", "Use a consistent spacing unit, such as multiples of 8.", "Align text and images to the same edges."],
+      "drills": ["Build a flyer using a 4-column grid, with every object snapped to it.", "Recreate a simple magazine page and check all margins."],
+      "mastery": "You can lay out an A4 page where every element aligns to a visible grid and margins are equal.",
+      "mistakes": ["Eyeballing alignment.", "Inconsistent margins.", "Centring everything."]
+    },
+    {
+      "id": "colour-basics", "name": "Colour Basics", "tier": 1, "requires": ["design-seeing"], "hours": 5,
+      "summary": "Colour carries mood and hierarchy. A few well-chosen colours with enough contrast are better than many.",
+      "steps": ["Learn hue, saturation and brightness on the colour wheel.", "Build a palette of one dominant, one secondary and one accent colour.", "Check text contrast, aiming for at least 4.5:1 for body text.", "Test the design in greyscale to see whether the hierarchy holds."],
+      "drills": ["Build three palettes from three photos, each with 4-5 colours.", "Check contrast ratios for ten text and background pairs."],
+      "mastery": "You can create a 4-colour palette for a brief and show that its text colours meet 4.5:1 contrast.",
+      "mistakes": ["Using pure saturated colours everywhere.", "Light grey text on white.", "Choosing colours without regard to purpose."]
+    },
+    {
+      "id": "typography-basics", "name": "Typography Basics", "tier": 2, "requires": ["alignment-grids", "design-seeing"], "hours": 10,
+      "summary": "Type is most of what a graphic designer sets. Choosing, sizing and spacing it well carries the whole layout.",
+      "steps": ["Learn serif, sans-serif, script and display categories.", "Use one or two typefaces per project, contrasting size and weight.", "Set body text at 9-11 pt in print or 16 px on screen, with line height around 1.4-1.6.", "Adjust letter-spacing for headlines and keep lines to about 45-75 characters."],
+      "drills": ["Set the same paragraph in three typefaces and compare legibility.", "Build a type hierarchy with a headline, subhead, body and caption."],
+      "mastery": "You can set a page of text with clear hierarchy, comfortable line length and consistent spacing, using no more than two typefaces.",
+      "mistakes": ["Using many fonts in one design.", "Stretching or squashing letters.", "Tracking body text too tight or too loose."]
+    },
+    {
+      "id": "hierarchy-contrast", "name": "Hierarchy and Contrast", "tier": 2, "requires": ["typography-basics", "colour-basics"], "hours": 10,
+      "summary": "Hierarchy tells the viewer what to read first. Size, weight, colour and space create it.",
+      "steps": ["Pick the single most important element and make it dominant.", "Create two or three further levels using size and weight.", "Group related items close together and separate unrelated ones.", "Squint at your design to see what stands out."],
+      "drills": ["Redesign a cluttered notice with a clear three-level hierarchy.", "Ask three people what they read first and compare to your intent."],
+      "mastery": "Three viewers who see your poster for 3 seconds all identify the same main message and the same next element.",
+      "mistakes": ["Making everything bold or large.", "Using size only and ignoring space.", "Skipping the squint test."]
+    },
+    {
+      "id": "image-handling", "name": "Working with Images", "tier": 2, "requires": ["software-setup", "alignment-grids"], "hours": 8,
+      "summary": "Cropping, resizing and adjusting photos properly keeps images sharp, relevant and consistent across a design.",
+      "steps": ["Check image resolution: 300 ppi at final print size, or at least twice the display size on screen.", "Crop to improve composition and avoid stretching.", "Adjust levels, contrast and colour consistently across images.", "Use only images you have the rights to, such as your own photos, public domain, or properly licensed stock."],
+      "drills": ["Crop one photo three different ways for three purposes.", "Prepare ten images for a layout at a consistent look."],
+      "mastery": "You can prepare a set of photos for a layout so they look consistent, are sharp at final size and are legally cleared.",
+      "mistakes": ["Enlarging low-resolution images.", "Distorting proportions.", "Using images taken from search results."]
+    },
+    {
+      "id": "layout-composition", "name": "Layout and Composition", "tier": 2, "requires": ["alignment-grids", "design-seeing"], "hours": 10,
+      "summary": "Balance, proportion, white space and visual flow decide whether a layout feels calm, energetic or cluttered.",
+      "steps": ["Use the rule of thirds or a golden section guide to place the focal point.", "Balance heavy elements with white space rather than filling the page.", "Guide the eye with lines, direction and alignment.", "Design thumbnails first, at least six, before building the best one."],
+      "drills": ["Make six thumbnails for a poster and select the best.", "Recompose one layout in symmetric and asymmetric versions."],
+      "mastery": "You can produce a poster from sketches with a clear focal point and enough white space that a viewer can read it from a distance.",
+      "mistakes": ["Filling every gap.", "Skipping thumbnails.", "Placing elements without a focal point."]
+    },
+    {
+      "id": "logo-design", "name": "Logo Design Fundamentals", "tier": 3, "requires": ["shapes-and-pen", "typography-basics", "colour-basics"], "hours": 20,
+      "summary": "A logo is a simple, memorable mark that works at any size and in one colour.",
+      "steps": ["Write a short brief: who, what, tone and where the logo will appear.", "Sketch at least twenty rough ideas on paper.", "Build the best three as vectors in black and white first.", "Test at 16 px and on a large poster, then add colour."],
+      "drills": ["Design a logo for a fictional bakery in black and white, then in colour.", "Test your logo small, reversed and on a photo background."],
+      "mastery": "You deliver a logo that is legible at 16 px, works in one colour, and has a one-page rationale tied to the brief.",
+      "mistakes": ["Starting on the computer without sketches.", "Using too much detail.", "Relying on a gradient or effect to carry the idea."]
+    },
+    {
+      "id": "brand-identity", "name": "Brand Identity Systems", "tier": 3, "requires": ["logo-design", "hierarchy-contrast"], "hours": 25,
+      "summary": "A brand identity is a consistent set of logo, colour, type, imagery and rules applied across materials.",
+      "steps": ["Define the brand's personality in three adjectives.", "Choose palette, typefaces and a image style that reflect them.", "Design applications: business card, letterhead, social profile and packaging.", "Write a one-page guideline with logo clear space, minimum size and colour values."],
+      "drills": ["Create an identity for a fictional cafe with four applications.", "Write a one-page style guide."],
+      "mastery": "You deliver a brand kit with a logo, palette, typefaces and four mock applications that look unmistakably like one brand.",
+      "mistakes": ["Changing the style on each application.", "Skipping the guidelines.", "Choosing trendy elements without a link to the brand."]
+    },
+    {
+      "id": "print-production", "name": "Print Production", "tier": 3, "requires": ["image-handling", "colour-basics"], "hours": 15,
+      "summary": "Making files that print correctly involves bleed, CMYK, fonts, resolution and a proof, and mistakes can be expensive.",
+      "steps": ["Set up 3 mm bleed and keep text inside a safe margin of at least 5 mm.", "Convert to the printer's CMYK profile and check rich black and total ink limits.", "Outline or embed fonts and link or embed images at 300 ppi.", "Export a PDF/X file, and order a proof for anything over a few copies."],
+      "drills": ["Prepare a flyer for print and check it against a printer's specification sheet.", "Compare a proof with your screen and note colour shifts."],
+      "mastery": "You send a print-ready PDF with bleed, crop marks, CMYK colour and embedded fonts that the printer accepts without changes.",
+      "mistakes": ["Forgetting bleed.", "Using RGB images in CMYK jobs without checking.", "Putting text too close to the trim."]
+    },
+    {
+      "id": "digital-design", "name": "Screen and Social Design", "tier": 3, "requires": ["layout-composition", "typography-basics", "software-setup"], "hours": 15,
+      "summary": "Designing for screens means working in multiple sizes, with accessible text and optimised files.",
+      "steps": ["Learn the standard sizes for the platforms you use, and check them as they change.", "Design in a responsive grid and test text at small mobile sizes.", "Export images in the right format: SVG for vectors, WebP or JPEG for photos, PNG for transparency.", "Keep file sizes small and add alternative text."],
+      "drills": ["Design a social post in three sizes from one master.", "Optimise a hero image to under 200 KB without visible loss."],
+      "mastery": "You can adapt one design to three platform sizes and export them with the right formats and small file sizes.",
+      "mistakes": ["Tiny text on mobile.", "Exporting a huge PNG for a photo.", "Ignoring accessibility and contrast."]
+    },
+    {
+      "id": "editorial-design", "name": "Editorial and Multi-Page Design", "tier": 3, "requires": ["typography-basics", "layout-composition", "image-handling"], "hours": 20,
+      "summary": "Magazines, reports and books need consistent styles, master pages and a rhythm across many pages.",
+      "steps": ["Use a layout tool such as InDesign, Affinity Publisher or Scribus with master pages.", "Define paragraph and character styles for every text type.", "Set a baseline grid and keep text aligned across columns.", "Vary the pace across spreads with full-page images, pull quotes and white space."],
+      "drills": ["Lay out a 4-page article with styles and a master page.", "Change the body typeface in one click through the styles."],
+      "mastery": "You can lay out an 8-page document with consistent styles, master pages and running footers, and change the look globally with edits to styles.",
+      "mistakes": ["Formatting text manually page by page.", "Rivers of white space in justified text.", "Ignoring widows and orphans."]
+    },
+    {
+      "id": "design-brief-process", "name": "Briefs, Process and Feedback", "tier": 4, "requires": ["logo-design", "hierarchy-contrast"], "hours": 20,
+      "summary": "Professional work starts with a clear brief, exploration, presenting rationale and taking feedback without defensiveness.",
+      "steps": ["Ask the client's goals, audience, deadline, budget and constraints.", "Present two or three directions, not ten.", "Explain each decision in terms of the brief rather than personal taste.", "Collect feedback in writing and limit rounds of revisions in the agreement."],
+      "drills": ["Write a brief for a project and ask a friend to review it.", "Present a design to a peer and note the questions they ask."],
+      "mastery": "You can run a small project from brief to delivery, with a written agreement, two presentations and an approved final file.",
+      "mistakes": ["Starting without a brief.", "Taking feedback personally.", "Unlimited revisions."]
+    },
+    {
+      "id": "advanced-typography", "name": "Advanced Typography", "tier": 4, "requires": ["editorial-design", "brand-identity"], "hours": 30,
+      "summary": "Fine typographic control, such as kerning, pairing, optical sizing and OpenType features, separates competent work from refined work.",
+      "steps": ["Kern headlines by eye, checking pairs such as AV, To and rn.", "Pair typefaces by contrast in structure and shared proportions.", "Use OpenType features such as ligatures, small caps and tabular figures where appropriate.", "Check licensing before using fonts commercially or embedding them."],
+      "drills": ["Kern a 20-letter logo word by eye and compare with the default.", "Set a price list with tabular lining figures."],
+      "mastery": "You can set a title page where letter spacing, pairing and details such as ligatures and numerals have been refined and can be justified.",
+      "mistakes": ["Trusting auto-kerning for large type.", "Pairing similar-but-different fonts.", "Using unlicensed fonts."]
+    },
+    {
+      "id": "accessibility-ethics", "name": "Accessibility, Licensing and Ethics", "tier": 4, "requires": ["digital-design", "print-production"], "hours": 15,
+      "summary": "Designs should be readable by people with low vision or colour blindness, and built with licensed assets and honest claims.",
+      "steps": ["Meet WCAG contrast ratios and do not rely on colour alone.", "Check designs with a colour-blindness simulator.", "Keep records of font, image and icon licences.", "Avoid misleading imagery, dark patterns and copying others' work."],
+      "drills": ["Audit one design for contrast, text size and colour-blind legibility.", "Create a licence log for a project."],
+      "mastery": "You can audit a design against WCAG contrast and licensing requirements and fix every failure.",
+      "mistakes": ["Red-green only signalling.", "Using stock images beyond their licence.", "Copying a competitor's layout."]
+    },
+    {
+      "id": "motion-and-systems", "name": "Design Systems and Motion Basics", "tier": 4, "requires": ["brand-identity", "digital-design"], "hours": 30,
+      "summary": "Scaling design across many outputs needs components, tokens and some basic animation for the screen.",
+      "steps": ["Build reusable components such as buttons, cards and headers in Figma or equivalent.", "Define colour, type and spacing as shared styles or variables.", "Create a simple animation such as a logo reveal in a tool like After Effects or Lottie-compatible software.", "Keep motion short, around 200-500 ms, with eased timing."],
+      "drills": ["Build a component library of 8 elements.", "Create a 3-second logo animation."],
+      "mastery": "You can maintain a small design system with at least 8 components and shared styles used in two different layouts.",
+      "mistakes": ["Duplicating elements instead of using components.", "Overlong animations.", "Inconsistent spacing between variants."]
+    },
+    {
+      "id": "portfolio", "name": "Building a Portfolio", "tier": 5, "requires": ["brand-identity", "design-brief-process"], "hours": 40,
+      "summary": "A portfolio shows judgement and process with a small number of strong, well-presented projects.",
+      "steps": ["Pick 5-8 of your best projects across different problems.", "For each, write the brief, your role, the process and the result.", "Show mock-ups and the real item where possible.", "Host it on a simple site or PDF, and keep it updated."],
+      "drills": ["Create one detailed case study with sketches, iterations and final.", "Ask a working designer to critique your portfolio."],
+      "mastery": "You have a live portfolio with at least five case studies, each showing the brief, process and outcome.",
+      "mistakes": ["Showing everything you have made.", "Only showing final images.", "Using client work without permission."]
+    },
+    {
+      "id": "freelance-business", "name": "Freelance and Business Basics", "tier": 5, "requires": ["design-brief-process", "accessibility-ethics"], "hours": 40,
+      "summary": "Working for clients involves pricing, contracts, invoicing, tax and managing time and scope.",
+      "steps": ["Calculate an hourly or project rate that covers costs and tax.", "Use a written contract covering scope, revisions, payment terms and copyright.", "Take a deposit before starting.", "Track time and invoices, and set aside money for tax."],
+      "drills": ["Write a template quote and contract.", "Price one real project and compare it with the time spent."],
+      "mastery": "You have completed a paid project with a contract, a deposit, an invoice and a final handover.",
+      "mistakes": ["Working with no contract.", "Underpricing.", "Giving away source files without agreement."]
+    },
+    {
+      "id": "art-direction", "name": "Art Direction and Specialism", "tier": 5, "requires": ["advanced-typography", "motion-and-systems", "portfolio"], "hours": 80,
+      "summary": "At senior level you set the visual direction for a project or team, and often specialise in branding, editorial, packaging or interface work.",
+      "steps": ["Choose a specialism and study its leading practitioners and history.", "Define a visual direction for a whole campaign, including image style, type and tone.", "Brief and review work from other designers or illustrators.", "Measure the result against the original goals."],
+      "drills": ["Direct a three-piece campaign and brief a peer to produce one piece.", "Write a visual direction document of two pages."],
+      "mastery": "You have directed a multi-piece campaign where the pieces are produced by more than one person yet look like one coherent system.",
+      "mistakes": ["Micromanaging pixel details.", "Following trends without strategy.", "Failing to give clear feedback."]
+    }
+  ]
+}

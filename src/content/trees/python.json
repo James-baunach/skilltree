@@ -1,0 +1,173 @@
+{
+  "hobby": "python",
+  "nodes": [
+    {
+      "id": "install-and-repl", "name": "Install Python and Use the REPL", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Get a current Python 3 running and learn the interactive prompt, which is the fastest way to test ideas.",
+      "steps": ["Install the latest Python 3 from python.org and confirm with python --version (or py --version on Windows).", "Start the REPL by typing python, then try 2 + 2, 'hi' * 3 and help(len).", "Use dir() and help() to explore objects.", "Exit with exit() or Ctrl-D (Ctrl-Z then Enter on Windows)."],
+      "drills": ["Use the REPL as a calculator for 10 different expressions including ** and //.", "Look up three built-in functions with help()."],
+      "mastery": "You can open a terminal, start Python, evaluate expressions and look up documentation without a browser.",
+      "mistakes": ["Installing Python 2 or a very old version.", "Forgetting to tick 'Add Python to PATH' on Windows.", "Mistyping python on the shell and thinking Python is broken."]
+    },
+    {
+      "id": "types-and-strings", "name": "Built-in Types and Strings", "tier": 1, "requires": ["install-and-repl"], "hours": 6,
+      "summary": "Numbers, strings, booleans and None are the building blocks; Python's string tools are unusually good.",
+      "steps": ["Learn int, float, bool, str and None, and convert between them with int(), str() and float().", "Use f-strings such as f'{name} is {age:.1f}'.", "Slice strings with s[1:4] and s[::-1].", "Use methods like split, join, strip, replace and lower.", "Understand that strings are immutable."],
+      "drills": ["Write a script that reverses each word in a sentence.", "Format a table of 5 items with right-aligned prices using f-string width specifiers."],
+      "mastery": "You can parse 'Name: Alice, Age: 30' into a dictionary-like set of values using only string methods, and print it neatly with an f-string.",
+      "mistakes": ["Concatenating strings and numbers without converting.", "Trying to modify a string in place.", "Using floating point for money without thinking about rounding."]
+    },
+    {
+      "id": "control-flow", "name": "Conditionals and Loops", "tier": 1, "requires": ["types-and-strings"], "hours": 6,
+      "summary": "if, for and while, with Python's indentation-based blocks, let programs make decisions and repeat work.",
+      "steps": ["Write if/elif/else blocks with comparison and boolean operators.", "Use for with range() and while with a stopping condition.", "Use break, continue and the else clause on loops.", "Understand truthiness: empty strings, lists and 0 are false.", "Indent consistently with four spaces."],
+      "drills": ["Write FizzBuzz for 1 to 100.", "Write a number-guessing game with a limit of 7 guesses."],
+      "mastery": "You can write a program that loops until valid input is given and prints higher or lower hints, with no infinite loops.",
+      "mistakes": ["Mixing tabs and spaces.", "Using = where == is needed.", "Modifying a list while looping over it."]
+    },
+    {
+      "id": "functions", "name": "Functions and Scope", "tier": 1, "requires": ["control-flow"], "hours": 6,
+      "summary": "Functions package reusable logic, and Python's defaults, keyword arguments and return values make them flexible.",
+      "steps": ["Define functions with def and return values; print is not return.", "Use default arguments, keyword arguments, *args and **kwargs.", "Write docstrings and type hints such as def add(a: int, b: int) -> int.", "Understand local versus global scope.", "Avoid mutable default arguments such as def f(x=[])."],
+      "drills": ["Write a function is_prime(n) and test it for 1 to 50.", "Write a function with a default argument and call it three different ways."],
+      "mastery": "You can refactor a 30-line script into 3 or more small functions with docstrings and type hints, with identical output.",
+      "mistakes": ["Using a mutable default argument, which persists between calls.", "Printing a result instead of returning it.", "Relying on global variables."]
+    },
+    {
+      "id": "venv-and-pip", "name": "Virtual Environments and pip", "tier": 1, "requires": ["install-and-repl"], "hours": 3,
+      "summary": "A virtual environment keeps each project's packages separate and avoids version conflicts.",
+      "steps": ["Create one with python -m venv .venv.", "Activate it (source .venv/bin/activate, or .venv\\Scripts\\activate on Windows).", "Install packages with pip install requests and save them with pip freeze > requirements.txt.", "Recreate the environment on another folder from requirements.txt.", "Add .venv to .gitignore."],
+      "drills": ["Create two projects with different versions of the same package.", "Delete .venv and rebuild it from requirements.txt."],
+      "mastery": "You can start a new project, create a venv, install a package and reproduce the environment from a requirements file in under 5 minutes.",
+      "mistakes": ["Installing everything into the system Python.", "Committing the .venv folder.", "Forgetting to activate the environment before pip install."]
+    },
+    {
+      "id": "lists-dicts-sets", "name": "Lists, Dicts, Sets and Tuples", "tier": 2, "requires": ["control-flow"], "hours": 10,
+      "summary": "Python's built-in collections cover most data-handling needs, and choosing the right one makes code shorter and faster.",
+      "steps": ["Use lists for ordered data, dicts for key lookup, sets for uniqueness, and tuples for fixed records.", "Slice, sort (sorted with key=), append, extend and pop on lists.", "Use dict methods get, items, setdefault and the | merge operator.", "Use set operations such as union and intersection.", "Know that dict lookups and set membership are O(1) on average."],
+      "drills": ["Count the word frequency in a paragraph with a dict, then print the top 5.", "Find the common elements of two lists using sets."],
+      "mastery": "You can count, group and de-duplicate a list of 1,000 records using dicts and sets without nested loops.",
+      "mistakes": ["Using a list for membership checks on large data.", "Using d[key] on missing keys instead of get().", "Aliasing a list (b = a) and expecting a copy."]
+    },
+    {
+      "id": "comprehensions", "name": "Comprehensions and Iteration", "tier": 2, "requires": ["lists-dicts-sets", "functions"], "hours": 6,
+      "summary": "List, dict and set comprehensions, along with enumerate, zip and generators, are the idiomatic way to transform data.",
+      "steps": ["Write [x * x for x in nums if x % 2 == 0] and the dict and set equivalents.", "Use enumerate() and zip() instead of manual index counters.", "Learn generator expressions and the yield keyword.", "Use sorted, min, max, sum, any and all with key functions.", "Avoid nesting more than two levels."],
+      "drills": ["Convert 5 for-loop snippets into comprehensions.", "Write a generator that yields Fibonacci numbers lazily."],
+      "mastery": "You can turn a CSV-style list of strings into a dict of lists using one comprehension and one helper function, readable at a glance.",
+      "mistakes": ["Cramming complex logic into a single comprehension.", "Using a list comprehension just for side effects.", "Forgetting that generators are single-use."]
+    },
+    {
+      "id": "files-and-paths", "name": "Files, Paths and Context Managers", "tier": 2, "requires": ["functions", "lists-dicts-sets"], "hours": 6,
+      "summary": "Reading and writing files safely with pathlib and with-blocks is the first step toward useful automation scripts.",
+      "steps": ["Use with open(path, encoding='utf-8') as f so the file closes automatically.", "Use pathlib.Path for joining, globbing and checking paths.", "Read and write CSV with the csv module and JSON with the json module.", "Always specify the encoding explicitly.", "Handle FileNotFoundError."],
+      "drills": ["Write a script that renames all .jpeg files in a folder to .jpg.", "Read a CSV, filter rows and write the result to a new CSV."],
+      "mastery": "You can write a script that walks a folder tree, summarises file sizes by extension and writes the report to JSON.",
+      "mistakes": ["Opening files without a context manager.", "Building paths with string concatenation.", "Omitting the encoding and getting errors on other systems."]
+    },
+    {
+      "id": "errors-and-debugging", "name": "Exceptions and Debugging", "tier": 2, "requires": ["functions"], "hours": 6,
+      "summary": "Reading tracebacks, catching specific exceptions and using a debugger turn errors from a mystery into a map.",
+      "steps": ["Read a traceback from the bottom up.", "Use try/except/else/finally and catch specific exceptions such as ValueError.", "Raise your own exceptions with clear messages.", "Use print debugging, then breakpoint() and pdb or your editor's debugger.", "Use the logging module instead of print in larger scripts."],
+      "drills": ["Write a function that safely parses an integer and returns None on failure.", "Debug a loop with breakpoint() and inspect variables in the debugger."],
+      "mastery": "You can reproduce, locate and fix a bug in an unfamiliar 100-line script using a debugger, within 15 minutes.",
+      "mistakes": ["Using a bare except: that hides every error.", "Silencing an exception with pass.", "Debugging by guessing instead of reading the traceback."]
+    },
+    {
+      "id": "oop-and-dataclasses", "name": "Classes and Dataclasses", "tier": 3, "requires": ["functions", "lists-dicts-sets"], "hours": 12,
+      "summary": "Classes bundle data and behaviour; dataclasses and Python's special methods remove most of the boilerplate.",
+      "steps": ["Write a class with __init__, attributes and methods.", "Use @dataclass for simple record types, including frozen=True and default_factory.", "Implement __repr__, __eq__ and __lt__ where useful.", "Use composition before inheritance.", "Use @property for computed attributes."],
+      "drills": ["Model a bank account with deposit, withdraw and a balance property that rejects overdrafts.", "Sort a list of dataclass objects with a key function."],
+      "mastery": "You can design a small inventory system with 3 related classes and tests that cover all methods.",
+      "mistakes": ["Overusing inheritance.", "Using mutable class attributes shared between instances.", "Writing getters and setters like Java instead of plain attributes or properties."]
+    },
+    {
+      "id": "modules-and-packages", "name": "Modules and Packages", "tier": 3, "requires": ["functions", "venv-and-pip"], "hours": 8,
+      "summary": "Splitting code into modules with a clear structure keeps projects maintainable and importable.",
+      "steps": ["Split a script into modules and import them with absolute imports.", "Use if __name__ == '__main__': to separate reusable code from the script entry point.", "Create a package folder with __init__.py and a pyproject.toml.", "Install your own project in editable mode with pip install -e .", "Avoid circular imports by moving shared code into a third module."],
+      "drills": ["Turn a 200-line script into a package with 3 modules and an entry point.", "Install it in editable mode in a fresh venv and import it from the REPL."],
+      "mastery": "You can structure a project as an installable package with a pyproject.toml, a src layout and a console entry point.",
+      "mistakes": ["Naming your own file the same as a standard library module, such as random.py.", "Circular imports.", "Using sys.path hacks instead of installing the package."]
+    },
+    {
+      "id": "testing-pytest", "name": "Testing with pytest", "tier": 3, "requires": ["errors-and-debugging", "functions"], "hours": 8,
+      "summary": "Automated tests with pytest catch regressions and let you refactor without fear.",
+      "steps": ["Install pytest and write test_*.py files with plain assert statements.", "Use @pytest.mark.parametrize for many cases in one test.", "Use fixtures for shared setup, and tmp_path for temporary files.", "Test error cases with pytest.raises.", "Run with pytest -q and aim for a meaningful coverage report."],
+      "drills": ["Write 10 parametrized tests for a slug-generating function.", "Write a fixture that creates a temporary CSV for file-handling tests."],
+      "mastery": "You can add tests to an existing module that cover its normal, edge and error cases, and all pass in under 5 seconds.",
+      "mistakes": ["Writing tests that depend on each other or on a fixed order.", "Testing implementation details instead of behaviour.", "Never running the tests before commits."]
+    },
+    {
+      "id": "http-and-apis", "name": "HTTP, JSON and APIs", "tier": 3, "requires": ["files-and-paths", "venv-and-pip"], "hours": 8,
+      "summary": "The requests or httpx libraries let you consume web APIs, handle JSON and build useful data tools.",
+      "steps": ["Install requests or httpx and call a public JSON API with get().", "Check response.status_code or call raise_for_status().", "Parse JSON with response.json() and handle missing keys.", "Pass parameters with params= and headers with headers=.", "Respect rate limits and set a timeout on every request."],
+      "drills": ["Fetch weather or public data from an open API and print a summary.", "Add a retry with a short delay for temporary failures."],
+      "mastery": "You can write a script that calls a paginated API, collects all the results, and saves them to a JSON file with error handling and timeouts.",
+      "mistakes": ["Omitting the timeout so a script can hang forever.", "Ignoring status codes.", "Committing API keys to a repo; use environment variables."]
+    },
+    {
+      "id": "decorators-and-typing", "name": "Decorators, Typing and Context Managers", "tier": 4, "requires": ["oop-and-dataclasses", "comprehensions"], "hours": 15,
+      "summary": "Decorators, type hints and custom context managers are the tools that make Python libraries elegant.",
+      "steps": ["Write a simple decorator using functools.wraps, such as a timer or a retry.", "Add type hints and check them with mypy or pyright.", "Use typing features such as Optional, Union (or |), Protocol and TypedDict.", "Write a context manager with contextlib.contextmanager.", "Learn when not to use these tools."],
+      "drills": ["Write a @retry(times=3) decorator and test it with a function that fails twice.", "Annotate a 200-line module and fix all mypy errors."],
+      "mastery": "You can write a decorator that takes arguments, preserves the wrapped function's metadata and passes a strict type checker.",
+      "mistakes": ["Forgetting functools.wraps, which hides the function's name and docstring.", "Using Any everywhere, which removes the benefit.", "Over-engineering a simple function with a decorator."]
+    },
+    {
+      "id": "async-and-concurrency", "name": "Concurrency and asyncio", "tier": 4, "requires": ["http-and-apis", "decorators-and-typing"], "hours": 15,
+      "summary": "Threads, processes and asyncio each suit different problems, and the GIL shapes which one you choose.",
+      "steps": ["Understand the GIL: threads help with I/O waits, processes help with CPU-bound work.", "Use concurrent.futures ThreadPoolExecutor and ProcessPoolExecutor.", "Write async def functions and await with asyncio.gather.", "Use httpx or aiohttp for concurrent requests.", "Always measure before and after to confirm a speedup."],
+      "drills": ["Download 50 URLs sequentially, then with a thread pool, then with asyncio, and compare the times.", "Use a process pool to speed up a CPU-heavy function."],
+      "mastery": "You can speed up a 50-request download script at least 5 times with concurrency, with error handling and a limit on simultaneous requests.",
+      "mistakes": ["Using threads for CPU-bound work.", "Calling blocking functions inside async code.", "Launching thousands of tasks without a concurrency limit."]
+    },
+    {
+      "id": "data-stack", "name": "The Data Stack: pandas and NumPy", "tier": 4, "requires": ["comprehensions", "files-and-paths"], "hours": 20,
+      "summary": "NumPy arrays and pandas DataFrames handle tabular data far faster and more concisely than plain loops.",
+      "steps": ["Install numpy, pandas and matplotlib, ideally in a notebook or editor with plotting.", "Load a CSV with pd.read_csv and inspect with head, info and describe.", "Filter, group and aggregate with groupby and merge.", "Handle missing values with dropna and fillna.", "Plot a result with a simple chart and write the summary to a file."],
+      "drills": ["Load a public dataset and answer 3 questions using groupby.", "Replace a for-loop calculation with vectorised NumPy and compare timings."],
+      "mastery": "You can take a messy CSV, clean it, answer a question with a groupby and produce one labelled chart, with a script that reruns end to end.",
+      "mistakes": ["Looping over DataFrame rows instead of vectorising.", "Chained assignment that triggers SettingWithCopy warnings.", "Dropping missing data without checking how much is lost."]
+    },
+    {
+      "id": "web-backend-python", "name": "Web Services with FastAPI or Flask", "tier": 4, "requires": ["http-and-apis", "oop-and-dataclasses", "testing-pytest"], "hours": 20,
+      "summary": "A small FastAPI or Flask service turns a script into something other programs and people can use over HTTP.",
+      "steps": ["Create a FastAPI or Flask app with GET and POST routes.", "Validate input with pydantic models (FastAPI) or explicit checks.", "Store data in SQLite using the sqlite3 module or SQLAlchemy.", "Write tests with the framework's test client.", "Run it with uvicorn or flask run, then deploy it to a small hosting service."],
+      "drills": ["Build a to-do API with create, list, update and delete endpoints.", "Write 8 tests covering success and error responses."],
+      "mastery": "You can build and test a CRUD API backed by SQLite, with validation and documented endpoints, and run it from a clean checkout.",
+      "mistakes": ["Running the development server in production.", "Building SQL strings by hand, which risks SQL injection.", "Hard-coding secrets."]
+    },
+    {
+      "id": "packaging-and-ci", "name": "Packaging, Linting and CI", "tier": 4, "requires": ["modules-and-packages", "testing-pytest"], "hours": 10,
+      "summary": "Automated formatting, linting and test runs keep a project healthy and make contributions easy.",
+      "steps": ["Add ruff for linting and formatting, and configure it in pyproject.toml.", "Add a pre-commit configuration to run checks before each commit.", "Set up a GitHub Actions workflow that runs tests on several Python versions.", "Build a wheel with python -m build.", "Pin or constrain dependencies sensibly."],
+      "drills": ["Add ruff and pytest to a project and make CI go green.", "Build a wheel and install it in a clean venv."],
+      "mastery": "You can set up a repo from scratch with a pyproject.toml, linting, tests and a CI workflow that passes on pull requests.",
+      "mistakes": ["Pinning all transitive dependencies in a library.", "Ignoring linter warnings instead of configuring them.", "Skipping tests in CI to make it pass."]
+    },
+    {
+      "id": "performance-profiling", "name": "Profiling and Performance", "tier": 5, "requires": ["async-and-concurrency", "data-stack"], "hours": 20,
+      "summary": "Measuring before optimising shows where the time really goes, and often the fix is a better algorithm or data structure.",
+      "steps": ["Time code with timeit and profile with cProfile or py-spy.", "Visualise the profile with snakeviz or a flame graph.", "Fix the biggest hotspot first: a better algorithm, caching with functools.lru_cache, or vectorisation.", "Consider __slots__, generators or a C-backed library where memory matters.", "Re-measure to confirm the improvement."],
+      "drills": ["Profile a slow script and speed up its slowest function by at least 3 times.", "Replace a list lookup in a loop with a set or dict and measure the change."],
+      "mastery": "You can take a script that runs in 60 seconds, profile it and bring it under 10 seconds without changing its output, and show the before and after profiles.",
+      "mistakes": ["Optimising without measuring.", "Micro-optimising code that is not the bottleneck.", "Introducing caches that return stale data."]
+    },
+    {
+      "id": "open-source-contribution", "name": "Contribute to an Open-Source Python Project", "tier": 5, "requires": ["packaging-and-ci", "testing-pytest"], "hours": 25,
+      "summary": "Reading and improving other people's code is the fastest route from competent to expert.",
+      "steps": ["Pick a project you use and look for issues labelled good first issue.", "Read the contributing guide, set up the dev environment and run the tests.", "Reproduce the issue and make a small, focused change with a test.", "Open a pull request with a clear description and respond to review.", "Repeat with a slightly larger issue."],
+      "drills": ["Fix one documentation or typo issue in an open-source project.", "Submit a pull request with a test and a clear commit message."],
+      "mastery": "You have had at least one pull request, including a test, merged into a public Python project.",
+      "mistakes": ["Opening a huge pull request without discussing it first.", "Ignoring the project's style and test requirements.", "Taking review feedback personally."]
+    },
+    {
+      "id": "python-capstone", "name": "Ship a Python Project", "tier": 5, "requires": ["web-backend-python", "packaging-and-ci"], "hours": 40,
+      "summary": "Building and releasing a complete tool or service, with tests, documentation and users, ties everything together.",
+      "steps": ["Pick a real problem: a command-line tool, a data pipeline or a small web service.", "Design the modules and write tests as you go.", "Write a README with install and usage instructions.", "Publish to PyPI or deploy the service.", "Collect feedback from at least one other user and fix the top issue."],
+      "drills": ["Write a README with a 3-command quick-start and test it on a clean machine.", "Release a version 0.1.0 with a changelog."],
+      "mastery": "You have released a tested, documented Python project that someone other than you has installed and used.",
+      "mistakes": ["Letting the scope grow until nothing ships.", "Skipping documentation.", "Never testing the install on a clean machine."]
+    }
+  ]
+}

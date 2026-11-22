@@ -1,0 +1,181 @@
+{
+  "hobby": "esports",
+  "nodes": [
+    {
+      "id": "pick-your-game", "name": "Pick One Competitive Game", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Choose a single game with a ranked ladder and an active scene, and commit to it long enough to improve.",
+      "steps": ["List two or three games you enjoy that have ranked modes.", "Check the player count, the cost and how often the game is updated.", "Play each for a few matches, then choose one.", "Commit to that game for at least three months."],
+      "drills": ["Play 20 ranked or placement matches in one game.", "Write down why you chose it and what you want to achieve."],
+      "mastery": "You have one main game, a ranked account and a written goal, such as reaching a specific rank in a season.",
+      "mistakes": ["Switching games after every losing streak.", "Choosing a game only because it is popular on streams."]
+    },
+    {
+      "id": "setup-ergonomics", "name": "Hardware, Settings and Ergonomics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up a stable frame rate, low-latency connection and a comfortable posture before grinding.",
+      "steps": ["Use a wired connection if you can; check ping and packet loss.", "Set the monitor refresh rate in the operating system and in the game.", "Set mouse sensitivity or controller dead zones to something comfortable and keep them fixed.", "Set chair and desk so your forearms are level and your wrists straight."],
+      "drills": ["Check your average frame rate in a practice match and fix any dips.", "Take a note of your settings so you can restore them."],
+      "mastery": "Your game runs at a steady frame rate with stable ping, and you play for two hours without wrist or back pain.",
+      "mistakes": ["Changing sensitivity often.", "Playing for hours with no breaks."]
+    },
+    {
+      "id": "learn-the-basics", "name": "Learn the Rules and Roles", "tier": 1, "requires": ["pick-your-game"], "hours": 8,
+      "summary": "Understand the objective, the roles or characters and the economy of your game before worrying about advanced play.",
+      "steps": ["Play the tutorial and any practice range.", "Learn the win condition and how rounds or matches are scored.", "Try each role or class briefly.", "Learn the interface, such as the map, scoreboard and ping system."],
+      "drills": ["Explain the win condition and the roles of your game in two minutes.", "Play five matches focused only on completing the objective."],
+      "mastery": "You know what to do in any match to win, not only to eliminate enemies.",
+      "mistakes": ["Ignoring the objective to chase kills.", "Not learning what each ability does."]
+    },
+    {
+      "id": "aim-training", "name": "Mechanical Warm-Up and Training", "tier": 1, "requires": ["setup-ergonomics", "pick-your-game"], "hours": 10,
+      "summary": "Use short, focused routines to build your core mechanics, such as aim, movement or combos, depending on your game.",
+      "steps": ["Pick two or three core mechanics for your game.", "Use a practice range or a training tool such as Aim Lab or KovaaK's for shooters, or a training mode for fighting games.", "Practise for 10 to 15 minutes before playing.", "Track your score in the same drills each week."],
+      "drills": ["Do a 15-minute routine before play for 14 days in a row.", "Record your score in one benchmark drill at the start and after two weeks."],
+      "mastery": "Your benchmark score improves over a month and your play is warm from the first match.",
+      "mistakes": ["Practising for hours instead of short, focused sessions.", "Training mechanics your game does not need."]
+    },
+    {
+      "id": "ranked-system", "name": "Understand the Ranked System", "tier": 1, "requires": ["learn-the-basics"], "hours": 2,
+      "summary": "Know how ratings move, what placement matches do and how to judge progress beyond one session.",
+      "steps": ["Learn how your game's ranks and divisions work.", "Learn whether the game uses a hidden rating as well as a visible rank.", "Track results across 50 or more games rather than one night.", "Decide when to stop playing for the day."],
+      "drills": ["Plot your rank over 50 matches.", "Set a stop rule such as two losses in a row."],
+      "mastery": "You can explain how a win or loss changes your rank and plan around it.",
+      "mistakes": ["Judging skill from one bad night.", "Playing longer to recover lost points."]
+    },
+    {
+      "id": "game-sense", "name": "Game Sense and Map Awareness", "tier": 2, "requires": ["learn-the-basics"], "hours": 20,
+      "summary": "Use the minimap, sound and timers to know where the action is and where it will be next.",
+      "steps": ["Check the minimap or radar every few seconds.", "Use audio cues: footsteps, ability sounds and objective timers.", "Track what the enemy team has done and what they have not shown.", "Predict where fights will happen and arrive early."],
+      "drills": ["During ten matches, say aloud what you expect to happen next and check later.", "Check the minimap at least once every five seconds for a full match."],
+      "mastery": "You are in the right place before key fights in most matches and are rarely surprised from behind.",
+      "mistakes": ["Tunnel vision on your own fight.", "Playing with the sound too low."]
+    },
+    {
+      "id": "vod-review", "name": "Reviewing Your Own Games", "tier": 2, "requires": ["ranked-system"], "hours": 15,
+      "summary": "Record your matches and review losses to find repeated mistakes instead of blaming luck or teammates.",
+      "steps": ["Record your gameplay with built-in or free tools.", "Watch one loss per session at normal speed with notes.", "Pick the single mistake you repeat most.", "Make that mistake your focus in the next five matches."],
+      "drills": ["Review five losses and list one personal mistake in each.", "Count the number of times the same mistake appears over ten games."],
+      "mastery": "You can name your top three habitual mistakes and your rate of making them is dropping.",
+      "mistakes": ["Reviewing only wins.", "Writing 'bad teammates' as the reason."]
+    },
+    {
+      "id": "warmup-routine", "name": "Warm-Up and Session Structure", "tier": 2, "requires": ["aim-training", "ranked-system"], "hours": 6,
+      "summary": "Build a repeatable routine for practice, ranked games and cool-down so your play is consistent.",
+      "steps": ["Warm up for 15 minutes with your mechanics routine.", "Play two unranked or low-stakes games.", "Play ranked games in blocks of three to five.", "Finish with a short review of the key moments."],
+      "drills": ["Follow a set routine for 10 sessions.", "Compare your first-game win rate with and without the warm-up."],
+      "mastery": "You play at your usual level from the first ranked game of a session.",
+      "mistakes": ["Starting ranked cold.", "Continuing after your performance drops."]
+    },
+    {
+      "id": "tilt-control", "name": "Tilt and Emotional Control", "tier": 2, "requires": ["ranked-system"], "hours": 10,
+      "summary": "Spot frustration early and keep decisions clear after mistakes, losses and bad teammates.",
+      "steps": ["Notice the signs of tilt: rushing, blaming, risky plays.", "Use a reset: a breath, a sip of water, a short break between games.", "Mute toxic players and focus on the next round.", "Set a rule to stop after a set number of losses."],
+      "drills": ["Write down your tilt triggers after each session for two weeks.", "Follow your stop rule for a whole week."],
+      "mastery": "You stop a losing streak before it costs you a rank tier, and rarely rage or blame others.",
+      "mistakes": ["Queueing immediately after a bad loss.", "Arguing in chat."]
+    },
+    {
+      "id": "comms-basics", "name": "Communication Basics", "tier": 2, "requires": ["game-sense"], "hours": 10,
+      "summary": "Give short, useful callouts and take them in, whether on voice, ping or text.",
+      "steps": ["Learn standard callouts and map names for your game.", "Say what you see, where and how many, in a few words.", "Use pings to mark enemies and objectives.", "Stay calm and positive in voice chat."],
+      "drills": ["Make three useful callouts per round for ten rounds.", "Play a game with only pings and no voice."],
+      "mastery": "Teammates act on your callouts, and you are never a source of noise.",
+      "mistakes": ["Talking constantly with no information.", "Blaming teammates in the middle of a round."]
+    },
+    {
+      "id": "role-mastery", "name": "Master One Role", "tier": 3, "requires": ["game-sense", "vod-review"], "hours": 60,
+      "summary": "Pick a role or small pool of characters and learn them deeply: matchups, timings and decision points.",
+      "steps": ["Choose a role and two or three characters or builds.", "Learn the strengths, weaknesses and counters of each.", "Study high-level guides or streams for your role.", "Play at least 100 matches before changing."],
+      "drills": ["Play 50 ranked games on one character and track your win rate.", "Write a one-page cheat sheet of matchups for your role."],
+      "mastery": "Your win rate with your main role is consistently above your overall win rate, and you can explain your matchups.",
+      "mistakes": ["Playing too many characters.", "Only picking what is strong this week."]
+    },
+    {
+      "id": "meta-reading", "name": "Reading the Meta", "tier": 3, "requires": ["role-mastery"], "hours": 20,
+      "summary": "Follow patches, pick rates and pro play so you know which strategies are strong and why.",
+      "steps": ["Read patch notes after each update.", "Check win and pick rates on a stats site for your game.", "Watch a few high-level matches a week.", "Test changes in unranked games before using them in ranked."],
+      "drills": ["Summarise each patch in three lines for your role.", "Test one new strategy in ten unranked games."],
+      "mastery": "You can explain the current strong strategies and adapt within a few days of a patch.",
+      "mistakes": ["Copying pro strategies that need team coordination.", "Ignoring patches until you lose to a new tactic."]
+    },
+    {
+      "id": "mechanics-advanced", "name": "Advanced Mechanics", "tier": 3, "requires": ["aim-training", "role-mastery"], "hours": 60,
+      "summary": "Train the hardest mechanical skills of your game: tracking, movement tech, combos or build orders, until they are consistent under pressure.",
+      "steps": ["List the three mechanics that decide fights in your game.", "Practise each one slowly, then at full speed.", "Add pressure with timers, scores or live matches.", "Review clips where you failed to execute."],
+      "drills": ["Hit a combo or technique 90 percent of the time in training before using it in a match.", "Raise your benchmark scores by 10 percent over a month."],
+      "mastery": "You execute your core mechanics reliably in ranked games without thinking about them.",
+      "mistakes": ["Trying advanced techniques in ranked before they are reliable.", "Ignoring mechanics when you have good game sense."]
+    },
+    {
+      "id": "team-play", "name": "Team Play and Scrims", "tier": 3, "requires": ["comms-basics", "role-mastery"], "hours": 50,
+      "summary": "Play with a consistent group, learn their habits and practise set plays in scrims.",
+      "steps": ["Find a small team through friends, Discord or a community.", "Agree roles and a simple set of strategies.", "Hold regular scrims against similar teams.", "Review after each scrim and fix one thing."],
+      "drills": ["Play ten scrims with the same team and record your results.", "Agree and practise two set plays for your map or mode."],
+      "mastery": "Your team wins more often than the individual ratings of its members would predict.",
+      "mistakes": ["Constantly changing team members.", "Practising with no review."]
+    },
+    {
+      "id": "mental-performance", "name": "Mental Performance and Health", "tier": 3, "requires": ["tilt-control", "warmup-routine"], "hours": 25,
+      "summary": "Protect sleep, eyes, wrists and focus so you can keep improving for years.",
+      "steps": ["Sleep at least seven hours, especially before events.", "Follow a break rule such as 5 minutes every hour, and look into the distance every 20 minutes.", "Do wrist and shoulder stretches daily.", "Use simple focus techniques: breathing and a pre-game routine."],
+      "drills": ["Follow your break and stretch routine for 30 days.", "Track your sleep and your win rate for a month."],
+      "mastery": "You play regularly without pain, and your focus stays steady across a session.",
+      "mistakes": ["Late-night ranked sessions before a match.", "Ignoring wrist pain until it needs treatment."]
+    },
+    {
+      "id": "ingame-leading", "name": "In-Game Leading and Strategy", "tier": 4, "requires": ["team-play", "meta-reading"], "hours": 60,
+      "summary": "Call plans, adapt mid-match and keep teammates focused, as an in-game leader or shot-caller.",
+      "steps": ["Build a simple playbook with defaults and counters.", "Read the opponent's pattern and change the plan.", "Give clear, short calls during a round.", "Review rounds with the team to see which calls worked."],
+      "drills": ["Lead a scrim block with your own calls for ten matches.", "Keep a log of your calls and results."],
+      "mastery": "Your team follows your calls and wins rounds or games you have adapted mid-match.",
+      "mistakes": ["Calling too many things at once.", "Not accepting feedback from teammates."]
+    },
+    {
+      "id": "opponent-analysis", "name": "Scouting and Opponent Analysis", "tier": 4, "requires": ["vod-review", "meta-reading"], "hours": 30,
+      "summary": "Study upcoming opponents' recorded matches to find habits, favourite strategies and weaknesses.",
+      "steps": ["Collect recent matches or replays of the opponent.", "Note their picks, openings and tendencies.", "Create two or three counter-plans.", "Brief your team on the plan in a few minutes."],
+      "drills": ["Scout one opponent and write a half-page summary.", "Test a counter-plan in a scrim before the match."],
+      "mastery": "You win a match using a plan prepared from scouting, and can say which parts of it worked.",
+      "mistakes": ["Over-planning for one opponent and neglecting your fundamentals.", "Assuming opponents will not adapt."]
+    },
+    {
+      "id": "coaching", "name": "Coaching and Giving Feedback", "tier": 4, "requires": ["vod-review", "team-play"], "hours": 40,
+      "summary": "Help another player improve by watching their play and giving specific, kind feedback.",
+      "steps": ["Watch their replays and find the biggest issue.", "Give one or two points per session.", "Ask them what they were thinking, then correct.", "Set a short practice goal for the next week."],
+      "drills": ["Coach a friend for four sessions and track their rank or results.", "Write a one-page checklist for your role."],
+      "mastery": "Someone you coach measurably improves and says the feedback was clear.",
+      "mistakes": ["Listing ten faults in one go.", "Giving advice without knowing the player's goals."]
+    },
+    {
+      "id": "tournament-play", "name": "Compete in Tournaments", "tier": 4, "requires": ["team-play", "mental-performance"], "hours": 60,
+      "summary": "Enter online or local events, handle formats, schedules and the pressure of elimination matches.",
+      "steps": ["Find events for your game and skill level.", "Read the rules about formats, rosters and disputes.", "Prepare a warm-up and a set plan for the day.", "Review each match straight after, and win or lose, move on."],
+      "drills": ["Enter at least three tournaments and record each result.", "Practise match formats, such as best-of-three, in scrims."],
+      "mastery": "You have won at least one match in an organised event and played consistent games across a full bracket.",
+      "mistakes": ["Skipping the rules and getting disqualified.", "Dwelling on a lost game during a bracket."]
+    },
+    {
+      "id": "top-rank", "name": "Reach a High Rank", "tier": 5, "requires": ["mechanics-advanced", "ingame-leading"], "hours": 400,
+      "summary": "Climb to the top few percent of the ladder through consistent mechanics, strategy and mental discipline.",
+      "steps": ["Set a rank target in your game and a time frame.", "Play a high volume of ranked games, with reviews.", "Keep a log of your stats to find weaknesses.", "Study the top players and their habits."],
+      "drills": ["Review every fifth ranked game for a full season.", "Maintain a positive win rate over 200 games at a high rank."],
+      "mastery": "You reach and keep a rank in the top 5 percent of your game's ladder over a season.",
+      "mistakes": ["Grinding without review.", "Ignoring burnout."]
+    },
+    {
+      "id": "adapt-new-game", "name": "Adapt to a New Game or Patch", "tier": 5, "requires": ["opponent-analysis", "mechanics-advanced"], "hours": 60,
+      "summary": "Transfer skills when a game changes drastically, or when you move to a new title, and reach a good level quickly.",
+      "steps": ["Identify which of your skills transfer, such as aim, comms and game sense.", "Learn the new rules and meta quickly with guides and replays.", "Practise the new mechanics with a short routine.", "Review the first 30 matches closely."],
+      "drills": ["Reach a mid-rank in a new game within a month.", "Write a list of habits to change after a major patch."],
+      "mastery": "You reach a competent rank in a new competitive game in a fraction of the time it took in your first.",
+      "mistakes": ["Assuming the old habits work in the new game.", "Quitting early because ranks reset."]
+    },
+    {
+      "id": "pro-mindset", "name": "Pro Standard Habits", "tier": 5, "requires": ["tournament-play", "coaching"], "hours": 100,
+      "summary": "Practise like a professional: structured training blocks, team discipline, analysis and rest.",
+      "steps": ["Create a weekly schedule with practice, review and rest.", "Set goals for individual and team performance.", "Track your results and stats in a log.", "Seek feedback from a coach or experienced player."],
+      "drills": ["Follow a structured weekly schedule for eight weeks.", "Hold a monthly review with your team."],
+      "mastery": "You maintain a consistent training plan and results over a full competitive season.",
+      "mistakes": ["Long practice days without breaks.", "Treating every session as unstructured play."]
+    }
+  ]
+}

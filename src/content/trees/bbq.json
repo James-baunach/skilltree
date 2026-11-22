@@ -1,0 +1,189 @@
+{
+  "hobby": "bbq",
+  "nodes": [
+    {
+      "id": "fire-safety", "name": "Fire & Food Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up and shut down a grill safely, and keep meat out of the bacterial danger zone.",
+      "steps": ["Place the grill outdoors on level ground, well away from walls, fences, overhanging branches and children's play areas.","Never use charcoal or gas grills or smokers in a garage, tent or any enclosed space: carbon monoxide is odourless and deadly.","Keep raw meat cold at 4°C (40°F) or below until it goes on, and use separate boards, tongs and plates for raw and cooked food.","Keep cooked food above 60°C (140°F) or chill it quickly; do not leave food between 4 and 60°C (40 to 140°F) for more than 2 hours (1 hour above 32°C / 90°F).","Let coals burn out fully or close the vents and lid to smother them, and dispose of ash only when it is cold to the touch."],
+      "drills": ["Write a one-page checklist covering gas or charcoal checks, tools, water or sand nearby, and shutdown, then use it for every cook.","Time how long a tray of raw chicken sits out while you prep, and aim to cut it by half."],
+      "mastery": "You can state the safe holding temperatures from memory and run a full cook without cross-contamination or leaving food in the danger zone.",
+      "mistakes": ["Leaving food out on a platter for hours between prep and cooking.","Using the same tongs or board for raw and cooked meat."]
+    },
+    {
+      "id": "thermometers", "name": "Thermometers & Doneness", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Cook to temperature, not to time or colour, using an instant-read probe and a calibrated leave-in thermometer.",
+      "steps": ["Calibrate your thermometer in a glass of ice water; it should read 0°C (32°F), and note any offset.","Insert the probe into the thickest part of the meat, away from bone, fat and the grate.","Learn the safe minimums: poultry 74°C (165°F), ground meat 71°C (160°F), whole cuts of pork, beef and lamb 63°C (145°F) with a rest.","Learn the difference between safe temperature and ideal texture: collagen-heavy cuts such as brisket and pork shoulder are cooked to around 93 to 96°C (200 to 205°F) until tender."],
+      "drills": ["Check three thermometers you own against ice water and boiling water, and record the error of each.","Probe the same chicken thigh in four places and see how the readings differ."],
+      "mastery": "You can take an accurate reading without touching bone, and you know the target for every common cut without looking it up.",
+      "mistakes": ["Never calibrating the probe and trusting a reading that is several degrees off.","Probing next to bone, which reads hotter than the meat."]
+    },
+    {
+      "id": "charcoal-basics", "name": "Charcoal Grill & Two-Zone Fire", "tier": 1, "requires": ["fire-safety"], "hours": 4,
+      "summary": "Light charcoal evenly and build a hot side and a cool side so you can sear and finish gently.",
+      "steps": ["Use a chimney starter with lump charcoal or briquettes, not lighter fluid, which can taint the food.","Pour the lit coals onto one half of the grate and leave the other half empty.","Use the lid vents: bottom vent for air in, top vent for air out, and more air means a hotter fire.","Sear over direct heat, then move food to the cool side with the lid on to finish."],
+      "drills": ["Hold your hand 12 cm above the grate and count how many seconds you can bear on each side, then check with a thermometer.","Cook bone-in chicken thighs by searing, then finishing on the cool side until 74°C (165°F)."],
+      "mastery": "You can light a fire without fluid, hold it steady for 45 minutes, and cook food without flare-up burns.",
+      "mistakes": ["Using lighter fluid and tasting it in the food.","Spreading coals across the whole grate so there is no cool zone."]
+    },
+    {
+      "id": "grill-basics", "name": "Burgers, Sausages & Chicken", "tier": 1, "requires": ["thermometers","charcoal-basics"], "hours": 5,
+      "summary": "Grill the everyday foods well: juicy burgers, split-free sausages and chicken that is cooked through but not dry.",
+      "steps": ["Form burgers from 20% fat mince, handle it lightly, press a shallow dimple in the centre and salt just before cooking.","Cook sausages mostly on the cool side so they cook through without bursting, and finish with a quick sear.","Use bone-in, skin-on chicken thighs and legs for forgiveness, and take them off at 74°C (165°F) or a little above.","Never press burgers with a spatula, which squeezes out the juice."],
+      "drills": ["Cook five burgers at different temperatures and write down which you like best, noting the safe minimum.","Grill a batch of sausages and measure their temperature before you cut them open."],
+      "mastery": "You can serve a full cookout where everything is safely cooked and nothing is burnt or dry.",
+      "mistakes": ["Pressing burgers down and losing the juices.","Cooking sausages over high direct heat so the skins split and the middle stays raw."]
+    },
+    {
+      "id": "salt-rubs", "name": "Salt, Rubs & Marinades", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Season meat well in advance with salt, then build a basic rub and understand what a marinade really does.",
+      "steps": ["Dry-brine meat with about 1% salt by weight (10 g per kg) for at least 1 hour, or up to 24 hours for larger cuts, uncovered in the fridge.","Mix a basic rub: salt, black pepper, paprika, garlic powder, onion powder and a little sugar.","Remember that sugar burns above roughly 150°C (300°F), so use it cautiously for hot grilling.","Marinades only penetrate a few millimetres; use acid-based ones for under 2 hours and discard used marinade or boil it before using it as a sauce."],
+      "drills": ["Make three rubs and cook the same cut with each, comparing them blind.","Salt two steaks, one 40 minutes ahead and one just before cooking, and compare the crust and juiciness."],
+      "mastery": "You can season a cut without a recipe and explain why you chose the salt timing and sugar level.",
+      "mistakes": ["Salting right before cooking and expecting the seasoning to penetrate.","Using sugar-heavy rubs over high direct heat so they burn."]
+    },
+    {
+      "id": "smoker-setup", "name": "Smoker Setup & Temperature Control", "tier": 2, "requires": ["charcoal-basics","thermometers"], "hours": 8,
+      "summary": "Hold a smoker steady at 107 to 135°C (225 to 275°F) for hours, whether it is an offset, kettle, bullet or pellet cooker.",
+      "steps": ["Learn your cooker: where the hot spots are, how the vents behave and how well it seals.","Use a separate probe at grate level to measure the actual cooking temperature, not the dome gauge.","Light a small fire and add fuel gradually, bringing the temperature up to your target rather than down from above it.","Adjust the intake vent in small steps and wait 10 to 15 minutes to see the effect."],
+      "drills": ["Run an empty smoke session for 3 hours and keep the temperature within 15°C (25°F) of target.","Map the hot and cool spots of your cooker using a handful of probes or a tray of bread slices."],
+      "mastery": "You can hold your smoker within 10°C (20°F) of target for 4 hours without constant fiddling.",
+      "mistakes": ["Trusting the lid dome thermometer instead of a grate-level probe.","Making big vent changes and chasing the temperature."]
+    },
+    {
+      "id": "fire-management", "name": "Fuel & Fire Management", "tier": 2, "requires": ["smoker-setup"], "hours": 8,
+      "summary": "Keep a long cook going with the right fuel, the right amount of airflow and a clean-burning fire.",
+      "steps": ["Choose fuel: lump charcoal burns hot and clean, briquettes are consistent, and logs or pellets suit offset and pellet cookers.","Use a snake or minion method for kettles: a line of unlit charcoal with a few lit coals on one end.","Keep the fire small and bright; a smouldering, starved fire produces bitter white smoke.","Check ash build-up and clear it before long cooks, since it chokes airflow."],
+      "drills": ["Run a 6-hour cook on one load of fuel and record the burn rate.","Compare a fire with the vents wide open and one choked down, and note the smoke colour."],
+      "mastery": "You can plan fuel for a 10-hour cook and finish it without running out or having to rebuild the fire.",
+      "mistakes": ["Choking the fire down and producing bitter smoke.","Starting a long cook with a full ash pan and too little fuel."]
+    },
+    {
+      "id": "wood-smoke", "name": "Wood & Clean Smoke", "tier": 2, "requires": ["smoker-setup"], "hours": 4,
+      "summary": "Choose smoking woods for flavour and recognise thin blue smoke, which tastes sweet, versus thick white smoke, which tastes bitter.",
+      "steps": ["Use seasoned hardwood: oak, hickory, cherry, apple and pecan are common; avoid resinous softwoods such as pine and any treated or painted wood.","Match strength to the meat: fruit woods for poultry and pork, oak and hickory for beef.","Add small chunks to the coals rather than large amounts, since meat absorbs most smoke early in the cook.","Aim for faint blue, almost invisible smoke leaving the chimney."],
+      "drills": ["Smoke two chicken thighs, one with apple and one with hickory, and compare.","Deliberately choke the fire to see what dirty smoke looks and tastes like, and write it down."],
+      "mastery": "You can produce clean smoke on demand and pick a wood for a cut by taste.",
+      "mistakes": ["Adding too much wood and over-smoking the meat.","Using unseasoned green wood or any treated wood."]
+    },
+    {
+      "id": "smoked-chicken", "name": "Smoked Whole Chicken", "tier": 2, "requires": ["smoker-setup","salt-rubs"], "hours": 5,
+      "summary": "A forgiving first smoke: a whole chicken with crisp skin and moist meat.",
+      "steps": ["Dry-brine the chicken overnight and leave it uncovered in the fridge so the skin dries.","Smoke at about 150 to 175°C (300 to 350°F), since low temperatures leave the skin rubbery.","Probe the thickest part of the thigh and the breast, and pull it at 74°C (165°F) in the breast and above 80°C (175°F) in the thigh.","Rest for 15 minutes before carving."],
+      "drills": ["Smoke two chickens at different temperatures and compare the skin.","Spatchcock a chicken and compare the cooking time with a whole bird."],
+      "mastery": "You can serve a smoked chicken with crisp skin, juicy breast and fully cooked thighs.",
+      "mistakes": ["Smoking at too low a temperature so the skin is rubbery.","Pulling the bird by time instead of probing the thigh and breast."]
+    },
+    {
+      "id": "reverse-sear", "name": "Reverse-Sear Steaks", "tier": 2, "requires": ["charcoal-basics","thermometers","salt-rubs"], "hours": 4,
+      "summary": "Cook thick steaks gently on the cool side, then sear at the end for an even pink centre and a crust.",
+      "steps": ["Choose steaks at least 4 cm (1.5 in) thick and dry-brine them for at least 1 hour.","Cook on the cool side at about 120°C (250°F) until the centre is 10°C (18°F) below your target.","Sear over the hottest coals for 60 to 90 seconds a side.","Rest for 5 minutes. Medium-rare finishes around 54 to 57°C (130 to 135°F), which is below the 63°C (145°F) guideline for whole cuts, so cook to 63°C if serving anyone vulnerable."],
+      "drills": ["Cook three steaks pulled at different temperatures and compare doneness.","Time how long the sear takes to colour a dry steak versus a wet one."],
+      "mastery": "You can hit your target doneness within 3°C (5°F) with an even grey band under a dark crust.",
+      "mistakes": ["Searing over a fire that is not hot enough, so the steak overcooks before it browns.","Skipping the rest, so the juices run out when sliced."]
+    },
+    {
+      "id": "spare-ribs", "name": "Spare Ribs", "tier": 2, "requires": ["smoker-setup","salt-rubs","wood-smoke"], "hours": 8,
+      "summary": "Smoke pork ribs until they are tender, with a bite that comes cleanly off the bone.",
+      "steps": ["Trim the rack into St. Louis style and remove the membrane from the bone side using a paper towel for grip.","Apply a rub and smoke at about 120 to 135°C (250 to 275°F).","Look for the bones to show about 6 mm (1/4 in) at the ends and use the bend test: the rack should crack on its surface when lifted in the middle.","Probe between the bones; it should slide in with little resistance, usually at 90 to 95°C (195 to 203°F)."],
+      "drills": ["Smoke three racks and pull them at different stages of tenderness.","Try with and without a wrap partway through."],
+      "mastery": "Your ribs pull off cleanly with a bite and are neither tough nor mushy.",
+      "mistakes": ["Leaving the membrane on, which makes the ribs tough.","Judging doneness only by time or by the meat pulling back."]
+    },
+    {
+      "id": "pork-butt", "name": "Pulled Pork", "tier": 3, "requires": ["spare-ribs","fire-management"], "hours": 14,
+      "summary": "Smoke a pork shoulder for 8 to 12 hours until it pulls apart with almost no effort.",
+      "steps": ["Use a bone-in shoulder of 3 to 4 kg, apply a heavy rub and leave it overnight.","Smoke at about 120 to 135°C (250 to 275°F) until the surface has set a dark bark.","Cook to 93 to 96°C (200 to 205°F) and probe for tenderness: the probe should slide in like going into soft butter.","Rest wrapped in a towel in a cooler for 1 to 2 hours, then pull and mix with the juices."],
+      "drills": ["Cook one shoulder to 90°C (195°F) and another to 96°C (205°F) and compare how they pull.","Keep a cook log with start time, stall time and finish time."],
+      "mastery": "You can serve pulled pork that is moist, smoky and finished at the time you promised.",
+      "mistakes": ["Pulling the shoulder at 88°C when the collagen has not yet broken down.","Shredding it straight off the smoker with no rest."]
+    },
+    {
+      "id": "stall-wrap", "name": "The Stall & Wrapping", "tier": 3, "requires": ["spare-ribs","thermometers"], "hours": 8,
+      "summary": "Understand why the temperature plateaus around 65 to 75°C (150 to 165°F) and when to wrap in foil or butcher paper.",
+      "steps": ["The stall happens because evaporating moisture cools the meat; it can last for hours and is not a problem.","Wait it out for the best bark, or wrap to push through and save time.","Foil gives a faster, steamier, softer bark; butcher paper is a compromise that keeps more bark.","Wrap only after the bark has set and the colour is a deep mahogany."],
+      "drills": ["Cook two shoulders side by side, one wrapped in foil and one in paper, and compare time and bark.","Cook one unwrapped all the way through and note the stall duration."],
+      "mastery": "You can decide whether to wrap, with a reason, based on the bark and your schedule.",
+      "mistakes": ["Raising the heat in a panic during the stall.","Wrapping before the bark has set."]
+    },
+    {
+      "id": "rest-hold", "name": "Resting & Holding", "tier": 3, "requires": ["pork-butt"], "hours": 4,
+      "summary": "Rest big cuts, then hold them safely for hours so food is ready exactly when guests arrive.",
+      "steps": ["Wrap the cooked meat in foil or paper and place it in a warm, empty cooler wrapped with towels.","Keep the meat above 60°C (140°F) at all times; use a probe to check at intervals.","Discard food that has fallen below 60°C (140°F) for more than 2 hours.","Slice or pull only when you are ready to serve, to preserve moisture."],
+      "drills": ["Hold a wrapped shoulder in a cooler for 3 hours and measure the temperature drop each hour.","Build a timeline that finishes a cook 2 hours before serving."],
+      "mastery": "Your meat is still above 65°C (150°F) after a 3-hour hold, and you can plan a cook backwards from serving time.",
+      "mistakes": ["Letting the meat fall below 60°C during a long hold.","Resting unwrapped on a cold counter."]
+    },
+    {
+      "id": "bbq-sauce", "name": "Sauces & Glazes", "tier": 3, "requires": ["salt-rubs"], "hours": 4,
+      "summary": "Make the main regional sauce styles and know when to apply them so sugars do not burn.",
+      "steps": ["Learn the main styles: sweet tomato-based Kansas City, thin vinegar-pepper Carolina, mustard-based South Carolina and mayonnaise-based white sauce from Alabama.","Simmer sauces to blend flavours and refrigerate them for up to a week.","Apply sugar-based glazes only in the last 10 to 15 minutes so they set without burning.","Serve extra sauce on the side so guests can choose."],
+      "drills": ["Make two regional sauces from scratch and taste them with the same meat.","Adjust a sauce until you can name its balance of sweet, sour, salt, heat and smoke."],
+      "mastery": "You have a house sauce you can make without a recipe and you know when to glaze.",
+      "mistakes": ["Glazing too early so the sugars burn.","Drowning the meat so you cannot taste the smoke."]
+    },
+    {
+      "id": "bark-smoke-ring", "name": "Bark, Smoke Ring & Diagnosis", "tier": 3, "requires": ["pork-butt","wood-smoke"], "hours": 6,
+      "summary": "Read the results of a cook and work out whether the problem was fire, rub, moisture or timing.",
+      "steps": ["Know that the pink smoke ring comes from gas reactions in the meat's surface and is a cosmetic sign, not a flavour guarantee.","Build bark from a salty rub, coarse pepper and gentle airflow; spritzing with water or vinegar can help.","Diagnose bitter meat as dirty smoke, mushy bark as too much wrapping or humidity, and dry meat as over-trimming or overcooking.","Keep a notebook and change only one variable at a time."],
+      "drills": ["Cook three identical pork shoulders, changing only the spritz, and compare.","Photograph every cook and write one sentence on what you would change."],
+      "mastery": "You can look at a finished cook and name the one change that would most improve it.",
+      "mistakes": ["Chasing a smoke ring as a sign of quality.","Changing several variables between cooks so you learn nothing."]
+    },
+    {
+      "id": "brisket", "name": "Brisket", "tier": 4, "requires": ["stall-wrap","rest-hold","fire-management"], "hours": 40,
+      "summary": "The hardest everyday barbecue: trimming, smoking and resting a whole packer brisket until it is tender but still holds a slice.",
+      "steps": ["Choose a whole packer brisket of 5 to 7 kg and trim the fat to about 6 mm (1/4 in) with smooth transitions.","Season with salt and coarse pepper, and smoke at about 120 to 135°C (250 to 275°F).","Wrap once the bark is set, usually after 6 hours or at 70 to 75°C (160 to 165°F).","Probe the flat for tenderness from about 93°C (200°F), not for a fixed number, and rest for at least 2 hours."],
+      "drills": ["Practise trimming on a cheap brisket and weigh the trim.","Cook a flat-only brisket first to learn the timing."],
+      "mastery": "Your brisket slices cleanly, bends over a finger without breaking, and is moist in both the point and the flat.",
+      "mistakes": ["Trimming away too much fat from the flat.","Slicing with the grain or too thick."]
+    },
+    {
+      "id": "beef-ribs", "name": "Beef Short Ribs", "tier": 4, "requires": ["stall-wrap","fire-management"], "hours": 12,
+      "summary": "Cook huge, collagen-rich beef plate ribs until they are tender but still hold on the bone.",
+      "steps": ["Pick meaty plate ribs (also called dino ribs) and trim away silverskin and loose fat.","Season simply with salt and pepper and smoke at about 135°C (275°F).","Wrap or leave unwrapped depending on bark, and cook to 95 to 98°C (203 to 208°F) until probe-tender.","Rest for at least an hour before cutting between bones."],
+      "drills": ["Cook two racks, one wrapped and one unwrapped.","Compare the cook with a brisket in terms of fat render."],
+      "mastery": "Your beef ribs are dark, tender and juicy with fat that has fully rendered.",
+      "mistakes": ["Pulling by time rather than probe tenderness.","Skipping the rest, so the fat has not settled."]
+    },
+    {
+      "id": "cure-smoke", "name": "Curing & Smoking: Bacon, Pastrami, Ham", "tier": 4, "requires": ["brisket","salt-rubs"], "hours": 25,
+      "summary": "Use salt cures to preserve and flavour meat before smoking it, with careful attention to curing-salt safety.",
+      "steps": ["Use a measured curing salt (such as cure #1, containing nitrite) at the exact rate in a trusted recipe, normally about 0.25% of meat weight, since too much is toxic.","Weigh the meat and cure ingredients on a gram scale and cure in the fridge, flipping daily.","Rinse and dry the cure, then hot smoke to the safe internal temperature (about 68°C / 155°F for bacon, 74°C / 165°F for poultry products).","Keep cured meats refrigerated and label them with dates."],
+      "drills": ["Cure and smoke a small piece of belly into bacon.","Make pastrami from a brisket flat with a brine, rub and long smoke followed by steaming."],
+      "mastery": "You can cure and hot-smoke a product safely using weighed ingredients and a recipe you trust.",
+      "mistakes": ["Estimating curing salt by eye.","Cold smoking cured meat without proper knowledge of the temperature and food-safety risks."]
+    },
+    {
+      "id": "live-fire", "name": "Live-Fire & Open Cooking", "tier": 4, "requires": ["reverse-sear","fire-management"], "hours": 15,
+      "summary": "Cook over wood embers on a grill or in a pit, controlling heat by distance, not dials.",
+      "steps": ["Burn wood down in a separate fire and shovel the embers under the grate.","Use an adjustable grate or move food around to control heat.","Cook vegetables, whole fish and cuts with different heat needs in sequence.","Keep a bucket of water or sand nearby and watch wind direction."],
+      "drills": ["Cook a full meal from a single fire without any gas or charcoal.","Cook a whole fish with the skin on and keep it from sticking."],
+      "mastery": "You can build and manage an ember bed and cook a multi-course meal over it.",
+      "mistakes": ["Cooking over flames instead of embers.","Ignoring wind and cooking on a surface that is too close to buildings."]
+    },
+    {
+      "id": "whole-hog", "name": "Whole Hog", "tier": 5, "requires": ["pork-butt","live-fire"], "hours": 60,
+      "summary": "Cook a whole pig low and slow over coals for 10 to 16 hours and feed a crowd.",
+      "steps": ["Source a pig from a licensed butcher and plan fridge and cooler space for it.","Maintain a bed of coals under and around the pig, and add fresh coals from a separate burn barrel.","Aim for around 110 to 120°C (225 to 250°F) at the grate and probe the hams and shoulders to 93°C (200°F).","Chop or pull the meat and mix the different cuts with a vinegar sauce."],
+      "drills": ["Cook a half pig or two shoulders and a ham on a pit first.","Plan a full timeline with food safety checks."],
+      "mastery": "You can safely cook, hold and serve a whole hog to 40 or more guests.",
+      "mistakes": ["Underplanning cooler space and holding times.","Letting the coals run low overnight."]
+    },
+    {
+      "id": "competition", "name": "Competition-Style Cooking", "tier": 5, "requires": ["brisket","beef-ribs","bbq-sauce"], "hours": 80,
+      "summary": "Cook chicken, ribs, pork and brisket to be judged blind, with turn-in boxes and strict timing.",
+      "steps": ["Read the rules of a sanctioning body such as KCBS or your local circuit.","Practise all four meats on one schedule with a written timeline.","Build the presentation box: consistent slices, trimmed and glazed, with garnish as allowed.","Do a full practice cook and have a friend judge it blind."],
+      "drills": ["Time every stage of a practice cook and aim to turn in within the 5-minute window.","Do a blind tasting with three friends."],
+      "mastery": "You have entered a contest or held a full mock contest and scored consistently well in all four categories.",
+      "mistakes": ["Cooking for your own taste rather than a judge's.","Missing the turn-in window."]
+    },
+    {
+      "id": "pitmaster-catering", "name": "Catering & Feeding a Crowd", "tier": 5, "requires": ["rest-hold","brisket"], "hours": 60,
+      "summary": "Cook for 50 to 200 people: scaling, logistics, holding and food-safety compliance.",
+      "steps": ["Plan quantities of roughly 150 to 200 g (5 to 7 oz) cooked meat per person plus sides.","Check local rules for selling or serving cooked food and any need for a licence or inspection.","Use hot-holding equipment and keep records of temperatures.","Plan transport in insulated carriers and a backup plan for equipment failure."],
+      "drills": ["Cook for 30 friends and keep a temperature log.","Price a menu per head including fuel, labour and equipment."],
+      "mastery": "You have fed a large group safely, on time and within budget.",
+      "mistakes": ["Underestimating cooked yield, which is often 50% of raw weight.","Ignoring local licensing and inspection rules."]
+    }
+  ]
+}

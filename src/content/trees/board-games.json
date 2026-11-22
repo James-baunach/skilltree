@@ -1,0 +1,181 @@
+{
+  "hobby": "board-games",
+  "nodes": [
+    {
+      "id": "read-rulebook", "name": "Reading a Rulebook", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn a new game from its rulebook efficiently: goal first, then turn structure, then exceptions.",
+      "steps": ["Read the objective and end-of-game conditions before anything else.", "Learn what a turn consists of and in what order.", "Set up the game while reading, so components make sense.", "Play a first round with the rulebook open and note questions to check."],
+      "drills": ["Learn a new game from the rulebook and play it within 45 minutes.", "Write a five-line summary of a game's turn and scoring."],
+      "mastery": "You can read a medium-weight rulebook and play a rules-correct first game with at most two rule checks.",
+      "mistakes": ["Reading every rule before touching the components.", "Skipping the end-game conditions and being surprised when the game ends."]
+    },
+    {
+      "id": "mechanics-vocab", "name": "Core Mechanics Vocabulary", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Recognise the building blocks of modern games: worker placement, set collection, drafting, deck building, area control and engine building.",
+      "steps": ["Learn the definitions of the six or seven main mechanisms.", "Browse BoardGameGeek's mechanic lists to see examples for each.", "Play a short game of each type if possible.", "Note which mechanisms you enjoy most."],
+      "drills": ["Name the main mechanism in five games from your shelf.", "Sort ten games into groups by mechanism."],
+      "mastery": "You can describe a game by its mechanisms and say which of them you prefer.",
+      "mistakes": ["Assuming a game's theme tells you how it plays.", "Believing all strategy games are the same."]
+    },
+    {
+      "id": "gateway-games", "name": "Gateway Games", "tier": 1, "requires": ["read-rulebook"], "hours": 8,
+      "summary": "Play accessible modern classics such as Catan, Ticket to Ride, Carcassonne and Azul to learn how modern designs differ from roll-and-move games.",
+      "steps": ["Play each gateway game at least twice.", "Note the key decision on each turn.", "Compare how luck and choice are balanced in each.", "Try both two-player and larger games where possible."],
+      "drills": ["Play five different gateway games and rank them with reasons.", "Win a game of Carcassonne by scoring features rather than only farmers."],
+      "mastery": "You can play four gateway games competently and say what the main trade-off in each is.",
+      "mistakes": ["Judging a game after one play.", "Staying only with luck-heavy games."]
+    },
+    {
+      "id": "setup-components", "name": "Setup, Components and Care", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up games quickly and store them well, so game night begins on time and components last.",
+      "steps": ["Use small bags or trays to organise pieces.", "Learn to count components against the rulebook list on first opening.", "Set up the table so everyone can reach shared components.", "Store boxes flat and keep cards in sleeves if they are shuffled often."],
+      "drills": ["Set up and tear down a medium-sized game in under 10 minutes.", "Organise one game's components with bags or an insert."],
+      "mastery": "You can set up a game while others arrive, and nothing goes missing from your collection.",
+      "mistakes": ["Throwing all pieces loose into the box.", "Shuffling a deck too hard or too often."]
+    },
+    {
+      "id": "good-sport", "name": "Good Sportsmanship", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Be an enjoyable opponent: play at the pace of the table, accept losses and avoid spoiling decisions.",
+      "steps": ["Keep your turn moving by planning while others play.", "Do not criticise other players' moves unless they ask.", "Learn what table talk is acceptable in each game.", "Congratulate the winner and talk about the game afterwards."],
+      "drills": ["Play three games and keep every turn under one minute where possible.", "Name one thing each opponent did well."],
+      "mastery": "People ask you to play again and you can lose a game you wanted to win without sulking.",
+      "mistakes": ["Quarterbacking other players' turns in co-ops.", "Analysis paralysis that stops the table."]
+    },
+    {
+      "id": "teach-games", "name": "Teaching a Game", "tier": 2, "requires": ["read-rulebook", "gateway-games"], "hours": 6, "partyTrick": 20,
+      "summary": "Explain a new game clearly in about ten minutes using goal, turn flow and one example.",
+      "steps": ["Start with the theme and goal in two sentences.", "Describe a turn in the order players will do it.", "Give the end condition and scoring last, and tell players what to aim for.", "Hold exceptions until they come up in play."],
+      "drills": ["Teach a game you know to a beginner in under 12 minutes and have them play correctly.", "Write a one-page teaching script for a favourite game."],
+      "mastery": "A beginner can play your taught game after one explanation and has fewer than three rules questions.",
+      "mistakes": ["Starting with every rule exception.", "Teaching in the order of the book instead of the order of play."]
+    },
+    {
+      "id": "worker-placement", "name": "Worker Placement and Resources", "tier": 2, "requires": ["mechanics-vocab", "gateway-games"], "hours": 10,
+      "summary": "Play games like Agricola, Lords of Waterdeep or Everdell and learn to plan around blocked spaces.",
+      "steps": ["Identify which action spaces are contested and which are safe.", "Plan the resources you need two turns ahead.", "Watch what opponents need and take their key space when it also helps you.", "Count turns left and spend resources before the game ends."],
+      "drills": ["Play three games of a worker placement title and write down your plan before each round.", "After each game, record which space you wanted but lost."],
+      "mastery": "You can finish a worker placement game with no wasted workers on at least two rounds.",
+      "mistakes": ["Hoarding resources with no plan to spend them.", "Ignoring what blocks opponents can do to you."]
+    },
+    {
+      "id": "set-tile-games", "name": "Tile Laying and Set Collection", "tier": 2, "requires": ["gateway-games"], "hours": 8,
+      "summary": "Place pieces for positional points and collect sets efficiently in games like Azul, Carcassonne and Ticket to Ride.",
+      "steps": ["Learn the scoring rules before your first move.", "Look for placements that serve two goals.", "Deny opponents a key placement where it costs you little.", "Keep options open instead of committing early."],
+      "drills": ["Play Azul and score over 70 points in a four-player game.", "Play Ticket to Ride and complete every route you started."],
+      "mastery": "You win or come close in tile and set games against players of similar experience.",
+      "mistakes": ["Chasing a long route that opponents can cheaply block.", "Taking points now over future flexibility without checking the end date."]
+    },
+    {
+      "id": "coop-games", "name": "Cooperative Games", "tier": 2, "requires": ["gateway-games", "good-sport"], "hours": 8,
+      "summary": "Win together against the game in titles like Pandemic or Spirit Island, without one person dictating every move.",
+      "steps": ["Share information freely and plan as a team.", "Let each player decide their own turn after advice.", "Learn the game's pressure cycle and how it escalates.", "Review losses to find the key decision, not to blame anyone."],
+      "drills": ["Win a game of Pandemic at the normal difficulty.", "Play a co-op where each person takes a different role and discuss strengths afterwards."],
+      "mastery": "You can lead a co-op strategy discussion without taking over other players' turns.",
+      "mistakes": ["Quarterbacking all decisions.", "Playing defensively so long that the game's clock runs out."]
+    },
+    {
+      "id": "social-deduction", "name": "Hidden Roles and Social Deduction", "tier": 2, "requires": ["gateway-games"], "hours": 6,
+      "summary": "Play games like Werewolf, Secret Hitler or Blood on the Clocktower, reading behaviour and speaking persuasively.",
+      "steps": ["Learn each role's goal and win condition.", "Pay attention to who votes and how they argue.", "Practise giving reasons that can be checked rather than vague accusations.", "As a hidden player, stay consistent with what you have said."],
+      "drills": ["Play ten rounds of a hidden role game and keep notes on who lied well.", "Argue your case in two minutes as an innocent player and as a hidden traitor."],
+      "mastery": "You win as both an informed and a hidden role, and others can follow your reasoning.",
+      "mistakes": ["Accusing without evidence.", "Staying silent when you are the only one who knows the answer."]
+    },
+    {
+      "id": "engine-building", "name": "Engine Building", "tier": 3, "requires": ["worker-placement"], "hours": 15,
+      "summary": "Invest early to create compounding returns in games like Wingspan, Terraforming Mars or Splendor.",
+      "steps": ["Identify which actions improve future actions rather than only score points.", "Work out when to stop investing and begin converting the engine into points.", "Track how many turns or rounds remain.", "Compare your engine's output with the game's typical final score."],
+      "drills": ["Play Splendor and win in under 15 turns by choosing cards that chain.", "Record points per turn in Wingspan across a game and note where the engine began paying off."],
+      "mastery": "You can describe when to pivot from building to scoring in two different engine builders.",
+      "mistakes": ["Building forever and scoring too late.", "Copying one engine without checking opponents' interference."]
+    },
+    {
+      "id": "area-control", "name": "Area Control and Negotiation", "tier": 3, "requires": ["set-tile-games", "social-deduction"], "hours": 15,
+      "summary": "Compete for majorities and board positions in games such as Twilight Struggle, Root or El Grande, using threats and deals.",
+      "steps": ["Learn how majorities are scored and when.", "Work out where an opponent can be overtaken cheaply.", "Make deals that help you more than the other side.", "Attack the leader when you can, without making yourself the target."],
+      "drills": ["Play four games of an area control game and keep track of which regions give the most points.", "Make one deal in each game that clearly benefits you."],
+      "mastery": "You win a game of area control against experienced players by timing your attacks.",
+      "mistakes": ["Spreading forces thin across many areas.", "Becoming the leader too early and attracting every attack."]
+    },
+    {
+      "id": "drafting-deckbuilding", "name": "Drafting and Deck Building", "tier": 3, "requires": ["mechanics-vocab", "set-tile-games"], "hours": 15,
+      "summary": "Pick cards that fit a plan, signal to neighbours and keep a deck lean, in games like 7 Wonders, Dominion and Clank!",
+      "steps": ["Pick a strategy by the third card but stay open to switching.", "Watch which cards disappear and infer what neighbours are collecting.", "In deck builders, buy fewer, better cards and trim your deck.", "Know when a good card is a bad fit for your plan."],
+      "drills": ["Play Dominion with a Big Money strategy and compare it with a deck focused on one engine.", "Draft ten hands of 7 Wonders, writing down the first pick of each."],
+      "mastery": "You can win a game of Dominion with an engine and explain why you bought each card.",
+      "mistakes": ["Buying every attractive card and diluting the deck.", "Drafting only for yourself and ignoring what you pass."]
+    },
+    {
+      "id": "tempo-opportunity", "name": "Tempo and Opportunity Cost", "tier": 3, "requires": ["worker-placement", "set-tile-games"], "hours": 10,
+      "summary": "Judge each action by what else you could have done with the same turn, and weigh speed against value.",
+      "steps": ["Ask 'What is this action worth compared with my best alternative?' on every turn.", "Work out how many turns are left and which actions pay back in time.", "Identify the action that gets worse the longer you wait.", "After the game, review one turn where you took a slower line."],
+      "drills": ["Write the two best options on each turn in one game and see if you chose well.", "Play a game where you always take the action that gains the most points per turn and compare it to a normal plan."],
+      "mastery": "You can say what each of your actions cost in lost alternatives and justify it afterwards.",
+      "mistakes": ["Judging actions in isolation.", "Taking the action that feels busy instead of valuable."]
+    },
+    {
+      "id": "reading-opponents", "name": "Reading Opponents", "tier": 4, "requires": ["area-control", "drafting-deckbuilding"], "hours": 20,
+      "summary": "Infer what other players are planning from what they take, what they leave and how fast they play.",
+      "steps": ["Note the resources and cards each opponent is accumulating.", "Predict their next two actions before they take them.", "Work out which of their goals you can deny cheaply.", "Adjust your plan when they change direction."],
+      "drills": ["Predict each opponent's next move in a game and score yourself.", "After a game, ask opponents what they were trying to do and compare."],
+      "mastery": "You predict opponents' major plays correctly more than half the time in heavy games.",
+      "mistakes": ["Assuming opponents will act as you would.", "Playing only your own board."]
+    },
+    {
+      "id": "heavy-euros", "name": "Heavy Strategy Games", "tier": 4, "requires": ["engine-building", "tempo-opportunity"], "hours": 40,
+      "summary": "Handle long games such as Gaia Project, Brass: Birmingham or Great Western Trail by planning many turns ahead.",
+      "steps": ["Read the rulebook and play a short learning game focused on rules rather than winning.", "Study strong opening strategies on BoardGameGeek or a game's community forum.", "Plan towards an end-game goal from the first turns.", "Review each game to see which investments paid off."],
+      "drills": ["Play the same heavy game five times, aiming to improve your score each time.", "Write a one-page strategy summary for a game and test it."],
+      "mastery": "You regularly place first or second in a heavy game with experienced players.",
+      "mistakes": ["Expecting to master a heavy game in one play.", "Letting the long turn time lower your focus."]
+    },
+    {
+      "id": "abstract-twoplayer", "name": "Two-Player and Abstract Strategy", "tier": 4, "requires": ["tempo-opportunity", "reading-opponents"], "hours": 30,
+      "summary": "Play head-to-head games such as Hive, Patchwork, 7 Wonders Duel or Lost Cities, where there is nowhere to hide.",
+      "steps": ["Learn standard openings for the game you play.", "Study losses, since there are no other players to blame.", "Play the same opponent repeatedly to learn to adapt.", "Use a game app or online site to play frequently."],
+      "drills": ["Play 20 games of one two-player title and track your win rate.", "Analyse three losses and write the decision that cost most."],
+      "mastery": "You hold a winning record against players who have played that game for years.",
+      "mistakes": ["Playing many different games and mastering none.", "Not reviewing losses."]
+    },
+    {
+      "id": "campaign-legacy", "name": "Campaign and Legacy Games", "tier": 4, "requires": ["coop-games", "engine-building"], "hours": 40,
+      "summary": "Play multi-session games such as Gloomhaven, Pandemic Legacy or Root campaigns where choices persist.",
+      "steps": ["Agree with your group to commit to every session.", "Keep a shared record of changes and unlocks.", "Do not read spoilers or forum guides.", "Discuss major choices together when the game allows it."],
+      "drills": ["Finish a campaign of at least 12 sessions with the same group.", "Write a summary of the story after every session."],
+      "mastery": "You and your group have completed a full campaign, and everyone would play another.",
+      "mistakes": ["Starting a campaign with players who cannot attend regularly.", "Optimising so heavily that the story stops being fun."]
+    },
+    {
+      "id": "host-game-night", "name": "Hosting Game Nights", "tier": 4, "requires": ["teach-games", "coop-games"], "hours": 15,
+      "summary": "Pick the right games for the group, balance player count and complexity, and keep the evening moving.",
+      "steps": ["Learn who is coming and match games to the player count and experience.", "Start with a lighter game as people arrive, then a main game.", "Have a few quick fillers ready.", "Keep snacks away from the table and cards."],
+      "drills": ["Host three game nights and ask each guest for one improvement.", "Prepare a three-game plan for a group of six with mixed experience."],
+      "mastery": "Guests of different experience levels enjoy the evening and ask to come again.",
+      "mistakes": ["Bringing a long heavy game to a casual group.", "Insisting on your favourite game every time."]
+    },
+    {
+      "id": "tournament-play", "name": "Tournament and Competitive Play", "tier": 5, "requires": ["heavy-euros", "reading-opponents"], "hours": 60,
+      "summary": "Compete at conventions or leagues, managing time, tiebreakers and consistent play across many rounds.",
+      "steps": ["Pick one or two games with an active competitive scene.", "Learn the event's rules, timers and scoring.", "Study replays or strategy articles from top players.", "Practise under time limits and review each loss."],
+      "drills": ["Enter a local event and finish a full tournament.", "Play 30 timed games of your chosen title and track your results."],
+      "mastery": "You have placed in the top third of a tournament of at least 16 players.",
+      "mistakes": ["Entering with no practice under time limits.", "Changing strategy dramatically on the day."]
+    },
+    {
+      "id": "design-prototype", "name": "Designing a Game", "tier": 5, "requires": ["heavy-euros", "teach-games"], "hours": 80,
+      "summary": "Create, test and refine your own game, from a paper prototype to a rulebook others can follow.",
+      "steps": ["Start with one core mechanism and a clear player goal.", "Build a paper prototype and play it alone and with others.", "Change one rule at a time between tests.", "Write a rulebook and test it with people who have never seen the game."],
+      "drills": ["Run ten playtests and keep a record of changes.", "Have a stranger learn and play the game from the rules alone."],
+      "mastery": "A group of strangers can play your game from its rules and finish with a clear winner.",
+      "mistakes": ["Adding rules to fix problems instead of removing them.", "Only playtesting with friends who are polite."]
+    },
+    {
+      "id": "teach-any-game", "name": "Teaching Any Game Cold", "tier": 5, "requires": ["host-game-night", "heavy-euros"], "hours": 30,
+      "summary": "Learn and teach a complex new game to a mixed group in one session, giving the group a smooth first play.",
+      "steps": ["Learn the game's structure and write a short outline.", "Teach in layers: goal, core turn, then special cases when they appear.", "Prepare a strategy hint for first-time players.", "Offer a short rules recap after the first round."],
+      "drills": ["Teach a new heavy game to a group and finish within the planned time.", "Collect questions from each teach and improve the outline."],
+      "mastery": "A group of beginners plays a complex game to completion after your teach and want to play again.",
+      "mistakes": ["Overwhelming new players with every strategy tip.", "Teaching the game from memory without checking edge cases."]
+    }
+  ]
+}

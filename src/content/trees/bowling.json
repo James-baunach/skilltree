@@ -1,0 +1,165 @@
+{
+  "hobby": "bowling",
+  "nodes": [
+    {
+      "id": "lane-etiquette-ball", "name": "Lane Etiquette and Ball Fit", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Pick a ball that fits and respect the lane so you and others bowl safely.",
+      "steps": ["Choose a house ball with finger holes that fit comfortably: your fingers should be snug to the second knuckle without squeezing.","Pick a weight you can swing easily, often around 10 percent of body weight up to 16 pounds.","Wait for the bowler on the next lane to finish before you step up, and stay behind the foul line.","Wear bowling shoes only on the approach, and never step over the foul line."],
+      "drills": ["Hold the ball with your fingers and thumb and swing it gently back and forth to check fit.","Try three balls of different weights and compare."],
+      "mastery": "You pick a comfortable ball and follow lane etiquette during a full game.",
+      "mistakes": ["Using a ball that is too heavy.","Stepping on the approach in street shoes."]
+    },
+    {
+      "id": "scoring", "name": "Scoring a Game", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Understand how strikes, spares and open frames add up to a score out of 300.",
+      "steps": ["A game has 10 frames with up to two throws each.","A strike scores 10 plus the next two throws; a spare scores 10 plus the next throw.","The tenth frame can give up to three throws after a strike or spare.","A perfect game of twelve strikes scores 300."],
+      "drills": ["Score three sample games on paper and check with a calculator.","Score a full game by hand without the lane's display."],
+      "mastery": "You score a complete game by hand, including strikes and spares in the tenth frame.",
+      "mistakes": ["Forgetting bonus pins from the next throws.","Mis-scoring the tenth frame."]
+    },
+    {
+      "id": "four-step-approach", "name": "Four-Step Approach", "tier": 1, "requires": ["lane-etiquette-ball"], "hours": 3,
+      "summary": "A smooth four-step walk to the foul line that lets the ball swing as a pendulum.",
+      "steps": ["Start with the ball held at chest height, feet together and about 12 feet from the foul line.","Push the ball out on the first step, with the same foot as the bowling hand (right foot for right-handed).","Let the ball swing down and back on steps two and three.","Slide on your opposite foot on step four and release as you slide."],
+      "drills": ["Practise the footwork without a ball, 20 times.","Deliver 10 balls and make sure your slide stops short of the foul line."],
+      "mastery": "You complete 10 consecutive approaches with consistent slide position and no foul.",
+      "mistakes": ["Starting the steps and swing out of sync.","Stepping over the foul line."]
+    },
+    {
+      "id": "straight-ball", "name": "Straight Ball and Aiming at Arrows", "tier": 1, "requires": ["four-step-approach"], "hours": 4,
+      "summary": "A straight delivery targeted at the arrows on the lane, not the pins.",
+      "steps": ["Pick the arrow nearest the target board, as arrows are about 15 feet down the lane.","Hold the ball with fingers behind and thumb at 12 o'clock, so it rolls off without spin.","Look at the arrow through the whole delivery.","Follow through with your arm pointing at the target."],
+      "drills": ["Roll 20 balls at the second arrow and count how many cross it.","Roll 10 balls at the pocket (between the 1 and 3 pins) and record strikes."],
+      "mastery": "You cross your target arrow within one board on 7 of 10 deliveries.",
+      "mistakes": ["Aiming at the pins rather than the arrows.","Lifting the head at release."]
+    },
+    {
+      "id": "basic-spares", "name": "Basic Spare Shooting", "tier": 1, "requires": ["straight-ball","scoring"], "hours": 4,
+      "summary": "Pick up leftover pins by changing your starting position on the approach.",
+      "steps": ["For pins on the left side, start on the right side of the approach, so the ball angles across the lane.","For pins on the right, start on the left side.","For middle pins, start near the middle.","Use the same target arrow but move your feet, not your aim."],
+      "drills": ["Set up spare leave scenarios and attempt each one 5 times.","Aim for 7 of 10 single-pin spares."],
+      "mastery": "You convert 7 of 10 single-pin spares with a straight ball.",
+      "mistakes": ["Using the same start position for every spare.","Changing the target arrow as well as position."]
+    },
+    {
+      "id": "hook-release", "name": "Hook Release", "tier": 2, "requires": ["straight-ball"], "hours": 12,
+      "summary": "Rotate your hand under the ball at release so it curves into the pocket.",
+      "steps": ["Place your thumb at about 10 o'clock for a right-handed bowler (2 o'clock for left).","As you slide, let the thumb release first and the fingers lift up the side of the ball.","Keep your wrist firm and cupped slightly and avoid twisting your arm.","Follow through with your hand finishing near the opposite shoulder."],
+      "drills": ["Roll 20 balls watching the ball track and count the hook.","Roll at the second arrow and aim to curve into the 1-3 pocket."],
+      "mastery": "Your ball hooks 3 to 6 boards at the end of the lane, consistently over 10 throws.",
+      "mistakes": ["Twisting the wrist instead of rotating.","Gripping the ball too tightly."]
+    },
+    {
+      "id": "timing-balance", "name": "Timing and Balance", "tier": 2, "requires": ["four-step-approach"], "hours": 6,
+      "summary": "Synchronise the swing with your feet so that you arrive at the line balanced and in control.",
+      "steps": ["Make sure the ball is at the bottom of the swing as the slide foot lands.","Slide on the ball of your foot with the knee bent.","Finish with your shoulders square to the target and hold the pose for three seconds.","Avoid pulling the ball early or letting it lag behind."],
+      "drills": ["Deliver 10 balls and hold the finish pose each time.","Film one delivery from the side and check the ball is at the bottom as you slide."],
+      "mastery": "You hold your finish for 3 seconds on 8 of 10 deliveries.",
+      "mistakes": ["Pulling the ball early.","Falling off balance after the slide."]
+    },
+    {
+      "id": "pocket-targeting", "name": "Targeting the Pocket", "tier": 2, "requires": ["hook-release","straight-ball"], "hours": 8,
+      "summary": "Aim the ball so it enters the pocket at the right angle for a strike.",
+      "steps": ["Aim to hit the 1-3 pocket for a right-hander or 1-2 pocket for a left-hander.","Track where the ball crosses the arrows and where it hits the pins.","Move your feet one or two boards at a time to adjust.","Keep a consistent speed and release."],
+      "drills": ["Roll 20 shots and log the strike percentage.","Move starting position by one board and note the effect."],
+      "mastery": "You strike on at least 4 of 10 frames across a 3-game series.",
+      "mistakes": ["Changing too many things at once.","Not tracking where the ball crosses the arrows."]
+    },
+    {
+      "id": "ten-pin-seven-pin", "name": "Corner Pin Spares", "tier": 2, "requires": ["basic-spares","hook-release"], "hours": 6,
+      "summary": "Convert the 10-pin and 7-pin by playing the angle across the lane.",
+      "steps": ["For the 10-pin (right-handed), start on the left and angle the ball across to the right corner.","For the 7-pin, start further right and roll the ball towards the left corner, usually with a straighter shot.","Take the hook out by tilting your wrist or using a plastic spare ball.","Pick a target at the second arrow or a dot on the lane."],
+      "drills": ["Take 20 attempts at the 10-pin and 20 at the 7-pin.","Record the starting board for each pin."],
+      "mastery": "You convert 7 of 10 attempts at each corner pin.",
+      "mistakes": ["Using a hook ball on corner pins.","Aiming straight at the pin."]
+    },
+    {
+      "id": "own-ball", "name": "Owning a Drilled Ball", "tier": 2, "requires": ["hook-release"], "hours": 4,
+      "summary": "A ball drilled to your hand improves grip, comfort and consistency.",
+      "steps": ["Visit a pro shop for a hand fit and span measurement.","Choose a weight and a basic reactive resin ball for starters.","Learn how to clean the ball after each session.","Keep a separate plastic or polyester ball for spares."],
+      "drills": ["Roll 15 shots with the new ball to check comfort.","Compare hook versus house ball over 10 shots."],
+      "mastery": "You own a fitted ball and use it for one full league night, with no thumb or finger pain.",
+      "mistakes": ["Buying a ball before a proper fitting.","Using a hooking ball for spares."]
+    },
+    {
+      "id": "speed-control", "name": "Speed and Rev Control", "tier": 3, "requires": ["hook-release","timing-balance"], "hours": 10,
+      "summary": "Vary ball speed and rotation to change when your ball hooks.",
+      "steps": ["Slower balls hook earlier; faster balls skid longer.","Change speed by changing your swing length and push-away, not the force.","Use more revolutions by lifting your fingers through the ball.","Keep the same timing at every speed."],
+      "drills": ["Roll the same shot at three speeds and note the pocket location.","Use a ball speed display where available to record 14 to 18 mph."],
+      "mastery": "You can reproduce a set speed within 1 mph on 8 of 10 shots.",
+      "mistakes": ["Muscling the ball to change speed.","Changing timing with speed."]
+    },
+    {
+      "id": "lane-oil-reading", "name": "Reading the Lane", "tier": 3, "requires": ["pocket-targeting"], "hours": 10,
+      "summary": "Judge where the oil is and how the lane changes during play.",
+      "steps": ["Most house shots have heavier oil in the middle and drier boards outside.","Watch the ball reaction: if it skids too far, move inside; if it hooks early, move outside.","Observe the oil-pattern sheet where it is posted.","Expect transition as oil moves and the lanes dry over a session."],
+      "drills": ["Record where the ball hooks on three games.","Adjust starting positions by two boards and compare results."],
+      "mastery": "You adjust your line during a three-game set and improve your average by at least 10 pins.",
+      "mistakes": ["Moving too far or too late.","Ignoring the oil pattern."]
+    },
+    {
+      "id": "spare-system", "name": "A Complete Spare System", "tier": 3, "requires": ["ten-pin-seven-pin","pocket-targeting"], "hours": 15,
+      "summary": "Use a fixed method such as the 3-6-9 system so every spare has a plan.",
+      "steps": ["Learn a system such as 3-6-9: from a base position, shift your feet a fixed number of boards (commonly 3) for each step across the pin deck while keeping the same target.","Use a straight plastic ball for single-pin leaves.","For multiple pins, aim to hit the first pin so it sends it into the others.","Practise each leave type, with a chart for yours."],
+      "drills": ["Attempt each of 10 common leaves 5 times.","Aim for 80 percent single-pin spare conversion."],
+      "mastery": "You convert 80 percent of single-pin spares across a 5-game series.",
+      "mistakes": ["Not practising the system.","Moving both feet and target."]
+    },
+    {
+      "id": "ball-selection", "name": "Ball Selection and Surface", "tier": 3, "requires": ["own-ball","lane-oil-reading"], "hours": 8,
+      "summary": "Choose between balls with different coverstocks and surfaces for different lane conditions.",
+      "steps": ["Use a more aggressive, rougher ball on heavy oil.","Use a smoother or polished ball on dry lanes.","Know that core shape affects the ball's motion.","Keep the ball clean and resurface it as recommended by the pro shop."],
+      "drills": ["Bowl the same lane with two different balls and compare.","Log the ball, lane and result for 10 sessions."],
+      "mastery": "You choose a ball for the lane in a match and improve scoring compared to your first ball.",
+      "mistakes": ["Using the same ball on every pattern.","Not cleaning the ball."]
+    },
+    {
+      "id": "split-conversion", "name": "Split Conversion", "tier": 4, "requires": ["spare-system"], "hours": 15,
+      "summary": "Pick up common splits by selecting the right line.",
+      "steps": ["Sort splits by difficulty: the baby splits 2-7 and 3-10 are makeable, while wide splits such as the 4-6 or 7-10 are rarely converted.","Aim the ball at the near pin so it deflects into the far pin.","Hit the first pin on the correct side.","Do not try the hardest splits in league play."],
+      "drills": ["Practise the 3-10 split 10 times.","Take 5 tries at each of the 2-7, 5-7 and 6-10 leaves."],
+      "mastery": "You convert 3 of 10 makeable splits during practice.",
+      "mistakes": ["Attempting impossible splits.","Not hitting the correct side of the head pin."]
+    },
+    {
+      "id": "transition-adjustments", "name": "Making Adjustments in Transition", "tier": 4, "requires": ["lane-oil-reading","ball-selection"], "hours": 15,
+      "summary": "Keep strikes coming as the lane breaks down by adjusting position, speed or ball.",
+      "steps": ["Move feet first, then change the target.","If you carry badly, change the ball or its surface.","Check your timing as fatigue creeps in.","Keep notes of adjustments and results."],
+      "drills": ["Practise a 6-game block and write adjustments after each game.","Take a 10-frame practice game using each of three balls."],
+      "mastery": "Your last game of a 6-game block is within 10 pins of your first.",
+      "mistakes": ["Changing only equipment.","Adjusting after each throw."]
+    },
+    {
+      "id": "mental-game", "name": "Mental Game and Routine", "tier": 4, "requires": ["timing-balance","spare-system"], "hours": 10,
+      "summary": "A consistent routine for each shot, and recovery after a bad frame.",
+      "steps": ["Pick a target before stepping on the approach.","Take a breath, visualise the shot, and walk through the same steps each time.","After a miss, spend 10 seconds resetting and move on.","Avoid focusing on score during the game."],
+      "drills": ["Use the routine on every shot over 3 games.","Record your reaction time after misses."],
+      "mastery": "You keep your average within 10 pins when playing in a league versus practice.",
+      "mistakes": ["Dwelling on the last frame.","Rushing after a miss."]
+    },
+    {
+      "id": "average-170", "name": "A 170 Average", "tier": 5, "requires": ["split-conversion","mental-game"], "hours": 60,
+      "summary": "A consistent league average of 170 pins per game.",
+      "steps": ["Strike on about 40 percent of frames.","Convert nearly every single-pin spare.","Avoid open frames from missed easy spares.","Join a league to log a verified average."],
+      "drills": ["Bowl 12 weeks of league and track your average.","Practise spares once a week for 30 minutes."],
+      "mastery": "You hold a verified league average of 170 or more over at least 12 weeks.",
+      "mistakes": ["Neglecting spares.","Not tracking your average."]
+    },
+    {
+      "id": "average-200", "name": "A 200 Average", "tier": 5, "requires": ["average-170","transition-adjustments"], "hours": 150,
+      "summary": "Elite recreational scoring: a league average of 200 or more.",
+      "steps": ["Throw strikes on over half your frames.","Cover all spares including corner pins reliably.","Make adjustments quickly.","Maintain your equipment and fitness."],
+      "drills": ["Bowl a 10-game session and aim for at least 200 per game.","Review stats on strike percentage and open frames."],
+      "mastery": "You hold a verified league average of 200 or more over a full season.",
+      "mistakes": ["Overlooking equipment maintenance.","Slow adjustments."]
+    },
+    {
+      "id": "tournament-bowling", "name": "Tournament Bowling", "tier": 5, "requires": ["average-170","mental-game"], "hours": 50,
+      "summary": "Compete on sport or challenge patterns in sanctioned events.",
+      "steps": ["Enter a local sanctioned tournament.","Research the oil pattern before play.","Take practice shots to confirm your line and ball choice.","Review each game afterwards."],
+      "drills": ["Practise on a more difficult oil pattern (such as a sport pattern) for 3 sessions.","Play a mock 8-game qualifying block."],
+      "mastery": "You finish a sanctioned tournament with a score within 20 pins of your league average.",
+      "mistakes": ["Not practising on the pattern in advance.","Changing a good line too quickly."]
+    }
+  ]
+}

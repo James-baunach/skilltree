@@ -1,0 +1,189 @@
+{
+  "hobby": "songwriting",
+  "nodes": [
+    {
+      "id": "capture-ideas", "name": "Capture Ideas Habit", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Keep a running record of hooks, phrases and melodies so ideas are not lost.",
+      "steps": ["Use a phone voice memo app and a notebook for lyric lines.","Record every idea immediately, even a few seconds of humming.","Label memos with a date and a few words describing the idea.","Review the collection weekly and mark the best ones."],
+      "drills": ["Capture at least 3 ideas a day for 14 days.","Pick your best five and sing each over a simple chord pattern."],
+      "mastery": "You hold a catalogue of 40 or more labelled ideas and can retrieve any of them within a minute.",
+      "mistakes": ["Waiting until you have time to write it properly.","Judging ideas before recording them.","Never listening back to old memos."]
+    },
+    {
+      "id": "basic-chords", "name": "Open Chords & Strumming", "tier": 1, "requires": [], "hours": 15,
+      "summary": "Learn enough chords on guitar or keyboard to accompany a simple song.",
+      "steps": ["Learn G, C, D, Em and Am in open position (or the same on piano).","Practise changing between two chords in time with a metronome at 60 bpm.","Learn a down-up strumming pattern and keep the hand moving.","Play through a simple song you know from start to finish."],
+      "drills": ["Change between each pair of the five chords 10 times in a minute.","Play a full verse and chorus of a song without stopping."],
+      "mastery": "You accompany a three-minute song you know, in time and with clean chord changes.",
+      "mistakes": ["Stopping the strumming hand to change chords.","Practising too fast and learning mistakes.","Skipping a metronome."]
+    },
+    {
+      "id": "song-forms", "name": "Song Forms", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Recognise verse, chorus, bridge and pre-chorus and how they fit together.",
+      "steps": ["Listen to ten songs and write down the section order of each.","Learn the common forms: verse-chorus, AABA and verse-chorus-bridge.","Note where the title appears and how the energy changes between sections.","Time each section in bars, usually 8 or 16."],
+      "drills": ["Map the form of five songs you love, with bar counts.","Rewrite one song's map with a different order and play it."],
+      "mastery": "You can map the structure of any pop song by ear within one listen and explain what each section does.",
+      "mistakes": ["Making every section the same length.","Delaying the chorus too long.","Treating form as a rule rather than a tool."]
+    },
+    {
+      "id": "rhyme-meter", "name": "Rhyme & Meter Basics", "tier": 1, "requires": ["song-forms"], "hours": 6,
+      "summary": "Write lines that scan naturally and rhyme in ways that do not feel forced.",
+      "steps": ["Learn stressed and unstressed syllables and tap the beat while reading a lyric.","Practise rhyme schemes such as ABAB and AABB.","Try near rhymes (assonance and consonance) as well as perfect ones.","Read lyrics aloud before you sing them."],
+      "drills": ["Write a 4-line verse in ABAB with matching syllable counts.","Rewrite the same verse using only near rhymes."],
+      "mastery": "You write a verse where every line scans cleanly when spoken over a steady beat.",
+      "mistakes": ["Bending sentences to land a rhyme.","Matching syllable counts but not stresses.","Using only perfect rhymes."]
+    },
+    {
+      "id": "finish-first-song", "name": "Finish a First Song", "tier": 1, "requires": ["basic-chords","rhyme-meter"], "hours": 10,
+      "summary": "Complete a whole song, however rough, from first chord to last line.",
+      "steps": ["Pick a four-chord loop and a simple form of verse-chorus-verse-chorus.","Choose one clear subject and write down the title first.","Draft quickly without editing and set a deadline of a week.","Record a phone demo once finished."],
+      "drills": ["Finish and record one complete song in 7 days.","Play it for one other person."],
+      "mastery": "You have a complete recorded song with at least two verses and a chorus that you can perform from memory.",
+      "mistakes": ["Rewriting the first verse forever.","Waiting for perfect inspiration.","Never recording the finished song."]
+    },
+    {
+      "id": "melody-craft", "name": "Melody Craft", "tier": 2, "requires": ["capture-ideas","basic-chords"], "hours": 15,
+      "summary": "Shape melodies with a clear contour, memorable rhythm and good use of chord tones.",
+      "steps": ["Sing over a chord loop and find the notes that sound stable (chord tones).","Use repetition with variation: repeat a short motif and change its ending.","Shape a contour that rises toward the chorus and falls afterwards.","Limit the range of a verse to about a fifth and open it up in the chorus."],
+      "drills": ["Write 10 melodies over the same loop, each with a different starting note.","Write a chorus melody that is higher than your verse melody."],
+      "mastery": "You write a melody that a listener can hum back after hearing it twice.",
+      "mistakes": ["Wandering without repeating anything.","Staying on one note throughout.","Writing beyond your own vocal range."]
+    },
+    {
+      "id": "chord-progressions", "name": "Chord Progressions & Keys", "tier": 2, "requires": ["basic-chords"], "hours": 15,
+      "summary": "Use the chords belonging to a key and the standard progressions built from them.",
+      "steps": ["Learn the major scale and the chords built on each degree (I, ii, iii, IV, V, vi).","Play I-V-vi-IV, I-vi-IV-V and ii-V-I in three keys.","Use a capo or transpose to fit your voice.","Add the relative minor to give a darker section."],
+      "drills": ["Play I-V-vi-IV in all 12 keys over a week.","Write two different melodies over one progression."],
+      "mastery": "You can transpose a four-chord song into any key without notation and explain the function of each chord.",
+      "mistakes": ["Memorising shapes without the key's logic.","Writing in a key that does not suit your voice.","Using the same progression for every section."]
+    },
+    {
+      "id": "lyric-imagery", "name": "Concrete Lyric Imagery", "tier": 2, "requires": ["rhyme-meter","finish-first-song"], "hours": 12,
+      "summary": "Replace abstract statements with specific details the listener can see.",
+      "steps": ["Write down what the narrator sees, hears and touches in the scene.","Replace feeling words (sad, lonely) with an object or action.","Use proper nouns and numbers where they help.","Cut any line that explains an image you have already given."],
+      "drills": ["Rewrite an abstract verse using only concrete images.","Write a chorus built around one physical object."],
+      "mastery": "A listener can describe the scene in your verse without being told how the narrator feels.",
+      "mistakes": ["Piling up clichés such as broken hearts and tears like rain.","Explaining every metaphor.","Mixing unrelated images in one verse."]
+    },
+    {
+      "id": "hooks-titles", "name": "Hooks & Titles", "tier": 2, "requires": ["melody-craft","song-forms"], "hours": 10,
+      "summary": "Build the memorable phrase that carries the song, and give the title a strong home.",
+      "steps": ["Choose a title that is short, singable and emotionally clear.","Place it at the start or end of the chorus, with a rhythmic repeat.","Combine a distinct melody and a distinct rhythm in the hook.","Test it by singing it to someone and asking what they remember."],
+      "drills": ["Write 20 titles in one sitting and pick three.","Set the same title to three different hook melodies."],
+      "mastery": "After one listen, a friend sings your hook back accurately.",
+      "mistakes": ["Hiding the title in the verse.","Using a hook that is too long to remember.","Not testing it on anyone."]
+    },
+    {
+      "id": "daw-demo", "name": "Home Demo Recording", "tier": 2, "requires": ["finish-first-song"], "hours": 15,
+      "summary": "Record clean demos on a laptop or phone so songs can be heard and improved.",
+      "steps": ["Pick free or cheap software such as Reaper, GarageBand or Audacity.","Record guitar or keys to a click, then vocals.","Keep levels below clipping and record in a quiet, soft room.","Export an MP3 and name files with song title and date."],
+      "drills": ["Record a full demo of one song in an evening.","Record the same part three times and compare takes."],
+      "mastery": "You produce a clear demo, in time, with no clipping, that others can listen to on headphones.",
+      "mistakes": ["Recording too loud and clipping.","Over-producing a demo before the song works.","Overwriting earlier versions."]
+    },
+    {
+      "id": "story-structure", "name": "Story & Point of View", "tier": 3, "requires": ["lyric-imagery"], "hours": 15,
+      "summary": "Tell a story across verses, with a clear narrator, a change and a payoff.",
+      "steps": ["Choose first, second or third person and stay consistent.","Give each verse a new piece of information.","Let the chorus change meaning as the story develops.","Decide whether the end resolves or leaves a question."],
+      "drills": ["Write a three-verse narrative song with a twist in verse 3.","Rewrite a song from a different point of view."],
+      "mastery": "You write a song where the chorus means something different the last time it is sung.",
+      "mistakes": ["Repeating the same idea in every verse.","Switching point of view without reason.","Leaving the story with no turn."]
+    },
+    {
+      "id": "prosody", "name": "Prosody: Music Meets Words", "tier": 3, "requires": ["melody-craft","lyric-imagery"], "hours": 12,
+      "summary": "Make the music's mood, stress and rhythm support what the words mean.",
+      "steps": ["Place stressed syllables on strong beats.","Match mood: lower, slower and minor for heavier lines, higher for lift.","Use rests and held notes to give weight to key words.","Read the lyric aloud and mark where the melody contradicts the natural speech."],
+      "drills": ["Sing a lyric three ways and note which feels most natural.","Fix five lines where the stress lands on the wrong beat."],
+      "mastery": "A listener cannot hear a word in your song that is stressed unnaturally.",
+      "mistakes": ["Stressing unimportant words on downbeats.","Setting sad words to a bright tune by accident.","Cramming syllables into a line."]
+    },
+    {
+      "id": "song-sections", "name": "Verse, Pre-Chorus & Bridge Design", "tier": 3, "requires": ["hooks-titles","chord-progressions"], "hours": 15,
+      "summary": "Make each section do its own job and build energy toward the chorus.",
+      "steps": ["Give the verse a lower range and sparser rhythm than the chorus.","Use a pre-chorus to lift tension, often ending on the V chord.","Write a bridge that adds a new chord, key or viewpoint.","Plot energy on a graph and make sure it moves."],
+      "drills": ["Write three different pre-choruses for one verse and chorus.","Remove the bridge and compare the song with and without it."],
+      "mastery": "Your song's sections contrast clearly and the second chorus feels bigger than the first.",
+      "mistakes": ["Making all sections the same intensity.","Bridges that repeat verse material.","Skipping tension before the chorus."]
+    },
+    {
+      "id": "rewriting", "name": "Revision & Editing", "tier": 3, "requires": ["story-structure"], "hours": 12,
+      "summary": "Improve a draft by cutting, reordering and testing every line.",
+      "steps": ["Let the draft rest for a day before editing.","Cut the first line or two if the song starts late.","Replace weak lines with stronger specifics, one at a time.","Test each change by recording a new demo."],
+      "drills": ["Revise a song through three drafts and compare them.","Cut a song by 20% without losing meaning."],
+      "mastery": "You can show a song's drafts and explain what each revision improved.",
+      "mistakes": ["Defending every line you wrote.","Revising endlessly without finishing.","Changing the hook without checking it still works."]
+    },
+    {
+      "id": "cowriting", "name": "Co-writing", "tier": 3, "requires": ["hooks-titles"], "hours": 15,
+      "summary": "Write productively with other people and share credit fairly.",
+      "steps": ["Meet with a title or idea prepared.","Share ideas without judging in the first round.","Agree ownership splits in writing before you leave the room.","Record the session so nothing is lost."],
+      "drills": ["Complete one co-written song in a single session.","Co-write with three different people."],
+      "mastery": "You finish a song in a co-writing session and agree the splits in writing.",
+      "mistakes": ["Not discussing splits until the song is a hit.","Dominating the room.","Not recording the session."]
+    },
+    {
+      "id": "harmonic-colour", "name": "Borrowed Chords & Modulation", "tier": 4, "requires": ["chord-progressions","song-sections"], "hours": 20,
+      "summary": "Use borrowed chords, secondary dominants and key changes to add colour.",
+      "steps": ["Learn borrowed chords such as bVII and iv in a major key.","Learn secondary dominants, for example V/V.","Try a modulation up a whole tone before the last chorus.","Check each unusual chord supports the lyric."],
+      "drills": ["Rewrite a simple progression with one borrowed chord and note the effect.","Add a final-chorus key change to a finished song."],
+      "mastery": "You use a non-diatonic chord in a song and can explain why it suits the lyric.",
+      "mistakes": ["Adding chords for the sake of complexity.","Key changes that feel like a gimmick.","Ignoring melody over the changed harmony."]
+    },
+    {
+      "id": "lyric-voice", "name": "Developing Your Voice", "tier": 4, "requires": ["rewriting","story-structure"], "hours": 25,
+      "summary": "Develop a distinctive point of view and language that sounds like you.",
+      "steps": ["Study the work of three writers and note their habits.","List the subjects and phrases only you could write about.","Write ten songs on personal subject matter and keep the best.","Remove any line that sounds borrowed."],
+      "drills": ["Write a song using only words and places from your own life.","Ask three listeners which lines sound most like you."],
+      "mastery": "People who know your songs can identify yours from an unlabelled lyric sheet.",
+      "mistakes": ["Imitating a favourite writer's voice.","Writing about what you think will sell.","Avoiding personal material."]
+    },
+    {
+      "id": "arrangement", "name": "Arrangement & Production Choices", "tier": 4, "requires": ["daw-demo","song-sections"], "hours": 20,
+      "summary": "Choose instruments, dynamics and space that serve the song.",
+      "steps": ["Strip the song to voice and one instrument; check it holds up.","Add parts one at a time and justify each.","Leave space for the vocal in the mid frequencies.","Use dynamics: drop out for a verse, add layers for the last chorus."],
+      "drills": ["Arrange one song three ways: solo, trio and full band.","Mute each track in turn and remove any that is not missed."],
+      "mastery": "The same song works in a stripped version and a full arrangement.",
+      "mistakes": ["Adding parts to hide a weak song.","Clashing instruments in the same range.","Burying the vocal."]
+    },
+    {
+      "id": "craft-routine", "name": "Daily Songwriting Practice", "tier": 4, "requires": ["rewriting"], "hours": 40,
+      "summary": "Sustain output through a routine, deadlines and a deliberate review process.",
+      "steps": ["Set a daily time and minimum, such as 30 minutes.","Write to prompts or deadlines, such as a song a week.","Keep a log of finished songs and their status.","Review monthly and drop what is not working."],
+      "drills": ["Write 12 songs in 12 weeks.","Log time spent for 30 days."],
+      "mastery": "You complete at least 20 songs in a year and can show the log.",
+      "mistakes": ["Waiting for inspiration.","Starting many songs and finishing none.","Not reviewing your progress."]
+    },
+    {
+      "id": "publishing-rights", "name": "Copyright, Splits & Releasing", "tier": 4, "requires": ["cowriting","daw-demo"], "hours": 10,
+      "summary": "Understand ownership, registration with a collecting society and basic release steps.",
+      "steps": ["Learn that you own the copyright in your songs as soon as they are fixed.","Join a performing rights organisation (PRS, ASCAP, BMI or equivalent) and register works.","Document co-writer splits.","Choose a distributor for streaming releases."],
+      "drills": ["Register one finished song with a rights organisation.","Write a split sheet for a co-written song."],
+      "mastery": "You have registered a song and have a signed split sheet on file.",
+      "mistakes": ["Skipping split sheets.","Using unlicensed samples.","Not registering with a collecting society."]
+    },
+    {
+      "id": "cohesive-set", "name": "A Cohesive Album or EP", "tier": 5, "requires": ["lyric-voice","arrangement"], "hours": 60,
+      "summary": "Write and finish a set of songs that work together as a body of work.",
+      "steps": ["Choose a theme, sound or story that links the tracks.","Write more songs than you need and select the strongest.","Order tracks for pacing and contrast.","Finish the whole project to a release standard."],
+      "drills": ["Write 15 songs and cut to 6.","Test the track order with three listeners."],
+      "mastery": "You release a finished EP or album of at least five songs that holds together.",
+      "mistakes": ["Including weak songs to fill space.","No variety in tempo or mood.","Releasing without feedback."]
+    },
+    {
+      "id": "performance-feedback", "name": "Performing & Taking Critique", "tier": 5, "requires": ["lyric-voice"], "hours": 30,
+      "summary": "Perform your own songs live and use audience and peer responses to improve them.",
+      "steps": ["Play at open mics and note which songs get attention.","Ask for specific feedback: what was clear, what was confusing.","Record shows and listen back.","Revise songs in response to patterns, not single opinions."],
+      "drills": ["Play 10 open-mic sets with new songs.","Collect written feedback from five listeners on one song."],
+      "mastery": "You perform a 20-minute set of original songs and can show changes you made from feedback.",
+      "mistakes": ["Playing only to friends.","Taking one comment as truth.","Dismissing criticism."]
+    },
+    {
+      "id": "songwriter-mentor", "name": "Teaching & Mastery", "tier": 5, "requires": ["craft-routine","cohesive-set"], "hours": 40,
+      "summary": "Pass on your craft and sustain a long-term body of work.",
+      "steps": ["Lead a workshop or songwriting circle.","Explain your process step by step.","Analyse others' songs and give constructive notes.","Maintain a catalogue and a plan for new work."],
+      "drills": ["Run three workshops or critique sessions.","Write a one-page guide to your own process."],
+      "mastery": "You teach a beginner to complete a first song and maintain a catalogue of at least 50 songs.",
+      "mistakes": ["Teaching only your own method.","Neglecting your own writing.","Giving vague critique."]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "hobby": "travel-planning",
+  "nodes": [
+    {
+      "id": "pick-destination", "name": "Choosing a Destination", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Match a place to your budget, dates, interests and the weather, rather than choosing on photos alone.",
+      "steps": ["Write down your dates, budget range and what you want from the trip, such as beaches, hiking, food or museums.", "Check climate and season for those dates, including rainy seasons and school holidays.", "Compare flight prices and average daily costs for three candidates.", "Read the official government travel advice for each shortlisted country.", "Pick one and note why it won."],
+      "drills": ["Make a table comparing three destinations on cost, weather, travel time and interest.", "Find the best and worst months to visit one destination and say why."],
+      "mastery": "You can justify a destination choice with cost, weather and safety facts, and have a back-up option.",
+      "mistakes": ["Ignoring the weather season.", "Underestimating daily costs.", "Not checking official travel advice."]
+    },
+    {
+      "id": "trip-budget", "name": "Setting a Trip Budget", "tier": 1, "requires": ["pick-destination"], "hours": 3,
+      "summary": "Break a trip into transport, lodging, food, activities and a buffer, so you know the real total before you book.",
+      "steps": ["Estimate each category using current prices from booking sites and local guides.", "Add 10 to 15 percent for unexpected costs.", "Add one-off costs such as visas, insurance, vaccinations and airport transfers.", "Compare the total to what you can afford and adjust the length or destination.", "Track real spending in a simple spreadsheet or app while travelling."],
+      "drills": ["Build a budget spreadsheet for a five-day trip with each category and a buffer.", "Compare your estimate with actual spending after a trip and note the biggest gap."],
+      "mastery": "Your final trip spending lands within 15 percent of the budget you set before leaving.",
+      "mistakes": ["Leaving out airport transfers and baggage fees.", "No buffer for unexpected costs.", "Budgeting by total instead of per day."]
+    },
+    {
+      "id": "passport-visa", "name": "Passports, Visas and Entry Rules", "tier": 1, "requires": ["pick-destination"], "hours": 2,
+      "summary": "Check that your passport and any visa or travel authorisation meet the rules before you pay for anything.",
+      "steps": ["Check your passport expiry against the destination's rule, as many countries require validity beyond your stay.", "Use the official government site of the destination to check visa or authorisation needs for your nationality.", "Apply for any visa or e-authorisation only through official channels, which are usually the cheapest.", "Check transit-country rules for layovers.", "Keep digital and paper copies of documents separate from the originals."],
+      "drills": ["Look up the entry requirements for three countries for your passport and note any differences.", "Create a checklist with application deadlines for a trip you are planning."],
+      "mastery": "You can state the entry requirements, processing time and cost for your next trip, and have all documents ready at least a month ahead.",
+      "mistakes": ["Leaving it too late to renew a passport.", "Using unofficial visa sites that charge extra fees.", "Forgetting transit visa rules."]
+    },
+    {
+      "id": "book-flights", "name": "Finding and Booking Flights", "tier": 1, "requires": ["trip-budget"], "hours": 4,
+      "summary": "Compare fares, understand what is included and book at a sensible time without paying for extras you do not need.",
+      "steps": ["Use a flight search engine with flexible dates to see the price pattern.", "Compare the total with baggage, seat and payment fees, not just the headline fare.", "Check layover times, airports and the airline's change and refund rules.", "Book directly with the airline or a reputable agent and keep the confirmation.", "Check in online as soon as it opens."],
+      "drills": ["Compare the same route on three days of the week and note the price spread.", "Work out the real cost of a budget carrier versus a full-service one with baggage included."],
+      "mastery": "You can find and book a flight and state the total cost, baggage allowance and change policy before paying.",
+      "mistakes": ["Choosing the cheapest fare without adding bag fees.", "Booking a layover too short to connect.", "Misspelling a name so it does not match the passport."]
+    },
+    {
+      "id": "book-accommodation", "name": "Choosing Accommodation", "tier": 1, "requires": ["trip-budget"], "hours": 3,
+      "summary": "Pick a place to sleep by location, reviews, total price and cancellation terms.",
+      "steps": ["Decide what matters most: location, price, kitchen, quiet or workspace.", "Check the map for distance to transport and sights.", "Read recent reviews, especially mid-range and negative ones.", "Compare total cost including taxes, cleaning and resort fees.", "Prefer free cancellation until closer to the date."],
+      "drills": ["Shortlist three options for a trip and compare total price, distance to the centre and cancellation terms.", "Read ten recent reviews for one place and summarise recurring complaints."],
+      "mastery": "You can book accommodation with a clear reason for the location and know the total price and cancellation deadline.",
+      "mistakes": ["Choosing a cheap place far from transport.", "Ignoring recent bad reviews.", "Missing the cancellation deadline."]
+    },
+    {
+      "id": "build-itinerary", "name": "Building an Itinerary", "tier": 2, "requires": ["pick-destination", "book-accommodation"], "hours": 6,
+      "summary": "Lay out each day with a realistic number of activities, travel time and breathing room.",
+      "steps": ["List must-see items and rank them.", "Group activities by neighbourhood to cut travel time.", "Check opening days and hours, and book timed tickets for popular sites.", "Plan no more than two or three main things per day and leave free time.", "Put it all in a shared document or app with addresses and times."],
+      "drills": ["Plan a three-day itinerary in a city and measure the travel time between stops on a map.", "Check opening hours of every stop and flag any closed on the day you planned."],
+      "mastery": "You have a day-by-day itinerary with addresses, opening hours and travel times, where no day has more than about 4 hours of transit.",
+      "mistakes": ["Overpacking each day.", "Not checking closing days.", "Zig-zagging across the city."]
+    },
+    {
+      "id": "local-transport", "name": "Local Transport and Getting Around", "tier": 2, "requires": ["build-itinerary"], "hours": 4,
+      "summary": "Work out how to get from the airport to your lodging and around the destination cheaply and safely.",
+      "steps": ["Research airport transfers: train, bus, official taxi or ride-hailing prices.", "Learn how public transport tickets work and whether a pass is cheaper.", "Download offline maps and the main transit app for the city.", "Note the usual price of a taxi and how to hail a licensed one.", "Plan the first journey before you land."],
+      "drills": ["Plan a route from an airport to a hotel using only public transport and estimate the cost.", "Compare a day pass with single tickets for your itinerary."],
+      "mastery": "You can describe, with cost and time, how you will go from arrival to accommodation and between every major stop.",
+      "mistakes": ["Taking an unlicensed taxi at arrivals.", "Not validating a ticket and being fined.", "Relying on mobile data for maps."]
+    },
+    {
+      "id": "pack-light", "name": "Packing Light", "tier": 2, "requires": ["book-flights"], "hours": 4,
+      "summary": "Fit a trip into a carry-on bag with a small kit that mixes and matches and can be washed on the road.",
+      "steps": ["Check the airline's cabin bag size and weight limits.", "Make a list from the weather forecast and planned activities.", "Choose a small colour palette so items mix and match.", "Roll or compress clothes and keep liquids within security limits.", "Pack documents, medicine and valuables in a bag you carry, not check."],
+      "drills": ["Pack for a week in a carry-on and weigh it.", "Do a one-week trip and note every item you did not use."],
+      "mastery": "You can pack a week-long trip into a cabin bag within airline limits and bring back at most two unused items.",
+      "mistakes": ["Packing for every possible scenario.", "Putting medication in checked luggage.", "Ignoring liquid and battery rules."]
+    },
+    {
+      "id": "insurance-safety", "name": "Travel Insurance and Safety", "tier": 2, "requires": ["passport-visa", "trip-budget"], "hours": 4,
+      "summary": "Choose cover that matches your trip and know the basic safety steps and emergency contacts.",
+      "steps": ["Compare policies for medical, cancellation, baggage and activity cover, and read the exclusions.", "Check whether your bank card or existing policy already covers any of this.", "Check vaccine and health advice from a national health service or travel clinic.", "Save emergency numbers, the embassy contact and your insurer's helpline.", "Share your itinerary with someone at home."],
+      "drills": ["Compare two policies line by line and list the exclusions that matter for your trip.", "Create a one-page emergency sheet with numbers and addresses."],
+      "mastery": "You hold appropriate insurance with a copy of the policy number and emergency contacts available offline.",
+      "mistakes": ["Buying cover that excludes planned activities.", "Not declaring a pre-existing condition.", "Not saving the insurer's emergency number."]
+    },
+    {
+      "id": "money-abroad", "name": "Handling Money Abroad", "tier": 2, "requires": ["trip-budget"], "hours": 3,
+      "summary": "Pay and withdraw cash at a fair exchange rate and avoid unnecessary fees.",
+      "steps": ["Find out which cards and fees your bank charges for foreign use.", "Prefer paying in local currency when offered a choice.", "Withdraw cash from bank ATMs and avoid standalone exchange kiosks.", "Carry a back-up card and a small amount of local cash.", "Tell your bank if required and keep card details separate."],
+      "drills": ["Compare the foreign transaction fees on two of your cards.", "Calculate the total cost of changing 200 in cash against using an ATM."],
+      "mastery": "You can state the fees you will pay on cards and cash for your trip, and have two separate payment methods.",
+      "mistakes": ["Accepting the dynamic currency conversion option.", "Carrying all payment cards together.", "Exchanging money at airport kiosks."]
+    },
+    {
+      "id": "points-and-miles", "name": "Points and Miles Basics", "tier": 3, "requires": ["book-flights", "money-abroad"], "hours": 12,
+      "summary": "Understand how loyalty programmes work and when earning points genuinely reduces the cost of a trip.",
+      "steps": ["Learn how airline and hotel programmes award points and what a point is worth.", "Work out the value per point by comparing a cash price to the points price.", "Check whether a rewards credit card makes sense, and only if you pay the balance in full every month.", "Look out for taxes and fees on award tickets.", "Track expiry rules and transfer partners."],
+      "drills": ["Calculate the cents-per-point value of three award flights.", "List the sign-up terms and fees of a rewards card and decide whether it beats a no-fee card for your spending."],
+      "mastery": "You can compute the value of a points redemption versus cash, and have used points or miles on a booking that saved real money.",
+      "mistakes": ["Carrying credit card debt to earn points.", "Letting points expire.", "Spending more just to earn rewards."]
+    },
+    {
+      "id": "multi-city-routes", "name": "Multi-City and Open-Jaw Routes", "tier": 3, "requires": ["build-itinerary", "local-transport"], "hours": 10,
+      "summary": "Link several places in one trip, flying into one city and out of another, without backtracking.",
+      "steps": ["Map the destinations and find the logical order.", "Compare open-jaw flights with return flights and with overland alternatives.", "Estimate days per stop, remembering travel days cost a full day.", "Check train, bus and low-cost flight options between stops.", "Build a timeline with buffers for delays."],
+      "drills": ["Plan a 14-day route through three cities and compare the cost of two different orders.", "Compare total time and cost for the same leg by train and by air, including airport transfers."],
+      "mastery": "You have a multi-stop plan with transport booked, no backtracking and at least a 3-hour buffer on every connection.",
+      "mistakes": ["Underestimating travel days.", "Adding too many stops for the time.", "Forgetting airport transfer time."]
+    },
+    {
+      "id": "flexible-booking", "name": "Flexibility, Refunds and Disruption", "tier": 3, "requires": ["book-flights", "insurance-safety"], "hours": 6,
+      "summary": "Understand cancellation, change and compensation rules so a delay or illness does not wreck your budget.",
+      "steps": ["Read the fare rules for change and cancellation fees before booking.", "Learn the passenger rights in the region you fly in, such as EU261 or the US DOT rules.", "Keep screenshots, receipts and written delay confirmations.", "Know the difference between refund, credit and rebooking.", "Claim from the airline first, then insurance, with the right evidence."],
+      "drills": ["Read the conditions of your next booking and write down the cost to change it.", "Draft a delay-compensation claim using a sample situation."],
+      "mastery": "You can explain the change and refund rules for a booking and have filed or drafted a correct claim for a disruption.",
+      "mistakes": ["Accepting a voucher when you are owed a refund.", "Not documenting a delay.", "Booking tight connections on separate tickets."]
+    },
+    {
+      "id": "language-and-culture", "name": "Language and Local Customs", "tier": 3, "requires": ["build-itinerary"], "hours": 10,
+      "summary": "Learn enough of the language and customs to be polite, get help and avoid common offences.",
+      "steps": ["Learn 20 to 30 key phrases: greetings, thanks, numbers, directions and food.", "Read about tipping, dress codes and etiquette.", "Learn the local emergency number and how to say you need help.", "Download an offline translation tool as a back-up.", "Observe and copy local behaviour in the first days."],
+      "drills": ["Learn the numbers 1 to 20 and ten phrases and test them on a friend.", "Write down three customs that differ from your own and how you will handle them."],
+      "mastery": "You can greet, order, ask for directions and thank people in the local language, and describe three local customs.",
+      "mistakes": ["Assuming everyone speaks English.", "Dressing inappropriately for religious sites.", "Mishandling tipping."]
+    },
+    {
+      "id": "digital-trip-file", "name": "Trip Document System", "tier": 3, "requires": ["build-itinerary", "passport-visa"], "hours": 5,
+      "summary": "Keep every booking, ID copy and map available offline and in more than one place.",
+      "steps": ["Create a folder with confirmations, tickets, insurance, visas and ID scans.", "Store copies offline on your phone and in secure cloud storage.", "Save addresses in the local language for taxi drivers.", "Share a copy with a trusted person.", "Keep a short paper backup of the key details."],
+      "drills": ["Put your phone in airplane mode and check you can reach every key document.", "Time how long it takes to find your hotel address and booking number."],
+      "mastery": "You can open every booking and the contact numbers offline within 30 seconds.",
+      "mistakes": ["Storing everything only online.", "Not saving addresses in local script.", "Relying on a single phone battery."]
+    },
+    {
+      "id": "group-trip-planning", "name": "Planning for Groups", "tier": 4, "requires": ["multi-city-routes", "flexible-booking"], "hours": 15,
+      "summary": "Plan a trip for several people with different budgets and wants, and keep payments and decisions clear.",
+      "steps": ["Agree dates, budget and trip style with everyone before booking.", "Share a planning document and set decision deadlines.", "Use a shared expense tool and settle up at agreed points.", "Book accommodation with enough beds, space and a flexible cancellation.", "Plan some free time and some separate activities."],
+      "drills": ["Run a vote to pick a destination and a budget range among five people.", "Split a sample set of shared expenses fairly with a spreadsheet."],
+      "mastery": "You have planned and run a group trip where costs were split clearly and no member reported feeling surprised by the cost or schedule.",
+      "mistakes": ["Fronting large sums without agreement.", "Planning only for the loudest person.", "Overscheduling."]
+    },
+    {
+      "id": "advanced-award-booking", "name": "Advanced Award and Fare Strategy", "tier": 4, "requires": ["points-and-miles", "flexible-booking"], "hours": 20,
+      "summary": "Use fare rules, alliances and transfer partners to reduce the cost of long or premium trips.",
+      "steps": ["Learn alliance and partner award charts and how dynamic pricing changes them.", "Search award availability across partner programmes.", "Compare against cash fares including positioning flights.", "Understand fuel surcharges and taxes.", "Plan around flexible dates and the cancellation rules."],
+      "drills": ["Find an award flight and a cash fare for the same route and compare the true cost.", "Plan a positioning flight to a cheaper departure airport and total the savings."],
+      "mastery": "You have booked a trip using an optimised fare or award strategy and can show the saving against a standard booking.",
+      "mistakes": ["Transferring points before seeing availability.", "Ignoring surcharges.", "Chasing cheap fares that add time and risk."]
+    },
+    {
+      "id": "responsible-travel", "name": "Responsible and Sustainable Travel", "tier": 4, "requires": ["language-and-culture", "multi-city-routes"], "hours": 10,
+      "summary": "Reduce the harm and increase the benefit of your trips for local people and the environment.",
+      "steps": ["Prefer trains and fewer, longer trips where practical.", "Choose locally owned lodging, restaurants and guides.", "Avoid overtouristed places in peak season when you can.", "Follow rules on wildlife, heritage sites and waste.", "Be careful about volunteering schemes and animal attractions that exploit people or animals."],
+      "drills": ["Compare the carbon footprint of two ways of travelling the same route using a published calculator.", "Plan one itinerary with at least half the spending going to local businesses."],
+      "mastery": "You can explain how your itinerary reduces its impact and put local businesses at the centre of the spend.",
+      "mistakes": ["Assuming a green label means sustainable.", "Visiting only overcrowded hotspots.", "Taking part in exploitative wildlife tourism."]
+    },
+    {
+      "id": "contingency-planning", "name": "Contingency and Recovery Planning", "tier": 4, "requires": ["digital-trip-file", "flexible-booking"], "hours": 10,
+      "summary": "Prepare backups for lost documents, missed connections, illness and cancelled plans.",
+      "steps": ["List the top risks for your trip.", "Pre-plan a response for each, such as a second route or a flexible hotel.", "Carry spare passport photos and copies, and know where the embassy is.", "Set a buffer in the budget and in the calendar.", "Practise the response for a lost phone or card."],
+      "drills": ["Write a one-page plan for losing your phone, passport and wallet.", "Make a back-up route for a critical connection."],
+      "mastery": "You hold a written contingency plan for the five most likely problems, and have used it or tested it during a trip.",
+      "mistakes": ["Assuming nothing will go wrong.", "Keeping all money and cards together.", "Not knowing how to contact your embassy."]
+    },
+    {
+      "id": "round-the-world-plan", "name": "Long and Complex Trip Planning", "tier": 5, "requires": ["advanced-award-booking", "group-trip-planning", "contingency-planning"], "hours": 40,
+      "summary": "Plan a trip of several weeks or months across many countries with visas, seasons, budgets and flexibility all balanced.",
+      "steps": ["Map seasons and visa limits for each country.", "Choose a direction and route that follows good weather and cost.", "Combine flights, rail and slow travel at a total budget.", "Set aside funds for health care, delays and returning home early.", "Plan how to handle mail, banking, work and home while you are away."],
+      "drills": ["Create a full route with dates, visas and budget for a 60-day trip.", "Stress-test the plan by removing one booking and rebuilding the route."],
+      "mastery": "You have produced and executed a multi-country plan of at least four weeks within a stated budget, with visas and health cover sorted.",
+      "mistakes": ["Over-booking too early.", "Missing visa limits on length of stay.", "No funds for coming home early."]
+    },
+    {
+      "id": "travel-optimiser", "name": "Optimising the Whole Trip", "tier": 5, "requires": ["advanced-award-booking", "responsible-travel"], "hours": 30,
+      "summary": "Balance cost, time, comfort and impact across every part of a trip and learn from each one.",
+      "steps": ["Define what you value most for the trip and weight it.", "Compare options on a scoring sheet.", "Pick the best combination and note the trade-offs.", "Run a post-trip review of cost, enjoyment and surprises.", "Update your personal checklist and templates."],
+      "drills": ["Make a scoring sheet for three trip plans and choose one.", "Write a one-page review after each trip with three changes for next time."],
+      "mastery": "You keep a reusable planning template and a log of at least five reviewed trips, showing consistently improving results against budget and enjoyment.",
+      "mistakes": ["Optimising price only.", "Never reviewing a trip afterwards.", "Not updating your templates."]
+    },
+    {
+      "id": "teach-planning", "name": "Planning Trips for Others", "tier": 5, "requires": ["group-trip-planning", "contingency-planning"], "hours": 25,
+      "summary": "Help friends, family or clients plan trips well and explain your reasoning so they learn too.",
+      "steps": ["Ask about their needs, budget and fears before suggesting anything.", "Present two or three options with the trade-offs.", "Give them a simple plan and checklists.", "Check in before departure and after return.", "Collect feedback and improve."],
+      "drills": ["Plan a weekend trip for a friend using a short needs questionnaire.", "Write a one-page guide to a destination you know well."],
+      "mastery": "At least three people have used your plan for a real trip and told you what worked and what did not.",
+      "mistakes": ["Imposing your own taste.", "Giving unclear plans.", "Failing to ask about accessibility needs."]
+    }
+  ]
+}

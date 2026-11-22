@@ -1,0 +1,189 @@
+{
+  "hobby": "aquariums",
+  "nodes": [
+    {
+      "id": "tank-planning", "name": "Choosing and Placing a Tank", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Pick a tank size and spot that make fishkeeping easier, not harder.",
+      "steps": ["Choose a tank of at least 60 litres to start with; larger volumes dilute mistakes and stay more stable than small ones.", "Place it on a level, strong stand that can take the full weight (1 litre of water weighs 1 kg), away from direct sunlight and radiators.", "Make sure there is a socket nearby with a drip loop on every cable, and ideally use an RCD-protected outlet.", "Decide on the type of tank before buying fish: community, planted or species-only."],
+      "drills": ["Calculate the filled weight of your chosen tank plus substrate and decor, and check your stand's rating.", "Check the stand is level with a spirit level in both directions."],
+      "mastery": "You can justify your tank size, location and stand, and give the filled weight.",
+      "mistakes": ["Starting with a very small bowl, which swings in temperature and chemistry.", "Putting the tank in direct sun, which fuels algae."]
+    },
+    {
+      "id": "equipment-setup", "name": "Equipment and Setup", "tier": 1, "requires": ["tank-planning"], "hours": 3,
+      "summary": "Assemble filter, heater, lighting and substrate in the right order.",
+      "steps": ["Rinse substrate and decor in clean water, with no detergent.", "Fit the heater (set to 24 to 26 C for most tropical fish), the filter rated for at least your tank's volume and the lid and lights.", "Fill slowly by pouring onto a plate or bag to avoid disturbing the substrate.", "Add a water conditioner, then switch on equipment and check for leaks."],
+      "drills": ["Leave the empty-filled tank running for 24 hours, checking for leaks and temperature stability.", "Check the heater with a separate thermometer."],
+      "mastery": "You have a leak-free tank running at a stable temperature, with all equipment working.",
+      "mistakes": ["Switching on a heater out of the water.", "Using soap or detergent to clean the tank."]
+    },
+    {
+      "id": "nitrogen-cycle", "name": "Cycling the Tank", "tier": 1, "requires": ["equipment-setup"], "hours": 6,
+      "summary": "Grow the bacteria that convert toxic ammonia to nitrite and then nitrate before adding fish.",
+      "steps": ["Add a source of ammonia: pure ammonia dosed to about 2 ppm, or bottled bacteria plus fish food, rather than fish.", "Test ammonia, nitrite and nitrate every day or two.", "Ammonia rises first, then nitrite, and the cycle is finished when both read 0 ppm within 24 hours of dosing 2 ppm ammonia and nitrate appears.", "Do a large water change to lower nitrate before adding fish."],
+      "drills": ["Log test results every other day for the length of the cycle (usually 3 to 6 weeks).", "Dose 2 ppm ammonia and confirm 0 ammonia and nitrite after 24 hours."],
+      "mastery": "You have a cycled tank that reads 0 ammonia and 0 nitrite 24 hours after a 2 ppm ammonia dose.",
+      "mistakes": ["Adding fish before the cycle completes.", "Cleaning the filter media in tap water, killing the bacteria."]
+    },
+    {
+      "id": "water-testing", "name": "Testing Water", "tier": 1, "requires": ["equipment-setup"], "hours": 2,
+      "summary": "Use a liquid test kit to track ammonia, nitrite, nitrate and pH.",
+      "steps": ["Buy a liquid test kit, which is more reliable than strips.", "Test at the same time of day, shaking reagent bottles and following timing exactly.", "Read colour cards in natural light against a white background.", "Record results in a log or spreadsheet to spot trends."],
+      "drills": ["Test the tap water and tank water side by side and compare.", "Keep a log for 2 weeks."],
+      "mastery": "You can run a full test and interpret ammonia, nitrite, nitrate and pH readings.",
+      "mistakes": ["Using out-of-date reagents.", "Skipping tests when the tank looks fine."]
+    },
+    {
+      "id": "water-changes", "name": "Water Changes and Dechlorination", "tier": 1, "requires": ["equipment-setup"], "hours": 2,
+      "summary": "Replace part of the water regularly with treated tap water at the right temperature.",
+      "steps": ["Switch off heater and filter, then siphon 20 to 30 percent of the water, vacuuming the gravel.", "Treat fresh tap water with a dechlorinator, matching temperature to within 1 or 2 degrees.", "Refill gently, then switch equipment back on.", "Rinse filter media in the removed tank water, not tap water."],
+      "drills": ["Do a 25 percent water change in under 20 minutes.", "Measure temperature before and after."],
+      "mastery": "You can perform a 25 percent water change, with dechlorinated, temperature-matched water, in under 20 minutes.",
+      "mistakes": ["Forgetting dechlorinator, which can kill fish quickly.", "Changing 100 percent of the water at once."]
+    },
+    {
+      "id": "stocking", "name": "Choosing Fish and Stocking", "tier": 2, "requires": ["nitrogen-cycle", "water-testing"], "hours": 4,
+      "summary": "Select compatible, hardy fish that suit your water and tank size, and add them gradually.",
+      "steps": ["Research adult size, temperament, group size and water needs of each species before buying.", "Start with hardy species, such as zebra danios, corydoras or platies, in proper groups.", "Add a few fish at a time, testing between additions.", "Avoid mixing fin-nippers with long-finned fish."],
+      "drills": ["Write a stocking plan with adult sizes and check it against your tank volume.", "Test ammonia and nitrite for a week after each addition."],
+      "mastery": "You can create a compatible stocking plan and add fish without any ammonia or nitrite spikes.",
+      "mistakes": ["Buying on impulse without checking adult size.", "Overstocking the tank."]
+    },
+    {
+      "id": "acclimation", "name": "Buying and Acclimating Fish", "tier": 2, "requires": ["stocking"], "hours": 2,
+      "summary": "Choose healthy fish and introduce them to your tank with minimal stress.",
+      "steps": ["Pick fish from a clean shop with no dead or sick fish in the same tank, and look for clear eyes, intact fins and active swimming.", "Float the bag for 15 minutes to match the temperature.", "Gradually mix tank water into the bag over 15 to 30 minutes.", "Net the fish into the tank and discard the bag water, then turn the lights down for the first few hours."],
+      "drills": ["Acclimate a new group of fish following a timed routine.", "Observe the fish for 30 minutes after release."],
+      "mastery": "You can select healthy stock and acclimate it so the fish are feeding within a day.",
+      "mistakes": ["Tipping the bag water into the tank.", "Buying from a tank with visibly ill fish."]
+    },
+    {
+      "id": "feeding", "name": "Feeding", "tier": 2, "requires": ["stocking"], "hours": 3,
+      "summary": "Feed the right food in the right amounts without fouling the water.",
+      "steps": ["Feed only what the fish eat in about 2 minutes, once or twice a day.", "Use a quality staple flake or pellet and supplement with frozen or live foods.", "Match foods to species, such as sinking wafers for bottom feeders.", "Skip a day a week and remove uneaten food after a few minutes."],
+      "drills": ["Observe each species at feeding time to check everyone gets food.", "Track ammonia and nitrate in relation to the amount fed."],
+      "mastery": "All fish are well fed and in good condition, with no excess food left after 5 minutes.",
+      "mistakes": ["Overfeeding, the most common cause of poor water quality.", "Feeding a single food type forever."]
+    },
+    {
+      "id": "routine-maintenance", "name": "Weekly Maintenance Routine", "tier": 2, "requires": ["water-changes", "water-testing"], "hours": 4,
+      "summary": "Build a repeatable weekly routine that keeps the tank stable.",
+      "steps": ["Each week: test, change 20 to 30 percent of the water, vacuum the substrate and wipe the glass.", "Monthly: rinse filter media in tank water and check the heater and equipment.", "Keep a log of dates, tests and observations.", "Check fish daily for appetite, behaviour and appearance."],
+      "drills": ["Follow the routine for 4 weeks without missing a session.", "Keep a record of the nitrate readings before each change."],
+      "mastery": "You keep nitrate below 20 to 40 ppm and the tank stable with a routine of less than an hour per week.",
+      "mistakes": ["Cleaning everything on the same day, upsetting the filter bacteria.", "Skipping routine because the tank looks clear."]
+    },
+    {
+      "id": "easy-plants", "name": "Easy Plants and Lighting", "tier": 2, "requires": ["equipment-setup"], "hours": 4,
+      "summary": "Add hardy plants that improve water quality and give fish cover.",
+      "steps": ["Choose undemanding species such as java fern, anubias, cryptocoryne and vallisneria.", "Attach java fern and anubias to wood or rock, never burying their rhizomes.", "Run lights for 6 to 8 hours a day on a timer.", "Remove dead leaves and trim as needed."],
+      "drills": ["Plant a tank with 5 species of easy plants and track growth for a month.", "Adjust lighting by 1 hour to see the effect on algae."],
+      "mastery": "You have a tank with healthy, growing plants and little algae for 4 weeks.",
+      "mistakes": ["Burying the rhizome of anubias and java fern.", "Running lights 12 hours a day."]
+    },
+    {
+      "id": "disease-recognition", "name": "Recognising Fish Disease", "tier": 2, "requires": ["acclimation"], "hours": 3,
+      "summary": "Spot early signs of illness and know the first steps to take.",
+      "steps": ["Learn common signs: white spots (ich), clamped fins, frayed fins, cloudy eyes, gasping and flashing.", "Check water quality first, since most problems start with it.", "Increase the temperature slowly or add salt only if appropriate for your species.", "Isolate sick fish in a hospital tank when needed."],
+      "drills": ["Write a list of symptoms and likely causes.", "Practise the first response: test water, change 30 to 50 percent, observe."],
+      "mastery": "You can identify common diseases and explain the first steps for each.",
+      "mistakes": ["Adding medicine without checking the water.", "Mixing several treatments."]
+    },
+    {
+      "id": "quarantine", "name": "Quarantine Setup", "tier": 3, "requires": ["disease-recognition", "acclimation"], "hours": 6,
+      "summary": "Keep new fish in a separate tank for several weeks before adding them to the main tank.",
+      "steps": ["Set up a small, bare tank with a sponge filter and heater, cycled using a mature filter sponge from the main tank.", "Keep new fish there for 4 weeks, watching for disease.", "Treat any problems here, not in the main tank.", "Use separate nets and siphons, and wash hands between tanks."],
+      "drills": ["Run a quarantine period of 4 weeks for the next purchase.", "Keep a symptom log."],
+      "mastery": "You quarantine every new fish for 4 weeks and have never introduced disease to the main tank.",
+      "mistakes": ["Sharing nets between tanks.", "Ending quarantine early."]
+    },
+    {
+      "id": "water-chemistry", "name": "GH, KH and pH", "tier": 3, "requires": ["water-testing", "routine-maintenance"], "hours": 8,
+      "summary": "Understand hardness and buffering, and match water to the species.",
+      "steps": ["Test GH (general hardness), KH (carbonate hardness) and pH in tap water.", "Learn that low KH makes pH unstable and can cause pH crashes.", "Choose fish that suit your tap water instead of chasing a pH number with chemicals.", "Mix tap water with RO water, or use minerals, if you need softer water."],
+      "drills": ["Test tap and tank GH, KH and pH over a month and record.", "Mix a 50:50 tap and RO water batch and test it."],
+      "mastery": "You can explain how GH, KH and pH interact and adjust water in a stable way.",
+      "mistakes": ["Using pH-down products regularly.", "Making fast changes in pH."]
+    },
+    {
+      "id": "algae-control", "name": "Algae Control", "tier": 3, "requires": ["easy-plants", "routine-maintenance"], "hours": 8,
+      "summary": "Diagnose and reduce common algae by balancing light, nutrients and plant growth.",
+      "steps": ["Identify types: green spot, green water, brown diatoms in new tanks, hair algae and black beard algae.", "Reduce lighting hours and keep light out of direct sun.", "Maintain water changes and don't overfeed.", "Add fast-growing plants and algae-eating species, such as nerite snails or Amano shrimp."],
+      "drills": ["Keep the tank at 6 hours of light for 3 weeks and compare algae growth.", "Scrub, siphon and remove hair algae by hand."],
+      "mastery": "You can name each algae type, identify its cause and reduce it in 4 weeks.",
+      "mistakes": ["Relying on algae eaters instead of fixing the cause.", "Blacking out the tank for weeks."]
+    },
+    {
+      "id": "planted-tank", "name": "Planted Tank with Substrate and Fertiliser", "tier": 3, "requires": ["easy-plants", "water-chemistry"], "hours": 12,
+      "summary": "Grow demanding plants with nutrient-rich substrate, root tabs and liquid fertiliser.",
+      "steps": ["Use a nutrient substrate or add root tabs under heavy feeders such as swords.", "Dose liquid fertiliser following the label and test nitrate and phosphate.", "Increase light gradually, along with nutrients, so the tank stays in balance.", "Consider pressurised CO2 for high-light tanks."],
+      "drills": ["Grow a stem plant from cuttings for a month, trimming weekly.", "Keep a nutrient dosing log."],
+      "mastery": "You can maintain a densely planted tank with strong growth and little algae for 2 months.",
+      "mistakes": ["Increasing light without adding nutrients.", "Dosing CO2 without monitoring fish behaviour."]
+    },
+    {
+      "id": "community-design", "name": "Designing a Community", "tier": 3, "requires": ["stocking", "disease-recognition"], "hours": 6,
+      "summary": "Plan a layered community with fish in the top, middle and bottom of the tank.",
+      "steps": ["Select fish for each zone: surface (hatchetfish), mid-water (tetras, rasboras) and bottom (corydoras, loaches).", "Match temperament, water parameters and temperature.", "Include cover with plants, wood and caves.", "Add the most timid species first and the most aggressive last."],
+      "drills": ["Sketch a stocking plan for a 100 litre tank, and check compatibility on a species database.", "Observe the tank for 10 minutes a day, noting aggression."],
+      "mastery": "You can build a well-balanced community with fish in all zones and no ongoing aggression.",
+      "mistakes": ["Mixing large predators with small fish.", "Keeping schooling fish in groups of two or three."]
+    },
+    {
+      "id": "livebearer-breeding", "name": "Breeding Livebearers", "tier": 4, "requires": ["quarantine", "community-design"], "hours": 15,
+      "summary": "Breed guppies, platies or mollies and raise the fry.",
+      "steps": ["Keep a ratio of 1 male to 2 or 3 females to spread male attention.", "Provide dense plants such as java moss, where fry can hide.", "Move pregnant females to a breeder box or separate tank only if stress-free, otherwise use heavily planted cover.", "Feed fry crushed flake or baby brine shrimp several times a day."],
+      "drills": ["Raise a batch of fry to 3 months.", "Record the number of fry and survival."],
+      "mastery": "You have raised a batch of fry to juveniles with a high survival rate.",
+      "mistakes": ["Overcrowding with fry, which damages water quality.", "Not planning where the fry will go."]
+    },
+    {
+      "id": "biotope", "name": "Biotope and Species Tank", "tier": 4, "requires": ["water-chemistry", "planted-tank"], "hours": 15,
+      "summary": "Recreate a natural habitat for a specific region, with matching fish, plants, substrate and water.",
+      "steps": ["Pick a habitat, such as an Amazon blackwater stream, and research its water chemistry.", "Choose native fish, plants, wood and leaves.", "Use leaf litter and botanicals to lower pH and release tannins.", "Match parameters using RO water and remineralising."],
+      "drills": ["Build a biotope with 3 native species.", "Test and log GH, KH and pH weekly."],
+      "mastery": "You have a stable biotope with fish showing natural behaviour, with parameters matching the habitat.",
+      "mistakes": ["Choosing species from different continents.", "Adjusting pH rapidly with chemicals."]
+    },
+    {
+      "id": "emergency-troubleshooting", "name": "Emergencies and Troubleshooting", "tier": 4, "requires": ["water-chemistry", "disease-recognition"], "hours": 8,
+      "summary": "Handle power cuts, ammonia spikes, filter failure and mass illness calmly.",
+      "steps": ["Power cut: keep the lid closed to retain heat and stir the surface or use a battery air pump.", "Ammonia spike: do large water changes with dechlorinated water and stop feeding.", "Keep a spare heater, air pump and test kit.", "Know how to treat common emergencies and when to call a vet."],
+      "drills": ["Write an emergency plan with the equipment you need.", "Run a drill using a battery air pump."],
+      "mastery": "You can deal with a power outage or a spike in ammonia without losing fish.",
+      "mistakes": ["Panicking and changing too many things at once.", "Having no spare equipment."]
+    },
+    {
+      "id": "ro-water", "name": "RO Water and Remineralising", "tier": 4, "requires": ["water-chemistry"], "hours": 10,
+      "summary": "Use reverse-osmosis water and add minerals back to reach exactly the parameters you need.",
+      "steps": ["Buy an RO unit or purified water and measure its TDS (near zero).", "Add a remineraliser or mix with tap water to your target GH and KH.", "Test each batch before adding it to the tank.", "Store prepared water in a clean, covered container."],
+      "drills": ["Make a 20 litre batch of water to a target of GH 4 and KH 3.", "Compare the result with a test kit."],
+      "mastery": "You can make water to a target GH and KH within one degree.",
+      "mistakes": ["Using pure RO water with no minerals.", "Not testing batches."]
+    },
+    {
+      "id": "egg-layer-breeding", "name": "Breeding Egg-Layers", "tier": 5, "requires": ["livebearer-breeding", "ro-water"], "hours": 40,
+      "summary": "Spawn and raise fry of egg-laying species such as cichlids, tetras or rasboras.",
+      "steps": ["Research the species' specific triggers: temperature, water softness, pH and diet.", "Condition adults with live and frozen foods.", "Set up a spawning tank with mops or plants and remove adults after spawning where needed.", "Feed infusoria, then newly hatched brine shrimp, and do frequent small water changes."],
+      "drills": ["Hatch brine shrimp at home, daily for a month.", "Raise a spawn to 6 weeks."],
+      "mastery": "You have raised at least one spawn of egg-laying fish to juveniles.",
+      "mistakes": ["Feeding fry too much and fouling the water.", "Leaving adults with eggs when they eat them."]
+    },
+    {
+      "id": "demanding-species", "name": "Demanding Species", "tier": 5, "requires": ["biotope", "emergency-troubleshooting"], "hours": 60,
+      "summary": "Keep sensitive species such as discus, wild-caught fish or dwarf cichlids long-term.",
+      "steps": ["Research the species' diet, temperature and water needs in detail.", "Use a larger tank with frequent water changes and well-maintained filtration.", "Source captive-bred stock where possible.", "Quarantine and treat parasites carefully."],
+      "drills": ["Keep a detailed log of parameters, feeding and behaviour for 3 months.", "Plan the stocking for a 200-litre tank."],
+      "mastery": "You have kept a demanding species for over 12 months with healthy growth and normal behaviour.",
+      "mistakes": ["Buying before preparing the tank.", "Underestimating water-change needs."]
+    },
+    {
+      "id": "fish-room", "name": "Multi-Tank Systems", "tier": 5, "requires": ["emergency-troubleshooting", "quarantine"], "hours": 60,
+      "summary": "Run several tanks efficiently, including shared water, sumps and automation.",
+      "steps": ["Plan the space, floor loading, power and drainage.", "Use a central water-storage and a drain system for water changes.", "Label tanks and keep a schedule and log.", "Add a battery backup or generator for power failures."],
+      "drills": ["Create a schedule for three tanks.", "Time a full round of water changes."],
+      "mastery": "You can run three or more tanks on a regular schedule, with all parameters in range and a backup plan.",
+      "mistakes": ["Sharing nets and tools between tanks.", "No backup power."]
+    }
+  ]
+}

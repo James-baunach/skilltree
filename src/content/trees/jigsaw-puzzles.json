@@ -1,0 +1,173 @@
+{
+  "hobby": "jigsaw-puzzles",
+  "nodes": [
+    {
+      "id": "workspace", "name": "Workspace and Lighting", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Set up a flat, well-lit surface that holds the puzzle and its sorted pieces without interruption.",
+      "steps": ["Choose a table or a puzzle board with a lip or a felt mat that can be moved.", "Light the surface from above with a neutral, bright lamp to avoid shadows and glare.", "Have a few trays or box lids for pieces.", "Keep pets, drinks and children's reach in mind."],
+      "drills": ["Set up a workspace you can leave for a day without disturbing the puzzle.", "Check your light for glare by looking at a glossy piece from three angles."],
+      "mastery": "You have a stable workspace where a puzzle can sit for days and you can see colours accurately.",
+      "mistakes": ["Working under a warm dim lamp that distorts colours.", "Using a surface you need back for dinner."]
+    },
+    {
+      "id": "read-the-box", "name": "Study the Box Image", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Use the reference picture to plan: find the landmarks, colour zones and any tricky areas before you start.",
+      "steps": ["Look at the image and mark major regions such as sky, water, buildings and faces.", "Note distinctive details that will be easy to place.", "Check the piece count and the final size.", "Keep the image visible and well lit."],
+      "drills": ["Name five regions of a picture before opening the box.", "Find three unique details in the image and locate them in the piece pile."],
+      "mastery": "You can describe where each major region will be before you start.",
+      "mistakes": ["Hiding the box so you cannot refer to it.", "Treating the picture as cheating."]
+    },
+    {
+      "id": "flip-and-edges", "name": "Flip Pieces and Find the Edges", "tier": 1, "requires": ["workspace"], "hours": 1,
+      "summary": "Turn every piece picture-side up and pull out all pieces with a flat edge to build the frame first.",
+      "steps": ["Tip the pieces out and flip them all face up.", "Separate straight-edge pieces from the rest.", "Identify the four corners.", "Assemble the border using the image as a guide."],
+      "drills": ["Finish the border of a 500-piece puzzle in under 20 minutes.", "Count your edge pieces and check them against the expected number: 2 x (width + height) in pieces."],
+      "mastery": "You build a complete border without missing edge pieces and know when it is complete.",
+      "mistakes": ["Forcing pieces that only look close.", "Leaving pieces face down in the pile."]
+    },
+    {
+      "id": "sort-by-colour", "name": "Sort by Colour and Pattern", "tier": 1, "requires": ["flip-and-edges"], "hours": 2,
+      "summary": "Split the interior pieces into trays by colour and texture so the search shrinks to a handful of candidates.",
+      "steps": ["Pick categories from the box image such as sky, grass, red roof or dark shadow.", "Place each piece in a tray as you pick it up.", "Subdivide large groups, such as light blue and dark blue.", "Sort quickly and accept some mistakes."],
+      "drills": ["Sort a 500-piece puzzle into six groups in under 15 minutes.", "Find a piece in a sorted tray in under 30 seconds."],
+      "mastery": "Your trays contain few wrong pieces, and you can name the group for any piece within a second.",
+      "mistakes": ["Making too many tiny categories.", "Sorting by colour alone and ignoring patterns."]
+    },
+    {
+      "id": "piece-shapes", "name": "Read Piece Shapes", "tier": 1, "requires": ["flip-and-edges"], "hours": 2,
+      "summary": "Recognise knobs, sockets, and the number of tabs on a piece, so shape can match as well as colour.",
+      "steps": ["Learn how many tabs and blanks each piece has: for example, 'two out, two in' or 'three out, one in'.", "Learn the odd shapes, such as tilted tabs or bulging heads.", "Check the shape of a gap and then choose pieces to fit.", "Compare the cut style, for example classic or random-cut."],
+      "drills": ["Pick up five pieces and name each one's tab pattern at a glance.", "Find a piece that fits a given gap using shape alone."],
+      "mastery": "You can find a piece by the shape of a gap with the picture covered.",
+      "mistakes": ["Ignoring shape in a mostly one-colour area.", "Pressing a piece in when it is not the correct fit."]
+    },
+    {
+      "id": "cluster-build", "name": "Build in Clusters", "tier": 2, "requires": ["sort-by-colour", "piece-shapes"], "hours": 6,
+      "summary": "Assemble small groups of connected pieces outside the frame, then place them as a unit.",
+      "steps": ["Start with the most distinctive areas, such as a bright building or a face.", "Join pieces into clusters loosely placed on the board.", "Place each cluster by relating it to the frame or a known landmark.", "Rotate clusters rather than the whole board."],
+      "drills": ["Assemble three clusters in a 500-piece puzzle before placing any in the frame.", "Place a cluster in the frame on the first attempt."],
+      "mastery": "You finish the interior of a 500-piece puzzle with most pieces joined to a cluster before final placement.",
+      "mistakes": ["Searching for the next piece on the board for each piece.", "Leaving distinctive areas until last."]
+    },
+    {
+      "id": "solid-colour", "name": "Skies, Water and Solid Colours", "tier": 2, "requires": ["piece-shapes", "sort-by-colour"], "hours": 6,
+      "summary": "Tackle large areas of near-identical colour by gradient, shape and brute-force trial.",
+      "steps": ["Sort sky pieces by brightness from lightest to darkest.", "Look for subtle changes: cloud shapes, light gradients or print patterns.", "Group by shape and try pieces against each gap.", "Work the area from the edges inwards."],
+      "drills": ["Complete a sky of at least 100 pieces in under an hour.", "Sort a set of blue pieces by shade into five bands."],
+      "mastery": "You finish a large single-colour area without relying on random trial and error.",
+      "mistakes": ["Giving up and filling other areas first.", "Trying the same piece in the same spot repeatedly."]
+    },
+    {
+      "id": "systematic-search", "name": "Systematic Searching", "tier": 2, "requires": ["cluster-build"], "hours": 5,
+      "summary": "Pick one gap and scan the whole tray for it, rather than picking up random pieces and hoping.",
+      "steps": ["Choose a gap with a clear shape.", "Scan your tray for matching colour and shape.", "Keep the gap's neighbours in view.", "Work through candidates in order rather than repeatedly."],
+      "drills": ["Fill ten gaps in a row using a methodical search and record how many attempts each takes.", "Switch between search by gap and search by piece and compare speeds."],
+      "mastery": "Your average attempts per piece drop noticeably across a 500-piece puzzle.",
+      "mistakes": ["Picking pieces and trying them everywhere.", "Forgetting which pieces you have already tried."]
+    },
+    {
+      "id": "rotate-and-orient", "name": "Orientation and Rotation", "tier": 2, "requires": ["piece-shapes"], "hours": 3,
+      "summary": "Keep pieces oriented consistently and test them quickly at all four rotations.",
+      "steps": ["Place pieces in the orientation they appear in the box image.", "Rotate a piece rather than moving it away.", "Train your eye to see a piece in each of its four orientations.", "Use the board orientation to match the image."],
+      "drills": ["Pick a piece and rotate it in your fingers through all four positions in under two seconds.", "Put 20 pieces into their correct rotation before placing them."],
+      "mastery": "You almost never reject a correct piece because it was turned the wrong way.",
+      "mistakes": ["Giving up on a piece before turning it.", "Placing pieces randomly rotated in trays."]
+    },
+    {
+      "id": "thousand-piece", "name": "Complete a 1000-Piece Puzzle", "tier": 3, "requires": ["cluster-build", "solid-colour", "systematic-search"], "hours": 12,
+      "summary": "Plan and finish a standard 1000-piece puzzle in a few sessions using an organised process.",
+      "steps": ["Work through your set-up: flip, edges, sort, clusters, interior.", "Break the puzzle into zones.", "Take a short break when stuck and return fresh.", "Record your time for the full puzzle."],
+      "drills": ["Finish a 1000-piece puzzle in under 10 hours of total work.", "Complete a puzzle with a different image type, such as a photo, then an illustration."],
+      "mastery": "You finish a 1000-piece puzzle and your final time improves on the previous one.",
+      "mistakes": ["Skipping the sorting stage on a larger puzzle.", "Struggling for hours instead of changing area."]
+    },
+    {
+      "id": "cut-types", "name": "Cut Types and Quality", "tier": 3, "requires": ["piece-shapes"], "hours": 5,
+      "summary": "Know the difference between ribbon-cut, random-cut and precision laser-cut puzzles, and how each changes your strategy.",
+      "steps": ["Learn the ribbon-cut grid, where pieces follow a pattern and often share shapes.", "Learn that random-cut puzzles with unique shapes make shape a key clue.", "Understand that thick cardboard pieces fit tighter than thin ones.", "Try brands with different cutting styles."],
+      "drills": ["Complete two small puzzles of different cut styles and note how your approach changed.", "List the main features of three brands you have tried."],
+      "mastery": "You can identify a puzzle's cut style from a few pieces and adjust your strategy accordingly.",
+      "mistakes": ["Using the same method on every cut.", "Choosing cheap thin puzzles that fit loosely and frustrate."]
+    },
+    {
+      "id": "lookalike-pieces", "name": "Repeating Patterns and Lookalikes", "tier": 3, "requires": ["solid-colour", "systematic-search"], "hours": 8,
+      "summary": "Solve puzzles built from repeated motifs, such as tiles, bricks or sweets, by tracking tiny differences.",
+      "steps": ["Sort by shape first when colour fails.", "Identify the subtle differences between repeated motifs, such as printed edges or shadow.", "Build row by row or column by column.", "Place pieces tentatively and check neighbours."],
+      "drills": ["Complete a puzzle with a repeating pattern without more than three wrong placements.", "Sort 100 identical-looking pieces into ten groups by minor differences."],
+      "mastery": "You finish a pattern-heavy puzzle in a similar time to a picture puzzle of the same size.",
+      "mistakes": ["Assuming a pattern fits only because it matches visually.", "Checking each piece against the whole puzzle instead of its neighbours."]
+    },
+    {
+      "id": "speed-technique", "name": "Speed Puzzling Technique", "tier": 3, "requires": ["cluster-build", "rotate-and-orient"], "hours": 15,
+      "summary": "Cut down time per puzzle by streamlining flipping, sorting and the transition from clusters to the final picture.",
+      "steps": ["Use a fixed sequence of steps every time.", "Sort the pieces as you flip them.", "Use two hands to sort and place simultaneously.", "Time every puzzle with a stopwatch."],
+      "drills": ["Complete a 500-piece puzzle in under two hours, then under 90 minutes.", "Practise the flip-and-sort step alone until it takes under 10 minutes for 500 pieces."],
+      "mastery": "You finish a 500-piece puzzle in under 90 minutes reliably.",
+      "mistakes": ["Rushing and misplacing pieces, which costs time later.", "Changing your method each puzzle, which prevents improvement."]
+    },
+    {
+      "id": "large-formats", "name": "1500 to 3000 Pieces", "tier": 4, "requires": ["thousand-piece", "lookalike-pieces"], "hours": 40,
+      "summary": "Handle very large puzzles by dividing them into sections, managing space and sustaining effort over weeks.",
+      "steps": ["Plan a permanent space, such as a large board that can be moved.", "Divide the image into zones and puzzle one at a time.", "Keep pieces in labelled trays.", "Schedule regular sessions rather than long sprints."],
+      "drills": ["Finish a 2000-piece puzzle within two weeks.", "Keep a log of pieces placed per session."],
+      "mastery": "You have completed a puzzle of at least 2000 pieces with no missing piece or damage.",
+      "mistakes": ["Starting without enough table space.", "Losing pieces by working on an unstable surface."]
+    },
+    {
+      "id": "hard-puzzles", "name": "Monochrome, Double-Sided and Shaped Puzzles", "tier": 4, "requires": ["lookalike-pieces", "cut-types"], "hours": 30,
+      "summary": "Handle puzzles that remove usual clues: all-white, double-sided, shaped or without edges.",
+      "steps": ["Rely on shape rather than colour.", "For double-sided puzzles, sort both sides and match edges to the frame.", "For no-border puzzles, find landmark pieces first.", "Allow extra time and accept slower progress."],
+      "drills": ["Finish a double-sided puzzle without checking the box image.", "Complete a puzzle with an irregular shaped border."],
+      "mastery": "You can finish a deliberately hard puzzle of 500 pieces or more without losing the thread.",
+      "mistakes": ["Applying colour strategies where none exist.", "Giving up because progress is slow."]
+    },
+    {
+      "id": "preserve-share", "name": "Preserving, Storing and Swapping", "tier": 3, "requires": ["workspace"], "hours": 4,
+      "summary": "Store finished and in-progress puzzles safely, glue and frame favourites, and trade with other puzzlers.",
+      "steps": ["Use a puzzle roll-up mat or board for in-progress work.", "Use puzzle glue sheets or a thin coat of puzzle glue to bond a finished puzzle for display.", "Bag broken-up puzzles with the box image.", "Swap puzzles with friends or local groups."],
+      "drills": ["Glue and frame one finished puzzle.", "Organise your puzzle collection with labelled boxes."],
+      "mastery": "You can store a half-finished puzzle for weeks without losing pieces.",
+      "mistakes": ["Gluing a puzzle with pieces missing.", "Storing puzzles damp or in a hot place."]
+    },
+    {
+      "id": "competition-prep", "name": "Competition Preparation", "tier": 4, "requires": ["speed-technique", "large-formats"], "hours": 40,
+      "summary": "Train for timed events: practise with the same piece counts, handle the pressure and optimise your table setup.",
+      "steps": ["Find the rules of your target event, such as 500 pieces for individuals.", "Practise with the same brand and cut as the event puzzles if known.", "Train under timed conditions with noise and company.", "Plan how to spread your sorting trays and keep your workspace tidy."],
+      "drills": ["Do ten timed 500-piece runs and record each time.", "Practise a full run at a table of the same size as event tables."],
+      "mastery": "Your timed 500-piece average is stable, with no run more than 15 percent slower than the average.",
+      "mistakes": ["Training only on puzzles you have done before.", "Ignoring the pressure of a crowded room."]
+    },
+    {
+      "id": "advanced-sorting", "name": "Advanced Sorting Systems", "tier": 4, "requires": ["speed-technique", "lookalike-pieces"], "hours": 20,
+      "summary": "Design a sorting system for each puzzle that balances the number of trays against the time to use them.",
+      "steps": ["Pick categories based on the puzzle's actual colours, not a fixed template.", "Use a mixture of sorting by colour, by shape and by region.", "Test and refine your categories after the first few minutes.", "Combine sorting with building as groups fill."],
+      "drills": ["Design a tray plan before opening a new 500-piece box and check it afterwards.", "Compare two methods on similar puzzles and record the times."],
+      "mastery": "Your sorting phase takes under 15 percent of your total time and reduces searching later.",
+      "mistakes": ["Overcomplicating categories.", "Sorting everything before building anything."]
+    },
+    {
+      "id": "pressure-focus", "name": "Focus and Stamina", "tier": 5, "requires": ["competition-prep"], "hours": 30,
+      "summary": "Maintain concentration and posture over long sessions and in competition, while managing eye and hand fatigue.",
+      "steps": ["Take short breaks to rest your eyes.", "Set up a comfortable seat and table height.", "Use a calm routine before timed attempts.", "Stay hydrated and eat before events."],
+      "drills": ["Complete a full 500-piece timed run without pausing the clock.", "Do a two-hour puzzle session with scheduled eye breaks and note your accuracy."],
+      "mastery": "Your speed and accuracy do not fall in the last quarter of a long session.",
+      "mistakes": ["Skipping breaks and forcing pieces late in a session.", "Practising with poor posture."]
+    },
+    {
+      "id": "compete-event", "name": "Compete in an Event", "tier": 5, "requires": ["competition-prep", "advanced-sorting"], "hours": 40,
+      "summary": "Enter a speed puzzling event or league, such as a local event or the World Jigsaw Puzzle Championship qualifiers, and finish in good standing.",
+      "steps": ["Register early and read the event rules.", "Do a warm-up puzzle before the day.", "Follow your set routine during the run.", "Review your performance afterwards."],
+      "drills": ["Enter at least one live or online timed event.", "Compare your event time with your practice average."],
+      "mastery": "You complete a timed event with a final time within 10 percent of your practice average.",
+      "mistakes": ["Trying new methods in the event.", "Not reading the rules about piece counts and completion."]
+    },
+    {
+      "id": "teach-puzzling", "name": "Teaching and Curating Puzzles", "tier": 5, "requires": ["advanced-sorting", "hard-puzzles"], "hours": 15,
+      "summary": "Help others enjoy puzzling: recommend puzzles at the right difficulty and teach them your methods.",
+      "steps": ["Learn which brands and difficulties suit beginners.", "Teach the five-stage method to a friend.", "Create a small puzzle swap or club.", "Share tips on workspace and sorting."],
+      "drills": ["Introduce one beginner to puzzling and help them finish a 500-piece puzzle.", "Create a list of recommended puzzles by difficulty."],
+      "mastery": "A beginner you taught completes puzzles of their own and wants to try a larger one.",
+      "mistakes": ["Giving beginners a very hard puzzle.", "Insisting on your own method over their preferences."]
+    }
+  ]
+}

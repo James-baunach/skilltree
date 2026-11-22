@@ -1,0 +1,189 @@
+{
+  "hobby": "woodworking",
+  "nodes": [
+    {
+      "id": "workshop-safety", "name": "Workshop Safety and Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a safe workspace and personal protection before cutting anything.",
+      "steps": ["Wear safety glasses at all times, hearing protection with power tools and a dust mask or respirator when sanding or sawing.", "Tie back long hair, remove loose sleeves and jewellery, and never wear gloves near rotating blades.", "Clamp work down so both hands are free and away from the blade.", "Know where the first-aid kit and a fire extinguisher are, and keep the floor free of offcuts and cords."],
+      "drills": ["Walk through your workspace and list five hazards and how to reduce each.", "Practise securing a board on a bench with clamps or a vice in under a minute."],
+      "mastery": "You can set up a workbench for a task with eye, ear and dust protection and clamped work, and explain the key hazards.",
+      "mistakes": ["Skipping eye protection for a quick cut.", "Holding small pieces by hand while cutting."]
+    },
+    {
+      "id": "measure-mark", "name": "Measuring and Marking", "tier": 1, "requires": ["workshop-safety"], "hours": 3,
+      "summary": "Mark accurate, repeatable lines with a rule, square and marking knife.",
+      "steps": ["Use a steel rule or tape from one reference, measuring the same way each time.", "Mark a reference face and edge on each board and measure from them.", "Square a line across with a try square and score it with a marking knife or sharp pencil.", "Remember 'measure twice, cut once' and mark the waste side with an X."],
+      "drills": ["Mark 10 lines across a board and check each with a square.", "Cut 5 pieces to the same length and compare them to within 0.5 mm."],
+      "mastery": "You can mark and cut a set of identical pieces within 0.5 mm of each other.",
+      "mistakes": ["Using the end of a worn tape measure.", "Using thick pencil lines that hide a millimetre."]
+    },
+    {
+      "id": "hand-sawing", "name": "Hand Sawing", "tier": 1, "requires": ["measure-mark"], "hours": 4,
+      "summary": "Cut straight and square to a line with a handsaw.",
+      "steps": ["Clamp the board with the line just beyond the bench edge.", "Start with the saw's heel on the waste side of the line, using your thumb as a guide.", "Use light pressure, long strokes and let the saw's teeth do the work.", "Keep your eye, arm and saw in line and finish with gentle strokes to avoid splitting."],
+      "drills": ["Cut 10 square crosscuts on 45 mm pine to within 1 mm of the line.", "Cut a 45 degree mitre and check it with a mitre square."],
+      "mastery": "You can saw a straight, square cut on a line, with a clean edge and no splintering.",
+      "mistakes": ["Pressing hard so the saw wanders.", "Sawing on the wrong side of the line."]
+    },
+    {
+      "id": "chisel-basics", "name": "Chisel Basics", "tier": 1, "requires": ["workshop-safety", "measure-mark"], "hours": 4,
+      "summary": "Pare and chop wood with a sharp chisel while keeping both hands behind the edge.",
+      "steps": ["Clamp the work and keep both hands behind the cutting edge, never in front.", "For paring, push the chisel with the handle and guide it with your other hand, bevel up or down.", "For chopping, use a mallet and cut halfway through from each side.", "Cut with the grain, and keep the chisel sharp."],
+      "drills": ["Pare a 5 mm shaving from the end of a board for 10 strokes.", "Chop a 12 mm square notch to a marked line."],
+      "mastery": "You can pare to a line to within 0.5 mm without tearing the grain.",
+      "mistakes": ["Holding the work in one hand while cutting toward it.", "Using a blunt chisel."]
+    },
+    {
+      "id": "drill-screw", "name": "Drilling and Screwing", "tier": 1, "requires": ["workshop-safety", "measure-mark"], "hours": 3,
+      "summary": "Drill straight holes and drive screws without splitting the wood.",
+      "steps": ["Choose a drill bit slightly smaller than the screw's core for the pilot hole, and a larger clearance hole in the top piece.", "Use a countersink bit so the screw head sits flush.", "Drill at a steady angle, checking it with a small square.", "Set the drill's clutch so you don't overdrive or strip the head."],
+      "drills": ["Fix two offcuts with four screws in a square, without any splits.", "Drill 10 holes at 90 degrees with a depth stop."],
+      "mastery": "You can join two boards with screws that sit flush, with no splits and a tight joint.",
+      "mistakes": ["Driving screws close to the end with no pilot hole.", "Using too high a drill speed with large bits."]
+    },
+    {
+      "id": "wood-knowledge", "name": "Understanding Wood", "tier": 2, "requires": ["hand-sawing"], "hours": 5,
+      "summary": "Read grain, species and moisture so you can choose and use timber well.",
+      "steps": ["Learn grain direction by looking at the board's edge and plane with the grain.", "Distinguish softwoods (pine, spruce) from hardwoods (oak, ash, beech, walnut).", "Understand that wood moves with humidity, across the grain mostly, and allow for it.", "Store timber flat, stickered and indoors, and let it acclimatise for a week or two."],
+      "drills": ["Examine 5 boards and sketch the grain on each.", "Measure a board's width across the seasons and note any change."],
+      "mastery": "You can choose a suitable board for a project and explain how it will move with humidity.",
+      "mistakes": ["Using wet timber for furniture.", "Gluing boards with the grain running in opposite directions."]
+    },
+    {
+      "id": "sharpening", "name": "Sharpening Edges", "tier": 2, "requires": ["chisel-basics"], "hours": 8,
+      "summary": "Get chisels and plane irons shaving-sharp.",
+      "steps": ["Flatten the back of the tool on a coarse then fine stone.", "Hone the bevel at 25 degrees on progressively finer stones, using a honing guide to hold the angle.", "Remove the burr and strop on leather.", "Test on end grain, aiming for a clean, thin shaving."],
+      "drills": ["Sharpen a chisel in 10 minutes.", "Shave the hairs from your forearm or take a shaving off end grain."],
+      "mastery": "You can sharpen a chisel until it cuts clean, thin shavings from end grain.",
+      "mistakes": ["Rounding the bevel by rocking the tool.", "Using a dirty or dished stone."]
+    },
+    {
+      "id": "glue-clamping", "name": "Gluing and Clamping", "tier": 2, "requires": ["measure-mark", "wood-knowledge"], "hours": 4,
+      "summary": "Make glue joints that are stronger than the wood.",
+      "steps": ["Do a dry run with all clamps to check the fit and the clamping order.", "Apply PVA glue evenly to both surfaces and bring them together.", "Clamp with moderate pressure so a thin line of squeeze-out appears.", "Wipe or let squeeze-out set to a gel, then scrape it off, and leave for the recommended time."],
+      "drills": ["Glue up two boards edge to edge and break the joint after 24 hours to check that wood fails first.", "Do a dry run for a four-piece frame."],
+      "mastery": "You can make a glue joint that breaks in the wood, not in the glue line.",
+      "mistakes": ["Over-clamping, starving the joint.", "Not doing a dry run."]
+    },
+    {
+      "id": "hand-planing", "name": "Hand Planing and Flattening", "tier": 2, "requires": ["sharpening", "wood-knowledge"], "hours": 10,
+      "summary": "Flatten and smooth boards with a hand plane.",
+      "steps": ["Set the blade to take a thin shaving, with the mouth set appropriately for the work.", "Plane with the grain, applying pressure at the front at the start and the back at the finish.", "Check for flatness with a straightedge and winding sticks.", "Plane the edge square to the face, checking with a square."],
+      "drills": ["Plane a board to a flat face within 0.5 mm over 300 mm.", "Plane an edge square to a face."],
+      "mastery": "You can plane a board flat and square on its face and edge, checked with a straightedge and square.",
+      "mistakes": ["Planing against the grain, causing tear-out.", "Taking too heavy a cut."]
+    },
+    {
+      "id": "power-saws", "name": "Jigsaw and Circular Saw", "tier": 2, "requires": ["workshop-safety", "hand-sawing"], "hours": 6,
+      "summary": "Use portable power saws safely for rough cuts and sheet material.",
+      "steps": ["Clamp the work so the offcut can fall freely and the blade does not bind.", "Set a circular saw's depth so the blade projects about 5 mm below the work.", "Let the blade reach full speed before cutting and use a clamped guide for straight cuts.", "Unplug the saw to change blades and wait for the blade to stop before putting the saw down."],
+      "drills": ["Cut a sheet of plywood into four parts with a guide rail or clamped straightedge.", "Cut a curve with a jigsaw to a pencil line."],
+      "mastery": "You can make straight and curved cuts with portable saws, with clean edges and no kickback.",
+      "mistakes": ["Cutting without clamping the work.", "Standing behind the saw in line with kickback."]
+    },
+    {
+      "id": "finishing-basics", "name": "Sanding and Basic Finishing", "tier": 2, "requires": ["wood-knowledge"], "hours": 5,
+      "summary": "Sand through the grits and apply an oil, wax or varnish finish.",
+      "steps": ["Sand with the grain through 80, 120 and 180 grits, removing dust between each.", "Wipe the surface with a damp cloth to raise the grain, and sand lightly.", "Apply a thin coat of oil or varnish with a lint-free cloth or brush.", "Allow full drying between coats, and follow the can's directions for ventilation and the safe disposal of oily rags."],
+      "drills": ["Finish a small board with three coats of oil.", "Compare oil, wax and varnish on offcuts."],
+      "mastery": "You can apply an even, streak-free finish with no sanding scratches.",
+      "mistakes": ["Skipping grits and leaving scratches.", "Leaving oily rags in a pile, which can self-ignite."]
+    },
+    {
+      "id": "stock-milling", "name": "Milling Square Stock", "tier": 3, "requires": ["hand-planing", "power-saws"], "hours": 12,
+      "summary": "Turn rough boards into flat, square, accurately sized stock.",
+      "steps": ["Plane or joint one face flat and mark it as the reference face.", "Plane or joint one edge square to that face.", "Thickness the board to size and rip to width.", "Cross-cut to length, checking for square at each step."],
+      "drills": ["Mill four pieces to 25 x 50 x 300 mm, within 0.5 mm of each other.", "Check all faces with a square."],
+      "mastery": "You can mill a board to flat, square and exact dimensions.",
+      "mistakes": ["Skipping the reference face.", "Milling wet timber, which will move."]
+    },
+    {
+      "id": "lap-joints", "name": "Lap and Halving Joints", "tier": 3, "requires": ["stock-milling", "chisel-basics"], "hours": 8,
+      "summary": "Cut simple joints where two pieces overlap and share thickness.",
+      "steps": ["Mark the shoulders with a knife and the depth with a marking gauge.", "Saw down the shoulder lines to the gauge line on the waste side.", "Chop or pare away the waste to the line.", "Test the fit and tweak it with a chisel."],
+      "drills": ["Cut a cross-halving joint that fits with hand pressure.", "Make a frame with four half-lap corners."],
+      "mastery": "You can cut a half-lap joint that fits with hand pressure and has no gaps.",
+      "mistakes": ["Sawing past the gauge line.", "Cutting on the wrong side of the line."]
+    },
+    {
+      "id": "router", "name": "Router Work", "tier": 3, "requires": ["power-saws", "stock-milling"], "hours": 12,
+      "summary": "Cut grooves, rebates and edge profiles safely with a router.",
+      "steps": ["Clamp the work firmly and check the bit is tight, with at least 20 mm of the shank in the collet.", "Make several passes, increasing depth by about 6 mm at a time.", "Feed against the rotation of the bit, left to right on the outside of an edge.", "Wear hearing, eye and dust protection, and unplug before changing bits."],
+      "drills": ["Cut a 6 mm deep groove in three passes.", "Rout a 6 mm round-over on an edge with a bearing bit."],
+      "mastery": "You can rout grooves and edge profiles that are clean and to depth, using the right feed direction.",
+      "mistakes": ["Taking too deep a pass, causing burning or kickback.", "Feeding in the wrong direction."]
+    },
+    {
+      "id": "mortise-tenon", "name": "Mortise and Tenon Joint", "tier": 3, "requires": ["lap-joints", "sharpening"], "hours": 20,
+      "summary": "Cut the strongest basic frame joint: a tongue fitting into a slot.",
+      "steps": ["Mark the mortise with a mortise gauge, one-third the thickness of the stock.", "Chop the mortise with a mortise chisel or drill out the waste and pare the sides.", "Saw the tenon's cheeks and shoulders to the marked lines.", "Test the fit: it should be snug, needing light taps with a mallet, then glue."],
+      "drills": ["Cut 4 mortise and tenon joints and assemble a small frame.", "Check the frame is square and flat."],
+      "mastery": "You can make a frame with four mortise and tenon joints that is square, flat and tight.",
+      "mistakes": ["Cutting the tenon too thick.", "Cutting the mortise past the marked ends."]
+    },
+    {
+      "id": "table-saw", "name": "Table Saw Use", "tier": 3, "requires": ["power-saws", "stock-milling"], "hours": 15,
+      "summary": "Rip and crosscut safely on a table saw with correct guarding and technique.",
+      "steps": ["Set the blade height so the gullet just clears the work, and use the riving knife and guard.", "Use a fence for rips and a sled or mitre gauge for crosscuts, never both at the same time.", "Stand to the side of the blade's line, and use push sticks past the blade.", "Never reach over the blade and never cut freehand."],
+      "drills": ["Rip a 100 mm board in half with a push stick.", "Cut 5 identical lengths using a stop block."],
+      "mastery": "You can make safe rip and crosscuts, with riving knife and push sticks and without kickback.",
+      "mistakes": ["Removing the guard or riving knife.", "Standing in line with the blade."]
+    },
+    {
+      "id": "dovetails", "name": "Hand-Cut Dovetails", "tier": 4, "requires": ["mortise-tenon", "sharpening"], "hours": 30,
+      "summary": "Cut interlocking tail-and-pin joints, the classic drawer and carcase corner.",
+      "steps": ["Mark the baseline with a cutting gauge around both boards.", "Mark and saw the tails at about 1:6 for softwood or 1:8 for hardwood.", "Transfer the tails to the pin board with a knife and cut the pins.", "Chop out the waste, test the fit and tap together."],
+      "drills": ["Cut 5 joints and assess gaps.", "Make a small box with four dovetailed corners."],
+      "mastery": "You can cut a set of through dovetails with no visible gaps in under an hour.",
+      "mistakes": ["Sawing on the wrong side of the line.", "Chopping past the baseline."]
+    },
+    {
+      "id": "panel-glue-up", "name": "Panel Glue-Up and Tabletops", "tier": 4, "requires": ["glue-clamping", "stock-milling"], "hours": 15,
+      "summary": "Glue narrow boards into a wide, flat panel that stays flat.",
+      "steps": ["Choose and arrange boards for colour and grain, alternating the end-grain ring direction.", "Plane or joint mating edges until there are no gaps.", "Glue and clamp, alternating clamps above and below to stop bowing.", "Scrape and plane the panel flat, and check with a straightedge."],
+      "drills": ["Glue up a panel 400 x 600 mm and flatten it.", "Check flatness with a straightedge every 100 mm."],
+      "mastery": "You can glue up a flat, gap-free panel and finish it flush within 0.5 mm.",
+      "mistakes": ["Clamping with too much pressure, bowing the panel.", "Not pre-planning grain direction."]
+    },
+    {
+      "id": "frame-panel", "name": "Frame-and-Panel Construction", "tier": 4, "requires": ["mortise-tenon", "router"], "hours": 25,
+      "summary": "Build doors and panels that allow the solid wood to move.",
+      "steps": ["Cut a groove along the inner edge of the frame pieces for the panel.", "Make the panel slightly smaller, so it floats within the groove.", "Assemble with glue on the frame joints only, never the panel.", "Add a bead or chamfer to the panel's edge."],
+      "drills": ["Build a small door frame with a floating panel.", "Check the panel can move after assembly."],
+      "mastery": "You can build a square, flat frame-and-panel door with a floating panel.",
+      "mistakes": ["Gluing the panel into the groove.", "Making the panel too tight."]
+    },
+    {
+      "id": "drawer-making", "name": "Drawer Making", "tier": 4, "requires": ["dovetails", "table-saw"], "hours": 20,
+      "summary": "Build a drawer that slides smoothly and fits its opening.",
+      "steps": ["Make the drawer box with dovetailed or rebated corners and a grooved bottom.", "Cut the drawer to fit the opening with a 1 to 2 mm gap on each side.", "Use the bottom panel to square the drawer, and leave it to float.", "Plane and wax the sides for a smooth run."],
+      "drills": ["Make one drawer and test it for smooth movement.", "Adjust it to be smooth in all seasons."],
+      "mastery": "You can make a drawer that runs smoothly and has even gaps.",
+      "mistakes": ["Making the drawer too tight.", "Gluing in the drawer bottom."]
+    },
+    {
+      "id": "furniture-design", "name": "Designing and Planning Furniture", "tier": 5, "requires": ["panel-glue-up", "wood-knowledge", "frame-panel"], "hours": 25,
+      "summary": "Design a piece from scratch, with proportions, joinery and a cutting list.",
+      "steps": ["Sketch ideas and decide sizes using ergonomic standards, such as table height of 720 to 750 mm.", "Draw plans, with a cutting list and order of operations.", "Make a mock-up in cardboard or scrap timber.", "Allow for wood movement in every part of the design."],
+      "drills": ["Design a small table with a full cut list.", "Build a mock-up and revise the design."],
+      "mastery": "You have a full set of drawings and a cutting list that a competent woodworker could build from.",
+      "mistakes": ["Skipping the mock-up.", "Ignoring wood movement."]
+    },
+    {
+      "id": "carcase-cabinet", "name": "Carcase Furniture Build", "tier": 5, "requires": ["drawer-making", "frame-panel", "furniture-design"], "hours": 80,
+      "summary": "Build a complete cabinet or chest of drawers with doors, drawers and fitted hardware.",
+      "steps": ["Mill all parts and mark them carefully, labelling all joints.", "Cut the joints and dry-assemble the entire piece.", "Glue up in stages, checking for square and diagonal.", "Fit doors, drawers and hardware, then finish."],
+      "drills": ["Build a small bedside cabinet with one drawer and a door.", "Check all diagonals are equal to within 1 mm."],
+      "mastery": "You have built a cabinet with fitted doors and drawers, with square carcase and even gaps.",
+      "mistakes": ["Assembling without a dry run.", "Rushing the final fitting."]
+    },
+    {
+      "id": "advanced-finishing", "name": "Advanced Finishing", "tier": 5, "requires": ["finishing-basics", "panel-glue-up"], "hours": 30,
+      "summary": "Achieve a durable, high-quality finish with shellac, lacquer or hardwax oil.",
+      "steps": ["Scrape and sand the surface to 240 grit, and raise the grain before the final sanding.", "Apply a sealer coat, then build thin coats with light sanding between coats.", "Rub out the final coat with fine abrasives or wax for the sheen you want.", "Test finishes on offcuts, and keep a ventilated space and a respirator."],
+      "drills": ["Finish three offcuts with different finishes and compare.", "Finish a tabletop with a build-up of coats."],
+      "mastery": "You can produce a flawless, even finish on a tabletop with no dust nibs or runs.",
+      "mistakes": ["Applying thick coats.", "Working in a dusty environment."]
+    }
+  ]
+}

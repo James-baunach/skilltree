@@ -1,0 +1,189 @@
+{
+  "hobby": "music-production",
+  "nodes": [
+    {
+      "id": "daw-basics", "name": "DAW Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn to navigate a digital audio workstation: tracks, transport, tempo, saving and exporting.",
+      "steps": ["Pick one DAW (Ableton Live, FL Studio, Logic Pro, Reaper, Cakewalk or GarageBand) and stay with it.", "Create a project, set the tempo and add audio and MIDI tracks.", "Learn the shortcuts for play, record, loop, split and undo.", "Save versions regularly and export a rough bounce to WAV."],
+      "drills": ["Start a new project, add four tracks and export a 30-second bounce in under ten minutes.", "Learn ten keyboard shortcuts and use them for a session."],
+      "mastery": "You can start a project, record or sequence parts, save safely and export a file without help.",
+      "mistakes": ["Switching DAWs every few weeks.", "Not saving incremental versions."]
+    },
+    {
+      "id": "monitoring", "name": "Monitoring and Listening Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Hear your music accurately and protect your ears while working.",
+      "steps": ["Use closed-back headphones for tracking and open-back or monitors for mixing, if you can.", "Set the volume to a comfortable conversation level and work at that level.", "Take a break every hour; ear fatigue changes what you hear.", "Learn a reference set of tracks and listen to them on your setup."],
+      "drills": ["Play five reference tracks and note how they sound on your system.", "Do a session at low volume and check the mix at higher volume at the end."],
+      "mastery": "You mix at a safe level and know how your headphones or speakers colour the sound.",
+      "mistakes": ["Working at loud volumes which tires the ears and risks damage.", "Mixing on earbuds with bass boost."]
+    },
+    {
+      "id": "audio-basics", "name": "Audio Fundamentals", "tier": 1, "requires": ["daw-basics"], "hours": 5,
+      "summary": "Understand sample rate, bit depth, gain, clipping and decibels.",
+      "steps": ["Work at 44.1 or 48 kHz and 24-bit.", "Watch meters and keep peaks below about -6 dBFS while recording.", "Understand that red clipping on a track is digital distortion.", "Learn what frequency means and where bass, mids and highs sit."],
+      "drills": ["Record a clap at three levels and see which clips.", "Identify the lowest and highest sounds in a favourite song."],
+      "mastery": "You can record a clean signal with healthy headroom and explain clipping.",
+      "mistakes": ["Recording as hot as possible to get a louder sound."]
+    },
+    {
+      "id": "drum-pattern", "name": "Programming a Drum Pattern", "tier": 1, "requires": ["daw-basics"], "hours": 5, "partyTrick": 15,
+      "summary": "Build a four-bar beat with kick, snare and hats in a step sequencer or piano roll.",
+      "steps": ["Pick a kick, snare and hi-hat sample.", "Place the kick on beats 1 and 3, snare on 2 and 4 and hats on eighths.", "Add variation: a ghost snare or a kick on the 'and' of 2.", "Loop it and adjust velocity so it doesn't sound robotic."],
+      "drills": ["Make five different beats in 20 minutes each.", "Copy the drum pattern of a favourite song."],
+      "mastery": "You can program a groove with varied velocity that loops convincingly for a minute.",
+      "mistakes": ["Leaving all velocities at maximum."]
+    },
+    {
+      "id": "loops-samples", "name": "Loops and Sampling", "tier": 1, "requires": ["daw-basics"], "hours": 4,
+      "summary": "Use royalty-free loops and samples, and trim and stretch them to fit a project.",
+      "steps": ["Use loops from your DAW or a royalty-free library.", "Match tempo with time-stretching and check key.", "Chop a sample into pieces and rearrange them.", "Check the licence of any sample you use."],
+      "drills": ["Build a 16-bar sketch from loops.", "Chop a one-bar sample into eight pieces and re-sequence them."],
+      "mastery": "You can build a 16-bar arrangement from licensed loops that sits in one key and tempo.",
+      "mistakes": ["Using copyrighted samples without a licence in releases."]
+    },
+    {
+      "id": "midi-harmony", "name": "Chords and Melody in MIDI", "tier": 2, "requires": ["drum-pattern", "audio-basics"], "hours": 15,
+      "summary": "Write basslines, chords and melodies in the piano roll within a key.",
+      "steps": ["Pick a key and stay on its notes, using a scale highlight.", "Write a four-chord loop and play triads.", "Add a bassline that follows the root notes.", "Write a simple melody that repeats with variations."],
+      "drills": ["Write a four-chord progression in three keys.", "Compose an eight-bar melody over it."],
+      "mastery": "You can write chords, bass and a melody that fit together in a four-bar loop.",
+      "mistakes": ["Wandering out of key with random notes."]
+    },
+    {
+      "id": "arrangement", "name": "Arrangement and Song Structure", "tier": 2, "requires": ["midi-harmony", "loops-samples"], "hours": 15,
+      "summary": "Turn an eight-bar loop into a full song with intro, verse, chorus, breakdown and outro.",
+      "steps": ["Plan the structure with markers in the timeline.", "Add and remove layers to build energy.", "Use transitions: risers, fills and silence.", "Check the track lasts two to four minutes."],
+      "drills": ["Arrange a loop into a 3-minute track.", "Map the structure of a favourite song bar by bar."],
+      "mastery": "You can turn an eight-bar loop into a complete arrangement with clear sections.",
+      "mistakes": ["Repeating the same loop without development."]
+    },
+    {
+      "id": "eq-basics", "name": "EQ Basics", "tier": 2, "requires": ["audio-basics"], "hours": 10,
+      "summary": "Use equalisation to remove clashing frequencies and shape tone.",
+      "steps": ["Use a high-pass filter on non-bass sounds.", "Cut rather than boost to solve masking.", "Sweep a narrow boost to find a harsh area and cut it.", "Compare before and after at matched volume."],
+      "drills": ["EQ a vocal and a guitar so both are clear together.", "Identify the frequency of a boxy sound by sweeping."],
+      "mastery": "You can fix a muddy or harsh track by EQ and check it at equal loudness.",
+      "mistakes": ["Boosting everything so it gets louder and seems better."]
+    },
+    {
+      "id": "compression-basics", "name": "Compression Basics", "tier": 2, "requires": ["audio-basics"], "hours": 12,
+      "summary": "Control dynamic range with threshold, ratio, attack and release.",
+      "steps": ["Set a ratio of 3:1 and lower the threshold until 3 to 6 dB of gain reduction.", "Slow attack lets transients through; fast attack tames them.", "Set release so the gain recovers in time with the groove.", "Use make-up gain and compare at the same volume."],
+      "drills": ["Compress a vocal and a drum loop with different settings.", "Match the loudness before and after."],
+      "mastery": "You can explain what each control does and set it on a vocal and a drum loop.",
+      "mistakes": ["Judging by loudness rather than level-matched A/B."]
+    },
+    {
+      "id": "reverb-delay", "name": "Reverb and Delay", "tier": 2, "requires": ["audio-basics"], "hours": 8,
+      "summary": "Add space and depth using time-based effects on send buses.",
+      "steps": ["Create a send bus with a reverb and a delay.", "Set delay time to a note value of the tempo.", "High-pass and low-pass the effect returns.", "Use short reverb for presence and long for atmosphere."],
+      "drills": ["Add three different spaces to a vocal.", "Set a dotted-eighth delay in a loop."],
+      "mastery": "You can place sounds front to back with sends without making the mix muddy.",
+      "mistakes": ["Putting full reverb on every track."]
+    },
+    {
+      "id": "recording", "name": "Recording Vocals and Instruments", "tier": 2, "requires": ["audio-basics", "monitoring"], "hours": 12,
+      "summary": "Capture clean takes with good mic placement and gain staging.",
+      "steps": ["Choose a quiet room and add soft furnishing to reduce reflections.", "Place the mic 15 to 20 cm from the source with a pop filter.", "Set gain so peaks sit around -12 to -6 dBFS.", "Record several takes and comp the best."],
+      "drills": ["Record a vocal and a guitar and compare mic positions.", "Comp a final take from three."],
+      "mastery": "You can record a clean, unclipped vocal take with no room problems.",
+      "mistakes": ["Recording with background noise that cannot be removed later."]
+    },
+    {
+      "id": "mix-balance", "name": "Mixing: Balance and Panning", "tier": 3, "requires": ["eq-basics", "compression-basics", "arrangement"], "hours": 25,
+      "summary": "Build a mix with faders and panning before reaching for plugins.",
+      "steps": ["Set all faders to a rough balance with the kick, bass and vocal first.", "Pan elements to create width while keeping kick, bass and lead vocal centred.", "Solo less and listen to the whole.", "Mix at low volume to hear the balance."],
+      "drills": ["Rebalance a session using only faders and pan.", "Mix a song three times from scratch."],
+      "mastery": "You can build a clear balance using only faders and pans, before processing.",
+      "mistakes": ["Soloing tracks constantly so they sound good alone and clash together."]
+    },
+    {
+      "id": "synth-design", "name": "Synth Sound Design", "tier": 3, "requires": ["midi-harmony"], "hours": 25,
+      "summary": "Shape sounds with oscillators, filters, envelopes and LFOs.",
+      "steps": ["Learn the signal path: oscillator, filter, amplifier.", "Shape an envelope with attack, decay, sustain and release.", "Add modulation with an LFO to a filter cutoff.", "Make a bass, a pad and a lead from scratch."],
+      "drills": ["Make one patch each of bass, lead and pad.", "Recreate a sound from a favourite song by ear."],
+      "mastery": "You can build a bass, a pad and a lead patch from an initial setting.",
+      "mistakes": ["Relying only on presets."]
+    },
+    {
+      "id": "automation", "name": "Automation and Movement", "tier": 3, "requires": ["arrangement", "reverb-delay"], "hours": 12,
+      "summary": "Draw parameter changes over time to keep a track evolving.",
+      "steps": ["Automate volume to ride a vocal.", "Automate filter cutoff for builds and drops.", "Automate send levels to open space in choruses.", "Keep changes subtle unless they are a feature."],
+      "drills": ["Add three automation moves to a loop.", "Create a build-up with filter and volume automation."],
+      "mastery": "You can add automation that makes a section build and release.",
+      "mistakes": ["Over-automating until the mix feels unstable."]
+    },
+    {
+      "id": "sidechain-buses", "name": "Sidechain and Bus Processing", "tier": 3, "requires": ["compression-basics", "mix-balance"], "hours": 15,
+      "summary": "Group tracks on buses and use sidechain compression to make room for the kick or vocal.",
+      "steps": ["Route drums to a bus and apply gentle compression.", "Sidechain the bass to the kick.", "Set attack and release so the bass ducks in time.", "Use a vocal bus with light compression."],
+      "drills": ["Set up a sidechain and tune the release to the groove.", "Create three buses for drums, music and vocals."],
+      "mastery": "You can use buses and sidechain to clear space for the kick and vocal.",
+      "mistakes": ["Pumping the whole mix with extreme sidechain."]
+    },
+    {
+      "id": "finish-track", "name": "Finishing a Track", "tier": 3, "requires": ["arrangement", "mix-balance"], "hours": 20,
+      "summary": "Bring a project to a completed, exported version rather than endlessly tweaking.",
+      "steps": ["Set a deadline and a checklist.", "Make a rough mix, then a final mix.", "Export a WAV and test on phone, car and headphones.", "Note what to improve and start the next track."],
+      "drills": ["Finish and export three tracks in three months.", "Test the exports on three systems."],
+      "mastery": "You have finished and exported at least three complete tracks.",
+      "mistakes": ["Starting new tracks without finishing old ones."]
+    },
+    {
+      "id": "translation", "name": "Mix Translation and References", "tier": 4, "requires": ["sidechain-buses", "finish-track"], "hours": 40,
+      "summary": "Make mixes that sound right on every system by comparing to reference tracks.",
+      "steps": ["Import a professional reference into the session and match loudness.", "Compare balance, width and low end.", "Check the mix in mono and at low volume.", "Make adjustments and re-test."],
+      "drills": ["Do an A/B reference check on every mix.", "Test in mono for phase problems."],
+      "mastery": "Your mix holds up in mono, on headphones and in a car against a reference track.",
+      "mistakes": ["Comparing without matching loudness."]
+    },
+    {
+      "id": "mastering", "name": "Mastering", "tier": 4, "requires": ["translation"], "hours": 30,
+      "summary": "Prepare a finished mix for release with gentle EQ, compression and limiting.",
+      "steps": ["Leave about -6 dBFS of headroom on the mix.", "Apply gentle EQ and light compression.", "Use a limiter to reach competitive loudness while keeping it dynamic.", "Check loudness in LUFS for streaming targets, usually around -14 LUFS."],
+      "drills": ["Master a track to -14 LUFS integrated and compare to the unmastered mix.", "Check inter-sample peaks below -1 dBTP."],
+      "mastery": "You can deliver a master that meets streaming loudness and peak levels.",
+      "mistakes": ["Over-limiting, which flattens the dynamics."]
+    },
+    {
+      "id": "vocal-production", "name": "Vocal Production", "tier": 4, "requires": ["recording", "mix-balance"], "hours": 30,
+      "summary": "Edit, tune, layer and process vocals to sit in a mix.",
+      "steps": ["Comp takes and trim breaths.", "Use gentle pitch correction only where needed.", "Add doubles and harmonies.", "De-ess, compress and add reverb and delay."],
+      "drills": ["Produce a lead vocal with two harmonies.", "Balance the vocal level against the track."],
+      "mastery": "You can produce a vocal that sits clearly on top of a track and sounds natural.",
+      "mistakes": ["Heavy tuning that sounds artificial when not intended."]
+    },
+    {
+      "id": "genre-fluency", "name": "Genre Fluency", "tier": 4, "requires": ["synth-design", "arrangement"], "hours": 40,
+      "summary": "Understand the conventions of a genre well enough to produce in it.",
+      "steps": ["Pick a genre and analyse five tracks: tempo, structure, sounds.", "Rebuild the arrangement of one track by ear.", "Make your own track using the same conventions.", "Compare it to the originals."],
+      "drills": ["Reverse-engineer one track a month.", "Write a track with a standard structure."],
+      "mastery": "You can produce a track that fits a genre convincingly next to references.",
+      "mistakes": ["Copying surface sounds but not the arrangement."]
+    },
+    {
+      "id": "signature-sound", "name": "Signature Sound", "tier": 5, "requires": ["genre-fluency", "vocal-production"], "hours": 120,
+      "summary": "Develop identifiable choices in sound, harmony and rhythm that make your music yours.",
+      "steps": ["List the sounds and techniques you return to.", "Create your own sample library and presets.", "Restrict your palette per project to force originality.", "Ask listeners what they notice."],
+      "drills": ["Make an EP using the same palette.", "Compare two tracks to see what is common."],
+      "mastery": "Listeners who know your work recognise a new track as yours.",
+      "mistakes": ["Following trends at the cost of identity."]
+    },
+    {
+      "id": "release-project", "name": "Release a Project", "tier": 5, "requires": ["mastering", "finish-track"], "hours": 100,
+      "summary": "Release an EP or album with artwork, metadata and distribution.",
+      "steps": ["Finish and master four to ten tracks as a coherent set.", "Create artwork and check credits and metadata.", "Choose a distributor and release date.", "Promote through social media and playlists."],
+      "drills": ["Create a release checklist and complete it.", "Check how your release sounds on streaming platforms."],
+      "mastery": "You have released a body of work on streaming platforms.",
+      "mistakes": ["Releasing without checking sample clearances."]
+    },
+    {
+      "id": "collaboration", "name": "Collaboration and Client Work", "tier": 5, "requires": ["translation", "vocal-production"], "hours": 80,
+      "summary": "Produce for other artists, take direction and deliver to a brief.",
+      "steps": ["Agree scope, deadlines and fees in writing.", "Share stems and sessions cleanly named and organised.", "Take revision notes and track them.", "Deliver final files with correct formats."],
+      "drills": ["Complete a project for another artist from brief to delivery.", "Organise a session into labelled stems."],
+      "mastery": "You have delivered a production to another artist's brief on time.",
+      "mistakes": ["Unclear revision limits."]
+    }
+  ]
+}

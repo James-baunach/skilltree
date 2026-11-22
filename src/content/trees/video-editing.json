@@ -1,0 +1,189 @@
+{
+  "hobby": "video-editing",
+  "nodes": [
+    {
+      "id": "import-organise", "name": "Import and Organise", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a project so footage, audio and exports never go missing.",
+      "steps": ["Create one folder per project with subfolders for footage, audio, graphics and exports.", "Copy media from the card to the computer and keep a second copy before you start.", "Create a new project and a sequence that matches your footage frame rate and resolution.", "Sort clips into bins and rename the useful ones."],
+      "drills": ["Set up a project from scratch in under five minutes.", "Close and reopen it, then confirm nothing shows as offline."],
+      "mastery": "You can move a project folder to another drive and reopen it with no missing media.",
+      "mistakes": ["Editing straight from the camera card.", "Mixing frame rates in one sequence without noticing."]
+    },
+    {
+      "id": "basic-cuts", "name": "Basic Cuts and the Timeline", "tier": 1, "requires": ["import-organise"], "hours": 4,
+      "summary": "Place clips on a timeline, mark in and out points and trim them to length.",
+      "steps": ["Set in and out points in the source viewer, then insert or overwrite the clip onto the timeline.", "Learn the blade, ripple delete and trim tools and their keyboard shortcuts.", "Use J, K and L to scrub and play at speed.", "Assemble a rough sequence of ten clips in story order."],
+      "drills": ["Cut a one-minute assembly from raw footage in 15 minutes using only shortcuts.", "Rebuild the same sequence a second time faster."],
+      "mastery": "You can assemble a clean one-minute rough cut with no gaps or flash frames, using shortcuts for most actions.",
+      "mistakes": ["Leaving one-frame gaps between clips.", "Dragging clips by mouse for every move."]
+    },
+    {
+      "id": "shortcuts-workflow", "name": "Shortcuts and Editing Workflow", "tier": 1, "requires": ["basic-cuts"], "hours": 5,
+      "summary": "Work keyboard-first and in passes: assemble, trim, then polish.",
+      "steps": ["Learn the ten most-used shortcuts in your software and print them.", "Do a first pass for story only, ignoring sound and polish.", "Do a second pass to tighten pacing, then a third for audio and graphics.", "Save versions regularly and turn on autosave."],
+      "drills": ["Edit the same two-minute clip three times, aiming for each pass to be faster.", "Spend one session with your mouse hand off the timeline except for scrubbing."],
+      "mastery": "You can take raw footage to a finished two-minute edit in a single sitting following the three-pass method.",
+      "mistakes": ["Polishing sound and titles before the story works.", "Overwriting your only project file."]
+    },
+    {
+      "id": "audio-basics", "name": "Audio Basics", "tier": 1, "requires": ["basic-cuts"], "hours": 4,
+      "summary": "Make dialogue clear and levels consistent, because viewers forgive bad pictures sooner than bad sound.",
+      "steps": ["Watch the meters: keep dialogue peaking around -12 to -6 dB and never hitting 0.", "Use clip gain or keyframes to even out loud and quiet words.", "Fade audio in and out at each cut point to avoid clicks.", "Add music underneath and lower it under speech."],
+      "drills": ["Level a three-minute interview so no sentence jumps out in volume.", "Add a music bed that sits at least 15 dB below the voice."],
+      "mastery": "A friend can listen on laptop speakers without adjusting volume or hearing clicks at any cut.",
+      "mistakes": ["Clipping the master track into red.", "Music so loud that speech needs effort."]
+    },
+    {
+      "id": "export-delivery", "name": "Export and Delivery", "tier": 1, "requires": ["basic-cuts"], "hours": 2,
+      "summary": "Render a file that looks right and plays everywhere.",
+      "steps": ["Export H.264 in an MP4 container at your sequence resolution and frame rate.", "Choose a sensible bitrate for the platform, for example 8 to 16 Mbps for 1080p.", "Watch the export from start to finish before sending it.", "Keep a high-quality master export for archive."],
+      "drills": ["Export the same clip at three bitrates and compare file size and quality.", "Check one export on a phone and a TV."],
+      "mastery": "You can export a file with correct aspect, frame rate and audio that plays on any device you try.",
+      "mistakes": ["Exporting at a different frame rate to the source.", "Not watching the final file before delivering it."]
+    },
+    {
+      "id": "pacing-rhythm", "name": "Pacing and Rhythm", "tier": 2, "requires": ["shortcuts-workflow"], "hours": 8,
+      "summary": "Control how long each shot stays on screen so the edit feels natural instead of draggy or frantic.",
+      "steps": ["Cut out the first and last second of most shots; start late and leave early.", "Vary shot length: let key moments breathe and rush the minor ones.", "Cut on action so movement carries the eye across the edit.", "Watch the edit without sound to check the visual rhythm works alone."],
+      "drills": ["Tighten a three-minute edit to two minutes without losing information.", "Cut a sequence to a metronome beat, then to a looser one."],
+      "mastery": "A viewer can watch your two-minute edit and never feel it dragged or rushed.",
+      "mistakes": ["Keeping every shot as long as it was filmed.", "Cutting at the same interval throughout."]
+    },
+    {
+      "id": "j-l-cuts", "name": "J-Cuts and L-Cuts", "tier": 2, "requires": ["pacing-rhythm", "audio-basics"], "hours": 4,
+      "summary": "Let audio lead or trail the picture so conversations and scenes flow smoothly.",
+      "steps": ["Unlink audio from video on a dialogue clip.", "For a J-cut, start the next clip's audio under the end of the current picture.", "For an L-cut, keep the current audio running over the start of the next picture.", "Add a short crossfade to smooth the audio join."],
+      "drills": ["Cut a two-person conversation using only J and L cuts for every change of speaker.", "Add one L-cut to a b-roll montage so narration carries over the cut."],
+      "mastery": "Your dialogue scene shows reaction shots while the other person is still speaking, with no audible jump.",
+      "mistakes": ["Cutting picture and sound at the same frame every time.", "Forgetting to crossfade the audio join."]
+    },
+    {
+      "id": "broll-coverage", "name": "B-Roll and Cutaways", "tier": 2, "requires": ["pacing-rhythm"], "hours": 5,
+      "summary": "Cover jump cuts and illustrate narration with supporting shots.",
+      "steps": ["Mark good b-roll while logging and keep it in its own bin.", "Lay narration or interview first, then cover it with relevant shots.", "Hold each cutaway 2 to 5 seconds and match it to what is said.", "Use a cutaway to hide a trimmed pause or mistake in an interview."],
+      "drills": ["Cover a 90-second interview with at least eight b-roll shots, each relevant to the words.", "Remove an 'um' from an interview and hide the cut with b-roll."],
+      "mastery": "A talking-head piece shows no visible jump cuts and the visuals always match the spoken topic.",
+      "mistakes": ["Using generic filler that has no link to the words.", "Cutting away from the speaker at the emotional peak."]
+    },
+    {
+      "id": "transitions-titles", "name": "Transitions and Titles", "tier": 2, "requires": ["shortcuts-workflow"], "hours": 4,
+      "summary": "Use simple transitions and readable titles that serve the story.",
+      "steps": ["Default to hard cuts; use dissolves for time passing and fades for beginnings and endings.", "Keep titles inside the title-safe area with strong contrast.", "Pick one or two fonts and use them consistently.", "Hold on-screen text long enough to be read twice."],
+      "drills": ["Create a lower third and reuse it through a project as a saved preset.", "Re-edit a clip replacing every fancy transition with a plain cut and compare."],
+      "mastery": "Your video uses consistent title styling and transitions only where they have a reason.",
+      "mistakes": ["Applying a different flashy transition at every cut.", "Putting white text over bright footage with no backing."]
+    },
+    {
+      "id": "audio-cleanup", "name": "Audio Cleanup and Mixing", "tier": 2, "requires": ["audio-basics"], "hours": 8,
+      "summary": "Use EQ, compression and noise reduction to make rough recordings sound polished.",
+      "steps": ["Remove low rumble with a high-pass filter around 80 Hz on voices.", "Apply light noise reduction and check it does not make the voice sound watery.", "Use gentle compression, for example 2:1 to 3:1, to even out speech.", "Set final loudness near -14 LUFS for online or the platform's target."],
+      "drills": ["Clean up a recording made in a noisy room and compare A/B.", "Measure loudness of three of your videos and bring them to the same level."],
+      "mastery": "Your voice track sounds natural, consistent and at the target loudness with the music mixed under it.",
+      "mistakes": ["Over-applying noise reduction until the voice sounds robotic.", "Mixing only on headphones."]
+    },
+    {
+      "id": "speed-ramps-keyframes", "name": "Keyframes and Speed Changes", "tier": 2, "requires": ["transitions-titles"], "hours": 5,
+      "summary": "Animate position, scale and opacity over time and change clip speed smoothly.",
+      "steps": ["Add keyframes for scale and position to make a slow push-in.", "Use easing so motion starts and stops gently.", "Change speed with a constant percentage or a ramp.", "Use optical flow or frame blending for slow motion only on footage shot at a high frame rate."],
+      "drills": ["Make a 10-second push-in that starts and ends with eased motion.", "Create a speed ramp from 100 percent to 25 percent and back."],
+      "mastery": "A speed ramp and a keyframed move in your edit both look smooth with no stutter or jolt.",
+      "mistakes": ["Slowing 24 fps footage to 25 percent and accepting the stutter.", "Linear keyframes that start and stop abruptly."]
+    },
+    {
+      "id": "story-structure", "name": "Story Structure in the Edit", "tier": 3, "requires": ["broll-coverage", "j-l-cuts"], "hours": 15,
+      "summary": "Build a beginning, middle and end from raw material, finding the story in the footage rather than the shot list.",
+      "steps": ["Log footage and pull selects: the best take of every moment.", "Write a paper edit or outline of the beats before cutting.", "Build the story with the strongest material first, then reorder until the structure works.", "Cut ruthlessly: remove any scene that does not move the story forward."],
+      "drills": ["Turn 30 minutes of footage into a three-minute story with a clear arc.", "Show a cut to someone and ask them to retell the story; compare with your intention."],
+      "mastery": "A viewer who has not seen the footage can retell your story's start, turn and ending accurately.",
+      "mistakes": ["Keeping a favourite shot that does not serve the story.", "Starting with the full chronological order instead of the strongest hook."]
+    },
+    {
+      "id": "interview-editing", "name": "Interview and Documentary Editing", "tier": 3, "requires": ["story-structure"], "hours": 12,
+      "summary": "Craft clean, honest narrative from long interviews.",
+      "steps": ["Transcribe or use auto-transcript to find the key quotes.", "Build a selects timeline of the strongest answers.", "Join quotes in an order that makes a point, keeping meaning intact.", "Cover joins with b-roll and use room tone to bridge pauses."],
+      "drills": ["Cut a 20-minute interview to a three-minute piece.", "Re-order two answers and check the meaning is unchanged."],
+      "mastery": "Your three-minute interview piece flows as a continuous argument and the speaker confirms it represents their view.",
+      "mistakes": ["Splicing words in a way that changes what the person meant.", "Removing room tone so pauses sound dead."]
+    },
+    {
+      "id": "multicam-sync", "name": "Multicam and Audio Sync", "tier": 3, "requires": ["j-l-cuts"], "hours": 8,
+      "summary": "Synchronise several cameras and a separate recorder and cut between them.",
+      "steps": ["Sync clips by waveform or a clapper mark.", "Create a multicam clip and verify sync at start and end.", "Cut live through the angles while the clip plays.", "Refine the cuts afterwards, switching on speaker changes and reactions."],
+      "drills": ["Sync two cameras and an external audio file for a ten-minute talk.", "Check for drift at the end and fix it."],
+      "mastery": "A multi-angle talk of ten minutes stays in sync from start to end and switches angles at sensible moments.",
+      "mistakes": ["Not checking sync at the end of a long clip.", "Switching angles at random rather than with the speaker."]
+    },
+    {
+      "id": "colour-correction", "name": "Colour Correction Basics", "tier": 3, "requires": ["transitions-titles"], "hours": 12,
+      "summary": "Fix exposure and white balance using scopes, and match shots to each other.",
+      "steps": ["Use the waveform to set black and white levels.", "Adjust white balance with the vectorscope so skin tones sit on the skin-tone line.", "Match shots from different cameras or times of day.", "Apply a look only after all shots are balanced."],
+      "drills": ["Match five shots from different lighting conditions so they cut together.", "Correct a flat log clip to a natural look."],
+      "mastery": "Shots cut together with no visible change in exposure or colour cast, confirmed on the scopes.",
+      "mistakes": ["Grading by eye on an uncalibrated screen only.", "Applying a look before fixing exposure."]
+    },
+    {
+      "id": "motion-graphics", "name": "Motion Graphics and Compositing", "tier": 3, "requires": ["speed-ramps-keyframes"], "hours": 15,
+      "summary": "Build animated titles, lower thirds and simple composites with masks and green screen.",
+      "steps": ["Animate text with keyframes and easing in the edit or a tool like After Effects or Fusion.", "Use masks and tracking to attach a graphic to a moving subject.", "Key green screen with a clean matte and spill suppression.", "Export reusable templates."],
+      "drills": ["Build an animated lower third template from scratch.", "Key a green-screen clip and place it over a background with edges clean."],
+      "mastery": "You can track a graphic to a moving object and key a green-screen subject with no visible fringing.",
+      "mistakes": ["Overcomplicating animation until it distracts.", "Heavy keying on poorly lit green screen footage."]
+    },
+    {
+      "id": "sound-design", "name": "Sound Design", "tier": 4, "requires": ["audio-cleanup", "story-structure"], "hours": 20,
+      "summary": "Layer ambience, effects and music to build emotion and space.",
+      "steps": ["Add room tone and ambience under every scene to glue cuts together.", "Layer foley or effects on key actions.", "Use music edits and crossfades so music follows the scene's shape.", "Use silence and dynamics deliberately for contrast."],
+      "drills": ["Re-score a one-minute silent scene with ambience, effects and music, then compare to the original.", "Mix a scene to -23 LUFS and then to -14 and note the difference."],
+      "mastery": "A viewer with their eyes closed can tell where a scene is set and what is happening.",
+      "mistakes": ["Wall-to-wall music with no dynamics.", "Effects that are louder than dialogue."]
+    },
+    {
+      "id": "advanced-grading", "name": "Creative Colour Grading", "tier": 4, "requires": ["colour-correction"], "hours": 20,
+      "summary": "Use nodes, secondaries and LUTs to give a project a deliberate look.",
+      "steps": ["Work on a node tree: correction first, then look, then finishing.", "Use secondaries and power windows to isolate skin, sky or objects.", "Apply LUTs for log conversion and tune them rather than accepting defaults.", "Check the grade on different screens and with the scopes."],
+      "drills": ["Create two different looks for the same scene.", "Grade a 3-minute piece with a consistent look across 20 shots."],
+      "mastery": "Your graded piece has a consistent look, natural skin tones and holds up on a phone and a calibrated monitor.",
+      "mistakes": ["Crushing blacks until detail is lost.", "Pushing skin tones to an unnatural hue."]
+    },
+    {
+      "id": "proxy-performance", "name": "Proxies and Large Project Management", "tier": 4, "requires": ["multicam-sync"], "hours": 10,
+      "summary": "Keep long, heavy projects responsive and recoverable.",
+      "steps": ["Generate proxy files for 4K or high-bitrate footage and toggle them as needed.", "Use nested sequences and adjustment layers to keep timelines tidy.", "Colour-label clips and use markers to navigate.", "Set up backups and project archiving."],
+      "drills": ["Edit a 4K project on proxies and relink to originals for export.", "Archive a finished project into a self-contained folder."],
+      "mastery": "A 30-minute 4K project plays back smoothly while editing and exports with originals relinked.",
+      "mistakes": ["Exporting while still linked to low-resolution proxies.", "Never backing up project files."]
+    },
+    {
+      "id": "pro-pipeline", "name": "Collaborative Pipeline", "tier": 4, "requires": ["proxy-performance", "advanced-grading"], "hours": 15,
+      "summary": "Round-trip projects between editor, colourist and sound mixer.",
+      "steps": ["Lock picture before sending to colour and sound.", "Export an XML, AAF or EDL and check it reconforms correctly.", "Deliver stems and a reference video to the audio mixer.", "Keep a version log and naming convention."],
+      "drills": ["Send a timeline to a colour tool and back, verifying every cut matches.", "Create a delivery package with master, captions and stems."],
+      "mastery": "A project round-trips between two applications with every cut, clip and grade intact.",
+      "mistakes": ["Making edits after locking picture without telling others.", "Mismatched frame rates between applications."]
+    },
+    {
+      "id": "invisible-editing", "name": "Invisible Editing and Continuity", "tier": 5, "requires": ["story-structure", "sound-design"], "hours": 40,
+      "summary": "Edit so that the audience never notices the cuts, only the story.",
+      "steps": ["Cut on action, eyeline and emotion so each edit feels motivated.", "Respect the 180-degree rule and match eyelines and screen direction.", "Use matched cuts, match-on-action and sound bridges.", "Study scenes you admire shot by shot and rebuild them from raw footage."],
+      "drills": ["Cut a conversation scene with three different edits and compare their emotional effect.", "Recreate a scene from a film you admire from the raw coverage."],
+      "mastery": "Test viewers describe the story and characters but cannot recall any cut points in your scene.",
+      "mistakes": ["Cutting for variety instead of motivation.", "Crossing the line without a reason."]
+    },
+    {
+      "id": "signature-style", "name": "Developing a Signature Style", "tier": 5, "requires": ["invisible-editing", "advanced-grading"], "hours": 60,
+      "summary": "Make deliberate stylistic choices in rhythm, sound and colour that make your work recognisable.",
+      "steps": ["Analyse the editors and filmmakers you admire and identify specific techniques.", "Experiment with unusual rhythms, sound transitions and visual motifs.", "Build a personal portfolio piece that applies your chosen style.", "Collect feedback and refine."],
+      "drills": ["Produce three pieces in different genres, each with a consistent personal touch.", "Show a cut to five viewers and ask which of your pieces they could recognise."],
+      "mastery": "Viewers can identify your work from a short clip based on style alone.",
+      "mistakes": ["Copying surface effects without understanding why they work.", "Using the same trick everywhere."]
+    },
+    {
+      "id": "edit-for-clients", "name": "Professional Delivery and Feedback", "tier": 5, "requires": ["pro-pipeline", "story-structure"], "hours": 40,
+      "summary": "Manage briefs, revisions and deadlines like a working editor.",
+      "steps": ["Clarify the brief, audience and deliverables before the first cut.", "Present a rough cut for story feedback before polishing.", "Interpret notes: fix the underlying problem rather than the literal suggestion.", "Deliver on time with the right formats, captions and archive."],
+      "drills": ["Run a complete mock client project from brief to delivery in one week.", "Turn a vague note into a specific change and confirm it solves the problem."],
+      "mastery": "You deliver a paid or mock-client piece on schedule within two rounds of revisions.",
+      "mistakes": ["Polishing before story approval.", "Taking notes personally or implementing them blindly."]
+    }
+  ]
+}

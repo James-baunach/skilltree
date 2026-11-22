@@ -1,0 +1,174 @@
+{
+  "hobby": "djing",
+  "nodes": [
+    {
+      "id": "gear-hearing", "name": "Gear and Hearing Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Know your controller or decks and set levels so you don't damage your hearing.",
+      "steps": ["Identify decks, mixer, channel faders, crossfader, EQ and headphone cue on your gear.","Connect to speakers through the master output and headphones through the cue output.","Keep monitor and headphone volumes low; take a break every hour.","Use earplugs designed for music at loud venues."],
+      "drills": ["Label every control by function without help.","Set master and headphone volumes to a comfortable level."],
+      "mastery": "You can set up gear, route audio and explain what each control does.",
+      "mistakes": ["Driving headphones very loud to hear over the room."]
+    },
+    {
+      "id": "library-prep", "name": "Building and Tagging a Library", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Collect good quality tracks and organise them with tags, ratings and playlists.",
+      "steps": ["Buy or download tracks as WAV, AIFF or high-bitrate MP3 from legal stores.","Tag genre, BPM, key and energy.","Analyse the files in your software for beatgrids.","Make playlists by mood and energy."],
+      "drills": ["Tag and rate 50 tracks.","Make a playlist for a warm-up hour."],
+      "mastery": "You have an organised library of at least 100 analysed tracks.",
+      "mistakes": ["Using low-quality rips with poor sound."]
+    },
+    {
+      "id": "cue-headphones", "name": "Cueing and Headphones", "tier": 1, "requires": ["gear-hearing"], "hours": 3,
+      "summary": "Preview a track in the headphones before it goes to the speakers.",
+      "steps": ["Press the cue button on the channel to route it to the headphones.","Set a cue point at the first beat of a phrase.","Use the cue-mix control to blend the master and cue signals.","Practise starting a track from the cue point."],
+      "drills": ["Set cue points on ten tracks.","Start a track at its cue from a paused state, on the beat, ten times."],
+      "mastery": "You can cue a track, start it on the beat and monitor it in the headphones alone.",
+      "mistakes": ["Starting tracks without cueing, creating an off-beat start."]
+    },
+    {
+      "id": "faders-eq", "name": "Faders, EQ and Crossfader", "tier": 1, "requires": ["gear-hearing"], "hours": 3,
+      "summary": "Control volume and tone for each channel using faders and EQ knobs.",
+      "steps": ["Learn what the low, mid and high EQ knobs do.","Use the channel fader and gain to match volume.","Keep the master level peaking just below the red.","Use the crossfader to move between decks."],
+      "drills": ["Fade between two tracks using only faders.","Play with EQ to make the bass drop out and return."],
+      "mastery": "You can balance two tracks by volume and EQ with the master in the green.",
+      "mistakes": ["Letting the master clip into the red."]
+    },
+    {
+      "id": "bpm-grid", "name": "BPM and Beatgrid", "tier": 1, "requires": ["library-prep"], "hours": 3,
+      "summary": "Understand tempo, bars and phrases so you know where a mix can start.",
+      "steps": ["Count beats in fours and bars in groups of eight or sixteen.","Identify the phrases where a track starts or changes.","Check beatgrid alignment in software.","Learn typical tempos by genre."],
+      "drills": ["Count the phrases in ten tracks.","Fix a wrong beatgrid on two tracks."],
+      "mastery": "You can count bars and phrases of a track and mark the start of each section.",
+      "mistakes": ["Trusting auto beatgrids on tracks with tempo changes."]
+    },
+    {
+      "id": "beatmatch", "name": "Beatmatching by Ear", "tier": 2, "requires": ["cue-headphones","bpm-grid"], "hours": 25,
+      "summary": "Match the tempo of two tracks with the pitch fader and nudging, without sync.",
+      "steps": ["Start with tracks at similar BPM.","Play one in the speakers and cue the other in headphones.","Move the pitch fader until the beats stay together.","Nudge or touch the jog wheel to correct drift."],
+      "drills": ["Beatmatch two tracks for 32 bars without drift, ten times.","Repeat with a 4 BPM gap."],
+      "mastery": "You can beatmatch two tracks by ear and hold them together for 64 bars.",
+      "mistakes": ["Changing the pitch and the jog at the same time.","Relying on sync and never learning to hear it."]
+    },
+    {
+      "id": "phrasing", "name": "Phrasing and Structure", "tier": 2, "requires": ["bpm-grid","faders-eq"], "hours": 10,
+      "summary": "Start and end tracks on phrase boundaries so mixes feel natural.",
+      "steps": ["Identify the intro, verse, drop and outro.","Start the new track at the end of a phrase of the old.","Mix when the outgoing track has an outro or breakdown.","Count out loud."],
+      "drills": ["Mix ten pairs of tracks on 16 or 32 bar boundaries.","Mark the structure of five tracks."],
+      "mastery": "Your mixes begin and end on phrase boundaries without clashing sections.",
+      "mistakes": ["Mixing mid-phrase so vocal and breakdowns collide."]
+    },
+    {
+      "id": "eq-blending", "name": "EQ Blending", "tier": 2, "requires": ["beatmatch","faders-eq"], "hours": 12,
+      "summary": "Swap the bass between tracks and blend mids and highs for a smooth transition.",
+      "steps": ["Cut the low EQ on the incoming track.","Bring the incoming track in over the outgoing.","Swap the bass at the phrase change.","Check that only one track has bass at a time."],
+      "drills": ["Do ten bass swaps and listen for muddy low end.","Do a long blend over 32 bars."],
+      "mastery": "You can blend two tracks for 32 bars with no clash in the low end.",
+      "mistakes": ["Both basslines playing together, causing mud and clipping."]
+    },
+    {
+      "id": "key-mixing", "name": "Harmonic Mixing", "tier": 2, "requires": ["library-prep","beatmatch"], "hours": 8,
+      "summary": "Choose tracks whose keys are compatible so melodic parts blend instead of clashing, using the Camelot wheel or a key-detection tool.",
+      "steps": ["Analyse your library with key-detection software and write the key (for example 8A or A minor) into the file's tag or cue.","On the Camelot wheel, mix tracks with the same number, one number up or down, or the same number switched between A and B (minor to relative major).","Keep long blends within harmonic matches, and use short cuts or drum-only sections to go to a distant key.","Use key lock (master tempo) when you pitch fader changes more than about 3 to 4 percent, and be aware that it can add artifacts.","Trust your ears: if a harmonic blend sounds sour, shorten it or swap the bass out."],
+      "drills": ["Tag 50 tracks with their Camelot key and check the results by ear.","Mix three compatible-key tracks in a 10-minute mix with long blends.","Do one deliberate clash and one clean blend and compare them."],
+      "mastery": "You play a 20-minute set where every long melodic blend is harmonically compatible and you can explain each choice using the key numbers.",
+      "mistakes": ["Trusting software keys without checking by ear.","Long blending of tracks with clashing keys.","Over-relying on key lock at large pitch shifts."]
+    },
+    {
+      "id": "hot-cues-loops", "name": "Hot Cues and Loops", "tier": 2, "requires": ["cue-headphones","phrasing"], "hours": 6,
+      "summary": "Set cue points and loops so you can jump to the best part of a track, extend sections and keep the mix on the beat.",
+      "steps": ["Set a hot cue at the first beat of the intro, the first drop, the breakdown and the outro, and name or colour them consistently.","Check each cue is exactly on a downbeat by listening to it on repeat, and turn on quantise so cues snap to the grid.","Use a 4-, 8- or 16-beat loop on a drum break or intro to extend a mix, then release the loop on the first beat of a new phrase.","Use cues to jump back and repeat a phrase if you are early or late for the next section.","Use a loop roll sparingly at the end of a phrase for a build."],
+      "drills": ["Set and colour-code 5 cues on 20 tracks and test each.","Extend a 16-bar intro with an 8-beat loop and release it on the downbeat.","Do a 5-minute mix using only hot cues to jump between sections."],
+      "mastery": "You set accurate hot cues on 10 tracks and use a loop to extend an intro by 16 bars, releasing it exactly on the phrase with no off-beat jump.",
+      "mistakes": ["Setting cues slightly off the beat.","Releasing a loop mid-phrase.","Overusing loop rolls so every transition sounds the same."]
+    },
+    {
+      "id": "transitions", "name": "Transition Toolbox", "tier": 3, "requires": ["eq-blending","hot-cues-loops"], "hours": 25,
+      "summary": "Move between tracks using a small set of techniques, such as a long blend, a filter sweep, an echo-out or a hard cut, and pick the one that fits the music.",
+      "steps": ["Long EQ blend: bring the incoming track in with the bass fader down, swap the basslines over 16 to 32 beats, and ease out the old track.","Filter sweep: use a high-pass or low-pass filter on the outgoing track while the next one comes in.","Echo-out: engage the echo on the last beat of a phrase, take the fader down and bring in the next track on the downbeat.","Hard cut or backspin: cut on the first beat of a phrase to go between very different tempos or genres.","Choose the transition by what is happening in each track: use long blends for steady grooves and cuts for breaks."],
+      "drills": ["Perform each of the four transitions five times with the same two tracks.","Mix a 20-minute set using a different transition between every pair.","Record a transition and mark the exact bar where the swap happens."],
+      "mastery": "You perform four distinct transitions cleanly on the phrase, without clashing basslines, and explain when you would use each.",
+      "mistakes": ["Playing two basslines at once, which muddies the mix.","Starting a transition mid-phrase.","Using the same transition every time."]
+    },
+    {
+      "id": "effects", "name": "Using Effects", "tier": 3, "requires": ["eq-blending"], "hours": 10,
+      "summary": "Use effects as seasoning: filter, echo, reverb and flanger on selected moments to build or release energy.",
+      "steps": ["Learn what each effect does: a filter removes highs or lows, echo repeats the sound, reverb adds space, and flanger sweeps with a jet-like sound.","Set the effect time to the track's beat (for example, echo at 1/2 or 1/4 beat) and keep the wet/dry mix low at first.","Apply an effect on the last bar before a drop, and turn it off exactly on the downbeat of the new phrase.","Use one effect at a time until you can control the level, then combine two.","Listen back and delete the effects that did not add anything."],
+      "drills": ["Use only a filter sweep to enter every new track in a 10-minute mix.","Do a build with echo on the last 4 bars of a phrase and cut it on the drop.","Record one set with and one without effects and compare."],
+      "mastery": "You use two different effects in a 15-minute mix, each timed to a phrase boundary and each clearly improving the transition.",
+      "mistakes": ["Leaving an effect on after the phrase ends.","Using effects on every transition.","Setting the wet level too high so the track is washed out."]
+    },
+    {
+      "id": "track-selection", "name": "Track Selection and Energy", "tier": 3, "requires": ["phrasing","key-mixing"], "hours": 20,
+      "summary": "Pick the next track so the set holds energy, keeps the genre, and fits the key and the mood of the room.",
+      "steps": ["Sort your library by energy (rate from 1 to 10) and by genre or mood in playlists.","Choose the next track from tracks within one or two energy points, a compatible key and similar tempo (within about 4 to 6 bpm for a long blend).","Build an arc: start lower, build to a peak, and drop the energy deliberately so the next peak feels bigger.","Prepare a safe set of 10 tracks that reliably work and a few risky ones for the right moment.","Review your recorded sets and note which choices worked."],
+      "drills": ["Rate 100 tracks 1 to 10 in energy and place them in playlists.","Plan a 45-minute set on paper with energy numbers per track.","Play a set and write down where energy dipped."],
+      "mastery": "You plan and play a 45-minute set in which the energy curve follows your plan and no track clashes in key or mood.",
+      "mistakes": ["Playing all the biggest tracks first.","Ignoring tempo and key.","Having no plan for energy."]
+    },
+    {
+      "id": "record-mix", "name": "Recording a Mix", "tier": 3, "requires": ["transitions","track-selection"], "hours": 15,
+      "summary": "Record a mix to a standard you can share, check it critically and iterate on what you hear.",
+      "steps": ["Plan 60 minutes with a clear arc, and rehearse the hard transitions beforehand.","Set recording levels so the loudest peaks stay below 0 dB (aim for about -6 dB peaks on the master), and avoid red on the channel meters.","Record in a single take, and keep going if you make a small error, as listeners often do not notice.","Listen back on headphones and speakers, noting timestamps for clashing, dropped energy and clipped parts.","Re-record or edit and upload with a tracklist and tags."],
+      "drills": ["Record a 30-minute mix and write five timestamped notes.","Compare the levels of the first and last tracks to check consistency.","Share a mix with two people and ask for one thing to change."],
+      "mastery": "You record and share an hour-long mix with no clipping, a clear arc and a tracklist, after correcting at least three problems found on playback.",
+      "mistakes": ["Recording with the master level in the red.","Stopping and restarting at each small error.","Releasing a mix without listening back."],
+      "partyTrick": 60
+    },
+    {
+      "id": "club-gear", "name": "Club Gear: CDJs and Vinyl", "tier": 3, "requires": ["beatmatch","hot-cues-loops"], "hours": 20,
+      "summary": "Play confidently on standard club equipment (CDJs, a rotary or club mixer, or vinyl turntables) with unfamiliar settings.",
+      "steps": ["Learn the standard layout of a pro CDJ and mixer: browse, load, cue, play, and the EQ, filter and channel faders.","Prepare a USB drive with tracks exported in the player's own format (for example, rekordbox) and a backup drive in a safe format.","Arrive early to check the booth, set headphone and master levels (with the gain staging so channel meters peak in the green or at about 0 dB) and test the monitors.","Set the pitch range, quantise and sync features to your preference, and test them before the doors open.","For vinyl, check the needle, balance the tonearm and cue by hand, and keep records clean."],
+      "drills": ["Practise on a club-style setup for 3 hours before a gig.","Export a 2-hour set to a USB and test it on a different player.","Practise cueing a record in under 10 seconds."],
+      "mastery": "On unfamiliar club gear you set up in 10 minutes, load from USB and mix three tracks without errors.",
+      "mistakes": ["Arriving with an unprepared USB.","Setting gain too high and clipping the master.","Not testing headphones and monitors."]
+    },
+    {
+      "id": "crowd-reading", "name": "Reading the Crowd", "tier": 4, "requires": ["track-selection","transitions"], "hours": 30,
+      "summary": "Watch the room and adjust track, energy and tempo to what the audience is doing, not what you had planned.",
+      "steps": ["Watch for signs of engagement: heads nodding, people moving to the floor, phones out, or people leaving the dance floor.","Test the crowd with a track one energy level higher or a familiar bridge, and watch the response over 30 to 60 seconds.","Drop the energy or switch genre if the floor clears, and bring the energy up in steps rather than all at once.","Know the audience type and time of night: warm-up sets need restraint, and peak time can take bigger tracks.","Keep a short note of the tracks that got big reactions for later."],
+      "drills": ["Play a 1-hour set to friends and record the dance floor numbers every 10 minutes.","Prepare three tracks that are safe bets for a floor that is emptying.","Sit in the crowd at another DJ's set and write down energy changes."],
+      "mastery": "In a live set you change your plan at least twice based on the crowd and the dance floor is fuller at the end than at the start.",
+      "mistakes": ["Playing a fixed playlist regardless of the room.","Peaking in the first hour.","Playing only tracks you like."]
+    },
+    {
+      "id": "live-remix", "name": "Live Remixing and Layering", "tier": 4, "requires": ["effects","hot-cues-loops"], "hours": 30,
+      "summary": "Layer acapellas, loops and samples over tracks in key and on the grid, to create new combinations in real time.",
+      "steps": ["Prepare acapellas and instrumental loops in the key and tempo of the track you plan to layer over.","Sync the loops and load them to the deck or sampler pads, setting cue points on downbeats.","Layer one element at a time: an acapella over a drum break, with the underlying vocal EQ'd out.","Use EQ to carve space: cut the lows on the acapella and the mid-range on the competing vocal.","Drop the layers out on the phrase boundary and keep your set moving."],
+      "drills": ["Layer an acapella over a track in the same key for 32 bars.","Prepare 10 samples on pads and trigger them on beat.","Practise a 4-deck set with two main tracks and two layers."],
+      "mastery": "You layer an acapella over an instrumental in key for 32 bars with EQ separation and no vocal clashes.",
+      "mistakes": ["Layering vocals that clash in key.","Leaving both vocals at full volume.","Overusing samples."]
+    },
+    {
+      "id": "turntablism", "name": "Scratching Basics", "tier": 4, "requires": ["club-gear","faders-eq"], "hours": 40,
+      "summary": "Control the record with the platter and crossfader to scratch rhythmically, using core moves such as the baby scratch, chirp and transform.",
+      "steps": ["Set the turntable's pitch to zero and the crossfader curve to sharp, and set the stylus weight to the cartridge's recommendation, with a scratch record or a marker on a sound.","Baby scratch: move the record forward and back with the crossfader open and a steady rhythm of 4 to 8 per bar.","Chirp: use a short forward push with the crossfader closed, opening it on the forward stroke, then back.","Transform: hold the record while you tap the crossfader on and off to create a stutter.","Practise each move with a metronome at 80 bpm, increasing by 5 bpm when you can play it cleanly for 2 minutes."],
+      "drills": ["Do 10 minutes of baby scratches at 80 bpm and increase by 5 bpm each week.","Record a 16-bar routine using three moves.","Practise crossfader taps at a slow tempo."],
+      "mastery": "You perform a 16-bar routine with baby, chirp and transform scratches in time with a beat and without skipping the needle.",
+      "mistakes": ["Gripping too hard so the record is jerky.","Setting the stylus weight too light so it jumps.","Starting fast before the moves are clean."]
+    },
+    {
+      "id": "headline-set", "name": "Headline Set", "tier": 5, "requires": ["crowd-reading","club-gear"], "hours": 80,
+      "summary": "Deliver a two-hour set with a deliberate arc, strong transitions and the control to handle problems calmly.",
+      "steps": ["Plan the arc: an opening 30 minutes to build, a 60-minute peak with two big moments, and a 30-minute cool-down or climax suited to the event.","Prepare 150 percent of the tracks you need, organised into crates by energy, with backups for each section.","Rehearse the set at least twice with a timer, noting the hardest transitions.","Have a recovery plan: a safe track and a quick cue if the equipment fails or a mix goes wrong.","Look after yourself: eat beforehand, drink water and wear hearing protection (musician's earplugs) during rehearsal and after the gig."],
+      "drills": ["Do two full-length rehearsals with a recording and notes.","Prepare crate lists with the energy rating of each track.","Practise a recovery by starting a track in a mock failure."],
+      "mastery": "You play a two-hour set with a clear arc, two peaks, a smooth finish and no unplanned silence, with someone external confirming that the room stayed engaged.",
+      "mistakes": ["Playing too many peak tracks too early.","Having no plan for a failed mix or an equipment fault.","Skipping hearing protection in rehearsal."]
+    },
+    {
+      "id": "genre-blending", "name": "Genre Blending", "tier": 5, "requires": ["live-remix","track-selection"], "hours": 60,
+      "summary": "Move between genres and tempos within a set with convincing links, using tempo bridges, shared elements and clear stylistic reasons.",
+      "steps": ["Find links: shared tempo (for example, 120 bpm to 120 bpm), half-time or double-time relationships (70 bpm to 140 bpm), or a shared sound or sample.","Plan the bridge track: choose a track that sits between two genres in tempo or sound, and use it to change from one to the other.","Change tempo gradually with pitch fader moves, or use a break or acapella to reset.","Test combinations at home and record the ones that work as a reusable list.","Keep the set cohesive: stay in a genre family for at least 3 tracks before moving."],
+      "drills": ["Find 5 pairs of tracks from different genres that blend well at a common tempo.","Do a half-time transition from 140 to 70 bpm.","Record a 30-minute mix through three genres and get feedback."],
+      "mastery": "You play a 30-minute set through three genres with smooth tempo changes and a listener says the links felt natural.",
+      "mistakes": ["Jumping genres without a bridge.","Shifting tempo too quickly.","Changing genre every track."]
+    },
+    {
+      "id": "brand-residency", "name": "Brand and Residency", "tier": 5, "requires": ["record-mix","headline-set"], "hours": 100,
+      "summary": "Grow a following and secure regular bookings by releasing mixes, building a presence and being a reliable professional.",
+      "steps": ["Define your sound and name, and put out a mix every month on platforms such as SoundCloud or Mixcloud with a clear title and tracklist.","Build a simple press kit: a short bio, a photo, a 60-minute mix and links, and send it to promoters and venues.","Approach a venue with a specific offer: for example, a weekly warm-up slot or a themed night.","Be reliable: arrive early, finish on time and be easy to work with, as repeat bookings come from conduct.","Track attendance, social stats and feedback to show your value."],
+      "drills": ["Release one mix a month for six months.","Send your press kit to 10 venues and log the replies.","Ask a promoter for feedback on one of your sets."],
+      "mastery": "You hold a regular slot (for example, monthly) at a venue, and you can show growth in listeners or attendance over three months.",
+      "mistakes": ["Releasing mixes with no tracklist or quality control.","Sending generic emails to promoters.","Being late or unprofessional."]
+    }
+  ]
+}

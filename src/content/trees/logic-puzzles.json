@@ -1,0 +1,181 @@
+{
+  "hobby": "logic-puzzles",
+  "nodes": [
+    {
+      "id": "sudoku-rules", "name": "Sudoku Rules and Scanning", "tier": 1, "requires": [], "hours": 2, "partyTrick": 10,
+      "summary": "Learn the grid and find easy placements by scanning rows, columns and boxes.",
+      "steps": ["Each row, column and 3x3 box must contain 1 to 9 exactly once.", "Scan for a digit that appears in many places and find where it can go in a box.", "Use cross-hatching: block off rows and columns to find the only square left.", "Count what is missing in a nearly full row, column or box."],
+      "drills": ["Solve three easy sudokus using only scanning and no pencil marks.", "Time an easy puzzle and aim to halve it within a week."],
+      "mastery": "You solve easy sudokus without pencil marks and without guessing.",
+      "mistakes": ["Guessing when a logical step exists.", "Writing a digit in the wrong box and not noticing."]
+    },
+    {
+      "id": "pencil-marks", "name": "Pencil Marks and Candidates", "tier": 1, "requires": ["sudoku-rules"], "hours": 3,
+      "summary": "Record the possible digits for each cell so you can see deductions.",
+      "steps": ["Write all candidates in each empty cell or use a solving app's auto-candidates.", "Update marks every time you place a digit.", "Look for cells with only one candidate (naked single).", "Look for digits that can go in only one cell of a unit (hidden single)."],
+      "drills": ["Solve two medium puzzles using singles only.", "Practise finding hidden singles in rows, columns and boxes in turn."],
+      "mastery": "You solve medium puzzles using only naked and hidden singles, with accurate candidates.",
+      "mistakes": ["Forgetting to update candidates after placing a digit.", "Looking only for hidden singles in boxes."]
+    },
+    {
+      "id": "kakuro-basics", "name": "Kakuro Basics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Fill white cells with digits 1 to 9 so each run sums to its clue, with no repeats in a run.",
+      "steps": ["Learn which sum clues have a single combination: for example 3 in two cells is 1 and 2, and 17 in two cells is 8 and 9.", "Start with runs that cross to constrain each other.", "Memorise common two-cell and three-cell combinations.", "Cross off impossible digits as you go."],
+      "drills": ["Write the unique combinations for two-cell and three-cell sums from memory.", "Finish a small 6x6 kakuro."],
+      "mastery": "You can complete a small kakuro using known combinations and intersection logic.",
+      "mistakes": ["Repeating a digit within a run.", "Ignoring that digits can repeat in different runs."]
+    },
+    {
+      "id": "nonogram-basics", "name": "Nonogram Basics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Reveal a picture by using the number clues for each row and column.",
+      "steps": ["Each number gives the length of a block of filled cells, in order, with at least one gap between blocks.", "Fill cells that must be filled by overlap, for example a 9 in a 10-cell line.", "Mark cells that must be empty with a cross.", "Work alternately between rows and columns."],
+      "drills": ["Finish three 10x10 puzzles.", "For ten lines, state which cells are certain before touching the grid."],
+      "mastery": "You can complete a 10x10 nonogram without guessing.",
+      "mistakes": ["Guessing instead of finding forced cells.", "Not marking empty cells, losing information."]
+    },
+    {
+      "id": "grid-puzzles", "name": "Simple Grid Logic Puzzles", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Try beginner versions of classic grid puzzles such as Hitori, Futoshiki and Minesweeper-style puzzles.",
+      "steps": ["Choose two puzzle types and read their rules carefully.", "Start with 5x5 grids.", "Look for forced moves from each rule separately.", "Work out what each rule excludes."],
+      "drills": ["Solve three 5x5 puzzles of one type.", "Explain the rules of one puzzle to someone else."],
+      "mastery": "You can solve small versions of two different grid puzzle types without hints.",
+      "mistakes": ["Skipping the rules and learning by guessing.", "Jumping to large grids too early."]
+    },
+    {
+      "id": "naked-pairs", "name": "Naked and Hidden Pairs", "tier": 2, "requires": ["pencil-marks"], "hours": 6,
+      "summary": "Use two cells sharing the same two candidates to eliminate those digits elsewhere.",
+      "steps": ["Find two cells in a unit that contain only the same two candidates: a naked pair.", "Remove those digits from all other cells in the unit.", "Find two digits that appear in only two cells of a unit: a hidden pair.", "Remove all other candidates from those two cells."],
+      "drills": ["Find ten naked pairs across different puzzles.", "Solve a hard puzzle with only singles and pairs."],
+      "mastery": "You solve puzzles that need pairs by spotting them within a minute.",
+      "mistakes": ["Eliminating candidates from the pair's own cells.", "Treating cells with three candidates as pairs."]
+    },
+    {
+      "id": "pointing-claiming", "name": "Pointing and Claiming", "tier": 2, "requires": ["pencil-marks"], "hours": 6,
+      "summary": "Use a digit confined to one line within a box to eliminate it elsewhere in that line, and vice versa.",
+      "steps": ["Find a box where a digit's candidates lie in a single row or column.", "Remove that digit from the rest of that row or column.", "Find a row where a digit's candidates lie in a single box.", "Remove that digit from the rest of the box."],
+      "drills": ["Find five pointing and five claiming examples in medium puzzles.", "Solve a medium puzzle using pointing and claiming plus singles."],
+      "mastery": "You identify pointing and claiming eliminations in a grid at a glance.",
+      "mistakes": ["Applying the elimination to the wrong unit.", "Confusing pointing with claiming."]
+    },
+    {
+      "id": "triples-quads", "name": "Triples and Quads", "tier": 2, "requires": ["naked-pairs"], "hours": 6,
+      "summary": "Extend pair logic to three or four cells sharing the same set of candidates.",
+      "steps": ["Find three cells whose candidates together contain only three digits.", "Eliminate those digits from the rest of the unit.", "Notice that triples need not have every digit in every cell.", "Look for hidden triples when three digits only appear in three cells."],
+      "drills": ["Find five naked triples in hard puzzles.", "Find one hidden triple."],
+      "mastery": "You can spot a naked triple in a hard puzzle and use it to progress.",
+      "mistakes": ["Requiring each cell in a triple to hold all three digits.", "Overlooking triples because the cells are not adjacent."]
+    },
+    {
+      "id": "killer-sudoku", "name": "Killer Sudoku", "tier": 2, "requires": ["pencil-marks", "kakuro-basics"], "hours": 10,
+      "summary": "Solve sudoku with cages that have sums and no repeated digits.",
+      "steps": ["Learn the sum combinations for cages of two, three and four cells.", "Use the 45 rule: every row, column and box sums to 45.", "Use innies and outies to deduce cells from cage totals.", "Cross-reference cages with ordinary sudoku rules."],
+      "drills": ["Complete an easy killer sudoku.", "Use the 45 rule to find a cell in a box where cages cross the boundary."],
+      "mastery": "You can solve a medium killer sudoku using combinations and the 45 rule.",
+      "mistakes": ["Forgetting that cage cells cannot repeat digits.", "Ignoring innies and outies."]
+    },
+    {
+      "id": "nonogram-advanced", "name": "Intermediate Nonogram Techniques", "tier": 2, "requires": ["nonogram-basics"], "hours": 8,
+      "summary": "Solve 20x20 grids using edge logic, glue and splitting.",
+      "steps": ["Use the edge rule: a block touching an edge cell must start there.", "Use glue: a cell filled next to a block extends it.", "Use splitting: crossed cells divide a line into separate regions.", "Check the line again after each change."],
+      "drills": ["Finish three 15x15 nonograms.", "Complete a 20x20 within 45 minutes."],
+      "mastery": "You solve 20x20 nonograms logically without trial and error.",
+      "mistakes": ["Not re-checking lines after changes.", "Starting at random places instead of high-information lines."]
+    },
+    {
+      "id": "x-wing", "name": "X-Wing and Swordfish", "tier": 3, "requires": ["pointing-claiming", "triples-quads"], "hours": 10,
+      "summary": "Use rectangular patterns of candidates to eliminate digits across rows and columns.",
+      "steps": ["Find a digit that appears as a candidate in exactly two cells in each of two rows, in the same two columns.", "Eliminate that digit from the rest of those two columns.", "Extend the idea to three rows and columns for a Swordfish.", "Try the same in columns with eliminations in rows."],
+      "drills": ["Find five X-Wings in hard puzzles.", "Solve a puzzle that needs an X-Wing."],
+      "mastery": "You find an X-Wing in a hard sudoku and make the correct eliminations.",
+      "mistakes": ["Accepting rectangles where a row has more than two candidates.", "Eliminating in the wrong direction."]
+    },
+    {
+      "id": "xy-wing", "name": "XY-Wing and Chains", "tier": 3, "requires": ["triples-quads"], "hours": 12,
+      "summary": "Use bivalue cells linked in a chain to eliminate a digit visible to both ends.",
+      "steps": ["Find a pivot cell with candidates XY that sees two cells holding XZ and YZ.", "Whichever digit the pivot takes, one wing becomes Z.", "Eliminate Z from cells that see both wings.", "Follow similar logic for longer chains of bivalue cells."],
+      "drills": ["Find five XY-Wings.", "Trace a chain of four bivalue cells and state the elimination."],
+      "mastery": "You identify and verify XY-Wings in expert puzzles and explain why the elimination holds.",
+      "mistakes": ["Eliminating cells that only see one wing.", "Choosing a pivot that is not bivalue."]
+    },
+    {
+      "id": "coloring", "name": "Colouring and Forcing Chains", "tier": 3, "requires": ["x-wing"], "hours": 12,
+      "summary": "Link strong links for a digit in two colours to find contradictions and eliminations.",
+      "steps": ["Pick a digit and mark every strong link, where it occurs exactly twice in a unit.", "Colour cells alternately along connected links.", "If two cells of one colour see each other, that colour is false.", "If a cell sees both colours, eliminate the digit from it."],
+      "drills": ["Apply simple colouring on a digit in three hard puzzles.", "Find a contradiction using colours."],
+      "mastery": "You solve a hard sudoku using single-digit colouring correctly.",
+      "mistakes": ["Linking cells that are not strong links.", "Mixing up the two colours across separate chains."]
+    },
+    {
+      "id": "variant-sudoku", "name": "Variant Sudoku", "tier": 3, "requires": ["killer-sudoku", "pointing-claiming"], "hours": 20,
+      "summary": "Solve sudoku with extra rules such as thermometers, arrows, German whispers or knight's-move restrictions.",
+      "steps": ["Read the rules carefully and write down what each constraint implies.", "Find the strongest constraint-and-given interplay first.", "Combine variant rules with standard sudoku logic.", "Use a ruleset-aware tool or site to check your solutions."],
+      "drills": ["Solve three puzzles of one variant.", "Solve a puzzle that mixes two variant rules."],
+      "mastery": "You can solve a classic variant puzzle that uses two or more extra rules without guessing.",
+      "mistakes": ["Overlooking a subtle rule.", "Applying standard logic only."]
+    },
+    {
+      "id": "pattern-library", "name": "Genre Library", "tier": 3, "requires": ["grid-puzzles", "nonogram-advanced"], "hours": 20,
+      "summary": "Build breadth across many puzzle families, such as Slitherlink, Masyu, Nurikabe and LITS.",
+      "steps": ["Learn the rules of a new genre from a reputable guide.", "Solve a few easy examples to find the core deductions.", "Keep a notebook of techniques for each genre.", "Rotate genres so you transfer ideas between them."],
+      "drills": ["Learn one new genre each month and solve five puzzles.", "Write a technique sheet for one genre."],
+      "mastery": "You can solve medium puzzles in at least five different genres.",
+      "mistakes": ["Attempting hard puzzles in a new genre before learning basics.", "Giving up after one failed puzzle."]
+    },
+    {
+      "id": "speed-solving", "name": "Speed Solving", "tier": 4, "requires": ["x-wing", "pencil-marks"], "hours": 40,
+      "summary": "Solve puzzles quickly through efficient scanning and minimal notation.",
+      "steps": ["Scan for singles in a fixed order to avoid duplicated looks.", "Only mark candidates when needed.", "Use the 'rule of 1' cross-checks to avoid errors.", "Time yourself and review the longest stalls."],
+      "drills": ["Solve a medium sudoku in under four minutes.", "Solve a hard sudoku in under 10 minutes."],
+      "mastery": "You regularly finish medium sudokus in under four minutes with no errors.",
+      "mistakes": ["Rushing and placing wrong digits.", "Using heavy notation on easy puzzles."]
+    },
+    {
+      "id": "advanced-patterns", "name": "Advanced Patterns", "tier": 4, "requires": ["xy-wing", "coloring"], "hours": 40,
+      "summary": "Use techniques such as unique rectangles, ALS chains and forcing nets on very hard puzzles.",
+      "steps": ["Learn unique rectangles, which assume a puzzle has a single solution.", "Learn almost locked sets and how they connect.", "Use a technique-aware solver to see which technique is needed and learn it.", "Re-solve puzzles after seeing the hint to internalise the pattern."],
+      "drills": ["Solve three very hard puzzles with a technique log.", "Find one unique rectangle in a puzzle."],
+      "mastery": "You solve a very hard sudoku using at least three advanced techniques and can explain each step.",
+      "mistakes": ["Using unique rectangle logic on puzzles without a unique solution.", "Jumping to forcing chains before simpler tools."]
+    },
+    {
+      "id": "constructing", "name": "Constructing Puzzles", "tier": 4, "requires": ["variant-sudoku", "pattern-library"], "hours": 40,
+      "summary": "Design puzzles that have unique solutions and a satisfying logical path.",
+      "steps": ["Build a valid solved grid for the puzzle type.", "Add clues and check for uniqueness with a solver.", "Aim for a clear first step and an interesting key deduction.", "Test it on others and refine."],
+      "drills": ["Create a 6x6 puzzle with a single solution.", "Create a variant puzzle that needs one key trick."],
+      "mastery": "You publish a unique-solution puzzle that others solve and enjoy.",
+      "mistakes": ["Not checking uniqueness.", "Too many clues that remove interest."]
+    },
+    {
+      "id": "logic-theory", "name": "Theory of Logic and Proof", "tier": 4, "requires": ["coloring", "pattern-library"], "hours": 40,
+      "summary": "Understand the logic behind puzzle techniques, so you can derive new ones.",
+      "steps": ["Study implications, contrapositives and proof by contradiction.", "Practise writing out why each technique is valid.", "Study how to model a puzzle as constraints.", "Try solving a puzzle by writing a simple solver in code."],
+      "drills": ["Write the proof of why an X-Wing works.", "Write a short backtracking solver for sudoku."],
+      "mastery": "You can derive a technique from first principles and implement a basic solver.",
+      "mistakes": ["Memorising patterns without understanding them.", "Writing a solver that does not detect multiple solutions."]
+    },
+    {
+      "id": "competition-solving", "name": "Competitive Solving", "tier": 5, "requires": ["speed-solving", "advanced-patterns"], "hours": 150,
+      "summary": "Compete in timed puzzle contests such as those run by national puzzle federations and the World Puzzle Federation.",
+      "steps": ["Practise a broad set of genres at contest difficulty.", "Learn contest scoring and when to skip a puzzle.", "Take online contests and review the results.", "Join a club or a team for training."],
+      "drills": ["Take part in three timed online contests.", "Review each failed puzzle after a contest."],
+      "mastery": "You complete a timed contest round and place in the top half of an online field.",
+      "mistakes": ["Spending too long on one puzzle.", "Leaving easy points to attempt hard puzzles first."]
+    },
+    {
+      "id": "teaching-puzzles", "name": "Teaching and Explaining", "tier": 5, "requires": ["advanced-patterns", "logic-theory"], "hours": 60,
+      "summary": "Explain a solving path clearly to others, written or on video.",
+      "steps": ["Solve a hard puzzle and write each step with the reasoning.", "Highlight cells and candidates in screenshots.", "Share it with other solvers and ask for feedback.", "Respond to questions and refine your explanations."],
+      "drills": ["Write a full walkthrough of one hard puzzle.", "Record a screen walkthrough of a solve."],
+      "mastery": "Another solver follows your written walkthrough and solves a similar puzzle on their own.",
+      "mistakes": ["Skipping the reason for a step.", "Using jargon without defining it."]
+    },
+    {
+      "id": "puzzle-design-master", "name": "Original Puzzle Design", "tier": 5, "requires": ["constructing", "logic-theory"], "hours": 120,
+      "summary": "Create an original puzzle type or a set of puzzles with a theme and a distinct solving path.",
+      "steps": ["Invent a rule set and test whether it generates interesting deductions.", "Write a solver to check for uniqueness and difficulty.", "Build a themed set with an increasing difficulty curve.", "Release it to solvers and collect feedback."],
+      "drills": ["Create ten puzzles of a new rule set with a difficulty curve.", "Collect solve times from five testers."],
+      "mastery": "A set of original puzzles is solved and enjoyed by people you do not know.",
+      "mistakes": ["Rules so complex that the puzzle has no elegant path.", "Publishing without testing."]
+    }
+  ]
+}

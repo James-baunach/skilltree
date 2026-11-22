@@ -1,0 +1,173 @@
+{
+  "hobby": "backpacking",
+  "nodes": [
+    {
+      "id": "shakedown-hike", "name": "Overnight Shakedown Trip", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Do a first one-night trip close to home to learn what you really need.",
+      "steps": ["Pick a short route of 5-8 km to a recognised campsite, within phone range.","Carry everything you would on a longer trip.","Note what you used, what you did not and what you missed.","Tell someone your route and return time."],
+      "drills": ["Complete one overnight within a few hours of home.","Write a list of three items to drop and three to add."],
+      "mastery": "You finish a one-night trip and can list what you will change in your pack.",
+      "mistakes": ["Choosing a route that is too long for a first trip.","Not telling anyone where you are going.","Taking duplicates of everything."]
+    },
+    {
+      "id": "pack-fit", "name": "Pack Fitting & Loading", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Choose and load a backpack so the weight sits on your hips.",
+      "steps": ["Get measured for torso length and try packs with weight in them.","Adjust hip belt, shoulder straps, load lifters and sternum strap in that order.","Put the heaviest items close to your back and between shoulder and hip height.","Keep rain gear and snacks reachable."],
+      "drills": ["Load and adjust the pack until you can walk 30 minutes with no pressure points.","Repack three times in different arrangements and compare comfort."],
+      "mastery": "Your loaded pack carries about 80% of its weight on your hips and does not sway when you walk.",
+      "mistakes": ["Buying a pack by size in litres alone.","Hanging gear on the outside.","Cinching straps without loosening the shoulder straps first."]
+    },
+    {
+      "id": "sleep-system", "name": "Sleep System", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Stay warm and comfortable overnight with a bag, pad and shelter layers.",
+      "steps": ["Choose a bag with a comfort rating below the lowest expected night temperature.","Use an insulated pad, since ground cold is the main heat loss.","Wear dry sleep clothes and a hat.","Eat something before bed and keep the bag lofted, not compressed all day."],
+      "drills": ["Test your bag in the garden on a cold night.","Compare two pads by sleeping on each."],
+      "mastery": "You sleep through a night at the expected low temperature without getting cold.",
+      "mistakes": ["Relying on the bag's limit rating.","Using a pad with no insulation.","Sleeping in damp clothes."]
+    },
+    {
+      "id": "leave-no-trace", "name": "Leave No Trace", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Follow the seven principles to protect the places you visit.",
+      "steps": ["Learn the seven principles: plan ahead, durable surfaces, dispose of waste, leave what you find, minimise fire impact, respect wildlife, be considerate.","Camp on durable surfaces and at established sites where they exist.","Pack out all rubbish, including food scraps.","Bury human waste in a cathole 15-20 cm deep, 60 m from water, or use a pack-out kit where required."],
+      "drills": ["Do a trip and leave no sign of your camp.","Check the local rules for waste before each trip."],
+      "mastery": "You leave a campsite looking as if nobody had been there, and can explain each principle.",
+      "mistakes": ["Washing dishes in a stream.","Burying rubbish.","Camping beside water."]
+    },
+    {
+      "id": "trail-food", "name": "Backpacking Food Planning", "tier": 1, "requires": ["shakedown-hike"], "hours": 6,
+      "summary": "Plan enough calories per day at a reasonable weight.",
+      "steps": ["Plan around 2,500-3,500 kcal per day depending on effort.","Aim for about 450-600 g of food per person per day.","Repackage food into zip bags and remove excess packaging.","Include a hot meal, snacks and an emergency day of food."],
+      "drills": ["Weigh and calorie-count a day's food before a trip.","Plan a 2-night menu with no cooking on day one lunch."],
+      "mastery": "You return from a trip with about one meal's food left, not hungry and not carrying a surplus.",
+      "mistakes": ["Packing only snacks and under-eating.","Bringing heavy tinned food.","Having no spare food."]
+    },
+    {
+      "id": "stove-water", "name": "Stove & Water Treatment", "tier": 2, "requires": ["trail-food"], "hours": 6,
+      "summary": "Cook safely and make water safe to drink.",
+      "steps": ["Practise lighting your stove at home and learn its fuel type.","Never cook inside a tent; keep it ventilated and away from sleeping bags.","Treat water with a filter, chemical tablets or boiling for at least one minute.","Carry a backup treatment method."],
+      "drills": ["Boil 500 ml and time it in the wind.","Filter two litres and clean the filter."],
+      "mastery": "You cook a hot meal and treat water without spilling fuel or contaminating the clean bottle.",
+      "mistakes": ["Cooking in the tent vestibule without ventilation.","Skipping treatment of clear water.","Mixing clean and dirty bottles."]
+    },
+    {
+      "id": "tent-pitch", "name": "Tent & Site Selection", "tier": 2, "requires": ["sleep-system","leave-no-trace"], "hours": 8,
+      "summary": "Choose a safe site and pitch quickly in wind and rain.",
+      "steps": ["Choose flat, durable ground away from water, dead branches and low spots.","Stake out the corners first, then guylines taut.","Orient the door away from the wind.","Practise pitching at home in under 10 minutes."],
+      "drills": ["Pitch your tent in the dark with a headlamp.","Move a pitch twice to find the best spot."],
+      "mastery": "You pitch your tent correctly in under 10 minutes in a breeze.",
+      "mistakes": ["Pitching in a dry stream bed.","Loose guylines that flap.","Camping under dead trees."]
+    },
+    {
+      "id": "weather-layers", "name": "Layering & Weather", "tier": 2, "requires": ["shakedown-hike"], "hours": 8,
+      "summary": "Manage temperature and rain with a three-layer system.",
+      "steps": ["Use a base layer, an insulating layer and a waterproof shell.","Add or remove layers before you overheat or chill.","Read the forecast, including wind and freezing level.","Keep a dry set of clothes for camp."],
+      "drills": ["Hike in showery weather and adjust layers 3 times.","Check the forecast before every trip and compare to what happened."],
+      "mastery": "You remain comfortable through a day of changing weather without sweating through your layers.",
+      "mistakes": ["Wearing cotton.","Not adjusting until you are cold.","Ignoring wind chill."]
+    },
+    {
+      "id": "map-compass", "name": "Map & Compass Navigation", "tier": 2, "requires": ["shakedown-hike"], "hours": 10,
+      "summary": "Navigate a route with a map and compass, with GPS as a backup.",
+      "steps": ["Learn contour lines, scale and map symbols.","Take a bearing, orient the map and walk on it.","Use handrails, catching features and attack points.","Learn to read a GPS or phone app and carry spare power."],
+      "drills": ["Navigate a 5 km off-trail route using only map and compass.","Pinpoint your location from two landmarks."],
+      "mastery": "You locate your position within 100 m using map and compass without a GPS.",
+      "mistakes": ["Relying on a phone with a flat battery.","Not accounting for declination.","Ignoring the map until lost."]
+    },
+    {
+      "id": "food-storage", "name": "Food Storage & Wildlife", "tier": 2, "requires": ["trail-food","leave-no-trace"], "hours": 4,
+      "summary": "Store food so you do not attract animals.",
+      "steps": ["Learn the local rules: bear canister, hang or bear box.","Store food, rubbish and toiletries 60 m or more from your tent.","Cook away from the sleeping area.","Keep a clean camp and never feed animals."],
+      "drills": ["Hang or canister your food on one overnight.","Use a bear canister for a week-long trip."],
+      "mastery": "No animal gets into your food over several nights in wildlife areas.",
+      "mistakes": ["Keeping snacks in the tent.","A poorly tied food hang.","Leaving scraps by the fire."]
+    },
+    {
+      "id": "first-aid-backcountry", "name": "Backcountry First Aid", "tier": 3, "requires": ["weather-layers","map-compass"], "hours": 16,
+      "summary": "Treat blisters, sprains, hypothermia and know when to call for help.",
+      "steps": ["Take a wilderness first aid course.","Pack a kit with blister care, bandages, tape, painkillers and personal medication.","Learn the signs and treatment of hypothermia, heat illness and altitude sickness.","Know how to call for help and your location."],
+      "drills": ["Practise a splint and a sling.","Run through a scenario with a partner."],
+      "mastery": "You carry a first aid kit and can treat the common problems, and explain when to evacuate.",
+      "mistakes": ["Skipping training.","Treating a hot spot too late.","Not knowing your coordinates."]
+    },
+    {
+      "id": "multi-day-planning", "name": "Multi-day Route Planning", "tier": 3, "requires": ["map-compass","food-storage"], "hours": 12,
+      "summary": "Plan distances, water, camps and bail-out options for 2-4 days.",
+      "steps": ["Estimate pace with Naismith's rule: 5 km/h plus 1 hour per 600 m of climb.","Check water sources, camps and permits.","Plan daily distances you can do comfortably.","Identify escape routes and leave a plan with someone."],
+      "drills": ["Plan a 3-day loop with distances and camps for each day.","Compare planned and actual times on a trip."],
+      "mastery": "You complete a 3-day trip within an hour of your daily plan.",
+      "mistakes": ["Planning distances based on road speed.","Ignoring permits.","No bail-out options."]
+    },
+    {
+      "id": "ultralight-kit", "name": "Kit Weight Reduction", "tier": 3, "requires": ["pack-fit","stove-water"], "hours": 12,
+      "summary": "Cut pack weight without cutting safety.",
+      "steps": ["Weigh every item and record it in a spreadsheet.","Aim for a base weight under about 10 kg, then lower.","Replace heavy items with lighter alternatives only where they last.","Never cut safety items such as shelter, insulation or navigation."],
+      "drills": ["Cut 1 kg from your pack for your next trip.","Use a scale to log a before and after list."],
+      "mastery": "Your base weight is measured and below 10 kg, and you carry every safety item.",
+      "mistakes": ["Cutting insulation or first aid.","Spending large sums for tiny savings.","Ignoring the big three: pack, shelter, sleep system."]
+    },
+    {
+      "id": "water-crossing", "name": "Stream Crossings & Hazards", "tier": 3, "requires": ["weather-layers","map-compass"], "hours": 8,
+      "summary": "Cross rivers safely and assess natural hazards.",
+      "steps": ["Scout for a wide, shallow crossing rather than the narrowest.","Unbuckle your hip belt and face upstream.","Wear shoes, not bare feet, and use poles for three points of contact.","Skip a crossing if the water is above knee height and fast."],
+      "drills": ["Practise crossing a shallow stream with a loaded pack.","List three signs a crossing is unsafe."],
+      "mastery": "You cross a knee-deep stream safely with a loaded pack and explain when you would not cross.",
+      "mistakes": ["Crossing at dusk or after heavy rain.","Keeping the hip belt fastened.","Crossing barefoot."]
+    },
+    {
+      "id": "night-navigation", "name": "Navigation in Poor Visibility", "tier": 4, "requires": ["multi-day-planning"], "hours": 14,
+      "summary": "Navigate in fog, rain or dark with discipline.",
+      "steps": ["Use tight legs of short distances with timed bearings.","Count paces over measured ground.","Use handrails and aiming off.","Decide in advance a turn-back time."],
+      "drills": ["Navigate a 3 km route in fog or at night using only compass bearings and pace counts, with a partner.","Practise pacing 100 m accurately."],
+      "mastery": "You navigate a route in poor visibility within 50 m of your target.",
+      "mistakes": ["Pressing on in zero visibility.","Not checking pace count.","Trusting a feeling over the compass."]
+    },
+    {
+      "id": "cold-weather", "name": "Cold-Weather & Winter Camping", "tier": 4, "requires": ["multi-day-planning","ultralight-kit"], "hours": 20,
+      "summary": "Camp safely in freezing conditions.",
+      "steps": ["Use a winter-rated bag and two pads.","Manage moisture to keep insulation dry.","Melt snow for water and keep bottles from freezing.","Learn avalanche awareness before any snow-covered slopes."],
+      "drills": ["Spend a night below freezing on a trip close to the car.","Keep a water bottle unfrozen overnight."],
+      "mastery": "You camp a winter night without cold injury and with working gear.",
+      "mistakes": ["Cotton clothing.","Camping in avalanche terrain.","Letting sweat accumulate."]
+    },
+    {
+      "id": "group-leadership", "name": "Leading a Group Trip", "tier": 4, "requires": ["first-aid-backcountry","multi-day-planning"], "hours": 20,
+      "summary": "Plan and lead a group, keeping everyone safe and together.",
+      "steps": ["Brief the group on route, pace and rules.","Appoint a sweep at the back and keep the group together.","Check gear and fitness beforehand.","Make decisions about turning back."],
+      "drills": ["Lead a weekend trip for 3-4 people.","Debrief after each trip with notes."],
+      "mastery": "You lead a group trip where everyone finishes safe, with a written plan and debrief.",
+      "mistakes": ["Setting a pace for the fastest.","Splitting up the group.","Not checking gear."]
+    },
+    {
+      "id": "off-trail", "name": "Off-Trail & Alpine Travel", "tier": 4, "requires": ["night-navigation","water-crossing"], "hours": 25,
+      "summary": "Travel across untracked terrain with efficient route choice.",
+      "steps": ["Read terrain: ridges, gullies, scree and vegetation.","Choose lines that avoid cliffs and thick brush.","Use a GPS track as a backup.","Leave minimal trace, spreading out on fragile ground."],
+      "drills": ["Navigate a 10 km off-trail route.","Compare two route options on a map."],
+      "mastery": "You complete a multi-day off-trail trip with correct route choices.",
+      "mistakes": ["Following a straight line over cliffs.","Walking in single file over fragile ground.","Underestimating pace."]
+    },
+    {
+      "id": "long-distance", "name": "Long-Distance Trip", "tier": 5, "requires": ["cold-weather","off-trail"], "hours": 80,
+      "summary": "Complete a trip of a week or more with resupply and recovery.",
+      "steps": ["Plan resupply points and mail drops.","Build mileage gradually over weeks.","Manage feet, nutrition and rest days.","Adjust gear for conditions as they change."],
+      "drills": ["Walk 7 days in a row with a loaded pack.","Resupply at least twice."],
+      "mastery": "You complete a trip of a week or more on a self-planned route.",
+      "mistakes": ["Starting too fast.","Ignoring foot care.","No rest days."]
+    },
+    {
+      "id": "emergency-mastery", "name": "Emergency Decision-Making", "tier": 5, "requires": ["first-aid-backcountry","group-leadership"], "hours": 30,
+      "summary": "Respond to injury, weather or loss with a clear plan.",
+      "steps": ["Use the STOP method: stop, think, observe, plan.","Carry a satellite messenger or personal locator beacon.","Know the emergency protocols and local rescue numbers.","Practise a scenario with a group."],
+      "drills": ["Run a 2-hour emergency drill with a group.","Test your beacon according to its instructions."],
+      "mastery": "You can manage an incident calmly and call for help with correct details.",
+      "mistakes": ["Panicking and moving without a plan.","Not carrying a communication device.","Leaving the injured alone."]
+    },
+    {
+      "id": "mentoring-trail", "name": "Teaching & Stewardship", "tier": 5, "requires": ["group-leadership"], "hours": 30,
+      "summary": "Bring others into backpacking and look after the trails.",
+      "steps": ["Take a novice on their first overnight.","Teach Leave No Trace.","Join a trail maintenance day.","Share route reports."],
+      "drills": ["Mentor two novices through a first trip.","Volunteer at a trail day."],
+      "mastery": "A beginner you taught completes a self-planned overnight trip.",
+      "mistakes": ["Overloading novices.","Skipping safety talk.","Taking without giving back."]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "hobby": "mountain-biking",
+  "nodes": [
+    {
+      "id": "bike-setup", "name": "Bike Fit and Pre-Ride Check", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Get the bike sized, set up and checked so it is safe and comfortable before it touches dirt.",
+      "steps": ["Set saddle height so your leg is almost straight, with a slight knee bend, at the bottom of the pedal stroke; drop it lower for steep descents if you have a dropper post.","Wear a mountain-bike helmet that sits level, with the straps snug, plus gloves and eye protection.","Do an M-check: tyres firm, quick releases or thru-axles tight, brakes biting, chain lubed, nothing loose.","Carry a spare tube or plug kit, pump, multi-tool and water, and tell someone your route."],
+      "drills": ["Run the full M-check in under 3 minutes before every ride.","Pump both tyres to your chosen pressure with a gauge and note it."],
+      "mastery": "You can set up and check your bike unaided and explain why you chose your saddle height and tyre pressure.",
+      "mistakes": ["Saddle set too low, which wastes energy and strains the knees.","Skipping the pre-ride check."]
+    },
+    {
+      "id": "ready-position", "name": "Ready Position", "tier": 1, "requires": ["bike-setup"], "hours": 3,
+      "summary": "The neutral, balanced stance that lets the bike move beneath you on rough ground.",
+      "steps": ["Stand on level pedals with your heels slightly down and knees and elbows bent.","Keep your head up and eyes looking 10 to 20 metres ahead.","Hold the bars lightly with one or two fingers on the brake levers.","Practise on grass or a gentle gravel track, rolling and standing, until the stance feels natural."],
+      "drills": ["Roll for 100 metres on grass in the ready position without sitting.","Ride over a rough field, keeping your hips low and loose."],
+      "mastery": "You can roll over bumpy ground standing, with bent arms and loose hips, without gripping the bars tightly.",
+      "mistakes": ["Sitting stiff with locked elbows.","Staring at the front wheel."]
+    },
+    {
+      "id": "braking", "name": "Controlled Braking", "tier": 1, "requires": ["ready-position"], "hours": 3,
+      "summary": "Use both brakes with one finger each, braking before turns rather than in them.",
+      "steps": ["Use one finger per lever and learn how much each brake bites on a flat, loose-gravel patch.","Brake in a straight line with your weight back and your heels down.","Use the front brake for most of your stopping power, with your weight low and back.","Scrub off speed before a corner, then release the brakes as you lean in."],
+      "drills": ["Stop in under 3 bike lengths from walking pace.","Ride toward a cone and stop smoothly 10 times in a row."],
+      "mastery": "You can stop smoothly and predictably from a brisk speed without locking a wheel.",
+      "mistakes": ["Grabbing the front brake alone mid-corner.","Braking with a whole hand instead of one finger."]
+    },
+    {
+      "id": "gears-cadence", "name": "Gears and Cadence", "tier": 1, "requires": ["bike-setup"], "hours": 4,
+      "summary": "Choose gears ahead of time to keep a smooth, steady pedalling rhythm.",
+      "steps": ["Learn which shifter moves the chain on which ring or cog, and test them while pedalling lightly.","Shift down before a hill, not on it, and ease pedal pressure as you shift.","Aim for a comfortable cadence of around 70 to 90 revolutions per minute.","Avoid cross-chaining, such as the big ring with the biggest cog."],
+      "drills": ["Ride a 1 km loop that has a hill and shift at least 6 times without a gear crunch.","Climb a short hill without stalling by shifting early."],
+      "mastery": "You can shift ahead of terrain changes and keep a steady cadence on rolling ground without grinding.",
+      "mistakes": ["Shifting under heavy load, which damages the chain.","Waiting until the hill starts before shifting."]
+    },
+    {
+      "id": "trail-etiquette", "name": "Trail Etiquette and Ride Planning", "tier": 1, "requires": ["bike-setup"], "hours": 2,
+      "summary": "Share trails safely, plan within your ability and know what to do if things go wrong.",
+      "steps": ["Give way to walkers and horses, and uphill riders usually have priority over descenders.","Slow down and call out or ring a bell when passing.","Check the trail grade, distance and daylight, and pick routes matching your skill.","Ride on open trails only, stay on them and take your litter home."],
+      "drills": ["Plan a 10 km ride, working out the time, elevation and bail-out points.","Practise a polite pass on a quiet path."],
+      "mastery": "You can plan a ride within your ability, pass others considerately and explain who has priority.",
+      "mistakes": ["Riding too fast around blind corners.","Leaving the trail and widening it."]
+    },
+    {
+      "id": "seated-climbing", "name": "Seated Climbing", "tier": 2, "requires": ["gears-cadence","ready-position"], "hours": 6,
+      "summary": "Climb smoothly by staying seated, keeping the front wheel down and the rear wheel gripping.",
+      "steps": ["Shift to an easy gear before the hill and slide forward on the saddle.","Keep your chest low toward the bars, elbows bent and pedal in smooth circles.","If the front wheel lifts, move forward; if the rear wheel spins, shift your weight back slightly.","Look at the line ahead, not at your front wheel."],
+      "drills": ["Climb a 200 m hill without stopping.","Repeat a short hill 5 times, focusing on smooth pedalling."],
+      "mastery": "You can climb a steady 5 to 8 percent hill for several minutes, staying seated, without wheel lift or spinning.",
+      "mistakes": ["Standing too early and spinning the rear wheel.","Staying too far back so the front wheel lifts."]
+    },
+    {
+      "id": "cornering-basics", "name": "Flat Cornering", "tier": 2, "requires": ["braking","ready-position"], "hours": 6,
+      "summary": "Lean the bike, not just your body, and press into the outside foot to hold grip.",
+      "steps": ["Brake before the corner and finish braking before you lean.","Look through the turn to where you want to exit.","Put your outside foot down on the pedal, pressing weight through it, with your inside knee out.","Lean the bike while keeping your shoulders upright and then pedal out."],
+      "drills": ["Ride a cone circle 5 m wide, 5 laps each way.","Corner a loose gravel bend at increasing speeds, braking earlier each time."],
+      "mastery": "You can ride tight and sweeping flat corners at speed in both directions without sliding out or running wide.",
+      "mistakes": ["Braking while leaning in.","Looking at the ground in front of the wheel."]
+    },
+    {
+      "id": "line-choice", "name": "Line Choice and Vision", "tier": 2, "requires": ["ready-position"], "hours": 6,
+      "summary": "Look ahead and choose the best path through roots, rocks and ruts before you reach them.",
+      "steps": ["Look 10 to 20 m ahead, scanning from the horizon to the ground.","Pick the smoothest line through hazards and avoid fixating on obstacles.","Use the full width of the trail while keeping to your side if others might approach.","Commit to a line: hesitating is more dangerous than a poor line."],
+      "drills": ["Ride a trail section twice, once choosing a rough line and once a smooth line, and compare.","Name each hazard aloud as you approach it."],
+      "mastery": "You can read a rocky or rooty section ahead and choose a smooth line without stopping.",
+      "mistakes": ["Fixating on the obstacle instead of the gap.","Changing line at the last moment."]
+    },
+    {
+      "id": "small-obstacles", "name": "Rolling Roots, Rocks and Logs", "tier": 2, "requires": ["ready-position","braking"], "hours": 8,
+      "summary": "Roll over small obstacles by unweighting and letting the wheels follow.",
+      "steps": ["Approach at a steady speed, in the ready position with light hands.","As the front wheel hits, push the bars slightly forward and lighten your hands.","Let the bike roll under you, and unweight the rear wheel as it arrives.","Avoid braking mid-obstacle, since the wheel can stop and throw you."],
+      "drills": ["Roll over a 10 to 15 cm log 10 times at walking pace, then at brisk speed.","Ride across a section of roots in the ready position without braking."],
+      "mastery": "You can roll over 15 to 20 cm obstacles at a brisk pace without stalling or touching down.",
+      "mistakes": ["Braking while the wheel is on the obstacle.","Gripping the bars too tightly."]
+    },
+    {
+      "id": "descending", "name": "Descending Position", "tier": 2, "requires": ["braking","ready-position"], "hours": 8,
+      "summary": "Move your hips back and low on steep sections while braking smoothly.",
+      "steps": ["Lower your saddle (or use a dropper post) before steep descents.","Shift your hips behind the saddle, keeping your heels down and arms bent.","Brake before steep sections and keep your fingers light on the levers.","Look to the bottom of the descent, not at your front wheel."],
+      "drills": ["Roll down a grassy slope of 10 to 15 degrees ten times, controlling speed.","Descend a gravel path in the descent position without locking a wheel."],
+      "mastery": "You can ride a moderately steep (about 20 percent) loose descent with controlled speed and hips behind the saddle.",
+      "mistakes": ["Leaning forward over the bars on steep ground.","Grabbing the front brake suddenly."]
+    },
+    {
+      "id": "puncture-repair", "name": "Trailside Repair", "tier": 2, "requires": ["bike-setup"], "hours": 3,
+      "summary": "Fix the common faults, such as punctures, chain breaks and loose bolts, so a breakdown does not end in a long walk.",
+      "steps": ["Practise removing the wheel, levering the tyre off, finding the cause of the puncture and fitting a new tube.","Learn how to fit a tubeless plug or a chain quick-link.","Carry a multi-tool and test it on every bolt on your bike.","Check the inside of the tyre for thorns or glass before inflating."],
+      "drills": ["Change a tube in under 10 minutes at home, then outdoors.","Fit a quick-link to a chain."],
+      "mastery": "You can change a tube or fit a plug and be riding again in 10 minutes.",
+      "mistakes": ["Pinching the tube under the tyre bead when refitting.","Not checking the tyre for the object that caused the puncture."]
+    },
+    {
+      "id": "front-wheel-lift", "name": "Front Wheel Lift", "tier": 3, "requires": ["small-obstacles","seated-climbing"], "hours": 10,
+      "summary": "Lift the front wheel with a hip hinge and pedal push so you can clear steps and ruts.",
+      "steps": ["Roll slowly in a low gear with your feet level and weight low.","Drop your hips back and pull the bars toward your chest while pushing forward with a pedal stroke.","Level out by pushing the bars forward and moving your weight back to centre.","Practise on grass at low speed first."],
+      "drills": ["Lift the front wheel clear of the ground for 2 metres, 10 times.","Lift the front wheel over a 10 cm kerb."],
+      "mastery": "You can lift the front wheel over a 20 cm step at slow speed, and put it down cleanly.",
+      "mistakes": ["Pulling with the arms only instead of hinging the hips.","Leaning too far back and looping out."]
+    },
+    {
+      "id": "bunny-hop", "name": "Bunny Hop", "tier": 3, "requires": ["front-wheel-lift"], "hours": 15, "partyTrick": 5,
+      "summary": "Lift both wheels over an obstacle by pulling the bars up and then jumping with your feet.",
+      "steps": ["Roll at a moderate pace in the ready position.","Compress your body, then thrust your hips back and pull up to lift the front wheel.","Immediately push your feet and legs forward and up to lift the rear wheel, levelling the bike in the air.","Land with both wheels together, knees soft, and roll away."],
+      "drills": ["Hop a line on the ground, then a rolled-up jacket and a 20 cm object.","Land 10 bunny hops in a row without a wheel dragging."],
+      "mastery": "You can bunny hop a 30 cm obstacle and land both wheels together.",
+      "mistakes": ["Lifting only the front wheel and dragging the rear.","Jumping too late for the obstacle."]
+    },
+    {
+      "id": "berm-cornering", "name": "Berms and Rolling Banked Corners", "tier": 3, "requires": ["cornering-basics","descending"], "hours": 10,
+      "summary": "Ride banked corners with speed by pushing the bike into the wall and carrying momentum.",
+      "steps": ["Brake before the berm, then enter smoothly on the outer edge of the track.","Keep your weight on the outside pedal and lean the bike into the bank.","Look to the corner's exit and let the berm carry you through.","Pedal out as you leave the berm to maintain speed."],
+      "drills": ["Ride a berm 10 times without braking in the turn.","Link two berms with the same smooth line."],
+      "mastery": "You can ride a series of berms at speed without sliding or braking in the corner.",
+      "mistakes": ["Braking inside the berm.","Entering too low and getting pushed up."]
+    },
+    {
+      "id": "small-drops", "name": "Small Drops", "tier": 3, "requires": ["descending","front-wheel-lift"], "hours": 10,
+      "summary": "Roll off a short step and land smoothly with both wheels.",
+      "steps": ["Pick a 30 to 40 cm drop with a smooth, clear landing, and walk it first.","Roll in at a steady speed, in the ready position, with your weight back.","As the front wheel leaves the lip, lift it slightly and keep your arms and legs bent.","Land with your wheels together, hips back and bend to absorb the impact."],
+      "drills": ["Roll a 20 cm drop 10 times, then a 40 cm drop.","Practise a manual-style weight shift on a flat kerb."],
+      "mastery": "You can ride a drop of around 50 cm and land under control with both wheels together.",
+      "mistakes": ["Leaning forward over the bars at the lip.","Landing front wheel first with straight arms."]
+    },
+    {
+      "id": "ride-navigation", "name": "Navigation and Group Riding", "tier": 3, "requires": ["trail-etiquette","seated-climbing"], "hours": 8,
+      "summary": "Read trail maps and GPS, ride safely in a group and handle emergencies far from help.",
+      "steps": ["Learn to read a trail map and use a GPS or phone app for routes, with a paper map as backup.","Ride in a group with a gap, with the lead rider calling out hazards and the sweep rider at the back.","Carry a first-aid kit, space blanket, spare light and phone.","Know how to give your location and ask for help if there's an injury."],
+      "drills": ["Navigate a 20 km loop using a map and no GPS.","Run a mock emergency: describe your location to a friend."],
+      "mastery": "You can plan and lead a 20 km group ride using a map or GPS and handle a mechanical or first-aid problem.",
+      "mistakes": ["Relying on a phone with a low battery and no backup.","Riding in a group faster than the slowest rider."]
+    },
+    {
+      "id": "jumps", "name": "Tabletop Jumps", "tier": 4, "requires": ["bunny-hop","small-drops"], "hours": 20,
+      "summary": "Clear a small tabletop jump, keeping the bike level and landing on the downslope.",
+      "steps": ["Start with small rollers, rolling them to feel the take-off.","Approach at a steady speed, pushing the bike up the lip with your arms and legs.","Keep the bike level in the air by pushing forward on the bars if the front wheel rises.","Land on the downslope with both wheels, knees bent."],
+      "drills": ["Roll a tabletop 10 times before jumping it.","Jump a small tabletop 10 times, landing smoothly."],
+      "mastery": "You can clear a small tabletop of around 1.5 m, keeping the bike level and landing on the downslope.",
+      "mistakes": ["Pulling up on the lip instead of pushing the bike along it.","Approaching too slowly and landing short."]
+    },
+    {
+      "id": "switchbacks", "name": "Tight Switchbacks", "tier": 4, "requires": ["berm-cornering","seated-climbing"], "hours": 15,
+      "summary": "Ride tight hairpin turns up and down, controlling speed and choosing the right line.",
+      "steps": ["Look through the turn to its exit and slow down before it.","On descents, keep your hips back and your inside hand light as you pivot the front wheel.","On climbs, shift your weight forward and keep pedalling through a wide line.","Use the outer edge of the turn where the angle is gentler."],
+      "drills": ["Ride a switchback 10 times up and 10 times down without a foot down.","Practise a tight U-turn in a car park."],
+      "mastery": "You can ride a sequence of 4 tight switchbacks, uphill and downhill, without stopping or putting a foot down.",
+      "mistakes": ["Entering too fast and running wide.","Looking down instead of through the corner."]
+    },
+    {
+      "id": "technical-climbing", "name": "Technical Climbing", "tier": 4, "requires": ["seated-climbing","front-wheel-lift","line-choice"], "hours": 20,
+      "summary": "Climb steep, rocky or rooty sections by choosing a line and managing traction and weight.",
+      "steps": ["Pick your line before the climb, and shift to an easy gear in advance.","Keep your weight forward to prevent front-wheel lift, but let the rear wheel grip.","Use a quick pedal stroke or a front wheel lift to get over ledges.","Do not stop mid-climb: speed and momentum carry you over."],
+      "drills": ["Climb the same technical section 5 times, improving the line each time.","Practise ledge-ups on a 20 cm step."],
+      "mastery": "You can clear a steep, rocky climb with ledges up to 20 cm without a foot down.",
+      "mistakes": ["Stopping mid-climb and losing momentum.","Picking a gear that is too hard."]
+    },
+    {
+      "id": "steep-descents", "name": "Steep Rolls and Rock Gardens", "tier": 4, "requires": ["descending","small-drops","line-choice"], "hours": 20,
+      "summary": "Descend very steep, rough terrain with control, picking lines and using the brakes sparingly.",
+      "steps": ["Walk the section first, choosing the line and where to brake.","Lower the saddle, put your weight back and keep your arms bent.","Roll slowly with a light, constant brake, finishing braking before the steepest part.","Keep your eyes up and let the bike move beneath you."],
+      "drills": ["Ride a steep roll of 30 degrees 10 times, controlling speed.","Ride a rock garden at walking pace, choosing the smoothest line."],
+      "mastery": "You can ride a steep, rocky descent that you have walked, in control and without panic-braking.",
+      "mistakes": ["Locking the rear brake and skidding.","Looking down at the front wheel."]
+    },
+    {
+      "id": "manual", "name": "Manual", "tier": 5, "requires": ["bunny-hop","steep-descents"], "hours": 40,
+      "summary": "Balance on the rear wheel with the front wheel in the air, using hips and not the pedals.",
+      "steps": ["Find a slight downhill, roll slowly in the ready position and lean back.","Pull the bars toward your hips and shift your weight behind the rear axle.","Find the balance point and hold it, using the rear brake to correct if the front goes too high.","Return the front wheel by moving your weight forward."],
+      "drills": ["Hold a manual for 5 m, then 20 m, on a slight downhill.","Manual over a small roller."],
+      "mastery": "You can hold a manual for 20 m on flat ground without pedalling.",
+      "mistakes": ["Leaning too far back and looping out.","Relying on the pedals instead of the hips."]
+    },
+    {
+      "id": "big-drops", "name": "Big Drops and Gaps", "tier": 5, "requires": ["jumps","steep-descents"], "hours": 40,
+      "summary": "Clear drops and gaps of 1 m or more with a planned approach, after building up in small steps.",
+      "steps": ["Scout the feature on foot, check the landing, and decide your approach speed.","Progress in height gradually, repeating each size until it is comfortable.","Pre-load the bike off the lip, with your weight back and wheels level.","Wear full-face helmet and pads for bigger features."],
+      "drills": ["Land 10 drops at each height before moving up.","Ride the run-in at your planned speed without the jump."],
+      "mastery": "You can ride a 1 m drop or a 3 m gap smoothly and consistently.",
+      "mistakes": ["Moving up in size too quickly.","Wearing no protection on bigger features."]
+    },
+    {
+      "id": "fast-flow", "name": "Fast, Flowing Technical Riding", "tier": 5, "requires": ["switchbacks","technical-climbing","berm-cornering"], "hours": 60,
+      "summary": "Link climbs, descents and corners at speed, as in enduro and cross-country racing.",
+      "steps": ["Preview the course and note braking points, the fastest lines and recovery sections.","Look two features ahead, and use momentum between obstacles.","Pace yourself on climbs so you can descend well and avoid fatigue errors.","Review footage or timing to find where you lose time."],
+      "drills": ["Ride the same trail 5 times and compare times and lines.","Race a timed stage with a friend and review the differences."],
+      "mastery": "You can ride a challenging 10 km trail loop at speed without stopping or errors.",
+      "mistakes": ["Going too fast too early and burning out.","Riding beyond what the surface grip allows."]
+    }
+  ]
+}

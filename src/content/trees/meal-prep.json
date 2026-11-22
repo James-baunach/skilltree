@@ -1,0 +1,173 @@
+{
+  "hobby": "meal-prep",
+  "nodes": [
+    {
+      "id": "food-safety-storage", "name": "Food Safety and Storage Basics", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Batch cooking only works if food is cooled, stored and reheated safely. This is the rule set everything else sits on.",
+      "steps": ["Cool cooked food quickly: divide into shallow containers and get it into the fridge within 2 hours (1 hour if the room is hot).","Set the fridge at 5 C or below and the freezer at -18 C.","Keep raw meat on the lowest shelf, away from cooked food.","Reheat leftovers until steaming hot throughout (at least 70 C for 2 minutes, or 75 C instantly) and reheat only once.","Label every container with the date."],
+      "drills": ["Check your fridge and freezer temperatures with a thermometer.","Cool a pot of rice or soup in shallow trays and time how fast it chills."],
+      "mastery": "You can state the cooling, storage and reheating rules and your fridge holds 5 C or less.",
+      "mistakes": ["Leaving a big pot to cool on the hob for hours.","Reheating rice or meat more than once.","Packing a warm container tightly into the fridge."]
+    },
+    {
+      "id": "containers-kit", "name": "Containers and Basic Kit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Good containers and a few tools make a week of food stackable, leakproof and pleasant to eat.",
+      "steps": ["Choose a consistent set of rectangular, stackable containers; glass is oven- and microwave-safe, plastic is lighter.","Get two sheet pans, a large pot, a sharp knife and a kitchen scale.","Buy a mix of sizes: 500 ml for sides and sauces, 750 to 1000 ml for mains.","Use masking tape and a marker for labels."],
+      "drills": ["Test that every lid fits every base and does not leak when tipped.","Work out how many containers fit in your fridge and freezer."],
+      "mastery": "You have a matched, leakproof container set that fits in your fridge and you know how many meals it holds.",
+      "mistakes": ["Buying odd shapes that do not stack.","Using containers that warp in the microwave.","Having more food than space."]
+    },
+    {
+      "id": "weekly-plan", "name": "Planning a Week of Meals", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A short written plan decides what to cook, buy and store, and prevents waste.",
+      "steps": ["Count the meals you need, such as 5 lunches and 3 dinners.","Pick two proteins, two carbohydrates and three or four vegetables to mix and match.","Check what you already have before writing a shopping list.","Write the plan on a single page with days and meals."],
+      "drills": ["Plan a week of meals and a shopping list in under 20 minutes.","Cross-check the list against your cupboards."],
+      "mastery": "You produce a one-page plan and list that cover all meals needed with no unplanned shopping trips.",
+      "mistakes": ["Planning too many different recipes.","Not checking the cupboards.","Ignoring your actual schedule."]
+    },
+    {
+      "id": "batch-grains", "name": "Batch Cooking Grains and Legumes", "tier": 1, "requires": ["food-safety-storage"], "hours": 2,
+      "summary": "Rice, quinoa, pasta and beans are cheap, filling bases that cook in bulk with little effort.",
+      "steps": ["Cook grains with the right ratio, such as 1 cup rice to 1.5 cups water or per packet.","Cook dried beans in bulk after soaking, then freeze in portions.","Cool rice rapidly in a shallow tray and refrigerate within an hour; eat within 1 to 2 days.","Undercook pasta slightly if you will reheat it."],
+      "drills": ["Cook a batch of rice and one of lentils and store in labelled portions.","Taste reheated grains on days 1, 2 and 3."],
+      "mastery": "You cook a batch of grains that reheat fluffy and are stored safely.",
+      "mistakes": ["Leaving rice at room temperature, which risks Bacillus cereus.","Overcooking pasta so it turns mushy on reheating.","Not salting the cooking water."]
+    },
+    {
+      "id": "sheet-pan-roasting", "name": "Sheet Pan Roasting", "tier": 1, "requires": ["containers-kit"], "hours": 2,
+      "summary": "Roasting vegetables and proteins on pans is the easiest way to cook a lot of food at once.",
+      "steps": ["Preheat the oven to 200 C and line pans with baking paper.","Cut vegetables to similar size and toss with oil and salt.","Spread in a single layer with space so they roast rather than steam.","Turn halfway through and cook until browned at the edges."],
+      "drills": ["Roast two trays of vegetables of different densities and adjust times.","Compare an overcrowded tray with a single layer."],
+      "mastery": "Your roasted vegetables are browned, tender and not soggy.",
+      "mistakes": ["Crowding the pan.","Cutting pieces of mixed sizes.","Under-seasoning."]
+    },
+    {
+      "id": "batch-proteins", "name": "Cooking Proteins in Bulk", "tier": 2, "requires": ["sheet-pan-roasting","food-safety-storage"], "hours": 4,
+      "summary": "Chicken, beans, eggs and tofu can be cooked in volume and stay good for days if cooked correctly.",
+      "steps": ["Cook chicken to 74 C in the thickest part, using a thermometer.","Marinate in portions for variety, such as lemon and herb, or chilli and lime.","Hard-boil eggs for 10 minutes and chill in cold water.","Cool and refrigerate within 2 hours; eat cooked meat within 3 to 4 days."],
+      "drills": ["Cook a tray of chicken thighs and slice it for the week.","Check the internal temperature of three pieces."],
+      "mastery": "Your batch protein is fully cooked, still juicy on day 3, and stored safely.",
+      "mistakes": ["Overcooking until dry.","Skipping the thermometer.","Keeping cooked meat longer than 4 days."]
+    },
+    {
+      "id": "sauces-dressings", "name": "Sauces and Dressings", "tier": 2, "requires": ["weekly-plan"], "hours": 3,
+      "summary": "Three or four versatile sauces turn the same base ingredients into different meals.",
+      "steps": ["Make a basic vinaigrette with 3 parts oil to 1 part acid and salt.","Make a tomato sauce, a peanut or tahini sauce and a herb sauce.","Store in jars and label them.","Add sauces after reheating so food does not go soggy."],
+      "drills": ["Make three sauces in one session and use each in a different meal.","Taste each on day 1 and day 4."],
+      "mastery": "You have three tasty, distinct sauces that last the week and make repeated meals feel different.",
+      "mistakes": ["Making sauces too salty.","Pre-dressing salads.","Making too many to use up."]
+    },
+    {
+      "id": "portioning", "name": "Portioning and Macros", "tier": 2, "requires": ["weekly-plan","batch-grains"], "hours": 3,
+      "summary": "Weighing food into portions makes meals consistent and helps meet nutrition goals without constant counting.",
+      "steps": ["Use a scale to weigh cooked portions, such as 150 g rice and 120 g protein.","Fill half the box with vegetables, a quarter with protein and a quarter with starch as a starting rule.","Adjust portions for your needs and activity levels.","Check labels on packaged items."],
+      "drills": ["Weigh every portion for one week.","Compare how full you feel at lunch with different portions."],
+      "mastery": "Your meals are consistent in size and match a written target.",
+      "mistakes": ["Using cups instead of weight for protein.","Fixating on numbers rather than how you feel.","Making portions too small to be satisfying."]
+    },
+    {
+      "id": "freezer-meals", "name": "Freezing and Defrosting", "tier": 2, "requires": ["food-safety-storage","containers-kit"], "hours": 3,
+      "summary": "Freezing extends your batch cooking and keeps variety, but only if you freeze and thaw properly.",
+      "steps": ["Cool food completely and freeze in flat, portioned bags or boxes.","Leave space for liquids to expand.","Label with date and contents; use within 3 months for best quality.","Thaw overnight in the fridge, not on the counter, and reheat until piping hot."],
+      "drills": ["Freeze six portions of soup or curry and thaw one each week.","Freeze portions flat in bags and stack them."],
+      "mastery": "Your frozen meals taste as good as fresh when reheated, and you can find them in the freezer.",
+      "mistakes": ["Freezing warm food.","Not labelling.","Refreezing thawed raw meat."]
+    },
+    {
+      "id": "one-pot-meals", "name": "Soups, Stews and One-Pot Meals", "tier": 3, "requires": ["batch-proteins","sauces-dressings"], "hours": 4,
+      "summary": "Soups, chillis and curries get better on day two and freeze well, making them ideal prep.",
+      "steps": ["Build flavour by browning onions and spices before adding liquid.","Cook dried beans and pulses to full tenderness.","Salt in stages and taste at the end.","Cool quickly in shallow containers and refrigerate or freeze."],
+      "drills": ["Make a big pot of chilli and use it in three different ways.","Compare taste on day 1 and day 3."],
+      "mastery": "You make a pot of food that serves six, tastes better the next day and reheats well.",
+      "mistakes": ["Under-seasoning, because cold dulls flavour.","Overcooking vegetables to mush.","Cooling a big pot slowly."]
+    },
+    {
+      "id": "breakfast-prep", "name": "Breakfast and Snack Prep", "tier": 3, "requires": ["weekly-plan","containers-kit"], "hours": 3,
+      "summary": "Grab-and-go breakfasts and snacks fill the gaps where unplanned choices usually go wrong.",
+      "steps": ["Make overnight oats in jars with milk, oats and fruit.","Bake egg muffins or a frittata tray and portion it.","Freeze breakfast burritos or pancakes individually.","Portion nuts and fruit into small containers."],
+      "drills": ["Prepare five breakfasts in 30 minutes.","Check that they keep for the planned number of days."],
+      "mastery": "You prepare five breakfasts in 30 minutes that are still good by day five.",
+      "mistakes": ["Making items that go soggy.","Not having a snack plan.","Making all your breakfasts the same."]
+    },
+    {
+      "id": "salad-freshness", "name": "Keeping Fresh Food Fresh", "tier": 3, "requires": ["sauces-dressings","portioning"], "hours": 3,
+      "summary": "Salads, cut fruit and herbs go limp quickly unless you store them to avoid moisture and bruising.",
+      "steps": ["Wash and thoroughly dry leaves; store with a paper towel in a sealed container.","Keep dressing, wet toppings and crunchy items separate until eating.","Layer jar salads with dressing at the bottom and leaves on top.","Store herbs with stems in water or wrapped in damp towel."],
+      "drills": ["Prepare a salad that is still crisp on day 4.","Compare dried and undried leaves."],
+      "mastery": "Your prepared salad is crisp and fresh on day 4.",
+      "mistakes": ["Packing wet leaves.","Dressing too early.","Overfilling containers so leaves bruise."]
+    },
+    {
+      "id": "prep-session", "name": "Running an Efficient Prep Session", "tier": 3, "requires": ["one-pot-meals","batch-proteins"], "hours": 5,
+      "summary": "Order of work matters: start long jobs first and use all burners and the oven at the same time.",
+      "steps": ["Write a task order: long oven jobs first, then pots, then chopping and assembly.","Start grains and the oven while you chop.","Clean as you go and use timers.","Aim to finish the whole session in about 2 hours."],
+      "drills": ["Time a prep session and note where you waited or rushed.","Cut 20 minutes from the second session."],
+      "mastery": "You complete a full week of prep in about 2 hours, with a tidy kitchen.",
+      "mistakes": ["Not planning the order.","Starting with slow tasks last.","Leaving all the cleaning to the end."]
+    },
+    {
+      "id": "budget-shopping", "name": "Budgeting and Shopping Smart", "tier": 3, "requires": ["weekly-plan","portioning"], "hours": 4,
+      "summary": "Bulk cooking can cut costs a lot when you buy staples and in-season produce sensibly.",
+      "steps": ["Compare unit prices per 100 g.","Buy staples such as rice, oats and tinned tomatoes in bulk.","Use frozen vegetables, which are often cheaper and nutritious.","Track what you spend per meal for a month."],
+      "drills": ["Calculate your cost per portion for five meals.","Reduce your weekly spend by 10 percent without cutting variety."],
+      "mastery": "You know your cost per portion and keep a weekly food spend within your target.",
+      "mistakes": ["Buying bulk items you will not use.","Not checking use-by dates.","Ignoring unit prices."]
+    },
+    {
+      "id": "variety-system", "name": "Building Variety", "tier": 4, "requires": ["prep-session","sauces-dressings"], "hours": 5,
+      "summary": "Prepping components rather than whole meals prevents boredom by letting you mix and match.",
+      "steps": ["Prepare components: two grains, two proteins, roasted vegetables and three sauces.","Combine them into different bowls, wraps and salads.","Rotate recipes every two to three weeks.","Keep a short list of favourites and one experimental dish a week."],
+      "drills": ["Create six different meals from the same set of components.","Record your ratings of each meal."],
+      "mastery": "You make six different meals from one prep session and do not get bored by day five.",
+      "mistakes": ["Prepping complete meals that all taste the same.","Never trying new recipes.","Making too much of one item."]
+    },
+    {
+      "id": "dietary-adapt", "name": "Adapting to Dietary Needs", "tier": 4, "requires": ["portioning","variety-system"], "hours": 5,
+      "summary": "Vegetarian, gluten-free, high-protein or allergy-aware prep needs substitution knowledge and careful handling.",
+      "steps": ["Learn protein swaps for vegetarian or vegan prep, such as lentils, tofu and tempeh.","Check labels for hidden allergens and avoid cross-contact with separate utensils.","Adjust portions for high-protein or lower-carb goals.","Consult a registered dietitian for medical conditions."],
+      "drills": ["Adapt one of your recipes to three different diets.","Check every label in a week's shopping."],
+      "mastery": "You adapt a week of meals to a specific dietary need safely and keep them tasty.",
+      "mistakes": ["Assuming something is safe without reading labels.","Dropping nutrients, such as B12 on vegan diets.","Giving medical advice without qualifications."]
+    },
+    {
+      "id": "reheating-quality", "name": "Reheating and Texture", "tier": 4, "requires": ["one-pot-meals","salad-freshness"], "hours": 4,
+      "summary": "Good reheating protects texture: crisp things stay crisp, and sauces return to life.",
+      "steps": ["Reheat crisp foods in an oven or air fryer rather than the microwave.","Add a splash of water to rice and cover to steam.","Stir halfway when microwaving and rest for a minute.","Always check food is steaming hot throughout."],
+      "drills": ["Reheat the same meal by microwave, oven and pan and compare.","Check temperature with a probe thermometer."],
+      "mastery": "Your reheated meals have good texture and are safely hot throughout.",
+      "mistakes": ["Microwaving everything on full power.","Not stirring.","Reheating a dish more than once."]
+    },
+    {
+      "id": "time-system", "name": "A Sustainable Weekly Routine", "tier": 4, "requires": ["prep-session","budget-shopping"], "hours": 6,
+      "summary": "A routine fixes shopping, prep and clean-up days so prep becomes automatic.",
+      "steps": ["Choose a fixed shopping day and prep day.","Keep a stock of staples so you can adapt to changes.","Plan a flexible meal in case of a skipped prep.","Review at the end of each week what was eaten and what was wasted."],
+      "drills": ["Keep to the routine for four weeks.","Track food waste by weight each week."],
+      "mastery": "You maintain the routine for a month with under 10 percent waste.",
+      "mistakes": ["Setting an unrealistic routine.","Having no fallback.","Never reviewing."]
+    },
+    {
+      "id": "waste-reduction", "name": "Zero-Waste Cooking", "tier": 5, "requires": ["variety-system","reheating-quality"], "hours": 6,
+      "summary": "Use scraps and leftovers: stocks, croutons, fritters and frozen ends.",
+      "steps": ["Keep a freezer bag for vegetable scraps and bones to make stock.","Turn stale bread into breadcrumbs or croutons.","Use overripe fruit for smoothies or baking.","Plan one leftover meal each week."],
+      "drills": ["Make a stock from scraps.","Reduce your waste to under 5 percent for a month."],
+      "mastery": "You throw away almost no edible food over a month.",
+      "mistakes": ["Freezing scraps that were already spoiled.","Making stock without safe cooling.","Over-buying anyway."]
+    },
+    {
+      "id": "flexible-system", "name": "Designing Your Own Prep System", "tier": 5, "requires": ["time-system","dietary-adapt"], "hours": 8,
+      "summary": "Create a personal system that fits your goals, schedule and budget, with a few templates you can reuse.",
+      "steps": ["Define your goals: cost, health or time.","Create three weekly templates with shopping lists.","Test each for a month and refine.","Document your system so you can restart after a break."],
+      "drills": ["Write and test three plans.","Share a plan with a friend and gather feedback."],
+      "mastery": "You have a documented system that works for you for at least eight weeks.",
+      "mistakes": ["Copying someone else's plan without adapting.","Overcomplicating.","Giving up after one bad week."]
+    },
+    {
+      "id": "teach-prep", "name": "Coaching Others in Meal Prep", "tier": 5, "requires": ["waste-reduction","flexible-system"], "hours": 6,
+      "summary": "Teaching clarifies and extends your skills by exposing the reasons behind your habits.",
+      "steps": ["Prepare a simple starter plan for a beginner.","Walk through a session together.","Troubleshoot their problems, such as time and storage.","Follow up after two weeks."],
+      "drills": ["Coach a friend through their first prep session.","Collect two improvements from them."],
+      "mastery": "A beginner you coach keeps preparing for at least a month.",
+      "mistakes": ["Overloading them with detail.","Doing it for them.","Not following up."]
+    }
+  ]
+}

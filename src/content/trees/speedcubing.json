@@ -1,0 +1,181 @@
+{
+  "hobby": "speedcubing",
+  "nodes": [
+    {
+      "id": "notation", "name": "Cube Notation", "tier": 1, "requires": [], "hours": 1, "partyTrick": 5,
+      "summary": "Learn the letters used to describe every move on a 3x3.",
+      "steps": ["Learn the six faces: U (up), D (down), L (left), R (right), F (front), B (back).", "A letter alone means a clockwise quarter turn viewed from that face.", "A prime mark (') means anticlockwise and a 2 means a half turn.", "Practise performing short sequences such as R U R' U'."],
+      "drills": ["Perform R U R' U' ten times without looking at the notation.", "Scramble your cube from a written 20-move scramble."],
+      "mastery": "You can follow a written scramble correctly and return the cube to solved by reversing it.",
+      "mistakes": ["Confusing clockwise from the face's view with your own view.", "Turning the whole cube instead of the single face."]
+    },
+    {
+      "id": "cross", "name": "Solve the Cross", "tier": 1, "requires": ["notation"], "hours": 3,
+      "summary": "Build the first-layer cross, with edge colours matching their centres.",
+      "steps": ["Choose a colour to start with, commonly white.", "Place each cross edge so it matches its adjacent centre.", "Avoid destroying pieces already placed.", "Practise inspecting the cube before starting."],
+      "drills": ["Solve the cross ten times in a row without looking up the method.", "Solve the cross in under 30 seconds."],
+      "mastery": "You can make a correct cross on any scramble in under 30 seconds.",
+      "mistakes": ["Matching edge colours only on top, not to the side centres.", "Moving the cross pieces while placing others."]
+    },
+    {
+      "id": "first-layer", "name": "Complete the First Layer", "tier": 1, "requires": ["cross"], "hours": 4,
+      "summary": "Insert the four first-layer corners to complete the first layer.",
+      "steps": ["Find a corner piece in the top layer containing the colours of the cross.", "Position it above its slot.", "Use R U R' U' repeatedly to insert it.", "Repeat for all four corners."],
+      "drills": ["Complete the first layer ten times and track the time of each.", "Insert a corner from each of the three possible orientations."],
+      "mastery": "Your first layer is complete and correct on five scrambles in a row.",
+      "mistakes": ["Stopping when the colours on top match but sides do not.", "Breaking the cross when inserting corners."]
+    },
+    {
+      "id": "second-layer", "name": "Second Layer Edges", "tier": 1, "requires": ["first-layer"], "hours": 4,
+      "summary": "Insert the four middle-layer edges.",
+      "steps": ["Turn the cube so the solved layer is at the bottom.", "Find an edge in the top layer with no yellow on it.", "Line it up with its centre and apply the right or left insertion algorithm.", "If an edge is stuck in the middle layer wrongly, use an algorithm to pop it out."],
+      "drills": ["Insert all four second-layer edges in under 40 seconds.", "Practise the left and right algorithms mirrored."],
+      "mastery": "You can complete the first two layers on any scramble.",
+      "mistakes": ["Getting an edge into the right slot but flipped.", "Using the wrong direction algorithm."]
+    },
+    {
+      "id": "beginner-solve", "name": "Complete Beginner Solve", "tier": 1, "requires": ["second-layer"], "hours": 8, "partyTrick": 10,
+      "summary": "Finish the last layer with the beginner method and solve a full cube unaided.",
+      "steps": ["Make a yellow cross using F R U R' U' F'.", "Orient the yellow corners with repeated R' D' R D.", "Permute the corners and edges using the beginner algorithms.", "Check each step before moving on."],
+      "drills": ["Solve three scrambled cubes in a row with no reference.", "Solve with a time under five minutes."],
+      "mastery": "You solve a fully scrambled cube in under five minutes from memory.",
+      "mistakes": ["Rotating the bottom layers when algorithm demands only the top.", "Turning the cube around mid algorithm."]
+    },
+    {
+      "id": "finger-tricks", "name": "Finger Tricks", "tier": 2, "requires": ["beginner-solve"], "hours": 10,
+      "summary": "Execute moves with flicks of the fingers rather than whole-hand turns.",
+      "steps": ["Hold the cube loosely with the thumbs under the cube and fingers over the top.", "Use the right index finger for R, the right thumb for R', and the left index for U.", "Practise slowly for smoothness before speed.", "Use a metronome or video to check evenness."],
+      "drills": ["Repeat R U R' U' for one minute with a smooth, even rhythm.", "Perform the sexy move 100 times with no regrips."],
+      "mastery": "You can do R U R' U' six times in under five seconds without regrips or hesitation.",
+      "mistakes": ["Squeezing the cube too tightly.", "Practising fast with sloppy technique."]
+    },
+    {
+      "id": "cfop-overview", "name": "Learn the CFOP Method", "tier": 2, "requires": ["finger-tricks"], "hours": 8,
+      "summary": "Move from the beginner method to Cross, F2L, OLL and PLL, the most popular speedsolving method.",
+      "steps": ["Understand the four steps: cross, first two layers together, orient the last layer, permute the last layer.", "Learn to solve the cross on the bottom rather than the top.", "Practise solving with the cross on the bottom without turning the cube over.", "Time every solve and record it."],
+      "drills": ["Solve the cross on the bottom 20 times in a row.", "Record ten solves and compute your average."],
+      "mastery": "You solve the cross on the bottom without a cube rotation on every attempt.",
+      "mistakes": ["Moving to advanced algorithms before F2L is solid.", "Not timing solves."]
+    },
+    {
+      "id": "f2l-intuitive", "name": "Intuitive F2L", "tier": 2, "requires": ["cfop-overview"], "hours": 25,
+      "summary": "Pair a corner with its edge and insert both together into the first two layers.",
+      "steps": ["Find a corner and its matching edge and put them next to each other.", "Join them as a pair in the top layer.", "Insert the pair into the correct slot.", "Look ahead to find the next pair while finishing the last."],
+      "drills": ["Solve four F2L pairs in under 25 seconds.", "Practise each of the 41 cases by solving them from random setups."],
+      "mastery": "Your F2L takes under 25 seconds with few pauses.",
+      "mistakes": ["Solving the corner first then the edge.", "Stopping to look between pairs."]
+    },
+    {
+      "id": "two-look-oll", "name": "2-Look OLL", "tier": 2, "requires": ["f2l-intuitive"], "hours": 8,
+      "summary": "Orient the last layer in two steps using 10 algorithms.",
+      "steps": ["Make a yellow cross in one of three cases using F R U R' U' F' or f R U R' U' f'.", "Orient the corners using one of the seven cases such as Sune and Antisune.", "Learn the shapes visually rather than as strings of letters.", "Drill each algorithm until it is quick and smooth."],
+      "drills": ["Perform each of the ten algorithms 20 times.", "Recognise the case from a random last layer in under two seconds."],
+      "mastery": "You orient the last layer in two looks in under six seconds.",
+      "mistakes": ["Memorising algorithms without recognising the shapes.", "Misreading Sune and Antisune."]
+    },
+    {
+      "id": "two-look-pll", "name": "2-Look PLL", "tier": 2, "requires": ["two-look-oll"], "hours": 8,
+      "summary": "Permute the last layer in two steps using six algorithms.",
+      "steps": ["Solve the corners with an A-perm or a Y-perm.", "Solve the edges with a U-perm or H-perm or Z-perm.", "Identify headlights and bars to recognise cases.", "Check the alignment of the U layer at the end."],
+      "drills": ["Execute each of the six algorithms 25 times.", "Perform the last layer in two looks in under 10 seconds."],
+      "mastery": "You finish a full CFOP solve in under 40 seconds using 2-look OLL and PLL.",
+      "mistakes": ["Forgetting the final U turn to align the layer.", "Mixing up U-perm directions."]
+    },
+    {
+      "id": "lookahead", "name": "Look-Ahead", "tier": 3, "requires": ["f2l-intuitive"], "hours": 30,
+      "summary": "Spot the next pieces while still solving the current ones so you never pause.",
+      "steps": ["Solve slowly at first and search for the next pair while turning.", "Track pieces while performing algorithms.", "Use a slow, steady turning speed so your eyes can keep ahead.", "Practise blindfolded cross planning or inspect for a full cross plus the first pair."],
+      "drills": ["Do ten solves at half speed with no pauses.", "Inspect for 15 seconds and plan the cross and first pair."],
+      "mastery": "You solve with continuous motion and no stops for 10 solves in a row.",
+      "mistakes": ["Speeding up turns instead of eliminating pauses.", "Looking only at the pieces you are moving."]
+    },
+    {
+      "id": "full-oll", "name": "Full OLL", "tier": 3, "requires": ["two-look-oll", "finger-tricks"], "hours": 40,
+      "summary": "Learn all 57 orientation algorithms to orient the last layer in one step.",
+      "steps": ["Group algorithms by shape and learn a few per week.", "Pick finger-trick friendly versions.", "Drill with flashcards or a trainer.", "Add each case to your solves only when you recognise it instantly."],
+      "drills": ["Do 5 solves of each case in a trainer.", "Recognise and execute 20 random OLLs in under 3 seconds each."],
+      "mastery": "You recognise and execute all 57 OLL cases in a solve without a pause.",
+      "mistakes": ["Learning too many at once.", "Choosing algorithms that need regrips."]
+    },
+    {
+      "id": "full-pll", "name": "Full PLL", "tier": 3, "requires": ["two-look-pll"], "hours": 20,
+      "summary": "Learn all 21 permutation algorithms to finish in one step.",
+      "steps": ["Add the remaining 15 algorithms in groups of three.", "Learn recognition from the sides of the last layer.", "Drill with a PLL trainer.", "Practise the AUF (alignment) at the end."],
+      "drills": ["Execute each PLL 20 times fluently.", "Recognise a PLL in under one second from a random case."],
+      "mastery": "You solve the last layer in two steps (OLL then PLL) every time with no looks beyond recognising the case.",
+      "mistakes": ["Skipping the AUF.", "Slow recognition of rare cases."]
+    },
+    {
+      "id": "cross-efficiency", "name": "Efficient Cross and Inspection", "tier": 3, "requires": ["lookahead"], "hours": 15,
+      "summary": "Plan the cross in inspection and solve it in eight moves or fewer.",
+      "steps": ["Use the 15 seconds of inspection to plan the full cross.", "Aim for at most eight moves.", "Choose the best colour and orientation.", "Execute the plan without looking at the cube."],
+      "drills": ["Plan and solve 20 crosses in a row in eight or fewer moves.", "Plan a cross with eyes closed and check."],
+      "mastery": "You plan your cross entirely during inspection on at least 90 percent of solves.",
+      "mistakes": ["Starting the solve before the plan is complete.", "Choosing the first cross you see."]
+    },
+    {
+      "id": "hardware-tuning", "name": "Cube Hardware and Tuning", "tier": 3, "requires": ["finger-tricks"], "hours": 4,
+      "summary": "Choose and set up a good speed cube for your hands.",
+      "steps": ["Pick a magnetic speed cube from a reputable brand, such as GAN, MoYu or QiYi.", "Lubricate it with a cube-specific silicone lubricant.", "Adjust the tensions and magnets to your preferred feel.", "Keep spare cubes for comparison."],
+      "drills": ["Take a cube apart and reassemble it in the correct order.", "Compare solve averages on two cubes over 50 solves each."],
+      "mastery": "You can disassemble, clean, lube and tune a cube so that it turns smoothly without popping.",
+      "mistakes": ["Using too much lubricant.", "Using household oils that can degrade plastic."]
+    },
+    {
+      "id": "advanced-f2l", "name": "Advanced F2L", "tier": 4, "requires": ["lookahead", "full-oll"], "hours": 60,
+      "summary": "Solve every F2L case efficiently using optimal algorithms, edge control and keyhole tricks.",
+      "steps": ["Learn efficient solutions for the 41 cases.", "Practise solving pairs in 'bad' cases without rotating.", "Use slot control to prepare easy pairs.", "Aim for under 8 seconds for F2L."],
+      "drills": ["Do 50 timed F2L-only solves and track the average.", "Work through each case in a trainer."],
+      "mastery": "Your F2L averages under 10 seconds with few extra moves.",
+      "mistakes": ["Using the same algorithm for every case.", "Avoiding difficult cases."]
+    },
+    {
+      "id": "oll-pll-skip", "name": "Last-Layer Recognition and Skips", "tier": 4, "requires": ["full-pll", "full-oll"], "hours": 40,
+      "summary": "Recognise OLL and PLL cases fast and use ZBLL or COLL where beneficial.",
+      "steps": ["Recognise PLL while finishing OLL, before the cube stops moving.", "Learn OLL cases from the side and top at a glance.", "Study COLL and consider learning select ZBLL cases.", "Practise preserving cross and pair when pre-aligning."],
+      "drills": ["Solve OLL and PLL with a total time under 5 seconds on 20 randomly picked cases.", "Learn 10 COLL cases and use them."],
+      "mastery": "Your last-layer step takes under 5 seconds on average with no pause between OLL and PLL.",
+      "mistakes": ["Learning large algorithm sets before basics are fast.", "Pausing between OLL and PLL."]
+    },
+    {
+      "id": "competition-prep", "name": "Competition Preparation", "tier": 4, "requires": ["cross-efficiency", "hardware-tuning"], "hours": 30,
+      "summary": "Prepare for official WCA competitions: the rules, the format and managing nerves.",
+      "steps": ["Read the World Cube Association regulations.", "Register for a competition via the WCA website.", "Practise in competition conditions with five-solve averages.", "Learn to warm up and handle nerves."],
+      "drills": ["Do 20 timed averages of five solves, applying official inspection rules.", "Practise a full round on a stackmat timer."],
+      "mastery": "You compete in an official WCA competition and record a valid average.",
+      "mistakes": ["Trying new algorithms on the day.", "Ignoring the inspection and penalty rules."]
+    },
+    {
+      "id": "sub-15", "name": "Sub-15 Average", "tier": 4, "requires": ["advanced-f2l", "cross-efficiency"], "hours": 120,
+      "summary": "Average under 15 seconds across 100 solves.",
+      "steps": ["Analyse your solves by phase: inspection, cross, F2L, OLL and PLL.", "Work on the slowest phase for a week at a time.", "Do slow solves to improve efficiency.", "Practise 100-solve averages."],
+      "drills": ["Record 100 solves and compute the average.", "Log phase splits for ten solves."],
+      "mastery": "A documented average of 100 solves under 15 seconds.",
+      "mistakes": ["Practising only your strongest phase.", "Only doing fast solves without reviewing them."]
+    },
+    {
+      "id": "sub-10", "name": "Sub-10 Average", "tier": 5, "requires": ["sub-15", "oll-pll-skip"], "hours": 400,
+      "summary": "Average under 10 seconds with smooth turning, planned cross and advanced F2L.",
+      "steps": ["Plan the cross and the first F2L pair in inspection.", "Turn at 6 to 8 turns per second with low pauses.", "Use rotationless solves with few cube rotations.", "Review recorded solves to find inefficient moves."],
+      "drills": ["Do 12-solve averages three times a week.", "Record a solve and note every pause."],
+      "mastery": "A documented Ao100 under 10 seconds.",
+      "mistakes": ["Over-training one aspect and ignoring recognition.", "Practising until fatigued."]
+    },
+    {
+      "id": "sub-7", "name": "Elite Speed and Consistency", "tier": 5, "requires": ["sub-10"], "hours": 800,
+      "summary": "Average under 7 seconds consistently, with efficient solutions and full lookahead.",
+      "steps": ["Work on full ZBLL or ZBLS, or an advanced method variant.", "Practise mental training and consistent routines.", "Compete regularly to test performance under pressure.", "Maintain physical health for wrists and hands."],
+      "drills": ["Do competition-format averages of five daily.", "Review your five worst solves of each week."],
+      "mastery": "A competition average of five under 7 seconds confirmed on the WCA website.",
+      "mistakes": ["Ignoring rest and hand health.", "Training only at a comfortable speed."]
+    },
+    {
+      "id": "other-events", "name": "Other WCA Events", "tier": 5, "requires": ["sub-15", "competition-prep"], "hours": 200,
+      "summary": "Branch into other puzzles such as 4x4, one-handed, blindfolded or Megaminx.",
+      "steps": ["Choose one event to specialise in.", "Learn the specific method such as Yau for 4x4 or Old Pochmann for blindfolded.", "Practise it consistently for several months.", "Enter it at a competition."],
+      "drills": ["Do 20 solves in your chosen event each week.", "Record your first official result."],
+      "mastery": "You hold an official result in a second WCA event.",
+      "mistakes": ["Trying every event at the same time.", "Skipping the basic method for the event."]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "hobby": "pastry",
+  "nodes": [
+    {
+      "id": "weigh-and-oven", "name": "Weighing and Know Your Oven", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Baking is chemistry: weigh in grams and find out what your oven actually does.",
+      "steps": ["Weigh all ingredients on a digital scale, including liquids where the recipe allows.", "Put an oven thermometer on the middle shelf and compare it with the dial; many ovens are 10-20 C out.", "Learn your oven's hot spots by baking a tray of identical biscuits or a slice of bread and noting which brown first.", "Turn trays halfway through baking if needed, and preheat for at least 20 minutes."],
+      "drills": ["Record your oven's real temperature at 180 C on the dial after 30 minutes.", "Weigh 100 g of flour three times and get within 1 g."],
+      "mastery": "You know your oven's true temperature and hot spots and weigh all ingredients by weight.",
+      "mistakes": ["Measuring flour by cup, which can vary by 20 percent.", "Trusting the dial without a thermometer."]
+    },
+    {
+      "id": "ingredient-temperature", "name": "Butter, Eggs and Temperature", "tier": 1, "requires": ["weigh-and-oven"], "hours": 2,
+      "summary": "Many recipes depend on ingredient temperature: cold butter for pastry, soft butter for cakes, room-temperature eggs.",
+      "steps": ["Keep butter for shortcrust and laminated pastry cold, around 4 C.", "For cakes, use butter softened to about 18-20 C: a finger leaves a dent but it does not melt.", "Take eggs out 30 minutes before use, or place them in warm water for five minutes.", "Use unsalted butter so you control the salt, and use butter of at least 82 percent fat for pastry."],
+      "drills": ["Measure the temperature of butter with a probe at the soft and cold stages.", "Make the same cake with cold and room-temperature butter and compare the crumb."],
+      "mastery": "You can bring butter and eggs to the right temperature for each type of recipe.",
+      "mistakes": ["Microwaving butter until it melts, which ruins creaming.", "Using margarine or low-fat spread in pastry."]
+    },
+    {
+      "id": "rubbing-in", "name": "Shortcrust by Rubbing In", "tier": 1, "requires": ["ingredient-temperature"], "hours": 3,
+      "summary": "Rub cold butter into flour, bind with a little water and rest: the basis of tarts and pies.",
+      "steps": ["Rub 125 g cold diced butter into 250 g flour with fingertips until like breadcrumbs.", "Add ice-cold water a spoonful at a time until the dough just comes together.", "Shape into a disc, wrap and chill for at least 30 minutes.", "Roll out gently, rotating a quarter turn each time, to about 3 mm."],
+      "drills": ["Make three batches, changing only the water, to see what too much or too little does.", "Roll a circle of 28 cm with an even thickness."],
+      "mastery": "You can make shortcrust that rolls without cracking and bakes short and crisp, not tough.",
+      "mistakes": ["Overworking and adding too much water, which gives tough pastry.", "Skipping the rest, so the pastry shrinks."]
+    },
+    {
+      "id": "creaming-method", "name": "Creaming Method Cake", "tier": 1, "requires": ["ingredient-temperature"], "hours": 3,
+      "summary": "Cream butter and sugar until pale, add eggs gradually and fold in flour for a tender sponge.",
+      "steps": ["Beat soft butter and caster sugar for 4-5 minutes until pale and fluffy.", "Add the beaten eggs a little at a time, with a spoon of flour if it threatens to curdle.", "Fold in sifted flour and baking powder gently until just combined.", "Bake until a skewer comes out clean and the sponge springs back when pressed."],
+      "drills": ["Bake a Victoria sponge and weigh the two layers to compare.", "Make it again and underbeat the butter to see the difference."],
+      "mastery": "You can make a sponge that is level, evenly risen and with a fine crumb.",
+      "mistakes": ["Adding the eggs too fast, which curdles the mix.", "Opening the oven door early, which collapses the cake."]
+    },
+    {
+      "id": "baking-basics-safety", "name": "Hot Work and Kitchen Safety", "tier": 1, "requires": ["weigh-and-oven"], "hours": 1,
+      "summary": "Handle hot trays, sugar and food safely.",
+      "steps": ["Use dry, thick oven gloves, not damp cloths, which conduct heat.", "Keep hot sugar and caramel away from skin: it is far hotter than boiling water and sticks.", "Cook custards and meringues to safe temperatures and refrigerate cream and egg-based items.", "Wash hands and boards after handling raw egg."],
+      "drills": ["Set up a cooling station before removing any tray from the oven.", "Keep a bowl of cold water near when you work with caramel."],
+      "mastery": "You can describe the main burn and food-safety hazards and set up your kitchen to avoid them.",
+      "mistakes": ["Using wet gloves.", "Leaving cream-filled items out of the fridge."]
+    },
+    {
+      "id": "blind-baking", "name": "Blind Baking", "tier": 2, "requires": ["rubbing-in"], "hours": 3,
+      "summary": "Pre-bake a pastry case so the base is crisp even under a wet filling.",
+      "steps": ["Line the tin with pastry, prick the base and chill for 30 minutes.", "Line with baking paper and fill with ceramic baking beans or rice.", "Bake at 180 C for 15 minutes, remove the beans and bake for 5-10 minutes more until golden.", "Brush with beaten egg while hot to seal the base."],
+      "drills": ["Blind bake three cases, with and without chilling, to compare the shrinkage.", "Fill one with custard and check that the base stays crisp."],
+      "mastery": "You can blind bake a tart case that does not shrink or slump and has a crisp base.",
+      "mistakes": ["Not chilling, so the sides shrink.", "Stretching the pastry into the tin."]
+    },
+    {
+      "id": "sweet-pastry", "name": "Sweet Pastry (Pâte Sucrée)", "tier": 2, "requires": ["rubbing-in"], "hours": 3,
+      "summary": "A richer, sugar-sweetened dough made by creaming for fine tarts.",
+      "steps": ["Cream 125 g butter with 80 g icing sugar, then beat in an egg yolk.", "Add 250 g flour and mix until just combined.", "Shape, wrap and chill for at least an hour; it is fragile and needs cold rest.", "Roll between sheets of baking paper to avoid adding flour."],
+      "drills": ["Make three cases and bake at 170 C.", "Compare with the standard shortcrust."],
+      "mastery": "You can roll and bake a sweet pastry case with crisp, even edges.",
+      "mistakes": ["Adding extra flour for rolling, which makes the pastry dry.", "Rolling when too warm."]
+    },
+    {
+      "id": "creme-patissiere", "name": "Crème Pâtissière", "tier": 2, "requires": ["creaming-method"], "hours": 3,
+      "summary": "A cornflour-thickened egg custard that fills tarts, éclairs and cakes.",
+      "steps": ["Heat 500 ml milk with half the sugar and a split vanilla pod until steaming.", "Whisk 5 yolks with the remaining sugar and 40 g cornflour.", "Pour the hot milk into the yolks while whisking, return to the pan and whisk continuously until it boils, then cook for one more minute.", "Cool quickly over an ice bath with cling film touching the surface, and refrigerate."],
+      "drills": ["Make a batch with no lumps, strained if needed.", "Taste for any floury note and cook it longer if present."],
+      "mastery": "You can make a smooth, glossy crème pâtissière that holds its shape and tastes of vanilla, not flour.",
+      "mistakes": ["Stopping whisking, which gives scrambled egg.", "Not boiling the custard, so the cornflour does not cook and the cream thins out."]
+    },
+    {
+      "id": "french-meringue", "name": "French Meringue", "tier": 2, "requires": ["creaming-method"], "hours": 3,
+      "summary": "Whip egg whites with sugar into stiff peaks, and bake crisp meringues or pavlovas.",
+      "steps": ["Use a very clean, grease-free bowl and whites without any yolk.", "Whisk to soft peaks, then add the sugar a spoonful at a time.", "Whisk until stiff and glossy, and the sugar has dissolved: rub a little between your fingers.", "Bake at 100-120 C for about an hour and leave to cool in the oven."],
+      "drills": ["Make a batch of 12 even meringues.", "Test for dissolved sugar by feel."],
+      "mastery": "You can make crisp, white meringues that do not weep or crack.",
+      "mistakes": ["Adding sugar too fast so it never dissolves.", "Opening the oven door too soon."]
+    },
+    {
+      "id": "choux", "name": "Choux Pastry", "tier": 2, "requires": ["blind-baking", "creme-patissiere"], "hours": 5,
+      "summary": "A steam-leavened paste for éclairs, profiteroles and gougères.",
+      "steps": ["Boil water, butter and salt, then add flour at once and stir over the heat until the dough leaves the pan.", "Cool for a few minutes, then beat in the eggs a little at a time to a glossy paste that slowly falls from the spoon.", "Pipe onto lined trays and bake at 200 C for 10 minutes, then 180 C until deep golden.", "Pierce each one to let steam out and dry in the oven for five minutes."],
+      "drills": ["Make 12 even éclairs.", "Compare them if you pipe them thinner or thicker."],
+      "mastery": "You can bake choux that rise tall, hold their shape and stay hollow and dry.",
+      "mistakes": ["Opening the oven early, so they collapse.", "Adding too much egg, which makes it too loose to hold."]
+    },
+    {
+      "id": "genoise-sponge", "name": "Whisked Sponge (Génoise)", "tier": 2, "requires": ["french-meringue"], "hours": 3,
+      "summary": "A fatless foam cake: whip eggs and sugar to ribbon stage, then fold in flour.",
+      "steps": ["Whisk eggs and sugar over gentle heat until warm, then whisk off the heat until pale and tripled.", "Check that the mixture leaves a ribbon trail for a few seconds.", "Sift the flour over it in thirds and fold with a large spatula.", "Bake immediately at 180 C and cool the sponge on a rack."],
+      "drills": ["Bake a génoise and measure its height.", "Make one where you over-fold and compare."],
+      "mastery": "You can make a well-risen génoise with a fine, even crumb.",
+      "mistakes": ["Over-folding, which knocks out the air.", "Leaving the batter waiting before baking."]
+    },
+    {
+      "id": "rough-puff", "name": "Rough Puff Pastry", "tier": 3, "requires": ["blind-baking"], "hours": 5,
+      "summary": "A quick laminated dough made with lumps of butter folded through the flour.",
+      "steps": ["Mix flour and salt with cold butter cut into 2 cm cubes.", "Add cold water to make a rough dough and roll into a rectangle.", "Fold in three, turn and roll, repeating for four turns; chill between turns.", "Bake at 200 C for the best rise."],
+      "drills": ["Make sausage rolls and measure the rise.", "Cut a baked piece and look at the layers."],
+      "mastery": "You can make rough puff that rises at least five times its height and has visible flaky layers.",
+      "mistakes": ["Letting the butter melt into the dough.", "Pressing the cutter edges together and sealing the layers."]
+    },
+    {
+      "id": "fruit-tarts", "name": "Tarts: Lemon and Fruit", "tier": 3, "requires": ["sweet-pastry", "creme-patissiere", "blind-baking"], "hours": 6, "partyTrick": 120,
+      "summary": "Bring pastry and filling together in a lemon tart or a fruit tart with glaze.",
+      "steps": ["Bake a sweet pastry case and brush with egg to seal.", "Fill with a lemon custard and bake at 150 C until just set with a slight wobble, or fill with cooled crème pâtissière and fruit.", "Glaze fruit with warmed apricot jam.", "Chill and trim the edges with a knife before unmolding."],
+      "drills": ["Make a lemon tart that cuts cleanly.", "Make a fruit tart and keep it crisp for four hours."],
+      "mastery": "You can serve a tart with a crisp case and a smooth, unbroken filling.",
+      "mistakes": ["Overbaking the lemon filling so it cracks.", "Filling a fruit tart hours early, so it becomes soggy."]
+    },
+    {
+      "id": "italian-meringue", "name": "Italian and Swiss Meringue", "tier": 3, "requires": ["french-meringue"], "hours": 4,
+      "summary": "Stabilised meringues made with hot sugar syrup or warmed whites, for buttercream and macaron bases.",
+      "steps": ["For Italian meringue, cook sugar and water to 118 C while whisking whites to soft peaks.", "Pour the syrup in a thin stream down the side of the bowl as you whisk.", "Whisk until cool to the touch.", "For Swiss meringue, heat the whites and sugar over a bain-marie to 70 C and then whisk."],
+      "drills": ["Make an Italian meringue buttercream.", "Check the syrup temperature with a thermometer."],
+      "mastery": "You can make a stable meringue that holds its shape and use it in buttercream.",
+      "mistakes": ["Pouring the hot syrup onto the whisk, which splatters.", "Using a damp or greasy bowl."]
+    },
+    {
+      "id": "sugar-caramel", "name": "Sugar Work and Caramel", "tier": 3, "requires": ["baking-basics-safety", "italian-meringue"], "hours": 5,
+      "summary": "Cook sugar to the right stage for caramel, praline and sauces.",
+      "steps": ["Dissolve sugar in a little water over medium heat; do not stir once it boils, only swirl.", "Wash down any crystals from the pan sides with a wet brush.", "Cook to the colour required: pale amber for sauces, deep amber for caramel.", "Stop the cooking by dipping the base of the pan into cold water and add warm cream away from your face."],
+      "drills": ["Make a caramel sauce with salt.", "Make a dry caramel and pour it onto nuts for praline."],
+      "mastery": "You can cook caramel to the colour you intend, with no crystallisation or burnt flavour.",
+      "mistakes": ["Adding cold cream, which makes it spit violently.", "Walking away; sugar can burn in seconds."]
+    },
+    {
+      "id": "laminated-croissant", "name": "Croissants and Laminated Dough", "tier": 4, "requires": ["rough-puff", "weigh-and-oven"], "hours": 20, "partyTrick": 120,
+      "summary": "Lock a sheet of butter inside yeasted dough and fold it for flaky, honeycombed croissants.",
+      "steps": ["Make a yeasted dough and chill it overnight.", "Enclose a butter block (82 percent fat) at the same firmness as the dough.", "Give it three single folds, with 30-60 minute rests in the fridge between each.", "Cut and roll into triangles, proof at 24-26 C until jiggly, and bake at 200 C."],
+      "drills": ["Make a batch and cut one in half to see the honeycomb.", "Record the proofing time and temperature."],
+      "mastery": "You can make croissants with a crisp shell and an open, honeycomb crumb with no butter leakage.",
+      "mistakes": ["Letting the butter get too warm, so it leaks out.", "Under-proofing."]
+    },
+    {
+      "id": "full-puff", "name": "Classic Puff Pastry", "tier": 4, "requires": ["rough-puff"], "hours": 10,
+      "summary": "A true puff pastry with a butter block and six folds, for vols-au-vent and mille-feuille.",
+      "steps": ["Make a détrempe (flour and water dough) and encase a butter block.", "Roll and fold: six single turns, resting 30 minutes between each pair.", "Use a very sharp cutter, and don't seal the edges.", "Bake hot, 200-210 C, on a lightly wet tray."],
+      "drills": ["Make vols-au-vent and measure their rise.", "Assemble a mille-feuille with crème pâtissière."],
+      "mastery": "You can make puff pastry that rises evenly to at least six times its starting height.",
+      "mistakes": ["Letting the butter melt in the dough.", "Using a blunt cutter that seals the edges."]
+    },
+    {
+      "id": "chocolate-tempering", "name": "Tempering Chocolate", "tier": 4, "requires": ["sugar-caramel"], "hours": 6,
+      "summary": "Control chocolate's crystals to get a snap and shine on bars and coatings.",
+      "steps": ["Melt dark chocolate to 45-50 C.", "Cool it to 27-28 C by adding chopped chocolate or by tabling on marble.", "Rewarm gently to a working temperature of 31-32 C for dark.", "Test with a spoon or knife: it should set glossy within five minutes."],
+      "drills": ["Temper 300 g and dip five strawberries.", "Test and compare against untempered chocolate."],
+      "mastery": "You can temper chocolate so it sets glossy and with a clean snap, with no bloom.",
+      "mistakes": ["Getting water into the chocolate, which makes it seize.", "Overheating the chocolate."]
+    },
+    {
+      "id": "entremet", "name": "Entremets and Mousse Cakes", "tier": 4, "requires": ["genoise-sponge", "creme-patissiere", "sugar-caramel"], "hours": 15,
+      "summary": "Layer mousse, insert and sponge in a ring and finish it with a glaze.",
+      "steps": ["Prepare a crisp base, a soft insert (such as a fruit compote set with gelatine) and a mousse.", "Freeze the insert in a mould and assemble in a ring lined with acetate.", "Use gelatine bloomed in cold water and dissolved gently; follow the recipe's weights.", "Freeze fully before unmoulding and glazing at about 35 C."],
+      "drills": ["Make a two-layer entremet.", "Slice it and examine the layers."],
+      "mastery": "You can produce an entremet with sharp, clean layers and a smooth glaze.",
+      "mistakes": ["Not freezing long enough before glazing.", "Pouring glaze at the wrong temperature."]
+    },
+    {
+      "id": "danish-viennoiserie", "name": "Viennoiserie Variations", "tier": 5, "requires": ["laminated-croissant"], "hours": 25,
+      "summary": "Adapt your laminated dough to pain au chocolat, kouign-amann and Danish pastries.",
+      "steps": ["Vary the dough: sweeter and richer for Danish; sugar-laminated for kouign-amann.", "Shape and fill, taking care not to squash the layers.", "Proof and bake; adjust for the sugar's tendency to burn.", "Record each batch's temperature and timing."],
+      "drills": ["Make three different pastries from a single batch of dough.", "Compare the crumb of each."],
+      "mastery": "You can produce three types of viennoiserie from one dough, with consistently open layers.",
+      "mistakes": ["Overfilling, so it bursts in the oven.", "Under-baking, leaving the centre doughy."]
+    },
+    {
+      "id": "plated-dessert", "name": "Plated Desserts", "tier": 5, "requires": ["entremet", "chocolate-tempering"], "hours": 30,
+      "summary": "Combine several components in temperature, texture and flavour contrast into one plate.",
+      "steps": ["Choose a main element and add something crisp, something creamy and something sharp.", "Plan the timing so hot and cold parts reach the plate together.", "Plate with odd numbers and clear space; sauce first, main after.", "Taste each component alone and together."],
+      "drills": ["Make a plated dessert for four people.", "Write a prep and service timeline."],
+      "mastery": "You can serve a multi-component dessert with contrasts in texture and temperature, on time.",
+      "mistakes": ["Making all components the same texture.", "No plan for timings."]
+    },
+    {
+      "id": "recipe-development", "name": "Recipe Development", "tier": 5, "requires": ["full-puff", "entremet"], "hours": 30,
+      "summary": "Understand ratios and function well enough to design and fix your own recipes.",
+      "steps": ["Learn the baker's ratios: for example a pound cake is equal weights of butter, sugar, eggs and flour.", "Change one variable at a time and write down results.", "Scale a recipe by weight and check the baking time and tin size.", "Have others taste and give feedback."],
+      "drills": ["Create an original tart recipe and test it three times.", "Scale a recipe up by 50 percent and bake it."],
+      "mastery": "You have a written, tested original recipe that others can reproduce with the same result.",
+      "mistakes": ["Changing several things at once.", "Not recording what you did."]
+    }
+  ]
+}

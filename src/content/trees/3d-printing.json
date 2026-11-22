@@ -1,0 +1,185 @@
+{
+  "hobby": "3d-printing",
+  "nodes": [
+    {
+      "id": "printer-safety", "name": "Printer Safety and Ventilation", "tier": 1, "requires": [], "hours": 1,
+      "summary": "A 3D printer is a hot, moving, unattended machine. Know the burn, fire and fume risks before the first print.",
+      "steps": ["Treat the nozzle (200 to 300 C) and heated bed (60 to 110 C) as burn hazards and let them cool before touching them.", "Place the printer on a stable, non-flammable surface with clearance around it, and fit a smoke alarm in the room.", "Do not leave a printer running unattended for hours until you trust it, and never use unmodified cheap power connectors at high current without checking them for heat.", "Print in a ventilated room. ABS, ASA and some resins give off fumes; avoid breathing them and never print them in a bedroom."],
+      "drills": ["Check the plug, power connector and heated-bed wiring for warmth after a 30 minute heat-up (power off first, then touch).", "Write down where the power switch, fire extinguisher or smoke alarm is relative to the printer."],
+      "mastery": "You can show a printer set up on a stable surface with a working smoke alarm nearby, and explain the temperature and fume rules for PLA versus ABS or ASA.",
+      "mistakes": ["Starting a long print and leaving the house.", "Reaching into the printer to remove a stringy print while the nozzle is still hot.", "Printing ABS in a small closed room."]
+    },
+    {
+      "id": "how-fdm-works", "name": "How an FDM Printer Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the parts of a filament printer and how a part is built layer by layer, so later troubleshooting makes sense.",
+      "steps": ["Identify the frame, stepper motors, belts or lead screws, extruder, hotend, nozzle, build plate and control board on your printer.", "Learn the flow: filament is gripped by the extruder, melted in the hotend and laid down in thin layers as the axes move.", "Learn the coordinates: X and Y move across the plate, Z moves up one layer at a time.", "Read your printer's manual for the maintenance and safety notes specific to your model."],
+      "drills": ["Label a photo of your printer with every part named above.", "Manually load and unload filament using the printer menu, noting the temperature used."],
+      "mastery": "You can explain to a beginner, with the machine in front of you, what each major part does and how filament becomes a part.",
+      "mistakes": ["Forcing filament into a cold nozzle.", "Skipping the manual and missing model-specific warnings."]
+    },
+    {
+      "id": "slicer-basics", "name": "Slicer Basics", "tier": 1, "requires": ["how-fdm-works"], "hours": 3,
+      "summary": "The slicer turns a 3D model into the G-code your printer follows. Learn the settings that matter first.",
+      "steps": ["Install a slicer such as PrusaSlicer, Cura or OrcaSlicer and select the profile for your printer and filament.", "Import an STL or 3MF and learn layer height (0.2 mm is a good default), wall count, infill percentage and print speed.", "Use the preview to scrub through layers and see where walls, infill and supports will go before you print.", "Check the estimated time and filament use, and save your changed settings as a custom profile."],
+      "drills": ["Slice the same model at 0.28, 0.2 and 0.12 mm layer height and compare the time estimates.", "Change infill from 10 to 40 percent and note the effect on weight and time."],
+      "mastery": "You can slice a model from scratch with sensible settings and explain why you chose the layer height, wall count and infill.",
+      "mistakes": ["Using a profile for a different printer or nozzle size.", "Setting very high infill when walls matter far more for strength.", "Never looking at the layer preview."],
+      "resources": [{ "title": "PrusaSlicer", "kind": "tool", "by": "Prusa Research" }, { "title": "Ultimaker Cura", "kind": "tool", "by": "UltiMaker" }]
+    },
+    {
+      "id": "first-print", "name": "Your First Successful Print", "tier": 1, "requires": ["how-fdm-works", "printer-safety"], "hours": 3,
+      "summary": "Get a clean, finished print from a downloaded model and learn what a good one looks like.",
+      "steps": ["Use PLA, which is forgiving and low in odour, at the temperatures the filament label recommends (typically 190 to 220 C nozzle, 50 to 60 C bed).", "Download a simple test model from a site such as Printables or Thingiverse and slice it with your default profile.", "Watch the first layer go down and be ready to stop the print if filament is not sticking.", "Let the bed cool, remove the part with the supplied flexible plate or a scraper kept away from your hand, and inspect it."],
+      "drills": ["Print a small calibration cube and measure each side with callipers.", "Print the same model again and compare the two for consistency."],
+      "mastery": "You can show a finished print with a smooth bottom layer, no warping and no stringing, produced on your own printer.",
+      "mistakes": ["Pulling a part off a hot bed with a metal scraper pointed at your hand.", "Walking away before the first layer has stuck."],
+      "partyTrick": 20
+    },
+    {
+      "id": "bed-adhesion", "name": "Bed Levelling and Adhesion", "tier": 1, "requires": ["first-print"], "hours": 3,
+      "summary": "Most failed prints are bed problems. Level the bed, keep it clean and get the first layer to stick.",
+      "steps": ["Run your printer's levelling or mesh-bed routine, or use the paper method on a manual bed, with the bed at printing temperature.", "Clean the build plate with isopropyl alcohol or warm soapy water to remove finger grease.", "Adjust the Z offset until the first-layer lines are squished slightly and fused with no gaps and no ridges.", "Use a brim for small or tall parts that tend to lift."],
+      "drills": ["Print a single-layer square across the whole bed and look for thin or over-squished regions.", "Print the same part with and without a brim and compare the corners."],
+      "mastery": "You can print a full-bed first-layer test with even, fused lines across the whole plate on three occasions in a row.",
+      "mistakes": ["Levelling with a cold bed when the metal expands when heated.", "Touching the print surface with bare fingers.", "Setting the nozzle so close that filament can't extrude."]
+    },
+    {
+      "id": "filament-basics", "name": "Choosing Filament", "tier": 2, "requires": ["first-print"], "hours": 3,
+      "summary": "PLA, PETG, TPU and ABS/ASA behave very differently. Pick the right one and know its settings.",
+      "steps": ["Use PLA for visual and low-stress parts, PETG for tougher parts with some flexibility and better heat resistance, and TPU for flexible parts.", "Know that ABS and ASA need an enclosure, higher bed and nozzle temperatures and good ventilation.", "Check the spool's recommended nozzle and bed temperature range and start in the middle.", "Store filament in a sealed bag or box with desiccant."],
+      "drills": ["Print the same part in PLA and PETG and compare strength by hand, surface finish and cooling needs.", "Record the settings that worked for each spool in a notebook or file."],
+      "mastery": "You can choose a material for three different jobs (a shelf bracket, a phone stand, a flexible gasket) and justify each choice with heat, strength and printing needs.",
+      "mistakes": ["Leaving PLA parts in a hot car, where they soften at about 60 C.", "Printing PETG with a bed so hot or so close that it welds to the plate."]
+    },
+    {
+      "id": "first-layer-tuning", "name": "First Layer and Temperature Tuning", "tier": 2, "requires": ["bed-adhesion"], "hours": 4,
+      "summary": "Tune nozzle temperature and flow with a temperature tower so each spool prints at its best settings.",
+      "steps": ["Print a temperature tower in your slicer or from a model site, with temperatures stepping down each section.", "Pick the section with the best layer bonding and surface and set that as the filament's temperature.", "Check extrusion by measuring a single-wall cube and adjusting the extrusion multiplier if the wall width is off.", "Save the tuned values as a filament profile in the slicer."],
+      "drills": ["Print a temperature tower for your PLA and mark the winning temperature.", "Measure the wall thickness of a single-wall cube at four spots with callipers."],
+      "mastery": "You can show a saved filament profile with a tested temperature and flow value, backed by a temperature tower and wall measurements.",
+      "mistakes": ["Changing several settings at once, so you do not know which helped.", "Trusting the spool label without testing."]
+    },
+    {
+      "id": "tinkercad-design", "name": "First Models in Simple CAD", "tier": 2, "requires": ["slicer-basics"], "hours": 6,
+      "summary": "Design your own simple parts in a beginner CAD tool so you can print things nobody has already shared.",
+      "steps": ["Use a free browser tool such as Tinkercad to combine, subtract and align basic shapes.", "Model a simple part to real dimensions, such as a hook, a spacer or a label holder.", "Export as STL or 3MF and check the orientation and size in the slicer.", "Iterate: print, test the fit, edit the model and print again."],
+      "drills": ["Design and print a simple phone stand to fit your phone with a 1 mm tolerance.", "Make a coin-sized hole in a part and check how well a real coin fits."],
+      "mastery": "You can show a part you designed from scratch that prints without supports and works for its purpose.",
+      "mistakes": ["Designing without measuring the real object.", "Making floating or overlapping shapes that do not merge into one solid."],
+      "resources": [{ "title": "Tinkercad", "kind": "tool", "by": "Autodesk" }]
+    },
+    {
+      "id": "supports-orientation", "name": "Orientation and Supports", "tier": 2, "requires": ["slicer-basics", "first-print"], "hours": 4,
+      "summary": "How you turn a part on the plate decides its strength, finish and how much support it needs.",
+      "steps": ["Place the flattest, most important face on the plate; layers are weakest across their bonds, so orient so loads act along layers, not across them.", "Know that overhangs steeper than roughly 45 to 60 degrees from vertical usually need support.", "Enable supports only where needed; try tree or organic supports for easy removal.", "Use a support interface layer and a small Z gap for a smoother underside."],
+      "drills": ["Print a clip in two orientations and break each by hand to see which direction is stronger.", "Print an overhang test model and note the angle at which quality drops."],
+      "mastery": "You can print an object with overhangs and bridges and show where you chose to place supports and why.",
+      "mistakes": ["Printing a tall thin part with load across the layers.", "Using supports everywhere by default."]
+    },
+    {
+      "id": "printer-maintenance", "name": "Printer Maintenance", "tier": 2, "requires": ["first-print"], "hours": 3,
+      "summary": "A regular routine keeps print quality consistent and catches wear before it ruins a print.",
+      "steps": ["Clean the plate and wipe dust from rails and rods, then lubricate linear rails or rods with the grease or oil the maker recommends.", "Check belt tension and tighten loose pulleys and grub screws.", "Clear a clog by cold-pulling filament or by heating the nozzle and pushing filament through; replace the nozzle if clogs repeat.", "Check the fans and the extruder gear for dust or filament dust buildup."],
+      "drills": ["Make a monthly maintenance checklist and run it once.", "Swap a nozzle (hot, with the right tool and gloves) and check it is tight and not leaking."],
+      "mastery": "You can show a maintenance log with three entries and a nozzle you have replaced yourself without leaks.",
+      "mistakes": ["Over-tightening belts and straining bearings.", "Changing a nozzle on a cold hotend and stripping the heater block."]
+    },
+    {
+      "id": "parametric-cad", "name": "Parametric CAD", "tier": 3, "requires": ["tinkercad-design"], "hours": 15,
+      "summary": "Move to sketch-and-constraint CAD such as Fusion or FreeCAD so designs can be changed by editing dimensions.",
+      "steps": ["Sketch a profile, constrain it fully with dimensions and extrude or revolve it into a solid.", "Use named parameters (wall thickness, hole diameter) so one change updates the whole model.", "Add fillets, chamfers and holes, then build assemblies and check that parts fit together.", "Export STL or 3MF for slicing and keep the CAD file as your master."],
+      "drills": ["Model a box with a lid and make the wall thickness a parameter, then change it and confirm the model updates.", "Re-design a part from a photo and calipers measurements."],
+      "mastery": "You can show a parametric enclosure with a lid whose dimensions are controlled by named parameters and prints on the first try.",
+      "mistakes": ["Leaving sketches under-constrained so edits break the model.", "Modelling at nominal size with no clearance for printing."],
+      "resources": [{ "title": "FreeCAD", "kind": "tool", "by": "FreeCAD community" }, { "title": "Fusion", "kind": "tool", "by": "Autodesk" }]
+    },
+    {
+      "id": "flow-retraction", "name": "Retraction, Stringing and Flow", "tier": 3, "requires": ["first-layer-tuning"], "hours": 6,
+      "summary": "Cure stringing, blobs and oozing by tuning retraction, travel and cooling.",
+      "steps": ["Print a retraction test or a stringing test (two towers) and set retraction length and speed accordingly: small, typically 0.5 to 1 mm on a direct drive, 4 to 6 mm on a Bowden.", "Lower the temperature a little and increase part cooling for PLA.", "Enable wipe, avoid crossing perimeters or combing in the slicer to reduce travel across open space.", "Dry the filament first; wet filament strings regardless of tuning."],
+      "drills": ["Print a retraction tower and pick the best section.", "Print two towers with and without combing and compare the strings."],
+      "mastery": "You can print a two-tower stringing test with no visible strings between the towers.",
+      "mistakes": ["Raising retraction until the extruder grinds the filament.", "Tuning retraction on damp filament."]
+    },
+    {
+      "id": "tolerances-fits", "name": "Tolerances and Fits", "tier": 3, "requires": ["parametric-cad", "first-layer-tuning"], "hours": 8,
+      "summary": "Printed parts rarely come out at nominal size. Learn to design clearances so parts snap, slide and press together.",
+      "steps": ["Print a tolerance test with holes and pegs of known size and measure the error with callipers.", "Learn typical clearances: around 0.2 to 0.3 mm for a sliding fit and 0.1 mm or less for a press fit, but test on your own printer.", "Compensate for elephant foot on the first layer and for holes printing undersized.", "Document your printer's offsets as parameters in your CAD files."],
+      "drills": ["Print a set of pegs and holes at 0.1, 0.2, 0.3 mm clearance and record which fit loosely, snugly and tightly.", "Design and print a two-part hinge that moves freely."],
+      "mastery": "You can print a two-part assembly (a hinge or a screw lid) that fits first time using clearances taken from your own test.",
+      "mistakes": ["Assuming the manufacturer's tolerance applies to your printer.", "Designing zero-clearance joints."]
+    },
+    {
+      "id": "post-processing", "name": "Post-Processing and Finishing", "tier": 3, "requires": ["supports-orientation"], "hours": 8,
+      "summary": "Sanding, filling and painting turn printed parts into display-quality pieces.",
+      "steps": ["Remove supports carefully with flush cutters and a hobby knife, cutting away from your hand.", "Sand through grits, for example 120, 240, 400 and up, and use filler primer to hide layer lines.", "Paint with acrylics or spray paint in thin coats, and seal with a clear coat.", "Wear a dust mask when sanding and work outdoors or ventilated when spraying."],
+      "drills": ["Finish a small figurine from raw print to painted piece.", "Compare a sanded and primed part against an untreated one."],
+      "mastery": "You can show a printed part finished until layer lines are invisible under paint.",
+      "mistakes": ["Sanding PLA fast enough to melt it.", "Spraying thick coats that fill small details."]
+    },
+    {
+      "id": "filament-drying", "name": "Drying and Storing Filament", "tier": 3, "requires": ["filament-basics"], "hours": 3,
+      "summary": "Wet filament causes popping, stringing and weak parts. Dry it properly and store it dry.",
+      "steps": ["Recognise wet filament: popping sounds, steam, rough surfaces and strings.", "Dry PLA around 45 to 50 C and PETG around 65 C for several hours in a filament dryer or modified food dehydrator.", "Store spools in airtight containers with desiccant and a hygrometer.", "Nylon and TPU absorb moisture fastest and may need drying before every use."],
+      "drills": ["Dry one wet spool and print a stringing test before and after.", "Add a hygrometer to your storage box and record humidity for a week."],
+      "mastery": "You can show a before and after print of a damp spool that shows cleaner results after drying.",
+      "mistakes": ["Drying PLA at temperatures high enough to soften it.", "Leaving spools open on the shelf for months."]
+    },
+    {
+      "id": "engineering-materials", "name": "Engineering Materials", "tier": 4, "requires": ["filament-drying", "tolerances-fits"], "hours": 15,
+      "summary": "Print ASA, nylon, polycarbonate and composites for parts that must withstand heat, wear and load.",
+      "steps": ["Use an enclosure with active ventilation or filtration, and print ASA or ABS only in a well-ventilated space.", "Use a hardened steel nozzle for carbon-fibre or glass-filled filaments, which wear brass.", "Tune bed temperature, adhesion (glue stick or PEI) and a chamber to avoid warping.", "Choose by need: ASA for outdoor use, nylon for wear, PC for heat."],
+      "drills": ["Print a part in ASA and leave it in sunlight for a month next to a PLA copy.", "Test a nylon gear or bushing against a PLA one."],
+      "mastery": "You can show a functional part in an engineering material that has survived real use, plus notes on settings and ventilation.",
+      "mistakes": ["Printing ASA in an unvented room.", "Using a brass nozzle with abrasive filaments."]
+    },
+    {
+      "id": "firmware-input-shaping", "name": "Firmware, Pressure Advance and Input Shaping", "tier": 4, "requires": ["flow-retraction", "printer-maintenance"], "hours": 12,
+      "summary": "Tune acceleration and extrusion for fast, clean prints using firmware features such as pressure advance and input shaping.",
+      "steps": ["Learn the firmware in use (Marlin, Klipper or the vendor's) and how to back up the configuration before any change.", "Calibrate pressure advance or linear advance so corners are sharp without gaps or bulges.", "Measure resonances with an accelerometer or a ringing test and apply input shaping to cut ghosting.", "Raise speed and acceleration in stages and check the part quality at each step."],
+      "drills": ["Print a ringing tower before and after input shaping.", "Print a pressure advance test pattern and record the value."],
+      "mastery": "You can show a ringing and corner test before and after tuning, with a measurable improvement at higher speed.",
+      "mistakes": ["Flashing firmware with no backup.", "Increasing speed beyond what the extruder can melt."]
+    },
+    {
+      "id": "design-for-printing", "name": "Design for Additive Manufacturing", "tier": 4, "requires": ["tolerances-fits", "parametric-cad"], "hours": 15,
+      "summary": "Design parts around the process: orientation, self-supporting shapes, heat-set inserts and print-in-place mechanisms.",
+      "steps": ["Chamfer overhangs instead of leaving them flat, and use teardrop holes to avoid supports.", "Design for layer direction, adding ribs and fillets at stress points.", "Use heat-set threaded inserts or captured nuts instead of printed threads for small fasteners.", "Split large parts and add alignment features, and design snap fits that flex along the layers."],
+      "drills": ["Redesign a part that needed supports so it prints with none.", "Design a screw-together enclosure using heat-set inserts."],
+      "mastery": "You can show a functional assembly of three or more printed parts with inserts or snap fits that you designed and that holds up under load.",
+      "mistakes": ["Printing structural threads in a small size.", "Using sharp internal corners where parts will crack."]
+    },
+    {
+      "id": "multicolour-printing", "name": "Multi-Colour and Multi-Material Printing", "tier": 4, "requires": ["post-processing", "first-layer-tuning"], "hours": 10,
+      "summary": "Print in several colours or materials using filament changes, multi-material systems or dissolvable supports.",
+      "steps": ["Start with manual filament change at a set layer height for simple two-colour prints such as signs.", "Use a multi-material unit or toolchanger if you own one, and set purge volumes to avoid colour bleed.", "Use dissolvable supports such as PVA or HIPS only with a compatible printer.", "Reduce waste with purge towers and prime in infill."],
+      "drills": ["Print a two-colour sign using a layer-change pause.", "Print a model with a dissolvable support interface."],
+      "mastery": "You can show a clean multi-colour or multi-material print with crisp colour boundaries.",
+      "mistakes": ["Purging too little so colours bleed.", "Using dissolvable filament that is not matched to the nozzle temperature."]
+    },
+    {
+      "id": "troubleshooting-mastery", "name": "Systematic Troubleshooting", "tier": 5, "requires": ["firmware-input-shaping", "engineering-materials"], "hours": 20,
+      "summary": "Diagnose any print defect by method rather than guesswork, and fix the printer, material or design cause.",
+      "steps": ["Sort the defect: first layer, layer shifts, under-extrusion, over-extrusion, warping, surface artefacts or dimension error.", "Change one variable at a time and record the result.", "Check the mechanics first (belts, bearings, loose screws), then the extruder, then material, then settings.", "Keep a log with photos and settings so you can repeat what worked."],
+      "drills": ["Fix three deliberately introduced faults (loose belt, wet filament, wrong Z offset) in a row.", "Write a one-page troubleshooting flow for your own printer."],
+      "mastery": "You can diagnose and fix three different print defects on a friend's printer, explaining the cause of each.",
+      "mistakes": ["Changing five settings at once.", "Blaming the slicer for mechanical faults."]
+    },
+    {
+      "id": "printer-upgrade-build", "name": "Upgrading or Building a Printer", "tier": 5, "requires": ["firmware-input-shaping"], "hours": 40,
+      "summary": "Rebuild, upgrade or assemble a printer yourself, from frame to firmware.",
+      "steps": ["Plan the upgrade (hotend, extruder, frame, motion system) and check the electronics and firmware for compatibility.", "Assemble with squareness checks on the frame and verify wiring against the board's diagram before power-up.", "Test heater thermal runaway protection on first power-up, and keep a hand on the power switch.", "Tune from the first layer upward and document the final configuration."],
+      "drills": ["Fit a new hotend or extruder and re-tune the printer completely.", "Test the thermal runaway protection by safely unplugging the thermistor and confirming the printer shuts down."],
+      "mastery": "You can show a printer you built or heavily upgraded that prints a full calibration suite and has verified thermal protection.",
+      "mistakes": ["Disabling thermal runaway protection.", "Skipping wire strain relief on the moving bed."]
+    },
+    {
+      "id": "release-and-sell", "name": "Publishing and Selling Designs", "tier": 5, "requires": ["design-for-printing"], "hours": 20,
+      "summary": "Release a polished design with test prints, clear instructions and a licence, and learn the basics of selling prints.",
+      "steps": ["Test-print the design on at least two printers or with two filaments and fix the problems found.", "Write clear print settings, orientation and assembly instructions with photos.", "Choose a licence (Creative Commons variants) and check you are not copying someone else's design or a trademark.", "Publish to a model site and respond to maker feedback with fixes."],
+      "drills": ["Publish one design with photos and print settings.", "Collect and act on three pieces of user feedback."],
+      "mastery": "You can show a published design with at least three independent makes and an updated version addressing feedback.",
+      "mistakes": ["Publishing without a test print.", "Selling prints of other people's licensed or trademarked work."]
+    }
+  ]
+}

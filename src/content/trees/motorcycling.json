@@ -1,0 +1,193 @@
+{
+  "hobby": "motorcycling",
+  "nodes": [
+    {
+      "id": "licence-training", "name": "Licence and Rider Training Course", "tier": 1, "requires": [], "hours": 16,
+      "summary": "Get licensed the proper way, starting with an approved beginner course taught by a qualified instructor.",
+      "steps": ["Find out your local licensing route: for example Compulsory Basic Training (CBT) then a theory and practical test in the UK, or a Motorcycle Safety Foundation Basic RiderCourse and a licence endorsement in much of the US. Check your own country's rules.", "Book a course with an approved school that supplies a small, easy bike and a helmet if you need one.", "Practise the exercises the instructor sets: starting and stopping, slow control, turning, emergency braking and road riding.", "Never ride on public roads unlicensed or uninsured, and do not borrow a powerful bike before you are trained."],
+      "drills": ["Complete the beginner course and keep the certificate.", "List the licence categories in your country and which bike sizes each allows."],
+      "mastery": "You can show a completed beginner course certificate or learner permit and state which bikes your current licence lets you ride.",
+      "mistakes": ["Learning on a powerful bike with no instruction.", "Riding with no insurance because 'it is only a short ride'."],
+      "resources": [{ "title": "Motorcycle Safety Foundation", "kind": "site" }]
+    },
+    {
+      "id": "protective-gear", "name": "Protective Gear (ATGATT)", "tier": 1, "requires": [], "hours": 3,
+      "summary": "All the gear, all the time: the only protection you have is what you wear.",
+      "steps": ["Buy a helmet that meets a recognised standard (ECE 22.06, DOT or Snell) and fits snugly with no pressure points; replace it after any impact and after about five years.", "Wear a motorcycle jacket and trousers with CE-rated armour at shoulders, elbows, knees and hips, and a back protector.", "Wear proper motorcycle gloves and boots that cover the ankle, since hands and feet are most often injured.", "Choose bright colours or high-visibility panels, and add reflective strips for riding at night."],
+      "drills": ["Try on three helmets and pick one by fit, doing the shake test with the strap fastened.", "Check the CE rating labels on every piece you own."],
+      "mastery": "You can show a complete kit (helmet, jacket, trousers, gloves, boots) with certified armour and explain what each protects.",
+      "mistakes": ["Wearing jeans or trainers for short rides.", "Buying a helmet for looks rather than fit.", "Using a helmet that has been dropped hard."]
+    },
+    {
+      "id": "controls-checks", "name": "Controls and Pre-Ride Checks", "tier": 1, "requires": ["licence-training"], "hours": 3,
+      "summary": "Know every control and check the bike in two minutes before each ride.",
+      "steps": ["Learn the layout: clutch lever (left), front brake (right), throttle (right grip), rear brake (right foot), gear lever (left foot).", "Use a checklist such as T-CLOCS: tyres and wheels, controls, lights and electrics, oil and fluids, chassis, stand.", "Check tyre pressure and condition, chain tension, brake and clutch feel, lights and indicators, and oil level.", "Check mirrors and adjust the lever reach so your fingers rest on them easily."],
+      "drills": ["Run a full pre-ride check before every ride for two weeks.", "Name every control and warning light with your eyes closed or on a photo."],
+      "mastery": "You can complete a spoken pre-ride check in under five minutes, catching a deliberately set fault such as low tyre pressure.",
+      "mistakes": ["Skipping tyre pressure checks.", "Riding with the side stand down."]
+    },
+    {
+      "id": "body-vision", "name": "Riding Position and Vision", "tier": 1, "requires": ["licence-training"], "hours": 4,
+      "summary": "Sit relaxed, grip lightly and look where you want to go; the bike follows your eyes.",
+      "steps": ["Sit with your elbows slightly bent, shoulders relaxed, knees gripping the tank and your weight on the footpegs rather than on the bars.", "Look well ahead through turns and at the exit, not at the ground in front of the wheel.", "Do shoulder checks before every lane change or turn, as mirrors have blind spots.", "Keep your head level and relax your grip: a tight grip makes steering jerky."],
+      "drills": ["Ride a slow figure along a line of cones, turning only your head and eyes toward the exit.", "Practise shoulder checks on every turn in a quiet car park."],
+      "mastery": "You can ride a slow slalom through five cones smoothly with your head up and eyes on the next cone, as judged by an instructor or friend.",
+      "mistakes": ["Target fixation: staring at a pothole or an obstacle and riding into it.", "Death-gripping the bars."]
+    },
+    {
+      "id": "clutch-control", "name": "Clutch and Throttle Control", "tier": 1, "requires": ["controls-checks"], "hours": 4,
+      "summary": "Find the friction point so you can pull away and creep smoothly without stalling.",
+      "steps": ["Find the friction point by slowly releasing the clutch in first gear until the bike starts to move, and hold it there.", "Pull away with a bit of throttle and release the clutch smoothly.", "Practise stopping with the clutch in and the front brake on, then putting one foot down.", "Keep the bike upright with the gentle use of rear brake and clutch at walking pace."],
+      "drills": ["Pull away and stop 20 times in a quiet car park with no stalls.", "Ride a 30 metre straight line at walking pace using only clutch and rear brake."],
+      "mastery": "You can ride a straight 30 metre line at walking pace without putting a foot down or stalling.",
+      "mistakes": ["Dumping the clutch and lurching forward.", "Using only the front brake at walking pace."]
+    },
+    {
+      "id": "slow-speed", "name": "Low-Speed Manoeuvres and U-Turns", "tier": 2, "requires": ["clutch-control", "body-vision"], "hours": 6,
+      "summary": "Master tight turns, U-turns and slow figure eights; the same skill that keeps you upright in traffic.",
+      "steps": ["Turn the head and eyes toward where you want to go, and keep the bars turned with a small amount of throttle and a slightly dragged rear brake.", "Lean the bike and keep your body upright or slightly outside to keep control.", "Practise U-turns inside a painted box, about 7 metres wide, with a slow friction-zone pace.", "Practise stopping and holding the bike on a gradient with the rear brake."],
+      "drills": ["Do 10 U-turns in both directions without a foot down.", "Ride 10 slow figures of eight inside a 2 car-lengths box."],
+      "mastery": "You can do U-turns in both directions within a 6 metre wide space without putting a foot down on five attempts in a row.",
+      "mistakes": ["Looking down at the front wheel.", "Using the front brake in a tight low-speed turn."]
+    },
+    {
+      "id": "braking-basics", "name": "Braking Technique", "tier": 2, "requires": ["controls-checks", "body-vision"], "hours": 5,
+      "summary": "Use both brakes progressively: squeeze, do not grab, because most braking power is at the front.",
+      "steps": ["Apply the front brake smoothly and add the rear, squeezing progressively as weight shifts onto the front tyre.", "Keep your eyes up and your arms relaxed, and stay in the right gear as you slow.", "Practise from 30 to 50 km/h (20 to 30 mph) in a safe, clear place and increase the pace gradually.", "Learn what ABS does and does not do, and how a bike without ABS needs more care on loose or wet surfaces."],
+      "drills": ["Do ten stops from 40 km/h (25 mph) aiming for a consistent stopping point.", "Stop in a marked box using both brakes with no rear wheel lock."],
+      "mastery": "You can stop from 50 km/h (30 mph) in a straight line within a marked distance, repeated three times with no skid.",
+      "mistakes": ["Grabbing the front brake.", "Braking while leaned over in a corner at the start."]
+    },
+    {
+      "id": "smooth-shifting", "name": "Smooth Gear Changes", "tier": 2, "requires": ["clutch-control"], "hours": 4,
+      "summary": "Change gear smoothly with matched revs so the bike never jerks the rider or loses grip.",
+      "steps": ["Roll off the throttle, pull the clutch, change gear and release the clutch smoothly while rolling the throttle back on.", "Learn to blip the throttle on downshifts to match revs, or to ease the clutch out gently.", "Change down before corners, not in them, and use engine braking sensibly.", "Practise a clutchless upshift only if your bike allows it, and know the risk."],
+      "drills": ["Ride up and down through all gears on a quiet road with no jerking.", "Practise downshifting from third to first in a straight line while braking."],
+      "mastery": "You can run through all gears up and down with no jerk, shown by a passenger-free ride with your head staying still.",
+      "mistakes": ["Dropping the clutch on a downshift and locking the rear wheel.", "Downshifting mid-corner."]
+    },
+    {
+      "id": "countersteering", "name": "Countersteering and Lean", "tier": 2, "requires": ["body-vision"], "hours": 4,
+      "summary": "Above walking pace the bike turns by pushing the bar on the side you want to turn toward.",
+      "steps": ["At about 30 km/h or more, push gently forward on the left grip to lean and turn left; push right to turn right.", "Press harder for a quicker lean and ease off to roll upright.", "Practise in a straight line first, making small weaves, then widen the weave.", "Keep your arms loose so the bike can steer itself."],
+      "drills": ["Weave through cones spaced 8 metres apart at 30 km/h.", "Practise quick direction changes on an empty road, left then right."],
+      "mastery": "You can explain countersteering in your own words and demonstrate a clean weave left and right on an empty road.",
+      "mistakes": ["Leaning your body but not pressing the bar.", "Locking your elbows."],
+      "resources": [{ "title": "Proficient Motorcycling", "kind": "book", "by": "David L. Hough" }]
+    },
+    {
+      "id": "road-position", "name": "Road Positioning and Traffic", "tier": 2, "requires": ["braking-basics", "body-vision"], "hours": 8,
+      "summary": "Choose lane positions that give you vision, space and visibility, and a safe place to be.",
+      "steps": ["Ride in the part of the lane that lets you see around vehicles ahead and be seen in mirrors, often the left or right wheel track.", "Keep a gap of at least two seconds behind the vehicle ahead, and more in the wet.", "Stay out of drivers' blind spots, and assume they have not seen you.", "Avoid the centre of the lane, where oil and fluid collect."],
+      "drills": ["Practise counting a two-second gap behind a fixed object on 10 vehicles.", "Ride a route where you change position deliberately for each junction."],
+      "mastery": "You can ride a 30 minute route in traffic with an experienced rider following who confirms safe gaps and good positioning.",
+      "mistakes": ["Tailgating.", "Sitting in a car's blind spot."]
+    },
+    {
+      "id": "junctions", "name": "Junctions and Roundabouts", "tier": 2, "requires": ["road-position", "smooth-shifting"], "hours": 6,
+      "summary": "Junctions are where most collisions happen. Approach slowly, look twice and be ready to stop.",
+      "steps": ["Cover the brakes and ride slowly enough to stop if a car pulls out.", "Look right, left and right again, then check for pedestrians and cyclists.", "Make yourself visible with headlight on and position that gives drivers a clear view of you.", "At roundabouts, choose the correct lane early and watch for vehicles on your left and right."],
+      "drills": ["Ride a route with ten junctions and say aloud what you see at each one.", "Practise turning right across traffic only where you have a clear gap."],
+      "mastery": "You can ride a route of 20 junctions and roundabouts with an instructor following and no safety correction.",
+      "mistakes": ["Assuming a driver looking at you has seen you.", "Accelerating through a junction on green without looking."]
+    },
+    {
+      "id": "cornering", "name": "Cornering Line and Body Position", "tier": 3, "requires": ["countersteering", "braking-basics"], "hours": 12,
+      "summary": "Slow in, look through, roll on: ride corners smoothly with a safe line and tyres that are not overloaded.",
+      "steps": ["Brake before the corner, not in it, and select your gear before turning in.", "Use a wide entry, late apex line to see further through the bend and keep the exit open.", "Look through the corner to the exit, press the inside bar to lean and roll on the throttle gently from the apex.", "Do not cross the centre line on a public road, and ride within the distance you can see to be clear."],
+      "drills": ["Ride one favourite bend ten times, focusing on the same entry speed and apex each time.", "Ride a corner series with your eyes on the vanishing point and note any mid-corner adjustments."],
+      "mastery": "You can ride a series of corners at a steady speed without braking mid-turn, with an instructor confirming your line.",
+      "mistakes": ["Entering too fast and braking mid-corner.", "Looking at the front wheel rather than at the exit."],
+      "resources": [{ "title": "Twist of the Wrist II", "kind": "book", "by": "Keith Code" }]
+    },
+    {
+      "id": "emergency-braking", "name": "Emergency Braking and Swerving", "tier": 3, "requires": ["braking-basics", "countersteering"], "hours": 8,
+      "summary": "Practise maximum braking and swerves in a controlled place so you can do them under stress.",
+      "steps": ["In a safe, closed area, practise firm braking from 50 km/h (30 mph) and increase pace as you improve, keeping the bike straight.", "Squeeze the front brake firmly and progressively, and use the rear brake lightly.", "Practise a swerve by pushing the bar left or right quickly then back, at about 40 km/h.", "Learn to release the brake if the front starts to skid, and know that ABS helps but is not a cure-all."],
+      "drills": ["Do ten emergency stops from 50 km/h (30 mph) and measure the distances.", "Swerve around a cone at 40 km/h five times in each direction."],
+      "mastery": "You can stop from 50 km/h (30 mph) under control within a measured distance on five runs and swerve around a cone and back to the line.",
+      "mistakes": ["Panic braking in a corner.", "Practising on public roads."]
+    },
+    {
+      "id": "hazard-perception", "name": "Hazard Perception and Defensive Riding", "tier": 3, "requires": ["road-position", "junctions"], "hours": 15,
+      "summary": "Read the road for what could happen and always leave yourself an escape route.",
+      "steps": ["Scan far, middle and near, with mirrors every few seconds.", "Spot clues: a car with a driver turning a head, a ball rolling out, parked cars hiding pedestrians.", "Adjust speed for what you cannot see, such as the brow of a hill or a blind bend.", "Keep an exit plan: know where you would go if the vehicle ahead stopped suddenly."],
+      "drills": ["Commentate aloud on hazards for 20 minutes of riding or as a passenger-seat exercise in a car.", "Complete an online hazard perception test at least twice."],
+      "mastery": "You can ride a 30 minute route while giving a spoken commentary naming at least ten hazards before they became a problem.",
+      "mistakes": ["Riding too close to parked cars.", "Treating a green light as a guarantee."]
+    },
+    {
+      "id": "wet-night", "name": "Wet Weather, Night and Surfaces", "tier": 3, "requires": ["braking-basics", "smooth-shifting"], "hours": 10,
+      "summary": "Grip varies. Learn to adjust speed and inputs for rain, leaves, painted lines, gravel and darkness.",
+      "steps": ["In the wet, brake earlier and more gently, lean less, and leave a bigger gap.", "Avoid painted lines, manhole covers, tram rails, wet leaves and diesel spills, especially when leaned over.", "At night, slow down so you can stop within your headlight range, and keep the visor clean.", "Carry rain gear and gloves; being cold and wet degrades your concentration."],
+      "drills": ["Ride a familiar route in the rain and note the changes in braking distance.", "Practise a gentle stop on a wet surface at 20 km/h in a safe space."],
+      "mastery": "You can ride a wet-weather route in control, with stops that are gentle and no skids, and list the surface hazards you avoided.",
+      "mistakes": ["Riding at dry speeds in the rain.", "Braking hard on a painted line."]
+    },
+    {
+      "id": "motorway", "name": "Fast Roads and Motorways", "tier": 3, "requires": ["junctions", "smooth-shifting"], "hours": 8,
+      "summary": "Handle higher speeds, wind and lorries' turbulence with space and good observation.",
+      "steps": ["Join fast roads smoothly by matching speed on the slip road.", "Keep a longer gap, at least three seconds, and adjust for crosswinds and the buffeting from large vehicles.", "Check mirrors often and keep to the lane that suits your speed; use your helmet and ear protection.", "Take regular breaks every one to two hours, since fatigue reduces reaction."],
+      "drills": ["Do a 30 minute motorway ride with a friend following and agree signals.", "Practise a lane change with a shoulder check at 70 km/h (45 mph) on a quiet road."],
+      "mastery": "You can complete a 100 km fast-road ride in steady traffic with safe gaps, smooth lane changes and a planned break.",
+      "mistakes": ["Riding in a lorry's blind spot.", "Wearing no hearing protection and getting fatigued."]
+    },
+    {
+      "id": "advanced-course", "name": "Advanced Rider Training", "tier": 4, "requires": ["cornering", "emergency-braking", "hazard-perception"], "hours": 12,
+      "summary": "Take a post-test course with an observer or instructor and apply systematic road craft.",
+      "steps": ["Find an advanced course such as a police-run scheme, an IAM RoadSmart course or an equivalent in your country.", "Learn a system of vehicle control: information, position, speed, gear, acceleration.", "Ride with an observer who gives feedback on lines, smoothness and anticipation.", "Review each ride, picking one skill to improve next time."],
+      "drills": ["Ride one observed session and write three action points.", "Re-ride the same route three weeks later to measure the change."],
+      "mastery": "You can show an advanced course record or written observer feedback that confirms you meet the standard.",
+      "mistakes": ["Treating the course as a speed lesson.", "Ignoring observer feedback."],
+      "resources": [{ "title": "Roadcraft: The Police Rider's Handbook", "kind": "book", "by": "The Stationery Office" }]
+    },
+    {
+      "id": "group-riding", "name": "Group Riding", "tier": 4, "requires": ["motorway", "hazard-perception"], "hours": 10,
+      "summary": "Ride in a staggered group safely, with signals, spacing and a plan.",
+      "steps": ["Agree route, stops, hand signals and a lead and a tail rider before you set off.", "Ride staggered on straight roads to keep gaps and in single file on bends and in narrow lanes.", "Ride at the pace of the slowest rider, and regroup at set points rather than racing to catch up.", "Do not ride beyond your limits to keep up."],
+      "drills": ["Lead a ride of three bikes using a briefed route.", "Practise a group stop with correct spacing."],
+      "mastery": "You can lead or ride in a group of at least four for half a day without anyone being left behind or pushed beyond their limits.",
+      "mistakes": ["Riding in a tight line with no gap.", "Pushing pace to follow a faster rider."]
+    },
+    {
+      "id": "touring", "name": "Long-Distance Touring", "tier": 4, "requires": ["motorway", "wet-night"], "hours": 25,
+      "summary": "Plan and ride multi-day trips with luggage, fuel stops and a plan for breakdowns.",
+      "steps": ["Plan routes with fuel stops, rest breaks and accommodation, and check your bike's service and tyres first.", "Pack low and close to the bike's centre, with heavy items at the bottom; adjust tyre pressure and suspension for load.", "Carry a basic tool kit, a puncture kit, a phone charger and breakdown cover.", "Ride no more than your limits: aim for around 300 to 400 km per day at first."],
+      "drills": ["Do a two-day trip with a full luggage load.", "Fix a puncture with your kit in your driveway."],
+      "mastery": "You can show a completed multi-day tour of at least 800 km with route notes, no breakdown and a tidy luggage setup.",
+      "mistakes": ["Overloading the rear.", "Riding tired to hit a schedule."]
+    },
+    {
+      "id": "track-day", "name": "Track Day", "tier": 4, "requires": ["cornering", "emergency-braking"], "hours": 15,
+      "summary": "Practise high-speed cornering and braking on a closed circuit where there is no oncoming traffic.",
+      "steps": ["Book a novice track day with a coach and check the track's rules about protective gear and noise.", "Have your bike checked: tyres, brakes, chain and fluids, with taped or removed lights as required.", "Learn the racing line, braking points and smooth throttle application at lower speeds first.", "Stay within your limits; the track is for learning, not for racing others."],
+      "drills": ["Complete a novice session of four 20 minute runs with coaching.", "Review each run for three specific improvements."],
+      "mastery": "You can show a track day with instructor feedback that you ride consistently and smoothly in the novice group.",
+      "mistakes": ["Riding with unprepared tyres or brakes.", "Chasing other riders."]
+    },
+    {
+      "id": "advanced-test", "name": "Advanced Test Pass", "tier": 5, "requires": ["advanced-course", "group-riding"], "hours": 15,
+      "summary": "Pass an advanced riding test to certify your skill, smoothness and anticipation.",
+      "steps": ["Choose a test: for example the IAM RoadSmart Advanced Rider Test, a police rider's assessment or an equivalent in your country.", "Prepare with your observer, riding a mix of road types.", "Ride the test with a full commentary if required, and demonstrate systematic observation and clean control.", "Use the written feedback to keep improving."],
+      "drills": ["Do two mock tests with an observer.", "Ride a route with a spoken commentary and have it checked."],
+      "mastery": "You can show an advanced test certificate (or an equivalent grade) at the pass level or higher.",
+      "mistakes": ["Riding differently for the test than you normally do.", "Not asking for feedback."]
+    },
+    {
+      "id": "international-tour", "name": "Multi-Country Tour", "tier": 5, "requires": ["touring", "group-riding"], "hours": 40,
+      "summary": "Plan and complete a long tour across borders, with paperwork, languages and unfamiliar roads.",
+      "steps": ["Research each country's licence, insurance, helmet and gear rules, and carry your documents.", "Check your vehicle's registration, insurance cover and breakdown service abroad.", "Plan for different road rules (for example driving on the other side), fuel types and tolls.", "Build in rest days and spare time for weather and repairs."],
+      "drills": ["Plan a full route with documents, insurance and an emergency contact list.", "Do a trial run of the luggage with a 500 km weekend."],
+      "mastery": "You can show a completed tour of at least 2,000 km across two or more countries with a written plan and trip log.",
+      "mistakes": ["Missing an insurance requirement.", "Planning too much distance per day."]
+    },
+    {
+      "id": "mentor-riders", "name": "Mentoring New Riders", "tier": 5, "requires": ["advanced-course"], "hours": 20,
+      "summary": "Share what you have learned by coaching newer riders safely and responsibly.",
+      "steps": ["Follow the rules for your country: any paid instruction needs an approved instructor qualification.", "Coach by practising in a car park with cones, starting with clutch control and slow riding.", "Give one correction at a time and praise progress.", "Encourage them to take formal training and wear full gear."],
+      "drills": ["Run a casual practice session for a friend who has already done basic training.", "Write a one-page list of the first five skills you would teach."],
+      "mastery": "You can show a beginner who has progressed under your informal coaching and passed their formal training.",
+      "mistakes": ["Teaching on public roads.", "Giving ten corrections at once."]
+    }
+  ]
+}

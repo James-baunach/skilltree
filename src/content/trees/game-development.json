@@ -1,0 +1,173 @@
+{
+  "hobby": "game-development",
+  "nodes": [
+    {
+      "id": "choose-engine", "name": "Choose and Install an Engine", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Pick one engine, install it and learn where everything lives.",
+      "steps": ["Choose a beginner-friendly engine such as Godot, Unity or GameMaker and stick with it for your first projects.", "Create a new empty 2D project.", "Find the scene or hierarchy panel, the inspector, the asset browser and the play button.", "Follow the engine's official 'first game' tutorial."],
+      "drills": ["Create a new project and run an empty scene in under five minutes.", "Make a sprite appear on screen and change its colour from the inspector."],
+      "mastery": "You can start a project, add an object and run it without a tutorial open.",
+      "mistakes": ["Switching engines every week.", "Starting in 3D before you can finish a 2D game."]
+    },
+    {
+      "id": "scripting-basics", "name": "Scripting Basics", "tier": 1, "requires": ["choose-engine"], "hours": 12,
+      "summary": "Learn variables, conditions, loops and functions in your engine's language.",
+      "steps": ["Learn variables, types, if statements and loops.", "Write functions that take arguments and return values.", "Print values to the console to check what your code does.", "Read error messages carefully and fix them one at a time."],
+      "drills": ["Write a script that counts from one to ten and prints only the even numbers.", "Write a function that returns the larger of two numbers and test it."],
+      "mastery": "You can write a short script from a plain description without copying a tutorial.",
+      "mistakes": ["Copy-pasting code without reading it.", "Ignoring the first error and chasing later ones."]
+    },
+    {
+      "id": "player-movement", "name": "Player Movement", "tier": 1, "requires": ["scripting-basics"], "hours": 8,
+      "summary": "Read input and move a character so it feels responsive.",
+      "steps": ["Read keyboard or gamepad input each frame.", "Move the character using speed multiplied by delta time so movement does not depend on frame rate.", "Add acceleration and friction instead of instant starts and stops.", "For a platformer add gravity and a jump."],
+      "drills": ["Tune movement values until the character feels good and write down the numbers.", "Make the character run at the same speed at 30 and 144 frames per second."],
+      "mastery": "A character moves and jumps responsively and at consistent speed on any frame rate.",
+      "mistakes": ["Forgetting delta time.", "Moving by changing position directly through walls."]
+    },
+    {
+      "id": "collisions", "name": "Collisions and Physics Basics", "tier": 1, "requires": ["player-movement"], "hours": 8,
+      "summary": "Make objects interact: solid walls, pickups and hazards.",
+      "steps": ["Add collision shapes to the player and the world.", "Use trigger areas for pickups and damage zones.", "Know the difference between physics bodies and areas or triggers.", "Use collision layers so only the right objects interact."],
+      "drills": ["Create a room with walls, three coins to collect and a spike hazard.", "Fix a case where the player gets stuck on a tile seam."],
+      "mastery": "The player collides with walls, collects coins and reacts to hazards with no clipping or sticking.",
+      "mistakes": ["Using one collision layer for everything.", "Collision shapes that do not match the visible art."]
+    },
+    {
+      "id": "first-game-jam", "name": "Finish a Tiny Game", "tier": 1, "requires": ["collisions"], "hours": 15,
+      "summary": "Complete a very small game with a start, a goal and an ending.",
+      "steps": ["Pick a game you can finish in a weekend, such as a one-button dodge or catch game.", "Write down the loop in one sentence and cut anything extra.", "Add a title screen, score and game over with restart.", "Export a build and let someone else play it."],
+      "drills": ["Finish the game within a fixed 48-hour window.", "Watch someone else play without helping and note where they get stuck."],
+      "mastery": "A complete game with title, play loop and ending that another person has played from start to finish.",
+      "mistakes": ["Adding new features instead of finishing.", "Never exporting or sharing it."]
+    },
+    {
+      "id": "game-loop-state", "name": "Game State and Scene Flow", "tier": 2, "requires": ["first-game-jam"], "hours": 10,
+      "summary": "Manage menus, levels, pausing and game over cleanly.",
+      "steps": ["Define the states of your game: menu, playing, paused, game over.", "Use a state variable or a simple state machine to control them.", "Load and unload scenes or levels cleanly.", "Keep persistent data such as score or settings in one place."],
+      "drills": ["Add a pause menu that stops gameplay and resumes exactly where it left off.", "Switch between three levels while keeping the player's score."],
+      "mastery": "Your game moves between menu, levels, pause and game over without bugs or leftover objects.",
+      "mistakes": ["Using many unrelated boolean flags for state.", "Leaking objects when changing scenes."]
+    },
+    {
+      "id": "art-pipeline", "name": "Art and Asset Pipeline", "tier": 2, "requires": ["first-game-jam"], "hours": 10,
+      "summary": "Get art, sound and animation into the engine in a consistent way.",
+      "steps": ["Choose one art style and resolution and stick with it.", "Import sprite sheets and set up frame animations.", "Use free or properly licensed assets and keep a record of the licence.", "Organise assets in a folder structure with clear names."],
+      "drills": ["Animate a four-frame walk cycle and hook it to movement.", "Record the licence for every external asset in a text file."],
+      "mastery": "Your game uses a consistent art style with animated characters and every asset has a documented source.",
+      "mistakes": ["Mixing pixel art at different scales.", "Using assets with unclear licences."]
+    },
+    {
+      "id": "enemies-ai", "name": "Enemies and Simple AI", "tier": 2, "requires": ["game-loop-state"], "hours": 12,
+      "summary": "Create opponents with simple behaviours that are fun to deal with.",
+      "steps": ["Start with patrolling, chasing and attacking as separate states.", "Use distance and line-of-sight checks to switch states.", "Give enemies health and a visible reaction when hit.", "Tune speed, damage and reaction time to be fair."],
+      "drills": ["Build an enemy that patrols, chases when the player is near and returns when they leave.", "Place three enemies in a level and adjust until it is hard but fair."],
+      "mastery": "Enemies behave predictably, react visibly to hits and give the player a fair chance to respond.",
+      "mistakes": ["Enemies that see through walls.", "Instant damage with no warning."]
+    },
+    {
+      "id": "ui-feedback", "name": "UI and Game Feel", "tier": 2, "requires": ["game-loop-state"], "hours": 10,
+      "summary": "Add menus, health bars and feedback that make actions feel satisfying.",
+      "steps": ["Build a heads-up display with health, score or ammo that scales to different screen sizes.", "Add screen shake, hit pause, particles and sound to key actions.", "Use tweens or easing for UI animation.", "Keep text readable and controls explained."],
+      "drills": ["Add feedback to one action: sound, particle and a small camera shake.", "Test the UI at two resolutions and fix anything cut off."],
+      "mastery": "Actions in your game have clear visual and audio feedback and the UI works at multiple resolutions.",
+      "mistakes": ["Too much screen shake.", "Tiny text that is unreadable on a smaller screen."]
+    },
+    {
+      "id": "version-control", "name": "Version Control and Backups", "tier": 2, "requires": ["first-game-jam"], "hours": 4,
+      "summary": "Use Git so that you can experiment and recover from mistakes.",
+      "steps": ["Create a repository and add an ignore file suited to your engine.", "Commit small changes with clear messages.", "Create a branch for each new feature.", "Push to a remote host as a backup."],
+      "drills": ["Break something on purpose on a branch and restore the main branch.", "Clone your repository to another folder and open the project."],
+      "mastery": "You can restore any earlier working version of your project and your remote copy opens and runs.",
+      "mistakes": ["Committing build folders and caches.", "Working for weeks with no commits."]
+    },
+    {
+      "id": "game-design-loops", "name": "Core Loops and Game Design", "tier": 3, "requires": ["enemies-ai", "ui-feedback"], "hours": 25,
+      "summary": "Design what the player does moment to moment and why they keep doing it.",
+      "steps": ["Define the core loop: action, reward, new challenge.", "Introduce one mechanic at a time and let the player practise it.", "Balance difficulty by testing with real players.", "Keep a design document of rules, numbers and goals."],
+      "drills": ["Write a one-page design for a game with a core loop and one progression layer.", "Playtest with three people and change one thing based on each."],
+      "mastery": "You can describe your game's loop and show playtest changes that improved it.",
+      "mistakes": ["Adding mechanics before the core loop is fun.", "Balancing only against your own skill level."]
+    },
+    {
+      "id": "data-driven", "name": "Data-Driven Design and Saving", "tier": 3, "requires": ["game-loop-state"], "hours": 15,
+      "summary": "Store items, enemies and levels as data and save progress to disk.",
+      "steps": ["Move numbers such as health and damage into resources or data files.", "Create reusable templates (prefabs or scenes) for enemies and items.", "Save and load player progress using JSON or the engine's serialisation.", "Handle missing or corrupted save files gracefully."],
+      "drills": ["Add three enemy types by editing data only, with no new code.", "Save and reload a game and confirm all state is restored."],
+      "mastery": "You can add new content through data and your game saves and loads reliably.",
+      "mistakes": ["Hard-coding numbers throughout scripts.", "Saving with no version number so old saves break."]
+    },
+    {
+      "id": "architecture", "name": "Code Architecture", "tier": 3, "requires": ["data-driven", "enemies-ai"], "hours": 20,
+      "summary": "Organise code with components, signals or events and clear responsibilities.",
+      "steps": ["Prefer composition: small reusable components over deep inheritance.", "Use signals or events so objects do not depend directly on each other.", "Separate game logic from presentation where it helps.", "Refactor a messy script into smaller parts without changing behaviour."],
+      "drills": ["Refactor a 300-line script into three components.", "Remove a direct reference between two objects by using an event."],
+      "mastery": "You can add a new feature without editing five unrelated scripts.",
+      "mistakes": ["Global variables for everything.", "Over-engineering before you need it."]
+    },
+    {
+      "id": "audio-music", "name": "Sound and Music Integration", "tier": 3, "requires": ["ui-feedback"], "hours": 10,
+      "summary": "Add sound effects and music with proper mixing and variation.",
+      "steps": ["Create audio buses for music, effects and interface and set sensible volumes.", "Vary pitch slightly on repeated sounds to avoid repetition.", "Loop music cleanly and crossfade between tracks.", "Give players volume sliders."],
+      "drills": ["Add sounds to every player action and mix them so none is jarring.", "Make a footstep sound with at least four variations."],
+      "mastery": "Your game has balanced audio with volume controls and no repeated, identical sound spam.",
+      "mistakes": ["Music louder than effects.", "Clicking loops in music."]
+    },
+    {
+      "id": "level-design", "name": "Level Design and Progression", "tier": 3, "requires": ["game-design-loops"], "hours": 20,
+      "summary": "Teach mechanics through levels and pace challenge across a whole game.",
+      "steps": ["Introduce each mechanic in a safe space before testing it.", "Plot a difficulty curve with peaks and rests.", "Use sightlines, lighting and layout to guide the player.", "Playtest levels silently and note where players get lost."],
+      "drills": ["Design three levels that teach, test and combine one mechanic.", "Watch a playtester without speaking and mark every confusion point."],
+      "mastery": "New players complete your tutorial level without text instructions and understand the mechanic.",
+      "mistakes": ["Explaining everything in text boxes.", "Putting the hardest challenge first."]
+    },
+    {
+      "id": "optimisation-debug", "name": "Profiling and Debugging", "tier": 4, "requires": ["architecture"], "hours": 20,
+      "summary": "Find and fix performance problems and hard bugs systematically.",
+      "steps": ["Use the engine's profiler to find what costs time per frame.", "Reproduce bugs reliably before changing anything.", "Reduce allocations, draw calls and per-frame searches.", "Test on the weakest hardware you plan to support."],
+      "drills": ["Fix a frame-rate drop with 500 objects on screen.", "Write down the steps to reproduce three bugs before fixing them."],
+      "mastery": "Your game holds a steady target frame rate on your lowest-spec target device, shown with profiler data.",
+      "mistakes": ["Optimising without measuring.", "Fixing symptoms rather than causes."]
+    },
+    {
+      "id": "polish-juice", "name": "Polish and Playtesting", "tier": 4, "requires": ["level-design", "audio-music"], "hours": 30,
+      "summary": "Raise the game from working to enjoyable with iteration and external feedback.",
+      "steps": ["Run structured playtests with people who have not seen the game.", "Fix first-minute friction: unclear controls, slow starts, confusing goals.", "Add transitions, animation and accessibility options.", "Set a feature freeze and spend the final period on polish only."],
+      "drills": ["Run five playtests and list the top three issues each time.", "Add remappable controls and a colour-blind-friendly option."],
+      "mastery": "Five new players can start your game and reach the first goal with no help from you.",
+      "mistakes": ["Defending the design in playtests.", "Adding features during polish."]
+    },
+    {
+      "id": "multiplayer-networking", "name": "Networking or Advanced Systems", "tier": 4, "requires": ["architecture", "data-driven"], "hours": 40,
+      "summary": "Tackle one advanced system, such as local multiplayer, online play, procedural generation or a dialogue system.",
+      "steps": ["Pick one system and read the engine's documentation for it.", "Prototype it in a small test scene before integrating.", "Design for failure: lag, missing data and invalid input.", "Write tests or checks that confirm it works."],
+      "drills": ["Build a small procedural level generator that always produces a solvable level.", "Add local two-player support with separate inputs."],
+      "mastery": "The advanced system works reliably in your game and you can explain its design.",
+      "mistakes": ["Starting with a huge online game as a first networked project.", "Integrating it before testing it alone."]
+    },
+    {
+      "id": "ship-release", "name": "Ship a Full Game", "tier": 5, "requires": ["polish-juice", "optimisation-debug"], "hours": 200,
+      "summary": "Take a project through production, release and support on a store such as itch.io or Steam.",
+      "steps": ["Plan scope with a buffer and cut features early.", "Create a store page with a trailer, screenshots and a clear description.", "Test builds on multiple machines and fix crashes first.", "Release, collect feedback and patch the biggest issues."],
+      "drills": ["Create a store page and a 30-second trailer before release.", "Fix the top three reported problems in a patch within two weeks."],
+      "mastery": "A public game has been released with a store page and at least one patch based on player feedback.",
+      "mistakes": ["Underestimating the time to finish the last 10 percent.", "Launching with no store page or marketing."]
+    },
+    {
+      "id": "marketing-community", "name": "Marketing and Community", "tier": 5, "requires": ["ship-release"], "hours": 80,
+      "summary": "Find players for your game and build a following around it.",
+      "steps": ["Share development progress regularly on a social platform or devlog.", "Build a wishlist or mailing list before release.", "Send review copies to relevant creators.", "Engage with players and use their feedback."],
+      "drills": ["Post a devlog every two weeks for three months.", "Track wishlist or follower growth against what you posted."],
+      "mastery": "You can show an audience built before launch and the actions that grew it.",
+      "mistakes": ["Starting marketing at launch only.", "Spamming communities that do not allow self-promotion."]
+    },
+    {
+      "id": "production-team", "name": "Working in a Team", "tier": 5, "requires": ["ship-release", "version-control"], "hours": 100,
+      "summary": "Collaborate with artists, musicians and other programmers on a shared project.",
+      "steps": ["Agree roles, scope and a schedule at the start.", "Use branches and pull requests, and review each other's work.", "Set an asset naming and format standard.", "Hold short regular check-ins and keep a task board."],
+      "drills": ["Complete a game jam as a team of three or more.", "Resolve a merge conflict in a scene or asset file."],
+      "mastery": "A shared project ships with each member's work integrated and no lost work.",
+      "mistakes": ["No agreed scope so the project keeps growing.", "Everyone editing the same scene file at the same time."]
+    }
+  ]
+}

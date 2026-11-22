@@ -1,0 +1,173 @@
+{
+  "hobby": "camping",
+  "nodes": [
+    {
+      "id": "site-booking", "name": "Choosing & Booking a Site", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Pick a campsite that matches your group, season and facilities needs.",
+      "steps": ["Decide between a serviced site, a basic site and a wild site.","Check booking rules, fees and the maximum group size.","Check facilities: water, toilets, showers, fire rules.","Arrive with daylight left to pitch."],
+      "drills": ["Compare three sites near you using a checklist.","Book your first site and confirm the check-in time."],
+      "mastery": "You book a site that suits the group and arrive with at least two hours of daylight.",
+      "mistakes": ["Arriving after dark.","Not checking fire restrictions.","Choosing a site too far from the car for your first trip."]
+    },
+    {
+      "id": "camp-kit", "name": "Basic Camping Kit List", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Assemble the gear you need for a comfortable first night.",
+      "steps": ["Cover shelter, sleeping, cooking, light, water and first aid.","Choose a tent rated for the season with a one-person margin of space.","Bring a sleeping bag, pad, headlamp and spare batteries.","Pack clothes for a colder night than forecast."],
+      "drills": ["Build a checklist and pack from it for three trips.","Test every item in the garden before you leave."],
+      "mastery": "You pack for a weekend trip from a written list and forget nothing important.",
+      "mistakes": ["Borrowing gear and not testing it.","Forgetting a mallet or tent pegs.","Packing for the forecast daytime temperature, not the night."]
+    },
+    {
+      "id": "tent-setup", "name": "Pitching a Tent", "tier": 1, "requires": ["camp-kit"], "hours": 4,
+      "summary": "Set up and take down a tent quickly and correctly.",
+      "steps": ["Choose flat ground clear of stones, roots and low spots.","Lay a footprint, assemble poles and attach the inner.","Peg out the corners, then the guylines, and attach the fly taut.","Practise packing it so it fits back in its bag."],
+      "drills": ["Pitch the tent at home in under 15 minutes.","Pitch it in a breeze with a partner."],
+      "mastery": "You pitch and strike a tent alone in under 15 minutes with taut walls.",
+      "mistakes": ["Pitching without reading the instructions first.","Pitching in a dip where water collects.","Forgetting to peg the fly."]
+    },
+    {
+      "id": "sleep-warm", "name": "Sleeping Comfortably", "tier": 1, "requires": ["camp-kit"], "hours": 4,
+      "summary": "Sleep warm and comfortably on the ground.",
+      "steps": ["Use an insulated mat or air bed with a sleeping bag.","Change into dry clothing and wear a hat.","Use a hot water bottle in cold weather.","Vent the tent to reduce condensation."],
+      "drills": ["Test your bag and mat setup in the garden.","Compare two mat types over two nights."],
+      "mastery": "You sleep through the night without waking cold on a typical night for the season.",
+      "mistakes": ["Sleeping in daytime clothes.","Using a mat with no insulation.","Closing all vents and soaking the tent."]
+    },
+    {
+      "id": "camp-etiquette", "name": "Campsite Etiquette & Leave No Trace", "tier": 1, "requires": ["site-booking"], "hours": 3,
+      "summary": "Share a site considerately and leave it clean.",
+      "steps": ["Keep noise down after quiet hours.","Take all rubbish home or use bins provided.","Stay on marked paths and leave natural features alone.","Use toilets provided; otherwise follow wild-camping waste guidance."],
+      "drills": ["Pick up any litter you find before leaving the site.","Do a final sweep of your pitch for tiny items."],
+      "mastery": "You leave your pitch looking as it did when you arrived.",
+      "mistakes": ["Leaving rubbish for the next person.","Playing music late.","Walking through other pitches."]
+    },
+    {
+      "id": "camp-kitchen", "name": "Camp Stove Cooking", "tier": 2, "requires": ["camp-kit"], "hours": 8,
+      "summary": "Cook simple meals safely on a gas or liquid-fuel stove.",
+      "steps": ["Place the stove on level ground away from the tent and in a sheltered spot.","Never cook inside a tent; carbon monoxide kills.","Keep fuel away from the flame and change canisters away from fire.","Plan one-pot meals and prep ingredients at home."],
+      "drills": ["Cook three different one-pot meals on a stove.","Boil water in a breeze with a windshield."],
+      "mastery": "You cook a hot meal for four on a stove safely and clean up with minimal water.",
+      "mistakes": ["Cooking in the tent.","Carrying a stove with no windshield.","Leaving a stove unattended."]
+    },
+    {
+      "id": "campfire", "name": "Fire Building & Fire Safety", "tier": 2, "requires": ["camp-etiquette"], "hours": 6,
+      "summary": "Build, manage and fully extinguish a small campfire where permitted.",
+      "steps": ["Check the fire rules and bans before you go.","Use an existing fire ring or a fire pit, clear of overhanging branches.","Use tinder, kindling and fuel wood in stages, and use only dead, fallen wood or bought logs.","Extinguish by drowning with water, stirring and feeling it for heat."],
+      "drills": ["Light a fire with a single match, in a fire-safe place.","Put out a fire so the ashes are cold to the touch."],
+      "mastery": "You build a fire in stages and extinguish it fully so the ash is cold to touch.",
+      "mistakes": ["Using accelerants.","Leaving embers unattended.","Burning plastics or green wood."]
+    },
+    {
+      "id": "water-hygiene", "name": "Water, Washing & Hygiene", "tier": 2, "requires": ["camp-etiquette"], "hours": 4,
+      "summary": "Keep water clean, wash dishes and hands, and avoid illness.",
+      "steps": ["Use drinking water from taps or treated sources.","Wash dishes in a bowl 60 m from streams, using biodegradable soap.","Wash hands before cooking.","Strain food scraps and carry them out."],
+      "drills": ["Wash up for four people using a single bowl of water.","Boil or filter water from a stream."],
+      "mastery": "You keep a clean camp kitchen all weekend without anyone getting stomach trouble.",
+      "mistakes": ["Washing dishes in a stream.","Skipping handwashing.","Leaving food scraps for wildlife."]
+    },
+    {
+      "id": "weather-wet", "name": "Camping in Rain & Wind", "tier": 2, "requires": ["tent-setup"], "hours": 8,
+      "summary": "Stay dry and keep gear safe in bad weather.",
+      "steps": ["Pitch with the door sheltered from the wind and the lowest edge to the wind.","Tighten guylines and use all the pegs provided.","Keep wet gear in the porch and dry gear inside.","Have a tarp for a dry cooking area."],
+      "drills": ["Camp a night in a forecast shower.","Pitch a tarp in under 10 minutes."],
+      "mastery": "You stay dry through a night of rain with no water inside your tent.",
+      "mistakes": ["Touching the inner tent wall when wet.","Leaving flaps unsecured.","Camping under tall trees in storms."]
+    },
+    {
+      "id": "campsite-organisation", "name": "Camp Kitchen & Layout", "tier": 2, "requires": ["camp-kitchen","tent-setup"], "hours": 6,
+      "summary": "Lay out a camp so the tent, kitchen, toilet route and fire area are separated sensibly, and everything is quickly found and kept dry.",
+      "steps": ["Pitch the tent first on level, well-drained ground with the door facing away from the prevailing wind; check for dead branches overhead and flood lines.","Set the kitchen at least 6 m downwind of the sleeping tents, on bare, flat ground and away from guy lines that people might trip over.","Group kit into labelled dry bags or crates (kitchen, food, clothing, tools) and keep a head torch in the same pocket every night.","Keep a small 'quick-access' bag for rain gear, first-aid kit and torch inside the tent door.","Pack away in reverse order, shaking out groundsheets and checking the pitch for dropped items."],
+      "drills": ["Set up a full camp in under 45 minutes with a layout sketch.","Find your head torch and first-aid kit in the dark in under 30 seconds.","Pack and unpack all kit into labelled bags three times, timing each."],
+      "mastery": "You pitch and organise a camp in under 45 minutes, with a clear kitchen zone and a quick-access bag, and can find any item in the dark.",
+      "mistakes": ["Pitching in a hollow where water pools in rain.","Cooking next to the tent door.","Keeping kit loose so it gets wet or lost."]
+    },
+    {
+      "id": "campfire-cooking", "name": "Campfire Cooking", "tier": 3, "requires": ["campfire","camp-kitchen"], "hours": 12,
+      "summary": "Cook over coals instead of flames using foil packets, pans and a Dutch oven, and control heat by managing the fire bed.",
+      "steps": ["Build a fire and let it burn down to glowing coals before cooking; flames are for lighting, coals are for cooking (about 30 to 40 minutes).","Rake coals into a hot zone and a cool zone so you can move food between direct heat and gentle heat.","For foil packets, wrap food in two layers of heavy-duty foil with the seam on top, place on coals and turn halfway: potatoes and vegetables take about 25 to 40 minutes.","For a Dutch oven at about 180 degrees Celsius (350 F), use roughly twice the oven's diameter in inches as the briquette count (for example 24 for a 12-inch oven), with about two-thirds on the lid.","Use a long-handled tool, heat-proof gloves and a bucket of water nearby, and put the fire fully out when you finish."],
+      "drills": ["Cook a meal of foil-wrapped vegetables and sausages on coals and time the cooking.","Bake bread or a cobbler in a Dutch oven and check the heat balance.","Cook the same dish on a stove and over coals and compare."],
+      "mastery": "You cook a three-part meal over coals with no burnt food, using a hot and cool zone, and extinguish the fire so ash is cold to the touch.",
+      "mistakes": ["Cooking over flames rather than coals, so food burns outside and stays raw inside.","Leaving a fire unattended.","Putting too many coals under a Dutch oven, so the bottom burns."]
+    },
+    {
+      "id": "wild-camping", "name": "Wild Camping & Legal Rights", "tier": 3, "requires": ["camp-etiquette","water-hygiene"], "hours": 12,
+      "summary": "Camp outside a campsite legally, discreetly and with minimal impact, applying Leave No Trace and the local access rules.",
+      "steps": ["Check the law: in Scotland, access rights permit wild camping on most unenclosed land under the Land Reform Act; in England and Wales you generally need the landowner's permission, with limited exceptions (for example, Dartmoor under current rules). Other countries differ, so check locally.","Choose a pitch at least 30 m from paths and 60 m from water where practical, on durable ground, out of sight and above any flood line.","Arrive late, leave early, keep to one or two nights, use no fire, and keep noise and light low.","Carry waste out, including toilet paper; dig a 15 to 20 cm cathole at least 60 m from water for solid waste where this is acceptable, or carry it out where required.","Leave the pitch looking as it did when you arrived, checking for tent peg holes and trampled vegetation."],
+      "drills": ["Plan a wild camp on paper, naming the landowner rules, a primary and backup pitch.","Do a one-night wild camp, leave no trace and photograph the site before and after.","Pack out all waste from a trip and weigh it."],
+      "mastery": "You complete a legal wild camp with no fire, a hidden pitch and no trace after leaving, and you can state the local access rules for your area.",
+      "mistakes": ["Assuming wild camping is legal everywhere.","Pitching close to a water source or a path.","Lighting a fire and leaving scars."]
+    },
+    {
+      "id": "meal-planning", "name": "Group Meal Planning", "tier": 3, "requires": ["camp-kitchen"], "hours": 8,
+      "summary": "Plan, buy and prep meals for a group so that you carry the right quantities, cook easily and cut waste.",
+      "steps": ["List the number of people, the number of meals and any dietary needs or allergies before you buy anything.","Plan roughly 500 to 700 g of dry food per person per day for backpacking, or more for cold weather and car camping; scale the rest.","Plan one-pot meals with shared components (for example, rice, tortillas and a sauce) and prep at home: chop, measure and bag.","Label each bag by meal and day, and pack each day's food together.","Keep cold food at or below 5 degrees Celsius with frozen blocks, and cook meat thoroughly."],
+      "drills": ["Plan and cost a 2-day menu for 4 people, and then check what was left over.","Prep all meals in labelled bags and time yourself.","Cook a one-pot meal for 6 on a camp stove."],
+      "mastery": "You run a weekend for six with a written menu, labelled meal bags, no allergy mistakes and less than 10% food waste.",
+      "mistakes": ["Not asking about allergies.","Overpacking and carrying heavy, unused food.","Keeping raw meat warm in the car."]
+    },
+    {
+      "id": "navigation-basic", "name": "Navigation & Night Walks", "tier": 3, "requires": ["campsite-organisation"], "hours": 8,
+      "summary": "Navigate with a map and compass in daylight and dark, so you can find a campsite, a path and your way back.",
+      "steps": ["Read a 1:25,000 map: contour lines, grid references, and symbols for paths, water and woodland.","Set the map to north and take a bearing: place the compass edge between you and the target, rotate the dial so the orienting lines parallel the map's north lines, and follow the needle.","Estimate distance with pacing (count the double paces per 100 m) and with Naismith's rule: 5 km per hour plus 1 minute per 10 m of ascent.","At night, use a red or dim head torch, slow your pace and navigate by handrails (paths, streams, fences).","Carry a spare map and compass, and know how to relocate by taking bearings to two features."],
+      "drills": ["Walk a 1 km route between two points using only a compass bearing.","Find a grid reference with six figures on a map.","Do a short night walk on a familiar route using only a compass and map."],
+      "mastery": "You walk a 3 km route and arrive within 50 m of the target using map and compass only, including a section after dark.",
+      "mistakes": ["Relying only on a phone that can lose battery.","Not setting the map to north before taking a bearing.","Walking in the dark without a back-up light."]
+    },
+    {
+      "id": "camp-repairs", "name": "Gear Repairs & Maintenance", "tier": 3, "requires": ["tent-setup","weather-wet"], "hours": 8,
+      "summary": "Fix the common failures of camping gear in the field: tent poles, fabric tears, leaking mats and stoves.",
+      "steps": ["Carry a repair kit: pole splint sleeve, tape (such as Tenacious Tape), seam sealer, patches for mats, spare guy line and a multi-tool.","Repair a broken pole with the splint sleeve, secured with tape on each side, and carry a short length of cord to lash it.","Patch a tent tear by cleaning and drying the fabric and applying a round-cornered patch on both sides.","Find a mat leak by submerging the inflated mat or using soapy water for bubbles, mark the spot, dry the area and patch it.","Clean and re-seal seams at home with seam sealer each season and re-proof flysheets with a wash-in or spray treatment."],
+      "drills": ["Splint a pole at home using your kit and time yourself.","Patch a deliberate hole in an old mat and test it overnight.","Service your stove and replace the O-ring or jet where needed."],
+      "mastery": "You fix a broken pole, a torn flysheet and a leaking mat with your own kit, and each repair holds through a night.",
+      "mistakes": ["Patching on a wet or dirty surface so it peels.","Packing no repair kit.","Storing a tent wet, which causes mildew and seam failure."]
+    },
+    {
+      "id": "family-camping", "name": "Camping with Children", "tier": 4, "requires": ["meal-planning","campsite-organisation"], "hours": 20,
+      "summary": "Run a safe, enjoyable camping trip with young children, with suitable pitches, routines and contingency plans.",
+      "steps": ["Pick a site with toilets, showers and a play area nearby, and book early; arrive in daylight with time to set up.","Set clear boundaries: show children the camp perimeter, the toilet route and where the fire and stove are, and keep a stove and guy lines in zones they do not play in.","Keep routines: regular meals, snacks, naps and bedtime, with a warm layer and a hat for each child at night.","Pack a first-aid kit, children's medication, spare clothes, a wet-weather activity and a night light.","Have a plan for lost children (a whistle, name labels and a meeting point), and supervise near water at all times."],
+      "drills": ["Do a one-night trial camp in the garden before a real trip.","Write a family safety brief and walk the boundaries with children.","Prepare a bad-weather activity kit with games and books."],
+      "mastery": "You run a two-night family trip where children are safe, warm and fed on time, and no emergency plan is needed.",
+      "mistakes": ["Setting off with no wet-weather plan.","Pitching near water or a road without boundaries.","Skipping warm layers because daytime was warm."]
+    },
+    {
+      "id": "winter-camping", "name": "Cold-Season Camping", "tier": 4, "requires": ["weather-wet","sleep-warm"], "hours": 20,
+      "summary": "Camp safely in cold conditions with insulation, ventilation and cold-weather cooking, and avoid hypothermia and frostbite.",
+      "steps": ["Use a sleeping bag rated to at least 5 degrees Celsius below the expected low, and an insulated mat of R-value 4 or higher, with a closed-cell foam mat beneath.","Pitch with a four-season or sturdy three-season tent, guy lines tight, in a spot sheltered from the wind and avalanche or flood risk.","Keep a dry sleep layer separate from day clothes, eat a warm meal and snack before bed, and fill a hot water bottle to place in the bag.","Ventilate the tent to limit condensation, and never run a stove or heater in a closed tent because of carbon monoxide risk.","Know the signs of hypothermia (shivering, slurred speech, clumsiness) and frostbite (white, waxy skin), and bring extra food, fuel and a bivvy bag."],
+      "drills": ["Test your sleep system in the garden on a cold night with a thermometer.","Boil water on your stove in the cold and time it.","Practise changing into dry layers in a tent in under 5 minutes."],
+      "mastery": "You spend a night in sub-zero conditions warm and dry, cook a hot meal outside the tent, and explain how to treat early hypothermia.",
+      "mistakes": ["Sleeping in damp clothes that sap heat.","Cooking inside a closed tent.","Choosing a mat with too low an R-value."]
+    },
+    {
+      "id": "fire-craft", "name": "Advanced Fire & Bushcraft", "tier": 4, "requires": ["campfire-cooking","wild-camping"], "hours": 20,
+      "summary": "Light and manage fires in damp or windy conditions with several ignition methods and good fuel selection, and put them out cleanly.",
+      "steps": ["Check that fires are allowed where you are, and use a fire pit or a raised fire where bans or fragile ground apply.","Gather three fuel grades: tinder (birch bark, dry grass, fatwood), kindling (pencil-thin dry twigs) and fuel (wrist-thick or larger dry wood), and take dead standing wood rather than cutting living trees.","Light with a lighter, matches, a ferro rod (strike downwards with a 45-degree knife spine to spark tinder), and carry a backup in a waterproof container.","Build a teepee or a log-cabin structure with an air gap, and split wet wood to reach the dry inside.","Extinguish by drowning with water, stirring the ash and checking it is cold to the touch before leaving."],
+      "drills": ["Light a fire with a ferro rod in 5 minutes using natural tinder.","Light a fire in drizzle using split wood and a platform of sticks.","Put out a fire and feel the ash for heat after 10 minutes."],
+      "mastery": "You light a fire in damp weather with a ferro rod in under 10 minutes, keep it going for an hour, and leave no trace after putting it out.",
+      "mistakes": ["Using wet wood from the ground rather than dead standing wood.","Smothering the fire with too much fuel at once.","Leaving embers still warm."]
+    },
+    {
+      "id": "camp-leader", "name": "Leading Group Camps", "tier": 5, "requires": ["family-camping","meal-planning"], "hours": 30,
+      "summary": "Plan and lead group camps for ten or more people, with risk assessments, roles, meal plans and an emergency plan.",
+      "steps": ["Write a plan with dates, location, numbers, ratios, a budget, kit lists and a contact for each person, and share it with parents or participants in advance.","Complete a risk assessment of the site and activities, listing hazards, control measures and who is responsible.","Assign roles: cook teams, tent leads, a first-aider and a safety contact, rotating duties daily.","Brief the group on arrival: boundaries, toilet use, fire rules, emergency signals and the plan for bad weather.","Hold a short debrief at the end of each day and after the trip, and record what to change."],
+      "drills": ["Write a risk assessment for a weekend camp and have someone review it.","Run a 15-minute safety brief for a group and ask three questions to check they understood.","Use a roles chart for a camp and rotate it each day."],
+      "mastery": "You lead a camp of ten or more with a written plan, risk assessment and a day-by-day rota, and everyone returns safe and reports a good time.",
+      "mistakes": ["Not planning for bad weather or an early evacuation.","Doing all the work rather than delegating.","Having no emergency contact list."]
+    },
+    {
+      "id": "backcountry-skills", "name": "Self-Sufficient Camping", "tier": 5, "requires": ["winter-camping","fire-craft"], "hours": 40,
+      "summary": "Camp for several nights away from facilities with light kit, treated water, food storage and low-impact waste management.",
+      "steps": ["Pack light with a base weight target (for example under 8 kg for a multi-day trip) and a list of the essentials: shelter, sleep system, stove, water treatment, navigation, first aid and spare layers.","Treat water: boil it for at least one minute (three above about 2,000 m), or use a filter plus a chemical treatment to deal with viruses where needed.","Store food and scented items securely: use a bear canister or a hang where required, and keep them at least 60 m from your tent in bear country.","Manage waste: cathole 15 to 20 cm deep and 60 m from water for human waste, pack out toilet paper and wash 60 m from water with a little biodegradable soap.","Plan routes with escape options, check weather and tell someone your route and return time."],
+      "drills": ["Do a 2-night trip with a pack weight audit, listing and weighing every item.","Treat 4 litres of water from a stream using two methods and compare time.","Practise a food hang or canister set-up in 5 minutes."],
+      "mastery": "You complete a three-night self-sufficient trip with treated water, safe food storage, no trace and a written plan left with a contact.",
+      "mistakes": ["Carrying heavy luxuries and skipping essentials.","Drinking untreated water.","Storing food in the tent."]
+    },
+    {
+      "id": "camp-teacher", "name": "Teaching Outdoor Skills", "tier": 5, "requires": ["camp-leader"], "hours": 30,
+      "summary": "Teach beginners to camp safely and responsibly, with clear lessons on skills, safety and Leave No Trace.",
+      "steps": ["Start with a short demonstration, then let each learner try the skill (pitching a tent, lighting a stove, tying a knot) while you coach.","Teach the seven Leave No Trace principles with a real example for each at the site.","Use simple checklists and a 'check-know-do' pattern: demonstrate, coach and let them repeat unaided.","Run a small first-aid and emergency scenario, such as a lost walker or a minor burn.","Ask for feedback and adjust the next session, keeping groups small enough that each person gets personal attention."],
+      "drills": ["Teach a friend to pitch a tent in 20 minutes and watch without helping.","Run a one-hour Leave No Trace session using real examples.","Write a one-page checklist for a first camp."],
+      "mastery": "A beginner you taught pitches a tent, lights a stove safely and explains Leave No Trace principles on their own on a later trip.",
+      "mistakes": ["Doing the task for them instead of coaching.","Talking too long before practising.","Ignoring safety scenarios."]
+    }
+  ]
+}

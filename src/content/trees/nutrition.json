@@ -1,0 +1,181 @@
+{
+  "hobby": "nutrition",
+  "nodes": [
+    {
+      "id": "energy-balance", "name": "Energy Balance", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Weight change over time depends on calories in versus calories used, so understanding energy balance is the base of all food planning. This is general education, not medical advice.",
+      "steps": ["Learn that a calorie is a unit of energy and that food, drink and activity all enter the balance.", "Estimate your maintenance calories with a reputable calculator, treating the result as a rough starting point of 10 to 15 percent error.", "Understand the parts: resting metabolism, movement, food digestion and daily activity.", "Track your weight weekly, not daily, to see the real trend."],
+      "drills": ["Estimate your maintenance calories and write the assumptions down.", "Weigh yourself at the same time on three mornings a week for two weeks and compute the average."],
+      "mastery": "You can explain energy balance and why a calculator figure is an estimate you test against your actual weight trend.",
+      "mistakes": ["Treating a calculator as exact.", "Reacting to daily weight swings caused by water and food volume.", "Cutting calories drastically; see a doctor or registered dietitian if you have any medical condition or history of disordered eating."]
+    },
+    {
+      "id": "macros", "name": "The Three Macronutrients", "tier": 1, "requires": ["energy-balance"], "hours": 2,
+      "summary": "Protein, carbohydrate and fat supply energy and have different jobs in the body.",
+      "steps": ["Learn the energy values: protein and carbohydrate about 4 kcal per gram, fat about 9, alcohol about 7.", "List three foods that are mostly each macronutrient.", "Learn the roles: protein for repair and muscle, carbs for fuel, fat for hormones and absorbing vitamins.", "Look up the macros of your five most common foods."],
+      "drills": ["Write down the macros for everything you eat on one day using a database.", "Quiz yourself: estimate the macro split of a meal, then check."],
+      "mastery": "You can estimate the calories and dominant macronutrient of a typical plate within about 20 percent.",
+      "mistakes": ["Thinking any one macronutrient is the enemy.", "Forgetting that most foods contain a mixture.", "Ignoring alcohol calories."]
+    },
+    {
+      "id": "reading-labels", "name": "Reading Nutrition Labels", "tier": 1, "requires": ["macros"], "hours": 2,
+      "summary": "Labels give you serving size, energy, macros and ingredients, but only if you read them correctly.",
+      "steps": ["Check the serving size first and note how many servings are in the pack.", "Compare products per 100 g, not per serving.", "Read the ingredients list, which is in descending order by weight.", "Check sugars, saturated fat, fibre and salt (sodium) against local guidance."],
+      "drills": ["Compare three versions of a product, such as cereal or yoghurt, per 100 g.", "Calculate what you actually eat in one sitting from the pack."],
+      "mastery": "You can pick the better of two similar products using the label and explain your reasoning.",
+      "mistakes": ["Reading the per-serving figure when you eat two servings.", "Trusting front-of-pack claims like 'natural'.", "Ignoring the ingredients list."]
+    },
+    {
+      "id": "hydration", "name": "Hydration Basics", "tier": 1, "requires": ["energy-balance"], "hours": 1,
+      "summary": "Most healthy adults stay hydrated by drinking when thirsty and with meals; needs rise with heat and exercise.",
+      "steps": ["Learn that general guidance is around 1.5 to 2 litres of fluids a day, including tea and coffee, and varies with size, climate and activity.", "Use pale yellow urine as a rough check.", "Have water with meals and around exercise.", "Know that more is not better: excessive water can be dangerous, and kidney or heart conditions need medical advice."],
+      "drills": ["Keep a 3-day log of drinks and note your urine colour.", "Carry a bottle for a week and refill at set times."],
+      "mastery": "You can describe your typical fluid pattern and adjust it sensibly for a hot day or hard workout.",
+      "mistakes": ["Forcing large volumes of water.", "Relying on thirst alone in hot, intense exercise.", "Ignoring sugary or alcoholic drinks in your calorie count."]
+    },
+    {
+      "id": "whole-foods-plate", "name": "A Balanced Plate", "tier": 1, "requires": ["macros"], "hours": 2,
+      "summary": "A simple plate model of vegetables, protein, whole grains or starchy carbohydrate and some healthy fat covers most healthy adults' needs.",
+      "steps": ["Fill about half your plate with vegetables or fruit.", "Use a quarter for a protein source such as fish, eggs, beans, tofu or lean meat.", "Use a quarter for whole grains or potatoes.", "Add small amounts of unsaturated fats such as olive oil, nuts or avocado."],
+      "drills": ["Build three plates in a week using the model and photograph them.", "Swap one refined grain for a whole-grain version."],
+      "mastery": "You can assemble a balanced plate from any common menu or fridge contents in under a minute.",
+      "mistakes": ["Aiming for perfect rather than generally good.", "Skipping vegetables.", "Overcomplicating a simple structure."]
+    },
+    {
+      "id": "protein-targets", "name": "Protein Targets", "tier": 2, "requires": ["macros", "whole-foods-plate"], "hours": 4,
+      "summary": "Most adults need about 0.8 g of protein per kg of body weight; active people and those building muscle often do better around 1.4 to 2.0 g per kg.",
+      "steps": ["Calculate your range from body weight.", "Spread intake over 3 or 4 meals with roughly 20 to 40 g each.", "List your preferred protein sources, including plant combinations such as beans with grains.", "Check intake for several days with a tracking tool."],
+      "drills": ["Track protein for 5 days and compare to your range.", "Add one higher-protein item to breakfast."],
+      "mastery": "You can reach your protein range most days using foods you like and know the grams in them.",
+      "mistakes": ["Relying on powders instead of food.", "Eating all protein in one meal.", "Raising protein sharply without asking a doctor if you have kidney disease."]
+    },
+    {
+      "id": "carbs-and-fibre", "name": "Carbohydrates and Fibre", "tier": 2, "requires": ["macros", "reading-labels"], "hours": 4,
+      "summary": "Carbohydrates are the main fuel; the type matters, and fibre supports gut health and fullness.",
+      "steps": ["Distinguish sugars, starches and fibre.", "Aim for roughly 25 to 30 g of fibre a day from beans, vegetables, fruit, oats and whole grains.", "Choose minimally processed carbohydrate sources most of the time.", "Increase fibre slowly and drink enough fluids."],
+      "drills": ["Add one high-fibre item daily for two weeks.", "Compare the fibre content of two breads on the label."],
+      "mastery": "You can state your daily fibre total from a day's food and name five high-fibre foods you actually eat.",
+      "mistakes": ["Increasing fibre too fast, causing discomfort.", "Treating all carbohydrates as the same.", "Cutting carbohydrate out without a reason."]
+    },
+    {
+      "id": "fats", "name": "Dietary Fats", "tier": 2, "requires": ["macros", "reading-labels"], "hours": 3,
+      "summary": "Fats supply essential fatty acids and aid vitamin absorption; the mix of types matters more than the total alone.",
+      "steps": ["Learn the main types: unsaturated (olive oil, nuts, fish), saturated (butter, fatty meat) and trans fats.", "Aim to replace some saturated fat with unsaturated fat.", "Include oily fish about twice a week if you eat fish.", "Avoid industrially produced trans fats."],
+      "drills": ["Swap one cooking fat for olive oil for a week.", "Check three labels for saturated fat per 100 g."],
+      "mastery": "You can sort your common foods by main fat type and describe a realistic swap.",
+      "mistakes": ["Cutting all fat.", "Treating 'low fat' products as healthy without checking sugar.", "Ignoring portion size of high-calorie fats."]
+    },
+    {
+      "id": "micronutrients", "name": "Vitamins and Minerals", "tier": 2, "requires": ["whole-foods-plate"], "hours": 5,
+      "summary": "Vitamins and minerals are needed in small amounts and mostly come from a varied diet; some groups are at higher risk of shortfalls.",
+      "steps": ["Learn the common shortfalls: iron, vitamin D, calcium, iodine, B12 (for vegans) and folate before pregnancy.", "Link each to food sources.", "Eat a range of colours of vegetables and fruit.", "See a doctor for blood tests if you suspect a deficiency instead of self-diagnosing."],
+      "drills": ["Make a table with each nutrient and three food sources.", "Count how many different plant foods you eat in a week; aim for 20 to 30."],
+      "mastery": "You can name the risk nutrients for your own diet and where to get them.",
+      "mistakes": ["Taking many supplements without a reason.", "Assuming more is better.", "Self-diagnosing deficiency from symptoms."]
+    },
+    {
+      "id": "food-tracking", "name": "Tracking Food Intake", "tier": 2, "requires": ["reading-labels", "protein-targets"], "hours": 6,
+      "summary": "Logging food for a short period shows what you actually eat, which is often different from what you think.",
+      "steps": ["Use a food scale and an app with a verified database.", "Log everything for 7 days, including drinks, oils and snacks.", "Review average calories, protein, fibre and variety.", "Stop or reduce tracking afterwards if it becomes stressful."],
+      "drills": ["Log a week and identify the largest source of surprise.", "Weigh the same food three times to see how portion estimates compare."],
+      "mastery": "You have a week of accurate data and a short list of changes you will test.",
+      "mistakes": ["Estimating by eye then trusting the totals as exact.", "Tracking long term if it triggers anxiety or disordered eating; stop and seek advice.", "Skipping weekends."]
+    },
+    {
+      "id": "weekly-meal-plan", "name": "Weekly Meal Planning", "tier": 3, "requires": ["whole-foods-plate", "food-tracking"], "hours": 8,
+      "summary": "Planning meals in advance saves money and time and makes balanced eating easier.",
+      "steps": ["Pick 4 or 5 dinners and plan breakfasts and lunches from a short rotation.", "Build each around a protein, a vegetable and a carbohydrate.", "Write a shopping list from the plan after checking your pantry.", "Plan one leftover meal and one flexible night."],
+      "drills": ["Plan and cook a full week and note what was wasted.", "Keep a list of 10 reliable meals you like."],
+      "mastery": "You can plan a balanced week in 20 minutes and follow at least 80 percent of it.",
+      "mistakes": ["Planning elaborate recipes you will not cook.", "Ignoring leftovers.", "Buying for a week of perfect behaviour."]
+    },
+    {
+      "id": "budget-shopping", "name": "Shopping on a Budget", "tier": 3, "requires": ["weekly-meal-plan", "reading-labels"], "hours": 5,
+      "summary": "Good nutrition does not require expensive foods; unit prices and staples do most of the work.",
+      "steps": ["Compare unit prices per 100 g or per kg.", "Build around staples: oats, rice, beans, lentils, eggs, frozen vegetables, tinned fish.", "Use frozen produce, which is nutritionally comparable and cheaper.", "Shop from a list and avoid shopping hungry."],
+      "drills": ["Cost your weekly plan and cut 10 percent with substitutions.", "Compare three protein sources by price per 20 g protein."],
+      "mastery": "You can feed yourself a balanced week at a set budget and explain the swaps.",
+      "mistakes": ["Assuming organic or branded products are required for health.", "Ignoring waste costs.", "Buying in bulk what you will not finish."]
+    },
+    {
+      "id": "eating-out", "name": "Eating Out and Social Eating", "tier": 3, "requires": ["whole-foods-plate", "food-tracking"], "hours": 4,
+      "summary": "Meals out are part of life; a few habits keep them enjoyable without derailing your overall pattern.",
+      "steps": ["Look at the menu in advance and choose a protein plus vegetable option.", "Share starters or desserts and stop when satisfied.", "Judge your eating over weeks, not single meals.", "Do not skip earlier meals to 'save' calories."],
+      "drills": ["Pick the meal you would be happy with before arriving at your next restaurant.", "Estimate the calories of a restaurant dish and check them if published."],
+      "mastery": "You can handle a restaurant meal, party or holiday without stress and return to routine the next meal.",
+      "mistakes": ["All-or-nothing thinking after one indulgence.", "Under-eating all day beforehand.", "Treating food as a moral issue."]
+    },
+    {
+      "id": "goal-based-eating", "name": "Eating for a Goal", "tier": 3, "requires": ["protein-targets", "food-tracking", "energy-balance"], "hours": 10,
+      "summary": "Adjust intake for modest weight loss, maintenance or muscle gain using a measured, slow approach.",
+      "steps": ["Define a realistic target: for loss about 0.25 to 0.75 kg per week, for gain about 0.1 to 0.25 kg.", "Adjust calories by 10 to 20 percent from your measured maintenance.", "Keep protein high, and pair with resistance training for muscle.", "Review every 2 to 3 weeks and change only one thing at a time."],
+      "drills": ["Run a 4-week trial and record weekly average weight.", "Adjust once based on the data, not a single weigh-in."],
+      "mastery": "You have a 4-week record showing the trend matched the plan, or you adjusted it with a clear reason.",
+      "mistakes": ["Crash dieting.", "Changing plans every few days.", "Ignoring medical advice with a condition, pregnancy, or history of eating disorders; consult a registered dietitian."]
+    },
+    {
+      "id": "evidence-appraisal", "name": "Judging Nutrition Claims", "tier": 3, "requires": ["micronutrients", "macros"], "hours": 6,
+      "summary": "Nutrition news is full of overstated claims, so learn to separate strong evidence from weak.",
+      "steps": ["Learn the hierarchy: systematic reviews and randomised trials above cohort studies, above animal and lab studies, above anecdotes.", "Ask who funded the study, how large it was and whether it measured outcomes or only markers.", "Know that food-frequency questionnaires are imprecise.", "Check claims against sources such as national dietary guidelines."],
+      "drills": ["Take one headline and trace it to the original paper.", "Rate five claims from social media as strong, mixed or weak evidence."],
+      "mastery": "You can critique a news claim in writing, citing sample, design and size of effect.",
+      "mistakes": ["Treating correlation as causation.", "Trusting a single study.", "Believing influencers' testimonials over trial evidence."]
+    },
+    {
+      "id": "special-diets", "name": "Vegetarian, Vegan and Other Patterns", "tier": 4, "requires": ["micronutrients", "protein-targets"], "hours": 10,
+      "summary": "Different dietary patterns can all be healthy if planned, though some need specific nutrients.",
+      "steps": ["Learn the key nutrients for each pattern: B12, iron, zinc, iodine, calcium, omega-3 for vegans.", "Plan a week of meals that meets protein and micronutrient targets.", "Understand low-carb, Mediterranean and intermittent fasting evidence honestly.", "Advise seeing a doctor or dietitian for medical conditions, pregnancy or children."],
+      "drills": ["Plan a week in a pattern you do not normally eat and check nutrients in an app.", "Write a comparison of the evidence for two popular diets."],
+      "mastery": "You can build a nutritionally complete plan in a pattern of your choice and identify where supplements are needed.",
+      "mistakes": ["Assuming any plant-based diet is automatically healthy.", "Ignoring B12 on a vegan diet.", "Following restrictive diets without a medical reason."]
+    },
+    {
+      "id": "sports-nutrition", "name": "Fuelling Exercise", "tier": 4, "requires": ["carbs-and-fibre", "protein-targets", "hydration"], "hours": 10,
+      "summary": "Training performance and recovery depend on enough energy, carbohydrate and protein, timed sensibly.",
+      "steps": ["Match carbohydrate to training load: roughly 3 to 5 g per kg on light days, more for endurance.", "Eat a familiar meal 2 to 3 hours before long or hard sessions.", "For efforts over about 60 to 90 minutes, take carbohydrate during.", "Include protein within a few hours after training and rehydrate."],
+      "drills": ["Test two pre-session meals and log how you felt.", "Practise your fuelling plan in training before any event."],
+      "mastery": "You have a tested fuelling plan for your sport and can justify each part.",
+      "mistakes": ["Trying new foods on event day.", "Under-fuelling and losing performance.", "Over-using supplements and sports products."]
+    },
+    {
+      "id": "behaviour-change", "name": "Habits and Behaviour Change", "tier": 4, "requires": ["weekly-meal-plan", "goal-based-eating"], "hours": 10,
+      "summary": "Knowing what to eat is easy; sticking to it needs small steps, environment design and tolerance for lapses.",
+      "steps": ["Choose one change at a time, such as adding a vegetable at dinner.", "Make the target behaviour easy: prepare, place and plan.", "Use if-then plans for known triggers.", "Track the habit, not just the outcome, and review monthly."],
+      "drills": ["Hold one new habit for 4 weeks before adding another.", "Redesign your kitchen so healthy items are visible."],
+      "mastery": "You have kept at least two new food habits for 8 weeks and can say what made them stick.",
+      "mistakes": ["Changing everything at once.", "Relying on willpower.", "Abandoning the plan after a single lapse."]
+    },
+    {
+      "id": "research-literacy", "name": "Reading Nutrition Research", "tier": 4, "requires": ["evidence-appraisal"], "hours": 12,
+      "summary": "Reading a paper yourself lets you check claims at source and understand uncertainty.",
+      "steps": ["Find papers via PubMed or a university library, preferring systematic reviews and randomised trials.", "Read the abstract, then methods and limitations.", "Note the population, sample size, duration and effect size with confidence intervals.", "Write a plain-language summary and a list of limitations."],
+      "drills": ["Summarise three papers in a page each.", "Compare two studies with conflicting results."],
+      "mastery": "You can explain a study's design, finding and limits to a non-expert without overstating it.",
+      "mistakes": ["Reading only abstracts.", "Ignoring absolute risk and quoting only relative risk.", "Cherry-picking studies that agree with you."]
+    },
+    {
+      "id": "personal-plan", "name": "A Personalised Eating Plan", "tier": 5, "requires": ["goal-based-eating", "behaviour-change", "special-diets"], "hours": 20,
+      "summary": "A complete plan combining your goals, preferences, budget and health context, tested and adjusted over months.",
+      "steps": ["Write your goals, constraints, preferences and any medical guidance from your doctor or dietitian.", "Set targets for energy, protein, fibre and variety.", "Create a rotating menu and a shopping routine.", "Review every quarter with data on weight, energy, performance or blood tests as appropriate."],
+      "drills": ["Follow your plan for 12 weeks and log adherence.", "Revise it once after a review and record the reason."],
+      "mastery": "You have a documented plan, 12 weeks of results and clear reasoning for every adjustment.",
+      "mistakes": ["Ignoring enjoyment.", "Never reviewing the plan.", "Substituting the plan for medical care when ill."]
+    },
+    {
+      "id": "supplements-critical", "name": "Supplements, Critically", "tier": 5, "requires": ["research-literacy", "micronutrients"], "hours": 12,
+      "summary": "A few supplements have good evidence for specific people; most do not help well-fed adults. Know which is which.",
+      "steps": ["List what you take and why, and look up the evidence in a source like Examine or a systematic review.", "Know common evidence-backed cases such as vitamin D in low-sunlight winters, B12 for vegans, folic acid before pregnancy and creatine for strength.", "Check dose, interactions and independent testing marks.", "Speak with a pharmacist or doctor if you take medication."],
+      "drills": ["Audit your supplements and drop any without a clear reason.", "Rate five popular supplements by strength of evidence."],
+      "mastery": "You can justify each supplement you use with evidence and a stated outcome.",
+      "mistakes": ["Assuming 'natural' means safe.", "Taking high doses of fat-soluble vitamins.", "Using supplements to replace food."]
+    },
+    {
+      "id": "coach-others", "name": "Sharing Knowledge Responsibly", "tier": 5, "requires": ["personal-plan", "research-literacy"], "hours": 15,
+      "summary": "Teaching friends or family basic nutrition means staying within the evidence and your role.",
+      "steps": ["Explain the fundamentals without promising outcomes.", "Ask what the person already does and what they want to change.", "Focus on small, practical swaps.", "Refer to a doctor or registered dietitian for medical conditions, eating disorders, pregnancy, children and complex needs."],
+      "drills": ["Help one person plan a week of meals using the plate model.", "Write a one-page guide with sources."],
+      "mastery": "You can give clear, evidence-based general guidance and know exactly when to refer someone on.",
+      "mistakes": ["Giving medical diet advice without qualification.", "Pushing your own diet on others.", "Missing signs of disordered eating."]
+    }
+  ]
+}

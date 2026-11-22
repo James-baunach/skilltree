@@ -1,0 +1,176 @@
+{
+  "hobby": "singing",
+  "nodes": [
+    {
+      "id": "posture-breath", "name": "Posture and Breath", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Stand with a tall, relaxed frame and breathe low into the body, not up into the shoulders.",
+      "steps": ["Stand with feet hip-width apart, knees soft, spine tall and shoulders relaxed.","Place a hand on your belly and breathe in through the nose so the lower ribs and belly expand.","Exhale on a long 'sss' for 15 seconds, keeping the ribcage from collapsing too quickly.","Repeat until the inhale is silent and unhurried."],
+      "drills": ["Hold an 'sss' for 20 seconds with an even flow, three times a day.","Ten slow low breaths with no shoulder movement."],
+      "mastery": "You can inhale low and silently, and sustain an 'sss' for 20 seconds with steady air.",
+      "mistakes": ["Lifting the shoulders on the inhale.","Pushing the belly out forcefully instead of letting it release."]
+    },
+    {
+      "id": "vocal-health", "name": "Warm-ups and Vocal Health", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Prepare the voice gently and protect it from strain.",
+      "steps": ["Start with lip trills or humming at a comfortable pitch, sliding gently up and down.","Sip water through the day; avoid throat clearing, whispering and shouting over noise.","Stop if you feel pain, scratchiness or tightness. Pain is a signal, not something to push through.","Rest the voice for a day if it is hoarse, and see a doctor if hoarseness lasts over three weeks."],
+      "drills": ["Five minutes of lip trills and humming before every session.","Keep a log of voice condition for a week."],
+      "mastery": "You have a five-minute warm-up routine and know your own signs of strain.",
+      "mistakes": ["Singing hard without warming up.","Singing through pain."]
+    },
+    {
+      "id": "pitch-matching", "name": "Matching Pitch", "tier": 1, "requires": ["vocal-health"], "hours": 6,
+      "summary": "Hear a note and reproduce it accurately with your voice.",
+      "steps": ["Play a note on a piano app and hum it back.","Check yourself against a tuner app and watch the cents error.","Slide slowly into the note rather than jumping.","Extend to short melodies of three or four notes."],
+      "drills": ["Match ten random notes within your range, aiming for 8 of 10 within 30 cents.","Hum 'Happy Birthday' against a tuner."],
+      "mastery": "You can match a played note within about 30 cents on at least eight of ten attempts.",
+      "mistakes": ["Singing at the wrong octave because the note feels too high or low."]
+    },
+    {
+      "id": "first-song", "name": "Your First Song", "tier": 1, "requires": ["pitch-matching","posture-breath"], "hours": 5,
+      "summary": "Learn one simple song in a comfortable key and sing it all the way through.",
+      "steps": ["Choose a song with a narrow range and slow tempo.","Learn the melody on one vowel first, then add the words.","Find a key where the highest note feels easy.","Sing with the recording, then without."],
+      "drills": ["Sing the song three times in a row with no stops.","Record yourself and mark any pitch problems."],
+      "mastery": "You can sing a complete song from memory, in tune, in a comfortable key.",
+      "mistakes": ["Choosing a song that is too high for your voice."],
+      "partyTrick": 10
+    },
+    {
+      "id": "listening-recording", "name": "Recording and Reviewing", "tier": 1, "requires": ["vocal-health"], "hours": 2,
+      "summary": "Use your phone to record and hear what the audience hears.",
+      "steps": ["Record a short phrase at arm's length.","Listen the next day with headphones.","Note pitch, tone and diction in a log.","Compare with a version of the song by your favourite singer."],
+      "drills": ["Record once a week and keep the clips.","Pick one thing to fix each time."],
+      "mastery": "You keep a recording log and can name three things to improve in each take.",
+      "mistakes": ["Judging yourself only by the sound inside your head."]
+    },
+    {
+      "id": "support-phrasing", "name": "Breath Support and Phrasing", "tier": 2, "requires": ["posture-breath","first-song"], "hours": 12,
+      "summary": "Sustain phrases with steady air and choose breath points that serve the lyric.",
+      "steps": ["Sing a phrase on a single note while keeping the ribs open.","Mark breath points in your lyrics at commas and phrase endings.","Use quick low breaths at short gaps.","Fade the ends of phrases rather than dropping them."],
+      "drills": ["Sing a held note for 20 seconds with consistent tone.","Mark and sing a song with planned breaths."],
+      "mastery": "You can sing a song with planned breaths and no gasping or phrase-end collapses.",
+      "mistakes": ["Breathing in the middle of words."]
+    },
+    {
+      "id": "registers", "name": "Chest and Head Voice", "tier": 2, "requires": ["pitch-matching"], "hours": 12,
+      "summary": "Explore the two main registers and smooth the transition between them.",
+      "steps": ["Speak at a normal volume, then slide up in a siren to the lighter head voice.","Notice the crack or flip near the break and slide through it gently.","Practise sirens on 'oo' and 'ng'.","Sing a simple scale across the break at a light volume."],
+      "drills": ["Five sirens up and down each session.","A five-note scale across the break, ten times."],
+      "mastery": "You can slide from low to high with only a mild shift and no voice crack.",
+      "mistakes": ["Pushing chest voice higher, which strains the throat."]
+    },
+    {
+      "id": "vowels", "name": "Vowel Shaping and Diction", "tier": 2, "requires": ["first-song"], "hours": 8,
+      "summary": "Sing clear, open vowels and crisp consonants so lyrics are understood without strain.",
+      "steps": ["Sing the pure vowels ah, eh, ee, oh, oo on one note.","Keep the jaw loose and the tongue relaxed behind the lower teeth.","Place consonants quickly and let vowels carry the note.","Read lyrics aloud with exaggerated diction, then sing."],
+      "drills": ["Sing a five-vowel sequence on a held note without changing pitch.","Record a verse and test clarity."],
+      "mastery": "A listener can write down your lyrics accurately after one hearing.",
+      "mistakes": ["Clenching the jaw on high notes."]
+    },
+    {
+      "id": "interval-ear", "name": "Interval Ear Training", "tier": 2, "requires": ["pitch-matching"], "hours": 10,
+      "summary": "Hear and sing the distances between notes so you can learn tunes quickly and check your own pitch.",
+      "steps": ["Learn reference songs for each interval (for example, a perfect fifth up is the start of 'Twinkle Twinkle', a major third up is 'When the Saints').","Play two notes on a piano or app, sing the first, and then sing the second from the memory of the reference song.","Start with the major second, major third, perfect fourth and fifth, then add minor intervals and the octave.","Drill descending intervals separately, since they are harder to hear.","Test yourself with an ear-training app for 5 minutes a day."],
+      "drills": ["Name 20 random intervals using an ear-training app, aiming for 80% right.","Sing each interval from middle C and check with a piano.","Learn the melody of a new song by ear in 10 minutes."],
+      "mastery": "You identify and sing major and minor seconds, thirds, fourths, fifths and octaves with at least 80% accuracy in a 20-question test.",
+      "mistakes": ["Practising only ascending intervals.","Guessing without singing.","Practising for too long and losing focus."]
+    },
+    {
+      "id": "rhythm-timing", "name": "Rhythm and Timing", "tier": 2, "requires": ["first-song"], "hours": 6,
+      "summary": "Place syllables precisely against a beat.",
+      "steps": ["Clap the rhythm of the lyric before singing.","Sing along to a metronome at slow speed.","Practise singing slightly behind or ahead of the beat on purpose.","Learn a song with syncopation."],
+      "drills": ["Clap and speak lyrics to a click for two minutes.","Sing a song to a backing track."],
+      "mastery": "You can sing a song with the right rhythm against a click or backing track.",
+      "mistakes": ["Rushing on easy parts and dragging on hard ones."]
+    },
+    {
+      "id": "mixed-voice", "name": "Mixed Voice", "tier": 3, "requires": ["registers","support-phrasing"], "hours": 30,
+      "summary": "Blend the chest-voice and head-voice qualities through the passaggio (the register change) so the voice moves from low to high without a flip, crack or strain.",
+      "steps": ["Find your register break by singing a slow five-note scale up from a comfortable low note on an 'ng' or 'nay' and noting where the voice flips or tightens.","Start with semi-occluded exercises: lip trills or a straw (a thin straw in water or in the air) on a gentle glide across the break to balance air pressure and reduce strain.","Sing a descending five-note pattern from the head voice down into the chest on 'nay' or 'gee', keeping the sound light and not pulling chest weight upwards.","Keep the volume low (mezzo piano) and the larynx steady, with an open throat and a slightly narrowed vowel through the break (for example, 'uh' to 'oh').","Add volume only when the blend is smooth, and stop if you feel tightness or hoarseness."],
+      "drills": ["Do a 5-minute straw or lip trill glide across your break daily for two weeks and record the first and last day.","Sing a five-note scale on 'nay' through the break in a half-step pattern across 6 keys.","Record yourself on a short song phrase that crosses the break and mark any flips."],
+      "mastery": "You sing a one-octave scale that crosses your break with no audible flip or crack, at both soft and medium volume, in a recording.",
+      "mistakes": ["Pushing chest voice higher with force, which strains the voice.","Singing loud through the break to cover a flip.","Practising on when the voice is hoarse or tired."],
+      "resources": [{"title":"The Structure of Singing","kind":"book","by":"Richard Miller"}]
+    },
+    {
+      "id": "vibrato", "name": "Vibrato", "tier": 3, "requires": ["support-phrasing"], "hours": 20,
+      "summary": "Let a natural, even vibrato of about five to seven oscillations per second develop on a free, supported tone, instead of making it with the jaw or throat.",
+      "steps": ["Make sure the tone is supported and relaxed first: vibrato is the result of freedom, not a movement you add.","Sustain a comfortable note on 'ah' for 8 to 10 seconds with steady breath flow, and listen for the natural wobble.","Practise gentle pulse exercises: sing 'ah-ah-ah-ah' in even pulses on one note, then smooth the pulses together until they blend into a slight oscillation.","Record yourself and check that the rate is steady (roughly 5 to 7 per second) and the width is within a semitone.","Use straight tone as well: choose when to use vibrato, for example at the end of phrases."],
+      "drills": ["Sustain five notes for 10 seconds each daily and record.","Practise the pulse-to-vibrato exercise for 5 minutes a day for two weeks.","Sing a ballad phrase with straight tone, then with vibrato on the last note only."],
+      "mastery": "You sustain a note for 8 seconds with an even vibrato of about 5 to 7 oscillations per second and can turn it on and off at will.",
+      "mistakes": ["Shaking the jaw or the tongue to create a fake wobble.","Wobble that is too slow and wide (wobble) or fast and tight (bleat).","Using vibrato on every note, which blurs the line."]
+    },
+    {
+      "id": "harmony", "name": "Singing Harmony", "tier": 3, "requires": ["interval-ear","rhythm-timing"], "hours": 25,
+      "summary": "Hold your own line against another singer, using intervals such as thirds and sixths, and stay in tune while others sing something different.",
+      "steps": ["Start with simple rounds, then sing a harmony a third above a simple melody, learning each interval by ear.","Sing against a recording or a piano playing the melody, first singing only your part, then humming the melody quietly in your head.","Listen to the other voices and adjust: tune your note to the chord: a major third sung unaccompanied sits a little lower than on a piano, so listen for the beat-free blend.","Mark a part on the score and sing it slowly, using a piano to check each interval.","Rehearse with another singer, taking turns to hold the tune and the harmony, and record to check for drift."],
+      "drills": ["Sing a round such as 'Row, Row, Row Your Boat' in two parts with a partner for 5 minutes.","Add a third-above harmony to a simple folk song and record it with a track.","Sing a 4-bar harmony while a friend plays the melody on a keyboard."],
+      "mastery": "You sing a harmony line against a live or recorded melody for a whole 2-minute song, staying within about 20 cents of pitch and not slipping into the tune.",
+      "mistakes": ["Drifting to the melody when the other singer is strong.","Learning a part only against the melody, not the full chord.","Singing too loud and covering the lead."],
+      "partyTrick": 20
+    },
+    {
+      "id": "mic-technique", "name": "Microphone Technique", "tier": 3, "requires": ["support-phrasing"], "hours": 10,
+      "summary": "Use a microphone as part of your instrument: control distance, angle and level so the voice sounds clear, even and free of feedback.",
+      "steps": ["Hold a handheld dynamic mic (such as an SM58) about 2 to 5 cm from your mouth, pointed at your mouth and below the nose so it does not touch your lips.","Use proximity effect: moving closer increases bass and warmth, and moving 5 to 10 cm away for loud notes prevents distortion.","Stay behind the speakers and away from monitors, pointing the mic so that it does not face them, to prevent feedback; ask for a sound check.","Turn your head away from the mic for plosives (p and b) and breaths, or use a pop shield.","Keep a consistent distance when the mic is moving, and hold the mic below the grille so you do not cup it."],
+      "drills": ["Sing a phrase at distances of 2, 5 and 10 cm and listen to the recorded difference.","Record a loud phrase and move 5 cm back for the loudest note, comparing it with a version that stays still.","Do a mock sound check with a friend, adjusting monitor levels until no feedback occurs."],
+      "mastery": "At a sound check you keep a steady level across a quiet verse and loud chorus by moving the mic, with no feedback and no popping.",
+      "mistakes": ["Cupping the mic grille, which causes feedback and a muddy tone.","Standing in front of a speaker.","Singing too far from the mic and compensating by pushing the voice."]
+    },
+    {
+      "id": "song-interpretation", "name": "Song Interpretation", "tier": 4, "requires": ["vowels","support-phrasing"], "hours": 25,
+      "summary": "Understand what a song is saying and who is singing it, and use emphasis, dynamics and colour to deliver that story to a listener.",
+      "steps": ["Read the lyrics as a poem: who is speaking, to whom, where, and what has just happened.","Mark the key words and the emotional turning points and decide what changes between verses.","Plan the dynamic arc: start low if the song builds, and choose the loudest moment deliberately, usually once.","Decide vocal colours for different sections: breathy and close for intimate lines, full and open for declarations.","Perform it to one real person in the room and adjust where they lose interest."],
+      "drills": ["Write a 5-line summary of the story of three songs.","Sing a song three times with different intentions (angry, tender, resigned) and record each.","Mark a score with breath marks, stress words and dynamics, and then follow it."],
+      "mastery": "A listener who has not heard the lyrics can tell you what the song is about and where the emotional peak is after your performance.",
+      "mistakes": ["Singing the notes without thinking about the words.","Starting at maximum volume and having no build.","Copying a famous recording's phrasing exactly."]
+    },
+    {
+      "id": "style-ornaments", "name": "Stylistic Ornament", "tier": 4, "requires": ["mixed-voice","vibrato"], "hours": 30,
+      "summary": "Add runs, scoops, falls, bends and tone colours that fit a specific genre, so they sound natural and not decorative.",
+      "steps": ["Pick one style (such as gospel, country, soul, folk or musical theatre) and listen to three singers closely, transcribing one short ornament at a time.","Learn the scale or mode behind the ornament, for example a pentatonic run in soul, then sing it slowly with a piano or a drone.","Practise the run at 60 bpm, then raise it by 10 bpm each time you can do it cleanly.","Use the ornament at a phrase end or on a long note, not in every bar.","Record yourself and compare the ornament with the original singer for accuracy and taste."],
+      "drills": ["Learn one 5-note run and sing it slowly and in time with a metronome from 60 to 100 bpm.","Add one ornament to a simple tune and record it with and without.","Transcribe a 2-bar ornament from a favourite singer."],
+      "mastery": "You sing a 16-bar song in one chosen style with 3 to 4 well-placed ornaments, in tune and in time, which a listener would call stylistically right.",
+      "mistakes": ["Overloading every phrase with runs.","Singing runs out of tune because they are too fast.","Using ornaments from a different genre."]
+    },
+    {
+      "id": "extended-range", "name": "Extending Your Range", "tier": 4, "requires": ["mixed-voice"], "hours": 40,
+      "summary": "Increase your usable range at both ends gradually and safely, adding clear notes, not pushing for extremes.",
+      "steps": ["Warm up for 10 to 15 minutes with lip trills, straw glides and gentle sirens before you try extremes.","Add a semitone at a time at the top or bottom: sing the new note softly on 'ng' or 'oo' with a relaxed jaw, and only keep it if it is free.","Work on one end per session, for 10 minutes at a time, and rest the voice afterwards.","Strengthen the low notes with a relaxed larynx and not a pushed growl, and the high notes with lighter, mixed production instead of full chest.","Track the notes you can sing at mezzo forte on three different days to confirm they are reliable."],
+      "drills": ["Sing a siren from your lowest to highest note on 'ng' daily and note the range.","Add one new note per month and log it.","Sing a short phrase on your new highest note on three days and record each."],
+      "mastery": "You can sing at least a new semitone at each end of your range at medium volume on three different days, with no strain or hoarseness afterwards.",
+      "mistakes": ["Forcing a note with a pushed chest voice or a squeezed throat.","Practising extremes without a warm-up.","Counting a note as part of your range when you can only reach it once."]
+    },
+    {
+      "id": "stage-presence", "name": "Stage Performance", "tier": 4, "requires": ["song-interpretation","mic-technique"], "hours": 20,
+      "summary": "Handle nerves and connect with an audience, while keeping your technique (breath, posture, tuning) under pressure.",
+      "steps": ["Prepare thoroughly: sing the full song at least 10 times under performance conditions, standing, in the clothes and with the microphone.","Use a short pre-performance routine: a 5-minute warm-up, 4-second inhale and 6-second exhale breathing and a clear first-line intention.","Make eye contact with individuals for a phrase at a time, and move with the song so the body supports the voice.","Treat mistakes as continuing: keep singing and do not apologise with your face.","Record the performance and watch it with the sound down to check posture and expression."],
+      "drills": ["Perform a song for three friends, then five, then a small open-mic audience.","Do a full dress run of your song without stopping, even if you make mistakes.","Watch a recording of yourself muted and note three habits to change."],
+      "mastery": "You sing a full song for an audience of at least ten people, maintaining pitch and breath control, with eye contact and no visible freezing.",
+      "mistakes": ["Staring at the floor or the back wall.","Stopping and restarting after a small error.","Forgetting to warm up before the show."]
+    },
+    {
+      "id": "performance-set", "name": "A Full Performance Set", "tier": 5, "requires": ["stage-presence","style-ornaments"], "hours": 60,
+      "summary": "Deliver a 30-minute set of varied songs, with sensible pacing for the voice and a clear order that builds.",
+      "steps": ["Pick 7 to 9 songs and order them to vary tempo and mood, with a strong first song and a strong closer; place the hardest song after your voice is warm.","Rehearse the whole set at least 5 times with a timer, including talking between songs, in the clothes and with the microphone.","Plan vocal rest: avoid placing two top-of-range songs back to back, and allow a sip of room-temperature water between songs.","Prepare a spare song and a plan for technical problems, and have the lyrics in a folder or on a stand as a safety net.","Do a post-gig review: record the set and note what worked, what dragged and where the voice tired."],
+      "drills": ["Run the full set 5 times, noting the point at which your voice tires.","Record a stand-alone set list with timings and check that it totals 30 minutes.","Write and rehearse 3 short links between songs."],
+      "mastery": "You perform a full 30-minute set without stopping, with the voice fresh until the end and the last song as strong as the first.",
+      "mistakes": ["Putting the hardest songs at the end when the voice is tired.","Talking too long between songs.","Performing without running the whole set first."]
+    },
+    {
+      "id": "style-fluency", "name": "Style Fluency", "tier": 5, "requires": ["style-ornaments","harmony"], "hours": 100,
+      "summary": "Sing convincingly in two contrasting styles, with the right tone, phrasing and ornaments, and choose when to use each.",
+      "steps": ["Choose two contrasting styles (for example, jazz and folk, or musical theatre and rock) and list their typical tone, vibrato, phrasing and ornament features.","Learn three songs in each style and study two reference singers per style.","Change the vocal setup on purpose: for instance, lighter, brighter and more spoken in folk; fuller and more legato in classical or theatre.","Record yourself and ask a listener to say which style they hear and how authentic it sounds.","Perform a short set that includes both styles, switching smoothly."],
+      "drills": ["Sing the same song in both styles and record each.","Do a blind test: play your recordings for two listeners and ask them to name the style.","Learn a new song in a style each month for six months."],
+      "mastery": "Two listeners correctly identify and rate the authenticity of both styles in a blind test of your recordings.",
+      "mistakes": ["Using one tone for every style.","Copying a singer's accent instead of their phrasing.","Over-singing a gentle style."]
+    },
+    {
+      "id": "teach-coach", "name": "Teaching and Ensemble Leadership", "tier": 5, "requires": ["extended-range","harmony"], "hours": 80,
+      "summary": "Teach singing safely and lead a group rehearsal, so people improve without harming their voices.",
+      "steps": ["Assess a new singer: ask about health history, listen to a simple song, check posture, breath and range, then agree on one goal.","Explain one idea at a time with a demonstration, a simple image and a quick exercise (for example, a lip trill for breath support).","Lead a group warm-up of 10 minutes covering posture, breath, humming and sirens, then teach parts by section and use call and response.","Give specific feedback in the form 'one thing that worked, one thing to try', and record before and after.","Know your limits: refer singers with persistent hoarseness (more than 2 to 3 weeks) to a doctor or a voice specialist."],
+      "drills": ["Teach a friend a 5-minute warm-up and watch them do it.","Lead a 3-part round with a group of at least five people.","Write a simple lesson plan with warm-up, skill and song."],
+      "mastery": "A singer you taught for four sessions shows a recorded improvement in a defined skill, and a group you lead holds a two-part harmony.",
+      "mistakes": ["Teaching technique that hurts, such as forcing volume or high notes.","Giving too many notes at once.","Ignoring signs of vocal strain in students."]
+    }
+  ]
+}

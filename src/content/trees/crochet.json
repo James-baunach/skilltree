@@ -1,0 +1,189 @@
+{
+  "hobby": "crochet",
+  "nodes": [
+    {
+      "id": "hook-and-yarn", "name": "Hook and Yarn Basics", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Choose a sensible starter hook and yarn, and learn to hold both so your hands stay relaxed.",
+      "steps": ["Pick a smooth, light-coloured worsted (aran) yarn and a 5 mm hook; dark or fluffy yarn hides your stitches.", "Hold the hook like a pencil or like a knife, whichever feels easier, and keep the grip loose.", "Wrap the yarn over your non-dominant hand so it runs between your fingers and gives gentle, even tension.", "Learn the parts of the hook: tip, throat, shaft and thumb rest."],
+      "drills": ["Pass the yarn round the hook ('yarn over') 20 times without dropping the loop.", "Hold the hook for 10 minutes without your hand cramping."],
+      "mastery": "You can hold the hook and tension the yarn comfortably for 10 minutes and name the hook's parts.",
+      "mistakes": ["Gripping the hook so hard that your hand aches.", "Starting with slippery, dark or splitty yarn."]
+    },
+    {
+      "id": "slip-knot-chain", "name": "Slip Knot and Chain", "tier": 1, "requires": ["hook-and-yarn"], "hours": 1,
+      "summary": "Make the starting loop and a foundation chain of even, loose-enough stitches.",
+      "steps": ["Make a slip knot and tighten it on the hook so it slides but does not fall off.", "Yarn over and pull through the loop on the hook: that is one chain.", "Keep the stitches just loose enough that the hook passes through each one.", "Count chains by the 'V' on the front, never counting the loop on the hook."],
+      "drills": ["Chain 30 and count them twice, getting the same number.", "Chain 20 three times and compare the lengths; aim for them to match within 1 cm."],
+      "mastery": "You can chain exactly 30 with even stitches that are easy to put a hook into.",
+      "mistakes": ["Chaining too tightly, which makes the first row impossible to work into.", "Miscounting by including the loop on the hook."]
+    },
+    {
+      "id": "single-crochet", "name": "Single Crochet", "tier": 1, "requires": ["slip-knot-chain"], "hours": 3,
+      "summary": "The shortest and most useful stitch: dense fabric that is the basis of most amigurumi.",
+      "steps": ["Skip the first chain from the hook, then insert the hook into the next chain.", "Yarn over and pull up a loop: two loops on the hook.", "Yarn over and pull through both loops.", "At the row end, chain 1, turn, and work into the tops of the stitches, under both loops of each 'V'."],
+      "drills": ["Work a 20-stitch by 20-row swatch.", "Count stitches at the end of every row and keep the number constant."],
+      "mastery": "You can produce a flat square swatch with straight edges and the same stitch count on every row.",
+      "mistakes": ["Missing the last stitch of the row, so the edges slowly narrow.", "Adding extra stitches at the start of a row, so the edges flare."]
+    },
+    {
+      "id": "slip-stitch-join", "name": "Slip Stitch and Joining", "tier": 1, "requires": ["slip-knot-chain"], "hours": 1,
+      "summary": "Use the slip stitch to join a chain into a ring, to finish rounds and to move across a row invisibly.",
+      "steps": ["Chain 6, insert the hook into the first chain, yarn over and pull through both the chain and the loop on the hook.", "Check the chain is not twisted before you join.", "Practise slip-stitching along the top of a swatch edge to see its neat, flat look.", "Finish off by cutting the yarn, pulling the tail through the last loop and weaving it in."],
+      "drills": ["Join six rings with no twists.", "Weave in ten tails so none work loose when tugged."],
+      "mastery": "You can join a ring flat and untwisted and weave in an end that stays put.",
+      "mistakes": ["Twisting the chain before joining.", "Cutting tails short so they pull out of the work."]
+    },
+    {
+      "id": "counting-stitches", "name": "Counting and Fixing Mistakes", "tier": 1, "requires": ["single-crochet"], "hours": 2,
+      "summary": "Learn to count rows and stitches, spot errors early and frog (rip back) cleanly.",
+      "steps": ["Count stitches at each row's end and mark the first stitch with a removable marker.", "To undo, remove the hook, pull the yarn gently and unravel to the error.", "Re-insert the hook into the last loop and carry on.", "Straighten kinked yarn by steaming or letting it hang before reusing it."],
+      "drills": ["Deliberately make a mistake five rows down and rip back to fix it.", "Count a 30-stitch row in under 30 seconds and get it right."],
+      "mastery": "You can rip back five rows and resume with the correct stitch count and no stray loops.",
+      "mistakes": ["Carrying on past a known mistake hoping it will vanish.", "Pulling the loop through rather than unravelling slowly, which can knot the yarn."]
+    },
+    {
+      "id": "half-double", "name": "Half Double Crochet", "tier": 2, "requires": ["single-crochet"], "hours": 2,
+      "summary": "A medium-height stitch with a soft, quick fabric that works well for hats and blankets.",
+      "steps": ["Yarn over, then insert the hook into the stitch.", "Yarn over and pull up a loop: three loops on the hook.", "Yarn over and pull through all three loops.", "Chain 2 at the row start, which usually does not count as a stitch (check the pattern)."],
+      "drills": ["Make a 20 by 15 swatch with straight edges.", "Alternate rows of single and half double crochet to feel the height difference."],
+      "mastery": "You can work a swatch of half double crochet with even height and a constant stitch count.",
+      "mistakes": ["Pulling through only two loops, which produces a different stitch.", "Inconsistent turning chains that wobble the edge."]
+    },
+    {
+      "id": "double-crochet", "name": "Double Crochet and Treble", "tier": 2, "requires": ["half-double"], "hours": 3,
+      "summary": "Taller stitches that work up fast and drape well, used in granny squares, shawls and lace.",
+      "steps": ["Yarn over, insert the hook into the stitch, yarn over and pull up a loop (three loops).", "Yarn over and pull through two loops, then yarn over and pull through the last two.", "For a treble, yarn over twice at the start and pull through two loops three times.", "Treat the turning chain of 3 as the first double crochet of the row and work the last stitch into the top of that chain."],
+      "drills": ["Work a 20 by 12 double crochet swatch with exact edges.", "Make a treble swatch and compare the height with the double crochet."],
+      "mastery": "You can keep edges straight on double crochet rows, correctly working into the turning chain.",
+      "mistakes": ["Skipping the turning-chain stitch at the end of the row, which shrinks the edges.", "Making stitches of different heights by pulling loops up unevenly."]
+    },
+    {
+      "id": "working-in-rounds", "name": "Working in Rounds", "tier": 2, "requires": ["single-crochet", "slip-stitch-join"], "hours": 3,
+      "summary": "Make flat circles and tubes by working around a centre, the base of hats, bags and toys.",
+      "steps": ["Chain 4 and join into a ring, or use a magic ring.", "Work 6 stitches into the ring, then increase evenly each round: a flat circle of single crochet needs 6 more stitches per round.", "Use a stitch marker to mark the start of each round when working in a spiral.", "For a tube, stop increasing once you reach the width you want."],
+      "drills": ["Make a flat circle of single crochet with 7 rounds (42 stitches).", "Make a small cup by stopping increases at round 4."],
+      "mastery": "You can crochet a flat circle that lies flat without ruffling or cupping.",
+      "mistakes": ["Wrong increase counts, which produce a ruffled or cupped disc.", "Losing the round start because no marker is used."]
+    },
+    {
+      "id": "magic-ring", "name": "Magic Ring", "tier": 2, "requires": ["working-in-rounds"], "hours": 1,
+      "summary": "An adjustable starting loop that pulls shut with no hole in the centre.",
+      "steps": ["Wrap the yarn round two fingers to make a loop, then insert the hook through it and pull up the working yarn.", "Chain 1 to lock it, then work the first round's stitches over both the ring and the tail.", "Pull the tail to close the ring tight, then pull the end through to secure it.", "Weave the tail in firmly: magic rings can slip open."],
+      "drills": ["Make ten magic rings with 6 single crochets each and no holes.", "Tug the finished ring hard to test it stays closed."],
+      "mastery": "You can make a magic ring that closes completely and stays shut after being pulled.",
+      "mistakes": ["Not securing the tail so the ring loosens.", "Working into the ring only and not over the tail."]
+    },
+    {
+      "id": "pattern-reading", "name": "Reading Written Patterns", "tier": 2, "requires": ["double-crochet"], "hours": 2,
+      "summary": "Decode abbreviations, brackets and repeats, and know the difference between US and UK terms.",
+      "steps": ["Check whether a pattern uses US or UK terms: a UK double crochet is a US single crochet.", "Learn the common abbreviations: sc, hdc, dc, tr, sl st, ch, sk, inc, dec.", "Read brackets and asterisks as repeats and note the stitch count at row ends.", "Read the whole pattern before starting, including the notes and gauge."],
+      "drills": ["Translate a short pattern from UK to US terms.", "Follow a simple dishcloth pattern and check the stitch count against the pattern at each row."],
+      "mastery": "You can follow a written pattern from start to finish and match its stated stitch counts.",
+      "mistakes": ["Mixing up US and UK terms and getting a stitch much taller or shorter than intended.", "Ignoring the stitch count in brackets at row ends."]
+    },
+    {
+      "id": "colour-change", "name": "Changing Colours", "tier": 2, "requires": ["single-crochet"], "hours": 2,
+      "summary": "Join a new yarn or colour cleanly mid-row or at the row end.",
+      "steps": ["Work the last stitch of the old colour until two loops remain on the hook.", "Pull the new colour through those two loops to complete the stitch.", "Leave a tail of about 10 cm and weave in as you go or later.", "Carry unused yarn up the edge for stripes only if the stripes are 2-4 rows deep."],
+      "drills": ["Make a six-stripe swatch with two colours and neat joins.", "Join a new yarn in the middle of a row, hiding the tail."],
+      "mastery": "You can make stripes whose colour changes are invisible on the right side.",
+      "mistakes": ["Changing colour on the next stitch, which leaves a stray bit of the old colour.", "Pulling the carried yarn tight and puckering the edge."]
+    },
+    {
+      "id": "granny-square", "name": "Granny Square", "tier": 3, "requires": ["double-crochet", "working-in-rounds"], "hours": 4, "partyTrick": 15,
+      "summary": "The classic motif: clusters of double crochets worked in rounds and joined into blankets and bags.",
+      "steps": ["Chain 4 and join into a ring, then chain 3 and work 2 dc into the ring.", "Work 3-dc clusters with chain-2 corners, building each round outwards.", "At each corner work (3 dc, ch 2, 3 dc) into the previous corner space.", "Join the final round with a slip stitch and weave in the tails."],
+      "drills": ["Make a 5-round square that is actually square (measure the diagonals).", "Make three squares in the same yarn and compare the sizes."],
+      "mastery": "You can make a granny square with four equal sides and crisp corners, and join several into a larger piece.",
+      "mistakes": ["Skipping the corner chain, so the corners become round.", "Misplacing the starting chain so each round creeps off line."]
+    },
+    {
+      "id": "amigurumi-shaping", "name": "Increase, Decrease and Amigurumi", "tier": 3, "requires": ["magic-ring", "counting-stitches"], "hours": 8, "partyTrick": 60,
+      "summary": "Shape three-dimensional toys by increasing and decreasing in spiral rounds with small hooks.",
+      "steps": ["Use a hook one or two sizes smaller than the yarn suggests so the fabric is dense and stuffing does not show.", "Work in a continuous spiral, marking the first stitch of each round.", "Use invisible decreases (inserting the hook through the front loops of two stitches) for a smooth finish.", "Stuff firmly before closing, then close the last round by threading the tail through the front loops and pulling tight."],
+      "drills": ["Make a ball with 6 sc, increase to 36, work 6 plain rounds, then decrease back to 6.", "Count stitches at the end of each round."],
+      "mastery": "You can make a smooth stuffed sphere and a simple animal with no holes where stuffing shows.",
+      "mistakes": ["Using a hook that is too large, so stuffing is visible.", "Using safety eyes in toys for babies; sew or embroider features on toys for children under three."]
+    },
+    {
+      "id": "gauge", "name": "Gauge and Swatching", "tier": 3, "requires": ["pattern-reading"], "hours": 2,
+      "summary": "Measure your tension so a project turns out the right size.",
+      "steps": ["Crochet a swatch at least 15 cm square in the stitch the pattern uses.", "Wash and block it as you will wash the finished item, then let it dry.", "Measure stitches and rows over 10 cm in the middle of the swatch.", "If you have too many stitches, go up a hook size; too few, go down."],
+      "drills": ["Make three swatches with 4, 5 and 6 mm hooks and record the differences.", "Match a pattern's gauge to within half a stitch over 10 cm."],
+      "mastery": "You can adjust the hook size to match a pattern's stated gauge.",
+      "mistakes": ["Measuring the swatch before washing and blocking.", "Measuring close to the edges, which are distorted."]
+    },
+    {
+      "id": "blocking", "name": "Blocking and Finishing", "tier": 3, "requires": ["granny-square"], "hours": 2,
+      "summary": "Wet, steam or spray-block pieces to even the stitches and set the final size.",
+      "steps": ["Check the yarn label: acrylic should be steam-blocked only without touching the iron; wool and cotton can be wet-blocked.", "Soak the piece in lukewarm water, press out (do not wring) and roll in a towel.", "Pin to a mat to the right dimensions with rust-proof pins, then leave to dry.", "Weave in ends along the stitch path, then trim."],
+      "drills": ["Block six squares to identical measurements.", "Block a lace swatch and compare it with an unblocked one."],
+      "mastery": "You can block pieces to a given size so they match to within 3 mm.",
+      "mistakes": ["Pressing hot irons directly onto acrylic, which melts and ruins it.", "Wringing wet wool, which can distort or felt it."]
+    },
+    {
+      "id": "post-stitches", "name": "Textured Stitches", "tier": 3, "requires": ["double-crochet"], "hours": 4,
+      "summary": "Front and back post stitches, bobbles, puffs and shells that add ribbing and texture.",
+      "steps": ["For a front post double crochet, insert the hook from front to back to front around the post of the stitch below.", "Alternate front and back posts to make ribbing.", "Make a bobble by working several unfinished stitches into one stitch, then pulling through all loops.", "Count stitches carefully, since post stitches hide the real stitch tops."],
+      "drills": ["Make a ribbed band of 1 FPdc, 1 BPdc for 20 rows.", "Make a swatch with bobbles spaced evenly."],
+      "mastery": "You can produce ribbing and bobbles that are regular and keep the stitch count constant.",
+      "mistakes": ["Working into the top of the stitch rather than around the post.", "Forgetting that the post stitch replaces a stitch in the row below."]
+    },
+    {
+      "id": "charts-symbols", "name": "Reading Crochet Charts", "tier": 4, "requires": ["pattern-reading", "post-stitches"], "hours": 4,
+      "summary": "Follow symbol diagrams, the common way to write lace and motif patterns across languages.",
+      "steps": ["Learn the standard symbols: oval for chain, T for half double, crossed-T for double crochet, and others.", "Read rounds from the centre out and rows alternately right to left and left to right.", "Match each symbol to its written instruction while you learn.", "Work a chart and check it against the picture of the finished piece."],
+      "drills": ["Redraw a written granny square pattern as a chart.", "Follow a chart for a doily and count stitches per round against the key."],
+      "mastery": "You can work a motif from a chart alone with no written instructions.",
+      "mistakes": ["Reading every row left to right when the chart alternates.", "Ignoring the symbol key, since symbols vary slightly by publisher."]
+    },
+    {
+      "id": "garment-construction", "name": "Wearable Garments", "tier": 4, "requires": ["gauge", "blocking"], "hours": 25, "partyTrick": 120,
+      "summary": "Make a fitted garment: measure, shape to size, and join the pieces.",
+      "steps": ["Take your body measurements and compare them to the pattern's schematic, choosing the size by chest or bust.", "Work a gauge swatch in the exact yarn.", "Shape sleeves, necklines and armholes with increases and decreases at the marked rows.", "Block each piece before seaming, then join with mattress stitch or slip stitch."],
+      "drills": ["Make a simple rectangle-based cardigan or top.", "Compare the finished garment with the pattern's measurements."],
+      "mastery": "You have finished a garment that fits within 2 cm of the intended measurements.",
+      "mistakes": ["Skipping the swatch and ending up with the wrong size.", "Seaming before blocking, which locks in uneven edges."]
+    },
+    {
+      "id": "lace-filet", "name": "Lace and Filet Crochet", "tier": 4, "requires": ["charts-symbols"], "hours": 12,
+      "summary": "Open-work patterns of chains and stitches that make doilies, edgings and shawls.",
+      "steps": ["Use fine cotton or lace-weight yarn with a hook between 1.5 and 3 mm.", "Work filet by following a chart of blocks and spaces over a mesh base.", "Repeat shell, fan and picot lace motifs with consistent chain lengths.", "Stiffen and block lace firmly so the pattern opens fully."],
+      "drills": ["Crochet a 12-square filet motif from a chart.", "Make a lace edging 1 metre long."],
+      "mastery": "You can crochet a doily or shawl section whose pattern repeats are even and open when blocked.",
+      "mistakes": ["Chains of inconsistent length that distort the lace.", "Under-blocking, so the design never opens up."]
+    },
+    {
+      "id": "colourwork", "name": "Tapestry and Colourwork", "tier": 4, "requires": ["colour-change", "charts-symbols"], "hours": 10,
+      "summary": "Carry several colours through the stitches to make graphic patterns and pictures.",
+      "steps": ["Work a graph, with one square equal to one single crochet, reading right to left on odd rows.", "Carry the unused colour inside the stitches you work, keeping it slack.", "Change colour in the last yarn-over of the previous stitch.", "Keep the tension of carried strands equal to the working yarn so the fabric does not pucker."],
+      "drills": ["Make a 30 by 30 tapestry swatch with a two-colour motif.", "Try mosaic crochet, where only one colour is used per row."],
+      "mastery": "You can crochet a multicolour graph pattern that lies flat with neat edges.",
+      "mistakes": ["Pulling carried strands tight, which puckers the fabric.", "Reading the graph in the wrong direction on alternate rows."]
+    },
+    {
+      "id": "pattern-design", "name": "Designing Your Own Patterns", "tier": 5, "requires": ["garment-construction", "amigurumi-shaping"], "hours": 30,
+      "summary": "Create original patterns by sketching, swatching, calculating stitch counts and test-working them.",
+      "steps": ["Sketch the item and note finished measurements.", "Swatch the stitch pattern and calculate stitch and row counts from your gauge.", "Write the pattern in standard abbreviations, with stitch counts at the end of each row or round.", "Have at least one other crocheter test it and fix the ambiguities they find."],
+      "drills": ["Write a pattern for a simple hat in three sizes.", "Have someone else crochet it and compare the result."],
+      "mastery": "A stranger can crochet one of your written patterns and the finished item matches the photo and measurements.",
+      "mistakes": ["Leaving out stitch counts so errors are hard to detect.", "Never test-working the pattern."]
+    },
+    {
+      "id": "top-down-sweater", "name": "Seamless Top-Down Sweater", "tier": 5, "requires": ["garment-construction", "lace-filet"], "hours": 40,
+      "summary": "Build a sweater from the neckline downwards in one piece, trying it on as you go.",
+      "steps": ["Start with the neckline and shape raglan or yoke increases to reach the chest measurement.", "Separate the sleeves with chain underarm stitches and carry on down the body.", "Try the piece on to adjust the body length before finishing.", "Work sleeves in the round, decreasing at the underarm to reach the cuff."],
+      "drills": ["Calculate your own yoke increases from your gauge.", "Make a child-sized test sweater before an adult one."],
+      "mastery": "You have made a seamless sweater that fits without needing to be altered after finishing.",
+      "mistakes": ["Underestimating yarn needs; buy enough from the same dye lot.", "Not trying the garment on during construction."]
+    },
+    {
+      "id": "freeform", "name": "Freeform and Sculptural Crochet", "tier": 5, "requires": ["amigurumi-shaping", "colourwork"], "hours": 25,
+      "summary": "Combine stitches, textures and shapes without a pattern into wearable or sculptural art.",
+      "steps": ["Make a collection of small motifs in different stitches, sizes and yarns.", "Arrange them on a base or form and pin them in place.", "Fill gaps by working directly onto the edges of neighbouring motifs.", "Use wire, stiffeners or an armature if the piece must hold a shape."],
+      "drills": ["Make 20 motifs in an afternoon, each in a different stitch.", "Join them into a single piece 30 cm across."],
+      "mastery": "You have made a freeform or sculptural piece with a clear design that holds its shape.",
+      "mistakes": ["Joining motifs without a plan, which leaves gaps and lumps.", "Using too many unrelated colours so the piece looks muddy."]
+    }
+  ]
+}

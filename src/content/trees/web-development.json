@@ -1,0 +1,165 @@
+{
+  "hobby": "web-development",
+  "nodes": [
+    {
+      "id": "html-basics", "name": "HTML Structure and Semantics", "tier": 1, "requires": [], "hours": 6,
+      "summary": "HTML gives a page its structure and meaning; semantic elements help accessibility, search and maintainability.",
+      "steps": ["Create index.html with a doctype, html, head and body, and open it in a browser.", "Use headings, paragraphs, lists, links, images with alt text, and tables for data.", "Use semantic elements: header, nav, main, section, article and footer.", "Build a form with label, input, select and button elements.", "Validate your page with the W3C validator."],
+      "drills": ["Build a one-page personal profile using only semantic HTML.", "Build a contact form where every input has an associated label."],
+      "mastery": "You can write a valid, semantic multi-section page from a blank file, with alt text on every image and labels on every input.",
+      "mistakes": ["Using div for everything.", "Skipping alt text.", "Choosing heading levels for their size instead of structure."]
+    },
+    {
+      "id": "devtools-and-editor", "name": "Editor, Browser DevTools and Git", "tier": 1, "requires": [], "hours": 5,
+      "summary": "A code editor, the browser's developer tools and version control are your daily working environment.",
+      "steps": ["Install VS Code or a similar editor and a live-reload extension or a dev server.", "Open DevTools (F12) and learn the Elements, Console, Network and Sources panels.", "Edit CSS live in the Elements panel to see changes.", "Install Git, then git init, add, commit and push a project to GitHub.", "Use the device toolbar to preview mobile sizes."],
+      "drills": ["Change the colour and font of a live site's heading in DevTools.", "Commit a project in 3 meaningful commits and push it to GitHub."],
+      "mastery": "You can inspect any element on a live site, find its CSS rule and network request, and commit and push your own project.",
+      "mistakes": ["Editing in DevTools and forgetting to copy the change to source.", "Committing node_modules or secrets.", "Making one huge commit with a message like 'stuff'."]
+    },
+    {
+      "id": "css-fundamentals", "name": "CSS Fundamentals", "tier": 1, "requires": ["html-basics"], "hours": 10,
+      "summary": "CSS controls colour, type and spacing; understanding the box model and cascade avoids most early frustration.",
+      "steps": ["Link a stylesheet and use class selectors rather than IDs or tag selectors for most styling.", "Learn the box model: content, padding, border and margin, and set box-sizing: border-box.", "Style typography with font-family, size in rem, line-height and colour with good contrast.", "Understand specificity and the cascade, and inspect them in DevTools.", "Use custom properties such as --brand for colours."],
+      "drills": ["Style your profile page with a consistent colour palette and type scale.", "Fix a contrast problem using a checker and aim for at least 4.5:1 for body text."],
+      "mastery": "You can style a page with a coherent type scale and palette, passing WCAG AA contrast for body text, without using !important.",
+      "mistakes": ["Overusing !important.", "Setting font sizes in px so users cannot scale text.", "Using margin on everything and ending up with collapsing margins."]
+    },
+    {
+      "id": "flexbox-and-grid", "name": "Flexbox and Grid Layout", "tier": 1, "requires": ["css-fundamentals"], "hours": 10,
+      "summary": "Flexbox arranges items in one dimension and Grid in two; together they replace older float and table layouts.",
+      "steps": ["Use display: flex with justify-content, align-items, gap and flex-wrap.", "Use display: grid with grid-template-columns, such as repeat(auto-fit, minmax(16rem, 1fr)).", "Choose flex for a row of items and grid for page layouts and card galleries.", "Use gap rather than margins between items.", "Practise with a layout game or exercise such as Flexbox Froggy and Grid Garden."],
+      "drills": ["Build a responsive card grid that goes from 1 to 3 columns without media queries.", "Build a header with logo left and nav links right using flexbox."],
+      "mastery": "You can reproduce a three-section layout with a header, a sidebar and a responsive card grid from a screenshot, using flex and grid.",
+      "mistakes": ["Using fixed widths that break on small screens.", "Using Grid when a flex row is enough, or the reverse.", "Forgetting min-width: 0 on flex children that overflow."]
+    },
+    {
+      "id": "js-basics", "name": "JavaScript Basics", "tier": 1, "requires": ["html-basics", "devtools-and-editor"], "hours": 15,
+      "summary": "JavaScript adds behaviour to the page; you need variables, functions, arrays, objects and control flow first.",
+      "steps": ["Use const and let, never var, and learn the primitive types.", "Write functions, including arrow functions, and use template literals.", "Work with arrays (map, filter, reduce, find) and objects.", "Use === rather than == and understand truthy and falsy values.", "Log to the console and use the debugger statement."],
+      "drills": ["Write a function that filters a list of products by price and sorts by name.", "Solve 10 small exercises from a site such as javascript.info or Exercism."],
+      "mastery": "You can solve a data-transformation exercise (group, filter, sort) with array methods only, without any for loops.",
+      "mistakes": ["Using == and being surprised by type coercion.", "Misunderstanding what this refers to.", "Mutating arrays and objects that other code still uses."]
+    },
+    {
+      "id": "dom-and-events", "name": "The DOM and Events", "tier": 2, "requires": ["js-basics", "css-fundamentals"], "hours": 12,
+      "summary": "The DOM is the live tree of the page; JavaScript reads and changes it in response to user events.",
+      "steps": ["Select elements with querySelector and querySelectorAll.", "Change text, attributes and classes with textContent, setAttribute and classList.", "Handle click, input and submit events with addEventListener.", "Use event delegation on a parent for dynamic lists.", "Prefer textContent over innerHTML with user-provided text to avoid XSS."],
+      "drills": ["Build a to-do list that adds, removes and marks items without reloading.", "Build a form with live validation messages as the user types."],
+      "mastery": "You can build a working to-do app that persists to localStorage, with keyboard-accessible controls and no inline event handlers.",
+      "mistakes": ["Inserting user text with innerHTML.", "Attaching a listener to every item rather than delegating.", "Forgetting to call preventDefault on form submit."]
+    },
+    {
+      "id": "responsive-design", "name": "Responsive and Accessible Design", "tier": 2, "requires": ["flexbox-and-grid"], "hours": 12,
+      "summary": "A site that works on any screen and for any user, including keyboard and screen-reader users, is simply a better site.",
+      "steps": ["Add the viewport meta tag and design mobile-first with min-width media queries.", "Use relative units (rem, %, ch) and fluid type with clamp().", "Ensure every control is reachable by keyboard, with a visible focus style.", "Use ARIA only when native HTML cannot do the job.", "Test with a screen reader and Lighthouse's accessibility audit."],
+      "drills": ["Make your site usable from 320 px to 1440 px wide with no horizontal scroll.", "Navigate your entire site using only the keyboard."],
+      "mastery": "Your site scores 95 or more in Lighthouse accessibility and passes a keyboard-only walkthrough at three screen widths.",
+      "mistakes": ["Removing focus outlines with no replacement.", "Using colour alone to convey meaning.", "Adding ARIA that contradicts the native semantics."]
+    },
+    {
+      "id": "fetch-and-async", "name": "Fetch, Promises and async/await", "tier": 2, "requires": ["dom-and-events"], "hours": 10,
+      "summary": "Pages become dynamic by loading data from APIs without a reload, using promises and async/await.",
+      "steps": ["Call fetch() on a public JSON API and parse with response.json().", "Use async/await with try/catch and check response.ok.", "Show loading and error states in the UI.", "Understand CORS errors and what the browser blocks.", "Cancel requests with AbortController."],
+      "drills": ["Build a search box that fetches results from a public API and renders them.", "Add a loading spinner and an error message with a retry button."],
+      "mastery": "You can build a small app that fetches, renders, handles errors and avoids race conditions when the user types quickly.",
+      "mistakes": ["Assuming fetch rejects on HTTP error codes; it only rejects on network failure.", "Not handling the loading and error states.", "Firing a request on every keystroke without debouncing."]
+    },
+    {
+      "id": "modern-js-and-tooling", "name": "Modern JavaScript, Modules and npm", "tier": 2, "requires": ["js-basics", "devtools-and-editor"], "hours": 10,
+      "summary": "ES modules, npm packages and a bundler such as Vite are the base of every modern project.",
+      "steps": ["Install Node.js (LTS) and learn npm init, install and run scripts.", "Use import and export across files.", "Create a project with Vite and run the dev server.", "Use destructuring, spread, optional chaining and nullish coalescing.", "Understand package.json and the lock file, and commit the lock file."],
+      "drills": ["Split a 200-line script into 4 modules and run it through Vite.", "Add a dependency, use it, and remove it again."],
+      "mastery": "You can scaffold a Vite project, add a library, build it, and explain every file in the output folder.",
+      "mistakes": ["Installing global packages for project dependencies.", "Ignoring npm audit warnings forever.", "Not committing the lock file."]
+    },
+    {
+      "id": "framework-component", "name": "A Component Framework", "tier": 3, "requires": ["modern-js-and-tooling", "fetch-and-async", "responsive-design"], "hours": 30,
+      "summary": "React, Vue or Svelte organise a user interface into reusable components driven by state.",
+      "steps": ["Choose one framework and finish its official tutorial.", "Understand components, props, state and rendering lists with keys (or their equivalents).", "Handle forms, effects and data loading in the framework's idiomatic way.", "Add client-side routing.", "Rebuild your earlier to-do or search app in the framework."],
+      "drills": ["Rebuild the to-do app as three components with props and state.", "Add a route-based detail page that loads data."],
+      "mastery": "You can build a multi-page app with routing, forms and API data, split into reusable components, without copying a tutorial.",
+      "mistakes": ["Jumping between frameworks before learning one.", "Putting all the state in one huge component.", "Using effects to derive values that should be computed."]
+    },
+    {
+      "id": "backend-node", "name": "Server Basics with Node and Express", "tier": 3, "requires": ["modern-js-and-tooling", "fetch-and-async"], "hours": 20,
+      "summary": "A server receives requests, runs logic and returns responses; Node lets you do this in the same language.",
+      "steps": ["Create an Express (or Fastify) server with GET and POST routes returning JSON.", "Read query strings, route parameters and JSON bodies.", "Validate all input and return correct status codes: 200, 201, 400, 404, 500.", "Use environment variables for configuration with a .env file kept out of Git.", "Add error-handling middleware and logging."],
+      "drills": ["Build a notes API with create, list, update and delete endpoints.", "Call it from your front end with fetch."],
+      "mastery": "You can build a JSON API with validation, error handling and consistent status codes, called from a front-end you wrote.",
+      "mistakes": ["Trusting client input without validation.", "Committing .env files with secrets.", "Returning 200 for errors."]
+    },
+    {
+      "id": "databases-sql", "name": "Databases and SQL", "tier": 3, "requires": ["backend-node"], "hours": 20,
+      "summary": "Most apps store data in a relational database; SQL and good schema design matter more than any one library.",
+      "steps": ["Install SQLite or PostgreSQL and learn SELECT, INSERT, UPDATE, DELETE, WHERE and ORDER BY.", "Design tables with primary and foreign keys, and learn JOIN.", "Add indexes for columns used in filters and joins.", "Use parameterised queries, never string concatenation.", "Add migrations so the schema is versioned."],
+      "drills": ["Design a schema for a blog with users, posts and comments, and write 5 queries with JOINs.", "Prove a parameterised query blocks a ' OR 1=1 -- input."],
+      "mastery": "You can design a three-table schema, write migrations, and query it from your API using only parameterised statements.",
+      "mistakes": ["Concatenating user input into SQL.", "Missing indexes on foreign keys.", "Storing everything in one table."]
+    },
+    {
+      "id": "auth-and-security", "name": "Authentication and Web Security", "tier": 3, "requires": ["backend-node", "databases-sql"], "hours": 20,
+      "summary": "Login systems and basic security habits protect your users and your own app from the most common attacks.",
+      "steps": ["Hash passwords with bcrypt or argon2; never store them in plain text.", "Use secure, HttpOnly, SameSite cookies for sessions.", "Understand XSS, CSRF and SQL injection and how to prevent each.", "Always serve over HTTPS and set security headers such as Content-Security-Policy.", "Prefer a well-tested auth library or provider over writing everything yourself."],
+      "drills": ["Add sign-up, login and logout to your notes app with sessions.", "Try to inject a script into a form field and confirm it is escaped."],
+      "mastery": "You can add working login, logout and protected routes to an app, with hashed passwords and cookies set securely, and explain how each of the three main attacks is blocked.",
+      "mistakes": ["Storing passwords with a fast hash such as MD5.", "Putting tokens in localStorage without understanding XSS risks.", "Rolling your own crypto."]
+    },
+    {
+      "id": "git-collaboration", "name": "Git Branching and Pull Requests", "tier": 3, "requires": ["devtools-and-editor", "modern-js-and-tooling"], "hours": 8,
+      "summary": "Branches, pull requests and code review are how teams ship changes safely.",
+      "steps": ["Create feature branches and open pull requests on GitHub.", "Write small commits with clear messages.", "Resolve a merge conflict deliberately.", "Review someone else's pull request with specific comments.", "Use .gitignore and never commit secrets."],
+      "drills": ["Create and merge 3 pull requests on your own repo using branches.", "Cause and resolve a merge conflict on purpose."],
+      "mastery": "You can take a change from branch to reviewed pull request to merge, and resolve a conflict without losing work.",
+      "mistakes": ["Working on main directly in a shared repo.", "Force-pushing over other people's commits.", "Huge pull requests nobody can review."]
+    },
+    {
+      "id": "testing-web", "name": "Testing Web Apps", "tier": 4, "requires": ["framework-component", "backend-node"], "hours": 15,
+      "summary": "Unit, integration and end-to-end tests give you confidence to change code quickly.",
+      "steps": ["Use Vitest or Jest for unit tests of logic and components.", "Test the API with supertest or similar against a test database.", "Use Playwright or Cypress for a few end-to-end flows such as login and checkout.", "Mock the network, not your own code.", "Run the tests in CI on every pull request."],
+      "drills": ["Write unit tests for 5 pure functions.", "Write one end-to-end test that signs up and creates a note."],
+      "mastery": "You can show a test suite with unit, API and one end-to-end test that runs in CI and fails when you break a feature on purpose.",
+      "mistakes": ["Testing implementation details so every refactor breaks tests.", "Too many slow end-to-end tests.", "Flaky tests that depend on timing."]
+    },
+    {
+      "id": "performance-and-vitals", "name": "Performance and Core Web Vitals", "tier": 4, "requires": ["framework-component", "responsive-design"], "hours": 15,
+      "summary": "Fast sites keep users, and Core Web Vitals give measurable targets for loading, responsiveness and stability.",
+      "steps": ["Measure with Lighthouse and the DevTools Performance and Network panels.", "Optimise images: correct size, modern formats such as WebP or AVIF and lazy loading.", "Reduce JavaScript with code splitting and by removing unused dependencies.", "Cache assets with long-lived headers and fingerprinted file names.", "Aim for LCP under 2.5 s, INP under 200 ms and CLS under 0.1."],
+      "drills": ["Reduce a page's total transfer size by 50 percent and record before and after.", "Fix a layout shift caused by images with no width and height."],
+      "mastery": "You can take a slow page and reach good Core Web Vitals on a mid-range phone profile, with before and after reports.",
+      "mistakes": ["Optimising before measuring.", "Shipping a huge hero image.", "Adding large libraries for small features."]
+    },
+    {
+      "id": "deployment-and-devops", "name": "Deployment, Hosting and CI/CD", "tier": 4, "requires": ["auth-and-security", "git-collaboration"], "hours": 15,
+      "summary": "A site only counts once it is live: hosting, domains, HTTPS and automated deploys.",
+      "steps": ["Deploy a static front end to a host such as Netlify, Vercel or GitHub Pages.", "Deploy a server and database to a platform such as Render, Fly.io or a small VPS.", "Configure environment variables, a custom domain and HTTPS.", "Set up a CI/CD pipeline that tests and deploys on merge.", "Add error monitoring and backups."],
+      "drills": ["Deploy your app to a public URL with a custom domain.", "Break a test on purpose and confirm the pipeline blocks the deploy."],
+      "mastery": "Your full-stack app is live on HTTPS, deploys automatically from main after tests pass, and has monitoring and a database backup.",
+      "mistakes": ["Hard-coding the localhost URL.", "Deploying without a rollback plan.", "Having no database backups."]
+    },
+    {
+      "id": "web-architecture", "name": "Architecture and API Design", "tier": 5, "requires": ["testing-web", "databases-sql"], "hours": 30,
+      "summary": "Designing clean APIs, data models and caching is what separates a working app from a maintainable one.",
+      "steps": ["Design REST (or GraphQL) endpoints with consistent naming, pagination and error formats.", "Document the API with OpenAPI.", "Add caching, rate limiting and background jobs where needed.", "Separate concerns into routes, services and data access.", "Write an architecture note explaining the main trade-offs."],
+      "drills": ["Write an OpenAPI spec for your API and generate documentation.", "Add pagination and rate limiting to a list endpoint."],
+      "mastery": "You can present a documented API and a one-page design note that another developer could use to extend your app without asking questions.",
+      "mistakes": ["Inconsistent endpoint naming.", "Leaking database structure into the public API.", "Adding microservices before they are needed."]
+    },
+    {
+      "id": "accessibility-audit", "name": "Professional Accessibility and Quality", "tier": 5, "requires": ["performance-and-vitals", "testing-web"], "hours": 20,
+      "summary": "A full accessibility audit with assistive technology and automated checks makes your work usable by everyone and meets legal requirements.",
+      "steps": ["Learn the WCAG 2.2 AA criteria and what they mean in practice.", "Run automated checks with axe and Lighthouse, then manual checks for the issues they miss.", "Test with a screen reader such as NVDA or VoiceOver and with keyboard only.", "Fix issues with correct semantics before adding ARIA.", "Write an accessibility statement and add automated checks to CI."],
+      "drills": ["Audit a public site and write up 10 issues with proposed fixes.", "Add axe checks to your end-to-end tests."],
+      "mastery": "You can audit a real application against WCAG 2.2 AA, fix the issues found, and show a clean automated and manual re-test.",
+      "mistakes": ["Relying only on automated tools, which catch a minority of issues.", "Adding ARIA to hide poor markup.", "Treating accessibility as a final-stage task."]
+    },
+    {
+      "id": "full-stack-project", "name": "Ship a Full-Stack Product", "tier": 5, "requires": ["deployment-and-devops", "web-architecture"], "hours": 60,
+      "summary": "Taking a product from idea to real users ties together front end, back end, deployment and iteration.",
+      "steps": ["Pick a problem you or a real group of people have and define a minimal first version.", "Build the front end, API, database and authentication.", "Deploy it with CI/CD, monitoring and backups.", "Get 5 real users, collect feedback and ship improvements.", "Write documentation and open-source the code if it is appropriate."],
+      "drills": ["Write a one-page spec with the three most important features.", "Ship an update based on user feedback within one week."],
+      "mastery": "You have a live full-stack application with real users, tests, automated deployment and at least one release driven by user feedback.",
+      "mistakes": ["Building every feature before showing anyone.", "Ignoring security and backups.", "Never talking to users."]
+    }
+  ]
+}

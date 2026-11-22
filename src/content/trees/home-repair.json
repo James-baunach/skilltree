@@ -1,0 +1,189 @@
+{
+  "hobby": "home-repair",
+  "nodes": [
+    {
+      "id": "tools-and-ppe", "name": "Core Tools and Protection", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A small set of decent tools and basic protective kit covers most household jobs and prevents most injuries.",
+      "steps": ["Build a starter kit: claw hammer, tape measure, spirit level, screwdriver set, adjustable spanner, pliers, utility knife, stud and pipe detector, and a cordless drill-driver.", "Wear safety glasses for drilling, cutting and hammering, and gloves for rough work.", "Use a dust mask rated FFP2 or better when sanding or cutting plaster, wood or masonry.", "Keep a first aid kit and a fire extinguisher or blanket where you work.", "Store tools dry and put blades away retracted."],
+      "drills": ["Lay out your tools and name the job each one does.", "Replace the blade in a utility knife safely, cutting away from your body."],
+      "mastery": "You own a complete starter kit, have it stored together, and can use each tool correctly without being told.",
+      "mistakes": ["Buying very cheap tools that round off screws and break.", "Cutting towards your own hand.", "Skipping eye protection for quick jobs."]
+    },
+    {
+      "id": "utility-shutoffs", "name": "Find Your Shut-offs", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Before any repair, know where to stop water, power and gas in an emergency.",
+      "steps": ["Find the main water stopcock, often under the kitchen sink or where the pipe enters the house, and turn it fully off and on to check it works.", "Locate the consumer unit (fuse box) and read the labels on each circuit; label any that are missing after testing.", "Find the gas emergency control valve and meter, and know the emergency gas number for your area.", "Find any local isolation valves under sinks, basins and toilets.", "Tell everyone in the household where each is."],
+      "drills": ["Turn the main water off, open the lowest tap to drain, then turn it back on and check for leaks.", "Write and post a one-page sheet showing the location of each shut-off."],
+      "mastery": "You can shut off water, electricity and gas in under a minute each, and everyone at home knows how.",
+      "mistakes": ["Finding the stopcock for the first time during a burst pipe.", "Forcing a stiff stopcock and snapping it, so exercise it twice a year.", "Never labelling circuits."]
+    },
+    {
+      "id": "measure-and-level", "name": "Measure, Mark and Level", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Accurate marking is what separates a neat repair from a visibly crooked one.",
+      "steps": ["Measure twice with the same tape and read from the same end.", "Mark with a sharp pencil, not a pen.", "Use a spirit level or a laser level to draw a true horizontal or vertical line.", "Check the level against itself by flipping it end to end.", "Use a square for right angles and a straight edge for long lines."],
+      "drills": ["Draw a horizontal line across a 2 m wall and check it with a second level.", "Measure a door frame width at three heights and note the differences."],
+      "mastery": "You mark a 1.5 m level line on a wall and a second check shows no more than 1 mm of drift.",
+      "mistakes": ["Trusting a damaged or bent level.", "Assuming the floor or skirting is level.", "Measuring from a different point each time."]
+    },
+    {
+      "id": "fixings-basics", "name": "Screws, Plugs and Fixings", "tier": 1, "requires": ["tools-and-ppe"], "hours": 3,
+      "summary": "The right screw and wall plug for the wall type decides whether a fixing holds or pulls out.",
+      "steps": ["Identify the wall: brick or block, plasterboard on studs, or lath and plaster.", "For masonry use a drill bit matching the plug and a plug rated for the load.", "For plasterboard use a cavity fixing such as a toggle or spring toggle for anything heavy, and a stud for the heaviest loads.", "Choose screw length so it goes into the wall at least 25 to 30 mm past the plaster.", "Drill pilot holes in wood to prevent splitting."],
+      "drills": ["Fit three different fixings in scrap material and test each by pulling.", "Identify the wall type in every room using a stud detector and a tap test."],
+      "mastery": "You choose the right fixing for brick, plasterboard and wood and each holds a load you can state from the packaging.",
+      "mistakes": ["Using a standard plug in plasterboard for heavy items.", "Drilling without checking for pipes and cables.", "Using screws that are too short."]
+    },
+    {
+      "id": "drill-and-driver", "name": "Drill and Driver Skills", "tier": 1, "requires": ["tools-and-ppe", "measure-and-level"], "hours": 3,
+      "summary": "A cordless drill-driver does most jobs, but only if you use the right bit, speed and pressure.",
+      "steps": ["Match the bit to the material: twist bits for wood and metal, masonry bits for brick, and a hammer action only for masonry.", "Set the clutch low for screwdriving, and higher when you need more torque.", "Mark the hole with a centre punch or tape to stop the bit wandering.", "Drill with steady pressure at slow speed to start and clear the hole of dust.", "Check for hidden pipes and cables with a detector before drilling into any wall."],
+      "drills": ["Drill ten evenly spaced holes in scrap wood at consistent depth, using a depth stop.", "Drive twenty screws flush without cam-out or stripping."],
+      "mastery": "You drill a straight, clean hole to a marked depth and drive screws flush without damaging the head.",
+      "mistakes": ["Drilling into a wall without a detector.", "Using a worn or wrong bit and burning it.", "Leaning too hard and breaking the bit."]
+    },
+    {
+      "id": "know-your-limits", "name": "Know Your Limits", "tier": 2, "requires": ["utility-shutoffs"], "hours": 2,
+      "summary": "Knowing which jobs need a qualified professional or a permit protects your safety and your insurance.",
+      "steps": ["Gas work, including boilers and gas pipework, must be done by a registered engineer (Gas Safe in the UK, licensed plumbers or gas fitters elsewhere).", "Electrical work: always isolate and prove dead with a voltage tester, and note that new circuits, consumer unit work and anything in bathrooms or outdoors often require a qualified electrician or permit; rules vary by country and region.", "Structural changes, such as removing walls or altering chimneys, need professional advice and often approval.", "Asbestos may be present in buildings built before 2000 in the UK or before the 1980s in many places; do not drill, sand or break textured coatings, old ceiling tiles or lagging you suspect, and have them tested.", "Check local building regulations and your insurer's conditions before starting."],
+      "drills": ["Write a list of ten jobs and mark each as DIY, DIY with a check, or professional only.", "Look up your local rules for electrical and gas work and note them."],
+      "mastery": "You can sort a list of household jobs into DIY and professional ones and justify each decision with a safety or legal reason.",
+      "mistakes": ["Assuming a small electrical job needs no precautions.", "Disturbing old textured coatings or insulation without testing.", "Paying for a job twice by fixing a poor DIY attempt."]
+    },
+    {
+      "id": "hang-shelves", "name": "Hang Shelves and Fixtures", "tier": 2, "requires": ["fixings-basics", "drill-and-driver", "measure-and-level"], "hours": 4,
+      "summary": "Put shelves, mirrors and curtain rails up so they are level and stay up under real loads.",
+      "steps": ["Find studs or choose fixings rated for the load, plus a safety margin.", "Mark bracket positions with a level, and mark both ends before drilling.", "Scan for cables and pipes, then drill, plug and screw in the brackets.", "Check level once more with the shelf in place, before final tightening.", "Load test with a weight slightly above intended use."],
+      "drills": ["Hang a shelf level to within 2 mm along its length.", "Hang a mirror using two fixings and test it with twice its weight for 10 minutes."],
+      "mastery": "You hang a shelf or heavy mirror level, flush and securely on both masonry and plasterboard.",
+      "mistakes": ["Not checking behind the wall for pipes and cables.", "Using plastic plugs for heavy loads in plasterboard.", "Marking brackets by eye rather than with a level."]
+    },
+    {
+      "id": "patch-small-holes", "name": "Fill Small Holes and Cracks", "tier": 2, "requires": ["tools-and-ppe"], "hours": 3,
+      "summary": "Nail holes, screw holes and hairline cracks can be made invisible with the right filler and sanding.",
+      "steps": ["Clean out loose debris and sand rough edges.", "Use a ready-mix filler for small holes, and flexible filler for cracks that may move.", "Press filler in with a filling knife, leaving it slightly proud.", "Let it dry fully, then sand flush with fine paper and wipe off dust.", "Prime the patch before painting, because filler absorbs paint differently."],
+      "drills": ["Fill and sand ten nail holes so you cannot feel the repair with your hand.", "Repair a hairline crack with flexible filler and paint over it."],
+      "mastery": "A filled and painted patch cannot be seen from 1 m away in raking light.",
+      "mistakes": ["Skipping primer so the patch shows through paint.", "Filling in one thick layer that shrinks and cracks.", "Sanding before the filler is dry."]
+    },
+    {
+      "id": "caulk-and-seal", "name": "Caulk and Seal", "tier": 2, "requires": ["tools-and-ppe"], "hours": 3,
+      "summary": "A clean bead of sealant keeps water out of baths, showers, windows and worktops.",
+      "steps": ["Remove all old sealant with a scraper and clean with white spirit or a specialist remover, then dry the surface.", "Use sanitary silicone for baths and showers, and decorator's acrylic caulk for paintable gaps.", "Cut the nozzle at an angle to the bead width wanted.", "Fill the bath with water first so the joint is sealed at its widest, then apply one continuous bead.", "Tool the bead with a finger and soapy water or a profile tool, and leave for the cure time before using."],
+      "drills": ["Remove and replace a 1 m bath or sink seal with a continuous bead.", "Run a straight bead along masking tape and peel it for a sharp line."],
+      "mastery": "You deliver a smooth, gap-free bead along a bath edge on the first attempt.",
+      "mistakes": ["Sealing over old mouldy sealant.", "Using non-paintable silicone where you want to paint.", "Using the bath before the sealant cures."]
+    },
+    {
+      "id": "door-fixes", "name": "Doors, Hinges and Handles", "tier": 2, "requires": ["drill-and-driver"], "hours": 3,
+      "summary": "Most sticking, squeaking and drooping doors need a screw tightened, a hinge shimmed or a small area planed.",
+      "steps": ["Close the door and find where it rubs or gaps.", "Tighten hinge screws; if holes are stripped, fill them with glued wooden dowel or matchsticks and re-drive.", "Lubricate squeaky hinges with a dry silicone or light oil.", "Pack out a hinge with cardboard to move the door, or plane a small amount where it rubs.", "Adjust or replace a latch and strike plate so it closes smoothly."],
+      "drills": ["Fix one sticking door and one squeaky hinge.", "Replace an internal door handle set and check the latch works."],
+      "mastery": "A previously stiff door closes quietly and latches without lifting or pushing.",
+      "mistakes": ["Planing a door before checking the hinges.", "Painting over the cause of sticking, since paint swells in the gap.", "Over-oiling hinges and staining the paint."]
+    },
+    {
+      "id": "leaks-and-running-toilets", "name": "Drips, Blocked Drains and Running Toilets", "tier": 2, "requires": ["utility-shutoffs", "tools-and-ppe"], "hours": 4,
+      "summary": "Common plumbing nuisances are usually quick fixes if you isolate the water first.",
+      "steps": ["Clear a sink with a plunger or a bottle brush type drain tool and a wet cloth around the overflow, then clean the trap.", "Place a bucket under the trap, unscrew the slip nuts by hand and clean out the debris.", "For a running toilet, lift the cistern lid and check the float level and flapper valve; adjust or replace.", "Replace a dripping tap's washer or cartridge after isolating the supply and draining the tap.", "Use PTFE tape on threaded joints, wrapped clockwise 3 to 5 turns, and check for leaks for 30 minutes."],
+      "drills": ["Remove and clean a sink trap, then refit it with no leaks.", "Replace a toilet flapper or fill valve."],
+      "mastery": "You fix a running toilet, a dripping tap and a slow drain, and they stay fixed for a month.",
+      "mistakes": ["Not isolating the water first.", "Over-tightening plastic fittings and cracking them.", "Pouring strong drain chemicals into a blocked sink where you plan to work."]
+    },
+    {
+      "id": "patch-plasterboard", "name": "Repair Plasterboard Holes", "tier": 3, "requires": ["patch-small-holes", "fixings-basics"], "hours": 5,
+      "summary": "Larger holes in plasterboard are repaired with a patch, jointing compound and careful feathering.",
+      "steps": ["Cut a neat square or rectangle around the damage with a utility knife, checking for cables first.", "For holes up to about 15 cm use a self-adhesive mesh patch or a cut board secured to battens behind.", "Apply a thin coat of joint compound with a wide knife, letting it dry between coats.", "Feather each coat wider than the last, to a width of around 30 cm.", "Sand lightly, seal with primer and paint."],
+      "drills": ["Patch a 10 cm hole in a spare piece of plasterboard and sand it flat.", "Repair a real hole in a wall and match the finish."],
+      "mastery": "A repaired hole is flat to a straight edge laid over it and invisible after painting.",
+      "mistakes": ["Applying one thick coat.", "Sanding without dust protection.", "Skipping primer, which leaves a dull patch."]
+    },
+    {
+      "id": "paint-prep-and-finish", "name": "Prepare and Paint", "tier": 3, "requires": ["patch-small-holes", "caulk-and-seal"], "hours": 6,
+      "summary": "Most of a good paint job is preparation: cleaning, filling, sanding and masking.",
+      "steps": ["Clear the room, cover floors and protect fittings.", "Wash walls, fill and sand, then spot-prime repairs.", "Cut in edges with an angled brush, then roll the main areas in W shapes and finish in one direction.", "Keep a wet edge and avoid stopping mid-wall.", "Apply two thin coats, allowing the recommended drying time between."],
+      "drills": ["Paint one wall with no roller marks or lap lines.", "Cut in a 3 m ceiling edge without masking tape."],
+      "mastery": "You repaint a room with clean edges, even colour and no visible laps.",
+      "mistakes": ["Painting over dirt or grease.", "Overloading the roller.", "Using one thick coat to save time."]
+    },
+    {
+      "id": "replace-tap-and-valves", "name": "Replace Taps and Valves", "tier": 3, "requires": ["leaks-and-running-toilets"], "hours": 5,
+      "summary": "Swapping a tap, isolation valve or flexible hose is a manageable job with the right spanners and care.",
+      "steps": ["Isolate the water at the local valve or stopcock and open the tap to drain.", "Disconnect flexible tap tails with a basin wrench or crowsfoot spanner.", "Fit the new tap with the supplied washers and tighten the back nut.", "Reconnect flexible hoses without over-tightening, using the supplied washers rather than tape on compression seals.", "Turn the water back on slowly and check each joint with tissue paper for leaks."],
+      "drills": ["Fit a new isolation valve to a sink supply.", "Replace a kitchen or basin mixer tap and check for leaks over 24 hours."],
+      "mastery": "A tap you fitted works, does not leak after a day, and you know where each joint seals.",
+      "mistakes": ["Over-tightening and cracking a ceramic basin.", "Reusing old worn washers.", "Not checking joints again the next day."]
+    },
+    {
+      "id": "like-for-like-electrical", "name": "Like-for-Like Electrical Swaps", "tier": 3, "requires": ["know-your-limits", "utility-shutoffs"], "hours": 4,
+      "summary": "In many places you may be allowed to replace a socket face, switch or light fitting like for like, but only with proper isolation and proving dead.",
+      "steps": ["Check your local rules first; in the UK, notifiable work includes new circuits and work in special locations such as bathrooms. If unsure, hire an electrician.", "Turn off the circuit at the consumer unit, lock off or tape the switch, and tell everyone at home.", "Prove the circuit dead with a two-pole voltage tester after first checking the tester on a known live source.", "Photograph the wiring, label the terminals and replace with the same type, checking the wire is tight and no bare copper is exposed.", "Test with a socket tester or a plug-in tester after reassembly and before use."],
+      "drills": ["Practise the isolate, lock off, test dead and re-test sequence on a circuit you will not be working on.", "Replace a broken socket faceplate or ceiling rose cover only if legally permitted and you are competent."],
+      "mastery": "You can describe and carry out a safe isolation procedure in the correct order every time, and know which jobs you will not do.",
+      "mistakes": ["Trusting a switch being off as proof the circuit is dead.", "Working on a circuit that is shared with another switch without testing.", "Using a non-contact tester as the only proof of dead."]
+    },
+    {
+      "id": "tile-and-grout-repair", "name": "Tile and Grout Repair", "tier": 3, "requires": ["caulk-and-seal", "paint-prep-and-finish"], "hours": 4,
+      "summary": "Cracked tiles and failing grout let water behind walls, and both are straightforward to fix.",
+      "steps": ["Rake out loose grout with a grout saw to about 2 mm depth, and vacuum the lines.", "Mix grout to a toothpaste consistency and press it into the joints with a rubber float held at 45 degrees.", "Wipe the surface with a barely damp sponge after 10 to 20 minutes, then buff the haze when dry.", "Replace a cracked tile by cutting out the grout around it, breaking it gently from the centre and scraping the adhesive.", "Bed a new tile in adhesive, and regrout after 24 hours."],
+      "drills": ["Regrout 1 square metre of wall tiles with even joints.", "Replace one tile and match its level to its neighbours."],
+      "mastery": "A regrouted area has even, full joints with no pinholes and a replaced tile sits flush.",
+      "mistakes": ["Washing grout too early and pulling it out of the joints.", "Using wall grout in a wet floor area.", "Not sealing movement joints with flexible sealant."]
+    },
+    {
+      "id": "diagnose-damp", "name": "Diagnose Damp and Condensation", "tier": 4, "requires": ["patch-plasterboard", "know-your-limits"], "hours": 5,
+      "summary": "Damp has several causes, such as condensation, leaks, rising damp and penetrating damp, and treating the wrong one wastes money.",
+      "steps": ["Look for black mould in corners, tide marks, peeling paint and smells; condensation is usually worst on cold surfaces on cold mornings.", "Use a moisture meter in several spots and compare to a known dry wall.", "Check outside: blocked gutters, cracked render, high ground level, broken downpipes.", "Check plumbing for slow leaks with a water meter test with everything off.", "Improve ventilation, extractors and heating before assuming expensive treatment is needed."],
+      "drills": ["Take moisture readings along a wall at 10, 50 and 100 cm and chart them.", "Check every gutter and downpipe on your house after a heavy rain."],
+      "mastery": "You trace a damp problem to a specific cause with evidence, and fix it or know what to ask a surveyor.",
+      "mistakes": ["Painting over damp with anti-mould paint.", "Assuming all damp is rising damp.", "Blocking vents to keep the house warm."]
+    },
+    {
+      "id": "rehang-and-fit-doors", "name": "Rehang and Fit Doors", "tier": 4, "requires": ["door-fixes", "measure-and-level"], "hours": 8,
+      "summary": "Fitting an internal door, trimming it and adding hinges and a latch uses careful measurement and fine hand-tool control.",
+      "steps": ["Measure the frame at three points and mark the door with a 2 to 3 mm gap on the sides and top, more at the bottom for floor coverings.", "Trim with a sharp plane or a circular saw guided on a straight edge, supporting the door.", "Mark and chisel hinge recesses with a sharp chisel to the depth of the hinge.", "Fit hinges, hang the door and check the gaps are even.", "Cut the latch mortice, fit the latch and strike plate and check it closes quietly."],
+      "drills": ["Trim a door by 5 mm along an edge in a straight line.", "Chisel three hinge recesses flush with the surface."],
+      "mastery": "A door you fitted closes smoothly with even gaps around all edges.",
+      "mistakes": ["Planing too much off at once.", "Not sealing cut edges, so the door swells.", "Chiselling hinge recesses too deep."]
+    },
+    {
+      "id": "floor-repairs", "name": "Floor and Skirting Repairs", "tier": 4, "requires": ["measure-and-level", "drill-and-driver"], "hours": 6,
+      "summary": "Squeaks, loose boards, damaged laminate planks and loose skirting can usually be fixed without replacing everything.",
+      "steps": ["Find squeaks by walking slowly and mark the spot; screw the board to the joist rather than nailing.", "Use a pipe and cable detector before fixing anything into floorboards.", "Replace a damaged laminate plank by cutting it out and fitting a new one with adhesive tabs, or lift the neighbours if they click together.", "Refix loose skirting with a bead of grab adhesive and pin until set.", "Check for movement or damp if a floor feels spongy, and call a surveyor or carpenter if joists are suspected."],
+      "drills": ["Silence one squeaky floorboard using a screw into the joist.", "Replace one section of skirting and caulk the top joint."],
+      "mastery": "You fix a squeak and a loose skirting board so they stay fixed through a season.",
+      "mistakes": ["Driving a screw into a pipe or cable.", "Using nails that work loose again.", "Ignoring a spongy floor."]
+    },
+    {
+      "id": "heating-basics", "name": "Radiators and Heating Basics", "tier": 4, "requires": ["know-your-limits", "leaks-and-running-toilets"], "hours": 4,
+      "summary": "Bleeding radiators and checking pressure improves heating efficiency, but gas and boiler repairs belong to registered professionals.",
+      "steps": ["Turn the heating off, wait for radiators to cool, then bleed using a radiator key at the top vent until water appears.", "Check the boiler pressure gauge and top up through the filling loop only if your manual says to, usually to 1 to 1.5 bar when cold.", "Fit thermostatic radiator valves where missing, isolating and draining as required.", "Balance radiators so rooms heat evenly, starting with the one nearest the boiler.", "Book an annual service with a registered engineer and do not attempt boiler repairs or gas work yourself."],
+      "drills": ["Bleed every radiator in the house and note the pressure before and after.", "Record which rooms heat last and adjust the lockshield valves."],
+      "mastery": "All radiators heat evenly, boiler pressure is steady, and you know which tasks are yours and which are for an engineer.",
+      "mistakes": ["Bleeding with the heating on.", "Overfilling pressure.", "Attempting to repair gas appliances."]
+    },
+    {
+      "id": "plan-a-project", "name": "Plan and Sequence a Project", "tier": 5, "requires": ["paint-prep-and-finish", "tile-and-grout-repair", "diagnose-damp"], "hours": 8,
+      "summary": "Larger jobs need a plan: scope, order of trades, materials, a budget with a contingency and a realistic schedule.",
+      "steps": ["Define the finished result with measurements and photos.", "Sequence work in the logical order: structure, services, plastering, flooring, decorating.", "List materials with quantities and add 10 percent for waste.", "Budget with 15 to 20 percent contingency, and get at least three quotes for professional parts.", "Check permits, insurance and neighbours, and book trades early."],
+      "drills": ["Write a plan and budget for a bathroom or room refresh, with a Gantt-style timeline.", "Compare two quotes line by line and note what differs."],
+      "mastery": "You deliver a multi-step project to plan and within 10 percent of budget.",
+      "mistakes": ["Starting before ordering materials.", "Forgetting waste, skips and delivery lead times.", "Having no contingency."]
+    },
+    {
+      "id": "skim-plaster", "name": "Skim and Plaster Walls", "tier": 5, "requires": ["patch-plasterboard", "paint-prep-and-finish"], "hours": 20,
+      "summary": "Plastering is the hardest finishing skill in the house, but small skim jobs can be learned with patience.",
+      "steps": ["Prepare the surface with a bonding agent or PVA, and mask edges.", "Mix finishing plaster to a smooth, lump-free consistency and use it within its working time.", "Apply a first thin coat tight to the wall, then a second to fill.", "Wait for the surface to firm, then trowel it with a clean trowel and water mist to a polished flat surface.", "Allow to dry fully before painting, using a mist coat of diluted emulsion first."],
+      "drills": ["Skim a 1 square metre board of plasterboard in a garage or workshop.", "Skim a small bedroom wall section and compare it with a straight edge."],
+      "mastery": "You skim a wall panel flat within 2 mm over a 1 m straight edge, with no ridges or trowel marks.",
+      "mistakes": ["Mixing too much plaster to use in time.", "Overworking the surface once it has started to set.", "Painting before the plaster is fully dry."]
+    },
+    {
+      "id": "maintenance-system", "name": "Home Maintenance System", "tier": 5, "requires": ["heating-basics", "floor-repairs", "diagnose-damp"], "hours": 5,
+      "summary": "Regular checks catch small faults before they become costly repairs.",
+      "steps": ["List seasonal tasks: gutters in autumn, bleed radiators before winter, check roof from the ground after storms.", "Test smoke and carbon monoxide alarms monthly and replace batteries yearly.", "Check sealant, grout, window seals and loft insulation each year.", "Exercise stopcocks and isolation valves twice a year.", "Keep a log of dates, products used and contractor details for the house."],
+      "drills": ["Create a yearly maintenance calendar and complete it for one full year.", "Do a whole-house inspection with photos and list ten items to fix."],
+      "mastery": "You keep a written maintenance log for a year and have fixed every item before it became an emergency.",
+      "mistakes": ["Skipping alarms tests.", "Leaving small leaks.", "Not recording what was done and when."]
+    }
+  ]
+}

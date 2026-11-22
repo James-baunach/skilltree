@@ -1,0 +1,197 @@
+{
+  "hobby": "personal-finance",
+  "nodes": [
+    {
+      "id": "track-spending", "name": "Tracking Your Spending", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Find out where your money actually goes by recording every transaction for a month.",
+      "steps": ["Download or export a month of bank and card statements, or use a budgeting app or spreadsheet.", "Give each transaction a category such as housing, food, transport, bills, fun and savings.", "Total each category and compare to your take-home income.", "Highlight regular subscriptions and one-off costs.", "Repeat for a second month to spot patterns."],
+      "drills": ["Categorise every transaction for 30 days and total each category.", "List every subscription and its monthly and annual cost."],
+      "mastery": "You can state your monthly income and spending by category to within about 5 percent, from records and not from memory.",
+      "mistakes": ["Ignoring small cash purchases.", "Using vague categories like 'misc'.", "Giving up after one month."]
+    },
+    {
+      "id": "net-worth", "name": "Calculating Net Worth", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Add up what you own and subtract what you owe to get a starting snapshot of your finances.",
+      "steps": ["List assets: cash, savings, investments, pension balances and the realistic value of property or vehicles.", "List liabilities: credit cards, loans, student debt and mortgage.", "Subtract liabilities from assets.", "Record the figure and date in a spreadsheet.", "Update it every three to six months."],
+      "drills": ["Create a net worth sheet with assets and liabilities and the date.", "Update it after three months and note what changed."],
+      "mastery": "You hold a dated net worth record and can explain what moved it between two updates.",
+      "mistakes": ["Overvaluing possessions.", "Forgetting small debts.", "Treating a negative number as failure rather than a starting point."]
+    },
+    {
+      "id": "pay-and-tax-basics", "name": "Reading Your Pay and Tax Basics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand gross and net pay, deductions and how income tax works in your country.",
+      "steps": ["Read a payslip and identify gross pay, tax, social contributions and pension.", "Learn the difference between a tax rate and the marginal rate on the next unit of income.", "Check that your tax code or withholding is correct.", "Learn what employer contributions or matches are on offer.", "Keep payslips and tax documents organised."],
+      "drills": ["Annotate a real payslip line by line.", "Calculate your take-home pay from a gross salary using your government's tax calculator."],
+      "mastery": "You can explain every line of your payslip and calculate your take-home pay from a gross figure to within a small margin.",
+      "mistakes": ["Confusing the marginal rate with the average rate.", "Ignoring employer pension matching.", "Not checking your tax code."]
+    },
+    {
+      "id": "simple-budget", "name": "Making a Simple Budget", "tier": 1, "requires": ["track-spending"], "hours": 4,
+      "summary": "Give every unit of income a job: needs, wants and saving, in plan before the month starts.",
+      "steps": ["Start with take-home pay.", "List fixed needs first: housing, utilities, food, transport, minimum debt payments.", "Set a saving amount and pay it before spending on wants.", "Use a framework such as 50/30/20 as a starting point and adjust.", "Review at month end and adjust the next month."],
+      "drills": ["Build a one-page monthly budget and compare it with actuals at month end.", "Cut one category by 10 percent and see where the money goes."],
+      "mastery": "You have followed a written budget for three consecutive months with total spending within 10 percent of plan.",
+      "mistakes": ["Budgeting without tracking real spending.", "Leaving no allowance for fun, which leads to quitting.", "Forgetting irregular costs such as annual bills."]
+    },
+    {
+      "id": "interest-basics", "name": "Interest and Compounding", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand simple and compound interest and why the same mechanism helps savers and hurts borrowers.",
+      "steps": ["Learn simple versus compound interest with a worked example.", "Learn APR versus APY (or AER) and what the difference means.", "Use the rule of 72 to estimate doubling time.", "Calculate how long a debt takes to grow or a saving takes to double at different rates.", "Try a free compound interest calculator."],
+      "drills": ["Calculate by hand the balance after 5 years of 1,000 at 4 percent compounded annually.", "Compare a 20 percent APR card balance with a 4 percent savings rate over one year."],
+      "mastery": "You can calculate compound growth by hand or in a spreadsheet and explain the effect of rate and time on both savings and debt.",
+      "mistakes": ["Confusing APR with APY.", "Ignoring the effect of time.", "Thinking interest only matters for large sums."]
+    },
+    {
+      "id": "emergency-fund", "name": "Building an Emergency Fund", "tier": 2, "requires": ["simple-budget"], "hours": 6,
+      "summary": "Hold cash to cover unexpected costs so a bad month does not turn into debt.",
+      "steps": ["Set a starter goal of one month of essential expenses, then work up toward three to six months.", "Keep it in an easy-access savings account, separate from daily spending.", "Automate a transfer on payday.", "Define what counts as an emergency and write it down.", "Rebuild the fund after you use it."],
+      "drills": ["Calculate your essential monthly expenses and the target for one, three and six months.", "Set up an automatic transfer and track the balance monthly."],
+      "mastery": "You hold at least one month of essential expenses (and a plan for three to six) in an accessible account that you have not touched for non-emergencies.",
+      "mistakes": ["Investing money you may need within months.", "Raiding the fund for non-emergencies.", "Leaving it in a current account where it is spent."]
+    },
+    {
+      "id": "banking-accounts", "name": "Choosing Bank and Savings Accounts", "tier": 2, "requires": ["interest-basics", "simple-budget"], "hours": 4,
+      "summary": "Pick accounts with the right fees, interest and protection for what each one is for.",
+      "steps": ["Compare fees and rates across banks, credit unions and online banks.", "Check that deposits are covered by the national deposit protection scheme and the limits.", "Separate accounts for bills, spending and savings.", "Watch for introductory rates that fall after a period.", "Review your accounts yearly."],
+      "drills": ["Compare three savings accounts on rate, access and conditions.", "Calculate the yearly interest difference between a 0.5 percent and a 4 percent account on your savings."],
+      "mastery": "Your money sits in accounts you chose on purpose, with known fees, rates and deposit protection limits.",
+      "mistakes": ["Leaving savings at a near-zero rate for years.", "Exceeding deposit protection limits at one bank.", "Missing monthly fees."]
+    },
+    {
+      "id": "debt-types", "name": "Understanding Debt and Repayment", "tier": 2, "requires": ["interest-basics", "net-worth"], "hours": 8,
+      "summary": "Learn the types of debt, how they differ in cost, and a sensible order for paying them down.",
+      "steps": ["List every debt with balance, interest rate and minimum payment.", "Understand the difference between secured and unsecured debt.", "Always pay at least the minimum on everything to avoid penalties.", "Choose a repayment method: avalanche (highest rate first) saves the most, snowball (smallest balance first) can help motivation.", "Avoid new high-rate debt while paying down."],
+      "drills": ["Build a debt table and calculate the total interest over a year.", "Compare the interest cost of avalanche and snowball on a sample set of three debts."],
+      "mastery": "You hold a full list of your debts and a written repayment plan, and can estimate your debt-free date.",
+      "mistakes": ["Paying only the minimum on high-interest cards.", "Ignoring a debt hoping it goes away.", "Taking payday loans to cover other debts."]
+    },
+    {
+      "id": "credit-scores", "name": "Credit Reports and Scores", "tier": 2, "requires": ["debt-types"], "hours": 4,
+      "summary": "Understand what credit reports record, what influences scores and how to check yours.",
+      "steps": ["Get your free credit report from the official agencies in your country.", "Check every account, address and name for errors.", "Learn the main factors: payment history, utilisation, length of history and new applications.", "Dispute errors in writing.", "Avoid applying for many credit products in a short time."],
+      "drills": ["Obtain and read your own credit report and list any errors.", "Work out your credit utilisation on each card."],
+      "mastery": "You have checked your credit report in the last year, can name the main factors in your score and have corrected any errors.",
+      "mistakes": ["Paying for services that give free reports.", "Closing the oldest account without thought.", "Missing payments by a few days."]
+    },
+    {
+      "id": "insurance-basics", "name": "Insurance Basics", "tier": 2, "requires": ["emergency-fund"], "hours": 5,
+      "summary": "Understand which risks to insure, such as health, home, car and income, and which to cover yourself.",
+      "steps": ["Learn terms: premium, excess or deductible, limit and exclusion.", "Insure what you could not afford to replace.", "Compare quotes and read the exclusions.", "Consider life or income protection if others depend on your income.", "Review cover yearly rather than auto-renewing."],
+      "drills": ["Make a list of financial risks and mark which ones you could cover from savings.", "Compare two quotes for the same cover and the same excess."],
+      "mastery": "You can say which risks you insure, which you self-insure and why, with policies reviewed in the past year.",
+      "mistakes": ["Over-insuring low-value items.", "Under-insuring the big risks.", "Auto-renewing without comparing."]
+    },
+    {
+      "id": "automate-and-pay-yourself", "name": "Automating Finances", "tier": 2, "requires": ["simple-budget", "banking-accounts"], "hours": 3,
+      "summary": "Set up standing payments and transfers so bills, saving and debt payments happen without willpower.",
+      "steps": ["Move bills to direct debits aligned to payday.", "Automate savings on the day you are paid.", "Set a calendar reminder for annual payments.", "Keep a buffer in the current account.", "Review automations every quarter."],
+      "drills": ["Set up one automated saving transfer and one automated bill.", "List all your regular payments with their dates."],
+      "mastery": "Your bills, savings and minimum debt payments run automatically, and you have not missed a payment in three months.",
+      "mistakes": ["Setting up automation then never checking it.", "Overdrawing the account due to date clashes.", "Forgetting to cancel unused subscriptions."]
+    },
+    {
+      "id": "tax-advantaged-accounts", "name": "Tax-Advantaged Accounts", "tier": 3, "requires": ["emergency-fund", "pay-and-tax-basics"], "hours": 8,
+      "summary": "Learn how retirement and savings accounts such as a workplace pension, IRA or ISA reduce tax and how their rules differ.",
+      "steps": ["Find the account types available in your country and how each is taxed on contributions, growth and withdrawal.", "Find out whether your employer matches contributions, since that is part of your pay.", "Learn contribution limits and penalties for early access.", "Understand the difference between tax-deferred and tax-free-on-withdrawal accounts.", "Check official government sources for current limits, as they change."],
+      "drills": ["Make a table of the accounts available to you with limits, tax treatment and access rules.", "Calculate the value of an employer match on your salary."],
+      "mastery": "You can explain how each account available to you is taxed and what its rules are, and have chosen contributions on purpose.",
+      "mistakes": ["Missing employer matching.", "Not knowing the withdrawal penalties.", "Using out-of-date limits."]
+    },
+    {
+      "id": "index-funds-explained", "name": "How Index Funds Work", "tier": 3, "requires": ["interest-basics", "tax-advantaged-accounts"], "hours": 8,
+      "summary": "Understand what a fund is, how an index fund tracks a market, and why low costs matter. This is education, not a recommendation of any product.",
+      "steps": ["Learn the difference between a share, a bond and a fund that holds many.", "Learn that an index fund tracks a published index such as a broad market index, rather than relying on a manager to pick.", "Learn about the ongoing charge or expense ratio and how a 1 percent difference compounds over decades.", "Learn the difference between active and passive management and what the evidence on average results says.", "Read the fund's official factsheet to see its holdings, costs and risks."],
+      "drills": ["Use a calculator to compare 30 years of growth at a 0.1 percent versus 1 percent annual fee on the same example return.", "Read one fund factsheet and list its index, cost and top holdings."],
+      "mastery": "You can explain, in your own words, what an index fund is, how it differs from active funds and how costs affect long-term growth.",
+      "mistakes": ["Ignoring fees.", "Thinking past returns guarantee future returns.", "Treating a general explanation as personal advice."]
+    },
+    {
+      "id": "risk-and-diversification", "name": "Risk, Return and Diversification", "tier": 3, "requires": ["index-funds-explained"], "hours": 8,
+      "summary": "Understand that higher expected returns come with more volatility, and how spreading money reduces some risks.",
+      "steps": ["Learn types of risk: market, inflation, interest rate, concentration and sequence risk.", "Look at historical ranges of annual returns for broad asset classes to see volatility.", "Learn how diversification across assets and countries reduces concentration.", "Match the time horizon to the risk: money needed soon should not be exposed to large swings.", "Understand the difference between risk tolerance and risk capacity."],
+      "drills": ["Look at a chart of a broad market's yearly returns over 30 years and note the worst year.", "Calculate what a 30 percent fall does to a 10,000 balance and what gain is needed to recover."],
+      "mastery": "You can explain the main risks of a portfolio and how time horizon changes what is suitable, without promising returns.",
+      "mistakes": ["Judging risk only after a market fall.", "Holding a single company's shares as most of your wealth.", "Chasing last year's best performer."]
+    },
+    {
+      "id": "inflation-real-returns", "name": "Inflation and Real Returns", "tier": 3, "requires": ["interest-basics", "banking-accounts"], "hours": 4,
+      "summary": "Understand how rising prices erode purchasing power and why returns should be measured after inflation.",
+      "steps": ["Learn what inflation is and how it is measured, such as CPI.", "Calculate the real return as the nominal rate minus inflation, approximately.", "See how cash held for decades loses purchasing power.", "Consider inflation when you plan future costs.", "Look at index-linked options in your country as a concept."],
+      "drills": ["Calculate what 1,000 buys after 20 years at 3 percent inflation.", "Convert a nominal savings rate to a real rate using the current inflation figure."],
+      "mastery": "You can convert nominal figures to real ones and explain why long-term plans must account for inflation.",
+      "mistakes": ["Ignoring inflation in long-term goals.", "Keeping long-term savings entirely in cash without a reason.", "Using today's prices for goals decades away."]
+    },
+    {
+      "id": "big-purchases", "name": "Housing and Big Purchases", "tier": 3, "requires": ["debt-types", "credit-scores", "emergency-fund"], "hours": 10,
+      "summary": "Evaluate buying versus renting, mortgages and vehicle finance by total cost, not monthly payment alone.",
+      "steps": ["Calculate the total cost of a loan: interest, fees and term, not just the monthly figure.", "Learn how mortgages work: deposit, rate type, term and overpayments.", "Compare buying and renting, including maintenance, taxes and the cost of moving.", "Check the full cost of owning a car, including insurance and depreciation.", "Keep a buffer so one big purchase does not wipe out savings."],
+      "drills": ["Use a loan calculator to compare a 15-year and a 30-year mortgage on the same amount and rate.", "Calculate the total cost of owning a car for five years."],
+      "mastery": "You can compare the total cost of two financing options for a large purchase and explain which fits a given budget.",
+      "mistakes": ["Focusing only on the monthly payment.", "Ignoring maintenance and closing costs.", "Stretching a budget to the limit."]
+    },
+    {
+      "id": "scams-and-fraud", "name": "Spotting Scams and Protecting Accounts", "tier": 3, "requires": ["banking-accounts"], "hours": 3,
+      "summary": "Recognise common fraud patterns and secure your accounts so you do not lose money to criminals.",
+      "steps": ["Learn the signs: urgency, secrecy, requests to move money to a safe account and guaranteed returns.", "Use unique passwords, a password manager and two-factor authentication.", "Never share one-time codes or PINs.", "Verify requests by calling a number you find independently.", "Know how to report fraud and freeze your credit."],
+      "drills": ["Turn on two-factor authentication for your bank and email.", "Review five example scam messages and identify the red flags."],
+      "mastery": "You use unique passwords and two-factor authentication on key accounts and can name five common scam types and their warning signs.",
+      "mistakes": ["Trusting caller ID.", "Reusing passwords.", "Believing guaranteed high returns."]
+    },
+    {
+      "id": "retirement-planning", "name": "Retirement Planning", "tier": 4, "requires": ["index-funds-explained", "inflation-real-returns", "risk-and-diversification"], "hours": 15,
+      "summary": "Estimate how much you need to retire, how contributions grow, and how state benefits and withdrawals fit in.",
+      "steps": ["Estimate retirement spending in today's money.", "Learn how state pensions or social security work in your country and when you qualify.", "Use a retirement calculator with cautious growth assumptions and inflation.", "Understand withdrawal rate rules of thumb and their limits.", "Plan contributions and review the plan every year."],
+      "drills": ["Run a retirement projection with three different growth assumptions and compare.", "Check your state pension forecast from the official government service."],
+      "mastery": "You have a written retirement projection with stated assumptions, updated within the last year, and know what contributions it needs.",
+      "mistakes": ["Starting too late.", "Assuming high returns.", "Ignoring inflation and longevity."]
+    },
+    {
+      "id": "asset-allocation", "name": "Asset Allocation and Rebalancing", "tier": 4, "requires": ["risk-and-diversification", "tax-advantaged-accounts"], "hours": 12,
+      "summary": "Understand how the mix of asset types drives most of a portfolio's behaviour and how rebalancing keeps it on target. General concepts only.",
+      "steps": ["Learn the main asset classes: shares, bonds, cash and property, and what each does.", "Learn how time horizon and risk capacity influence the split in general terms.", "Understand rebalancing by calendar or by threshold.", "Learn how new contributions can rebalance without selling.", "Write an investment policy statement that sets rules in advance."],
+      "drills": ["Calculate how a 60/40 mix drifts after a year when one part rises 20 percent.", "Write a one-page policy listing your target mix, rebalancing rule and what you will not do."],
+      "mastery": "You can explain how asset mix, rebalancing and time horizon interact, and have a written policy that guards against emotional decisions.",
+      "mistakes": ["Changing strategy after every market move.", "Rebalancing too often and paying costs or tax.", "Treating examples in a guide as advice for your own situation."]
+    },
+    {
+      "id": "tax-planning", "name": "Tax Planning Fundamentals", "tier": 4, "requires": ["tax-advantaged-accounts", "pay-and-tax-basics"], "hours": 10,
+      "summary": "Understand allowances, deductions, capital gains and how to file accurately and on time.",
+      "steps": ["Learn which income and gains are taxed and at what rates in your country.", "Keep records and receipts for deductible items.", "Understand capital gains versus income and holding period rules.", "File on time and keep copies.", "Consult a qualified tax professional for complex situations."],
+      "drills": ["Prepare a mock tax return with a sample income and deductions.", "List the records you would need to keep for a year."],
+      "mastery": "You can complete your own tax return accurately and on time and know when to seek professional help.",
+      "mistakes": ["Missing deadlines.", "Failing to keep records.", "Using tax avoidance schemes that are too good to be true."]
+    },
+    {
+      "id": "life-event-planning", "name": "Planning for Life Events", "tier": 4, "requires": ["insurance-basics", "big-purchases"], "hours": 10,
+      "summary": "Plan the money side of marriage, children, job loss, caring for relatives and death, including wills and beneficiaries.",
+      "steps": ["List likely life events and their costs.", "Write a will and name beneficiaries on accounts and pensions.", "Consider powers of attorney and who can access your accounts.", "Review insurance and savings after each event.", "Keep an organised file so others can find your information."],
+      "drills": ["Check and update the beneficiaries on every account.", "Write a one-page 'if something happens to me' list of accounts and contacts."],
+      "mastery": "Your will, beneficiaries and a document listing your accounts are current, and someone you trust knows where to find them.",
+      "mistakes": ["Outdated beneficiary forms.", "No will.", "Leaving relatives unable to find accounts."]
+    },
+    {
+      "id": "full-financial-plan", "name": "Your Complete Financial Plan", "tier": 5, "requires": ["retirement-planning", "asset-allocation", "tax-planning", "life-event-planning"], "hours": 30,
+      "summary": "Bring cash flow, saving, debt, investing, tax, insurance and estate into one written plan reviewed every year.",
+      "steps": ["Set goals with amounts and dates.", "Combine budget, net worth, debt plan and savings targets in one document.", "Add accounts, policies and tax steps.", "Set review dates and decision rules.", "Consider a fee-only qualified adviser for a second opinion on your own situation."],
+      "drills": ["Write a plan on 3 to 5 pages and review it after 12 months.", "Run a stress test: six months of no income or a 30 percent fall in investments."],
+      "mastery": "You hold a written plan reviewed at least once a year, and your emergency fund, debts and contributions match its goals.",
+      "mistakes": ["Writing a plan and never reviewing it.", "Neglecting to stress test.", "Relying on one source for all decisions."]
+    },
+    {
+      "id": "behavioural-finance", "name": "Money Behaviour and Habits", "tier": 5, "requires": ["asset-allocation", "automate-and-pay-yourself"], "hours": 15,
+      "summary": "Recognise the biases that cause bad money decisions and set up rules to protect yourself from them.",
+      "steps": ["Learn common biases: loss aversion, herd behaviour, overconfidence and present bias.", "Keep a record of money decisions and the reasons behind them.", "Use waiting periods for big purchases and rules for investing decisions.", "Automate good behaviour and limit checking.", "Review mistakes without blame and update your rules."],
+      "drills": ["Apply a 48-hour rule to every non-essential purchase over a set amount for a month.", "Write down your reaction to a past market fall and what rule would have helped."],
+      "mastery": "You have written decision rules and can show times they prevented an impulsive decision.",
+      "mistakes": ["Believing you are immune to bias.", "Checking balances daily.", "Following the crowd into trends."]
+    },
+    {
+      "id": "teach-money", "name": "Teaching Money Skills", "tier": 5, "requires": ["full-financial-plan"], "hours": 15,
+      "summary": "Explain budgeting, saving and debt clearly to family or friends without giving personalised investment advice.",
+      "steps": ["Pick one concept and explain it with a simple example.", "Use their real numbers only when they invite you to, and encourage a qualified adviser for personal decisions.", "Share free, reputable resources.", "Be honest about what you do not know.", "Make it practical with a small task they can do this week."],
+      "drills": ["Teach compound interest to a friend in 10 minutes with a worked example.", "Create a one-page budget template and test it on someone."],
+      "mastery": "Someone you helped has started tracking spending or saving automatically, and you stayed within general education rather than advice.",
+      "mistakes": ["Giving personal investment recommendations.", "Using jargon.", "Shaming people about money."]
+    }
+  ]
+}

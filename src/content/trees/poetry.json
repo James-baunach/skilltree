@@ -1,0 +1,191 @@
+{
+  "hobby": "poetry",
+  "nodes": [
+    {
+      "id": "read-aloud", "name": "Reading Poems Aloud", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Poetry is sound first. Read widely and read aloud to hear rhythm, pauses and music.",
+      "steps": ["Read one poem a day from an anthology or a site such as the Poetry Foundation or Poets.org.", "Read it aloud twice, once slowly and once at natural speed, and mark where you pause.", "Notice what you like: the sound, the image or the surprise.", "Copy out a poem by hand once a week to feel how it is built."],
+      "drills": ["Read 20 poems from 20 different poets in two weeks and note one thing you liked about each.", "Record yourself reading one poem and listen back."],
+      "mastery": "You can show a reading journal of 20 poems with a line on what each does well.",
+      "mistakes": ["Reading only silently.", "Reading only poets from one era."],
+      "resources": [{ "title": "Poetry Foundation", "kind": "site" }, { "title": "Poets.org", "kind": "site", "by": "Academy of American Poets" }]
+    },
+    {
+      "id": "noticing-notebook", "name": "The Daily Notebook", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Collect images, overheard lines and observations every day so there is always material.",
+      "steps": ["Carry a small notebook or use a notes app and write three observations a day.", "Be specific: not 'a bird', but 'a coal tit on the bin lid'.", "Write down overheard phrases and odd words.", "Review weekly and underline the lines you would like to use."],
+      "drills": ["Write three specific observations a day for 14 days.", "Pick the best ten and turn two into a short poem."],
+      "mastery": "You can show a two-week notebook with at least 40 specific observations.",
+      "mistakes": ["Writing abstractions like 'beauty' or 'sadness'.", "Waiting for inspiration."]
+    },
+    {
+      "id": "concrete-image", "name": "Concrete Images", "tier": 1, "requires": ["noticing-notebook"], "hours": 5,
+      "summary": "Show with specific sensory details instead of telling the reader what to feel.",
+      "steps": ["Pick an emotion such as grief or joy and describe a scene that carries it with no named emotion.", "Use the five senses, especially smell, touch and sound.", "Replace general nouns with exact ones (oak, not tree).", "Cut adjectives that add no information."],
+      "drills": ["Write eight lines on 'loneliness' without using the word or any feeling word.", "Revise a draft and swap five general nouns for specific ones."],
+      "mastery": "You can show a poem of 8 to 12 lines that conveys a feeling through images and names no emotion.",
+      "mistakes": ["Piling on adjectives.", "Explaining the feeling after the image."]
+    },
+    {
+      "id": "line-breaks", "name": "Lines and Line Breaks", "tier": 1, "requires": ["read-aloud"], "hours": 5,
+      "summary": "The line break is poetry's main tool: it controls pace, emphasis and double meanings.",
+      "steps": ["Take a short paragraph of prose and break it into lines in three different ways.", "Break at natural pauses, or break against them for tension.", "End lines on strong words where possible, and avoid ending on weak words like 'the'.", "Read each version aloud and note how the meaning changes."],
+      "drills": ["Break the same paragraph three ways and pick the best.", "Rewrite one of your poems with different line breaks and compare."],
+      "mastery": "You can show one text lineated in three ways and explain what each break emphasises.",
+      "mistakes": ["Breaking lines at random.", "Ending every line at a full stop."]
+    },
+    {
+      "id": "sound-devices", "name": "Sound: Alliteration, Assonance and Consonance", "tier": 1, "requires": ["read-aloud"], "hours": 5,
+      "summary": "Repeat consonants and vowels to give lines texture and music.",
+      "steps": ["Learn alliteration (repeated starting sounds), assonance (repeated vowel sounds) and consonance (repeated consonant sounds).", "Mark them in a poem you like.", "Write a four-line piece built around one repeated sound.", "Avoid forcing it so the result becomes a tongue twister."],
+      "drills": ["Mark the sound patterns in three published poems.", "Write four lines that use assonance on a single vowel."],
+      "mastery": "You can show a short poem with identifiable sound patterns and name the devices used.",
+      "mistakes": ["Overdoing alliteration.", "Choosing sound over sense."]
+    },
+    {
+      "id": "metaphor-simile", "name": "Simile and Metaphor", "tier": 2, "requires": ["concrete-image"], "hours": 6,
+      "summary": "Compare unlike things so the reader sees both afresh, and avoid worn-out comparisons.",
+      "steps": ["Distinguish simile (like, as) and metaphor (is).", "Write ten comparisons for one object and choose the least obvious one that still fits.", "Extend a metaphor into a short poem, keeping it consistent.", "Cut cliches such as 'heart of stone'."],
+      "drills": ["Write 10 fresh comparisons for 'rain on a window'.", "Write a 8-line poem built on one extended metaphor."],
+      "mastery": "You can show a poem built on a fresh extended metaphor that is consistent from start to end.",
+      "mistakes": ["Mixed metaphors.", "Reaching for cliche."]
+    },
+    {
+      "id": "meter-basics", "name": "Metre and Stress", "tier": 2, "requires": ["sound-devices", "line-breaks"], "hours": 8,
+      "summary": "Learn iambic pentameter and other metres by scanning, to feel how rhythm is built.",
+      "steps": ["Learn the foot types: iamb (da-DUM), trochee, anapaest, dactyl and spondee.", "Scan lines from Shakespeare's sonnets for ten syllables and five stresses.", "Write ten lines of iambic pentameter and allow natural variations.", "Read aloud to hear whether the stresses sound natural."],
+      "drills": ["Scan 20 lines of a sonnet and mark stresses.", "Write six lines of iambic pentameter on any subject."],
+      "mastery": "You can show six lines of iambic pentameter with the stresses marked and read aloud smoothly.",
+      "mistakes": ["Forcing stress on weak syllables.", "Writing exactly regular lines that sound mechanical."],
+      "resources": [{ "title": "The Ode Less Travelled", "kind": "book", "by": "Stephen Fry" }]
+    },
+    {
+      "id": "rhyme", "name": "Rhyme: Perfect, Slant and Internal", "tier": 2, "requires": ["sound-devices"], "hours": 6,
+      "summary": "Use rhyme with purpose, from full rhymes to slant and internal rhymes, without bending sense.",
+      "steps": ["Learn perfect rhyme, slant (near) rhyme and internal rhyme.", "Use a rhyme dictionary only after drafting, to avoid letting rhyme drive the meaning.", "Write a quatrain in ABAB and one in AABB and compare the effect.", "Replace a forced rhyme by rewording the whole line."],
+      "drills": ["Write a quatrain in perfect rhyme and rewrite it with slant rhyme.", "Underline any inverted syntax made just for rhyme and fix it."],
+      "mastery": "You can show a rhymed quatrain in which the word order is natural and the rhymes are not forced.",
+      "mistakes": ["Twisting grammar to land a rhyme.", "Using sing-song rhymes for serious subjects."]
+    },
+    {
+      "id": "free-verse-music", "name": "Free Verse Music", "tier": 2, "requires": ["line-breaks", "concrete-image"], "hours": 8,
+      "summary": "Without metre or rhyme, rhythm comes from line length, repetition, syntax and silence.",
+      "steps": ["Write a poem with lines of varied length and read for where it speeds or slows.", "Use repetition and parallel structure to create pattern.", "Use white space and stanza breaks for pauses.", "Check that every line has a reason to be a line."],
+      "drills": ["Write a 14-line free verse poem and mark the pauses.", "Cut 20 percent of the words from a draft."],
+      "mastery": "You can show a free-verse poem whose rhythm you can describe line by line.",
+      "mistakes": ["Treating free verse as chopped-up prose.", "Randomness with no pattern."]
+    },
+    {
+      "id": "short-forms", "name": "Haiku and Short Forms", "tier": 2, "requires": ["concrete-image"], "hours": 6,
+      "summary": "Capture one moment in few words using haiku, tanka or a two-line epigram.",
+      "steps": ["Write haiku with a seasonal reference and a cut, usually in three short lines; counting 5-7-5 syllables is a loose English convention.", "Write a tanka (five lines) with a turn in the third line.", "Write one epigram: two or four lines with a sharp end.", "Cut every unnecessary word."],
+      "drills": ["Write a haiku a day for seven days.", "Choose the best three and revise each twice."],
+      "mastery": "You can show a set of three polished short poems, each with one clear image and a turn.",
+      "mistakes": ["Counting syllables at the cost of imagery.", "Explaining the image."]
+    },
+    {
+      "id": "revision-cutting", "name": "Revision and Cutting", "tier": 2, "requires": ["concrete-image", "line-breaks"], "hours": 8,
+      "summary": "Poems are made in rewriting. Leave drafts to rest, then cut, reorder and replace.",
+      "steps": ["Leave a draft for a few days, then re-read aloud.", "Cut the opening and closing lines and see if the poem improves.", "Replace weak words with exact ones and cut explanations.", "Keep every draft so you can go back."],
+      "drills": ["Take one poem through five drafts and keep each.", "Remove the last line of five old poems and judge the result."],
+      "mastery": "You can show a poem's first and fifth drafts with a short note on what changed and why.",
+      "mistakes": ["Keeping the first draft as sacred.", "Ending with a moral."]
+    },
+    {
+      "id": "sonnet", "name": "The Sonnet", "tier": 3, "requires": ["meter-basics", "rhyme"], "hours": 12,
+      "summary": "Write a fourteen-line sonnet in either the Shakespearean or Petrarchan scheme with a turn.",
+      "steps": ["Learn the Shakespearean scheme (ABAB CDCD EFEF GG) and the Petrarchan (ABBAABBA then CDECDE or CDCDCD).", "Plan the argument: set-up, development and a volta (turn) near line 9 or line 13.", "Draft in iambic pentameter, allowing natural variations.", "Revise so that the form feels effortless."],
+      "drills": ["Write one Shakespearean and one Petrarchan sonnet.", "Write a sonnet on a modern subject with slant rhymes."],
+      "mastery": "You can show a 14-line sonnet in correct form with a clear turn, read aloud without stumbling.",
+      "mistakes": ["Filler words to pad lines.", "No turn."]
+    },
+    {
+      "id": "repeating-forms", "name": "Villanelle, Pantoum and Sestina", "tier": 3, "requires": ["rhyme", "revision-cutting"], "hours": 14,
+      "summary": "Repeating forms teach you how repetition can build obsession, grief or momentum.",
+      "steps": ["Learn the villanelle (19 lines, two refrains, two rhymes), pantoum (repeating lines) and sestina (six end-words rotating).", "Choose refrains or end-words that can carry different meanings in each repeat.", "Draft the skeleton, then fill in.", "Read a model such as Elizabeth Bishop's 'One Art' for the villanelle."],
+      "drills": ["Write one villanelle in a week.", "Write a pantoum using lines from your notebook."],
+      "mastery": "You can show a finished villanelle or pantoum in which each repeat shifts in meaning.",
+      "mistakes": ["Repeating lines with no new meaning.", "Giving up midway because of the form's difficulty."]
+    },
+    {
+      "id": "voice-persona", "name": "Voice and Persona", "tier": 3, "requires": ["free-verse-music", "metaphor-simile"], "hours": 10,
+      "summary": "Write in a distinct voice, your own or an invented speaker, and keep it consistent.",
+      "steps": ["Decide who is speaking, to whom and why now.", "Choose diction that suits that speaker: formal, plain, slangy or archaic.", "Write a dramatic monologue as a historical figure or an object.", "Keep the tone steady, and let the speaker reveal more than they intend."],
+      "drills": ["Write a 20-line monologue from the point of view of a lighthouse keeper.", "Rewrite a poem in a very different voice."],
+      "mastery": "You can show a persona poem in which the speaker's character is clear without being named.",
+      "mistakes": ["Speaker sounds like you in costume.", "Inconsistent diction."]
+    },
+    {
+      "id": "structure-turn", "name": "Structure, Stanzas and the Turn", "tier": 3, "requires": ["free-verse-music", "revision-cutting"], "hours": 10,
+      "summary": "Arrange a poem so it moves: an opening, a development, a turn and an ending that lands.",
+      "steps": ["Plot where the poem changes direction and place the turn deliberately.", "Choose stanza length by sense: couplets, tercets, quatrains or irregular.", "End on an image or action, not a summary.", "Try reordering stanzas to test the structure."],
+      "drills": ["Reorder the stanzas of an old poem in three ways.", "Write the same content as couplets and as a single stanza."],
+      "mastery": "You can show a poem with a clear turn and an ending image, and the version of the draft before you restructured it.",
+      "mistakes": ["Ending with a neat moral.", "Stanza breaks with no reason."]
+    },
+    {
+      "id": "workshop-feedback", "name": "Workshop and Feedback", "tier": 3, "requires": ["revision-cutting"], "hours": 12,
+      "summary": "Share drafts with other writers, listen without defending, and judge which advice to take.",
+      "steps": ["Join a local or online workshop, or start a small group.", "Read your poem aloud and then stay silent while others discuss it.", "Note where multiple readers stumble, which is more useful than their suggested fixes.", "Give feedback on specific lines and what works as well as what does not."],
+      "drills": ["Share three poems in a workshop and write down the common comments.", "Give written feedback on three poems by other writers."],
+      "mastery": "You can show a poem revised after workshop feedback with a note on which comments you took and which you did not.",
+      "mistakes": ["Explaining the poem rather than listening.", "Accepting every suggestion."]
+    },
+    {
+      "id": "sequence-chapbook", "name": "Poem Sequences", "tier": 4, "requires": ["structure-turn", "voice-persona"], "hours": 25,
+      "summary": "Write a linked group of poems that build on each other around a theme, place or story.",
+      "steps": ["Choose a through-line: a person, a journey, a season or a historic event.", "Write 8 to 12 poems with variety of form and voice.", "Order them for rhythm and emotional arc.", "Cut any poem that does not add to the whole."],
+      "drills": ["Plan a 10-poem sequence and write the first three.", "Test the order by reading it to a friend."],
+      "mastery": "You can show a sequence of at least eight poems that read as a whole with a deliberate order.",
+      "mistakes": ["Poems that repeat the same note.", "Putting the best poem first and the rest in a random order."]
+    },
+    {
+      "id": "prose-poem-hybrid", "name": "Prose Poems and Hybrid Forms", "tier": 4, "requires": ["structure-turn", "sonnet"], "hours": 15,
+      "summary": "Write poems in paragraphs, lists, fragments or found text, keeping poetic intensity without lineation.",
+      "steps": ["Write a prose poem as one block with attention to rhythm, sound and image.", "Try a list poem, an abecedarian or a poem built from a found text such as a recipe.", "Keep the compression and surprise that make it a poem rather than a short story.", "Read aloud to test the music."],
+      "drills": ["Write three prose poems of 100 words each.", "Create a found poem from a newspaper article."],
+      "mastery": "You can show a prose poem that a reader would not mistake for a paragraph of fiction.",
+      "mistakes": ["Narrative with no compression.", "Using found text without credit."]
+    },
+    {
+      "id": "performance", "name": "Performing Poetry", "tier": 4, "requires": ["workshop-feedback", "sonnet"], "hours": 15,
+      "summary": "Read at an open mic or event with clear delivery, pacing and presence.",
+      "steps": ["Choose a poem that works aloud, with a clear shape and a length of two to three minutes.", "Rehearse: mark breaths and pauses, and slow down by more than feels natural.", "Introduce briefly, and look up at the audience.", "Time yourself and stick to the slot."],
+      "drills": ["Read the same poem at a pace slow, medium and fast and record each.", "Read at an open mic night."],
+      "mastery": "You can show a public reading of a poem you wrote, delivered within the time slot.",
+      "mistakes": ["Reading too fast.", "Long introductions."]
+    },
+    {
+      "id": "submit-publish", "name": "Submitting to Magazines", "tier": 4, "requires": ["workshop-feedback", "sequence-chapbook"], "hours": 15,
+      "summary": "Send your best poems to literary magazines in a professional way and handle rejection.",
+      "steps": ["Read a few issues of the magazines you target and follow each one's submission guidelines.", "Send three to five of your best poems with a short cover note.", "Track submissions in a spreadsheet and send simultaneously only if the magazine allows it.", "Expect many rejections and keep sending."],
+      "drills": ["Send three poems to five suitable magazines.", "Record responses and revise a rejected poem once."],
+      "mastery": "You can show a submissions log of at least 15 submissions with replies recorded.",
+      "mistakes": ["Sending to a magazine you have not read.", "Ignoring the guidelines."]
+    },
+    {
+      "id": "collection", "name": "A Full Collection", "tier": 5, "requires": ["sequence-chapbook", "submit-publish"], "hours": 120,
+      "summary": "Assemble 40 to 60 polished poems into a collection with a coherent shape.",
+      "steps": ["Select your strongest poems and test them against a theme or arc.", "Order them in sections, balancing tone, form and subject.", "Revise the whole for repetitions of images and endings.", "Get an experienced reader to give a full-manuscript critique."],
+      "drills": ["Print the manuscript and arrange the poems on a floor.", "Have two readers rank the poems and compare."],
+      "mastery": "You can show a manuscript of 40 or more poems in a considered order that has had an outside reading.",
+      "mistakes": ["Including every poem you have.", "Not reading the whole in one sitting."]
+    },
+    {
+      "id": "poetic-voice", "name": "A Developed Poetic Voice", "tier": 5, "requires": ["sequence-chapbook", "prose-poem-hybrid"], "hours": 100,
+      "summary": "Write with a voice, subject matter and way of seeing that is recognisably your own.",
+      "steps": ["Review your poems and note the repeated subjects, images and rhythms.", "Lean into what you do best and drop imitations of others.", "Read widely, especially outside your own habit.", "Take risks in form and subject."],
+      "drills": ["Ask three readers to identify your poem among unsigned poems.", "Write a short statement of your poetics."],
+      "mastery": "You can show a body of poems and a written poetics statement that fits them.",
+      "mistakes": ["Imitating a favourite poet.", "Staying safe."]
+    },
+    {
+      "id": "run-reading", "name": "Running a Reading or Workshop", "tier": 5, "requires": ["performance", "workshop-feedback"], "hours": 30,
+      "summary": "Host an event or lead a workshop so that other poets have a place to share their work.",
+      "steps": ["Pick a venue, date and format and invite featured readers.", "Set time limits, a running order and a code of conduct.", "Introduce each reader well, and keep the event on time.", "Gather feedback and plan the next one."],
+      "drills": ["Host one evening with five readers.", "Lead a 90 minute workshop with a prompt and discussion."],
+      "mastery": "You can show a completed event with a running order and positive feedback from participants.",
+      "mistakes": ["Letting readers overrun.", "Not preparing introductions."]
+    }
+  ]
+}

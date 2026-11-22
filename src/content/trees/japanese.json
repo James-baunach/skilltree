@@ -1,0 +1,202 @@
+{
+  "hobby": "japanese",
+  "nodes": [
+    {
+      "id": "study-setup", "name": "Study Setup and Method", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Pick one textbook, one flashcard tool and a fixed daily slot so Japanese becomes a habit rather than bursts of enthusiasm.",
+      "steps": ["Choose one structured course such as Genki I, so grammar arrives in a planned order.", "Install a spaced-repetition app (Anki) and set a cap of 10 to 20 new cards a day.", "Schedule 30 to 45 minutes daily, split between new material and reviews.", "Install a good dictionary app or use Jisho.org for lookups."],
+      "drills": ["Study for 7 days in a row at the planned time and tick each day off.", "Complete all due flashcard reviews every day for a week."],
+      "mastery": "You have a course, a flashcard deck and a written schedule, and have kept it for 14 consecutive days.",
+      "mistakes": ["Switching textbooks every few weeks.", "Adding too many new cards, then abandoning reviews.", "Studying only when motivated."],
+      "resources": [{ "title": "Genki: An Integrated Course in Elementary Japanese", "kind": "book", "by": "Banno et al." }, { "title": "Anki", "kind": "tool" }, { "title": "Jisho.org", "kind": "site" }]
+    },
+    {
+      "id": "hiragana", "name": "Hiragana", "tier": 1, "requires": ["study-setup"], "hours": 8,
+      "summary": "The 46 basic hiragana carry all native Japanese grammar and are the first writing system to learn.",
+      "steps": ["Learn the five vowels, then add one consonant row at a time (k, s, t, n, h, m, y, r, w, n).", "Write each character by hand following the correct stroke order.", "Learn the dakuten and handakuten marks (ga, za, da, ba, pa) and small ya, yu, yo combinations such as kya.", "Learn the small tsu for doubled consonants and the long vowel rules."],
+      "drills": ["Write all 46 characters from memory in under 5 minutes.", "Read 20 simple words written only in hiragana with no romaji."],
+      "mastery": "You can write and read every hiragana character, including voiced and combined forms, without a chart.",
+      "mistakes": ["Relying on romaji after the first week.", "Confusing similar pairs such as ぬ/め and れ/わ.", "Ignoring stroke order."]
+    },
+    {
+      "id": "katakana", "name": "Katakana", "tier": 1, "requires": ["hiragana"], "hours": 8,
+      "summary": "Katakana writes foreign loanwords, names and emphasis, and appears on menus, signs and in games constantly.",
+      "steps": ["Learn the 46 characters in rows, as with hiragana.", "Pay attention to look-alikes such as シ/ツ and ソ/ン.", "Learn the long vowel mark ー and extended sounds used in loanwords such as ティ and ファ.", "Read loanwords aloud and guess the English origin."],
+      "drills": ["Read 30 loanwords (コーヒー, テレビ, ホテル) aloud without hesitation.", "Write your own name and 10 foods in katakana."],
+      "mastery": "You can read a menu of katakana food and drink names at near-normal speed and write katakana from memory.",
+      "mistakes": ["Mixing up シ/ツ and ソ/ン.", "Reading with English pronunciation instead of Japanese syllables.", "Forgetting the long vowel mark."]
+    },
+    {
+      "id": "pronunciation", "name": "Sounds, Rhythm and Pitch", "tier": 1, "requires": ["hiragana"], "hours": 5,
+      "summary": "Japanese is spoken in even-length beats (mora) with a pitch accent; getting this early makes you understood and easier to listen to.",
+      "steps": ["Pronounce the five pure vowels without gliding.", "Count mora: each kana is one beat, so が・っ・こ・う is four beats.", "Contrast short and long vowels (おばさん aunt versus おばあさん grandmother) and single versus doubled consonants (かた versus かった).", "Learn that pitch falls on a word-specific mora and check it in an accent dictionary."],
+      "drills": ["Record yourself reading 10 minimal pairs and compare with a native audio source.", "Clap the beats of 20 words while saying them."],
+      "mastery": "A native speaker or tutor can tell short from long vowels and single from double consonants in your speech.",
+      "mistakes": ["Stressing syllables as in English.", "Shortening long vowels.", "Ignoring pitch entirely."]
+    },
+    {
+      "id": "survival-phrases", "name": "Greetings and Survival Phrases", "tier": 1, "requires": ["pronunciation"], "hours": 4,
+      "summary": "A small set of polite phrases gets you through greetings, shops, restaurants and asking for help.",
+      "steps": ["Learn greetings: おはようございます, こんにちは, こんばんは, ありがとうございます, すみません.", "Learn self-introduction: はじめまして, わたしは〜です, よろしくおねがいします.", "Learn ordering and asking: 〜をください, 〜はどこですか, いくらですか.", "Practise bowing depth and when to use すみません for both apology and thanks."],
+      "drills": ["Give a 30-second self-introduction from memory.", "Role-play ordering a meal and asking the price with a study partner or tutor."],
+      "mastery": "You can introduce yourself, order food and ask for directions and prices in Japanese without notes.",
+      "mistakes": ["Using わたし plus あなた constantly where Japanese would drop the pronoun.", "Skipping よろしくおねがいします.", "Memorising phrases without knowing their parts."]
+    },
+    {
+      "id": "basic-grammar", "name": "Basic Sentences and Particles", "tier": 2, "requires": ["katakana", "survival-phrases"], "hours": 25,
+      "summary": "Japanese is subject-object-verb with small particles marking each word's role; mastering は, が, を, に, で, の and も unlocks most simple sentences.",
+      "steps": ["Build X は Y です sentences and their negative and past forms.", "Learn を for objects, に for time and destination, で for place of action and means, and の for possession.", "Use question marker か and the particle も.", "Practise with a short model sentence for each particle, then change the nouns."],
+      "drills": ["Write 5 sentences for each particle and have a tutor check them.", "Translate 20 short English sentences into Japanese and back."],
+      "mastery": "You can build and correctly particle-mark 20 varied simple sentences, including negatives and past, with at most two errors.",
+      "mistakes": ["Confusing に and で.", "Putting the verb in the middle of the sentence.", "Translating pronouns word for word."]
+    },
+    {
+      "id": "masu-verbs", "name": "Polite Verbs and Tense", "tier": 2, "requires": ["basic-grammar"], "hours": 15,
+      "summary": "ます-form is the safe polite register for any stranger. It covers present, past, negative and invitations.",
+      "steps": ["Sort verbs into the three groups: ichidan (る verbs), godan (う verbs) and irregular (する, くる).", "Conjugate into ます, ません, ました and ませんでした.", "Use 〜ましょう and 〜ませんか for suggestions and invitations.", "Add time words such as 毎日, 昨日, 来週."],
+      "drills": ["Conjugate 30 common verbs into all four polite forms from the dictionary form.", "Describe your day and your weekend plan in 10 polite sentences."],
+      "mastery": "You can say what you did, do and will do, positively and negatively, in correct polite Japanese for 30 common verbs.",
+      "mistakes": ["Misclassifying verbs like 帰る or 切る as ichidan.", "Mixing plain and polite endings in one sentence.", "Skipping time particles."]
+    },
+    {
+      "id": "adjectives-and-numbers", "name": "Adjectives, Numbers and Counters", "tier": 2, "requires": ["basic-grammar"], "hours": 14,
+      "summary": "Two adjective types conjugate differently, and numbers need counters that change by object type.",
+      "steps": ["Learn い-adjectives and な-adjectives and their present, negative and past forms.", "Count to 10,000 and learn the irregular readings for 300, 600, 800 and 3,000.", "Learn common counters: つ, 人, 個, 枚, 本, 冊, 匹.", "Practise telling the time, dates, prices and phone numbers."],
+      "drills": ["Read 20 random prices aloud correctly.", "Describe 10 objects around you using adjectives in positive, negative and past."],
+      "mastery": "You can tell the time, state a date and price, and count common objects with the correct counter without notes.",
+      "mistakes": ["Conjugating な-adjectives like い-adjectives.", "Treating いい as regular (past is よかった).", "Using the wrong counter for long or flat objects."]
+    },
+    {
+      "id": "first-kanji", "name": "First 100 Kanji", "tier": 2, "requires": ["katakana"], "hours": 30,
+      "summary": "Learning the most common characters through radicals and real words lets you start reading signs and simple texts.",
+      "steps": ["Learn basic radicals and build characters from them.", "Study each kanji with its meaning plus one or two common words, not isolated readings.", "Write each character by hand following stroke order.", "Use a system such as WaniKani or a kanji deck with spaced repetition."],
+      "drills": ["Review the 100 kanji until 90 are recalled correctly in a single sitting.", "Read 20 kanji words (人, 日本語, 大学) aloud."],
+      "mastery": "You know the meaning, a common reading and a vocabulary word for each of 100 kanji and can write 50 from memory.",
+      "mistakes": ["Learning only on'yomi or kun'yomi in isolation.", "Never writing characters by hand.", "Learning too many at once."],
+      "resources": [{ "title": "WaniKani", "kind": "site" }, { "title": "Remembering the Kanji", "kind": "book", "by": "James Heisig" }]
+    },
+    {
+      "id": "core-vocab", "name": "Core 1,000 Words", "tier": 2, "requires": ["masu-verbs", "adjectives-and-numbers"], "hours": 30,
+      "summary": "A frequency-based core vocabulary covers most everyday conversation and gives comprehension a firm base.",
+      "steps": ["Use a frequency-sorted deck or the vocabulary lists in your textbook.", "Learn each word with an example sentence, not alone.", "Review daily and add 5 to 10 new words.", "Use new words in a spoken or written sentence the same day."],
+      "drills": ["Pass a self-test of 100 randomly drawn words with at least 90% accuracy.", "Write a 10-sentence diary entry using at least 15 new words."],
+      "mastery": "You recognise and produce 1,000 common words and can use at least 50 of them in your own sentences.",
+      "mistakes": ["Memorising words without sentences.", "Reading only romaji translations.", "Never recycling old cards."]
+    },
+    {
+      "id": "te-form", "name": "て-form and Connected Actions", "tier": 3, "requires": ["masu-verbs"], "hours": 20,
+      "summary": "The て-form links actions, makes requests, gives permission and forms progressive tense, so it is the most useful conjugation after ます.",
+      "steps": ["Learn the te-form sound-change rules for each verb group.", "Use 〜てください, 〜ています, 〜てもいいです and 〜てはいけません.", "Link actions with 〜て, 〜て, 〜ます in one sentence.", "Add 〜てから and 〜ている for states."],
+      "drills": ["Convert 50 verbs to て-form from the dictionary form in 3 minutes.", "Describe a morning routine in 8 linked clauses."],
+      "mastery": "You can form the て-form of any common verb on demand and use it for requests, permission, ongoing actions and sequences.",
+      "mistakes": ["Applying the wrong sound change (行って, not 行いて).", "Using 〜ている for all English continuous senses.", "Mixing it with plain forms inconsistently."]
+    },
+    {
+      "id": "plain-form", "name": "Plain Form and Casual Speech", "tier": 3, "requires": ["te-form"], "hours": 22,
+      "summary": "Friends, family and written text use the plain form. It is also the base for most intermediate grammar.",
+      "steps": ["Learn plain present, past, negative and past negative for verbs and adjectives.", "Use plain form in quotations (と思う, と言う) and relative clauses.", "Learn casual sentence endings and contractions heard in conversation.", "Know when casual speech is rude, especially toward elders and strangers."],
+      "drills": ["Conjugate 40 verbs and adjectives into plain forms in 5 minutes.", "Shadow a 2-minute casual conversation clip and compare your speech to the original."],
+      "mastery": "You can switch between polite and plain for 40 verbs and follow a casual friends' conversation in a slow drama clip.",
+      "mistakes": ["Using plain form with people you should address politely.", "Forgetting that だ is dropped before some endings.", "Over-using casual slang you learnt from anime."]
+    },
+    {
+      "id": "kanji-300", "name": "300 Kanji", "tier": 3, "requires": ["first-kanji", "core-vocab"], "hours": 60,
+      "summary": "At around 300 kanji you can read many signs, menus and simple articles, and compounds start to become guessable.",
+      "steps": ["Continue with your kanji system, learning compounds as well as single characters.", "Learn readings in context, grouping words with the same kanji.", "Practise writing characters you tend to forget.", "Read short texts with furigana, then without."],
+      "drills": ["Read a 200-character passage and look up fewer than 10 unknown kanji.", "Keep the review backlog at zero for 14 days."],
+      "mastery": "You can read and write about 300 kanji and read a simple graded text with minimal lookups.",
+      "mistakes": ["Skipping review during busy weeks, creating a large backlog.", "Learning kanji without vocabulary.", "Ignoring compounds with irregular readings."]
+    },
+    {
+      "id": "graded-reading", "name": "Graded Reading", "tier": 3, "requires": ["kanji-300"], "hours": 40,
+      "summary": "Level-matched stories build vocabulary, grammar recognition and reading speed without the frustration of native texts.",
+      "steps": ["Pick graded readers for your level, such as the Tadoku series.", "Read for the story first, looking up only words that block comprehension.", "Reread once for new vocabulary and grammar.", "Track pages or characters read each week."],
+      "drills": ["Finish one graded reader of 10,000 characters or more.", "Read 15 minutes daily for 4 weeks."],
+      "mastery": "You can read a complete graded story at your level with about 95% word comprehension and no translation tool.",
+      "mistakes": ["Choosing material far too hard.", "Looking up every word and losing flow.", "Never rereading."],
+      "resources": [{ "title": "Tadoku graded readers", "kind": "book" }, { "title": "Satori Reader", "kind": "site" }]
+    },
+    {
+      "id": "listening-shadowing", "name": "Listening and Shadowing", "tier": 3, "requires": ["plain-form"], "hours": 40,
+      "summary": "Shadowing, repeating audio a moment after you hear it, trains rhythm, speed and recognition of natural speech.",
+      "steps": ["Pick a short clip (1 to 2 minutes) with a transcript.", "Listen once, read the transcript, then listen again while following it.", "Shadow the audio aloud, matching pitch and speed.", "Repeat over several days until it feels smooth."],
+      "drills": ["Shadow 5 different 2-minute clips, three times each.", "Dictate a 1-minute clip and check against the transcript for errors."],
+      "mastery": "You can shadow a 2-minute natural clip at normal speed with accurate rhythm and about 90% accurate dictation.",
+      "mistakes": ["Skipping the transcript step.", "Shadowing without understanding.", "Practising only slow textbook audio."]
+    },
+    {
+      "id": "conditionals-and-more", "name": "Intermediate Grammar Patterns", "tier": 3, "requires": ["plain-form"], "hours": 40,
+      "summary": "Conditionals, potential, passive, causative and 〜ようにする patterns turn basic Japanese into expressive speech.",
+      "steps": ["Learn conditionals: と, ば, たら, なら, and when each fits.", "Learn potential form (食べられる), volitional (食べよう) and intention patterns.", "Learn passive and causative forms with common examples.", "Work through an intermediate grammar book and write original sentences for each pattern."],
+      "drills": ["Write 3 original sentences for each of 20 grammar patterns and get a tutor to correct them.", "Explain the difference between と, ば, たら and なら with examples."],
+      "mastery": "You can use at least 20 intermediate patterns correctly in speech or writing, with a tutor confirming natural usage.",
+      "mistakes": ["Using たら for everything.", "Mixing up causative and passive meanings.", "Memorising patterns without context."],
+      "resources": [{ "title": "Tae Kim's Guide to Learning Japanese", "kind": "site" }, { "title": "A Dictionary of Basic Japanese Grammar", "kind": "book", "by": "Seiichi Makino and Michio Tsutsui" }]
+    },
+    {
+      "id": "tutor-conversation", "name": "Regular Conversation Practice", "tier": 4, "requires": ["conditionals-and-more", "listening-shadowing"], "hours": 80,
+      "summary": "Weekly conversation with a tutor or language partner turns passive knowledge into fluent, active speech.",
+      "steps": ["Book regular sessions on a platform such as italki or with a local exchange partner.", "Prepare topics and keep a list of words you lacked.", "Ask for corrections to be noted at the end rather than interrupting.", "Gradually move from prepared to open conversation."],
+      "drills": ["Hold a 30-minute conversation in Japanese with no English.", "Record a session and review it for repeated errors."],
+      "mastery": "You can sustain a 30-minute conversation on everyday topics, repairing gaps by circumlocution rather than switching to English.",
+      "mistakes": ["Reverting to English when stuck.", "Only talking about the same prepared topics.", "Not reviewing corrections."]
+    },
+    {
+      "id": "keigo", "name": "Keigo: Honorific and Humble Speech", "tier": 4, "requires": ["conditionals-and-more"], "hours": 40,
+      "summary": "Keigo is the respectful register used for customers, bosses and formal situations. It uses special verbs and set patterns.",
+      "steps": ["Learn the three types: teineigo (polite), sonkeigo (respectful) and kenjōgo (humble).", "Memorise the special verbs (いらっしゃる, おっしゃる, いたす, 申す, 伺う).", "Practise the patterns お〜になる and お〜する.", "Role-play business and service situations."],
+      "drills": ["Convert 30 casual sentences to appropriate keigo.", "Write a short formal email to a customer or professor."],
+      "mastery": "You can handle a service or workplace dialogue using correct honorific and humble forms, without confusing whose action is raised or lowered.",
+      "mistakes": ["Using honorific verbs for your own actions.", "Stacking double honorifics.", "Applying keigo to in-group people when speaking to outsiders."]
+    },
+    {
+      "id": "kanji-1000", "name": "1,000 Kanji", "tier": 4, "requires": ["kanji-300", "graded-reading"], "hours": 120,
+      "summary": "About 1,000 kanji take you to comfortable reading of everyday text and cover most of the jōyō characters you will meet.",
+      "steps": ["Continue learning in frequency or grade order, with compounds.", "Read widely so new characters appear in context.", "Revisit weak characters using handwriting and typing.", "Test yourself on kanji readings in a sample JLPT N3 or N2 paper."],
+      "drills": ["Score 85% on a self-made 100-kanji reading test.", "Read an unfamiliar news article headline and summary and identify nearly all characters."],
+      "mastery": "You can read about 1,000 kanji and their common compounds, and look up the rest quickly by radical or handwriting input.",
+      "mistakes": ["Neglecting reviews as the list grows.", "Ignoring writing for typing only.", "Treating each reading as unrelated."]
+    },
+    {
+      "id": "native-reading", "name": "Reading Real Japanese", "tier": 4, "requires": ["kanji-1000"], "hours": 100,
+      "summary": "Moving to native novels, news and manga forces you to handle real vocabulary, register and cultural context.",
+      "steps": ["Start with manga or light novels in genres you enjoy, then blogs and news sites such as NHK News Web Easy.", "Use a pop-up dictionary tool to cut lookup time.", "Mine unfamiliar words into your flashcard deck.", "Increase to longer and denser material over time."],
+      "drills": ["Finish one volume of manga or a short novel and list 30 new words.", "Read a news article each day for 3 weeks."],
+      "mastery": "You can read a native article or chapter and explain its main points without translating line by line.",
+      "mistakes": ["Choosing difficult literature too early.", "Not enjoying what you read.", "Skipping unknown words entirely."],
+      "resources": [{ "title": "NHK News Web Easy", "kind": "site" }]
+    },
+    {
+      "id": "jlpt-n2", "name": "JLPT N3 and N2", "tier": 4, "requires": ["tutor-conversation", "native-reading"], "hours": 150,
+      "summary": "The Japanese-Language Proficiency Test gives a standard benchmark; N2 shows working-level comprehension of everyday and many professional topics.",
+      "steps": ["Take an official or practice N3 paper to find weak areas.", "Study the grammar and vocabulary lists for N3, then N2.", "Practise timed reading and listening sections.", "Sit the exam, which runs in July and December."],
+      "drills": ["Complete 3 timed practice papers and score at least 60% in each section.", "Review every wrong answer and add the point to your notes."],
+      "mastery": "You pass JLPT N2, or reach equivalent scores on full-length official practice papers.",
+      "mistakes": ["Studying only grammar and ignoring listening.", "Never practising under time pressure.", "Leaving it too late to register."]
+    },
+    {
+      "id": "native-speed-listening", "name": "Native-Speed Media", "tier": 5, "requires": ["jlpt-n2"], "hours": 200,
+      "summary": "Understanding unscripted TV, podcasts and films at normal speed with Japanese subtitles or none is the sign of real comprehension.",
+      "steps": ["Watch dramas, variety shows and podcasts with Japanese subtitles first.", "Move to no subtitles for familiar genres.", "Learn slang, contractions and dialect features from what you hear.", "Mine sentences into flashcards for later review."],
+      "drills": ["Watch a 20-minute unscripted show and summarise it in Japanese.", "Follow a full-length film without subtitles and write a plot summary."],
+      "mastery": "You can follow unscripted native speech on familiar topics with about 90% comprehension and summarise it afterwards.",
+      "mistakes": ["Depending on English subtitles.", "Watching passively without engagement.", "Ignoring regional speech such as Kansai-ben."]
+    },
+    {
+      "id": "extended-writing", "name": "Extended Writing", "tier": 5, "requires": ["jlpt-n2", "keigo"], "hours": 120,
+      "summary": "Writing essays, emails and posts with correct register and natural phrasing pushes accuracy beyond what speaking requires.",
+      "steps": ["Write an essay or journal entry of at least 400 characters weekly.", "Ask a tutor or a native language partner to mark it.", "Study how native writers connect ideas with conjunctions and set phrases.", "Rewrite after corrections, noting recurring mistakes."],
+      "drills": ["Write a 800-character essay on an opinion topic with no dictionary.", "Compose a formal business email that a native reader judges appropriate."],
+      "mastery": "You can write a 800-character essay and a formal email that a native reader finds clear and mostly natural.",
+      "mistakes": ["Translating English structure directly.", "Using only short sentences.", "Ignoring corrections."]
+    },
+    {
+      "id": "jlpt-n1-fluency", "name": "Advanced Fluency (N1)", "tier": 5, "requires": ["native-speed-listening", "extended-writing"], "hours": 300,
+      "summary": "N1 level means handling abstract, specialised and nuanced Japanese in reading, listening and speech with few gaps.",
+      "steps": ["Study N1 grammar and 10,000-word vocabulary range through native reading.", "Read newspapers, essays and novels regularly.", "Discuss abstract topics such as politics or culture with native speakers.", "Sit JLPT N1 and review weak sections."],
+      "drills": ["Score at least 60% in each section of a full N1 practice exam.", "Argue a position on a current events topic for 10 minutes in Japanese."],
+      "mastery": "You pass JLPT N1 or demonstrate equivalent ability by reading a newspaper editorial and discussing it fluently with a native speaker.",
+      "mistakes": ["Plateauing by only staying with familiar topics.", "Neglecting set phrases and collocations.", "Over-relying on a dictionary."]
+    }
+  ]
+}

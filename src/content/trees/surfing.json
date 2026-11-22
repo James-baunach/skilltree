@@ -1,0 +1,181 @@
+{
+  "hobby": "surfing",
+  "nodes": [
+    {
+      "id": "ocean-safety-rips", "name": "Ocean Safety & Rip Currents", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn to read the beach, spot rips and know what to do if you are pulled out.",
+      "steps": ["Surf only at beaches with lifeguards while you are learning, and between their flags if they have surf zones.", "Look for rips: a calm-looking channel, discoloured water, foam moving seaward or a gap in the breaking waves.", "If caught in a rip, stay calm, keep hold of your board and paddle or swim parallel to the shore until free of the current.", "Check tide times, wind and swell size before you go, and tell someone where you are."],
+      "drills": ["Spend 15 minutes at the shore and mark the rips on a sketch.", "Practise swimming 50 m across current in a pool or calm sea."],
+      "mastery": "You can point out the rips on a beach and explain how to escape one.",
+      "mistakes": ["Swimming straight against a rip until exhausted.", "Surfing alone at an unfamiliar beach.", "Ignoring the tide and swell forecast."]
+    },
+    {
+      "id": "gear-wetsuit-board", "name": "Board, Leash & Wetsuit", "tier": 1, "requires": ["ocean-safety-rips"], "hours": 3,
+      "summary": "Choose a beginner-friendly board and set up the leash, wax and suit correctly.",
+      "steps": ["Start on a soft-top foam board or a high-volume longboard of 8-9 ft.", "Fit the leash to your back foot's ankle and check the cuff and swivel.", "Apply wax or use a traction pad; wax in a crosshatch pattern on the deck.", "Choose a wetsuit thickness for the water temperature (for example 3/2 mm around 15-18 C) and make sure it fits snugly."],
+      "drills": ["Wax a board from scratch and check the grip by pushing a thumb across it.", "Carry your board correctly in wind and through crowds, under your arm with the fins facing in."],
+      "mastery": "You rig a board and suit in under 10 minutes and can explain why a foam board suits a beginner.",
+      "mistakes": ["Starting on a short, low-volume board.", "Leash on the wrong ankle or with a damaged cuff.", "Wearing a suit that is loose and floods."]
+    },
+    {
+      "id": "surf-etiquette", "name": "Surf Etiquette & Priority", "tier": 1, "requires": ["ocean-safety-rips"], "hours": 2,
+      "summary": "Learn who has the right of way and how to avoid collisions in the water.",
+      "steps": ["The surfer closest to the breaking part of the wave, the peak, has priority.", "Never drop in on another surfer who is already up and riding.", "Do not snake, which means paddling around someone to take their turn.", "Hold on to your board, or bail out, in the white water so it does not hit other people; shout 'Look out' when needed."],
+      "drills": ["Watch a break for 15 minutes and call who has priority on each wave.", "Practise bailing from a wave at the last moment without letting go of your board in a crowd."],
+      "mastery": "You catch a set of waves in a crowd without anyone needing to shout at you.",
+      "mistakes": ["Dropping in on someone.", "Letting go of the board and sending it to others.", "Paddling out across the line of the breaking waves."]
+    },
+    {
+      "id": "paddling-technique", "name": "Paddling & Lying Position", "tier": 1, "requires": ["gear-wetsuit-board"], "hours": 6,
+      "summary": "Lie in the right place on the board and paddle in a long efficient stroke.",
+      "steps": ["Lie with your weight centred so the nose is just above the water.", "Arch your chest up slightly, and keep your legs together and still.", "Reach forward and pull with a deep, cupped hand stroke, alternating arms.", "Look ahead at the horizon, not the board."],
+      "drills": ["Paddle 200 m in flat water, counting strokes per length.", "Do ten 30-second sprints at full effort with a rest of one minute."],
+      "mastery": "You paddle 10 minutes in a straight line with the nose just clear of the water and no sinking.",
+      "mistakes": ["Lying too far forward so the nose digs in.", "Short stabbing strokes with splashing hands.", "Dragging your legs in the water."]
+    },
+    {
+      "id": "pop-up-on-land", "name": "Pop-Up on Land", "tier": 1, "requires": ["gear-wetsuit-board"], "hours": 3,
+      "summary": "Learn the movement from lying to standing in one smooth motion before you try it in the water.",
+      "steps": ["Lie on the board and put both hands flat beside your chest.", "Push your chest up, and bring your back foot forward to the middle of the board.", "Place your front foot between your hands and stand in a low crouch.", "Keep your eyes forward, knees bent, with your feet shoulder-width apart in a surf stance."],
+      "drills": ["Do 30 pop-ups on the sand in one session.", "Time yourself: get from lying to standing in under one second."],
+      "mastery": "You land in the same low stance three times in a row, with feet in the correct place.",
+      "mistakes": ["Getting up on your knees first.", "Putting the back foot too far back.", "Looking down at your feet."]
+    },
+    {
+      "id": "whitewater-waves", "name": "Riding Whitewater Waves", "tier": 2, "requires": ["paddling-technique", "pop-up-on-land", "surf-etiquette"], "hours": 12,
+      "summary": "Catch broken waves in waist-deep water and stand up for a straight ride to the beach.",
+      "steps": ["Pick a wave that has already broken and turn your board toward the shore.", "Paddle hard for a few strokes as the wave reaches you.", "Pop up as soon as you feel the push, and keep your stance low.", "Ride the board straight to the shore and step off in the shallows."],
+      "drills": ["Take 20 waves in a session and note how many you stand on.", "Ride five waves and keep your eyes on a fixed point on the beach."],
+      "mastery": "You stand and ride eight out of ten whitewater waves to the shore.",
+      "mistakes": ["Standing up too early, before the wave takes the board.", "Standing with feet together.", "Paddling out in front of other surfers."]
+    },
+    {
+      "id": "wipeouts-falling", "name": "Wipeouts & Falling Safely", "tier": 2, "requires": ["pop-up-on-land", "ocean-safety-rips"], "hours": 4,
+      "summary": "Fall flat and away from the board, and protect your head when you surface.",
+      "steps": ["Fall to the side or backwards onto your back, away from the board, when you lose balance.", "Cover your head with your arms as you come up, in case the board is near.", "Hold your breath and let the wave turn you; do not fight it.", "In shallow water, fall flat, never dive head-first."],
+      "drills": ["Practise falling on purpose off whitewater waves five times.", "Hold your breath at rest for 30 seconds on land, and practise a calm recovery in the water."],
+      "mastery": "You surface after a wipeout in control, with a hand covering your head, and no collision with your board.",
+      "mistakes": ["Diving head-first into shallow water.", "Falling toward the board.", "Panicking and swallowing water."]
+    },
+    {
+      "id": "turtle-roll-duck", "name": "Getting Out Through Waves", "tier": 2, "requires": ["paddling-technique", "wipeouts-falling"], "hours": 8,
+      "summary": "Get past the breaking waves by pushing through, turtle rolling or duck-diving a foam board.",
+      "steps": ["For small whitewater, push up on your arms and let the wave pass beneath.", "For a larger board, do a turtle roll: grip the rails, roll the board over and tuck under, hold it down as the wave passes.", "Time your paddle with the lull between sets.", "Paddle at an angle to the wave and keep your momentum."],
+      "drills": ["Do 10 turtle rolls in waist-deep water.", "Paddle out through 10 waves without being pushed back to the beach."],
+      "mastery": "You get past the break on three trips in a row without being thrown back.",
+      "mistakes": ["Stopping paddling when the wave arrives.", "Letting go of the board.", "Paddling out directly in front of someone riding."]
+    },
+    {
+      "id": "reading-forecast", "name": "Reading Surf Forecasts", "tier": 2, "requires": ["ocean-safety-rips"], "hours": 6,
+      "summary": "Use swell, period, wind and tide data to decide where and when it is safe and fun to surf.",
+      "steps": ["Learn swell height, period (in seconds) and direction; a longer period means a more powerful wave.", "Offshore wind (blowing from land toward the sea) smooths the face; onshore wind makes it messy.", "Check the tide: many breaks work at only certain stages.", "Use a trusted forecast site and a local surf report, and compare against what you see."],
+      "drills": ["Check the forecast for your local break on five days, predict the conditions, and compare with reality.", "Write a go or no-go decision with reasons for three days."],
+      "mastery": "You pick the right day and tide for your level at your local break, and can explain why.",
+      "mistakes": ["Looking at wave height only.", "Ignoring the wind.", "Surfing a break beyond your level because the forecast looks good."]
+    },
+    {
+      "id": "green-wave-catching", "name": "Catching Unbroken Waves", "tier": 2, "requires": ["whitewater-waves", "turtle-roll-duck"], "hours": 20,
+      "summary": "Paddle into unbroken waves outside the whitewater and drop in on the green face.",
+      "steps": ["Sit just outside the break and watch the sets build.", "Turn toward the beach as the wave approaches and paddle hard, matching its speed.", "Feel the board tip down the face, then pop up with your head up.", "Look in the direction you want to go as you drop."],
+      "drills": ["Catch 5 unbroken waves in a session and count how many you stand on.", "Practise 3 paddle-ins with no pop-up, simply feeling the wave take the board."],
+      "mastery": "You catch and stand up on five unbroken waves in a session.",
+      "mistakes": ["Paddling too late, so the wave passes under.", "Pearling, which is nose-diving by lying too far forward.", "Looking at the board and not at the wave."]
+    },
+    {
+      "id": "bottom-turn", "name": "Bottom Turn & Trim", "tier": 3, "requires": ["green-wave-catching"], "hours": 20,
+      "summary": "Turn at the bottom of the wave and ride along its face instead of straight to the beach.",
+      "steps": ["As you drop, bend your knees and look along the wave in the direction you want to go.", "Press on your toes (frontside) or heels (backside) to rail the board into a turn.", "Turn up the face and then trim by standing a little forward to build speed.", "Keep your arms forward and your head up."],
+      "drills": ["Ride 10 waves and aim for one clear trim line on each.", "Do 5 waves going left and 5 going right."],
+      "mastery": "You ride 20 m along the face of a waist-high wave in both directions.",
+      "mistakes": ["Turning with the arms, not the legs and hips.", "Standing upright with straight knees.", "Dropping straight down and pearling."]
+    },
+    {
+      "id": "pumping-speed", "name": "Pumping for Speed", "tier": 3, "requires": ["bottom-turn"], "hours": 16,
+      "summary": "Generate speed on flat sections by compressing and extending down the wave face.",
+      "steps": ["Bend your knees and lean into the face to load the board.", "Extend your legs as you move up the face and unload as you move down.", "Combine with small rail pressure from your toes or heels.", "Keep your weight on the front foot."],
+      "drills": ["Pump along a wave for 5 cycles on 3 waves.", "Film yourself to check that your front knee bends and your head is up."],
+      "mastery": "You keep speed along a slow wave section for 5 pumps without stalling.",
+      "mistakes": ["Pumping with only the upper body.", "Standing too far back on the tail.", "Pumping at random without a rhythm."]
+    },
+    {
+      "id": "duck-dive", "name": "Duck Dive", "tier": 3, "requires": ["turtle-roll-duck"], "hours": 12,
+      "summary": "Push a shortboard under an oncoming wave to get out without losing ground.",
+      "steps": ["Paddle at the wave, grip the rails near the nose and push the nose under about 2 m before the wave.", "Step on the tail with your back foot or knee to drive the tail down.", "Slide the board under the wave, level out, and let it rise on the back side.", "Practise in small waves first."],
+      "drills": ["Do 20 duck dives in small surf, and measure how far you get each time.", "Practise nose-pushing on flat water to feel the board sink."],
+      "mastery": "You duck-dive through chest-high waves and come up with speed, on five attempts out of five.",
+      "mistakes": ["Pushing the nose too late or too early.", "Not stepping on the tail.", "Letting the board rise before the wave has passed."]
+    },
+    {
+      "id": "lineup-positioning", "name": "Lineup & Peak Positioning", "tier": 3, "requires": ["reading-forecast", "green-wave-catching"], "hours": 20,
+      "summary": "Sit where waves peak, use landmarks to hold position and read each set as it forms.",
+      "steps": ["Pick two fixed landmarks on shore and line them up to hold your spot.", "Spot where the wave first starts to break; that is the peak.", "Paddle sideways to sit near it and watch for the next set approaching.", "Note how currents move you and paddle back."],
+      "drills": ["Hold your position for 10 minutes using landmarks.", "Count the waves in sets and note which one breaks best."],
+      "mastery": "You regularly sit within a few metres of the peak and catch waves from it.",
+      "mistakes": ["Drifting down the beach without noticing.", "Sitting too deep or too wide.", "Not watching the horizon between waves."]
+    },
+    {
+      "id": "paddle-fitness", "name": "Paddle Fitness & Stamina", "tier": 3, "requires": ["paddling-technique"], "hours": 30,
+      "summary": "Build shoulder and cardio fitness so you can paddle for two hours and still catch waves.",
+      "steps": ["Swim or paddle for 20-30 minutes, three times a week.", "Do interval work: 10 x 30 seconds hard with 30 seconds rest.", "Add shoulder and rotator cuff exercises with a resistance band.", "Stretch your chest, hips and back after sessions."],
+      "drills": ["Swim 400 m continuously without stopping.", "Do 3 sets of 15 band external rotations on each shoulder."],
+      "mastery": "You can paddle for 45 minutes at a steady pace and sprint for a wave at the end.",
+      "mistakes": ["Surfing only and skipping conditioning.", "Ignoring shoulder pain.", "Doing intervals with poor technique."]
+    },
+    {
+      "id": "top-turn-cutback", "name": "Top Turn & Cutback", "tier": 4, "requires": ["bottom-turn", "pumping-speed"], "hours": 40,
+      "summary": "Turn off the top of the wave and carve back to the power source.",
+      "steps": ["Build speed with a bottom turn and rise up the face.", "Look at the lip, turn your head and shoulders, and press the rail into a turn.", "Return down the face in a smooth arc; for a cutback, redirect back toward the pocket.", "Stay low with a stable back leg."],
+      "drills": ["Do 5 top turns and 5 cutbacks per session, note how many connect.", "Film your turns and check that your head leads the board."],
+      "mastery": "You link a bottom turn, top turn and cutback on a waist-to-shoulder-high wave.",
+      "mistakes": ["Turning too early or too flat.", "Spinning out by leaning back.", "Not looking where you are going."]
+    },
+    {
+      "id": "overhead-surf", "name": "Surfing Overhead Waves", "tier": 4, "requires": ["duck-dive", "lineup-positioning", "paddle-fitness"], "hours": 40,
+      "summary": "Handle bigger, stronger waves with calm, solid fitness and an exit plan.",
+      "steps": ["Build up in size over several months, from waist to head-high to overhead.", "Surf with a buddy and tell someone on shore.", "Practise wipeouts, breath-holds and holding down in a safe pool or with a coach.", "Use a board with more volume if needed and a strong leash."],
+      "drills": ["Do 5 x 30-second breath holds, working up to 45 seconds, at rest in a pool and with a partner.", "Catch 5 head-high waves in one session."],
+      "mastery": "You surf head-high waves for an hour with control and one clean exit plan.",
+      "mistakes": ["Stepping up in size too quickly.", "Surfing big days alone.", "Ignoring fatigue."]
+    },
+    {
+      "id": "board-quiver-fins", "name": "Board Design & Fins", "tier": 4, "requires": ["reading-forecast", "bottom-turn"], "hours": 10,
+      "summary": "Understand volume, rocker, rails and fin setups, and choose a board for the waves you ride.",
+      "steps": ["Learn volume (litres) and how it relates to your weight and fitness.", "Learn how rocker, rails and tail shape affect speed and turning.", "Compare thruster and twin or quad fin setups.", "Try boards from friends and rental shops and take notes on how each feels."],
+      "drills": ["Ride three different shapes and write a short note on each.", "Swap fins on one board and note the difference."],
+      "mastery": "You can explain why a board suits a particular wave and match your choice to the day's conditions.",
+      "mistakes": ["Buying a board too small for your fitness.", "Chasing high-performance shapes too early.", "Fins that do not match the box."]
+    },
+    {
+      "id": "tube-intro", "name": "Getting Barrelled (Intro)", "tier": 4, "requires": ["lineup-positioning", "top-turn-cutback"], "hours": 30,
+      "summary": "Position yourself for a small tube, stall for it and exit safely.",
+      "steps": ["Pick a hollow, shallow-peeling wave that breaks over sand rather than reef.", "Take a late drop and set a high line.", "Grab a rail or stall by dragging a hand to slow down.", "Crouch low and look to the exit."],
+      "drills": ["Do 5 high-line runs per session on a small wave.", "Hold a deep crouch for 3 seconds on the sand to build a position."],
+      "mastery": "You get covered up for 2 seconds in a small sand-bottom wave and come out.",
+      "mistakes": ["Standing tall, which blocks the tube.", "Stalling too early.", "Trying reef barrels before you know the break."]
+    },
+    {
+      "id": "advanced-maneuvers", "name": "Floaters & Snaps", "tier": 5, "requires": ["top-turn-cutback", "tube-intro"], "hours": 60,
+      "summary": "Link critical turns on the lip, including a floater over a closing section and a vertical snap.",
+      "steps": ["Approach a closing section with speed and an angle toward the top of the wave.", "Float along the lip with a flat board and a low centre of gravity.", "Drive down with the whitewater and land with knees bent.", "Practise snaps by driving the tail out hard at the top of the wave."],
+      "drills": ["Try 5 floaters per session on small waves.", "Film 10 waves per session and review landings."],
+      "mastery": "You land a floater and a snap on at least one wave in each session.",
+      "mistakes": ["Floating without speed.", "Stiff legs at landing.", "Trying advanced moves in crowds."]
+    },
+    {
+      "id": "barrel-riding", "name": "Barrel Riding", "tier": 5, "requires": ["tube-intro", "overhead-surf"], "hours": 80,
+      "summary": "Ride deep tubes consistently, including over shallow reef, with correct positioning and safety knowledge.",
+      "steps": ["Learn the break: depth, tides, hazards and the exit line.", "Practise tucked positions, grabbing a rail, and the exit from the tube.", "Wear a helmet and impact vest at shallow or reef breaks.", "If wiped out, curl up and cover your head."],
+      "drills": ["Do 3 sets of 20 s underwater breath holds, resting well between them.", "Study 5 videos of tube lines and compare them with your own."],
+      "mastery": "You ride 3 seconds or longer in a barrel and exit without a wipeout, on a break you know well.",
+      "mistakes": ["Surfing shallow reef unprepared.", "Lacking a hold-down plan.", "Being too focused on the wave and ignoring other surfers."]
+    },
+    {
+      "id": "big-wave-preparation", "name": "Big Wave Preparation", "tier": 5, "requires": ["overhead-surf", "board-quiver-fins"], "hours": 100,
+      "summary": "Prepare for waves above double overhead with training, equipment, rescue skills and a team.",
+      "steps": ["Train breath-hold and fitness with a qualified coach.", "Use a bigger board (a gun), a heavy-duty leash and a flotation vest.", "Learn rescue techniques, CPR and jet-ski safety teamwork.", "Surf with a trained partner and have a plan for hold-downs."],
+      "drills": ["Do a certified breath-hold or hold-down course.", "Practise a rescue scenario with partners on a calm day."],
+      "mastery": "You hold a written safety plan, hold a first aid and CPR certificate, and surf a large day with a trained partner in support.",
+      "mistakes": ["Going big without training.", "Surfing without a rescue team.", "Using regular gear in big surf."]
+    }
+  ]
+}

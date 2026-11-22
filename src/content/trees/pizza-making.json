@@ -1,0 +1,190 @@
+{
+  "hobby": "pizza-making",
+  "nodes": [
+    {
+      "id": "dough-basics", "name": "Basic Pizza Dough", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Mix and knead a simple dough of flour, water, salt and yeast, and learn how it should feel.",
+      "steps": ["Weigh 500 g flour, 325 g water (65%), 10 g salt and 2 g instant yeast.","Mix until combined, rest 20 minutes, then knead for 8 to 10 minutes until smooth.","Rise in a covered bowl until about doubled.","Divide into balls of 250 to 270 g for a 30 cm pizza."],
+      "drills": ["Make the dough three times and note how each feels.","Weigh the balls and aim to be within 5 g of each other."],
+      "mastery": "You can make a smooth, elastic dough and divide it accurately.",
+      "mistakes": ["Adding extra flour when dough is sticky.","Using water that is too hot."]
+    },
+    {
+      "id": "flour-hydration", "name": "Flour & Hydration", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Choose flour and set the water level, since these decide whether the base is chewy, crisp or soft.",
+      "steps": ["Use bread flour (12 to 13% protein) for New York style and Italian 00 flour for Neapolitan.","Learn that hydration is water divided by flour: 60% is easy to handle, 70% is open and soft.","Salt at 2 to 3% and yeast at 0.1 to 0.5% depending on fermentation time.","Wetter dough is harder to handle but bakes lighter."],
+      "drills": ["Make three doughs at 60%, 65% and 70% hydration and compare handling.","Bake pizzas from bread flour and 00 flour side by side."],
+      "mastery": "You can choose flour and hydration for the pizza you want.",
+      "mistakes": ["Jumping to very high hydration before learning to handle dough.","Using all-purpose flour and expecting a chewy base."]
+    },
+    {
+      "id": "sauce", "name": "Simple Tomato Sauce", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Make an uncooked or lightly cooked sauce from good canned tomatoes in five minutes.",
+      "steps": ["Use whole peeled tomatoes such as San Marzano style or a quality brand, and crush by hand.","Add salt, a little olive oil and optionally a leaf of basil.","Do not cook it before it goes on the pizza, since it cooks in the oven.","Keep leftovers in the fridge for up to 5 days or freeze."],
+      "drills": ["Make sauce with three brands of tomatoes and taste each.","Compare raw and simmered sauce on the same pizza."],
+      "mastery": "You can make a bright, balanced sauce without a recipe.",
+      "mistakes": ["Overcooking the sauce.","Using too much sauce."]
+    },
+    {
+      "id": "oven-steel", "name": "Oven, Stone & Steel", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a home oven to run as hot as it can, with a stone or steel to give strong bottom heat.",
+      "steps": ["Place a pizza stone or steel on the top third of the oven and preheat at the maximum for 45 to 60 minutes.","Steel conducts heat faster and gives a better crust than stone.","Never put a cold stone into a hot oven or a wet stone into any oven, since it may crack.","Use the grill (broiler) for the last 30 to 60 seconds to brown the top."],
+      "drills": ["Measure the stone surface with an infrared thermometer once preheated.","Bake the same pizza at 230°C and at 275°C and compare."],
+      "mastery": "You can get your oven and baking surface to their maximum temperature and know how long it takes.",
+      "mistakes": ["Not preheating long enough.","Putting a wet or cold stone into a hot oven."]
+    },
+    {
+      "id": "first-pizza", "name": "Your First Pizza", "tier": 1, "requires": ["dough-basics","sauce","oven-steel"], "hours": 3,
+      "summary": "Stretch a ball, add sauce and cheese, and bake a complete pizza.",
+      "steps": ["Stretch the dough on a floured surface to about 30 cm, keeping a thicker edge.","Add 3 to 4 spoonfuls of sauce, a handful of low-moisture mozzarella and a few toppings.","Slide it onto the hot surface with a floured peel or a baking sheet.","Bake for 6 to 10 minutes until the crust is browned and the cheese has bubbled."],
+      "drills": ["Make three pizzas with different amounts of sauce.","Photograph the underside of each."],
+      "mastery": "You have made a pizza with a cooked base, melted cheese and a crisp edge.",
+      "mistakes": ["Overloading the toppings.","Using too much cheese."]
+    },
+    {
+      "id": "stretching", "name": "Hand Stretching", "tier": 2, "requires": ["first-pizza"], "hours": 6,
+      "summary": "Open the ball into a round without a rolling pin, keeping the edge puffy and the middle thin.",
+      "steps": ["Dust the dough ball with flour and press from the centre outward with your fingertips, leaving a 1 to 2 cm edge.","Lift and drape the dough over your knuckles, rotating and gently stretching it.","Fix holes by pinching the dough together, and avoid a rolling pin, which crushes the bubbles.","Make sure the dough is at room temperature, which relaxes the gluten."],
+      "drills": ["Stretch ten balls in a row and aim for an even round.","Stretch dough to a thickness where you can see your fingers through it."],
+      "mastery": "You can stretch a round with an even base and a raised crust in under a minute.",
+      "mistakes": ["Using a rolling pin.","Stretching cold dough that snaps back."]
+    },
+    {
+      "id": "balling-fermenting", "name": "Balling & Fermenting", "tier": 2, "requires": ["dough-basics","flour-hydration"], "hours": 5,
+      "summary": "Shape the dough into tight balls and ferment them at the right temperature.",
+      "steps": ["Shape each piece into a tight ball by tucking the edges underneath.","Place the balls in lightly oiled covered boxes or containers.","Ferment at room temperature for 6 to 8 hours or in the fridge for 24 to 72 hours.","Take refrigerated balls out 1 to 2 hours before baking."],
+      "drills": ["Ferment the same dough for 8 hours, 24 hours and 48 hours and compare the taste.","Test whether a ball springs back slowly when pressed gently."],
+      "mastery": "You can plan fermentation so the dough is ready when you want to bake.",
+      "mistakes": ["Under-proofing.","Leaving the balls uncovered so they form a skin."]
+    },
+    {
+      "id": "cold-ferment", "name": "Cold Fermentation", "tier": 2, "requires": ["balling-fermenting"], "hours": 6,
+      "summary": "Rest dough in the fridge for 1 to 3 days for deeper flavour, better browning and easier handling.",
+      "steps": ["Mix with cool water and little yeast (about 0.1 to 0.2%) for a long rest.","Keep the dough in the fridge at 3 to 5°C (37 to 41°F).","Let it warm up and relax before stretching.","Note that cold dough browns faster because of the sugars built up during the long rest."],
+      "drills": ["Bake pizzas from 24, 48 and 72 hour doughs and compare.","Reduce yeast by half for a 72-hour ferment."],
+      "mastery": "You can produce a flavourful, blistered crust from a planned multi-day dough.",
+      "mistakes": ["Too much yeast for a long ferment.","Baking cold dough straight from the fridge."]
+    },
+    {
+      "id": "peel-launch", "name": "Peel & Launching", "tier": 2, "requires": ["stretching"], "hours": 4,
+      "summary": "Slide a topped pizza onto a hot surface without folding, sticking or losing toppings.",
+      "steps": ["Use a wooden peel for launching and a metal peel for turning, or use parchment paper to start with.","Dust the peel with semolina or fine flour, and work quickly so the dough doesn't stick.","Shake the peel before topping to check that the dough moves.","Slide the pizza off with a quick, confident jerk."],
+      "drills": ["Launch ten bare doughs onto a tray without a fold.","Practise rotating a pizza in the oven for even baking."],
+      "mastery": "You can launch a pizza cleanly nine times out of ten.",
+      "mistakes": ["Using too little flour or semolina.","Letting the topped pizza sit on the peel for too long."]
+    },
+    {
+      "id": "toppings-cheese", "name": "Toppings & Cheese", "tier": 2, "requires": ["first-pizza"], "hours": 4,
+      "summary": "Use less and drier toppings, and understand which cheeses melt, brown or leak water.",
+      "steps": ["Use low-moisture mozzarella for most home ovens, grated or torn, and fresh mozzarella only well drained.","Limit toppings to two or three, and cook wet vegetables such as mushrooms first.","Add delicate toppings like basil, rocket or prosciutto after baking.","Keep cured meat and cheese refrigerated until use."],
+      "drills": ["Make a margherita with fresh and with low-moisture mozzarella and compare.","Bake three pizzas with different amounts of topping."],
+      "mastery": "Your pizzas are balanced, with no soggy centres.",
+      "mistakes": ["Using watery toppings.","Using too many toppings."]
+    },
+    {
+      "id": "bake-diagnosis", "name": "Reading the Bake", "tier": 2, "requires": ["first-pizza"], "hours": 4,
+      "summary": "Judge a pizza by its base, crust and cheese, and know what to change.",
+      "steps": ["Lift the base: it should have even browning and some darker leopard spots.","A pale, soft base needs more stone heat, a lower rack or a longer preheat.","A burnt base and raw top needs the pizza raised higher in the oven.","A dense crust means under-fermented or under-stretched dough."],
+      "drills": ["Bake the same pizza on three rack heights.","Keep a bake log with oven temperature, time and notes."],
+      "mastery": "You can tell from the pizza what to change before the next bake.",
+      "mistakes": ["Changing too many things.","Not preheating long enough."]
+    },
+    {
+      "id": "ny-style", "name": "New York Style", "tier": 3, "requires": ["cold-ferment","peel-launch"], "hours": 10,
+      "summary": "Make a large, thin, foldable pizza with a crisp bottom and chewy rim.",
+      "steps": ["Use bread flour, 60 to 63% hydration, a little oil and sugar, and ferment cold for 2 to 3 days.","Stretch to about 35 cm and top lightly with sauce and low-moisture mozzarella.","Bake at the highest oven temperature on a steel for 6 to 8 minutes.","Finish under the grill if needed."],
+      "drills": ["Bake with and without sugar and compare browning.","Fold a slice and check it doesn't droop."],
+      "mastery": "Your slice folds without cracking and has a crisp, browned base.",
+      "mistakes": ["Overloading the pizza.","Underbaking."]
+    },
+    {
+      "id": "neapolitan", "name": "Neapolitan Style", "tier": 3, "requires": ["cold-ferment","peel-launch","bake-diagnosis"], "hours": 15,
+      "summary": "Bake a soft, blistered 30 cm pizza with a puffy rim, ideally in 90 seconds at very high heat.",
+      "steps": ["Use 00 flour, 60 to 65% hydration, 2.5 to 3% salt and very little yeast, fermented for 8 to 24 hours.","Stretch by hand without a rolling pin and top with crushed tomato, fresh mozzarella and basil.","Bake as hot as you can: a home oven with a steel gives 3 to 5 minutes, while a pizza oven at 430 to 480°C (800 to 900°F) takes 60 to 90 seconds.","Serve straight away, as the centre remains soft."],
+      "drills": ["Bake the same dough in your oven and in a pizza oven if you can.","Aim for even leopard spotting."],
+      "mastery": "Your crust has a puffy rim, light char and a soft centre.",
+      "mistakes": ["Using a rolling pin.","Using too much sauce."]
+    },
+    {
+      "id": "poolish-biga", "name": "Poolish & Biga", "tier": 3, "requires": ["cold-ferment"], "hours": 8,
+      "summary": "Ferment part of the flour ahead of time for flavour and a lighter, more extensible dough.",
+      "steps": ["Mix equal parts flour and water with a tiny amount of yeast for a poolish and leave 12 to 16 hours.","Make a stiffer biga for a chewier result.","Mix the pre-ferment into the final dough with the remaining ingredients.","Include its flour and water when calculating hydration."],
+      "drills": ["Make two doughs, with and without a poolish, and compare.","Time the pre-ferment to peak when you mix."],
+      "mastery": "You can use a pre-ferment to improve flavour and texture.",
+      "mistakes": ["Using the poolish past its peak.","Forgetting to count its flour."]
+    },
+    {
+      "id": "pan-pizza", "name": "Pan Pizza: Detroit & Sicilian", "tier": 3, "requires": ["balling-fermenting","toppings-cheese"], "hours": 8,
+      "summary": "Bake thick, airy pizzas in oiled pans with crisp, cheesy edges.",
+      "steps": ["Use a wetter dough of 70 to 80% hydration and oil the pan generously.","Press the dough to the corners, resting it between presses.","For Detroit style, push cubed brick cheese to the edges so it caramelises against the pan.","Bake at 260°C (500°F) on the lowest rack, then add sauce stripes after baking or before."],
+      "drills": ["Bake the same dough in a metal pan and in a glass dish and compare the base.","Try a Sicilian-style version."],
+      "mastery": "Your pan pizza has a crisp, fried-like base, an airy crumb and a lacy cheese edge.",
+      "mistakes": ["Using too little oil.","Not letting the dough relax."]
+    },
+    {
+      "id": "roman", "name": "Roman al Taglio", "tier": 3, "requires": ["poolish-biga","pan-pizza"], "hours": 10,
+      "summary": "Bake a very wet, airy, rectangular pizza that is cut by weight.",
+      "steps": ["Mix a dough of 75 to 85% hydration with long, cold fermentation.","Fold the dough and let it rest in an oiled tray.","Stretch it into the tray, par-bake if needed and add toppings.","Cut into squares and sell or serve by size."],
+      "drills": ["Make an 80% hydration dough and note how it changes with folds.","Bake a tray and compare the crumb with a standard pizza."],
+      "mastery": "Your dough has an open, light crumb with a crisp base.",
+      "mistakes": ["Using too much flour when handling.","Under-baking."]
+    },
+    {
+      "id": "outdoor-oven", "name": "Outdoor Pizza Oven", "tier": 4, "requires": ["neapolitan"], "hours": 15,
+      "summary": "Cook in a gas, pellet or wood oven at 400°C (750°F) and above, and manage the heat and the launch speed.",
+      "steps": ["Preheat for the time stated by the maker, usually 15 to 30 minutes, and check the stone with an infrared thermometer.","Use a metal peel to turn the pizza within the first 20 to 30 seconds.","Keep the oven outdoors in a clear space, since carbon monoxide builds up in enclosed spaces.","Use heat-resistant gloves and let the oven cool fully before covering."],
+      "drills": ["Bake ten pizzas in a row and keep the base from burning.","Time each pizza and adjust the flame."],
+      "mastery": "You can bake ten consistent pizzas in a session without burning any.",
+      "mistakes": ["Using the oven indoors or in a garage.","Not turning the pizza."]
+    },
+    {
+      "id": "dough-temp", "name": "Dough Temperature Control", "tier": 4, "requires": ["poolish-biga","ny-style"], "hours": 10,
+      "summary": "Hit a desired dough temperature every time by adjusting water temperature and tracking fermentation.",
+      "steps": ["Aim for a finished dough temperature of 22 to 25°C (72 to 77°F).","Calculate the water temperature as three times the desired dough temperature, minus flour temperature, room temperature and friction factor.","Measure with a probe thermometer after mixing.","Adjust yeast quantity when your kitchen is hotter or colder."],
+      "drills": ["Record the dough temperature for ten bakes.","Adjust yeast by 20% for a hot day."],
+      "mastery": "Your doughs are ready when you want them, whatever the weather.",
+      "mistakes": ["Not measuring the dough temperature.","Ignoring room temperature."]
+    },
+    {
+      "id": "regional-styles", "name": "Regional Styles", "tier": 4, "requires": ["pan-pizza","ny-style"], "hours": 15,
+      "summary": "Try styles beyond your favourites, such as Chicago deep dish, tavern, Roman tonda and pinsa.",
+      "steps": ["Pick a style and read its core rules for flour, hydration and bake.","Bake it twice, taking notes on what is different.","Compare it with your usual pizza.","Keep the traditions that work for you."],
+      "drills": ["Bake three new styles in a month.","Write a short summary of each style's key trait."],
+      "mastery": "You can bake several regional styles, with an understanding of why they differ.",
+      "mistakes": ["Using a single dough for all styles.","Skipping the research."]
+    },
+    {
+      "id": "spin-present", "name": "Dough Spinning & Presentation", "tier": 4, "requires": ["stretching","peel-launch"], "hours": 8,
+      "summary": "Spin a dough round and plate pizzas so they look as good as they taste.",
+      "steps": ["Use a slightly firmer, rested dough and flour your hands.","Throw and catch with a flat hand, spinning gently to widen the disc.","Practise with a cloth or a practice dough low to the ground.","Slice with a wheel or scissors and serve on a board."],
+      "drills": ["Practise spinning a practice dough for 10 minutes a day for a week.","Photograph your pizzas with natural light."],
+      "mastery": "You can spin a round and serve a well-presented pizza.",
+      "mistakes": ["Spinning too wet dough.","Spinning over a hard floor with a big audience."],
+      "partyTrick": 30
+    },
+    {
+      "id": "wood-fired", "name": "Wood-Fired Oven Mastery", "tier": 5, "requires": ["outdoor-oven","dough-temp"], "hours": 40,
+      "summary": "Manage a live fire and masonry oven to bake pizza, then bread, from a single firing.",
+      "steps": ["Build a fire to heat the dome and floor, and push the embers to the side.","Keep the floor at 400°C (750°F) or above and check with an infrared thermometer.","Bake pizza first, then flatbreads and loaves as the oven cools.","Burn only dry, untreated hardwood."],
+      "drills": ["Bake 20 pizzas in a session and track the floor temperature.","Bake bread in the cooling oven the next morning."],
+      "mastery": "You can manage the oven and bake a full evening of pizzas.",
+      "mistakes": ["Cooking before the embers have settled.","Using wet or treated wood."]
+    },
+    {
+      "id": "sourdough-pizza", "name": "Sourdough Pizza", "tier": 5, "requires": ["neapolitan","dough-temp"], "hours": 25,
+      "summary": "Raise pizza dough with a sourdough starter for a tangy, digestible, deeply flavoured crust.",
+      "steps": ["Use a healthy starter at about 20% of flour weight and ferment for 8 to 24 hours.","Adjust for slower fermentation and watch dough strength.","Handle gently, since the dough may be softer.","Bake as with a yeasted dough."],
+      "drills": ["Bake with a starter and with yeast side by side.","Test different starter percentages."],
+      "mastery": "You can produce a sourdough pizza with an open rim and a balanced tang.",
+      "mistakes": ["Using a weak starter.","Over-fermenting."]
+    },
+    {
+      "id": "pizza-party", "name": "Hosting a Pizza Night", "tier": 5, "requires": ["outdoor-oven","toppings-cheese"], "hours": 20,
+      "summary": "Feed 15 to 20 people with a steady flow of pizzas and a well-planned prep line.",
+      "steps": ["Make dough for 1.5 pizzas per person two days ahead and ferment in the fridge.","Prepare toppings in bowls and set up a launching station and a baking station.","Label dishes containing common allergens such as dairy, nuts, gluten and shellfish.","Keep raw meat and cheese chilled and wash hands before handling."],
+      "drills": ["Run a pizza night for eight guests and time each pizza.","Work out the quantities of flour, cheese and sauce for 20 people."],
+      "mastery": "You can host a pizza night where every guest gets a hot pizza and you still get to eat.",
+      "mistakes": ["Making too much dough at once for your oven.","Poor labelling of allergens."]
+    }
+  ]
+}

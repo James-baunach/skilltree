@@ -1,0 +1,197 @@
+{
+  "hobby": "reading",
+  "nodes": [
+    {
+      "id": "reading-habit", "name": "A Daily Reading Habit", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Fifteen to thirty minutes a day adds up to dozens of books a year, and a fixed slot beats good intentions.",
+      "steps": ["Choose a fixed time, such as before bed or on your commute.", "Keep a book where you will see it and your phone elsewhere.", "Start with 15 minutes and add time once it feels easy.", "Read paper or e-ink in the evening if screens keep you awake."],
+      "drills": ["Read 15 minutes a day for 21 days and tick a calendar.", "Swap ten minutes of scrolling for reading for a week."],
+      "mastery": "You have read on 18 of 21 days and finished at least one book.",
+      "mistakes": ["Waiting for big blocks of free time.", "Keeping the phone within reach.", "Setting a target so high you give up."]
+    },
+    {
+      "id": "library-use", "name": "Using the Library", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A library card gives free access to books, ebooks and audiobooks, and removes the cost of trying new things.",
+      "steps": ["Join your local library and find out how many items you can borrow and for how long.", "Install its ebook and audiobook app, such as Libby, if offered.", "Learn to reserve and renew items online.", "Ask a librarian for recommendations."],
+      "drills": ["Borrow three books in different genres.", "Place a hold on one book you have heard about."],
+      "mastery": "You can find, reserve and renew a title online and have borrowed something you would not have bought.",
+      "mistakes": ["Letting due dates pass because you forgot to renew.", "Borrowing more than you can read.", "Never asking staff for help."]
+    },
+    {
+      "id": "choosing-books", "name": "Choosing What to Read", "tier": 1, "requires": ["library-use"], "hours": 3,
+      "summary": "Finding books you will enjoy is a skill that uses samples, reviews and your own past reactions.",
+      "steps": ["Read the first page and the back cover before committing.", "Use sources such as library staff picks, prize lists, trusted reviewers and sites like StoryGraph or Goodreads.", "Note authors and books you loved and look for similar ones.", "Keep a running to-read list of at least ten titles."],
+      "drills": ["Sample the first ten pages of five books and pick one.", "Ask a friend for a recommendation and give a reason you liked or disliked it."],
+      "mastery": "You have a to-read list you actually pull from and can say why each title is on it.",
+      "mistakes": ["Choosing only from bestseller lists.", "Reading what you think you should rather than want.", "Never recording what you loved."]
+    },
+    {
+      "id": "finish-or-quit", "name": "Finish or Quit", "tier": 1, "requires": ["choosing-books"], "hours": 2,
+      "summary": "Giving yourself permission to abandon books that are not working keeps reading enjoyable.",
+      "steps": ["Give a book a fair trial, such as 50 pages or 10 percent.", "Ask whether you want to keep going and why.", "If not, stop without guilt and note why.", "Try a different format or a different book instead."],
+      "drills": ["Apply the 50-page rule to your next three books.", "Write one line about why you stopped."],
+      "mastery": "You can drop a book calmly and move to the next without losing momentum.",
+      "mistakes": ["Pushing through books you dislike for months.", "Quitting at the first slow chapter every time.", "Feeling the need to justify quitting."]
+    },
+    {
+      "id": "active-reading", "name": "Active Reading Basics", "tier": 1, "requires": ["reading-habit"], "hours": 4,
+      "summary": "Reading with a pencil, asking questions and pausing to recap improves understanding and retention.",
+      "steps": ["Before reading, skim the title, contents and first lines.", "Underline or mark only key points and write short margin notes.", "At the end of each chapter, say aloud or write one summary sentence.", "Look up words you cannot infer."],
+      "drills": ["Annotate one chapter and write a one-sentence summary of each section.", "Recall the main points of yesterday's reading before today's."],
+      "mastery": "You can summarise a chapter you read yesterday in three sentences without looking.",
+      "mistakes": ["Highlighting whole pages.", "Never reviewing your notes.", "Skipping unfamiliar words."]
+    },
+    {
+      "id": "reading-log", "name": "A Reading Log", "tier": 2, "requires": ["finish-or-quit"], "hours": 4,
+      "summary": "Recording each book with a rating and a line of thought builds a record of your taste and a memory aid.",
+      "steps": ["Create a notebook, spreadsheet or app account.", "For each book record title, author, dates, format and rating out of 5.", "Add two or three sentences about what you thought.", "Note where you found the book."],
+      "drills": ["Log your last ten books from memory.", "Review your ratings after six months to see your tastes."],
+      "mastery": "You have logged every book for three months, with a sentence of opinion on each.",
+      "mistakes": ["Logging only the highlights.", "Using the log as a competition.", "Writing nothing but stars."]
+    },
+    {
+      "id": "genre-sampling", "name": "Sampling Genres", "tier": 2, "requires": ["choosing-books"], "hours": 8,
+      "summary": "Reading outside your habit, from crime and science fiction to history, memoir and poetry, reveals new tastes.",
+      "steps": ["List genres you have never tried.", "Pick one well-regarded, accessible book from each, such as a prize winner.", "Read each for at least 50 pages.", "Note what you liked about each, even the ones you did not finish."],
+      "drills": ["Read from four different genres in six months.", "Try a short story collection or a novella."],
+      "mastery": "You have read at least four genres you do not usually choose and can name something you valued in each.",
+      "mistakes": ["Picking an obscure or weak example of a genre and writing it off.", "Judging a genre from one book.", "Sticking only to comfort reads."]
+    },
+    {
+      "id": "note-taking", "name": "Reading Notes", "tier": 2, "requires": ["active-reading", "reading-log"], "hours": 8,
+      "summary": "Short, structured notes after reading make the content usable months later.",
+      "steps": ["After each book write the main idea, three key points and a favourite quote.", "Use your own words and keep notes under a page.", "Add a line on how it connects to something else you know.", "Store notes in one place, such as a notebook or notes app."],
+      "drills": ["Write a one-page note on the last non-fiction book you finished.", "Recall three points from a book you read last month and check them against your notes."],
+      "mastery": "You can open a note from months ago and recover the book's main argument in a minute.",
+      "mistakes": ["Copying passages instead of summarising.", "Taking notes you never look at again.", "Making notes so long that you skip them."]
+    },
+    {
+      "id": "focus-and-pace", "name": "Focus and Reading Speed", "tier": 2, "requires": ["reading-habit", "active-reading"], "hours": 8,
+      "summary": "Most gains come from removing distractions and adapting pace to purpose rather than from speed-reading tricks.",
+      "steps": ["Remove notifications and read in a quiet spot.", "Use a pointer or finger to reduce rereading if helpful.", "Skim for gist when you need an overview and slow down for dense parts.", "Measure your words per minute on a page you have not seen; a typical adult reads about 200 to 300."],
+      "drills": ["Time three pages and compute your pace, then repeat after two weeks.", "Do two 25-minute phone-free reading blocks."],
+      "mastery": "You can read 30 minutes uninterrupted and adapt between skimming and careful reading on purpose.",
+      "mistakes": ["Believing claims of very high speed with full comprehension.", "Subvocalising frustration about it.", "Reading everything at the same speed."]
+    },
+    {
+      "id": "audiobooks", "name": "Audiobooks and Formats", "tier": 2, "requires": ["library-use"], "hours": 5,
+      "summary": "Audio and e-books extend reading into commutes and chores, and each format suits different books.",
+      "steps": ["Borrow an audiobook from a library app.", "Try 1.1x to 1.3x speed once comfortable.", "Use audio for narrative and light non-fiction, and print for dense or technical work.", "Pair audio with the text for difficult books."],
+      "drills": ["Finish one audiobook during chores or a commute.", "Read the same chapter in two formats and compare recall."],
+      "mastery": "You know which formats work for which kinds of books and use them to read more.",
+      "mistakes": ["Choosing a narrator you dislike and quitting.", "Multitasking so heavily you retain nothing.", "Thinking audio does not count."]
+    },
+    {
+      "id": "close-reading-fiction", "name": "Reading Fiction Closely", "tier": 2, "requires": ["active-reading"], "hours": 8,
+      "summary": "Noticing how a story is built, from voice to structure, deepens enjoyment and shows how writers work.",
+      "steps": ["Pick a short story or chapter and read it twice.", "Note who tells the story, what the setting does and how the opening hooks you.", "Mark a passage that moved you and ask why.", "Write a paragraph on one technique the writer used."],
+      "drills": ["Close-read one short story and write 200 words on its ending.", "Track a single motif through a novel."],
+      "mastery": "You can explain how one scene achieves its effect using specific details.",
+      "mistakes": ["Over-interpreting symbols.", "Reading for plot only.", "Treating your first reaction as the only one."]
+    },
+    {
+      "id": "argument-mapping", "name": "Reading Non-Fiction Arguments", "tier": 3, "requires": ["note-taking"], "hours": 12,
+      "summary": "Non-fiction makes a case, and you read it best by finding the thesis, the evidence and the weak points.",
+      "steps": ["Find the central claim in the introduction and conclusion.", "List the main supporting points per chapter.", "Check what kind of evidence is used: data, anecdote, authority.", "Note objections and what the author leaves out."],
+      "drills": ["Write a half-page map of one book's argument.", "Find one claim you disagree with and explain why."],
+      "mastery": "You can state a book's thesis, evidence and a fair criticism in under two minutes.",
+      "mistakes": ["Accepting a claim because it is well told.", "Confusing a summary with agreement.", "Reading only books that confirm your view."]
+    },
+    {
+      "id": "classics", "name": "Tackling the Classics", "tier": 3, "requires": ["close-reading-fiction"], "hours": 25,
+      "summary": "Older and long books reward patience; a few strategies make them manageable.",
+      "steps": ["Pick a short, approachable classic first, such as a novella.", "Read a plot summary and character list beforehand if it helps.", "Use annotated editions or a good introduction after, not before, if you dislike spoilers.", "Set a daily page goal and read aloud difficult passages."],
+      "drills": ["Finish one pre-20th-century novel in a month.", "Write 300 words on why it has lasted."],
+      "mastery": "You have completed at least two classics and can say what each does that modern books do not.",
+      "mistakes": ["Starting with the longest and densest.", "Reading them out of duty without enjoyment.", "Skipping footnotes that matter."]
+    },
+    {
+      "id": "reading-challenge", "name": "Setting a Reading Challenge", "tier": 3, "requires": ["reading-log", "genre-sampling"], "hours": 15,
+      "summary": "A modest, flexible target such as a number of books or categories keeps you moving without turning reading into a chore.",
+      "steps": ["Choose a goal, such as 24 books in a year, or one from each of 12 categories.", "Break it into a monthly figure and track in your log.", "Allow short books and audio to count.", "Review at mid-year and adjust."],
+      "drills": ["Run a 3-month mini challenge before a full-year one.", "Add one category you would not choose."],
+      "mastery": "You have completed a challenge and can say what you would change next time.",
+      "mistakes": ["Picking only short books to hit a number.", "Feeling guilty when behind.", "Making the goal so high it removes enjoyment."]
+    },
+    {
+      "id": "translation-reading", "name": "Reading in Translation", "tier": 3, "requires": ["genre-sampling"], "hours": 10,
+      "summary": "Translated literature widens your reading beyond your own language; the translator shapes what you get.",
+      "steps": ["Pick a prize-winning translated novel from a country you have not read.", "Note the translator's name and any introduction.", "Compare two translations of the same opening passage if possible.", "Look for translators and publishers who specialise in a region."],
+      "drills": ["Read one translated work every two months.", "Compare two translations of a famous first paragraph."],
+      "mastery": "You have read translated works from at least three languages and can discuss how translation affects a passage.",
+      "mistakes": ["Ignoring the translator.", "Assuming one translation is the original voice.", "Reading only the most famous names."]
+    },
+    {
+      "id": "reviewing", "name": "Writing Reviews", "tier": 3, "requires": ["note-taking", "reading-log"], "hours": 12,
+      "summary": "Writing a short review forces you to decide what you thought and to defend it with evidence.",
+      "steps": ["Open with a one-line verdict.", "Give a short, spoiler-free summary.", "Give two or three specific reasons, quoting briefly where useful.", "Say who would enjoy it."],
+      "drills": ["Write five 150-word reviews.", "Rewrite a vague review to give concrete reasons."],
+      "mastery": "You can write a clear 200-word review that a stranger would find useful, without spoilers.",
+      "mistakes": ["Summarising the plot at length.", "Saying 'I loved it' without reasons.", "Reviewing the author instead of the book."]
+    },
+    {
+      "id": "commonplace-book", "name": "A Commonplace Book", "tier": 3, "requires": ["note-taking"], "hours": 10,
+      "summary": "A personal collection of quotes and ideas, indexed by theme, becomes a resource for thinking and writing.",
+      "steps": ["Use one notebook or file for striking passages.", "Copy the quote, the source and the page.", "Add one line about why it matters.", "Tag by theme and review monthly."],
+      "drills": ["Add five entries a week for a month.", "Compose a short piece by connecting three entries."],
+      "mastery": "You have 50 indexed entries and have used some in your own writing or talk.",
+      "mistakes": ["Copying without sources.", "Never reviewing.", "Collecting only agreeable ideas."]
+    },
+    {
+      "id": "syntopical-reading", "name": "Reading a Topic Across Books", "tier": 4, "requires": ["argument-mapping", "reading-challenge"], "hours": 25,
+      "summary": "The highest level in Adler and Van Doren's How to Read a Book: read several books on one subject and compare them yourself.",
+      "steps": ["Choose a topic and pick four or five books with different views.", "Skim each to find the relevant parts.", "Make a list of the questions each addresses and the answers they give.", "Write your own synthesis, noting disagreements and what you think."],
+      "drills": ["Read three books on one topic and map where they agree and differ.", "Write a two-page synthesis."],
+      "mastery": "You have produced a written synthesis of at least three books that shows where they conflict and which you find more convincing.",
+      "mistakes": ["Reading only one side.", "Summarising each book separately instead of comparing.", "Taking the most recent book as the most correct."]
+    },
+    {
+      "id": "poetry", "name": "Reading Poetry", "tier": 4, "requires": ["close-reading-fiction"], "hours": 20,
+      "summary": "Poetry rewards slow, repeated, often aloud, reading of short texts.",
+      "steps": ["Read each poem three times, once aloud.", "Notice line breaks, sound and image before trying to interpret.", "Look up unfamiliar references afterwards.", "Read a whole collection rather than isolated poems."],
+      "drills": ["Read one poem a day for 30 days and write a line on each.", "Memorise one short poem."],
+      "mastery": "You can talk for two minutes about how a poem works, with reference to its sound and form.",
+      "mistakes": ["Hunting for one hidden meaning.", "Reading silently and fast.", "Dismissing poetry after one difficult poem."]
+    },
+    {
+      "id": "difficult-texts", "name": "Difficult Texts", "tier": 4, "requires": ["classics", "argument-mapping"], "hours": 30,
+      "summary": "Dense philosophy, science or theory demands a slower method than ordinary reading.",
+      "steps": ["Read an introduction or guide first for orientation.", "Read in short sessions and restate each paragraph in plain words.", "Keep a glossary of terms.", "Read a section twice before moving on and discuss it with someone."],
+      "drills": ["Spend 20 minutes a day on one difficult book for a month.", "Write a summary in plain English of a hard chapter."],
+      "mastery": "You can explain a hard chapter's argument to a friend without jargon.",
+      "mistakes": ["Reading dense text like a novel.", "Skipping terms you do not know.", "Giving up without secondary help."]
+    },
+    {
+      "id": "book-club", "name": "Leading a Book Club", "tier": 4, "requires": ["reviewing", "argument-mapping"], "hours": 15,
+      "summary": "Discussion shows you things you missed and builds a reading community.",
+      "steps": ["Pick a book most members can access and finish.", "Prepare five open questions that need more than yes or no.", "Start with a quick round of impressions.", "Keep time and invite quieter members."],
+      "drills": ["Host one meeting and ask for feedback.", "Write discussion questions for three books in advance."],
+      "mastery": "You have led at least three meetings that kept discussion going for an hour.",
+      "mistakes": ["Lecturing instead of asking.", "Letting one voice dominate.", "Choosing books too long or hard for the group."]
+    },
+    {
+      "id": "personal-canon", "name": "A Personal Canon", "tier": 5, "requires": ["syntopical-reading", "commonplace-book", "classics"], "hours": 40,
+      "summary": "A considered list of the works that shaped you, with reasons, and a plan to keep reading and rereading what matters.",
+      "steps": ["List the 25 books that mattered most and why.", "Reread at least one each year and note what changed.", "Identify gaps in region, era, form and voice.", "Plan five books a year to fill them."],
+      "drills": ["Write a paragraph on each of your top ten.", "Reread one book from ten years ago."],
+      "mastery": "You have a written canon with reasons, gaps and a reading plan, and you have reread at least one book.",
+      "mistakes": ["Copying other people's canons.", "Never rereading.", "Treating the list as fixed."]
+    },
+    {
+      "id": "public-criticism", "name": "Public Reviews and Criticism", "tier": 5, "requires": ["reviewing", "syntopical-reading"], "hours": 40,
+      "summary": "Publishing considered reviews or essays for an audience, on a blog, a site or a newsletter, takes reading and writing together.",
+      "steps": ["Choose a venue and a voice.", "Read the books in context, including the author's other work.", "Write 600 to 1,000 word pieces with a clear thesis.", "Accept editing and disagreement gracefully."],
+      "drills": ["Publish five reviews over three months.", "Pitch a piece to a small magazine or site."],
+      "mastery": "You have published at least five pieces that make an argument and use evidence from the text.",
+      "mistakes": ["Reviewing too many books too quickly.", "Not disclosing free review copies.", "Letting reviews drift into plot summary."]
+    },
+    {
+      "id": "reading-mentor", "name": "Helping Others Read", "tier": 5, "requires": ["book-club", "personal-canon"], "hours": 20,
+      "summary": "Share your reading with children, friends or a community: recommending, reading aloud, running events or volunteering.",
+      "steps": ["Find a context: a school reading scheme, a library group or a family.", "Learn to match books to a person's interest and level.", "Read aloud with expression.", "Follow up and ask what they thought."],
+      "drills": ["Recommend a book to three different people and check back.", "Read aloud to someone for 10 minutes a week."],
+      "mastery": "You have helped at least one person to read a book they thought they would not enjoy and finish it.",
+      "mistakes": ["Pushing your own favourites.", "Correcting rather than encouraging.", "Treating reading as homework."]
+    }
+  ]
+}

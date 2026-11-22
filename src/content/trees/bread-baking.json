@@ -1,0 +1,181 @@
+{
+  "hobby": "bread-baking",
+  "nodes": [
+    {
+      "id": "bakers-math", "name": "Weighing & Baker's Percentages", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Weigh everything in grams and read a recipe as percentages of the flour weight.",
+      "steps": ["Use a scale accurate to 1 g, and a finer one for yeast and salt.","Treat flour as 100% and work out the others: hydration is water divided by flour, and salt is about 2%.","Learn typical ranges: sandwich dough 60 to 65%, lean loaves 65 to 75%, ciabatta 75 to 85%.","Scale a recipe by multiplying every weight by the same factor."],
+      "drills": ["Convert two recipes to percentages and compare their hydration.","Scale a 500 g flour recipe up to 800 g."],
+      "mastery": "You can read a formula in percentages and turn it into gram weights for any batch.",
+      "mistakes": ["Mixing volume measures with weights.","Forgetting that pre-ferment flour counts toward the total."]
+    },
+    {
+      "id": "yeast-flour", "name": "Yeast, Flour & Salt", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Know what each ingredient does: protein in flour, how active dry and instant yeast differ, and why salt matters.",
+      "steps": ["Learn the flours: strong bread flour (about 12 to 14% protein) builds more gluten than plain or all-purpose flour.","Know instant yeast can be mixed straight into flour, while active dry yeast is best dissolved in warm water at about 35 to 40°C (95 to 105°F).","Use salt at about 2% of flour weight for flavour and to control fermentation, and keep it from direct contact with yeast at the start.","Store yeast in the fridge or freezer and test old yeast in warm water with a pinch of sugar."],
+      "drills": ["Bake the same dough with plain and bread flour and compare the rise.","Test a packet of yeast for foaming after 10 minutes."],
+      "mastery": "You can say why you chose a flour and yeast and fix a dough with dead yeast.",
+      "mistakes": ["Adding salt directly onto yeast in the bowl.","Using water that is too hot, which kills the yeast."]
+    },
+    {
+      "id": "kneading", "name": "Kneading & Gluten", "tier": 1, "requires": ["yeast-flour"], "hours": 3,
+      "summary": "Develop gluten by hand or machine until the dough is smooth, elastic and passes the windowpane test.",
+      "steps": ["Mix until no dry flour is left and rest the dough for 10 to 20 minutes.","Knead by pushing the dough away with the heel of your hand, folding it back, and turning it a quarter turn.","Knead for 8 to 12 minutes by hand or 6 to 8 minutes in a mixer on low speed.","Stretch a small piece thin: if it forms a translucent window without tearing, the gluten is ready."],
+      "drills": ["Knead one dough by hand and one with a mixer and compare.","Do the windowpane test at 5, 8 and 12 minutes."],
+      "mastery": "You can tell by feel and the windowpane test when a dough is properly kneaded.",
+      "mistakes": ["Adding lots of flour because the dough is sticky.","Stopping before the gluten has developed."]
+    },
+    {
+      "id": "proofing", "name": "Rising & Proofing", "tier": 1, "requires": ["yeast-flour"], "hours": 3,
+      "summary": "Control the first rise and final proof using temperature, time and the finger-poke test.",
+      "steps": ["Let the dough rise in a covered, lightly oiled bowl until about doubled, usually 1 to 2 hours at 24°C (75°F).","Know that warmth speeds the rise and cold slows it.","After shaping, proof until puffy; poke gently with a floured finger: the dent should spring back slowly.","If it springs back at once, give it longer; if the dent stays and the dough feels fragile, bake immediately."],
+      "drills": ["Proof three identical doughs at different room temperatures.","Poke-test a loaf every 10 minutes during its final proof."],
+      "mastery": "You can judge proof by the dough, not the clock.",
+      "mistakes": ["Following the recipe time rather than the dough.","Proofing in a hot spot and over-proofing."]
+    },
+    {
+      "id": "first-loaf", "name": "Your First White Loaf", "tier": 1, "requires": ["bakers-math","kneading","proofing"], "hours": 4,
+      "summary": "Make a basic loaf with flour, water, yeast and salt from start to finish.",
+      "steps": ["Mix 500 g bread flour, 325 g water, 10 g salt and 5 g instant yeast.","Knead, rise to double, shape and proof until puffy.","Bake at 220°C (430°F) for 30 to 35 minutes until deeply golden.","Check that the loaf sounds hollow when tapped on the base, or reads about 95°C (205°F) inside, and cool it for at least an hour."],
+      "drills": ["Bake the same loaf three times and adjust only one thing each time.","Take a photo of the crumb after each bake."],
+      "mastery": "You have baked a well-risen loaf with a golden crust and a soft, even crumb.",
+      "mistakes": ["Cutting the loaf while it is hot.","Under-baking, giving a gummy centre."]
+    },
+    {
+      "id": "sandwich-loaf", "name": "Tin Loaves & Sandwich Bread", "tier": 2, "requires": ["first-loaf"], "hours": 6,
+      "summary": "Make soft, even sandwich loaves in a tin, with a tight shape and a domed top.",
+      "steps": ["Flatten the dough, roll it up tightly into a log and seal the seam.","Place it seam-down in a greased tin and proof until the dough rises about 2 cm above the rim.","Bake at 200 to 220°C (400 to 430°F) until it reaches 95°C (205°F) inside.","Turn it out onto a rack promptly, so the steam doesn't make the crust soggy."],
+      "drills": ["Bake the same dough in two different tin sizes.","Compare a milk and butter dough with a water-only dough."],
+      "mastery": "Your sandwich loaves rise evenly, slice cleanly and stay soft for 3 days.",
+      "mistakes": ["Under-proofing so the loaf bursts at the side.","Leaving the loaf in the tin to steam."]
+    },
+    {
+      "id": "rolls-shaping", "name": "Shaping Rolls & Free-Form Loaves", "tier": 2, "requires": ["first-loaf"], "hours": 5,
+      "summary": "Divide dough accurately and shape tight rounds, batons and knots.",
+      "steps": ["Weigh each piece on a scale so rolls bake evenly.","Shape a round by cupping your hand over the dough and moving it in small circles on the bench to tighten the surface.","Shape batons by folding in thirds and rolling with even pressure.","Place pieces so they just touch for soft rolls or leave space for crusty ones."],
+      "drills": ["Shape 12 rolls of 60 g each and check the weight variation.","Practise a round, a baton and a knot with the same dough."],
+      "mastery": "You can shape a tray of identical rolls that bake evenly.",
+      "mistakes": ["Dividing by eye so rolls bake unevenly.","Shaping loosely so the roll flattens."]
+    },
+    {
+      "id": "no-knead", "name": "No-Knead & Dutch Oven Bread", "tier": 2, "requires": ["first-loaf"], "hours": 4,
+      "summary": "Use a wet dough and a long, slow rise in place of kneading, and bake it in a preheated pot for a crisp crust.",
+      "steps": ["Mix 400 g flour, 300 g water, 8 g salt and 1 g instant yeast, then rest it covered for 12 to 18 hours.","Fold the dough a few times, shape it loosely and rest it for 1 to 2 hours.","Preheat a lidded Dutch oven to 230°C (450°F) for 30 minutes and bake covered for 30 minutes.","Take off the lid and bake for 10 to 15 minutes more until deep brown."],
+      "drills": ["Try 12, 16 and 20 hours of rise and compare flavour.","Bake a loaf with 20% wholemeal flour."],
+      "mastery": "You can bake a bakery-style crusty loaf with almost no hands-on time.",
+      "mistakes": ["Baking in a cold pot.","Using too much flour when shaping the sticky dough."]
+    },
+    {
+      "id": "focaccia", "name": "Focaccia", "tier": 2, "requires": ["first-loaf"], "hours": 4,
+      "summary": "A forgiving, wet dough baked in an oiled tray with deep dimples and a crisp bottom.",
+      "steps": ["Mix a dough at about 80% hydration and rest it in an oiled bowl with a few folds.","Transfer to a generously oiled tray and let it relax and spread.","Dimple deeply with oiled fingertips and add salt, rosemary or tomatoes.","Bake at 220°C (430°F) for 20 to 25 minutes until golden on top and bottom."],
+      "drills": ["Make an overnight cold-proofed version and compare it with a same-day one.","Try three toppings."],
+      "mastery": "Your focaccia is airy, crisp-bottomed and full of flavour.",
+      "mistakes": ["Not using enough oil.","Dimpling too gently, so the bubbles puff up."]
+    },
+    {
+      "id": "wholemeal", "name": "Wholemeal & Mixed-Grain Loaves", "tier": 2, "requires": ["sandwich-loaf"], "hours": 6,
+      "summary": "Add wholemeal, rye or seeds without ending up with a heavy brick.",
+      "steps": ["Start with 30 to 50% wholemeal flour and raise the water by 5 to 10%.","Rest the flour and water for 30 minutes before kneading to soften the bran.","Soak seeds and cracked grains in boiling water for a few hours before adding them.","Expect a denser crumb and a shorter shelf life of fresh flavour."],
+      "drills": ["Bake 30%, 60% and 100% wholemeal loaves and compare.","Add a seed soaker to a basic loaf."],
+      "mastery": "You can bake a well-risen 50% wholemeal loaf with a soft crumb.",
+      "mistakes": ["Not adding extra water.","Adding dry seeds that pull moisture from the dough."]
+    },
+    {
+      "id": "crust-oven", "name": "Steam, Crust & Oven Control", "tier": 2, "requires": ["no-knead"], "hours": 4,
+      "summary": "Use steam, heat and baking stones to get the crust you want.",
+      "steps": ["Preheat a stone or steel for at least 45 minutes.","Create steam with a pan of boiling water on the oven floor, or a lidded pot, for the first 10 to 15 minutes.","Use an oven thermometer, since many ovens run 10 to 20°C off.","Rotate loaves halfway through baking and cool them on a rack."],
+      "drills": ["Bake two loaves, one with steam and one without, and compare.","Check your oven with a thermometer at three settings."],
+      "mastery": "You can get a thin, crisp, glossy crust at will.",
+      "mistakes": ["Not preheating the oven long enough.","Opening the oven door early and losing steam."]
+    },
+    {
+      "id": "preferments", "name": "Poolish, Biga & Pre-Ferments", "tier": 3, "requires": ["no-knead","bakers-math"], "hours": 8,
+      "summary": "Ferment part of the flour ahead of time for more flavour and a better crumb.",
+      "steps": ["Make a poolish: equal weights of flour and water with a pinch of yeast, left for 8 to 16 hours.","Make a biga: a stiffer pre-ferment at about 50 to 60% hydration, used for chewier breads.","Include the flour and water from the pre-ferment in your baker's percentages.","Use the pre-ferment when it is domed and bubbly, just before it collapses."],
+      "drills": ["Bake the same loaf with and without a poolish and taste both.","Use a biga to make ciabatta."],
+      "mastery": "You can time and use a pre-ferment to improve flavour in any loaf.",
+      "mistakes": ["Using the pre-ferment after it has collapsed.","Forgetting to subtract its flour and water from the main dough."]
+    },
+    {
+      "id": "ciabatta", "name": "High-Hydration Ciabatta", "tier": 3, "requires": ["preferments","focaccia"], "hours": 8,
+      "summary": "Handle a very wet dough at 78 to 85% hydration for a light, open crumb.",
+      "steps": ["Mix a poolish-based dough and build strength with several sets of folds over 2 hours.","Use wet hands or well-floured surfaces, and avoid adding extra flour to the dough.","Cut the dough into rectangles and move them gently to the peel or tray.","Bake with steam on a hot stone at 230°C (450°F)."],
+      "drills": ["Bake ciabatta at 75% and 80% hydration.","Photograph the crumb of each bake."],
+      "mastery": "Your ciabatta has big irregular holes and a thin crisp crust.",
+      "mistakes": ["Adding flour until the dough stops being wet.","Handling the dough roughly and knocking out the bubbles."]
+    },
+    {
+      "id": "bagels", "name": "Bagels", "tier": 3, "requires": ["rolls-shaping","crust-oven"], "hours": 6,
+      "summary": "Make stiff dough, shape rings, boil them briefly and bake for chewy, shiny bagels.",
+      "steps": ["Mix a stiff dough at about 55 to 60% hydration and knead it well.","Shape into rings and proof them in the fridge overnight.","Boil each bagel for 30 to 60 seconds per side in water with a spoonful of barley malt syrup or honey.","Add toppings and bake at 230°C (450°F) for 15 to 20 minutes."],
+      "drills": ["Make a batch of 8 and compare boiled times of 20 and 60 seconds.","Try two shaping methods and see which you prefer."],
+      "mastery": "Your bagels have a shiny crust and dense, chewy crumb.",
+      "mistakes": ["Skipping the boil.","Making the dough too wet."]
+    },
+    {
+      "id": "enriched", "name": "Enriched Doughs: Brioche & Rolls", "tier": 3, "requires": ["sandwich-loaf"], "hours": 8,
+      "summary": "Add butter, eggs, milk and sugar for soft, rich breads, and cope with their slower rise.",
+      "steps": ["Develop the gluten first, then add soft butter a little at a time.","Expect a longer rise because sugar and fat slow the yeast.","Chill the dough to make it easier to shape.","Bake at a lower temperature, around 180°C (350°F), and brush with egg wash for shine."],
+      "drills": ["Make a brioche loaf with 30% butter.","Bake a batch of soft burger buns."],
+      "mastery": "You can make a rich dough that rises well and bakes golden and tender.",
+      "mistakes": ["Adding butter too early.","Baking at a high temperature that burns the sugar."]
+    },
+    {
+      "id": "tangzhong", "name": "Milk Bread & Tangzhong", "tier": 3, "requires": ["enriched"], "hours": 5,
+      "summary": "Cook a small portion of flour and liquid into a paste first, giving a very soft, moist bread that keeps well.",
+      "steps": ["Heat 1 part flour and 5 parts water or milk, stirring, to about 65°C (150°F) until it thickens into a paste.","Cool it, then mix it into the dough as part of the liquid.","Knead to a strong windowpane and shape the dough into rolls in a tin.","Bake at about 180°C (350°F) until golden."],
+      "drills": ["Bake a loaf with and without tangzhong and compare softness after 2 days.","Make Hokkaido-style rolls."],
+      "mastery": "Your milk bread is fluffy and stays soft for several days.",
+      "mistakes": ["Overheating the paste so it becomes lumpy.","Adding the paste while it is still hot."]
+    },
+    {
+      "id": "baguettes", "name": "Baguettes", "tier": 4, "requires": ["ciabatta","crust-oven"], "hours": 25,
+      "summary": "Shape long, thin loaves with an even crumb and a crackling crust.",
+      "steps": ["Mix a dough at about 70% hydration with a poolish and ferment slowly.","Pre-shape into short cylinders, rest 20 minutes, then roll out to about 50 cm with even pressure.","Proof on a floured cloth and score with 4 to 5 overlapping cuts.","Bake at 240°C (465°F) with plenty of steam."],
+      "drills": ["Shape six baguettes in one session.","Practise scoring with a blade on proofed dough."],
+      "mastery": "Your baguettes are even in length, open along the scores and crisp.",
+      "mistakes": ["Pressing out all the gas when shaping.","Scoring too shallow or at the wrong angle."]
+    },
+    {
+      "id": "babka-braids", "name": "Braided & Filled Breads", "tier": 4, "requires": ["enriched","rolls-shaping"], "hours": 12,
+      "summary": "Make challah, babka and cinnamon rolls with careful rolling, filling and braiding.",
+      "steps": ["Roll the dough evenly and spread a filling right to the edge, leaving a 1 cm border.","Roll tightly, cut cleanly, and twist or braid with even tension.","Proof until puffy and bake at around 175 to 180°C (350°F).","Brush with syrup or glaze while warm."],
+      "drills": ["Braid a four-strand challah.","Bake a chocolate babka and slice it to check the swirl."],
+      "mastery": "Your shaped breads hold their pattern and have a neat, even filling.",
+      "mistakes": ["Overfilling so it leaks.","Braiding too tightly so it tears as it rises."]
+    },
+    {
+      "id": "troubleshooting", "name": "Troubleshooting Dough", "tier": 4, "requires": ["preferments","wholemeal"], "hours": 10,
+      "summary": "Diagnose flat, dense, gummy or pale loaves from the crumb and crust.",
+      "steps": ["Dense and tight crumb usually means under-proofed or under-kneaded.","Flat loaves with a big collapse mean over-proofed or too wet.","A pale crust means the oven was too cool or the loaf had too little sugar or steam.","Keep a bake log with temperatures, times and a photo."],
+      "drills": ["Deliberately under- and over-proof two loaves to see the difference.","Look at five old bakes and write a fix for each."],
+      "mastery": "You can look at a loaf and say what to change next time.",
+      "mistakes": ["Changing many variables at once.","Not keeping notes."]
+    },
+    {
+      "id": "croissants", "name": "Croissants & Laminated Dough", "tier": 5, "requires": ["enriched","troubleshooting"], "hours": 40,
+      "summary": "Fold cold butter into dough to produce hundreds of flaky layers.",
+      "steps": ["Make a dough, chill it and enclose a flat block of cold butter.","Roll and fold in three letter turns, chilling for 30 to 60 minutes between turns.","Cut triangles, roll tightly, and proof at about 26°C (79°F), below the butter melting point.","Bake at about 200°C (400°F), then lower the heat until deeply golden."],
+      "drills": ["Make a half-batch to learn the process.","Slice a croissant open to check the honeycomb structure."],
+      "mastery": "Your croissants are flaky outside with an open, honeycombed interior.",
+      "mistakes": ["Letting the butter get warm and melt into the dough.","Over-proofing so the butter leaks."]
+    },
+    {
+      "id": "formula-design", "name": "Designing Your Own Formulas", "tier": 5, "requires": ["troubleshooting","baguettes","tangzhong"], "hours": 30,
+      "summary": "Write your own recipes from scratch, setting hydration, fermentation and process for a target loaf.",
+      "steps": ["Describe the loaf you want: crumb, crust, flavour and shape.","Choose flour blend, hydration, yeast level and pre-ferment.","Write the formula in percentages with a clear schedule.","Bake, taste, adjust, and bake again."],
+      "drills": ["Create one new loaf per month.","Share a formula with another baker and ask them to bake it."],
+      "mastery": "You have a signature loaf you can bake consistently.",
+      "mistakes": ["Copying formulas without testing.","Changing hydration and flour type together."]
+    },
+    {
+      "id": "baking-for-others", "name": "Baking for Others & Small Batches", "tier": 5, "requires": ["formula-design","bagels"], "hours": 60,
+      "summary": "Bake larger batches for friends or markets, with consistent results and the correct labelling.",
+      "steps": ["Scale up formulas and check that your mixer and oven can handle the load.","Check local cottage food laws, hygiene training and allergen labelling rules before you sell anything.","Standardise ingredients and timings, and keep a production log.","Price loaves to cover ingredients, energy, packaging and your time."],
+      "drills": ["Bake 20 identical rolls and weigh them.","Calculate your cost per loaf."],
+      "mastery": "You can produce a dozen identical loaves on schedule and label them correctly.",
+      "mistakes": ["Selling without checking local rules.","Underpricing your time."]
+    }
+  ]
+}

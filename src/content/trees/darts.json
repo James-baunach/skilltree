@@ -1,0 +1,165 @@
+{
+  "hobby": "darts",
+  "nodes": [
+    {
+      "id": "board-setup-safety", "name": "Board Setup and Safety", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Hang the board at the correct height and distance so every throw is measured the same way.",
+      "steps": ["Hang a steel-tip board with the bullseye 5 ft 8 in (1.73 m) from the floor.", "Mark the throw line (the oche) 7 ft 9.25 in (2.37 m) from the board face, measured along the floor.", "For a soft-tip board, use a throw distance of 8 ft (2.44 m).", "Keep the area behind and around the board clear and use a wall surround to protect the plaster."],
+      "drills": ["Measure and mark the oche with tape.", "Check the bullseye height with a tape measure."],
+      "mastery": "You set up a board to the official measurements, within a centimetre.",
+      "mistakes": ["Measuring the throw distance from the wall instead of the board face.", "Hanging the board too low, which changes the angle of every throw."]
+    },
+    {
+      "id": "grip", "name": "Grip", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Hold the dart lightly and consistently, so release is the same every time.",
+      "steps": ["Balance the dart on one finger to find its centre of gravity.", "Hold the dart near that point with your thumb and first two fingers, with the tip pointing slightly up.", "Add the remaining fingers if they help steadiness, but keep tension low.", "Use the same grip for every throw."],
+      "drills": ["Pick up and set the grip ten times, checking finger positions.", "Throw 30 darts, noting whether the grip feels the same each time."],
+      "mastery": "You can reproduce the same grip, dart after dart, over 30 throws.",
+      "mistakes": ["Squeezing the dart, which causes a sticky release.", "Changing the grip when nervous."]
+    },
+    {
+      "id": "stance-throw", "name": "Stance and Throwing Motion", "tier": 1, "requires": ["board-setup-safety", "grip"], "hours": 3,
+      "summary": "A stable stance and a forearm-only throwing motion that repeats exactly.",
+      "steps": ["Stand sideways to the board with your front toe at the oche and your weight on the front foot.", "Keep your upper arm still, level or slightly raised, so only your forearm moves.", "Raise the dart to eye level, aim along the barrel, then extend and release.", "Follow through with your fingers pointing at the target."],
+      "drills": ["Throw 50 darts at the treble 20 with a focus on a still upper arm.", "Throw 30 darts with your eyes closed after setup to feel the motion."],
+      "mastery": "Your darts land in a group no bigger than the width of a treble ring on 6 of 10 visits.",
+      "mistakes": ["Leaning over the oche or lifting the back foot.", "Dropping the arm after release."]
+    },
+    {
+      "id": "scoring-maths", "name": "Scoring and 501 Maths", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Know the board layout and how to subtract a three-dart score from 501 quickly.",
+      "steps": ["Learn the order of numbers: 20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5.", "The outer ring doubles, the inner ring trebles, the green bull is 25 and the red bullseye is 50.", "Subtract the total after each visit of three darts.", "In 501 you must finish on a double (or the bullseye)."],
+      "drills": ["Play a full leg while scoring in your head and then check on paper.", "Name the neighbours of each number from memory."],
+      "mastery": "You score a full 501 leg without a calculator or error.",
+      "mistakes": ["Forgetting that a throw taking you to 1 or below zero is a bust.", "Subtracting trebles as if they were singles."]
+    },
+    {
+      "id": "around-the-clock", "name": "Around the Clock", "tier": 1, "requires": ["stance-throw", "scoring-maths"], "hours": 3,
+      "summary": "A warm-up game that trains accuracy around the whole board.",
+      "steps": ["Aim at 1, then 2, up to 20 and then the bull, one number at a time.", "Move to the next number only when you hit the current one.", "Count the total darts you throw.", "Repeat with doubles only for a harder version."],
+      "drills": ["Complete Around the Clock three times and record darts used.", "Try to finish in under 90 darts."],
+      "mastery": "You complete the full circle through the bull in under 90 darts.",
+      "mistakes": ["Rushing throws, which wastes darts.", "Changing your stance for different numbers."]
+    },
+    {
+      "id": "treble-20-grouping", "name": "Grouping on Treble 20", "tier": 2, "requires": ["around-the-clock"], "hours": 8,
+      "summary": "Tight groups on the 20 build the base for high scoring.",
+      "steps": ["Aim at the centre of the treble 20, with the back of the previous dart left alone.", "Do not aim for the dart already in the board; throw the next one beside it.", "Track hits in the treble, single 20 and the 5 and 1 beside it.", "Keep notes on the groupings after each session."],
+      "drills": ["Throw 100 darts at treble 20 and record trebles hit.", "Aim for at least 15 trebles."],
+      "mastery": "You hit 15 or more trebles from 100 darts, and a 3-dart average over 45 on treble 20.",
+      "mistakes": ["Aiming at the wire rather than the middle.", "Changing target after a single miss."]
+    },
+    {
+      "id": "doubles-finishing", "name": "Finishing on Doubles", "tier": 2, "requires": ["around-the-clock"], "hours": 8,
+      "summary": "Hit the double needed to win a leg with a calm routine.",
+      "steps": ["Practise doubles 16, 8, 10, 20 and 4 first.", "Throw from the correct angle of the oche for each double, moving along the oche if it helps.", "If you miss a double, aim for the next double with the follow-up dart.", "Use half the double as a fallback: from 32, a miss at 16 leaves 16 and then 8."],
+      "drills": ["Take 20 attempts at each of double 16, 8 and 20.", "Throw at each double from 1 to 20 in turn until you hit them all."],
+      "mastery": "You hit 25 percent of your attempts at a double over 100 throws.",
+      "mistakes": ["Being tense and rushing the throw.", "Leaving odd numbers that cut off a double."]
+    },
+    {
+      "id": "checkout-basics", "name": "Basic Checkouts", "tier": 2, "requires": ["scoring-maths", "doubles-finishing"], "hours": 5,
+      "summary": "Know the standard two- and three-dart finishes from 100 down.",
+      "steps": ["Memorise finishes under 40 as simply the double, e.g. 32 is D16.", "From 41 to 60, use a single to leave a double: 50 is 10 then D20.", "Learn that 170 is the highest checkout (T20, T20, Bull).", "Learn common routes: 100 is T20 D20, 80 is T20 D10."],
+      "drills": ["Practise a checkout table of 20 finishes under 100 until you recall each in 3 seconds.", "Play out 10 finishes from random numbers between 41 and 100."],
+      "mastery": "You name the correct finish for any score from 2 to 100 in under five seconds.",
+      "mistakes": ["Leaving an odd number that does not give a double.", "Using trebles when a single would leave a better double."]
+    },
+    {
+      "id": "cricket-game", "name": "Cricket", "tier": 2, "requires": ["treble-20-grouping"], "hours": 4,
+      "summary": "A strategic game on 15 to 20 and the bull that trains the whole board.",
+      "steps": ["Aim at numbers 15 to 20 and the bull.", "Close a number by hitting it three times (single=1, double=2, treble=3).", "Score points on numbers your opponent has not closed.", "The winner closes all numbers and has the most points."],
+      "drills": ["Play five games of Cricket against a partner or yourself.", "Close all numbers in under 30 darts as a solo challenge."],
+      "mastery": "You close all seven targets in under 30 darts.",
+      "mistakes": ["Only throwing at the 20.", "Ignoring the bull."]
+    },
+    {
+      "id": "dart-selection", "name": "Choosing Darts and Flights", "tier": 2, "requires": ["stance-throw"], "hours": 3,
+      "summary": "Find a weight, barrel shape and flight that suit your throw.",
+      "steps": ["Try a few barrels from 18 to 26 grams, with straight, tapered and torpedo shapes.", "Test standard, slim and kite flights with different shafts.", "Compare grouping across 100 darts with each setup.", "Choose one set and stick to it for a few weeks."],
+      "drills": ["Throw 60 darts with each of three setups and record scores.", "Note which setup feels most comfortable."],
+      "mastery": "You pick a setup on grouping data and keep the same darts for a month.",
+      "mistakes": ["Changing darts after a bad night.", "Choosing by looks rather than testing."]
+    },
+    {
+      "id": "setup-shots", "name": "Setting Up Finishes", "tier": 3, "requires": ["checkout-basics"], "hours": 10,
+      "summary": "Use your first dart to leave a number you like rather than simply scoring.",
+      "steps": ["With 3 darts to finish and a score above 100, plan to leave a favourite double.", "Avoid bogey numbers such as 169, 168, 166, 165, 163, 162 and 159, which cannot be finished with three darts.", "From 57, aim at 7 to leave 50 or at 17 to leave 40.", "Write your preferred leaves on a card."],
+      "drills": ["Practise 20 two-dart setups from 60 to 90.", "Play legs from 101 with a plan for the first dart."],
+      "mastery": "You choose the best leave for 20 random scores between 41 and 120.",
+      "mistakes": ["Throwing at the treble when a single would leave a good double.", "Leaving a bogey number."]
+    },
+    {
+      "id": "high-checkouts", "name": "Three-Dart Finishes over 100", "tier": 3, "requires": ["checkout-basics", "treble-20-grouping"], "hours": 12,
+      "summary": "Memorise and rehearse the big finishes from 101 to 170.",
+      "steps": ["Learn standard routes: 170 is T20 T20 Bull, 160 is T20 T20 D20, 141 is T20 T19 D12.", "Learn alternative routes if you miss the first dart.", "Memorise the seven numbers that cannot be checked out in three darts.", "Practise the routes from the oche."],
+      "drills": ["Throw 10 attempts at each of three big finishes.", "Use a checkout chart to quiz yourself on 20 numbers."],
+      "mastery": "You finish at least one leg from over 100 in a 10-leg practice session.",
+      "mistakes": ["Using only treble 20 routes.", "Forgetting to adjust after a miss."]
+    },
+    {
+      "id": "alternate-targets", "name": "Treble 19 and Bull Scoring", "tier": 3, "requires": ["treble-20-grouping", "cricket-game"], "hours": 8,
+      "summary": "Use treble 19 when the 20 is blocked and the bull as a safe 50.",
+      "steps": ["Switch to treble 19 when your darts are clustered in the 20 slot.", "Know that the 19 has a safer neighbour 7 and 3 than the 20 has 1 and 5.", "Practise bull throws from the same stance.", "Plan the choice based on your stats."],
+      "drills": ["Throw 60 darts each at T19 and bull and record the hit rates.", "Play a game of 501 using only T19."],
+      "mastery": "You score within 10 percent of your treble-20 average when aiming at treble 19.",
+      "mistakes": ["Throwing at a blocked treble repeatedly.", "Changing your stance for the bull."]
+    },
+    {
+      "id": "match-pressure", "name": "Playing Under Pressure", "tier": 3, "requires": ["doubles-finishing", "setup-shots"], "hours": 10,
+      "summary": "Handle nerves in leg play and finishing.",
+      "steps": ["Develop a routine: stance, breath, aim, throw.", "Use the same pace for every dart.", "Treat a miss as information.", "Practise with consequences such as a forfeit."],
+      "drills": ["Play 10 legs against a friend, writing down your doubles hit rate.", "Do a 'must hit' double drill where a miss resets a counter."],
+      "mastery": "Your finishing rate in matches is within 5 percentage points of your practice rate.",
+      "mistakes": ["Rushing to get it over.", "Changing the throw to be safer."]
+    },
+    {
+      "id": "average-60", "name": "A 60 Three-Dart Average", "tier": 4, "requires": ["setup-shots", "alternate-targets"], "hours": 40,
+      "summary": "A steady scoring average of 60 per three darts over a full match.",
+      "steps": ["Hit trebles on around a third of throws.", "Keep your leg count under 20 darts of scoring.", "Track your average over 10 legs.", "Review the throws that cost you the most points."],
+      "drills": ["Play 10 legs and calculate the average.", "Do a 'Score 100' drill where you aim to reach 100 in 5 visits."],
+      "mastery": "You record a 60+ three-dart average over a 501 match against a live opponent.",
+      "mistakes": ["Counting a lucky leg as your average.", "Neglecting finishing."]
+    },
+    {
+      "id": "league-play", "name": "League and Match Play", "tier": 4, "requires": ["match-pressure", "high-checkouts"], "hours": 25,
+      "summary": "Compete in a pub or club league with scoring formats and etiquette.",
+      "steps": ["Learn the league format: legs, sets and doubles games.", "Learn the etiquette: wait until your opponent is clear before stepping up and do not stand in sight lines.", "Use a marker's chalk and call out scores.", "Learn how to use an app or scoreboard."],
+      "drills": ["Play one season of league matches and track your average.", "Practise doubles play with a partner."],
+      "mastery": "You complete a league season with a winning singles record.",
+      "mistakes": ["Distracting opponents.", "Ignoring your partner in doubles."]
+    },
+    {
+      "id": "double-top-routine", "name": "Reliable Doubles Under Pressure", "tier": 4, "requires": ["match-pressure", "doubles-finishing"], "hours": 20,
+      "summary": "Hit the winning double with a routine that holds up in tight matches.",
+      "steps": ["Use a pre-throw routine for the checkout dart.", "Select your best double for finishing.", "Switch the angle from the oche to improve the view.", "Practise with live legs where you must hit a double to win."],
+      "drills": ["Take 100 doubles darts at the end of each practice, writing hits.", "Aim for 30 percent on your favourite double."],
+      "mastery": "You hit 30 percent of attempts at a favourite double over 100 attempts.",
+      "mistakes": ["Throwing too fast.", "Aiming at the wire."]
+    },
+    {
+      "id": "average-80", "name": "An 80 Three-Dart Average", "tier": 5, "requires": ["average-60", "double-top-routine"], "hours": 120,
+      "summary": "Strong club-standard scoring, with regular 180s and consistent trebles.",
+      "steps": ["Hit trebles on roughly 40 percent of throws.", "Finish legs in 18 to 21 darts.", "Maintain a stable stance and routine.", "Track statistics monthly."],
+      "drills": ["Play 20 legs of 501 recording averages.", "Practise 100 darts at the treble 20 every day."],
+      "mastery": "You hold an 80+ three-dart average over a 20-leg session.",
+      "mistakes": ["Overthinking the throw.", "Skipping practice on finishing."]
+    },
+    {
+      "id": "tournament-darts", "name": "Tournament Darts", "tier": 5, "requires": ["league-play", "average-60"], "hours": 60,
+      "summary": "Enter open tournaments with a formal format and sustain performance.",
+      "steps": ["Enter an open or county event.", "Warm up with 30 minutes of throws.", "Keep a steady pace between legs.", "Record each match for review."],
+      "drills": ["Play a practice tournament of 5 matches in a day.", "Review a match video and note rushed throws."],
+      "mastery": "You win at least one round in an open tournament.",
+      "mistakes": ["Arriving without a warm-up.", "Changing darts mid-event."]
+    },
+    {
+      "id": "nine-dart-concept", "name": "Understanding the Nine-Dart Finish", "tier": 5, "requires": ["high-checkouts", "average-60"], "hours": 30,
+      "summary": "The perfect leg: 501 in nine darts, with typical route T20 x6, T19 x2 and D12 or T20 x6, T17 and T18 and D18.",
+      "steps": ["Learn standard route: T20 six times to leave 141, then T20, T19, D12.", "Learn alternatives with the treble 19 or 17.", "Practise the last three darts with 141 repeatedly.", "Accept that most players never hit one."],
+      "drills": ["Play 50 legs aiming for a 12-dart finish or less.", "Practise 141 with three darts."],
+      "mastery": "You finish a leg in 15 darts or fewer in practice.",
+      "mistakes": ["Throwing at nine-dart routes when losing a leg.", "Counting on luck."]
+    }
+  ]
+}

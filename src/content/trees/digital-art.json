@@ -1,0 +1,173 @@
+{
+  "hobby": "digital-art",
+  "nodes": [
+    {
+      "id": "tablet-setup", "name": "Tablet and Software Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Get your tablet, pen and painting app working comfortably before you try to make art with them.",
+      "steps": ["Install the tablet driver if it is a pen tablet, and map the active area to your screen proportions.", "Pick one app, such as Krita (free), Procreate, Clip Studio Paint or Photoshop, and stay with it for a while.", "Set pressure sensitivity to feel natural and turn on stroke stabilisation at a low value.", "Create a canvas at 3000 by 2000 px or similar, at 300 ppi, in RGB."],
+      "drills": ["Draw 20 lines, 20 circles and 20 curves at varying pressure.", "Fill a page with continuous loops and check the line smoothness."],
+      "mastery": "You can draw a controlled, smooth line of varying thickness in your app without looking at your hand.",
+      "mistakes": ["Switching apps every week.", "Working at a tiny canvas size.", "Leaving the tablet area stretched, which distorts circles."]
+    },
+    {
+      "id": "posture-ergonomics", "name": "Posture and Wrist Care", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Long sessions with a stylus can cause wrist, shoulder and eye strain. Setting up well prevents repetitive strain injury.",
+      "steps": ["Sit with feet flat, back supported and the screen at eye level, about an arm's length away.", "Keep your wrist straight and draw from the elbow and shoulder as well as the fingers.", "Take a 5-minute break every 30-45 minutes and look at something far away every 20 minutes.", "Stop if you feel numbness, tingling or sharp pain, and see a professional if it persists."],
+      "drills": ["Set a repeating timer for breaks during every session for a week.", "Do a short wrist and shoulder stretch set after each session."],
+      "mastery": "You have a set-up and break routine you follow, and your hands and eyes feel fine after a 2-hour session.",
+      "mistakes": ["Gripping the stylus too tightly.", "Working through pain.", "Drawing with the screen too low or too bright."]
+    },
+    {
+      "id": "line-and-shape", "name": "Line, Shape and Basic Forms", "tier": 1, "requires": ["tablet-setup"], "hours": 8,
+      "summary": "Drawing is the base of digital painting. Simple forms such as cubes, spheres and cylinders train you to see structure.",
+      "steps": ["Draw ghosted lines: practise the stroke in the air, then commit in one motion.", "Draw boxes, spheres and cylinders in different orientations.", "Use a light layer for construction and a new layer for clean lines.", "Zoom out often and rotate the canvas to draw comfortably."],
+      "drills": ["Draw 30 boxes in different perspectives.", "Draw a still-life object using only basic forms."],
+      "mastery": "You can draw a convincing cube, sphere and cylinder from imagination in three different angles, with confident lines.",
+      "mistakes": ["Short, scratchy strokes.", "Drawing only at 100 percent zoom.", "Avoiding rotating the canvas."]
+    },
+    {
+      "id": "layers-and-tools", "name": "Layers, Selections and Undo Habits", "tier": 1, "requires": ["tablet-setup"], "hours": 4,
+      "summary": "Layers, blend modes and masks give digital painting its flexibility, but only if they are used deliberately.",
+      "steps": ["Separate sketch, flats, shading and details onto named layers.", "Use layer masks instead of the eraser to keep changes reversible.", "Learn clipping masks, alpha lock and the basic blend modes: multiply, screen, overlay.", "Learn the keyboard shortcuts for undo, brush size and colour picker."],
+      "drills": ["Paint a simple object with at least four named layers.", "Change the object's colour using only layer adjustments and masks."],
+      "mastery": "You can complete a small painting with organised, named layers and recolour it without repainting.",
+      "mistakes": ["Painting everything on one layer.", "Unnamed layers called Layer 47.", "Erasing instead of masking."]
+    },
+    {
+      "id": "value-study", "name": "Value and Greyscale Studies", "tier": 1, "requires": ["line-and-shape"], "hours": 8,
+      "summary": "Value, meaning light and dark, carries a painting more than colour does. Learn to see it before adding colour.",
+      "steps": ["Squint at a photo and reduce it to three values: light, mid and dark.", "Paint a simple sphere with a core shadow, a light side and a cast shadow.", "Paint 5-minute greyscale studies of photos using a hard round brush.", "Check by desaturating your work to see that it reads."],
+      "drills": ["Do ten 10-minute greyscale studies of photographs.", "Paint a sphere in five lighting directions."],
+      "mastery": "You can paint a simple object in greyscale with a believable light source and clear form in under 20 minutes.",
+      "mistakes": ["Using mid-values only.", "Making shadows pure black.", "Ignoring the cast shadow."]
+    },
+    {
+      "id": "colour-theory-digital", "name": "Colour Theory for Painters", "tier": 2, "requires": ["value-study", "layers-and-tools"], "hours": 10,
+      "summary": "Digital colour is chosen by hue, saturation and brightness. Limited palettes and temperature shifts create harmony.",
+      "steps": ["Learn the HSB model and use it to choose colours.", "Build a limited palette of 4-6 colours from a photo or colour wheel.", "Shift shadows to cooler and highlights to warmer tones, or the reverse, for temperature contrast.", "Use colour-adjustment layers such as hue/saturation to test alternatives."],
+      "drills": ["Paint the same simple scene in three different palettes.", "Colour a greyscale study using a gradient map and then by hand."],
+      "mastery": "You can paint a scene with a limited palette in which the light and shadow temperatures are different and consistent.",
+      "mistakes": ["Using maximum saturation everywhere.", "Picking colours straight from the swatch without relating them.", "Ignoring the colour of the light."]
+    },
+    {
+      "id": "brush-control", "name": "Brushes and Edge Control", "tier": 2, "requires": ["layers-and-tools", "value-study"], "hours": 10,
+      "summary": "Hard and soft edges, texture and brush choice make a painting feel handmade rather than airbrushed.",
+      "steps": ["Learn to use a small set of brushes: a hard round, a soft round, a textured brush and a blender.", "Vary pressure, opacity and flow instead of switching brushes constantly.", "Use hard edges at the focal point and soft edges away from it.", "Avoid over-blending, which makes surfaces look plastic."],
+      "drills": ["Paint a sphere, a cube and a cylinder using only two brushes.", "Paint a rock with hard, soft and lost edges."],
+      "mastery": "You can paint a textured object where edges are clearly varied for effect, using no more than three brushes.",
+      "mistakes": ["Using soft airbrush for everything.", "Downloading dozens of brushes and learning none.", "Smoothing out all brush marks."]
+    },
+    {
+      "id": "perspective-and-anatomy", "name": "Perspective and Figure Basics", "tier": 2, "requires": ["line-and-shape"], "hours": 15,
+      "summary": "Believable scenes and characters rely on perspective and simplified anatomy, which you can learn through short studies.",
+      "steps": ["Learn one-, two- and three-point perspective, with a horizon line and vanishing points.", "Use your app's perspective guides at first, then draw without them.", "Draw the figure with gesture lines, then simple volumes such as a ribcage, pelvis and cylinders for limbs.", "Do timed gesture drawings of reference photos, 30 seconds to 2 minutes each."],
+      "drills": ["Draw a street in two-point perspective from imagination.", "Do 20 one-minute gesture poses."],
+      "mastery": "You can draw a box-based room in correct two-point perspective and a figure in a dynamic pose, with proportions broadly right.",
+      "mistakes": ["Horizon line placed arbitrarily.", "Stiff, symmetrical figures.", "Copying reference without understanding structure."]
+    },
+    {
+      "id": "reference-and-ethics", "name": "Reference, Copyright and AI Ethics", "tier": 2, "requires": ["tablet-setup"], "hours": 3,
+      "summary": "Using references is normal, but tracing and copying others' work can breach copyright and trust. Credit and clear sourcing matter.",
+      "steps": ["Take your own photos or use public domain and licensed references.", "Use references to learn, then change the composition, rather than copying.", "Do not trace others' art and present it as your own.", "Be open about any AI tools used in your process and follow platform rules."],
+      "drills": ["Build a reference folder with sources noted.", "Redraw a reference with a different pose and lighting."],
+      "mastery": "You keep a record of reference sources for every finished work and can explain how your piece differs from them.",
+      "mistakes": ["Tracing popular artists' work for posts.", "Using unlicensed images in commercial work.", "Not crediting sources."]
+    },
+    {
+      "id": "lighting-and-form", "name": "Lighting and Rendering Form", "tier": 3, "requires": ["colour-theory-digital", "brush-control"], "hours": 20,
+      "summary": "Rendering form means describing light with its highlight, light, halftone, core shadow, reflected light and cast shadow.",
+      "steps": ["Study the light zones on a simple sphere using a single light.", "Apply them to more complex objects such as a head or a fruit still life.", "Add reflected light and subsurface scattering for skin.", "Compare hard and soft lighting setups."],
+      "drills": ["Paint the same object under three lighting set-ups.", "Paint a portrait study in grayscale and then in colour."],
+      "mastery": "You can paint a head or a still life with a single light source, showing all the light zones and a believable cast shadow.",
+      "mistakes": ["Highlights too bright everywhere.", "Forgetting reflected light.", "Different light directions in the same painting."]
+    },
+    {
+      "id": "composition-design", "name": "Composition and Storytelling", "tier": 3, "requires": ["value-study", "perspective-and-anatomy"], "hours": 20,
+      "summary": "Composition places the focal point, leads the eye and tells the story. Strong thumbnails prevent hours of wasted rendering.",
+      "steps": ["Thumbnail at least six compositions in small black, white and grey shapes.", "Choose a focal point and use contrast, colour and edges to emphasise it.", "Use leading lines, framing and the rule of thirds as tools, not rules.", "Check the silhouette and the value structure at thumbnail size."],
+      "drills": ["Do 12 thumbnails for a single idea and pick one.", "Paint a scene in three values with a clear focal point."],
+      "mastery": "You can build a finished illustration from thumbnails whose focal point is clear even when the image is shrunk to postage-stamp size.",
+      "mistakes": ["Starting to render without a plan.", "Equal contrast everywhere.", "Placing the subject in the dead centre by default."]
+    },
+    {
+      "id": "character-portrait", "name": "Characters and Portraits", "tier": 3, "requires": ["lighting-and-form", "perspective-and-anatomy"], "hours": 25,
+      "summary": "Painting a face or full character combines anatomy, expression, costume and light into one believable subject.",
+      "steps": ["Block the head with the Loomis-style ball-and-plane construction.", "Place facial features by proportion, then check by flipping the canvas.", "Paint skin with varied temperature rather than a single flat colour.", "Add costume, accessories and a hint of personality."],
+      "drills": ["Paint 10 portrait studies from reference in 45 minutes each.", "Design one character with three expressions."],
+      "mastery": "You can paint a portrait from reference that has recognisable likeness and consistent lighting, with eyes, nose and mouth correctly placed.",
+      "mistakes": ["Eyes too high on the head.", "Flat, single-hue skin.", "Never flipping the canvas to check."]
+    },
+    {
+      "id": "environment-painting", "name": "Environments and Atmosphere", "tier": 3, "requires": ["composition-design", "colour-theory-digital"], "hours": 25,
+      "summary": "Environments need depth, scale and mood, created through atmospheric perspective, silhouette and light.",
+      "steps": ["Divide the scene into foreground, midground and background.", "Lighten and cool the distant elements to create depth.", "Use large shapes first and add detail near the focal point only.", "Add figures or objects for scale and a light source for mood."],
+      "drills": ["Paint a landscape in 60 minutes using only large shapes.", "Paint the same scene at dawn, noon and night."],
+      "mastery": "You can paint a landscape or interior with clear depth, scale and mood in a single session of under 3 hours.",
+      "mistakes": ["Same detail level across the whole image.", "No scale reference.", "Painting everything at equal saturation."]
+    },
+    {
+      "id": "workflow-speed", "name": "Efficient Workflow", "tier": 3, "requires": ["layers-and-tools", "brush-control"], "hours": 12,
+      "summary": "A consistent process, shortcuts and custom tools let you finish more work with less fatigue.",
+      "steps": ["Define your usual stages: thumbnails, sketch, flats, shading, detail and polish.", "Set up custom shortcuts and a brush palette.", "Save a template with your preferred canvas and layer set-up.", "Time-limit studies so you finish more of them."],
+      "drills": ["Complete five 1-hour paintings with the same process.", "Time how long each stage takes and adjust."],
+      "mastery": "You can complete a polished illustration within a time limit you set in advance, using your standard process.",
+      "mistakes": ["Perfecting the sketch forever.", "Hunting for tools mid-painting.", "Never finishing pieces."]
+    },
+    {
+      "id": "style-development", "name": "Developing a Personal Style", "tier": 4, "requires": ["character-portrait", "environment-painting", "workflow-speed"], "hours": 40,
+      "summary": "A recognisable style emerges from repeated choices in shape language, colour, edges and subject, not from imitation.",
+      "steps": ["List what you enjoy painting and what you admire in other artists.", "Produce 20 pieces within a loose theme and compare them.", "Identify recurring choices, then deliberately emphasise them.", "Ask for outside feedback on what is distinctive."],
+      "drills": ["Paint the same subject in three style variations and pick one.", "Make a series of 6 images with a unified look."],
+      "mastery": "You have a series of at least six images that others see as obviously by the same hand.",
+      "mistakes": ["Copying a single popular artist.", "Changing style with every piece.", "Forcing a style before mastering fundamentals."]
+    },
+    {
+      "id": "advanced-rendering", "name": "Advanced Materials and Rendering", "tier": 4, "requires": ["lighting-and-form", "environment-painting"], "hours": 40,
+      "summary": "Different materials such as metal, glass, fabric and water need their own treatment of highlights, reflection and texture.",
+      "steps": ["Study each material from photographic reference.", "Identify how it handles specular highlights, reflection and transparency.", "Paint a sphere in each material before putting it into a scene.", "Use texture overlays sparingly and paint over them."],
+      "drills": ["Paint a still life with metal, glass and cloth.", "Paint a wet surface with reflection."],
+      "mastery": "You can paint a scene with at least three different materials that read convincingly under the same light.",
+      "mistakes": ["Applying the same highlight to every surface.", "Pasting textures without painting over.", "Making metals low-contrast."]
+    },
+    {
+      "id": "digital-print-export", "name": "Export, Colour Management and Print", "tier": 4, "requires": ["workflow-speed", "colour-theory-digital"], "hours": 10,
+      "summary": "Art looks different across screens and print, so know your colour profile, resolution and file formats.",
+      "steps": ["Work in sRGB for the web and understand when to convert to CMYK for print.", "Keep a layered master file and export flattened copies.", "Export at 300 ppi at the final print size.", "Order a test print and compare with your screen."],
+      "drills": ["Export one piece in three formats for web, print and a thumbnail.", "Order a sample print and note colour shifts."],
+      "mastery": "You can deliver a print-ready file whose printed colours match the screen closely enough that you are satisfied.",
+      "mistakes": ["Uploading huge unoptimised files online.", "Printing at 72 ppi.", "Overwriting the layered master."]
+    },
+    {
+      "id": "project-series", "name": "Finishing a Project Series", "tier": 4, "requires": ["style-development", "composition-design"], "hours": 50,
+      "summary": "A cohesive set of finished pieces, such as a comic page, a card set or a poster series, shows endurance and consistency.",
+      "steps": ["Define the scope: number of pieces, size, theme and deadline.", "Create a style guide of palette, line weight and brush set.", "Produce pieces in batches, reviewing consistency after each.", "Finish and publish the series."],
+      "drills": ["Complete a 4-piece series in one month.", "Compare the first and last piece for consistency."],
+      "mastery": "You have completed and shared a series of at least four pieces with a consistent palette and treatment.",
+      "mistakes": ["Over-scoping the project.", "Dropping the style guide.", "Abandoning the project when bored."]
+    },
+    {
+      "id": "portfolio-and-audience", "name": "Portfolio and Audience", "tier": 5, "requires": ["project-series", "digital-print-export"], "hours": 50,
+      "summary": "Sharing your best work and building an audience requires selection, consistency and healthy habits.",
+      "steps": ["Curate 8-12 of your strongest pieces and remove weaker ones.", "Choose one or two platforms and post on a regular schedule.", "Add process shots and short captions explaining choices.", "Respond to constructive feedback and ignore harassment."],
+      "drills": ["Publish a portfolio with 10 pieces.", "Post consistently for 8 weeks and note which work gets the best response."],
+      "mastery": "You maintain a public portfolio of at least 10 curated pieces, updated regularly for at least 3 months.",
+      "mistakes": ["Posting everything.", "Watermarking so heavily that it ruins the work.", "Chasing trends over improvement."]
+    },
+    {
+      "id": "commissions-business", "name": "Commissions and Business", "tier": 5, "requires": ["portfolio-and-audience", "reference-and-ethics"], "hours": 40,
+      "summary": "Taking paid work involves pricing, contracts, usage rights and deadlines.",
+      "steps": ["Set prices by time, complexity and usage rights.", "Write a commission sheet listing what is included and what costs extra.", "Take a deposit and give a limited number of revisions.", "Deliver on time and keep records for tax."],
+      "drills": ["Write a commission sheet and quote.", "Complete one paid or practice commission from brief to delivery."],
+      "mastery": "You have completed a paid or simulated commission with a written agreement, a deposit, revisions and a final delivery.",
+      "mistakes": ["No written terms.", "Underpricing.", "Delivering full commercial rights by accident."]
+    },
+    {
+      "id": "mastery-pieces", "name": "Masterwork and Specialisation", "tier": 5, "requires": ["advanced-rendering", "style-development", "portfolio-and-audience"], "hours": 100,
+      "summary": "A masterwork is a large, fully resolved piece in your chosen specialism, such as concept art, illustration or character design.",
+      "steps": ["Choose a specialism and study the best work in it.", "Plan the piece with research, thumbnails, colour studies and a value pass.", "Work in stages and take regular critiques.", "Polish and document the process."],
+      "drills": ["Complete one large piece at 4000 px or more over several weeks.", "Do three critique rounds with experienced artists."],
+      "mastery": "You have completed a large, fully rendered piece that experienced artists judge to be of professional quality, with a documented process.",
+      "mistakes": ["Skipping planning for a large piece.", "Overworking details and losing the focal point.", "Avoiding critique."]
+    }
+  ]
+}
