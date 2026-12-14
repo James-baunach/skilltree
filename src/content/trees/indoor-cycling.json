@@ -1,0 +1,149 @@
+{
+  "hobby": "indoor-cycling",
+  "nodes": [
+    {
+      "id": "bike-fit", "name": "Bike Fit and Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up saddle, bars and cleats so you can ride comfortably and avoid knee and back pain.",
+      "steps": ["Set the saddle height so your knee has a slight bend of about 25 to 30 degrees at the bottom of the pedal stroke.", "Adjust saddle fore-aft so your knee sits over the pedal axle when the cranks are horizontal.", "Set handlebar height at or slightly above saddle level for comfort, then adjust reach so your elbows stay soft.", "Clip into cycling shoes or use cages and check that your knees track straight over your toes."],
+      "drills": ["Ride 20 minutes and adjust one setting at a time, noting the change in a log.", "Note any pain after each ride and fix it before the next one."],
+      "mastery": "You can ride 45 minutes with no numbness, knee pain or back ache, and your setup measurements are written down for next time.",
+      "mistakes": ["Setting the saddle too low.", "Gripping the bars hard.", "Changing everything at once.", "Ignoring a sore knee."]
+    },
+    {
+      "id": "pedal-stroke", "name": "Smooth Pedal Stroke", "tier": 1, "requires": ["bike-fit"], "hours": 3,
+      "summary": "Pedal in smooth circles rather than stomping, so you waste less energy and spare your knees.",
+      "steps": ["Think of scraping mud off the shoe at the bottom of the stroke and pulling slightly through the back.", "Keep your ankles relaxed and heels slightly lower than toes at the top.", "Spin at a cadence of 80 to 100 rpm on light resistance.", "Practise single-leg pedalling for 30 seconds per leg with the other foot resting aside."],
+      "drills": ["Do 5 x 30 second single-leg drills per leg on a light gear with a 1 minute recovery.", "Ride 10 minutes at 90 rpm with steady resistance and a quiet upper body."],
+      "mastery": "You can hold 90 rpm for 10 minutes with the bounce in the saddle gone and no rocking hips.",
+      "mistakes": ["Bouncing in the saddle.", "Mashing a heavy gear at low cadence.", "Tensing the shoulders and neck.", "Pointing the toes down at the bottom."]
+    },
+    {
+      "id": "resistance-cadence", "name": "Resistance and Cadence", "tier": 1, "requires": ["bike-fit"], "hours": 3,
+      "summary": "Use resistance and cadence together to control how hard each ride feels.",
+      "steps": ["Learn your bike's resistance knob or gears and the numbers on the console, so you can repeat a setting.", "Add resistance until cadence falls to 60 to 70 rpm to feel climbing effort.", "Reduce resistance for flat spinning at 90 to 110 rpm, keeping your hips still.", "Use the console or app to monitor cadence and keep it within 5 rpm of the target."],
+      "drills": ["Do 5 x 2 minutes at 70 rpm heavy with 2 minutes light between each.", "Do 10 minutes at 100 rpm with enough resistance to keep your hips still."],
+      "mastery": "You can hold a target cadence within 5 rpm for 5 minutes while changing resistance on request.",
+      "mistakes": ["Grinding at low rpm.", "Spinning with no resistance.", "Ignoring the cadence readout.", "Adding resistance and forgetting to adjust your seat position."]
+    },
+    {
+      "id": "effort-zones", "name": "Heart Rate and Effort Zones", "tier": 1, "requires": ["pedal-stroke"], "hours": 4,
+      "summary": "Use heart rate or perceived exertion to match effort to the goal of each session.",
+      "steps": ["Estimate your max heart rate from a hard test or 220 minus age, and find five zones as percentages of it.", "Use the talk test: zone 2 means you can speak in full sentences without gasping.", "Wear a chest strap for accuracy, as wrist sensors lag during intervals.", "Record time in each zone weekly and aim for most of it to be easy."],
+      "drills": ["Do a 30 minute ride in zone 2 and note your average heart rate for each 10 minutes.", "Do 5 x 1 minute in zone 4 with 2 minutes easy recovery between efforts."],
+      "mastery": "You can ride 30 minutes in zone 2 with a heart rate drift under 5 percent from the first half to the second.",
+      "mistakes": ["Riding every session hard.", "Trusting loose wrist sensors during intervals.", "Ignoring hydration and fans.", "Using a formula maximum as if it were exact."]
+    },
+    {
+      "id": "first-class", "name": "Your First Class or Workout", "tier": 1, "requires": ["resistance-cadence"], "hours": 3,
+      "summary": "Follow a guided class or app ride at your own pace without burning out, and learn the common formats.",
+      "steps": ["Arrive 10 minutes early so the instructor can help you set up your bike and cleats.", "Treat the resistance cues as suggestions and choose a level where you can keep your form.", "Sit for most of the ride, then try short standing sections with a light grip.", "Bring a bottle and a towel, and drink every 10 minutes."],
+      "drills": ["Complete a 30 minute beginner class, staying seated for all of it except two 30 second stands.", "Ride a 20 minute app workout and stay within your zone 2 to 3 range."],
+      "mastery": "You can complete a 30 minute class at your own pace and stay seated for the whole ride with steady breathing.",
+      "mistakes": ["Matching the instructor's resistance too early.", "Ignoring pain in knees or wrists.", "Skipping the warm-up.", "Forgetting water and a towel."]
+    },
+    {
+      "id": "standing-climbing", "name": "Standing and Climbing", "tier": 2, "requires": ["resistance-cadence"], "hours": 6,
+      "summary": "Ride out of the saddle and simulate hills, which adds variety and trains the legs differently.",
+      "steps": ["Stand by shifting your weight over the cranks, keeping a slight bend in your elbows and a light grip.", "Add enough resistance to bring cadence to 60 to 70 rpm so the bike does not bounce.", "Hold the climb position for 30 seconds at first, then sit and spin to recover.", "Alternate seated and standing climbs every 1 to 2 minutes and keep your hips over the pedals."],
+      "drills": ["Do 6 x 1 minute standing climbs at 65 rpm with 1 minute seated recovery.", "Do a 10 minute climb alternating 2 minutes seated and 1 minute standing."],
+      "mastery": "You can hold a standing climb for 2 minutes at 60 to 70 rpm without losing control or rocking the bike.",
+      "mistakes": ["Standing with a locked, heavy grip.", "Using too little resistance, so you bounce.", "Pushing your hips too far back.", "Standing the whole climb and burning out early."]
+    },
+    {
+      "id": "interval-sessions", "name": "Interval Sessions", "tier": 2, "requires": ["effort-zones"], "hours": 8,
+      "summary": "Alternate hard and easy efforts for fitness gains much faster than steady riding alone.",
+      "steps": ["Start with a 10 minute warm-up that builds from zone 1 to zone 3 with two 20 second spin-ups.", "Do hard efforts of 1 to 3 minutes at zone 4 with equal or longer recovery in zone 1.", "Keep the last interval within 5 percent of the first by not overshooting early.", "Cool down for 5 to 10 minutes and note how you felt in a log."],
+      "drills": ["Do 6 x 2 minutes at zone 4 with 2 minutes easy recovery, once a week for 3 weeks.", "Do 8 x 30 seconds hard and 30 seconds easy as a short session on a busy day."],
+      "mastery": "You can finish 6 x 2 minute intervals with the last within 5 percent of the first one's average power or heart rate.",
+      "mistakes": ["Starting the first interval too hard.", "Skipping the warm-up.", "Not recovering easily between efforts.", "Doing intervals on consecutive days."]
+    },
+    {
+      "id": "smart-trainer", "name": "Smart Trainer and Apps", "tier": 2, "requires": ["first-class"], "hours": 6,
+      "summary": "Connect a trainer to apps for structured workouts and automatic resistance control.",
+      "steps": ["Set up the trainer on a stable mat with a fan, and connect via Bluetooth or ANT+ using the app's pairing screen.", "Calibrate with a spin-down before each session if the trainer recommends it.", "Use ERG mode so the trainer holds a set wattage, and keep cadence at 85 to 95 rpm.", "Try free-ride mode with simulated gradient for hills."],
+      "drills": ["Complete a 45 minute structured workout in ERG mode at 55 to 75 percent of your estimated FTP.", "Ride a 20 minute virtual route in simulation mode, shifting gears to maintain 85 rpm."],
+      "mastery": "You can complete a 45 minute structured workout in ERG mode with power within 5 percent of target throughout.",
+      "mistakes": ["Skipping the spin-down calibration.", "Riding without a fan or a towel.", "Spinning too slowly in ERG mode.", "Forgetting the trainer tire pressure and skewer tightness."]
+    },
+    {
+      "id": "ftp-test", "name": "FTP Test and Power", "tier": 2, "requires": ["interval-sessions"], "hours": 6,
+      "summary": "Find your functional threshold power, the number all your training zones are built on.",
+      "steps": ["Warm up for 20 minutes including 3 x 1 minute hard efforts and a 5 minute all-out effort, then recover 10 minutes.", "Do a steady 20 minute maximal effort, pacing evenly rather than sprinting at the start.", "Take 95 percent of your 20 minute average power as your FTP.", "Enter FTP in your app and set the power zones that follow."],
+      "drills": ["Practise 10 minutes of evenly paced threshold riding once before your test.", "Do a ramp test as an alternative, taking 75 percent of your best 1 minute power."],
+      "mastery": "You can complete a 20 minute test with even pacing, within 3 percent of average power each 5 minute block, and set your zones.",
+      "mistakes": ["Starting the test too hard.", "Testing when tired or poorly fuelled.", "Never retesting as fitness changes.", "Mixing numbers from different trainers."]
+    },
+    {
+      "id": "sweet-spot", "name": "Sweet Spot and Threshold", "tier": 3, "requires": ["ftp-test"], "hours": 20,
+      "summary": "Build sustained power with sweet spot and threshold work, the most time-efficient intensity for fitness gains.",
+      "steps": ["Ride sweet spot at 88 to 94 percent of FTP in blocks of 10 to 20 minutes.", "Progress from 3 x 10 to 2 x 20 minutes over 4 weeks by adding 2 minutes per block.", "Ride threshold blocks at 95 to 105 percent FTP for 8 to 12 minutes with 5 minutes of recovery.", "Keep your cadence at 85 to 95 rpm and your breathing steady and controlled."],
+      "drills": ["Do 3 x 10 minutes at 90 percent FTP with 5 minutes easy, twice a week for 2 weeks.", "Do 2 x 20 minutes at 90 percent FTP with 5 minutes recovery in week 4."],
+      "mastery": "You can ride 2 x 20 minutes at 90 percent FTP with power drift under 3 percent between blocks.",
+      "mistakes": ["Riding sweet spot every day with no easy days.", "Going over the target power early.", "Skipping fuelling during blocks.", "Not retesting FTP after 6 to 8 weeks."]
+    },
+    {
+      "id": "vo2-sprints", "name": "VO2 and Sprint Work", "tier": 3, "requires": ["interval-sessions"], "hours": 15,
+      "summary": "Develop top-end power with VO2 max intervals and short sprints for punch in races and hard group rides.",
+      "steps": ["Do VO2 intervals at 110 to 120 percent of FTP for 3 to 4 minutes with equal-time recovery.", "Build to 5 x 3 minutes, aiming for the same power on every rep.", "Do 10 to 15 second all-out seated or standing sprints from 60 rpm with full recovery of 3 to 5 minutes.", "Keep the next day easy or off to recover from the high intensity."],
+      "drills": ["Do 5 x 3 minutes at 115 percent FTP with 3 minutes recovery, once a week.", "Do 6 x 12 second sprints with 4 minutes of easy spinning between them."],
+      "mastery": "You can complete 5 x 3 minute efforts at 110 to 120 percent FTP, with the last effort within 3 percent of the first.",
+      "mistakes": ["Going out too hard on the first rep.", "Cutting recovery short.", "Doing VO2 work while fatigued.", "Skipping a full warm-up before sprints."]
+    },
+    {
+      "id": "training-plan", "name": "Structured Training Plan", "tier": 3, "requires": ["sweet-spot"], "hours": 15,
+      "summary": "Follow a periodised plan that balances load and recovery so fitness builds steadily toward a goal.",
+      "steps": ["Pick a goal event or fitness target 8 to 12 weeks away and choose a plan with 3 to 5 sessions a week.", "Build for 3 weeks, then take a recovery week with about 60 percent of the previous volume.", "Keep most sessions easy at zone 2, with one or two hard sessions per week.", "Review progress each week and adjust if you are unusually tired or sore."],
+      "drills": ["Complete an 8 week plan with at least 90 percent adherence and log each ride's perceived effort.", "Do a retest of FTP at the end of week 8 and compare with your starting value."],
+      "mastery": "You can complete an 8 week plan with at least 90 percent adherence and a measurable FTP gain of 3 percent or more.",
+      "mistakes": ["Ignoring recovery weeks.", "Adding extra hard rides to the plan.", "Skipping the easy days.", "Changing plans every two weeks."]
+    },
+    {
+      "id": "virtual-racing", "name": "Virtual Racing", "tier": 3, "requires": ["smart-trainer", "ftp-test"], "hours": 15,
+      "summary": "Race on a virtual platform against riders around the world, learning pack dynamics and race pacing safely.",
+      "steps": ["Enter a category race that matches your FTP in watts per kilo and read the rules about weigh-ins and verification.", "Warm up for 15 minutes, with 2 to 3 efforts at race intensity, finishing 5 minutes before the start.", "Stay in the draft during the first half and conserve energy, then use the final kilometres for attacks.", "Use a heart rate monitor and power meter that are accurate and calibrated."],
+      "drills": ["Race 4 events of 30 minutes, noting your average power and position in the pack for each.", "Do 3 practice starts with a 60 second effort at 130 percent FTP, then settle into a draft."],
+      "mastery": "You can finish a 30 minute virtual race in the middle of your category with a legal, verified setup.",
+      "mistakes": ["Going out too hard in the first minute.", "Entering a category above your level.", "Racing with an uncalibrated trainer.", "Forgetting a fan and drink bottle."]
+    },
+    {
+      "id": "race-craft", "name": "Pacing and Race Craft", "tier": 4, "requires": ["virtual-racing", "vo2-sprints"], "hours": 25,
+      "summary": "Use pacing, drafting and tactics to race smarter, including time trials and points races.",
+      "steps": ["Plan a time trial with a power target for each third of the course, with the final third slightly higher than the first.", "Learn to read the bunch, spot surges and bridge gaps with 20 to 30 second efforts at 150 percent FTP.", "Use drafting to save 20 to 30 percent of your power, and know when to take your turn at the front.", "Practise the finish: sprint from 200 m out and hold 110 percent of your best 15 second power."],
+      "drills": ["Ride 3 time trials of 20 minutes, aiming for each within 3 percent of your planned average power.", "Do 6 attack-and-bridge efforts of 30 seconds in a group race or a structured session."],
+      "mastery": "You can finish a 20 minute time trial within 3 percent of your plan, and win or place in a points race of your category at least once.",
+      "mistakes": ["Burning matches early in a race.", "Hiding in the pack with no plan for the finish.", "Ignoring the course profile and gradient.", "Following every attack."]
+    },
+    {
+      "id": "coaching-data", "name": "Power Data Analysis", "tier": 4, "requires": ["training-plan"], "hours": 20,
+      "summary": "Analyse your files to measure fitness, fatigue and progress, and use them to set targets that are realistic.",
+      "steps": ["Learn normalised power, intensity factor and training stress score, and what they say about a ride.", "Read your power curve for 5 second, 1 minute, 5 minute and 20 minute bests, and compare with category norms.", "Track chronic training load, acute load and form in a platform such as TrainingPeaks or intervals.icu.", "Use trends to set the next 6 week target and adjust the plan around it."],
+      "drills": ["Review 10 past rides and write down the normalised power, TSS and a one-line summary of each.", "Build a 6 week plan with weekly TSS targets that rise by no more than 5 to 8 percent per week."],
+      "mastery": "You can explain your power curve and training load, and set 3 evidence-based targets for the next block, with a plan to test them.",
+      "mistakes": ["Chasing TSS numbers with no recovery.", "Reading single rides as trends.", "Using stale FTP for calculations.", "Comparing numbers across different power meters."]
+    },
+    {
+      "id": "outdoor-transfer", "name": "Transfer to Road or Triathlon", "tier": 4, "requires": ["race-craft"], "hours": 30,
+      "summary": "Take indoor fitness outdoors by adding bike handling, wind, cornering and fuelling skills trainers do not teach.",
+      "steps": ["Start on a quiet road or a closed course and practise braking, cornering and riding in a straight line.", "Learn group riding etiquette: hand signals, pointing out hazards, rotating at the front and holding a wheel.", "Use your indoor power numbers as pacing targets, adding 5 to 10 percent for wind and terrain.", "Practise eating and drinking on the bike, aiming for 60 to 90 grams of carbohydrate per hour on rides longer than 2 hours."],
+      "drills": ["Ride 3 outdoor rides of 60 to 90 minutes with a group, focusing on holding a wheel within 50 cm.", "Complete a 100 km ride using your indoor fitness, with fuelling every 20 minutes."],
+      "mastery": "You can complete a 100 km ride at endurance pace using your indoor fitness, fuelling properly and handling a group safely.",
+      "mistakes": ["Underestimating wind and terrain.", "Skipping a helmet and lights.", "Riding too close without handling skills.", "Not fuelling on long rides."]
+    },
+    {
+      "id": "instructor", "name": "Indoor Cycling Instructor", "tier": 5, "requires": ["coaching-data"], "hours": 50,
+      "summary": "Teach classes safely and motivate riders of different levels with clear cues, good music and a well-built profile.",
+      "steps": ["Complete a recognised certification, such as a studio's program or a national instructor course, and a first aid and CPR course.", "Build a 45 minute class profile with a 5 minute warm-up, 3 to 4 effort blocks and a 5 minute cooldown.", "Learn to cue resistance, cadence and posture, and to demonstrate bike setup for new riders.", "Match music to the effort, using 120 to 140 bpm tracks for climbs and 140 plus for sprints."],
+      "drills": ["Teach 10 practice classes to friends and gather written feedback on cues and safety.", "Write 5 different class profiles with a theme, target heart rate zones and a playlist."],
+      "mastery": "You can teach a 45 minute class with safe cues, correct bike setup for new riders, and positive feedback from at least 8 participants.",
+      "mistakes": ["Ignoring new riders' bike setup.", "Asking for dangerous moves like hovering or bouncing.", "Talking over every beat.", "Pushing all riders to the same intensity."]
+    },
+    {
+      "id": "elite-virtual", "name": "Elite Virtual Racer", "tier": 5, "requires": ["race-craft", "coaching-data"], "hours": 200,
+      "summary": "Race at a high level in leagues and series, where fitness, tactics and data discipline determine results.",
+      "steps": ["Reach 4 W/kg or more at FTP and a 5 minute power that supports your racing style.", "Join a team or league and follow a plan with 8 to 12 hours of training a week.", "Study the course profiles, key climbs and sprint points before each race, and plan your efforts.", "Use a verified trainer, power meter and weigh-in process to remain within the platform's rules."],
+      "drills": ["Race 20 events in a season, reviewing the file of each one within 24 hours.", "Complete 3 time trials of 20 to 40 minutes at your planned power, to test your pacing."],
+      "mastery": "You can place in the top 10 in a major category race and hold a power profile that is verified by the platform.",
+      "mistakes": ["Overtraining with no recovery.", "Ignoring fuelling and sleep.", "Breaking verification rules.", "Racing too often with no rest weeks."]
+    }
+  ]
+}

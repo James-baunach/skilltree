@@ -1,0 +1,165 @@
+{
+  "hobby": "beekeeping",
+  "nodes": [
+    {
+      "id": "bee-biology", "name": "Honeybee Biology and the Colony", "tier": 1, "requires": [], "hours": 4,
+      "summary": "A colony is one organism of queen, workers and drones. Knowing their roles lets you read what is happening inside a hive.",
+      "steps": ["Learn the three castes and the roles of nurse, forager and guard bees.", "Study the life cycle: egg 3 days, larva 6 days, capped pupa to emergence at 16 days for a queen, 21 days for a worker, 24 for a drone.", "Read about the seasonal cycle of buildup, swarm, nectar flow, dearth and winter cluster.", "Visit an apiary and watch the entrance traffic."],
+      "drills": ["Draw the colony cycle for your region from memory.", "Spend 3 sessions of 15 minutes watching a hive entrance and note pollen colours."],
+      "mastery": "You can sketch a seasonal colony cycle and explain the role of each caste without notes.",
+      "mistakes": ["Thinking the queen rules the hive.", "Assuming all bees sting the same way.", "Confusing wasps and honeybees."]
+    },
+    {
+      "id": "allergy-and-law", "name": "Allergies, Law and Local Rules", "tier": 1, "requires": ["bee-biology"], "hours": 2,
+      "summary": "Before you buy bees, you check your allergy risk, local registration rules and neighbours.",
+      "steps": ["Ask a doctor about venom allergy testing and carry any prescribed adrenaline.", "Check your local bee registration rules, and any limits in your area.", "Tell your neighbours and place hives away from paths and play areas.", "Look up local disease notification rules, for example for American foulbrood."],
+      "drills": ["Contact your local beekeeping association to confirm the registration steps.", "Walk your site and note flight paths and any water source."],
+      "mastery": "You have completed the required registrations and know your allergy status before getting bees.",
+      "mistakes": ["Skipping an allergy check.", "Putting hives next to a neighbour's fence line.", "Ignoring registration."]
+    },
+    {
+      "id": "join-club", "name": "Join a Club and Take a Beginner Course", "tier": 1, "requires": ["bee-biology"], "hours": 8,
+      "summary": "A local association and a mentor shortcut years of mistakes. Hands-on days with experienced beekeepers matter most.",
+      "steps": ["Join a local beekeeping association and attend its meetings.", "Take a beginner course covering equipment, bees and seasons.", "Ask to shadow an experienced beekeeper at an apiary for a full season.", "Pick a hive type, usually Langstroth, National or Warré."],
+      "drills": ["Attend 4 meetings and 3 hive inspections.", "Write a question list before each hive visit."],
+      "mastery": "You have attended at least 3 live inspections and can name each hive part and tool.",
+      "mistakes": ["Buying equipment before taking a course.", "Choosing a hive type no one in your area uses.", "Relying only on videos."]
+    },
+    {
+      "id": "protective-gear", "name": "Gear, Smoker and Hive Tools", "tier": 1, "requires": ["allergy-and-law"], "hours": 3,
+      "summary": "Good protection makes you calm, which keeps the bees calm. You learn to light and keep a smoker going.",
+      "steps": ["Buy a ventilated suit or jacket with a fencing veil, gloves and closed boots.", "Light a smoker with pine needles or dry burlap and add cool smoke.", "Practise using a hive tool to pry boxes apart.", "Check suit zips and gaps and tuck trousers into boots."],
+      "drills": ["Light and keep a smoker going for 20 minutes, 3 times.", "Practise suiting up and checking each seal in under 3 minutes."],
+      "mastery": "You light a smoker, keep it lit for 20 minutes and suit up with no gaps.",
+      "mistakes": ["Using hot, white smoke that burns bees.", "Wearing dark, fuzzy clothing.", "Skipping boots or tucking in your sleeves."]
+    },
+    {
+      "id": "first-hive", "name": "Setting Up Your First Hive and Bees", "tier": 1, "requires": ["protective-gear", "join-club"], "hours": 5,
+      "summary": "Packages or nucs go in at the start of the season. A nuc, which is a small established colony, is the easiest for beginners.",
+      "steps": ["Choose a sunny, sheltered spot with morning light and a nearby water source, and set the stand 30 cm off the ground.", "Order a nucleus colony from a reputable local supplier.", "Transfer frames into your hive box calmly, keeping the brood nest together.", "Add an entrance reducer for the first weeks and feed light syrup if there is no nectar."],
+      "drills": ["Practise assembling a hive box and frames until you can do it in 15 minutes.", "Do 2 supervised installs of a nuc."],
+      "mastery": "You transfer a nuc into a hive with a mentor, with the brood frames in order and the queen safe.",
+      "mistakes": ["Setting up in deep shade or a wet spot.", "Over-feeding syrup.", "Opening the hive too often in the first week."]
+    },
+    {
+      "id": "hive-inspection", "name": "Inspection Technique", "tier": 2, "requires": ["first-hive"], "hours": 10,
+      "summary": "A calm, efficient inspection reads the colony without harming it. You open, scan and close within about 15 to 20 minutes.",
+      "steps": ["Puff smoke at the entrance, wait 30 seconds, then lift the lid and smoke across the frames.", "Remove one outer frame first to create working room, then lift each frame over the box.", "Look for eggs, larvae, capped brood, stores and the queen.", "Replace frames in their original order and return the roof gently."],
+      "drills": ["Perform 8 inspections in the first season.", "Find the queen on 3 inspections without help."],
+      "mastery": "You complete a full inspection in under 20 minutes without crushing bees, and record brood pattern and stores.",
+      "mistakes": ["Working in wind, rain or cold.", "Dropping a frame.", "Leaving the hive open too long."]
+    },
+    {
+      "id": "records-and-seasonal", "name": "Record Keeping and Seasonal Calendar", "tier": 2, "requires": ["hive-inspection"], "hours": 5,
+      "summary": "Notes turn single visits into a pattern. You track queen status, stores, brood and temperament.",
+      "steps": ["Keep a hive notebook or app with the date, weather and findings.", "Write a plan for each month, such as spring build-up and autumn feeding.", "Tag each hive with a name and record queen age.", "Review notes before each visit."],
+      "drills": ["Record 10 inspections in your notebook.", "Draw a calendar of key tasks for your area."],
+      "mastery": "You keep a complete log for 10 inspections and predict your next task from your notes.",
+      "mistakes": ["Relying on memory.", "Skipping notes when busy.", "Mixing up hives in your records."]
+    },
+    {
+      "id": "feeding-and-water", "name": "Feeding, Water and Forage", "tier": 2, "requires": ["hive-inspection"], "hours": 5,
+      "summary": "Bees need nectar and pollen. You feed syrup when stores run low and ensure a reliable water source.",
+      "steps": ["Make 1:1 sugar syrup for spring and 2:1 for autumn, using plain white sugar only.", "Use a top or frame feeder, and keep feeding away from robbers.", "Provide a shallow water source with floating stones.", "Plant bee-friendly flowers or note local forage."],
+      "drills": ["Mix syrup at 2 ratios and label each.", "Weigh a hive's stores once a month."],
+      "mastery": "You identify when your hive needs feeding and give the correct syrup concentration.",
+      "mistakes": ["Using honey from unknown sources, which can carry disease.", "Leaving syrup spills that cause robbing.", "Feeding during a nectar flow."]
+    },
+    {
+      "id": "swarm-management", "name": "Swarm Prevention and Control", "tier": 3, "requires": ["hive-inspection", "records-and-seasonal"], "hours": 10,
+      "summary": "Swarming is natural reproduction. In spring you check for queen cells and give the colony space.",
+      "steps": ["Inspect every 7 days in swarm season, looking for queen cells on the bottom of frames.", "Add supers for space before the colony is crowded.", "Do an artificial swarm or split if there are queen cells.", "Check a captured swarm calmly and safely."],
+      "drills": ["Do weekly inspections for 8 weeks.", "Run one split with a mentor."],
+      "mastery": "You identify queen cells, and perform a split that creates a queenright new colony.",
+      "mistakes": ["Cutting all the queen cells without a plan.", "Waiting too long to add space.", "Ignoring a capped queen cell."]
+    },
+    {
+      "id": "pests-and-disease", "name": "Varroa, Pests and Brood Diseases", "tier": 3, "requires": ["hive-inspection"], "hours": 12,
+      "summary": "Varroa mites are the main threat. You monitor and treat on schedule, and recognise brood diseases.",
+      "steps": ["Do an alcohol wash or sugar roll to count mites per 300 bees.", "Treat with an approved product according to the label and season.", "Learn the signs of chalkbrood, European foulbrood and American foulbrood.", "Report notifiable diseases to the authority."],
+      "drills": ["Do 6 mite counts across a season.", "Study photos of 5 diseases and match them to symptoms."],
+      "mastery": "You perform a mite count and choose a treatment based on the result and label.",
+      "mistakes": ["Using unapproved chemicals.", "Skipping monitoring.", "Treating during a honey flow."]
+    },
+    {
+      "id": "queen-management", "name": "Queen Finding, Marking and Requeening", "tier": 3, "requires": ["swarm-management"], "hours": 10,
+      "summary": "A queen decides the colony's strength. You learn to find her, mark her and replace her when needed.",
+      "steps": ["Scan frames in sections, looking for a long abdomen and a retinue.", "Use a queen cage and a marking pen of the right colour for the year.", "Order a mated queen and introduce her in a cage after 24 hours of queenlessness.", "Check acceptance after a week."],
+      "drills": ["Find the queen in 5 inspections.", "Mark 2 queens under mentor supervision."],
+      "mastery": "You locate a queen within 5 minutes, and introduce a new one with successful acceptance.",
+      "mistakes": ["Squeezing the queen.", "Releasing her too soon.", "Introducing into a queenright hive."]
+    },
+    {
+      "id": "honey-harvest", "name": "Honey Harvest and Extraction", "tier": 3, "requires": ["feeding-and-water", "pests-and-disease"], "hours": 12,
+      "summary": "A harvest takes honey that is ripe, capped and below 18 percent moisture. Clean handling keeps it pure.",
+      "steps": ["Check that frames are at least 80 percent capped, using a refractometer if possible.", "Remove supers with a bee escape or brush, and keep them covered.", "Uncap with a knife and spin in an extractor.", "Filter, settle for 48 hours and bottle in clean jars."],
+      "drills": ["Test moisture on 10 frames.", "Extract one super and weigh the yield."],
+      "mastery": "You extract and bottle honey with moisture under 18.5 percent and a clean filter.",
+      "mistakes": ["Harvesting unripe honey, which can ferment.", "Taking all the stores before winter.", "Leaving supers open, which invites robbing."]
+    },
+    {
+      "id": "wax-and-products", "name": "Beeswax and Hive Products", "tier": 3, "requires": ["honey-harvest"], "hours": 8,
+      "summary": "Cappings and old comb produce wax you can use for candles and balms. Safe melting is essential.",
+      "steps": ["Collect cappings and rinse in clean water.", "Melt wax in a double boiler, never over direct heat, and strain through fabric.", "Pour into moulds and cool slowly.", "Make a candle, lip balm or wrap with your wax."],
+      "drills": ["Render 500 grams of clean wax in a double boiler and filter it through fabric.", "Make 3 candles or 2 lip balms and weigh the finished yield against the wax you started with."],
+      "mastery": "You render clean wax and use it to make a finished product.",
+      "mistakes": ["Heating wax over an open flame.", "Using water-damaged wax.", "Mixing in propolis residue."]
+    },
+    {
+      "id": "winter-prep", "name": "Overwintering Colonies", "tier": 4, "requires": ["pests-and-disease", "honey-harvest"], "hours": 12,
+      "summary": "Winter survival depends on stores, mite levels and a strong cluster. Prep begins in late summer.",
+      "steps": ["Reduce the entrance and add a mouse guard.", "Confirm at least 15 to 20 kg of stores for cold areas.", "Treat for mites after the harvest and before winter bees are raised.", "Insulate and ventilate the hive, without opening it in the cold."],
+      "drills": ["Heft a hive monthly in winter.", "Check the entrance for dead bees after storms."],
+      "mastery": "Your colony survives winter with enough stores and a healthy cluster in spring.",
+      "mistakes": ["Opening in cold weather.", "Sealing the hive without ventilation.", "Taking too much honey."]
+    },
+    {
+      "id": "colony-expansion", "name": "Splits, Nucs and Expansion", "tier": 4, "requires": ["queen-management", "winter-prep"], "hours": 15,
+      "summary": "Splitting your best colonies creates new hives and replaces losses. It requires timing and queen skill.",
+      "steps": ["Choose a strong colony with good temperament.", "Make a split with eggs, brood, stores and nurse bees in a nuc box.", "Let it raise a queen or give a mated one.", "Make up 2 to 3 nucs in a season."],
+      "drills": ["Make 2 splits in one season, recording the date, frames moved and queen status for each.", "Track both splits from creation to first honey or to a strong winter cluster."],
+      "mastery": "You create at least 2 new colonies that are queenright and build up for winter.",
+      "mistakes": ["Splitting a weak hive.", "Moving the nuc too close to the parent.", "Forgetting to feed the new colonies."]
+    },
+    {
+      "id": "queen-rearing", "name": "Queen Rearing and Selection", "tier": 4, "requires": ["colony-expansion"], "hours": 20,
+      "summary": "Raising your own queens from your best stock lets you improve temperament and local adaptation.",
+      "steps": ["Study grafting, Cloake boards and cell builders.", "Select breeder colonies with calm temperament, good brood and low mite counts.", "Graft young larvae into cups and place them in a queenless colony.", "Mate virgin queens in mating nucs."],
+      "drills": ["Graft 24 cells and record the take rate.", "Mate 5 queens and verify laying."],
+      "mastery": "You raise and mate 5 queens from your chosen stock, with at least 3 laying well.",
+      "mistakes": ["Grafting larvae that are too old.", "Poor selection of breeder stock.", "Inbreeding a small population."]
+    },
+    {
+      "id": "apiary-management", "name": "Running Multiple Apiaries", "tier": 4, "requires": ["colony-expansion"], "hours": 20,
+      "summary": "Managing 10 or more colonies needs systems for visits, equipment, transport and record keeping.",
+      "steps": ["Standardise your hive equipment so parts are interchangeable.", "Plan a visit schedule with checklists for each site.", "Move bees safely at night when they are inside.", "Track costs and production per hive."],
+      "drills": ["Manage 10 colonies for a full season using a checklist and visit schedule for each site.", "Record yield, feed costs and losses per hive and write a one-page review."],
+      "mastery": "You manage at least 10 colonies and finish the season with a yield and cost record.",
+      "mistakes": ["Mixing up hive equipment.", "Spreading disease between apiaries.", "Moving hives without securing frames."]
+    },
+    {
+      "id": "exams-and-certification", "name": "Beekeeper Exams and Certification", "tier": 5, "requires": ["pests-and-disease", "queen-management"], "hours": 20,
+      "summary": "Many associations offer proficiency tests, such as the British Beekeepers Association modules or a Master Beekeeper programme.",
+      "steps": ["Check your national or state association for assessments.", "Study and complete the written and practical parts.", "Practise assessed tasks, such as finding queens and recognising disease.", "Take the assessment and note your feedback."],
+      "drills": ["Complete a mock practical with a mentor.", "Study 50 flashcards on disease and biology."],
+      "mastery": "You pass a recognised beekeeping assessment or a Master Beekeeper level.",
+      "mistakes": ["Studying only theory.", "Skipping the practical element.", "Not logging your hours."]
+    },
+    {
+      "id": "teaching-beekeepers", "name": "Mentoring and Teaching New Beekeepers", "tier": 5, "requires": ["exams-and-certification", "apiary-management"], "hours": 20,
+      "summary": "Experienced keepers pass on skills. Teaching strengthens your own and keeps the craft going.",
+      "steps": ["Shadow an instructor at a beginner course.", "Prepare a 30-minute lesson and an apiary demonstration.", "Mentor 2 beginners through their first year.", "Teach good bee welfare and legal responsibilities."],
+      "drills": ["Teach 3 sessions of 30 minutes at a club or school, including a hands-on demonstration.", "Mentor a new keeper through 8 inspections and note their progress after each one."],
+      "mastery": "You teach a beginner group an apiary session, and your mentee keeps a colony through their first winter.",
+      "mistakes": ["Overloading beginners.", "Teaching outdated treatments.", "Neglecting your own colonies."]
+    },
+    {
+      "id": "stock-improvement", "name": "Research, Breeding and Regional Stock", "tier": 5, "requires": ["queen-rearing", "apiary-management"], "hours": 30,
+      "summary": "At the top level, beekeepers run breeding programmes, test traits and contribute data to science and local associations.",
+      "steps": ["Record traits such as temperament, mite-biting and honey yield per colony.", "Join a breeders group or contribute to a citizen science project.", "Compare results across seasons and sites.", "Share your selection results at a club talk."],
+      "drills": ["Score 10 colonies on 5 traits for a season.", "Present a talk of 15 minutes on your results."],
+      "mastery": "You maintain a selection programme with recorded traits across 2 seasons and share your results.",
+      "mistakes": ["Selecting on one trait only.", "Not recording results.", "Importing stock without checking local rules."]
+    }
+  ]
+}

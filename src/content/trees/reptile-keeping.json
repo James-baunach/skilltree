@@ -1,0 +1,157 @@
+{
+  "hobby": "reptile-keeping",
+  "nodes": [
+    {
+      "id": "species-research", "name": "Choosing a Species and Researching Its Needs", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Every reptile has specific needs for space, heat, light and diet. Choosing a beginner-friendly species and researching it first prevents most welfare problems.",
+      "steps": ["Compare beginner species such as leopard geckos, corn snakes, bearded dragons and ball pythons for adult size and lifespan.", "Read care sheets from at least three reputable sources and note where they disagree.", "Calculate the full cost: enclosure, heating, UVB, food, vet visits and electricity for 10 or more years.", "Check local laws and landlord rules, and confirm an exotic vet is within travelling distance."],
+      "drills": ["Write a one-page care plan for one species, covering size, temperatures, lighting, diet and lifespan.", "Price a full setup from three suppliers and compare the totals with your budget."],
+      "mastery": "You can state the adult size, temperature range, lighting needs, diet and lifespan of your chosen species without notes.",
+      "mistakes": ["Buying an animal on impulse without reading a care sheet.", "Ignoring adult size when choosing a hatchling.", "Trusting pet shop advice over expert sources.", "Forgetting ongoing costs such as vet bills and electricity."]
+    },
+    {
+      "id": "ethical-sourcing", "name": "Captive-Bred Sourcing and Health on Arrival", "tier": 1, "requires": ["species-research"], "hours": 3,
+      "summary": "Captive-bred animals from reputable breeders are healthier and protect wild populations. Knowing the signs of a healthy animal helps you avoid problems.",
+      "steps": ["Buy captive-bred animals from a breeder who shows parents, feeding records and set-up photos.", "Check for bright clear eyes, a rounded body, a clean vent, and no mites, retained shed or wheezing.", "Ask for the hatch date, feeding history and any health guarantee.", "Set up the enclosure fully before bringing the animal home, and leave it undisturbed for the first week."],
+      "drills": ["Inspect three animals at a reptile show using a 12-point health checklist.", "Prepare a list of 10 questions to ask a breeder, and rate two breeders against it."],
+      "mastery": "You can run a 12-point health check on a reptile and explain why you would reject an animal that fails 3 or more points.",
+      "mistakes": ["Buying wild-caught animals, which are often stressed and parasite-laden.", "Choosing the cheapest animal over the healthiest.", "Handling the new animal daily in the first week.", "Buying before the enclosure is running."]
+    },
+    {
+      "id": "enclosure-setup", "name": "Enclosure Setup and Security", "tier": 1, "requires": ["species-research"], "hours": 6,
+      "summary": "A correct enclosure gives space, security and the right climate. Escape-proof design protects both the animal and your home.",
+      "steps": ["Choose an enclosure at least the minimum size for the adult, and aim for at least 4 times the animal's length in floor length for most snakes and lizards.", "Use a safe substrate such as paper, coconut fibre or a soil mix, avoiding sand for most species and cedar for all.", "Add hides at warm and cool ends, climbing branches and plants for security.", "Fit secure locks and check ventilation, because many reptiles escape through small gaps."],
+      "drills": ["Set up and test an empty enclosure for 48 hours, recording temperature and humidity every 4 hours.", "Inspect your enclosure for 10 potential escape points and fix each one."],
+      "mastery": "You can build an enclosure that holds target temperature and humidity for 48 hours with no escape gaps.",
+      "mistakes": ["Choosing a tank that is too small for the adult.", "Using cedar or pine shavings that are toxic to reptiles.", "Leaving a gap in the lid or door.", "Providing a single hide in the middle."]
+    },
+    {
+      "id": "heat-gradient", "name": "Heating and Thermal Gradients", "tier": 1, "requires": ["enclosure-setup"], "hours": 5,
+      "summary": "Reptiles are ectotherms and control body temperature by moving between warm and cool zones. A proper gradient is essential for digestion and health.",
+      "steps": ["Create a warm end with a basking lamp or heat mat, and a cool end at ambient temperature.", "Control every heat source with a thermostat, such as a dimming thermostat for lamps, and set it to the target temperature.", "Measure the basking surface with an infrared temperature gun and the air with a digital probe.", "Guard heat sources against burns, and turn off lamps at night if the species requires a night drop."],
+      "drills": ["Measure the temperature at 5 points in the enclosure at morning, noon and night for 3 days.", "Adjust your thermostat until the basking spot sits within 2 degrees Celsius of the target for 48 hours."],
+      "mastery": "You can hold the basking spot within 2 degrees Celsius of the species target and maintain a gradient of 8 degrees or more.",
+      "mistakes": ["Running heat sources without a thermostat, which risks burns or fires.", "Using hot rocks, which cause burns.", "Measuring only the air temperature and not the basking surface.", "Heating the whole enclosure evenly."]
+    },
+    {
+      "id": "uvb-and-light", "name": "UVB and Lighting", "tier": 2, "requires": ["heat-gradient"], "hours": 4,
+      "summary": "Many diurnal reptiles need UVB to make vitamin D3 and absorb calcium. The right strength, distance and replacement schedule prevent serious disease.",
+      "steps": ["Choose a UVB tube suited to the species' Ferguson zone, such as a 10 to 12 percent tube for desert species.", "Mount the tube at the manufacturer's recommended distance, with no glass or plastic between it and the animal.", "Provide a 12 hour day and night cycle using a timer.", "Replace the tube every 6 to 12 months, even if it still glows, and verify with a UV meter if possible."],
+      "drills": ["Set up a UVB tube and measure the UV index at basking height with a meter, then adjust to the target range.", "Log the installation date and replacement date for each tube on a calendar."],
+      "mastery": "You can set the UVB tube at the right height and strength for your species, with a correct timer and replacement schedule.",
+      "mistakes": ["Placing UVB behind glass, which blocks the rays.", "Using a tube long past its replacement date.", "Fitting a tube too weak or too strong for the species.", "Leaving lights on 24 hours a day."]
+    },
+    {
+      "id": "humidity-and-water", "name": "Humidity, Water and Hydration", "tier": 2, "requires": ["heat-gradient"], "hours": 4,
+      "summary": "Humidity affects shedding, breathing and hydration, and each species has its own range. Fresh water is always necessary.",
+      "steps": ["Find the species humidity range, for example 30 to 40 percent for bearded dragons or 50 to 60 percent for corn snakes.", "Measure humidity with a digital hygrometer placed at mid-height of the enclosure.", "Raise humidity with misting, deeper substrate or a moist hide, and lower it with ventilation.", "Provide a clean water bowl, changed daily and disinfected weekly."],
+      "drills": ["Track humidity twice a day for 7 days and adjust until it stays within 10 percent of the target.", "Build a humid hide with damp sphagnum moss and check it weekly for mould."],
+      "mastery": "You can keep humidity within the species range for 7 consecutive days and provide a clean water supply.",
+      "mistakes": ["Using a cheap dial hygrometer that reads inaccurately.", "Soaking the substrate so it grows mould.", "Forgetting to change the water daily.", "Applying the same humidity to every species."]
+    },
+    {
+      "id": "feeding-basics", "name": "Feeding, Prey and Supplements", "tier": 2, "requires": ["enclosure-setup", "ethical-sourcing"], "hours": 6,
+      "summary": "Diet depends on species: insectivore, herbivore, omnivore or carnivore. Correct prey size, gut-loading and supplements keep reptiles healthy.",
+      "steps": ["Match prey size to the animal, with rodents for snakes no wider than the thickest part of the body.", "Gut-load feeder insects 24 hours before feeding, and dust them with calcium and multivitamin as the species requires.", "Feed snakes with tongs and leave them undisturbed for 48 hours after a meal.", "Offer salads of leafy greens for herbivores, avoiding spinach and iceberg lettuce."],
+      "drills": ["Draw up a 4 week feeding schedule for your species, including supplement days.", "Weigh your animal weekly for 8 weeks and plot the trend."],
+      "mastery": "You can follow a correct feeding and supplement schedule for 8 weeks, with a stable or steady increase in weight.",
+      "mistakes": ["Feeding prey that is too large.", "Skipping calcium and vitamin supplements.", "Feeding wild-caught insects that may carry parasites.", "Overfeeding juveniles into obesity."]
+    },
+    {
+      "id": "handling-hygiene", "name": "Safe Handling and Hygiene", "tier": 2, "requires": ["enclosure-setup"], "hours": 4,
+      "summary": "Calm, confident handling builds trust, and good hygiene prevents salmonella and other infections. Both protect you and the animal.",
+      "steps": ["Wash your hands with soap and warm water before and after every contact with a reptile or its equipment.", "Support the body fully, move slowly and approach from the side rather than above.", "Keep sessions short, 5 to 10 minutes, and avoid handling for 48 hours after feeding.", "Keep reptiles out of kitchens and away from young children, pregnant people and the immunocompromised."],
+      "drills": ["Handle your animal for 5 minutes, 4 times a week, noting any signs of stress.", "Clean the enclosure and wash all equipment in a separate area, not the kitchen sink."],
+      "mastery": "You can lift and hold your animal calmly for 10 minutes while following a consistent hand-washing routine every time.",
+      "mistakes": ["Handling right after a meal and triggering regurgitation.", "Grabbing from above, which looks like a predator.", "Washing reptile items in the kitchen sink.", "Kissing or cuddling the animal."]
+    },
+    {
+      "id": "shedding-and-health", "name": "Shedding and Health Monitoring", "tier": 3, "requires": ["humidity-and-water", "feeding-basics"], "hours": 6,
+      "summary": "Shed quality is a mirror of husbandry, and weekly checks catch problems early. Learning what is normal lets you spot illness quickly.",
+      "steps": ["Recognise pre-shed signs such as dull skin and cloudy blue eyes, and raise humidity at that time.", "Check each shed for complete eye caps and tail tips, and soak the animal in lukewarm water if shed is stuck.", "Weigh the animal weekly and inspect eyes, nostrils, mouth, vent and skin.", "Keep a record of faeces, urates, appetite and behaviour, and note any change over 3 days."],
+      "drills": ["Document three consecutive sheds, noting completeness and any retained shed.", "Run a weekly 10-point health check for 6 weeks and record the results."],
+      "mastery": "You can complete a 10-point health check in 5 minutes and identify retained shed and treat it correctly.",
+      "mistakes": ["Pulling stuck shed off dry.", "Ignoring retained eye caps in snakes and geckos.", "Not weighing regularly.", "Waiting a week with open-mouth breathing before calling the vet."]
+    },
+    {
+      "id": "metabolic-disease", "name": "Preventing Metabolic Bone Disease and Impaction", "tier": 3, "requires": ["uvb-and-light", "feeding-basics"], "hours": 4,
+      "summary": "Metabolic bone disease comes from poor UVB, calcium and heat, and impaction comes from unsuitable substrate or food. Both are preventable with good husbandry.",
+      "steps": ["Recognise the early signs of MBD, including tremors, soft jaw, bent limbs and lethargy.", "Keep the UVB, calcium and D3 supplement schedule exact, with a calcium to phosphorus ratio above 1.5 to 1.", "Avoid loose substrate for young animals, and feed in a dish or on tile to reduce swallowing.", "Offer warm soaks and gentle belly care for suspected impaction, and call the vet if there is no stool in 7 days."],
+      "drills": ["Audit your setup against a MBD checklist covering UVB, heat, calcium and diet.", "Make a supplement calendar and tick it off for 4 weeks."],
+      "mastery": "You can list five early signs of MBD and impaction and show an audit proving your setup meets every prevention requirement.",
+      "mistakes": ["Assuming a basking lamp provides UVB.", "Using sand for juveniles that eat it.", "Over-supplementing vitamin D3 and causing toxicity.", "Missing the early signs and waiting for deformities."]
+    },
+    {
+      "id": "quarantine-and-cleaning", "name": "Quarantine, Cleaning and Disinfection", "tier": 3, "requires": ["handling-hygiene"], "hours": 4,
+      "summary": "A quarantine period stops new animals spreading mites, parasites and disease to existing ones. Regular cleaning keeps bacteria down.",
+      "steps": ["Quarantine new arrivals for at least 90 days in a separate room with dedicated equipment.", "Spot clean daily, removing faeces and urates, and deep clean monthly using a reptile-safe disinfectant such as F10.", "Handle the quarantined animals last, wash your hands and change clothes before touching the others.", "Take a faecal sample to the vet for a parasite check during quarantine."],
+      "drills": ["Set up a quarantine enclosure with labelled equipment and follow it for 30 days.", "Run a deep clean on an empty enclosure, soaking and rinsing every item, in under 60 minutes."],
+      "mastery": "You can run a full 90 day quarantine protocol with a dedicated kit and a vet faecal check.",
+      "mistakes": ["Housing a new animal next to existing animals.", "Using household bleach or phenol cleaners that harm reptiles.", "Sharing tongs and bowls between enclosures.", "Ending quarantine early because the animal looks well."]
+    },
+    {
+      "id": "bioactive-setup", "name": "Bioactive and Naturalistic Setups", "tier": 4, "requires": ["humidity-and-water", "quarantine-and-cleaning"], "hours": 12,
+      "summary": "A bioactive enclosure includes live plants and a clean-up crew that recycle waste. It looks natural and enriches the animal's world, but needs careful design.",
+      "steps": ["Build layers of drainage (clay balls), a mesh barrier and a substrate mix of soil, sand and coco fibre.", "Add a clean-up crew of springtails and isopods suited to the humidity and temperature.", "Choose reptile-safe plants, such as pothos, and use cork and rock for cover.", "Monitor the system for 4 weeks before adding the animal, and top up leaf litter regularly."],
+      "drills": ["Build a small bioactive test tub and keep it for 4 weeks, noting the clean-up crew's numbers.", "Check plants and substrate for toxic species and pesticide residues before use."],
+      "mastery": "You can build and maintain a bioactive enclosure for 3 months with thriving plants, a stable clean-up crew and correct temperatures.",
+      "mistakes": ["Adding the animal before the ecosystem is stable.", "Using fertilised soil or pesticides.", "Choosing a clean-up crew unsuited to the temperature.", "Overwatering and causing mould."]
+    },
+    {
+      "id": "breeding-basics", "name": "Breeding and Incubation", "tier": 4, "requires": ["shedding-and-health", "metabolic-disease"], "hours": 18,
+      "summary": "Breeding is a serious commitment that taxes the female and creates many animals needing homes. Do it only with healthy adults, a plan and a vet's advice.",
+      "steps": ["Confirm that both adults are mature, at a healthy weight and parasite-free before pairing.", "Provide a lay box with moist substrate and keep calcium levels high for egg-laying females.", "Incubate eggs in a vermiculite or perlite medium at the species' temperature, with a thermostat-controlled incubator.", "Plan for homes for all hatchlings before pairing, and record each clutch."],
+      "drills": ["Run an incubator with dummy eggs for 2 weeks, holding temperature within 0.5 degrees Celsius.", "Write a breeding plan covering pairing age, supplements, incubation temperature and hatchling homes."],
+      "mastery": "You can run an incubator stably for 2 weeks and produce a written breeding plan including vet approval and homes for hatchlings.",
+      "mistakes": ["Breeding underweight or immature animals.", "Incubating without a thermostat.", "Producing more hatchlings than you have homes for.", "Skipping calcium support for the female."]
+    },
+    {
+      "id": "brumation-and-seasons", "name": "Brumation and Seasonal Care", "tier": 4, "requires": ["shedding-and-health"], "hours": 6,
+      "summary": "Many species slow down in winter, and healthy brumation is different from illness. Understanding it lets you support the animal safely.",
+      "steps": ["Check the animal is healthy, parasite-free and at good weight before brumation.", "Allow the gut to empty by stopping food for 1 to 2 weeks while keeping temperatures normal.", "Lower the temperatures and light hours gradually, provide fresh water and monitor weight monthly.", "Wake the animal up by raising temperatures and light slowly, and offer small meals once it is active."],
+      "drills": ["Draw up a brumation plan with a temperature schedule, light schedule and weight checkpoints.", "Weigh the animal every 2 weeks during a cool period and note any loss over 10 percent."],
+      "mastery": "You can plan and carry out a safe brumation, with weight loss under 10 percent and a smooth return to feeding.",
+      "mistakes": ["Brumating a sick or underweight animal.", "Cooling the enclosure too fast.", "Mistaking illness for brumation.", "Feeding during the cool phase, so food rots in the gut."]
+    },
+    {
+      "id": "large-reptiles", "name": "Advanced Species and Safety", "tier": 4, "requires": ["handling-hygiene", "shedding-and-health"], "hours": 12,
+      "summary": "Large snakes, monitors and tortoises need more room, strength and legal planning. Safety protocols protect keepers and the public.",
+      "steps": ["Check licences, such as the Dangerous Wild Animals Act in the UK, and local permits before acquiring a restricted species.", "Never handle a large constrictor alone: use one handler per 1.2 m of snake, and never handle after feeding.", "Build escape-proof, lockable enclosures with secure doors and a safe separate area for cleaning.", "Write an emergency plan covering bites, escapes and who to contact."],
+      "drills": ["Write and rehearse an escape and bite response plan with a second person.", "Inspect locks and enclosure strength every week for 8 weeks, logging each check."],
+      "mastery": "You can show a written emergency plan, legal paperwork and a secure enclosure for a large species, with a team trained in handling.",
+      "mistakes": ["Handling a large snake alone.", "Underestimating strength and size.", "Skipping licences and permits.", "Using enclosures with weak latches."]
+    },
+    {
+      "id": "vet-and-first-aid", "name": "Reptile First Aid and Working With Vets", "tier": 4, "requires": ["shedding-and-health", "quarantine-and-cleaning"], "hours": 6,
+      "summary": "Reptiles hide illness until it is advanced, so fast action and a good vet matter. Basic first aid can stabilise an animal while you travel.",
+      "steps": ["Find an exotic vet before you need one, and ask about their experience with your species.", "Keep a first aid kit with chlorhexidine solution, saline, sterile gauze, a heat pack and a transport container.", "Move a sick animal to a warm, quiet space at the correct temperature and take it to the vet quickly.", "Take a record of temperatures, feeding and faeces to appointments."],
+      "drills": ["Prepare a first aid kit and check its contents every 3 months.", "Rehearse transporting your animal in a secure, heated container for a 30 minute journey."],
+      "mastery": "You can name an exotic vet, show a stocked first aid kit and safely transport your animal with a full husbandry summary.",
+      "mistakes": ["Waiting a week with symptoms such as open-mouth breathing.", "Using human medicines on reptiles.", "Transporting a cold animal.", "Attending a vet appointment without records."]
+    },
+    {
+      "id": "husbandry-record", "name": "Records, Genetics and Responsible Rehoming", "tier": 5, "requires": ["breeding-basics", "brumation-and-seasons"], "hours": 10,
+      "summary": "Accurate records support health, breeding and lineage, and responsible rehoming ensures that no animal is abandoned. Advanced keepers take responsibility for the full lifespan.",
+      "steps": ["Keep a digital record for each animal with weights, feeds, sheds, vet visits and clutch data.", "Learn basic genetics, including dominant, recessive and co-dominant traits, and avoid pairings linked to health problems such as spider ball python wobble.", "Draw up a rehoming plan that includes vetted adopters and clear care sheets.", "Never release captive reptiles into the wild."],
+      "drills": ["Create and update a record for each animal over 12 weeks, with weights and feeds.", "Work through five genetics pairing examples and predict the offspring ratios."],
+      "mastery": "You can maintain a full record for every animal and predict offspring from a genetics pairing, with a written rehoming plan.",
+      "mistakes": ["Keeping poor records and forgetting treatments.", "Breeding for looks while ignoring health.", "Releasing unwanted pets into the wild.", "Rehoming without checking the new keeper."]
+    },
+    {
+      "id": "community-and-conservation", "name": "Community, Education and Conservation", "tier": 5, "requires": ["husbandry-record"], "hours": 15,
+      "summary": "The hobby thrives on shared knowledge and supports conservation. Keepers can educate the public and support wild populations.",
+      "steps": ["Join a local herpetological society or national group, and attend meetings and shows.", "Share reliable care information, correct myths and speak responsibly about venomous or large species.", "Support conservation by donating to or volunteering with a reputable organisation, or contributing to a studbook.", "Report your observations of wild reptiles to a recognised recording scheme."],
+      "drills": ["Give a 10 minute talk on responsible keeping to a local group or school.", "Volunteer for a day with a rescue or conservation project and write up what you learned."],
+      "mastery": "You can deliver a 10 minute educational talk and show documented volunteering or conservation support.",
+      "mistakes": ["Spreading outdated or inaccurate care advice.", "Supporting the illegal wildlife trade.", "Presenting unusual species as easy pets.", "Ignoring the impact of releases on native wildlife."]
+    },
+    {
+      "id": "mentoring-keepers", "name": "Mentoring and Advanced Husbandry Contributions", "tier": 5, "requires": ["large-reptiles", "community-and-conservation", "bioactive-setup"], "hours": 20,
+      "summary": "Mentoring new keepers raises welfare standards across the hobby. Experienced keepers can also contribute data and techniques.",
+      "steps": ["Offer to mentor a new keeper, and review their enclosure and care plan against reliable sources.", "Teach the key checks: thermal gradient, UVB, humidity, weight and feeding.", "Share your husbandry findings in a detailed write-up, forum post or society newsletter.", "Contribute data to a research project or breeding programme where possible."],
+      "drills": ["Mentor one new keeper for 8 weeks, with a weekly check-in and a written summary of their progress.", "Write a detailed 1,000 word care guide with sources, and ask three keepers to review it."],
+      "mastery": "You can mentor a new keeper through their first 8 weeks, with their animal healthy and gaining weight, and publish a reviewed care guide.",
+      "mistakes": ["Presenting personal opinion as established fact.", "Overwhelming new keepers with too much information.", "Sharing advice outside your experience.", "Failing to credit sources."]
+    }
+  ]
+}
