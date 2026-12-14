@@ -1,0 +1,149 @@
+{
+  "hobby": "film-photography",
+  "nodes": [
+    {
+      "id": "film-basics-loading", "name": "Film Formats, Loading & Handling", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understand 35mm and 120 film, how to load a camera without fogging the roll, and how to store film properly.",
+      "steps": ["Learn the main formats: 35mm in a cassette, and 120 roll film in a paper-backed spool for medium format cameras.", "Load 35mm in dim light, away from direct sun, by engaging the leader on the take-up spool and advancing two blank frames.", "Check that the rewind knob turns when you wind on, which confirms the film is actually catching.", "Keep unused film in a cool, dry place, away from heat and X-ray machines, and note the expiry date."],
+      "drills": ["Load and unload a roll of practice film ten times in a dim room until you can do it without fumbling.", "Label three rolls with ISO, date and camera so you never mix up what is in each."],
+      "mastery": "You can load a roll of 35mm film in under a minute, confirm it is advancing, and unload and label it without exposing any frames.",
+      "mistakes": ["Opening the back with film still inside, which ruins the roll.", "Not checking the rewind knob so the roll never advanced.", "Leaving film in a hot car.", "Forgetting to rewind before opening the camera."]
+    },
+    {
+      "id": "exposure-triangle-film", "name": "Aperture, Shutter & ISO on Film", "tier": 1, "requires": ["film-basics-loading"], "hours": 4,
+      "summary": "Learn how aperture, shutter speed and film speed combine to make an exposure, with no preview screen to rescue you.",
+      "steps": ["Learn the full stop scale for aperture, such as f/2.8, f/4, f/5.6, f/8, f/11 and f/16, and for shutter speeds from 1/1000 to 1 second.", "Set the camera's ISO dial to the film's rated speed, such as 400 for most general purpose black and white film.", "Study the sunny 16 rule: on a bright day at f/16 use a shutter speed near the reciprocal of ISO.", "Shoot a bracketed test, one stop under, correct and one stop over, and compare the negatives."],
+      "drills": ["Estimate exposure for 20 scenes using sunny 16 before checking with a meter, noting the difference.", "Shoot one roll of 36 frames of the same scene at different apertures to see depth of field changes."],
+      "mastery": "You can set a correct exposure to within one stop in sunlight, shade and indoor light using only sunny 16 and a handheld guess.",
+      "mistakes": ["Setting the camera's ISO dial differently from the film.", "Using a slow shutter speed handheld and getting blur.", "Treating the f-numbers as linear rather than stops.", "Forgetting that each stop doubles or halves the light."]
+    },
+    {
+      "id": "light-metering", "name": "Light Metering & Reading a Scene", "tier": 1, "requires": ["exposure-triangle-film"], "hours": 5,
+      "summary": "Use in-camera and handheld meters to measure light, and understand why meters can be fooled by bright or dark subjects.",
+      "steps": ["Learn what a reflective meter does: it assumes everything is middle grey, about 18 percent reflectance.", "Meter off a grey card or your palm, then adjust by a stop for scenes that are mostly white such as snow or mostly black.", "Try spot metering a shadow and a highlight, then pick an exposure between them.", "Compare an in-camera meter reading with a handheld incident meter reading in the same light."],
+      "drills": ["Take 12 meter readings of one scene from different areas and write down the range in stops.", "Meter a white wall and a black wall, then shoot both with and without compensation."],
+      "mastery": "You can meter a high contrast scene, choose an exposure that holds detail in both shadow and highlight, and explain why.",
+      "mistakes": ["Trusting the meter completely on snow or beaches, which come out dull grey.", "Metering the bright sky instead of the subject.", "Forgetting to change the meter when the ISO changes.", "Leaving the meter battery dead."]
+    },
+    {
+      "id": "focus-composition-film", "name": "Manual Focus & Composition", "tier": 1, "requires": ["exposure-triangle-film"], "hours": 5,
+      "summary": "Focus manually with a rangefinder, split prism or ground glass, and compose with intention since each frame costs money.",
+      "steps": ["Learn your camera's focusing aid, such as the rangefinder patch, split prism or waist-level ground glass.", "Use zone focusing, setting a distance and a small aperture like f/8 to keep subjects sharp without refocusing.", "Frame using thirds, leading lines and a clean background, checking all four corners before pressing the shutter.", "Shoot a roll slowly, with a limit of one frame per subject, and review your choices after development."],
+      "drills": ["Focus on a stationary object 20 times at different distances and check accuracy on the negatives.", "Shoot 12 frames of one street corner, each with a different framing idea."],
+      "mastery": "You shoot a roll in which at least 30 of 36 frames are properly focused and deliberately composed.",
+      "mistakes": ["Focusing and recomposing at wide apertures so the focus plane shifts.", "Shooting several nearly identical frames to be safe.", "Cutting off a subject at the edge of the frame.", "Forgetting the lens cap."]
+    },
+    {
+      "id": "first-roll-lab", "name": "Choosing Film & Sending a First Roll", "tier": 1, "requires": ["light-metering", "focus-composition-film"], "hours": 4,
+      "summary": "Pick a film stock, shoot a full roll, and have it developed and scanned to see how your decisions turned out.",
+      "steps": ["Choose a forgiving film for your first roll, such as a 400 speed colour negative film or a black and white film.", "Shoot all 36 frames in varied light and keep notes on a small card for each frame's settings.", "Take the roll to a lab and request developing and scans, asking for the highest resolution you can afford.", "Compare notes to negatives, find your best exposures and learn from the worst."],
+      "drills": ["Shoot a roll in one weekend, noting aperture and shutter speed for at least 20 frames.", "Rank your 10 best and 5 worst frames and write one reason for each."],
+      "mastery": "You develop your first roll with at least 20 properly exposed frames and can identify why each failed frame went wrong.",
+      "mistakes": ["Shooting an expired roll with no idea about its history.", "Not keeping notes, so mistakes cannot be traced.", "Judging the lab scan as the true look of the negative.", "Finishing the roll in a rush to see results."]
+    },
+    {
+      "id": "film-stocks-characters", "name": "Understanding Film Stocks", "tier": 2, "requires": ["first-roll-lab"], "hours": 6,
+      "summary": "Know the differences between colour negative, slide, and black and white film in grain, latitude and colour rendering.",
+      "steps": ["Shoot the same scene on a colour negative, a slide film and a black and white film, and compare them side by side.", "Learn latitude: negative film forgives overexposure by about two stops, while slide film needs precise exposure.", "Test high speed film at ISO 800 or 1600 for low light and observe grain size.", "Note how tungsten and daylight balanced films shift colour under different lights."],
+      "drills": ["Shoot three rolls of different stocks in the same location and compare scans in a notebook.", "Rate one roll at box speed and a second at one stop overexposed, and compare shadow detail."],
+      "mastery": "You can pick a film stock for a described scene such as night street or sunny portrait, and justify the choice in terms of grain, latitude and colour.",
+      "mistakes": ["Using daylight film indoors under tungsten without correction.", "Using slide film like negative film, with blown highlights.", "Choosing high ISO when a tripod would do.", "Believing one film is simply better than the others."]
+    },
+    {
+      "id": "camera-maintenance-types", "name": "Camera Types, Buying & Maintenance", "tier": 2, "requires": ["first-roll-lab"], "hours": 5,
+      "summary": "Understand SLRs, rangefinders, TLRs and point and shoots, and how to buy and care for second-hand cameras.",
+      "steps": ["Learn what each type offers: SLRs for versatility, rangefinders for compactness, TLRs for medium format waist-level shooting.", "Test a used camera by firing every shutter speed, listening for consistent sound, checking light seals, and inspecting the lens for fungus and haze.", "Replace degraded foam light seals, which cause light leaks, with new seal kits.", "Clean lenses with a blower and microfibre cloth, and store the camera with the shutter uncocked and in a dry place."],
+      "drills": ["Test all shutter speeds on a camera with a piece of paper and check against ear and eye.", "Inspect three second-hand listings and write down red flags before buying."],
+      "mastery": "You can assess a used film camera's condition, identify a light leak and replace foam seals, and know when it needs a professional service.",
+      "mistakes": ["Buying a camera with fungus in the lens.", "Forcing a stuck wind lever or lens.", "Storing the camera in a damp place.", "Skipping seal checks and blaming the film for streaks."]
+    },
+    {
+      "id": "home-bw-developing", "name": "Developing Black & White at Home", "tier": 2, "requires": ["film-stocks-characters"], "hours": 8,
+      "summary": "Develop black and white film at home with a tank, chemicals and a changing bag, giving you control over contrast and cost.",
+      "steps": ["Load the film onto the reel in complete darkness or a changing bag, practising first with a junk roll in daylight.", "Mix the developer, stop bath and fixer to the manufacturer's dilution, checking temperature, usually 20 degrees Celsius.", "Develop for the listed time, agitate gently for the first 30 seconds and then for 10 seconds each minute, then stop, fix, wash and add a wetting agent.", "Hang the film to dry in a dust-free space with a clip at the bottom, and wear gloves and eye protection when handling chemicals, disposing of fixer responsibly."],
+      "drills": ["Load an old roll onto the reel 10 times with eyes closed before using real film.", "Develop three rolls in a row, noting time, temperature and agitation, then compare density."],
+      "mastery": "You develop a roll at home with even density, no streaks or scratches, and a written record of time, temperature and dilutions.",
+      "mistakes": ["Opening the tank before the fixer has finished.", "Letting the temperature drift without adjusting time.", "Agitating too hard, causing uneven development.", "Pouring used fixer down the drain where local rules prohibit it."]
+    },
+    {
+      "id": "scanning-digitising", "name": "Scanning & Digitising Negatives", "tier": 2, "requires": ["home-bw-developing"], "hours": 6,
+      "summary": "Turn negatives into clean digital files with a dedicated scanner or a camera copy setup.",
+      "steps": ["Clean negatives with a blower and anti-static brush before scanning, and handle by the edges with cotton gloves.", "Scan at 3200 to 4000 dpi for 35mm, saving a flat, uncorrected TIFF to retain highlights and shadows.", "As an alternative, photograph negatives on a light panel with a macro lens, inverting in software.", "Adjust levels and curves lightly, and spot out dust with the healing tool."],
+      "drills": ["Scan one frame with three different settings and compare shadow detail and grain.", "Digitise a whole roll and name every file with roll number and frame number."],
+      "mastery": "You produce clean, correctly inverted scans of an entire roll with consistent colour and minimal dust in under an hour.",
+      "mistakes": ["Scanning at a low resolution and being unable to enlarge.", "Over-sharpening and exaggerating grain.", "Scanning with dust on the glass.", "Clipping highlights by setting contrast in the scanner."]
+    },
+    {
+      "id": "zone-system-exposure", "name": "Zone System & Expose for Shadows", "tier": 3, "requires": ["light-metering", "home-bw-developing"], "hours": 12,
+      "summary": "Use Ansel Adams's Zone System to plan exposure and development, so you place shadows and highlights on purpose.",
+      "steps": ["Divide tones into zones 0 to X, where Zone V is middle grey and Zone III holds shadow detail.", "Meter the darkest area where you want detail and place it on Zone III, then see where highlights fall.", "Adjust development time: reduce for high contrast scenes, extend for flat scenes, known as N minus and N plus development.", "Run a film speed test to find your personal exposure index and a development time test for a normal contrast negative."],
+      "drills": ["Photograph a grey card at nine exposure steps, one per stop, and develop to plot density.", "Shoot the same high contrast scene with N minus development on one roll and normal on another."],
+      "mastery": "You determine your own exposure index and development time for a film and produce a negative that prints with full shadow detail and unblocked highlights.",
+      "mistakes": ["Underexposing film and trying to fix with longer development.", "Placing shadows too low so they print as black.", "Changing several variables between tests.", "Ignoring the stated film speed without a test."]
+    },
+    {
+      "id": "darkroom-printing", "name": "Darkroom Printing Basics", "tier": 3, "requires": ["home-bw-developing"], "hours": 14,
+      "summary": "Make a silver gelatin print from a negative with an enlarger, with test strips and good contrast control.",
+      "steps": ["Set up the darkroom with a safelight, an enlarger, trays for developer, stop bath and fixer, and a clean workflow with enough ventilation.", "Make a test strip by exposing a piece of paper in steps of five seconds, then develop for the standard time, usually 1 to 2 minutes.", "Choose the exposure time that gives good highlights, then print a full sheet and adjust contrast with filters or graded paper.", "Wash prints thoroughly and dry them flat, and handle chemicals with gloves and tongs."],
+      "drills": ["Make 10 test strips from different negatives, noting the correct exposure time for each.", "Print the same negative at three contrast grades and compare the tonal range."],
+      "mastery": "You produce a well-exposed 8 by 10 inch print with clean whites, deep blacks and full tonal range, from a negative you shot and developed.",
+      "mistakes": ["Skipping test strips and wasting paper.", "Opening the paper box under white light.", "Weak fixing, causing prints to stain with age.", "Using the safelight too close or for too long."]
+    },
+    {
+      "id": "colour-developing-c41", "name": "Home C-41 Colour Developing", "tier": 3, "requires": ["home-bw-developing", "film-stocks-characters"], "hours": 8,
+      "summary": "Develop colour negative film at home with the C-41 process, which needs tighter temperature control.",
+      "steps": ["Use a C-41 kit and hold the chemicals at 38 degrees Celsius using a water bath, checking with a reliable thermometer.", "Follow the kit's timings for developer, blix and stabiliser, usually 3 minutes 15 seconds for the developer, with consistent agitation.", "Rinse in water and finish with the stabiliser, then dry the film hung in a clean area.", "Wear gloves and eye protection, and dispose of exhausted chemicals as local guidance requires."],
+      "drills": ["Run a mock dry run with water at 38 degrees to practice timing and pouring.", "Develop two rolls of the same stock and compare colour balance to lab scans."],
+      "mastery": "You develop a roll of C-41 film at home with correct colour balance, even density and no temperature-related colour cast.",
+      "mistakes": ["Letting the temperature drop during development.", "Mixing chemical batches beyond their capacity.", "Using exhausted developer after too many rolls.", "Handling hot chemicals without protection."]
+    },
+    {
+      "id": "medium-large-format", "name": "Medium Format & Large Format Shooting", "tier": 3, "requires": ["camera-maintenance-types", "zone-system-exposure"], "hours": 14,
+      "summary": "Slow down with bigger negatives, a tripod and a deliberate process that yields high detail and shallow depth of field.",
+      "steps": ["Learn medium format cameras such as 6 by 6 and 6 by 7, and how to load 120 film onto the back.", "For 4 by 5 large format, learn to use a dark cloth, focus on a ground glass, and set movements like tilt and rise.", "Load sheet film into holders in total darkness, and carefully mark exposed and unexposed sides.", "Use a tripod and cable release, meter carefully, and consider reciprocity failure on long exposures."],
+      "drills": ["Shoot 12 frames of 120 film on a tripod, with a metered note for each, and compare sharpness with 35mm.", "Load and unload six sheet holders in the dark until you can do it without scratching film."],
+      "mastery": "You shoot a sheet of 4 by 5 or a 120 roll with precise focus and exposure, and produce a sharp, well-composed final print.",
+      "mistakes": ["Forgetting the dark slide is still in the holder.", "Mixing up exposed and unexposed sheet holders.", "Ignoring reciprocity failure at long exposures.", "Handheld shooting at slow speeds with a big camera."]
+    },
+    {
+      "id": "creative-techniques", "name": "Creative Film Techniques", "tier": 4, "requires": ["zone-system-exposure", "colour-developing-c41"], "hours": 14,
+      "summary": "Use multiple exposures, push and pull processing, cross processing and long exposure to make images only film can give.",
+      "steps": ["Push film by rating it at a higher ISO and extending development time, and pull by doing the reverse, noting the changes in contrast and grain.", "Make multiple exposures by cocking the shutter without advancing the film, planning each exposure in stops so the total is correct.", "Try cross processing slide film in C-41 chemistry for shifted colours, with test rolls to learn the results.", "Shoot long exposures at night using a tripod, with notes on reciprocity compensation."],
+      "drills": ["Shoot a roll of 400 film at 1600, develop with the extended time and compare with a normal roll.", "Make 10 double exposures, planning each one in advance and noting the exposure compensation."],
+      "mastery": "You can plan and execute a push processed roll and a double exposure series with predictable, intentional results.",
+      "mistakes": ["Pushing a roll without lowering exposure in each layer of a double exposure.", "Using gimmicks without a visual idea.", "Not recording what was done, so results can't be repeated.", "Pushing film that was already underexposed."]
+    },
+    {
+      "id": "advanced-printing", "name": "Advanced Printing: Dodge, Burn & Toning", "tier": 4, "requires": ["darkroom-printing", "zone-system-exposure"], "hours": 20,
+      "summary": "Shape tone within a print by dodging and burning, split grade printing, bleaching and toning for archival, expressive results.",
+      "steps": ["Use split grade printing with a low grade filter for highlights and a high grade filter for shadows, adjusting time for each.", "Dodge areas with a card on a wire and burn with a hole in a card, planning times in seconds on a print map.", "Tone prints in selenium or sepia, working with ventilation and gloves, as some toners are toxic.", "Fix and wash to archival standards, using a two-bath fix and a washing aid, and mount or sleeve prints with acid-free materials."],
+      "drills": ["Create a dodge and burn map for one negative and print it five times to refine the timings.", "Tone one print in selenium and compare it with an untoned version after drying."],
+      "mastery": "You produce a gallery-quality 11 by 14 inch print with controlled local contrast and archival processing, and can reproduce it from your notes.",
+      "mistakes": ["Burning without moving the card, leaving a visible line.", "Over-toning and shifting the tonal balance.", "Using toners without ventilation or gloves.", "Incomplete washing, which causes later fading."]
+    },
+    {
+      "id": "project-series", "name": "Long-Term Photographic Project", "tier": 4, "requires": ["creative-techniques", "medium-large-format"], "hours": 30,
+      "summary": "Shoot a coherent series with a theme, consistent technique and editing choices, the step from taking pictures to making work.",
+      "steps": ["Choose a subject you can access repeatedly, such as a neighbourhood or a craft, and write a statement of intent.", "Pick a consistent film, format and approach, and shoot at least 20 rolls over several months.", "Edit hard, selecting 12 to 20 images, and sequence them for rhythm, contrast and pacing.", "Print or scan them to a uniform standard and request feedback from at least three photographers."],
+      "drills": ["Shoot one roll per week for 12 weeks on the same project, with a short weekly review.", "Create three alternative sequences of the same ten photographs and choose the strongest."],
+      "mastery": "You complete a series of at least 12 coherent images with a written statement, and present it in print or a book form.",
+      "mistakes": ["Changing film and approach with each roll.", "Including photographs because you like them rather than because they fit.", "Skipping the edit and showing too many images.", "Ignoring feedback from other photographers."]
+    },
+    {
+      "id": "exhibiting-publishing", "name": "Exhibiting & Self-Publishing", "tier": 5, "requires": ["project-series", "advanced-printing"], "hours": 40,
+      "summary": "Take work public through exhibition, a zine or a photobook, with professional print quality and presentation.",
+      "steps": ["Plan an exhibition, choosing a venue, a print size, framing and hanging layout, and cost out each item in advance.", "Produce a zine or small photobook, learning layout, paper choice, sequencing and printing options.", "Write an artist statement and image captions, and prepare an edition list with print numbers and signatures.", "Submit your work to photography competitions, open calls and local festivals, tracking deadlines."],
+      "drills": ["Produce a 16 page zine from your series, make a mock-up first and print five copies.", "Draft a one page exhibition plan with budget, layout and timeline."],
+      "mastery": "You mount a public exhibition or publish a printed photobook of your film work, with archival prints and a clear statement.",
+      "mistakes": ["Underestimating framing and printing costs.", "Including too many images and diluting the series.", "Ignoring deadlines and submission requirements.", "Using screens or low-resolution files for print."]
+    },
+    {
+      "id": "teaching-film-workshop", "name": "Teaching & Mentoring Film Photographers", "tier": 5, "requires": ["exhibiting-publishing", "advanced-printing", "colour-developing-c41"], "hours": 30,
+      "summary": "Help new film shooters by running workshops on loading, exposure, developing and printing, with clear safety guidance.",
+      "steps": ["Design a half day workshop on exposure and developing black and white film, with equipment lists and a chemical safety briefing.", "Demonstrate loading a reel and developing, then supervise each participant through their own roll.", "Prepare handouts with a sunny 16 chart, a developing time chart and a list of recommended film stocks.", "Gather feedback and refine, and consider mentoring a beginner through their first project."],
+      "drills": ["Run a trial session for three beginners and note where they struggled for a revised lesson plan.", "Produce a one page quick guide for loading, exposure and safe chemical handling."],
+      "mastery": "You teach a workshop where at least five beginners each develop a roll of film successfully, with good chemical safety practice throughout.",
+      "mistakes": ["Teaching too much theory and too little hands-on practice.", "Skipping the chemical safety briefing.", "Giving a dark room demonstration with no one able to see.", "Not providing practice film for beginners to ruin."]
+    }
+  ]
+}

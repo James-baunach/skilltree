@@ -1,0 +1,165 @@
+{
+  "hobby": "welding",
+  "nodes": [
+    {
+      "id": "shop-safety-ppe", "name": "Shop Safety & PPE", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up a safe welding space and dress for it. Arc flash, sparks, fumes and fire are the real hazards, and good habits stop all of them.",
+      "steps": ["Wear a shade 10 to 13 auto-darkening helmet, leather gloves, a flame-resistant jacket or cotton sleeves, and leather boots with no exposed skin.", "Clear a 10 metre zone of flammables such as rags, solvents, sawdust and cardboard, and keep a charged ABC extinguisher within reach.", "Ventilate the space with a fume extractor or open doors, and never weld galvanised, painted or oily metal without removing the coating first.", "Ground the work clamp close to the weld and inspect cables and the gun for cracked insulation before every session."],
+      "drills": ["Walk your shop with a checklist covering fire, fumes, cables, gas bottles and exits, and fix every gap you find.", "Practise flipping your helmet down and testing the auto-darkening sensor on 5 test arcs before each of your first 3 sessions."],
+      "mastery": "You can set up a clean station from scratch in under 10 minutes and name the hazard each piece of PPE protects against.",
+      "mistakes": ["Welding with bare forearms, which gives arc burns like a sunburn within minutes.", "Leaving a gas cylinder unchained so it can fall and snap its valve.", "Welding near a pile of oily rags or sawdust.", "Breathing fumes from galvanised or plated steel."]
+    },
+    {
+      "id": "metal-prep-cutting", "name": "Metal Prep & Cutting", "tier": 1, "requires": ["shop-safety-ppe"], "hours": 4,
+      "summary": "Clean metal welds better. Learn to identify mild steel, cut it accurately and grind it to bright metal before any arc is struck.",
+      "steps": ["Identify mild steel with a quick magnet and spark test, and know that stainless and aluminium need different processes and wire.", "Mark cuts with a scribe and square, then cut with a chop saw or angle grinder and cutting disc, with the guard on.", "Grind mill scale, rust and paint back to bright metal about 25 mm either side of the joint.", "Deburr and bevel edges with a flap disc so parts sit flush with a consistent gap."],
+      "drills": ["Cut and deburr 10 pieces of 3 mm flat bar to 100 mm each, with squareness within 1 mm.", "Prep 6 coupons, grinding to bright metal, and keep them in a dry box so they do not flash rust."],
+      "mastery": "You produce twelve square, burr-free coupons ready to weld and can explain why each surface was cleaned.",
+      "mistakes": ["Welding over mill scale, which causes porosity and poor fusion.", "Removing the grinder guard to reach tight spots.", "Cutting without clamping, so the disc grabs and kicks back.", "Grinding in the direction of your own body."]
+    },
+    {
+      "id": "welding-processes", "name": "Know Your Processes", "tier": 1, "requires": ["shop-safety-ppe"], "hours": 2,
+      "summary": "MIG, TIG, stick and flux-core each suit different jobs. Understanding what each does lets you buy the right machine and set it up sanely.",
+      "steps": ["Read how MIG feeds a continuous wire with shielding gas, TIG uses a tungsten electrode with a filler rod, and stick uses a flux-coated consumable electrode.", "Match processes to jobs: MIG for fast mild steel, TIG for thin and stainless work, stick for dirty or outdoor repairs.", "Learn polarity: MIG with gas is electrode positive, TIG is electrode negative, and flux-core is usually electrode negative.", "Study a machine manual so you can name every knob, lead and gas fitting."],
+      "drills": ["Write a one-page comparison of MIG, TIG and stick covering cost, speed, skill and where you would use each.", "Label a photo or diagram of your machine from memory 3 times until every part is correct."],
+      "mastery": "You can pick the right process for five different jobs and justify each choice in a sentence.",
+      "mistakes": ["Buying a machine before knowing what you want to weld.", "Using flux-core polarity settings on a gas MIG job.", "Assuming one process does everything equally well."]
+    },
+    {
+      "id": "striking-arc-beads", "name": "Striking an Arc & Running Beads", "tier": 1, "requires": ["metal-prep-cutting", "welding-processes"], "hours": 6,
+      "summary": "Your first real welding is laying a straight, steady bead on flat plate. This builds hand steadiness, travel speed and puddle awareness.",
+      "steps": ["Clamp 6 mm plate flat, set the machine from the chart on the door, and rest your forearm on the table to steady the torch.", "Start the arc, watch the puddle wet in, and move at a speed that keeps the bead about 6 to 8 mm wide.", "Keep MIG stick-out near 10 mm, with a push or drag angle of about 10 to 15 degrees.", "Chip or brush each bead and look for straightness, even ripple, and tie-in at the edges."],
+      "drills": ["Run 10 straight beads of 100 mm each on scrap plate, one per pass, and compare widths.", "Weld a square of beads 10 mm apart, keeping the spacing even, to practise starts and stops."],
+      "mastery": "You lay a 150 mm bead on flat plate that is straight within 2 mm, even in width, and free of pinholes or craters.",
+      "mistakes": ["Moving too fast so the bead is narrow and sits on top of the metal.", "Holding the gun too far from the work, causing spatter and porosity.", "Not letting the helmet lens react before looking.", "Watching the arc, not the puddle edge."]
+    },
+    {
+      "id": "tack-fit-clamp", "name": "Tacking, Fit-up & Clamping", "tier": 1, "requires": ["striking-arc-beads"], "hours": 5,
+      "summary": "Good welds start with good fit-up. Tack welds hold parts in position and manage the distortion that heat always causes.",
+      "steps": ["Use a square, magnets and clamps to hold parts at 90 degrees, then place tack welds about 5 to 10 mm long at each end.", "Tack across the joint in a balanced pattern so shrinkage pulls evenly instead of bending the piece.", "Check squareness after tacking, and break a tack with a hammer and re-tack if it is out.", "Leave a small, consistent gap about the thickness of the wire for penetration on butt joints."],
+      "drills": ["Tack and weld 5 pairs of 3 mm plate into butt joints and measure bow afterwards with a straightedge.", "Fit and tack a 100 mm square frame 3 times, measuring both diagonals to within 1 mm."],
+      "mastery": "You build a 100 mm square tube frame whose diagonals match within 1.5 mm after fully welding.",
+      "mistakes": ["Welding one side fully before the other, which pulls the part crooked.", "Using huge tacks that are impossible to grind out.", "Skipping the square check because it looks right.", "Forcing a poor gap closed with the torch instead of re-fitting."]
+    },
+    {
+      "id": "mig-fillet-lap", "name": "MIG Fillet & Lap Joints", "tier": 2, "requires": ["tack-fit-clamp"], "hours": 8,
+      "summary": "Fillet and lap joints are the workhorse of fabrication. MIG makes them quick, and getting them consistent is the heart of intermediate welding.",
+      "steps": ["Set your machine for 3 to 6 mm mild steel with 75/25 argon CO2 gas at about 15 to 20 litres per minute.", "Aim the wire at the root, angled about 45 degrees from each plate, and tilt 10 to 15 degrees in the travel direction.", "Pause briefly at the toes in a small zigzag or circular motion for thicker fillets, then move on.", "Break each joint with a hammer or bend test and inspect the fracture for solid fusion."],
+      "drills": ["Weld 10 T-joint fillets of 100 mm each on 6 mm plate and measure the leg length with a gauge.", "Weld 6 lap joints and destructively test 2 by bending them in a vice."],
+      "mastery": "You produce fillets with equal 6 mm legs, no undercut, and a bend test that tears the base metal and not the weld.",
+      "mistakes": ["Aiming at one plate only, giving poor fusion to the other.", "Using wire speed and voltage guesses instead of the chart.", "Letting the weld pile up in a convex lump.", "Welding too cold on thick plate and leaving lack of fusion."]
+    },
+    {
+      "id": "mig-settings", "name": "Dialling in MIG Settings", "tier": 2, "requires": ["mig-fillet-lap"], "hours": 5,
+      "summary": "Learning to hear and read a good MIG arc lets you tune voltage, wire speed and gas without relying on the chart alone.",
+      "steps": ["Listen for the steady bacon-frying crackle of spray or short-circuit transfer, and notice popping and stubbing as signs of poor settings.", "Change wire speed first and watch whether the wire stubs into the plate or burns back.", "Adjust voltage so the bead wets out flat, then set inductance if your machine has it.", "Check for gas coverage with a flow meter and look for dark, porous beads that suggest drafts or low flow."],
+      "drills": ["Run 12 beads on 4 mm plate, changing only wire speed in 5 steps, and note which sound and look best.", "Run the same series on 8 mm plate and record the settings in a notebook."],
+      "mastery": "You can start from a blank dial and reach a smooth, sound bead on an unfamiliar thickness within 3 test beads.",
+      "mistakes": ["Changing voltage and wire speed together so you cannot tell what helped.", "Welding in a draft from an open door or fan.", "Ignoring a worn contact tip that causes erratic feeding.", "Setting gas flow too high, which causes turbulence."]
+    },
+    {
+      "id": "stick-basics", "name": "Stick Welding Basics", "tier": 2, "requires": ["tack-fit-clamp"], "hours": 8,
+      "summary": "Stick welding is simple, rugged and works outdoors on rusty metal. It teaches arc length control and slag management better than anything.",
+      "steps": ["Choose a 6013 rod for easy starts or 7018 for strong structural work, and keep 7018 dry in a rod oven or sealed tube.", "Strike the arc by scratching like a match, then hold an arc gap about the diameter of the rod core.", "Drag at a 10 to 15 degree angle, with a slight weave, and watch the puddle behind the flux.", "Chip the slag with a chipping hammer, wearing safety glasses, and brush clean before the next pass."],
+      "drills": ["Burn 20 rods of 3.2 mm 6013 running flat beads and focus on arc length consistency.", "Run 10 fillets with 7018, starting each new rod by re-striking in the crater."],
+      "mastery": "You run a 150 mm stick bead with even ripples, full slag coverage, and no stuck rods during the whole pass.",
+      "mistakes": ["Letting the rod stick, then yanking it with the arc still live.", "Holding too long an arc, causing spatter and a weak, wide bead.", "Using damp 7018 rods that cause hydrogen porosity.", "Chipping slag without eye protection."]
+    },
+    {
+      "id": "tig-torch-control", "name": "TIG Torch & Filler Control", "tier": 2, "requires": ["mig-fillet-lap"], "hours": 12,
+      "summary": "TIG gives the cleanest, most precise welds but demands two-handed coordination: torch in one hand, filler rod in the other, foot on the pedal.",
+      "steps": ["Grind a tungsten to a point about 2.5 times its diameter, lengthwise, and use 2 percent lanthanated or ceriated for DC steel.", "Strike an arc with a foot pedal, hold about a tungsten diameter off the work, and make a puddle the width you want.", "Dab filler into the leading edge of the puddle, withdrawing it only to the edge of the shield gas.", "Walk the cup, or step the torch, along the joint keeping gas coverage and a steady rhythm."],
+      "drills": ["Run 10 bead-on-plate passes of 100 mm with no filler on 2 mm steel, controlling puddle width.", "Add filler and run 10 more, aiming for even stacked-dime ripples."],
+      "mastery": "You lay a 100 mm TIG bead with filler on 2 mm steel that is uniform in width and free of tungsten inclusions.",
+      "mistakes": ["Dipping the tungsten in the puddle, which contaminates it and the weld.", "Pulling the hot filler rod out of the gas shield, causing oxidation.", "Using too much pedal and burning through thin metal.", "Grinding the tungsten across the grain."]
+    },
+    {
+      "id": "distortion-heat", "name": "Heat, Distortion & Penetration", "tier": 2, "requires": ["mig-fillet-lap", "stick-basics"], "hours": 6,
+      "summary": "Heat input drives penetration and warping. Learning to control it separates tidy fabricators from people who produce bent parts.",
+      "steps": ["Use stitch or skip welding, alternating sides, on long seams so heat does not build up in one spot.", "Pre-set parts slightly opposite to the expected pull, so shrinkage brings them true.", "Use copper or aluminium backing and heat sinks near thin sections to draw heat away.", "Cut a finished weld in cross-section and etch it to see penetration profile, then adjust amps accordingly."],
+      "drills": ["Weld a 600 mm length of 3 mm flat bar into an angle in two ways, continuous and stitch, and compare bow.", "Make 3 macro-etch test pieces and measure penetration depth with a ruler or calipers."],
+      "mastery": "You weld a 500 mm piece of 3 mm angle and finish with less than 2 mm of bow, and can show penetration in a sectioned sample.",
+      "mistakes": ["Welding long seams continuously on thin sheet, which warps it badly.", "Chasing distortion with more heat instead of fixing the sequence.", "Assuming a good-looking bead has good penetration.", "Quenching hot welds in water, which can crack them."]
+    },
+    {
+      "id": "vertical-overhead", "name": "Vertical & Overhead Welding", "tier": 3, "requires": ["mig-settings", "stick-basics"], "hours": 14,
+      "summary": "Fighting gravity is the next big step. Out-of-position welds need smaller puddles, lower heat and deliberate technique to avoid sagging.",
+      "steps": ["For vertical-up with stick or MIG, use a slight weave or triangle motion, pausing at the sides so the puddle freezes behind you.", "Lower amperage by 10 to 15 percent from flat settings so the puddle does not run.", "Overhead, keep a short arc, use small beads, and wear a leather cap, collar and sleeves because falling spatter is intense.", "Practise on positioned plate at 3G (vertical) and 4G (overhead) before welding on real structures."],
+      "drills": ["Run 10 vertical-up beads of 150 mm on 6 mm plate, one with a weave and one with a triangle motion.", "Run 6 overhead beads of 100 mm and inspect for sag and undercut."],
+      "mastery": "You pass a 3G and a 4G fillet test, with a bend test showing full fusion, and no sag or excessive undercut.",
+      "mistakes": ["Using flat-position amperage, so the puddle droops and runs.", "Welding overhead without a cap and collar, and getting burned.", "Hurrying the freeze pause in vertical-up and causing a lumpy bead.", "Losing the puddle by reaching awkwardly instead of repositioning."]
+    },
+    {
+      "id": "groove-butt-welds", "name": "Groove & Butt Welds with Full Penetration", "tier": 3, "requires": ["distortion-heat", "mig-settings"], "hours": 14,
+      "summary": "Thick plate needs bevelled joints welded in multiple passes with proper root penetration. This is the basis of structural welding.",
+      "steps": ["Bevel plate edges to 30 to 37.5 degrees leaving a 1.5 mm root face and 2 to 3 mm root gap.", "Run a root pass that fully penetrates, then fill passes, then a capping pass with slight overlap.", "Clean slag and spatter between each pass with a wire brush and chipping hammer, grinding any cold laps.", "Cut and bend-test the welded plates, face and root bends, then read the fracture for defects."],
+      "drills": ["Weld 4 plate-pair coupons of 10 mm with three passes each, and guided-bend two of them.", "Practise root passes alone on 6 more bevelled coupons until the keyhole is consistent."],
+      "mastery": "You complete a 10 mm V-groove butt weld that passes a guided bend test with no cracks over 3 mm.",
+      "mistakes": ["Leaving no root gap so the first pass never penetrates.", "Skipping interpass cleaning and trapping slag.", "Overfilling the cap so it is tall and has sharp toes.", "Treating a pretty cap as proof of a sound root."]
+    },
+    {
+      "id": "stainless-aluminium", "name": "Stainless Steel & Aluminium", "tier": 3, "requires": ["tig-torch-control", "distortion-heat"], "hours": 16,
+      "summary": "Different metals demand different rules. Stainless needs gas purging and heat control, while aluminium needs AC TIG and spotless prep.",
+      "steps": ["Use dedicated stainless wire brushes and grinding discs so carbon steel particles never contaminate the metal.", "For stainless TIG, back-purge pipe or tube with argon to avoid sugaring on the inside of the weld.", "For aluminium TIG, use AC with balance near 70 percent cleaning, a pure or zirconiated tungsten, and 4043 or 5356 filler.", "Wire-brush aluminium immediately before welding to remove the oxide layer, and preheat thick sections lightly."],
+      "drills": ["Weld 6 stainless corner joints on 1.5 mm sheet, aiming for straw-gold heat tint and no black oxidation.", "Weld 6 aluminium lap joints on 3 mm sheet and compare bead shape at different AC balance settings."],
+      "mastery": "You weld a leak-free stainless tube joint with an even gold-silver colour and an aluminium fillet with consistent, shiny ripples.",
+      "mistakes": ["Using a steel brush on stainless, which causes rust spots later.", "Overheating stainless so it turns grey and loses corrosion resistance.", "Welding aluminium without cleaning off the oxide layer.", "Setting aluminium amps like steel, which causes burn-through."]
+    },
+    {
+      "id": "reading-weld-symbols", "name": "Weld Symbols & Blueprints", "tier": 3, "requires": ["groove-butt-welds"], "hours": 6,
+      "summary": "Fabricators work from drawings. AWS symbols tell you the joint type, size, finish and where to weld, and you must read them without guessing.",
+      "steps": ["Learn the reference line, arrow side and other side, and what a fillet triangle, V-groove, and square groove symbol each mean.", "Read size, length and pitch notation for intermittent welds, such as 3 minus 6, meaning 3 inch welds at 6 inch centres.", "Decode supplementary symbols for field weld flags, weld-all-around circles, and contour finish letters.", "Take a simple bracket drawing and mark up your own welding plan, including sequence and tacking."],
+      "drills": ["Decode 20 sample weld symbols from a reference chart without looking at the answers.", "Draw weld symbols for 5 joints on a sketch of a simple frame."],
+      "mastery": "You correctly read a fabrication drawing with 10 mixed weld symbols and build the part to print.",
+      "mistakes": ["Confusing the arrow side with the other side.", "Ignoring the tail notes, which often specify the process and filler.", "Welding all around when only a partial weld is called for."]
+    },
+    {
+      "id": "pipe-and-position", "name": "Pipe & 6G Position Welding", "tier": 4, "requires": ["vertical-overhead", "groove-butt-welds"], "hours": 30,
+      "summary": "Pipe welding requires welding in every position around a fixed joint, one of the hardest tests of skill and the gate to high-paid industrial work.",
+      "steps": ["Bevel and fit 100 to 150 mm pipe with a 1.5 mm land and 3 mm gap, then tack at four points and purge if required.", "Weld a 5G horizontal-fixed joint in uphill passes, shifting body position as you move from 6 o'clock around to 12.", "Move on to 6G, the pipe fixed at 45 degrees, which combines flat, vertical and overhead sections in one joint.", "Practise TIG root with stick or MIG fill, the common combination, and learn root-pass keyhole control."],
+      "drills": ["Weld 10 pipe joints in 5G, and cut and bend-test every other one.", "Weld 6 joints in 6G, recording and reviewing mistakes after each one."],
+      "mastery": "You complete a 6G pipe weld that passes visual and guided bend testing with no lack of fusion or porosity.",
+      "mistakes": ["Fixing your body position so you strain and shake at the awkward point.", "Poor tacking that moves while welding and ruins the root gap.", "Leaving the root pass concave from too little filler.", "Skipping back-purge when the root needs it."]
+    },
+    {
+      "id": "certification-test", "name": "Welder Certification", "tier": 4, "requires": ["groove-butt-welds", "vertical-overhead", "reading-weld-symbols"], "hours": 20,
+      "summary": "A recognised qualification proves your skill. Structural and code tests, such as AWS D1.1 or ISO 9606, are required for professional work.",
+      "steps": ["Find an accredited test facility and get the written welding procedure specification for the test you want, such as D1.1 3G or 4G on 19 mm plate.", "Practise on identical coupons, with the same thickness, backing and position, until you pass three times in a row at home.", "Learn the visual acceptance criteria for undercut, porosity, reinforcement height and crack-free surfaces.", "Sit the test, keeping notes on what the inspector looked for and any feedback."],
+      "drills": ["Weld 5 full practice coupons under test conditions with a clock, and have someone else visually inspect them.", "Bend-test 3 of those coupons and record the results."],
+      "mastery": "You hold a passing welder qualification record for a code position and process, signed by a qualified inspector.",
+      "mistakes": ["Attempting the test without a full dry run on the same material.", "Failing to follow the written procedure's amperage and travel range.", "Ignoring visual criteria like undercut over 1 mm.", "Letting nerves rush the root pass."]
+    },
+    {
+      "id": "metal-art-fabrication", "name": "Original Fabrication & Metal Art", "tier": 4, "requires": ["stainless-aluminium", "reading-weld-symbols"], "hours": 40,
+      "summary": "Design and build your own piece, such as a table, gate or sculpture, with proper planning, jigs and finishing. This turns skill into craft.",
+      "steps": ["Sketch your design, take full dimensions, and make a cut list with allowances for kerf and weld shrinkage.", "Build simple jigs from angle and magnets to hold repeating parts accurately.", "Plan weld sequence to limit distortion, tacking all pieces first and checking before final welding.", "Finish with grinding, flap discs, wire wheel and clear coat, paint or patina, taking care to remove all spatter."],
+      "drills": ["Build a small steel side table with a flat top within 2 mm, and measure rock on a flat surface.", "Make a repeating jig and produce 6 identical brackets within 0.5 mm of each other."],
+      "mastery": "You deliver a finished piece, to a client or friend, that is square, sound, safely finished and built from your own drawings.",
+      "mistakes": ["Skipping the cut list and discovering fit problems late.", "Welding everything fully before checking squareness.", "Leaving sharp edges and spatter on a finished piece.", "Using bare steel outdoors with no sealant."]
+    },
+    {
+      "id": "inspection-nde", "name": "Inspection & Defect Analysis", "tier": 4, "requires": ["groove-butt-welds", "certification-test"], "hours": 20,
+      "summary": "Knowing why welds fail makes you better. Visual inspection, dye penetrant and destructive tests teach you to diagnose defects and fix them.",
+      "steps": ["Learn standard defects: porosity, lack of fusion, undercut, overlap, cracks, slag inclusions and burn-through, with their causes.", "Use a bridge cam gauge and fillet gauges to measure reinforcement, undercut and leg size.", "Carry out a dye penetrant test on a stainless or aluminium weld following the can instructions and ventilation guidance.", "Section and macro-etch a failed weld to find root causes, and write a corrective action."],
+      "drills": ["Deliberately weld 6 defective coupons, each with a different flaw, and diagnose them blind with a friend.", "Inspect 10 of your own old welds and log the defect type and likely cause."],
+      "mastery": "You identify the cause of 8 out of 10 defects shown in sample welds and describe the fix for each.",
+      "mistakes": ["Judging weld quality only by surface appearance.", "Using penetrant without cleaning the surface first.", "Blaming the machine when technique caused the defect."]
+    },
+    {
+      "id": "teach-and-mentor", "name": "Teaching & Mentoring Welders", "tier": 5, "requires": ["certification-test", "pipe-and-position"], "hours": 40,
+      "summary": "Teaching exposes every gap in your own understanding. Mentoring new welders safely is the mark of a seasoned craftsperson.",
+      "steps": ["Write a lesson plan for a first-day class covering PPE, machine setup and a bead-on-plate exercise.", "Demonstrate with a helmet camera or over-the-shoulder view so students see the puddle as you do.", "Give feedback using a checklist of travel angle, speed, stick-out and bead shape, not vague praise.", "Supervise every student's setup before they strike an arc and enforce fire watch rules."],
+      "drills": ["Teach 3 complete beginners through their first 10 beads over a weekend and track improvement.", "Record yourself demonstrating a fillet weld and review the video for clarity."],
+      "mastery": "You bring a total beginner to a clean, sound T-joint fillet in a single 3 hour session, safely.",
+      "mistakes": ["Demonstrating too fast to follow.", "Skipping safety checks because the student seems confident.", "Fixing the student's weld yourself instead of coaching."]
+    },
+    {
+      "id": "master-fabricator", "name": "Master Fabricator", "tier": 5, "requires": ["metal-art-fabrication", "pipe-and-position", "inspection-nde"], "hours": 100,
+      "summary": "At this level you weld confidently in any process and position, design robust structures, and deliver work others trust their safety to.",
+      "steps": ["Take on a complex project such as a trailer, a stair, a pressure-tested frame or a large sculpture, with full drawings.", "Choose process, filler and joint design for each connection and justify them against loading and environment.", "Document your welding procedures, record test coupons and keep inspection records for the build.", "Load-test or proof-test the finished piece with an engineer where safety matters."],
+      "drills": ["Complete one major build over 3 months, logging hours, materials and any rework required.", "Weld a certification coupon in a new process or position each month for 6 months."],
+      "mastery": "You complete a load-bearing project to a drawing, pass independent inspection, and have a cert in at least two processes.",
+      "mistakes": ["Welding safety-critical parts without an engineer's input.", "Trusting your skill over documented procedure.", "Neglecting records, which makes work unverifiable."]
+    }
+  ]
+}
