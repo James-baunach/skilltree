@@ -1,0 +1,157 @@
+{
+  "hobby": "ai-building",
+  "nodes": [
+    {
+      "id": "api-first-call", "name": "Your First API Call", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Get an API key, send a message to a language model from code and read the response. Everything else builds on this loop.",
+      "steps": ["Create an account, generate an API key and store it in an environment variable, never in your source code.", "Install the official SDK for Python or JavaScript and send a single user message.", "Print the full response object and find the text, the stop reason and the token usage.", "Change the model name, the max tokens and the temperature, and compare outputs."],
+      "drills": ["Send the same prompt 5 times at temperature 0 and at 1, and note how the outputs differ.", "Log the input and output token counts for 10 different prompts and estimate the cost of each."],
+      "mastery": "You can write a script from scratch that reads the key from the environment, calls the model and prints the answer and token cost.",
+      "mistakes": ["Pasting the API key into code that ends up on GitHub.", "Ignoring the stop reason so truncated answers go unnoticed.", "Not setting a max token limit while experimenting."]
+    },
+    {
+      "id": "prompt-basics", "name": "Prompt Design Basics", "tier": 1, "requires": ["api-first-call"], "hours": 5,
+      "summary": "Write instructions a model can follow reliably: clear role, context, task, format and a few examples.",
+      "steps": ["State the task, the audience and the desired output format directly, rather than hinting.", "Use a system prompt for stable rules and the user message for the variable input.", "Add 2 or 3 worked examples for tasks where the format matters, a technique called few-shot prompting.", "Separate instructions from data with delimiters such as XML-style tags so pasted text cannot be confused with commands."],
+      "drills": ["Take one vague prompt and rewrite it 5 times, scoring each output from 1 to 5 on 10 test inputs.", "Write a prompt that turns messy meeting notes into a three field JSON summary and test it on 10 samples."],
+      "mastery": "Your prompt handles 10 varied test inputs with the right format on at least 9, and you can say which line fixed each earlier failure.",
+      "mistakes": ["Being vague and hoping the model guesses the format.", "Changing the prompt after one failure with no test set.", "Mixing user data into the instructions with no delimiters."]
+    },
+    {
+      "id": "structured-output", "name": "Structured Output and Parsing", "tier": 1, "requires": ["prompt-basics"], "hours": 5,
+      "summary": "Programs need data, not paragraphs. Get models to return validated JSON that code can trust.",
+      "steps": ["Describe the exact JSON schema in the prompt, or use the API's structured output or tool-call feature.", "Parse with json.loads and validate with a schema library such as Pydantic.", "On a validation failure, retry once with the error message fed back to the model.", "Log every parse failure so you can see patterns."],
+      "drills": ["Extract name, date and amount from 20 invoices of different layouts and measure how many parse cleanly.", "Deliberately break a schema and confirm your retry path recovers within two attempts."],
+      "mastery": "Your extractor returns valid, schema-checked JSON for at least 95 of 100 varied inputs, and failures are logged rather than crashing.",
+      "mistakes": ["Parsing free text with regular expressions instead of using a schema.", "Trusting model output without validation.", "Retrying endlessly instead of capping attempts."]
+    },
+    {
+      "id": "build-chat-app", "name": "Build a Simple Chat App", "tier": 1, "requires": ["api-first-call"], "hours": 8, "partyTrick": 10,
+      "summary": "Make a small working app that holds a conversation, which teaches message history, streaming and basic interface design.",
+      "steps": ["Keep a list of messages with roles and send the entire list on every call, since the API is stateless.", "Stream tokens as they arrive so the user sees text immediately.", "Build a minimal interface with a command line loop, Streamlit or a small web page.", "Add a system prompt giving the assistant a specific persona or job."],
+      "drills": ["Chat for 30 turns and watch token usage grow, then add a rule that trims or summarises old turns.", "Share the app with 2 friends and note the first confusing thing each hits."],
+      "mastery": "You have a running chat app with streaming and history that a friend can use without your help for 10 turns.",
+      "mistakes": ["Forgetting to send earlier messages, so the model has no memory.", "Letting history grow until it hits the context limit.", "Putting the API key in front-end code that users can read."]
+    },
+    {
+      "id": "model-selection-cost", "name": "Choosing Models and Controlling Cost", "tier": 1, "requires": ["api-first-call"], "hours": 4,
+      "summary": "Match model size to the task and understand tokens, context windows, latency and price so projects stay affordable.",
+      "steps": ["Learn what a token is and use a tokenizer tool to count tokens in your own text.", "Compare a small fast model and a large model on the same 10 tasks for quality, speed and cost.", "Set budget alerts and per-request token limits in the provider dashboard and in code.", "Use prompt caching and shorter prompts where the provider supports them."],
+      "drills": ["Calculate the monthly cost of an app with 1,000 users making 20 requests of 1,500 tokens each, for two model tiers.", "Run 20 prompts through two models and record latency and a 1 to 5 quality score."],
+      "mastery": "You can estimate the monthly cost of a feature within 20 percent and justify your model choice with measured quality and latency.",
+      "mistakes": ["Using the largest model for every task.", "Ignoring that long system prompts are billed on every call.", "Having no spending limit while testing loops."]
+    },
+    {
+      "id": "context-and-grounding", "name": "Context, Grounding and Hallucination Control", "tier": 2, "requires": ["prompt-basics", "structured-output"], "hours": 8,
+      "summary": "Models invent plausible falsehoods. Learn to supply source text, require citations and let the model say it does not know.",
+      "steps": ["Paste the relevant source passages into the prompt and instruct the model to answer only from them.", "Require quotes or passage ids as evidence and verify them in code against the source.", "Give the model an explicit allowed answer for missing information, such as returning not found.", "Test with questions whose answers are absent from the source."],
+      "drills": ["Ask 20 questions about a document, 10 of which are unanswerable, and count wrong confident answers.", "Add a citation check in code and measure how many quotes fail to match."],
+      "mastery": "On a 20 question test with 10 unanswerable items, your app correctly declines at least 9 and every cited quote matches the source.",
+      "mistakes": ["Assuming the model knows your private or recent data.", "Accepting citations without checking them.", "Giving no allowed way to say I do not know."]
+    },
+    {
+      "id": "eval-sets", "name": "Building Evaluation Sets", "tier": 2, "requires": ["prompt-basics", "structured-output"], "hours": 10,
+      "summary": "You cannot improve what you cannot measure. Build a small test set and scoring routine before touching prompts again.",
+      "steps": ["Collect 30 to 50 realistic inputs, including edge cases, and write the expected output for each.", "Score automatically where you can with exact match or schema checks, and use a rubric for subjective outputs.", "Use a second model call as a judge, calibrated against your own scores on 20 examples.", "Rerun the whole set after each prompt or model change and keep results in a table."],
+      "drills": ["Build a 40 item set for one task and record a baseline score.", "Compare your judgement with the model judge on 20 items and compute the agreement rate."],
+      "mastery": "You have an automated eval of 40 or more cases that runs in minutes, and each prompt change is accepted or rejected based on its score.",
+      "mistakes": ["Tuning prompts on the same few examples you show to others.", "Trusting an unchecked model judge.", "Including only easy examples."]
+    },
+    {
+      "id": "tool-use", "name": "Tool Use and Function Calling", "tier": 2, "requires": ["structured-output", "build-chat-app"], "hours": 12, "partyTrick": 10,
+      "summary": "Let the model call your functions to look things up or take actions, which turns a text generator into something useful.",
+      "steps": ["Define a tool with a name, a clear description and a JSON schema for its arguments.", "Detect a tool call in the response, run the function in your code and send the result back as a tool result message.", "Loop until the model gives a final answer, with a hard cap of 5 or 10 iterations.", "Return clear error messages from tools so the model can recover."],
+      "drills": ["Give the model a weather lookup, a calculator and a notes search tool and ask 10 questions needing 1 to 3 tools each.", "Make one tool fail on purpose and check the model reports or retries sensibly."],
+      "mastery": "Your assistant correctly chooses and chains two or three tools on 8 of 10 test questions and never loops past its cap.",
+      "mistakes": ["Vague tool descriptions that make the model pick the wrong tool.", "No iteration limit, which allows runaway loops and costs.", "Letting a tool run destructive actions without confirmation."]
+    },
+    {
+      "id": "embeddings-retrieval", "name": "Embeddings and Retrieval (RAG)", "tier": 2, "requires": ["context-and-grounding"], "hours": 14,
+      "summary": "Search by meaning: turn documents into vectors, find the closest chunks to a question and feed them to the model.",
+      "steps": ["Split documents into chunks of roughly 300 to 800 tokens with some overlap and keep source metadata.", "Create embeddings and store them in a vector store such as pgvector, Chroma or FAISS.", "Retrieve the top 5 chunks for a question and place them in the prompt with their sources.", "Measure retrieval alone by checking whether the right chunk appears in the top results."],
+      "drills": ["Index 50 pages of documentation and test 25 questions, recording the rate at which the correct chunk is in the top 5.", "Try chunk sizes of 200, 500 and 1,000 tokens and compare retrieval hit rates."],
+      "mastery": "Your retrieval finds the correct source chunk in the top 5 results on at least 85 percent of a 25 question test set.",
+      "mistakes": ["Chunking in the middle of sentences or tables.", "Judging the whole system without testing retrieval separately.", "Dropping metadata, so answers cannot cite sources."]
+    },
+    {
+      "id": "agent-loops", "name": "Agent Loops and Planning", "tier": 3, "requires": ["tool-use", "eval-sets"], "hours": 18,
+      "summary": "Build agents that decide their own next step over many turns, with guardrails so they stay on task and within budget.",
+      "steps": ["Write an observe, think, act loop where the model chooses tools until the goal is met or a limit is hit.", "Give the agent a scratchpad or plan it updates, and keep state outside the context where possible.", "Add budget limits for steps, tokens and time, and a clear stop condition.", "Trace every step to a log so you can replay a failed run."],
+      "drills": ["Build a research agent that answers a question using search and page-fetch tools, and run 10 tasks while recording success and step count.", "Set a 6 step cap and see which tasks fail only because of it."],
+      "mastery": "Your agent completes at least 7 of 10 multi-step tasks within its budget, and each failure can be diagnosed from the trace.",
+      "mistakes": ["Letting agents run unbounded.", "Giving too many overlapping tools, which confuses selection.", "Having no trace, so failures cannot be debugged."]
+    },
+    {
+      "id": "advanced-rag", "name": "Advanced Retrieval Techniques", "tier": 3, "requires": ["embeddings-retrieval", "eval-sets"], "hours": 16,
+      "summary": "Raise retrieval quality with hybrid search, reranking and query rewriting, measured against your eval set.",
+      "steps": ["Combine keyword search such as BM25 with vector search and merge the results.", "Add a reranker to reorder the top 30 candidates before passing the best 5 to the model.", "Rewrite follow-up questions into standalone queries using the chat history.", "Compare each change on your eval set before keeping it."],
+      "drills": ["Measure hit rate at 5 for vector only, hybrid, and hybrid plus reranker on the same 30 questions.", "Test query rewriting on 10 multi-turn conversations with pronouns such as it and that."],
+      "mastery": "You can show with numbers that each technique you kept improved retrieval hit rate on your eval set, and discard those that did not.",
+      "mistakes": ["Adding complexity without measuring it.", "Ignoring exact terms like product codes that vector search misses.", "Passing too many chunks, which dilutes the answer."]
+    },
+    {
+      "id": "safety-prompt-injection", "name": "Safety, Prompt Injection and Privacy", "tier": 3, "requires": ["tool-use", "context-and-grounding"], "hours": 12,
+      "summary": "Anything a model reads can contain instructions. Design so untrusted text cannot hijack tools or leak data.",
+      "steps": ["Treat retrieved pages, emails and user uploads as untrusted data and never as commands.", "Give each tool the least privilege it needs, and require human approval for sending messages, spending or deleting.", "Strip or avoid sending personal data to the model where possible, and check your provider's data retention terms.", "Red-team your app with 20 injection attempts such as hidden instructions in a document."],
+      "drills": ["Plant an instruction inside a fetched web page and check whether your agent obeys it.", "Write down every tool and the worst thing it could do if hijacked, then add a guard for the top three."],
+      "mastery": "Your app resists a set of 20 injection attempts, and every high-impact tool call requires explicit human confirmation.",
+      "mistakes": ["Giving an agent write access to email or files without approval steps.", "Trusting content fetched from the web.", "Logging full prompts containing personal data."]
+    },
+    {
+      "id": "workflow-automation", "name": "Automations and Integrations", "tier": 3, "requires": ["tool-use", "model-selection-cost"], "hours": 14, "partyTrick": 10,
+      "summary": "Wire models into everyday systems such as email, calendars, spreadsheets and chat so useful work happens without you.",
+      "steps": ["Pick one repetitive task such as triaging an inbox or summarising daily reports.", "Connect it with webhooks, a scheduler such as cron, and the service's official API.", "Add retries, rate limit handling and a daily cost cap, and notify yourself on failures.", "Keep a human review queue for low-confidence results."],
+      "drills": ["Build a daily digest that summarises 20 items and delivers it by email or chat for 7 days in a row.", "Inject a malformed input and confirm the pipeline fails safely and alerts you."],
+      "mastery": "An automation runs unattended for two weeks, stays within its cost cap, and sends you an alert when it fails.",
+      "mistakes": ["No rate limit or retry handling.", "Letting the automation act without a review queue.", "Forgetting a cost cap, so a loop bills you overnight."]
+    },
+    {
+      "id": "production-app", "name": "Shipping a Production LLM App", "tier": 4, "requires": ["advanced-rag", "safety-prompt-injection", "agent-loops"], "hours": 40,
+      "summary": "Deploy an app real people depend on, with authentication, rate limits, observability and graceful failure.",
+      "steps": ["Add user authentication, per-user rate limits and spend limits on the server, with keys kept only server side.", "Instrument with tracing, latency and token metrics, and sample real conversations for review.", "Handle provider timeouts and outages with retries, backoff and a fallback model.", "Add feedback buttons and a data retention and deletion policy."],
+      "drills": ["Load test with 50 concurrent requests and fix the first three bottlenecks.", "Simulate a provider outage and verify the app shows a clear message and recovers."],
+      "mastery": "Your deployed app handles 50 concurrent users, survives a simulated provider outage, and shows traces for any user complaint.",
+      "mistakes": ["Calling the model directly from the browser.", "No per-user limits, so one user exhausts the budget.", "Deploying prompt changes with no regression run."]
+    },
+    {
+      "id": "prompt-ops-regression", "name": "Prompt Versioning and Regression Testing", "tier": 4, "requires": ["eval-sets", "model-selection-cost"], "hours": 14,
+      "summary": "Treat prompts and model choices like code: version them, test them and roll out changes safely.",
+      "steps": ["Store prompts in version control with a changelog and tie each version to an eval score.", "Run the eval suite in continuous integration on every change and block drops beyond a set threshold.", "Pin model versions and schedule a review whenever a provider deprecates one.", "Roll out changes to a small share of traffic first and compare outcomes."],
+      "drills": ["Set up CI that runs 40 evals on each pull request and fails if the score drops 3 points.", "Migrate your app to a newer model and report score, latency and cost differences."],
+      "mastery": "No prompt or model change reaches users without a passing eval run, and you can roll back to any previous version within minutes.",
+      "mistakes": ["Editing prompts directly in production.", "Using an unpinned model alias that silently changes.", "Having no eval run to catch regressions."]
+    },
+    {
+      "id": "multi-agent-systems", "name": "Multi-Agent and Long-Running Workflows", "tier": 4, "requires": ["agent-loops", "prompt-ops-regression"], "hours": 24,
+      "summary": "Split big jobs across cooperating agents or durable workflows, and manage handoffs, memory and failure.",
+      "steps": ["Decompose a task into specialised roles such as planner, worker and reviewer, with narrow tools per role.", "Pass structured handoffs between agents, and persist state in a database so runs can resume.", "Add a verifier step that checks outputs against rules or tests before accepting them.", "Compare the multi-agent design against a single agent on cost and success rate."],
+      "drills": ["Build a coding or report-writing pipeline with a planner and a reviewer and run 10 tasks against a single-agent baseline.", "Kill a run midway and confirm it resumes from saved state."],
+      "mastery": "You can show data that your multi-agent design beats a simpler baseline on success rate for its cost, and that runs resume after a crash.",
+      "mistakes": ["Adding agents when a single well prompted call would work.", "Passing free text between agents instead of structured data.", "No verifier, so errors compound across steps."]
+    },
+    {
+      "id": "open-model-hosting", "name": "Open Models and Self-Hosting", "tier": 4, "requires": ["model-selection-cost", "production-app"], "hours": 20,
+      "summary": "Run open-weight models locally or on your own servers when privacy, cost at scale or customisation justify it.",
+      "steps": ["Run a quantised open model locally with a tool such as Ollama or llama.cpp and check memory use.", "Serve a model with vLLM or a similar server on a rented GPU and expose an OpenAI-compatible endpoint.", "Benchmark throughput and quality against a hosted model using your own eval set.", "Check licences and acceptable-use terms before shipping."],
+      "drills": ["Run one model at 4-bit and 8-bit quantisation and compare eval score and tokens per second.", "Compute the break-even request volume between self-hosting and API pricing."],
+      "mastery": "You can serve an open model behind an endpoint and show, using your own eval and a cost table, when it beats a hosted API.",
+      "mistakes": ["Judging an open model on generic leaderboards instead of your task.", "Forgetting GPU idle costs in the comparison.", "Ignoring the model licence."]
+    },
+    {
+      "id": "ai-product-launch", "name": "Launch and Iterate an AI Product", "tier": 5, "requires": ["production-app", "multi-agent-systems", "prompt-ops-regression"], "hours": 80, "partyTrick": 5,
+      "summary": "Take an AI product from idea to real users, learning from usage data and turning it into measurable improvement.",
+      "steps": ["Define a narrow job to be done and a success metric, and ship the smallest useful version to 10 real users.", "Review actual conversations weekly, tag failure types and turn the top failure into a new eval case.", "Improve using the cheapest effective lever, whether prompt, retrieval, tooling or model, and measure each change.", "Publish what you learned, including costs, failure rates and limits, to build trust."],
+      "drills": ["Run a 4 week cycle with weekly releases and a chart of eval score and user satisfaction over time.", "Interview 5 users and compare what they say to what the logs show."],
+      "mastery": "Real users return weekly, your eval score and satisfaction climb across at least 4 releases, and you can explain the cost per successful task.",
+      "mistakes": ["Building broad features before one job works well.", "Ignoring real conversation logs.", "Claiming capabilities the product cannot reliably deliver."]
+    },
+    {
+      "id": "teaching-ai-building", "name": "Teaching and Open-Sourcing Your Work", "tier": 5, "requires": ["ai-product-launch"], "hours": 30,
+      "summary": "Share patterns that work: write guides, release reusable libraries and help others avoid mistakes you already made.",
+      "steps": ["Extract a reusable library or template from your project with tests, docs and a clear licence.", "Write a tutorial that a beginner can finish in under an hour, and watch someone follow it unaided.", "Run a workshop or talk covering evals, tools and safety, not only demos.", "Review other people's AI projects and give written feedback on evals and failure handling."],
+      "drills": ["Have 3 beginners follow your tutorial and fix every place they got stuck.", "Review 3 open-source AI apps and write a one page critique of each."],
+      "mastery": "Three outside people ship working apps from your guide or library, and your review feedback leads to measurable fixes in their projects.",
+      "mistakes": ["Teaching demos without teaching evaluation.", "Releasing code with no licence or tests.", "Writing for experts and skipping the setup steps beginners need."]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "hobby": "astrology",
+  "nodes": [
+    {
+      "id": "sky-basics", "name": "The Sky and the Zodiac", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Astrology uses the apparent paths of the Sun, Moon and planets against the zodiac, 12 signs of 30 degrees each, as a symbolic language.",
+      "steps": ["Learn that the Sun takes one year to travel the zodiac and the Moon about 27 to 29 days.", "Memorise the signs in order from Aries (0 degrees) to Pisces (330 to 360 degrees) with their symbols.", "Note that astrology is a symbolic tradition, not a proven science, and hold that honestly from the start.", "Open a real sky map or planetarium app and find the ecliptic, the Sun's yearly path."],
+      "drills": ["Recite the 12 signs in order with glyphs 10 times, then write them from memory.", "Look up the Moon's current sign each day for 7 days and note when it changes, roughly every 2.5 days."],
+      "mastery": "You can list the 12 signs in order with their degree ranges and say which sign the Sun and Moon are in today.",
+      "mistakes": ["Confusing zodiac signs with the constellations of the same name.", "Expecting scientific proof from a symbolic tradition.", "Learning only your own Sun sign and nothing else."]
+    },
+    {
+      "id": "sign-elements-modes", "name": "Elements and Modalities", "tier": 1, "requires": ["sky-basics"], "hours": 3,
+      "summary": "Signs are grouped by element (fire, earth, air, water) and modality (cardinal, fixed, mutable). Together they give each sign its core character.",
+      "steps": ["Sort the 12 signs into four elements: fire Aries Leo Sagittarius, earth Taurus Virgo Capricorn, air Gemini Libra Aquarius, water Cancer Scorpio Pisces.", "Sort them into three modalities: cardinal starts, fixed sustains, mutable adapts.", "Describe each combination in a phrase, such as fixed water for Scorpio or mutable air for Gemini.", "Use the grid to rebuild each sign's character from logic instead of rote."],
+      "drills": ["Fill in a blank 4 by 3 element and modality grid from memory in under 2 minutes.", "Describe 6 signs in your own words using only element and modality, then check against a reference."],
+      "mastery": "You can place all 12 signs in the element and modality grid from memory and describe each in one sentence.",
+      "mistakes": ["Treating signs as fixed stereotypes of whole people.", "Memorising lists without learning the logic of the grid.", "Ignoring modality and using only element."]
+    },
+    {
+      "id": "planets", "name": "The Planets", "tier": 1, "requires": ["sky-basics"], "hours": 4,
+      "summary": "Planets show what drives a person: the Sun is identity, the Moon is feelings, Mercury is thinking, Venus is values and attraction, and so on.",
+      "steps": ["Learn the ten chart bodies from Sun to Pluto, noting that the Sun and Moon are called luminaries.", "Write one core keyword and one question each answers, such as Mars answers how do I act and assert.", "Learn their speeds: Moon about 13 degrees a day, Mercury and Venus close to the Sun, Pluto slowest.", "Practise drawing each planet's glyph until you can recognise it on a chart wheel."],
+      "drills": ["Draw all 10 glyphs and write a keyword for each from memory, twice a day for 3 days.", "Quiz yourself with flashcards daily for a week, in both directions between glyph and meaning."],
+      "mastery": "You can name the 10 chart bodies in order of speed, draw their glyphs and give a keyword for each.",
+      "mistakes": ["Mixing up Mercury and Venus because both stay near the Sun.", "Forgetting the Sun and Moon are not planets astronomically but are used as planets here.", "Skipping the glyphs and then being unable to read a chart."]
+    },
+    {
+      "id": "chart-generation", "name": "Generating a Birth Chart", "tier": 1, "requires": ["sky-basics"], "hours": 2,
+      "summary": "A natal chart needs date, exact time and place of birth. Free software draws the wheel for you.",
+      "steps": ["Find your birth time on a birth certificate or hospital record, and note the minute if given.", "Enter date, time and birthplace into a free chart tool such as Astro.com, checking the time zone.", "Pick a house system, such as Placidus or Whole Sign, and keep it fixed while you learn.", "Print the chart and find the outer wheel of signs, the inner houses and the aspect lines."],
+      "drills": ["Generate charts for 3 family members and mark Sun, Moon and Ascendant on each.", "Cast one chart in Placidus and in Whole Sign and list which planets change house."],
+      "mastery": "You can generate a correct birth chart and locate Sun, Moon and Ascendant in under 5 minutes.",
+      "mistakes": ["Using an uncertain birth time without noting the doubt.", "Entering the wrong birth city and so the wrong time zone.", "Not accounting for daylight saving or historical time zone changes."]
+    },
+    {
+      "id": "big-three", "name": "Sun, Moon and Rising", "tier": 1, "requires": ["planets", "chart-generation"], "hours": 3,
+      "summary": "The Sun, Moon and Ascendant are the three most important placements: core identity, emotional nature and outward manner.",
+      "steps": ["Find the sign and degree of each placement in your own chart.", "Write what each means in a sentence using sign and planet keywords.", "Read how the three interact, such as a fire Sun with a water Moon.", "Compare your Big Three with a friend's chart and describe the contrast."],
+      "drills": ["Write a one paragraph summary of your Big Three, about 100 words.", "Do the same for 3 other people and ask them what feels right or wrong."],
+      "mastery": "You can interpret Sun, Moon and Ascendant together in 5 minutes for any chart you are given.",
+      "mistakes": ["Reading Sun sign only and calling it astrology.", "Not knowing the Rising because the birth time is missing.", "Ignoring the Moon, which describes how someone feels and needs."]
+    },
+    {
+      "id": "houses", "name": "The Twelve Houses", "tier": 2, "requires": ["chart-generation", "planets"], "hours": 5,
+      "summary": "Houses show areas of life, such as home, work or relationships. The sign says how, the planet says what and the house says where.",
+      "steps": ["Learn the 12 house themes from self (1st) through to hidden things (12th).", "Identify the four angles: Ascendant (1st), IC (4th), Descendant (7th) and Midheaven (10th).", "List which planets fall in which house in your chart and note any empty houses.", "Combine planet, sign and house into one sentence, such as Venus in Leo in the 7th."],
+      "drills": ["Write one keyword for each house from memory in under 2 minutes.", "Write a planet, sign and house sentence for every planet in your chart, 10 sentences in total."],
+      "mastery": "You can name all 12 houses with themes and interpret any planet in a house within 1 minute.",
+      "mistakes": ["Mixing houses and signs because both number 12.", "Ignoring empty houses instead of reading their ruler.", "Overlooking the four angles, which are the strongest points in the chart."]
+    },
+    {
+      "id": "aspects", "name": "Aspects", "tier": 2, "requires": ["planets", "chart-generation"], "hours": 5,
+      "summary": "Aspects are angles between planets: conjunction (0 degrees), sextile (60), square (90), trine (120) and opposition (180).",
+      "steps": ["Learn the five major aspects and their angles, with a one word flavour for each.", "Use orbs of about 8 degrees for luminaries and 6 for other planets, and tighter for minor aspects.", "List every aspect in your chart and sort them into flowing and challenging.", "Write a sentence on how each planet pair works together or pulls apart."],
+      "drills": ["Find and list every major aspect in 3 different charts, using the aspect grid.", "Write a one sentence interpretation for each of the five major aspects using real planet pairs."],
+      "mastery": "You can list all major aspects with orbs in a chart and explain each in a sentence.",
+      "mistakes": ["Using orbs so wide that every planet seems to aspect every other.", "Calling squares bad and trines good without nuance.", "Forgetting that minor aspects such as the quincunx exist."]
+    },
+    {
+      "id": "planet-in-sign", "name": "Planets in Signs", "tier": 2, "requires": ["sign-elements-modes", "planets"], "hours": 5,
+      "summary": "A planet's sign colours how it behaves, such as Mars in Aries acting boldly or Mars in Libra acting with diplomacy.",
+      "steps": ["Pair each planet keyword with each sign keyword to build a phrase.", "Write 20 combinations, giving the two or three outer planets less time than the inner ones.", "Notice when a planet feels at home or strained in a sign, such as Moon in Cancer versus Moon in Capricorn.", "Apply the phrases to every planet in your own chart."],
+      "drills": ["Write a one sentence interpretation for 20 planet and sign combinations from scratch.", "Check 10 combinations against people you know well and record hits and misses."],
+      "mastery": "You can interpret any inner planet in any sign in one sentence without a reference book.",
+      "mistakes": ["Treating every planet in the same sign as identical.", "Ignoring dignity, which shows whether a planet is comfortable.", "Memorising 120 phrases instead of building them from keywords."]
+    },
+    {
+      "id": "retrogrades", "name": "Retrogrades and Cycles", "tier": 2, "requires": ["planets"], "hours": 3,
+      "summary": "Retrograde is the apparent backward motion of a planet seen from Earth. It has become popular culture, so knowing the facts helps.",
+      "steps": ["Learn that retrograde is an optical effect of Earth overtaking or being overtaken by another planet.", "Track Mercury's retrograde dates, about three times a year for roughly 3 weeks each.", "Understand the traditional meaning: review, revisit and redo, not disaster.", "Treat the period as a prompt to check contracts and plans, not as a reason to fear."],
+      "drills": ["Chart the next 3 Mercury retrograde periods including the pre and post shadow phases.", "Journal for one full retrograde period, noting what you reviewed or revisited."],
+      "mastery": "You can explain retrograde motion physically and symbolically in 2 minutes and name which planets can go retrograde.",
+      "mistakes": ["Blaming every problem on Mercury retrograde.", "Making rash decisions out of superstition.", "Believing a planet literally reverses."]
+    },
+    {
+      "id": "chart-synthesis", "name": "Chart Synthesis", "tier": 3, "requires": ["houses", "aspects", "planet-in-sign"], "hours": 10,
+      "summary": "Synthesis is combining sign, house and aspect factors into one coherent portrait rather than a list of placements.",
+      "steps": ["Start with the overall chart shape, the dominant element and modality, and the hemisphere emphasis.", "Find the chart ruler, the planet that rules the Ascendant sign, and trace where it sits.", "Note stelliums of three or more planets and aspect patterns such as the T-square or grand trine.", "Write a one page summary with a central theme, two tensions and two strengths."],
+      "drills": ["Do 5 full chart syntheses of about 400 words each, using volunteers' charts.", "Ask each person to mark which lines feel true, false or unclear, then tally the hit rate."],
+      "mastery": "You can write a one page synthesis of a chart that the person recognises as fair and specific.",
+      "mistakes": ["Listing placements in order instead of building a theme.", "Overstating certainty about what a chart shows.", "Ignoring contradictions that real people always carry."]
+    },
+    {
+      "id": "transits", "name": "Transits", "tier": 3, "requires": ["aspects", "chart-synthesis"], "hours": 8,
+      "summary": "Transits compare the current positions of the planets with a natal chart to describe timing and themes.",
+      "steps": ["Track the slow planets Jupiter, Saturn, Uranus, Neptune and Pluto, which set the long themes.", "Note their aspects to natal planets and angles using an orb of 1 to 3 degrees.", "Learn the Saturn return at about age 29 and the Uranus opposition near 42.", "Journal events beside transit dates and review after 3 months."],
+      "drills": ["Track every outer planet transit to your own chart for 3 months in a spreadsheet.", "Compare your diary with the transit log and count genuine matches versus stretched ones."],
+      "mastery": "You can list the current major transits to any chart and interpret them as themes, not predictions.",
+      "mistakes": ["Predicting concrete events such as breakups or illness.", "Ignoring orbs and calling any aspect a hit.", "Fearing hard transits like Saturn square instead of working with them."]
+    },
+    {
+      "id": "synastry", "name": "Synastry and Compatibility", "tier": 3, "requires": ["aspects", "chart-synthesis"], "hours": 6,
+      "summary": "Synastry compares two charts for relationship dynamics, looking at how one person's planets touch the other's.",
+      "steps": ["Overlay two charts in a bi-wheel and mark the inter-chart aspects.", "Note aspects between personal planets, especially Moon, Venus, Mars and the Ascendant, within 5 degrees.", "Look at house overlays: which of your houses do their planets fall in.", "Present both strengths and friction in balanced, non-fatalistic language."],
+      "drills": ["Do 3 synastry comparisons with willing friends and note the 5 tightest aspects in each.", "Compare Moon to Moon and Venus to Mars links across all three pairs and rank their ease."],
+      "mastery": "You can do a synastry reading that highlights both strengths and challenges and lets each person speak.",
+      "mistakes": ["Declaring couples doomed or destined from a single aspect.", "Comparing Sun signs only.", "Reading the relationship and ignoring each individual's own chart."]
+    },
+    {
+      "id": "traditional-techniques", "name": "Traditional Techniques", "tier": 3, "requires": ["planet-in-sign", "houses"], "hours": 10,
+      "summary": "Hellenistic and medieval astrology use rulerships, essential dignities, sect and lots, and they underpin most later methods.",
+      "steps": ["Learn the five essential dignities: domicile, exaltation, triplicity, term and face, plus detriment and fall.", "Learn sect: day charts favour the Sun, Jupiter and Saturn, night charts the Moon, Venus and Mars.", "Use the traditional seven planet rulers rather than modern outer planet rulers for now.", "Read an introductory text in translation and work its examples by hand."],
+      "drills": ["Assign essential dignity scores to all seven traditional planets in 3 charts.", "Calculate the Part of Fortune for 3 charts, using the day and night formulas."],
+      "mastery": "You can calculate the essential dignity and sect status of each planet in a chart without software.",
+      "mistakes": ["Mixing modern and traditional rules within one reading.", "Skipping the basics and jumping to advanced predictive work.", "Dismissing tradition as old-fashioned without testing it."]
+    },
+    {
+      "id": "progressions-returns", "name": "Progressions and Returns", "tier": 4, "requires": ["transits", "traditional-techniques"], "hours": 12,
+      "summary": "Secondary progressions, solar returns and profections are predictive techniques that run alongside transits.",
+      "steps": ["Calculate secondary progressed charts using the day-for-a-year rule and check the progressed Moon's sign.", "Cast your solar return each birthday for your current location and read the Ascendant and angular planets.", "Learn annual profections, moving the profected house forward one house each year from the Ascendant.", "Compare all three techniques with transits and document every hit and miss."],
+      "drills": ["Cast 3 solar returns, for two past years and the coming one, and read each in 300 words.", "Track progressions and profections for a full year in a log with monthly reviews."],
+      "mastery": "You can interpret progressions, a solar return and profections for a year and say where they agree.",
+      "mistakes": ["Over-trusting a single technique with no cross-check.", "Casting the solar return for the wrong location.", "Ignoring the natal chart that all timing techniques depend on."]
+    },
+    {
+      "id": "horary-and-electional", "name": "Horary and Electional", "tier": 4, "requires": ["traditional-techniques"], "hours": 15,
+      "summary": "Horary answers a specific question using the chart of the moment it was asked. Electional picks good times to begin things.",
+      "steps": ["Learn the radicality checks, such as an Ascendant between 3 and 27 degrees and a Moon not void of course.", "Assign significators: the querent's ruler, the quesited's house ruler and the Moon.", "Judge using applying aspects, reception and the Moon's next aspect, and give a firm yes or no.", "For electional work, pick a start time with a strong Moon, a well placed ruler and no afflictions."],
+      "drills": ["Judge 10 horary charts on simple questions with clear outcomes and verify each result.", "Choose and record an election for one real event, then note how it played out."],
+      "mastery": "You have judged at least 10 horary charts, logged your judgments and calculated your accuracy.",
+      "mistakes": ["Asking trivial or repeated questions on the same matter.", "Overconfidence in a single chart without checking radicality.", "Not recording outcomes so you never find out how accurate you are."]
+    },
+    {
+      "id": "ethics-counselling", "name": "Ethics and Counselling", "tier": 4, "requires": ["chart-synthesis"], "hours": 8,
+      "summary": "Clients are often vulnerable. Ethical readings avoid fatalism and never replace medical, legal or financial advice.",
+      "steps": ["Write a code of ethics covering consent, confidentiality, honesty about limits and data protection.", "Learn active listening: reflect back, ask open questions and let the client lead.", "Know when to refer to a doctor, therapist or lawyer, and have two referral sources ready.", "Keep client records securely, with permission to hold their birth data."],
+      "drills": ["Role-play 3 sessions of 30 minutes with a friend playing a distressed client.", "Read a counselling skills primer and write a one page note on what you will change."],
+      "mastery": "You can describe your boundaries, a crisis protocol and a referral process in clear written form.",
+      "mistakes": ["Predicting death or illness for a client.", "Letting a client depend on you for every decision.", "Carrying on when a client is clearly in crisis."]
+    },
+    {
+      "id": "professional-practice", "name": "Professional Practice", "tier": 5, "requires": ["progressions-returns", "ethics-counselling"], "hours": 40,
+      "summary": "Professional astrologers train, are credentialed, keep up with research and run their work as an ethical practice.",
+      "steps": ["Study with a recognised school or association programme over at least a year.", "Sit a certification exam, such as those set by national or international astrological associations.", "Build a client base through referrals and a clear fee and cancellation policy.", "Join a professional association and follow its ethical code and continuing education."],
+      "drills": ["Complete 30 supervised or peer-reviewed readings and write a short reflection on each.", "Pass a certification exam and document the study plan you used."],
+      "mastery": "You hold a recognised certificate and have given 30 or more readings with written client feedback.",
+      "mistakes": ["Making guarantees or medical claims to clients.", "Working without a written agreement or fee policy.", "Skipping insurance and data protection duties."]
+    },
+    {
+      "id": "history-and-teaching", "name": "History, Research and Teaching", "tier": 5, "requires": ["traditional-techniques", "horary-and-electional"], "hours": 40,
+      "summary": "Understanding astrology's long history gives depth and context. Teaching others makes your own understanding precise.",
+      "steps": ["Study the history from Babylonian omen texts through Hellenistic, Arabic and Renaissance traditions to modern psychological astrology.", "Read primary sources in translation such as Ptolemy and Lilly, taking notes on technique.", "Design and teach a 6 week course with handouts and chart exercises.", "Write an article, give a lecture or contribute to a conference or journal."],
+      "drills": ["Teach a 6 week class of at least 5 students and collect feedback after each session.", "Write a 2000 word article on a historical technique and have a peer review it."],
+      "mastery": "You have taught a full course or published original research that has been peer reviewed or presented.",
+      "mistakes": ["Presenting astrology as proven science.", "Ignoring serious critics and the evidence they cite.", "Plagiarising sources instead of citing them."]
+    }
+  ]
+}

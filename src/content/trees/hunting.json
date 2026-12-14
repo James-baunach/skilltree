@@ -1,0 +1,149 @@
+{
+  "hobby": "hunting",
+  "nodes": [
+    {
+      "id": "legal-licence", "name": "Law, Licences and Seasons", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Hunting is tightly regulated, and knowing the law protects wildlife, landowners and you.",
+      "steps": ["Find your wildlife agency's website and read the current regulations for your region: seasons, bag limits, legal methods and tagging rules.", "Complete the required hunter education course and keep the certificate, plus any firearm licence, with you in the field.", "Buy the licence, species tags and any stamps before the season, and note the dates and the legal shooting hours.", "Learn who owns the land you plan to hunt, and get written permission for private land and check public land boundaries."],
+      "drills": ["Write a one page summary of the season dates, bag limit, legal hours and tagging rules for your first target species.", "Mark the boundaries of one hunting area on a map and list the three nearest landowners you could ask for permission."],
+      "mastery": "You can state the season, bag limit, legal hours and tagging requirement for your target species without checking, and show valid licences.",
+      "mistakes": ["Hunting without current licences.", "Ignoring boundary lines.", "Misreading legal shooting hours.", "Not tagging an animal at once."]
+    },
+    {
+      "id": "firearm-safety", "name": "Firearm Safety Rules", "tier": 1, "requires": ["legal-licence"], "hours": 3,
+      "summary": "Every hunter must treat every firearm as loaded and follow the core safety rules without exception.",
+      "steps": ["Memorise the core rules: treat every firearm as loaded, control the muzzle, keep your finger off the trigger, know your target and beyond.", "Practise safe carries, such as the sling, the two hand and the elbow carry, with an unloaded firearm and a coach.", "Learn to cross obstacles safely: unload, pass the firearm first, muzzle away from people, and then climb through.", "Store firearms unloaded and locked, with ammunition stored separately, and transport them cased and unloaded in a vehicle."],
+      "drills": ["Practise 20 safe carries and 10 obstacle crossings with an unloaded firearm or a dummy, with a coach checking each.", "Recite the four core rules and the three safe carries aloud on three separate days until there are no errors."],
+      "mastery": "You can demonstrate a safe carry, an obstacle crossing and an unloading check with an inert firearm, and state all rules from memory.",
+      "mistakes": ["Pointing the muzzle at others.", "Finger on the trigger while walking.", "Assuming it is unloaded.", "Drinking alcohol before hunting."]
+    },
+    {
+      "id": "marksmanship", "name": "Marksmanship Fundamentals", "tier": 1, "requires": ["firearm-safety"], "hours": 8,
+      "summary": "Ethical hunting requires a clean, quick kill, which demands reliable shooting skills built at a range.",
+      "steps": ["Learn the fundamentals: stance, grip, sight alignment, breathing, trigger squeeze and follow through, at a supervised range.", "Zero your rifle or sight in your bow at the distance you expect to shoot, usually 100 yards for a rifle.", "Shoot groups of three at a paper target, adjusting the sights until the group sits within 3 inches at 100 yards.", "Practise from field positions such as sitting, kneeling and a rest on a pack or sticks, as well as from the bench."],
+      "drills": ["Shoot 5 groups of 3 shots at 100 yards, and aim to shrink the group to 2 inches or less.", "Shoot 10 rounds each from sitting, kneeling and with a bipod or sticks, scoring hits within an 8 inch plate."],
+      "mastery": "You can place 5 of 5 shots in an 8 inch plate at your maximum hunting range from a field position.",
+      "mistakes": ["Flinching at the shot.", "Not zeroing the sights.", "Shooting only from a bench.", "Rushing the trigger pull."]
+    },
+    {
+      "id": "species-knowledge", "name": "Species and Habitat", "tier": 1, "requires": ["legal-licence"], "hours": 4,
+      "summary": "Knowing your quarry's habits, food and range tells you where to be and when.",
+      "steps": ["Choose one species to start with, and read its biology, diet, breeding season and daily movement patterns from the wildlife agency.", "Learn the habitat features they use: feeding areas, bedding cover, travel corridors, water and edges between cover types.", "Learn to read sign: tracks, scat, rubs, droppings, trails and feeding damage, and note how fresh each is.", "Keep a notebook of what you see and where, with the date, the weather and the time of day."],
+      "drills": ["Spend 3 hours in the field scouting, and photograph 10 different signs with a note of each one's age.", "Draw a map of one area with feeding, bedding and travel zones marked, and compare it with a later visit."],
+      "mastery": "You can identify tracks and sign of your target species and say where it will feed, bed and travel in an unfamiliar area.",
+      "mistakes": ["Ignoring wind and weather.", "Hunting without knowing the habitat.", "Misreading old sign as fresh.", "Not recording observations."]
+    },
+    {
+      "id": "positive-id", "name": "Target ID and Shot Selection", "tier": 2, "requires": ["marksmanship", "species-knowledge"], "hours": 5,
+      "summary": "You must be certain of your target and what lies beyond it, and sometimes the right choice is to not shoot.",
+      "steps": ["Learn the legal criteria for your species, such as antler points, sex or size, and practise judging them with binoculars.", "Identify the target and the backstop before every shot, and never fire at sound, movement or a shape.", "Wear the required blaze orange where it is the law, and know that other hunters may be present.", "Decide on a shot only if the animal is calm, at a range you have practised, and with a safe backstop beyond."],
+      "drills": ["Study 30 photos or videos of the species and label each as legal or not legal, then check against the rules.", "Glass 10 animals or decoys in the field, describing each aloud in a standard order before deciding on a shot."],
+      "mastery": "You can correctly identify legal and illegal animals in 25 of 25 test images and describe your safe shot checks aloud.",
+      "mistakes": ["Shooting at movement.", "Ignoring the backstop.", "Taking marginal shots.", "Skipping the blaze orange."]
+    },
+    {
+      "id": "scouting-fieldcraft", "name": "Scouting and Fieldcraft", "tier": 2, "requires": ["species-knowledge"], "hours": 6,
+      "summary": "Fieldcraft is moving quietly, using the wind and cover, and reading the land so you can get close or set up where game will come.",
+      "steps": ["Scout before the season with maps, aerial imagery and boots-on-the-ground walks, and mark water, food and trails.", "Move slowly, with a step every few seconds, and stop often to look and listen, with the sun and wind in your favour.", "Keep scent down by washing with unscented soap, storing clothes outdoors and checking the wind with a puffer bottle.", "Use shadows, ridgelines and vegetation to break your outline, and avoid skylining yourself on a hill."],
+      "drills": ["Walk a 500 m stretch in 30 minutes, stopping every 10 steps to glass, and note what animals you spotted.", "Scout one new area on 3 separate mornings and compare the activity at dawn on each of them."],
+      "mastery": "You can find a promising stand location from maps and a scouting walk, and approach it without alarming any animals.",
+      "mistakes": ["Moving too fast.", "Walking with the wind behind you.", "Skylining on ridges.", "Over-scouting one spot."]
+    },
+    {
+      "id": "gear-clothing", "name": "Hunting Gear and Layering", "tier": 2, "requires": ["legal-licence"], "hours": 3,
+      "summary": "The right gear keeps you warm, dry, quiet and prepared, and cheap kit can ruin a hunt.",
+      "steps": ["Build a layered system: a wicking base, an insulating mid layer such as wool or fleece, and a quiet, waterproof shell.", "Choose boots that suit your terrain and temperature, broken in over at least 20 km before the season starts.", "Pack the essentials: knife, headlamp, spare batteries, first aid kit, water, food, map, compass, a whistle and a lighter.", "Carry game bags, rope, gloves and a sharp field knife for recovery and dressing, in a pack with a rain cover."],
+      "drills": ["Wear your full kit on a 5 km walk in similar weather, and note any hot spots, noise or discomfort.", "Pack and unpack your bag 3 times, aiming to find each item in under 10 seconds without looking."],
+      "mastery": "You can stay warm and dry through a 6 hour sit in cold weather, with a full kit and an emergency layer in the pack.",
+      "mistakes": ["Wearing cotton.", "Breaking in boots on the hunt.", "Forgetting spare batteries.", "Carrying a dull knife."]
+    },
+    {
+      "id": "navigation-safety", "name": "Field Safety and Navigation", "tier": 2, "requires": ["scouting-fieldcraft"], "hours": 4,
+      "summary": "Hunters often work alone in remote country at dawn and dusk, so navigation and emergency skills are critical.",
+      "steps": ["Learn to read a topographic map and use a compass, and carry both as a backup to a GPS or phone app.", "Tell someone your plan, location and return time, and carry a charged phone and a power bank, or a satellite messenger.", "Learn the signs of hypothermia, heat illness and dehydration, and carry a space blanket and a basic first aid kit.", "Follow tree stand safety rules: use a full-body harness, a lifeline from the ground up, and haul your firearm up on a rope."],
+      "drills": ["Navigate a 3 km route using only a map and compass, and finish within 100 m of the target point.", "Practise a harness check and a tree stand climb 5 times at a low height, with an experienced hunter watching."],
+      "mastery": "You can navigate to a set point with a map and compass, and you hunt with a plan filed with another person every time.",
+      "mistakes": ["Relying only on a phone.", "Hunting without telling anyone.", "Climbing without a harness.", "Ignoring early signs of cold."]
+    },
+    {
+      "id": "stand-and-blind", "name": "Stands, Blinds and Calling", "tier": 3, "requires": ["scouting-fieldcraft", "positive-id"], "hours": 6,
+      "summary": "Stands, blinds and calls let you bring game to you, and they depend on good placement and quiet.",
+      "steps": ["Choose a stand site downwind of a trail or feeding area with shooting lanes cleared to 30 yards for a bow or 100 for a rifle.", "Set up a blind well in advance, brush it in with natural cover, and sit still with a hand free for your weapon.", "Learn species-specific calls, such as a grunt tube, a turkey diaphragm or a duck call, and use them sparingly.", "Plan your entry and exit routes so you never walk through the area where game will travel."],
+      "drills": ["Sit in a stand for 3 mornings of 3 hours each, and note every animal you see and its wind position.", "Practise a call 10 minutes a day for 2 weeks, recording yourself and comparing it with a reference."],
+      "mastery": "You can set up a stand or blind in an area, enter and leave undetected, and call game within range on a real hunt.",
+      "mistakes": ["Calling too much.", "Moving when game is near.", "Setting up too late.", "Entering across the trail."]
+    },
+    {
+      "id": "weather-wind-thermals", "name": "Wind, Weather and Thermals", "tier": 3, "requires": ["scouting-fieldcraft"], "hours": 4,
+      "summary": "Wind carries your scent to game, and weather changes animal movement, so reading both decides many hunts.",
+      "steps": ["Check the forecast for wind direction and speed, pressure changes, temperature and precipitation before every hunt.", "Learn thermals: warm air rises on mornings as the sun heats a slope, and cool air sinks in the evening into valleys.", "Use a wind checker, such as a puffer bottle or a light thread, to test the wind often, and adjust your position.", "Plan stands for each wind direction, and pick the right one on the day, so you never hunt a spot with the wind wrong."],
+      "drills": ["Check the wind every 15 minutes during three hunts and record how often it changed direction.", "Map a hunting area with a best stand for each of four wind directions, and mark the thermal flow in the morning and evening."],
+      "mastery": "You can predict the wind and thermals at a stand and pick a stand that keeps your scent away from the game's approach.",
+      "mistakes": ["Ignoring the wind.", "Trusting a forecast without checking on site.", "Forgetting thermals.", "Hunting the same stand in every wind."]
+    },
+    {
+      "id": "shot-placement", "name": "Shot Placement and Ballistics", "tier": 3, "requires": ["positive-id", "marksmanship"], "hours": 8,
+      "summary": "Understanding anatomy and bullet or arrow behaviour lets you take shots that kill quickly and humanely.",
+      "steps": ["Learn the anatomy of your target species, especially the heart and lung area, and the angles that give a safe shot.", "Know your rifle's drop at 100, 200 and 300 yards from a ballistics chart, and the range limit you can shoot with confidence.", "Choose an appropriate calibre or broadhead that meets legal minimums, and match the bullet or arrow to your game.", "Decline shots beyond your practised range, at bad angles or on moving animals, and wait for a better chance."],
+      "drills": ["Make a ballistics card with drops and wind drift for your load, tape it to your stock, and test it at 3 ranges.", "Shoot 10 shots at a life size target, aiming for the vital zone from 5 different angles."],
+      "mastery": "You can place 9 of 10 shots in a vital zone target at your maximum range and name the shots you would decline.",
+      "mistakes": ["Shooting beyond your range.", "Aiming for the head or neck.", "Using an underpowered load.", "Taking quartering-to shots."]
+    },
+    {
+      "id": "tracking-recovery", "name": "Tracking and Recovery", "tier": 3, "requires": ["shot-placement"], "hours": 6,
+      "summary": "Recovering every animal you shoot is a core ethical duty, and good tracking skills make it possible.",
+      "steps": ["Mark the spot where the animal stood and the direction it ran, and wait at least 30 minutes before tracking a lung shot.", "Follow the blood trail, marking each drop with tape or toilet paper, and look at blood colour and amount to judge the shot.", "Search in circles from the last blood if the trail stops, and consider asking for help or a trained tracking dog where legal.", "Know your local rules on retrieving wounded game and on calling a warden or other agency if you cannot find it."],
+      "drills": ["Lay a practice blood trail of 200 m with a friend using fake blood, and follow it with markers in 30 minutes.", "Practise reading sign on a field walk by finding 10 tracks and describing the animal's gait and direction."],
+      "mastery": "You can follow a 200 m practice trail to its end and describe the steps you would take for a live wounded animal.",
+      "mistakes": ["Following too soon.", "Losing the last blood spot.", "Giving up after a short search.", "Not asking for help."]
+    },
+    {
+      "id": "field-dressing", "name": "Field Dressing and Meat Care", "tier": 4, "requires": ["tracking-recovery"], "hours": 6,
+      "summary": "Good meat starts in the field, and fast, clean dressing and cooling make the difference between great and spoiled meat.",
+      "steps": ["Tag the animal at once, and then use a sharp knife to open the body cavity carefully without puncturing the stomach or bowel.", "Remove the organs, keep the heart and liver if you want them, and check them for disease or parasites, as the agency advises.", "Cool the carcass quickly, aiming for under 4 degrees Celsius within 24 hours, and keep it clean and dry from flies.", "Pack out the meat in game bags, and follow local rules on chronic wasting disease testing and carcass disposal."],
+      "drills": ["Practise dressing a small game animal or a whole chicken, with a guide, in under 20 minutes without cutting the gut.", "Practise sharpening a knife until it shaves arm hair, then field dress a second animal in the same time."],
+      "mastery": "You can field dress an animal cleanly in 30 minutes or less with no gut contamination, and cool the meat below 4 degrees in a day.",
+      "mistakes": ["Puncturing the gut.", "Leaving the carcass warm.", "Using a dull knife.", "Ignoring disease testing rules."]
+    },
+    {
+      "id": "butchery", "name": "Butchery and Cooking", "tier": 4, "requires": ["field-dressing"], "hours": 10,
+      "summary": "Processing your own meat lets you use the whole animal and ensures it is clean, labelled and well cooked.",
+      "steps": ["Hang the carcass in a cool place at 1 to 4 degrees Celsius, for aging of 3 to 7 days for larger game.", "Break the carcass down into primals, then trim silver skin, fat and tallow, which carry a strong gamey flavour.", "Vacuum seal and label cuts with the species, cut and date, and freeze at minus 18 degrees Celsius or lower.", "Cook to safe temperatures, and use slow methods for tough cuts and fast, hot methods for backstrap or loin."],
+      "drills": ["Break down a deer hindquarter or a hare in a session of 2 hours, labelling every cut with the date.", "Cook three recipes: a seared loin to 57 degrees, a braised shoulder for 3 hours, and ground meat sausages."],
+      "mastery": "You can process an animal into labelled, vacuum sealed cuts in under 4 hours and cook three different dishes from it.",
+      "mistakes": ["Leaving silver skin on.", "Storing meat warm.", "Overcooking lean loin.", "Not labelling packages."]
+    },
+    {
+      "id": "conservation-ethics", "name": "Conservation and Fair Chase", "tier": 4, "requires": ["stand-and-blind"], "hours": 5,
+      "summary": "Hunting depends on healthy wildlife and public respect, and fair chase ethics guide every choice you make.",
+      "steps": ["Learn how licence fees and taxes fund wildlife management, habitat work and research in your region.", "Adopt fair chase principles: no shooting from vehicles, no baiting where it is illegal, and no taking of unfairly easy shots.", "Volunteer for habitat work, such as planting, fence removal or a wildlife survey, with a local conservation group.", "Report violations and injured animals to the authorities, and treat landowners and other users with respect."],
+      "drills": ["Volunteer for at least 8 hours of habitat or conservation work with a local group over a season.", "Write a one page personal code of ethics and review it with an experienced hunter."],
+      "mastery": "You can explain how hunting funds conservation and describe your own fair chase code with specific examples.",
+      "mistakes": ["Taking unethical shots.", "Disrespecting landowners.", "Leaving litter or gut piles.", "Ignoring poaching reports."]
+    },
+    {
+      "id": "advanced-pursuit", "name": "Advanced Pursuit Hunting", "tier": 5, "requires": ["tracking-recovery", "stand-and-blind", "butchery"], "hours": 15,
+      "summary": "Spot and stalk, backcountry and drawn tag hunts demand fitness, planning and strong fieldcraft with little room for error.",
+      "steps": ["Plan a backcountry hunt with maps, a route, a bail out plan, food and water, and a pack weight under 20 percent of your body weight.", "Practise spot and stalk: glass from a high point, plan the approach upwind, and close the distance using terrain cover.", "Apply for limited draw tags early, research the unit's success rates, and prepare a fitness plan for hiking with a loaded pack.", "Carry a satellite messenger or a personal locator beacon, and review bear, cold and river crossing safety if relevant."],
+      "drills": ["Hike 8 km with a 15 kg pack on rough ground, three times in a month, and aim to improve the time by 10 percent.", "Plan a mock hunt on paper with route, camps, water, bail out options and a 3 day weather check."],
+      "mastery": "You can complete a multi day backcountry hunt safely with a full plan, ethical shots and all the meat packed out in good condition.",
+      "mistakes": ["Overloading the pack.", "No bail out plan.", "Going in unfit.", "Stalking without watching the wind."]
+    },
+    {
+      "id": "mentoring-hunters", "name": "Mentoring New Hunters", "tier": 5, "requires": ["conservation-ethics", "butchery"], "hours": 12,
+      "summary": "Passing on skills and ethics to a new hunter keeps the tradition alive and safe.",
+      "steps": ["Offer to take a new hunter out after they pass the hunter education course, and agree on goals and rules first.", "Teach in stages: range work first, then a scouting trip, then a hunt where you carry the second firearm or none at all.", "Model safety and ethics, including a safe muzzle, a clear target ID and a calm approach to a miss or a wounded animal.", "Share the field dressing and butchery with your mentee, and review each outing with a short debrief."],
+      "drills": ["Take a new hunter to the range for 3 sessions of 1 hour, and track their group size at 50 and 100 yards.", "Run a field dressing and butchery session with a mentee, letting them do each step while you coach."],
+      "mastery": "You can take a new hunter from licence to a first ethical harvest and processing, with no safety incidents and a clear debrief.",
+      "mistakes": ["Taking the shot for them.", "Rushing the lessons.", "Skipping the debrief.", "Neglecting to model safety."]
+    },
+    {
+      "id": "hunter-instructor", "name": "Hunter Education Instructor", "tier": 5, "requires": ["mentoring-hunters", "advanced-pursuit"], "hours": 15, "partyTrick": 20,
+      "summary": "Certified instructors teach the courses that new hunters are required to take, and they carry real responsibility for safety.",
+      "steps": ["Contact your wildlife agency to learn the requirements to become a volunteer hunter education instructor, including training and background checks.", "Complete the instructor training course, and shadow a certified instructor through a full course before leading on your own.", "Prepare lessons on firearm safety, ethics, wildlife ID, first aid, survival and the law, using the agency's official materials.", "Run a live fire or field day with a safe range plan, a clear command structure and a check of each student's handling."],
+      "drills": ["Deliver a 20 minute lesson on safe firearm carries to a group of friends and collect written feedback.", "Write a range safety plan with roles, commands and an emergency procedure, and review it with a certified instructor."],
+      "mastery": "You can lead a section of a hunter education class, with correct content, safe handling and a clear emergency plan, and receive positive evaluations.",
+      "mistakes": ["Teaching outside official materials.", "Skipping the emergency plan.", "Overlooking quiet students.", "Letting standards slip on a field day."]
+    }
+  ]
+}

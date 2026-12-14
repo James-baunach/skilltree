@@ -1,0 +1,149 @@
+{
+  "hobby": "2d-animation",
+  "nodes": [
+    {
+      "id": "software-setup", "name": "Software, Tablet & Workspace", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Set up software and a tablet so drawing frame by frame feels natural, and learn the timeline before you try any real animation.",
+      "steps": ["Choose software such as Krita, OpenToonz, Blender's Grease Pencil, Toon Boom or TVPaint, and learn its timeline and layers.", "Set up your tablet with pressure sensitivity on, and map a shortcut for undo and for flipping the canvas.", "Set a frame rate of 12 or 24 frames per second and a canvas such as 1920 by 1080 for every test.", "Turn on onion skinning and learn to flip between frames using the keyboard."],
+      "drills": ["Draw a stick figure on 10 frames at 12 fps and play it back.", "Set up and save a template file with your frame rate, canvas size and layers."],
+      "mastery": "You can open your template, draw 12 frames with onion skin on and export a working video in under 10 minutes.",
+      "mistakes": ["Working on a canvas that is too small.", "Drawing on a single layer.", "Not saving incrementally.", "Mismatching frame rate between project and export."]
+    },
+    {
+      "id": "timing-spacing", "name": "Timing & Spacing with a Bouncing Ball", "tier": 1, "requires": ["software-setup"], "hours": 6, "partyTrick": 10,
+      "summary": "Timing is how many frames an action takes, and spacing is where the object sits on each frame. The bouncing ball teaches both.",
+      "steps": ["Draw a ball's path with a keyframe at the top, the contact with the floor and the top of the next bounce.", "Add inbetweens with close spacing near the top, where it slows, and wide spacing near the floor, where it is fastest.", "Make a heavy ball using fewer frames in the air and a light ball using more, at 24 fps.", "Compare a spacing chart to your final playback and fix any pops."],
+      "drills": ["Animate a bouncing ball across the screen in 24 frames with 3 bounces, getting smaller each time.", "Make a bowling ball and a beach ball, using different timing, and compare them side by side."],
+      "mastery": "You can animate a bouncing ball whose weight is clear to a viewer, with correct slow-in and slow-out at every peak.",
+      "mistakes": ["Even spacing between every frame.", "No slow-in at the top of the arc.", "Same timing for heavy and light balls.", "Forgetting to keep the ball's size consistent."]
+    },
+    {
+      "id": "squash-stretch", "name": "Squash & Stretch", "tier": 1, "requires": ["timing-spacing"], "hours": 5,
+      "summary": "Squash and stretch gives flexible objects weight and life. The volume stays the same, so when it flattens it also widens.",
+      "steps": ["Animate a ball that stretches along its direction of travel as it falls and squashes at contact.", "Keep the volume the same: if it is 20 percent shorter, make it about 20 percent wider.", "Apply the idea to a bag of flour, then to a simple face with a cheek and a jaw.", "Use stretch for only one or two frames, and then check it at full speed."],
+      "drills": ["Animate a flour sack hopping across a table in 30 frames with squash on every landing.", "Do the same bounce with 0 percent, 20 percent and 50 percent squash and compare."],
+      "mastery": "You can animate a ball and a flour sack with volume that stays the same and a squash that feels natural at playback speed.",
+      "mistakes": ["Changing volume as the shape squashes.", "Too much stretch held for many frames.", "Applying it to rigid objects like a brick.", "Same amount of squash on every frame."]
+    },
+    {
+      "id": "anticipation-follow", "name": "Anticipation, Follow-Through & Overlap", "tier": 1, "requires": ["squash-stretch"], "hours": 6,
+      "summary": "Anticipation prepares the viewer for an action. Follow-through and overlap show that different parts move at different rates after it stops.",
+      "steps": ["Add a small opposite move before a jump or a throw, such as a crouch before a leap.", "Animate a tail or a scarf that drags behind the body and keeps moving after the body stops.", "Offset the timing of the arm, hand and fingers by 1 to 2 frames to create overlap.", "Check each action with the three stages: anticipation, action and settle."],
+      "drills": ["Animate a character jump with a 6-frame crouch, a 10-frame flight and a 6-frame settle.", "Animate a pendulum with a flag on the end that swings after the arm stops."],
+      "mastery": "You can animate a jump and a flag-on-a-pole where the secondary parts clearly lag and settle after the main action.",
+      "mistakes": ["Skipping anticipation so the action looks sudden.", "Everything stopping on the same frame.", "Anticipation that is too long for a fast action.", "Overlap so large that parts look detached."]
+    },
+    {
+      "id": "arcs-slow-in-out", "name": "Arcs & Slow In and Slow Out", "tier": 1, "requires": ["timing-spacing"], "hours": 5,
+      "summary": "Living things move on curved paths and speed up and slow down at the ends of a move. These two principles remove the stiff, robotic look.",
+      "steps": ["Draw the arc of a swinging arm or a head turn as a curve first, then place your poses along it.", "Cluster inbetweens close to the two key poses and space them further apart in the middle of the move.", "Use a tracking dot on a hand or a nose and check that its path across frames is a smooth curve.", "Flip through the frames and look for any pose that falls off the arc."],
+      "drills": ["Animate a head turn from left to right in 12 frames and trace the nose arc.", "Animate a hand wave in 24 frames and mark its arc with a coloured dot on every frame."],
+      "mastery": "You can show the traced arc of a moving limb and a head turn, both smooth and with correct ease at the ends.",
+      "mistakes": ["Straight-line moves between poses.", "Linear spacing, which looks mechanical.", "Arcs drawn only on the key poses.", "Switching arc directions mid-action."]
+    },
+    {
+      "id": "pose-gesture", "name": "Pose, Gesture & Straight-Ahead vs Pose-to-Pose", "tier": 2, "requires": ["anticipation-follow", "arcs-slow-in-out"], "hours": 10,
+      "summary": "Strong poses tell the story. Choose between drawing frame by frame in order and planning key poses first, depending on the shot.",
+      "steps": ["Draw 30-second gesture sketches from live models or videos, using a line of action through the body.", "Plan a shot with 3 to 5 key poses first (pose to pose) and check that each reads clearly as a silhouette.", "Use straight-ahead drawing for fluid effects like fire, smoke and hair, where spontaneity helps.", "Flip the key poses on a slow playback before adding any inbetweens."],
+      "drills": ["Do 20 gesture drawings of 30 seconds each, then pick the 5 most dynamic and describe why.", "Animate the same simple throw once pose to pose and once straight ahead, and compare."],
+      "mastery": "You can plan a 3-second action with key poses that each read as a clear silhouette and show the planned timing on a thumbnail sheet.",
+      "mistakes": ["Symmetrical, stiff poses.", "Adding inbetweens before the key poses are right.", "Using straight-ahead for precise actions.", "Poses that do not contrast with one another."]
+    },
+    {
+      "id": "walk-cycle-2d", "name": "The Walk Cycle", "tier": 2, "requires": ["arcs-slow-in-out", "anticipation-follow"], "hours": 14, "partyTrick": 15,
+      "summary": "The walk cycle is the classic test: contact, down, passing and up poses looped on 12 to 16 frames, with weight and personality.",
+      "steps": ["Draw the contact pose at frames 1 and 9 of a 16-frame cycle on 1s, with the legs apart and the arms swinging opposite.", "Add the down pose when the body is at its lowest, then the passing pose with the body over the standing leg, then the up pose.", "Add the arm swing opposed to the legs, the head's small bob and the foot's heel-first arc.", "Loop the cycle and place it on a moving background at the right speed so the feet do not slide."],
+      "drills": ["Animate a 16-frame walk cycle for a simple figure and check for foot slide on a scrolling ground.", "Animate the same cycle in three moods: a tired walk, a happy walk and a sneak."],
+      "mastery": "You can complete a 16-frame walk cycle that loops without a pop and has no foot sliding over a moving background.",
+      "mistakes": ["Foot sliding on the ground.", "Arms swinging on the same side as the leg.", "No down position, so the walk is floaty.", "Loop that stutters at the join."]
+    },
+    {
+      "id": "perspective-construction", "name": "Drawing Construction & Model Consistency", "tier": 2, "requires": ["pose-gesture"], "hours": 12,
+      "summary": "To keep a character on model in every frame you need to build it from simple forms. Construction also helps with turns and perspective.",
+      "steps": ["Build a character from spheres, boxes and cylinders, and draw it from the front, side and three-quarter views.", "Make a model sheet with turnarounds and key expressions that you check each new drawing against.", "Practise rotating a head and a torso in 3D space using guidelines for the centre line and eye line.", "Trace over your own key drawing to clean up and fix proportions, a method called clean-up."],
+      "drills": ["Draw a character turnaround of front, three-quarter, side and back, and rotate it with consistent proportions.", "Draw the same character 10 times from different angles using a model sheet only."],
+      "mastery": "You can draw your character from five different angles and have a viewer agree that every drawing is the same character.",
+      "mistakes": ["Drawing the head larger or smaller in each frame.", "Skipping construction lines.", "Copying the previous frame instead of the model.", "Overly complex designs that are hard to redraw 12 times a second."]
+    },
+    {
+      "id": "acting-lipsync", "name": "Facial Acting & Lip Sync", "tier": 3, "requires": ["pose-gesture", "perspective-construction"], "hours": 16,
+      "summary": "Acting means showing thought and emotion through poses, eyes and timing. Lip sync matches the mouth shapes to recorded dialogue.",
+      "steps": ["Film yourself performing a line, then study the video for the head moves, the eye direction and the beats.", "Break the audio into phonemes on an exposure sheet, using about 8 to 10 mouth shapes such as A, E, O, M and F.", "Time the mouth to the sound, hitting the vowel shapes on the loudest part and the M, B and P shape for closed lips.", "Add head accents and blinks, and let the eyes lead the head into a new thought by a few frames."],
+      "drills": ["Animate a 5-second dialogue clip from a free audio library with 8 mouth shapes, and a blink every 3 to 4 seconds.", "Act out one emotion in 4 seconds, such as hearing bad news, using only head and eye moves."],
+      "mastery": "You can animate a 5-second line of dialogue with accurate mouth shapes and clear emotion, which a stranger describes correctly.",
+      "mistakes": ["A new mouth shape on every frame.", "Moving only the mouth and keeping the head still.", "No blinks or eye darts.", "Animating the words rather than the sounds."]
+    },
+    {
+      "id": "weight-mechanics", "name": "Weight, Force & Body Mechanics", "tier": 3, "requires": ["walk-cycle-2d", "perspective-construction"], "hours": 16,
+      "summary": "Lifting, pushing, running and falling must show weight. Body mechanics are about balance, centre of gravity and force passing through the body.",
+      "steps": ["Animate a character lifting a heavy box with a slow start, a counter-lean and bent knees, then a light box for contrast.", "Animate a run cycle with a flight phase, where both feet are off the ground, in 8 to 10 frames.", "Show balance by keeping the centre of gravity over the base of support in every pose.", "Study reference footage frame by frame, but avoid tracing it directly, and exaggerate the key moments."],
+      "drills": ["Animate a heavy box lift and a light box lift with the same character and compare the timing.", "Animate a 10-frame run cycle and a stop with a skid."],
+      "mastery": "You can animate a lift where a viewer can tell the box is heavy and a run cycle with a clear flight phase and weight on contact.",
+      "mistakes": ["Characters that float because there is no contact weight.", "Balance that is wrong in the passing poses.", "Same speed for a heavy and a light object.", "Tracing live action exactly."]
+    },
+    {
+      "id": "effects-animation", "name": "Effects Animation: Fire, Water, Smoke & Magic", "tier": 3, "requires": ["arcs-slow-in-out", "software-setup"], "hours": 12,
+      "summary": "Effects animation covers natural and magical phenomena. Shapes, timing and layered detail show energy and give a film its spectacle.",
+      "steps": ["Animate fire as a rising, flickering loop of 8 to 12 frames where the shapes break and rise with a fast start and a slow tail.", "Animate smoke that expands and slows as it goes up, with each puff overlapping the previous one.", "Animate a water splash with a crown, droplets on arcs and ripples spreading out in circles.", "Use a bright start frame and fade or hold timing to make an impact feel strong."],
+      "drills": ["Make a looping 12-frame campfire and a 24-frame smoke plume.", "Animate a water droplet falling into a pool, with splash, droplets and ripples in 36 frames."],
+      "mastery": "You can produce a seamless fire loop and a believable splash that a viewer correctly identifies without any caption.",
+      "mistakes": ["Fire shapes that all move in the same rhythm.", "Smoke at constant speed.", "Droplets that follow straight lines.", "Too many frames of detail that blur on playback."]
+    },
+    {
+      "id": "staging-camera", "name": "Staging, Layout & Camera", "tier": 4, "requires": ["acting-lipsync", "weight-mechanics"], "hours": 14,
+      "summary": "Staging directs the viewer's eye to the right place. Layout and camera moves turn a series of drawings into a readable shot.",
+      "steps": ["Plan each shot's composition with the rule of thirds, a clear focal point and a strong silhouette for the main action.", "Use camera moves such as a pan, a push-in and a shake, and set a pan with eased movement and a clear start and stop.", "Respect the 180-degree line so that characters stay on the same sides across cuts.", "Draw layouts at full size with the camera frame, character poses and background for each shot."],
+      "drills": ["Draw 6 layouts for a 20-second scene, including a wide, a medium and a close-up.", "Animate a 4-second push-in on a character and ease the camera in and out."],
+      "mastery": "You can lay out a six-shot sequence with consistent screen direction and a clear focal point in each frame.",
+      "mistakes": ["Crossing the 180-degree line without reason.", "A pan that starts and stops abruptly.", "Cluttered backgrounds that compete with the action.", "Changing the character's size from shot to shot."]
+    },
+    {
+      "id": "storyboard-animatic", "name": "Storyboard & Animatic", "tier": 4, "requires": ["staging-camera"], "hours": 14,
+      "summary": "A storyboard plans the story visually, and an animatic times it with sound. Fixing the story at this stage costs minutes rather than weeks.",
+      "steps": ["Write a one-page script and break it into shots, each with an action, a camera and the dialogue or sound.", "Draw rough thumbnails for each shot, then ink them into a board with arrows showing movement.", "Assemble the boards on a timeline with temp audio, and set each shot's length in frames.", "Screen it for a friend, cut anything that confuses them, and only then begin full animation."],
+      "drills": ["Board a 30-second story in 15 to 20 panels and make a timed animatic with temp sound.", "Cut 20 percent of the length from your animatic and note whether the story is clearer."],
+      "mastery": "You can show a 30-second animatic that a stranger understands without explanation and that runs within 2 seconds of your target length.",
+      "mistakes": ["Skipping the animatic and discovering timing problems after animating.", "Too many boards with no clear action.", "Dialogue that is longer than the shot.", "Falling in love with a shot that does not serve the story."]
+    },
+    {
+      "id": "clean-up-colour", "name": "Inking, Colour & Compositing", "tier": 4, "requires": ["perspective-construction", "effects-animation"], "hours": 14,
+      "summary": "A finished film needs clean line art, consistent colour and a final composite with lighting and effects. Production discipline keeps hundreds of frames consistent.",
+      "steps": ["Ink or clean up your rough animation on a new layer with a consistent line weight and closed shapes for filling.", "Fill colour using a palette with named colours, and a separate shadow layer set to multiply.", "Composite the characters over backgrounds, adding a soft shadow, a colour grade and light effects.", "Render to a high-quality master file and then to a compressed copy such as H.264 for sharing."],
+      "drills": ["Clean up and colour a 24-frame animation with a character palette and a shadow layer.", "Composite a character into a background with a matching colour grade and a contact shadow."],
+      "mastery": "You have a finished, coloured, composited 10-second shot with no flickering fills or gaps in the line work.",
+      "mistakes": ["Gaps in lines that cause fill leaks.", "Different colours for the same item in different frames.", "Backgrounds that are much sharper than the character.", "Exporting only a compressed file with no master."]
+    },
+    {
+      "id": "sound-music-timing", "name": "Sound Design & Editing", "tier": 4, "requires": ["storyboard-animatic", "acting-lipsync"], "hours": 10,
+      "summary": "Sound is half the film. Sound effects, music and silence shape rhythm and impact, and editing sets the pace.",
+      "steps": ["Add sound effects on the exact frame of each hit, and layer them with a low thump and a high crack for impact.", "Choose or compose music with a licence that covers your use, and cut it to the picture.", "Edit to the beat: cut on action, and trim any shot by a few frames from the start or end to keep pace.", "Mix levels so that dialogue sits around minus 12 decibels and effects and music support it."],
+      "drills": ["Add a sound track with 10 effects and a music bed to a 20-second animation.", "Re-edit a scene by trimming each shot by 4 to 6 frames and compare the pace."],
+      "mastery": "You can deliver a 30-second animation with synchronised effects, licensed music and a balanced mix that stays clear on laptop speakers and headphones.",
+      "mistakes": ["Using music you have no licence for.", "Sound effects a few frames late.", "Music louder than the dialogue.", "Holding every shot too long."]
+    },
+    {
+      "id": "short-film", "name": "Complete a Short Film", "tier": 4, "requires": ["clean-up-colour", "sound-music-timing"], "hours": 120,
+      "summary": "Making a finished film of 30 seconds to 2 minutes teaches pipeline, scope and stamina better than any exercise.",
+      "steps": ["Pick a story that you can finish in the time you have, with few characters and sets, and plan weekly targets.", "Track every shot on a spreadsheet with status from rough to final, and animate in order of priority.", "Review at the rough stage with a friend or a community of animators, and revise before you polish.", "Submit the finished film to an online platform and at least three festivals or contests."],
+      "drills": ["Finish and publish a 30-second short with a beginning, middle and end.", "Set a weekly goal of 3 seconds of finished animation and track it for 10 weeks."],
+      "mastery": "You have completed and published a short film of at least 30 seconds with sound and credits, and submitted it to at least one festival or contest.",
+      "mistakes": ["Choosing a story far too big.", "Polishing the first shot for weeks.", "Not backing up project files.", "Hiding the work until it is finished."]
+    },
+    {
+      "id": "personal-style", "name": "Developing a Personal Style & Pipeline", "tier": 5, "requires": ["short-film", "weight-mechanics"], "hours": 60,
+      "summary": "At the highest level you make the decisions about your own look, movement and pace. A signature style comes from deliberate choices.",
+      "steps": ["Study 10 animators or studios and write down what they choose to simplify, exaggerate or leave out.", "Develop your own rules for line, colour, timing and design, and apply them to a new character and set.", "Build a lean pipeline with templates, rigs for cut-out parts where they help, and a naming system for files.", "Produce a 60-second film in your style and compare it with your earlier work to see what has changed."],
+      "drills": ["Redraw one shot in three different styles and pick the one that fits you best, writing why.", "Build a template project that cuts your setup time for a new shot to under 5 minutes."],
+      "mastery": "You have a body of at least two films in a recognisable personal style, and can explain your rules for design, movement and timing.",
+      "mistakes": ["Copying a favourite studio instead of learning from it.", "Changing styles with every project.", "Complex pipelines that slow you down.", "Never comparing new work to old."]
+    },
+    {
+      "id": "professional-career", "name": "Professional Practice, Teaching & Festivals", "tier": 5, "requires": ["short-film", "storyboard-animatic"], "hours": 50,
+      "summary": "Take animation into the working world: a reel, freelance work, festival screenings and teaching others the principles.",
+      "steps": ["Cut a showreel of 60 to 90 seconds with your best work first, and a breakdown of your role in each piece.", "Apply for junior roles, freelance jobs or studio tests, and learn how to quote per second of finished animation.", "Submit your films to festivals, and network at events or online animation communities.", "Teach a workshop or mentor a beginner through their first walk cycle, and give written feedback on their work."],
+      "drills": ["Cut and publish a 60-second showreel with a clear contact page and breakdown notes.", "Quote three mock jobs per second of animation, accounting for revisions and your hours."],
+      "mastery": "You have a published showreel and have been paid for animation work or had a film screened at a festival or taught a workshop.",
+      "mistakes": ["Showreels over two minutes long.", "Burying the best work at the end.", "Quoting with no allowance for revisions.", "Giving away work without a written agreement."]
+    }
+  ]
+}

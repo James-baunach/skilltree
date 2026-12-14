@@ -1,0 +1,173 @@
+{
+  "hobby": "podcasting",
+  "nodes": [
+    {
+      "id": "show-concept", "name": "Show Concept and Audience", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A podcast that can be described in one sentence is easier to find and to keep making. Choosing a clear topic and listener is the first decision.",
+      "steps": ["Write one sentence that says who the show is for, what it covers and why it is different from others in the topic.", "Listen to five shows in your niche and note their length, format, release schedule and what they leave out.", "Pick a format such as solo, co-hosted, interview or narrative, and match it to your strengths.", "Decide on a realistic episode length and release rhythm, such as 25 minutes weekly or 45 minutes every two weeks."],
+      "drills": ["Write three possible show concepts and test each with five people by asking whether they would listen.", "Draft a list of 10 episode ideas for your top concept, to prove it has enough material."],
+      "mastery": "You can state your show's audience, format and schedule in one sentence and list ten episode ideas.",
+      "mistakes": ["Choosing a topic too broad to describe.", "Picking a weekly schedule you cannot keep.", "Copying a format that does not suit your voice."]
+    },
+    {
+      "id": "recording-space", "name": "Recording Space and Gear", "tier": 1, "requires": ["show-concept"], "hours": 4,
+      "summary": "The room matters as much as the microphone. A quiet, soft space and a decent USB or XLR dynamic mic give clean, warm audio at low cost.",
+      "steps": ["Choose a small room with soft furnishings, and avoid bare kitchens or bathrooms with hard, echoing walls.", "Record with a dynamic microphone such as an ATR2100x or SM58 style mic, placed about a fist from your mouth.", "Wear closed-back headphones so the sound does not leak into the mic.", "Do a 30 second room tone recording and listen for fridge hum, traffic, computer fans and echoes."],
+      "drills": ["Record the same paragraph in three rooms and pick the one with the least echo.", "Record a minute of silence in your chosen room and note every noise you hear."],
+      "mastery": "You can record a 2 minute read with no audible echo, hum or fan noise and levels averaging around minus 18 dB.",
+      "mistakes": ["Recording in a bare room with hard walls.", "Using laptop speakers while recording.", "Setting the gain so high the room noise is loud."]
+    },
+    {
+      "id": "mic-technique", "name": "Microphone Technique", "tier": 1, "requires": ["recording-space"], "hours": 4,
+      "summary": "Consistent distance, angle and delivery give clean, even audio. Good mic technique removes many editing problems before they happen.",
+      "steps": ["Hold a steady distance of about 10 centimetres, and speak slightly across the mic to reduce harsh plosives.", "Use a pop filter or foam cover for P and B sounds, and avoid turning your head away mid-sentence.", "Set input gain so that normal speech peaks at about minus 12 dB, with room to spare for laughs.", "Take a sip of water before recording, and keep a glass nearby to reduce mouth clicks."],
+      "drills": ["Read a page aloud 3 times, moving the mic distance each time, and listen back to hear the change.", "Say 'Peter picked a pack of peppers' 10 times and check plosives with and without a pop filter."],
+      "mastery": "You can record 5 minutes of speech with even level, no clipping and no popping, with peaks between minus 12 and minus 6 dB.",
+      "mistakes": ["Leaning in and out so the volume jumps.", "Speaking straight into the mic and causing plosives.", "Setting gain by feel with no meter check."]
+    },
+    {
+      "id": "first-recording-edit", "name": "Recording and Basic Editing", "tier": 1, "requires": ["mic-technique"], "hours": 5,
+      "summary": "Learning an audio editor such as Audacity, Reaper, GarageBand or Descript lets you cut mistakes and tighten pacing. Editing is where a rough take becomes an episode.",
+      "steps": ["Record a 5 minute test episode in your editor and save it as a project plus a WAV backup.", "Cut out false starts, coughs and long pauses using the split and delete tools, leaving natural breaths.", "Use fades of about 10 to 50 milliseconds at each cut to avoid clicks.", "Listen to the final file on headphones and on a phone speaker before you call it done."],
+      "drills": ["Edit a 10 minute recording down to 8 minutes by removing filler and dead air only.", "Cut ten times in a recording and listen for any audible edit points."],
+      "mastery": "You can edit a 10 minute recording so cuts are inaudible and the final file plays smoothly with no clicks.",
+      "mistakes": ["Cutting every breath so speech sounds robotic.", "Editing with no backup of the raw file.", "Deleting a pause that carried meaning."]
+    },
+    {
+      "id": "scripting-and-outlines", "name": "Outlines and Scripting", "tier": 1, "requires": ["show-concept"], "hours": 4,
+      "summary": "Even conversational shows need a plan. An outline keeps an episode focused, while a script suits narrative and tight solo shows.",
+      "steps": ["Write an outline with a hook, three to five key points and a close, with timings beside each section.", "Write the opening 30 seconds word for word, since the first moments decide whether people stay.", "Write for the ear with short sentences and plain words, and read the script aloud to test it.", "Mark places to breathe and stress key words in the notes."],
+      "drills": ["Outline one episode in 15 minutes, then record it and compare the real length to your plan.", "Rewrite a 200 word paragraph from an article into spoken language and read it aloud."],
+      "mastery": "You can write an outline with timings and record an episode that finishes within 10 percent of the planned length.",
+      "mistakes": ["Writing sentences too long to say in one breath.", "Reading a script with a flat voice.", "Opening with a long thank you before the content."]
+    },
+    {
+      "id": "loudness-and-export", "name": "Loudness and Export", "tier": 2, "requires": ["first-recording-edit"], "hours": 5,
+      "summary": "Podcast apps expect a consistent loudness. Correct export settings stop your show from sounding too quiet or too loud next to others.",
+      "steps": ["Target about minus 16 LUFS integrated for stereo and minus 19 LUFS for mono, with true peaks below minus 1 dB.", "Use a loudness meter or a normalisation tool such as the Auphonic web service or a LUFS plug-in.", "Export an MP3 at 96 to 128 kbps for mono speech or 128 kbps stereo, or use higher for music heavy shows.", "Add ID3 tags with title, episode number and cover art at 3000 by 3000 pixels."],
+      "drills": ["Measure the loudness of three popular shows and compare it to your own.", "Export one episode at three bitrates and compare file size and sound on earbuds."],
+      "mastery": "You can deliver an episode at minus 16 LUFS with peaks under minus 1 dB and correct tags and artwork.",
+      "mistakes": ["Normalising peaks rather than loudness.", "Exporting at very low bitrates so speech sounds muddy.", "Forgetting episode artwork and tags."]
+    },
+    {
+      "id": "hosting-and-rss", "name": "Hosting, RSS and Launch", "tier": 2, "requires": ["loudness-and-export"], "hours": 5,
+      "summary": "A host stores your files and builds the RSS feed that apps read. Launching correctly means submitting to Apple Podcasts, Spotify and others.",
+      "steps": ["Choose a host such as Buzzsprout, Transistor, Libsyn, Podbean or Spotify for Creators, and compare their price and stats.", "Upload a trailer and your first episodes, and fill in the title, description, category and explicit flag.", "Submit your RSS feed to Apple Podcasts Connect and Spotify, and wait for approval.", "Launch with three episodes at once, so new listeners have something to binge."],
+      "drills": ["Publish a private test episode to check that your feed validates and plays in two apps.", "Write an episode description of 100 words with two keywords that someone would search for."],
+      "mastery": "You can show a live feed with three episodes, artwork and descriptions, listed on at least two directories.",
+      "mistakes": ["Moving hosts without a proper redirect, which loses listeners.", "Using a cover image with unreadable text at small size.", "Launching with a single episode."]
+    },
+    {
+      "id": "voice-delivery", "name": "Voice and Delivery", "tier": 2, "requires": ["scripting-and-outlines", "mic-technique"], "hours": 8,
+      "summary": "Energy, pace and warmth turn information into something people enjoy hearing. Delivery is a trained skill, like any instrument.",
+      "steps": ["Record yourself and note your pace, aiming for about 150 words per minute for conversation and a little slower for complex ideas.", "Vary pitch and volume, and smile as you speak, since listeners can hear it.", "Cut filler words such as um and like by pausing silently instead of filling the gap.", "Warm up with lip trills, humming and tongue twisters for 3 minutes before you record."],
+      "drills": ["Count filler words in a 5 minute recording and cut the count in half over three takes.", "Read the same paragraph in a flat, a warm and an energetic way, and pick the best for your show."],
+      "mastery": "You can record a 10 minute segment with fewer than 5 filler words per minute and a warm, varied tone.",
+      "mistakes": ["Speaking in a monotone when reading from notes.", "Rushing when nervous.", "Over-editing every pause away."]
+    },
+    {
+      "id": "interview-skills", "name": "Interviewing", "tier": 2, "requires": ["voice-delivery"], "hours": 10,
+      "summary": "A good interview feels like a curious conversation. Research, open questions and real listening draw out stories.",
+      "steps": ["Research your guest and prepare 8 to 10 open questions, ordered from easy to deep.", "Listen to each answer and ask a follow-up before moving on to your next prepared question.", "Avoid yes or no questions and avoid stacking several questions together.", "Send guests a short brief with topic, length, recording link and a request for headphones."],
+      "drills": ["Interview a friend for 20 minutes, then count how many follow-up questions you asked.", "Turn five closed questions into open ones starting with how, why or what."],
+      "mastery": "You can conduct a 30 minute interview with at least 6 follow-up questions and a guest who talks for around 70 percent of the time.",
+      "mistakes": ["Sticking to a list and ignoring what the guest says.", "Interrupting to share your own story.", "Starting recording before checking the guest's audio."]
+    },
+    {
+      "id": "remote-recording", "name": "Remote Recording", "tier": 2, "requires": ["interview-skills", "loudness-and-export"], "hours": 6,
+      "summary": "Most interviews happen over the internet. Local recording on each side gives far cleaner audio than a call recording.",
+      "steps": ["Use a tool such as Riverside, Zencastr, SquadCast or Zoom, with separate local tracks for each speaker.", "Ask guests to wear headphones, sit near a soft surface and close other apps before the call.", "Record a backup on your own side with Audacity, plus a clap at the start to help sync the tracks.", "Download each track right after the session, and keep the raw files until the episode is published."],
+      "drills": ["Run a 10 minute test call with a friend and compare the call recording with the local track.", "Practise syncing two tracks by a clap in your editor to within 10 milliseconds."],
+      "mastery": "You can record a remote interview with separate tracks and no audible echo or dropout, and sync them in under 5 minutes.",
+      "mistakes": ["Letting the guest use speakers, which causes echo.", "Relying on one cloud recording with no backup.", "Not testing the guest's connection ahead of time."]
+    },
+    {
+      "id": "audio-cleanup", "name": "Audio Cleanup and EQ", "tier": 3, "requires": ["first-recording-edit", "loudness-and-export"], "hours": 10,
+      "summary": "Equalisation, compression and noise reduction polish a voice and fix flaws. Light processing keeps it natural.",
+      "steps": ["Apply a high-pass filter around 80 Hz to remove rumble, and use a gentle EQ cut near 300 Hz if the voice sounds boxy.", "Use compression at about 3 to 1 with a threshold that reduces peaks by 3 to 6 dB.", "Use noise reduction or a de-esser sparingly, and listen to the removed noise to ensure no voice leaks into it.", "Apply the same chain to every episode as a saved preset, and adjust by ear for each guest."],
+      "drills": ["Process a rough recording with and without EQ and compression and A/B them blind with a friend.", "Remove a constant hum from a test recording without making the voice sound watery."],
+      "mastery": "You can process a raw recording so that voices sound clear and even, with no processing artefacts audible on earbuds.",
+      "mistakes": ["Using heavy noise reduction that makes voices watery.", "Boosting bass so much that speech is muddy.", "Over-compressing until breaths get loud."]
+    },
+    {
+      "id": "storytelling-structure", "name": "Story Structure and Pacing", "tier": 3, "requires": ["scripting-and-outlines", "interview-skills"], "hours": 12,
+      "summary": "Stories hold attention through tension, scenes and change. Structure turns a list of facts into an episode people finish.",
+      "steps": ["Build a cold open with a gripping moment, then explain how we got there, with a clear question to answer.", "Use scenes with detail, and move between narration and tape, so the pace changes every minute or two.", "Cut an episode by 20 percent by removing anything that does not move the story or answer the question.", "End on a resolution or a look ahead, and avoid a long summary of what listeners just heard."],
+      "drills": ["Structure one episode on index cards and move them around to test three different orders.", "Listen to a narrative podcast and chart its scenes, cliffhangers and tape clips against time."],
+      "mastery": "You can produce a 20 minute episode with a clear hook, escalating scenes and a resolution, and test listeners finish it.",
+      "mistakes": ["Opening with background instead of the hook.", "Keeping every anecdote the guest tells.", "Ending on a weak 'thanks for listening' and nothing else."]
+    },
+    {
+      "id": "music-and-sound-design", "name": "Music and Sound Design", "tier": 3, "requires": ["audio-cleanup"], "hours": 10,
+      "summary": "A theme, stings and gentle bed music give a show identity. Keeping music licensed and mixed under the voice is essential.",
+      "steps": ["Use only music you have a licence for, such as royalty-free libraries, Creative Commons with credit or commissioned tracks.", "Duck music under speech by 15 to 20 dB, using automation or a sidechain compressor.", "Add a short intro and outro of under 20 seconds, and place the ad or credit after the hook.", "Layer light sound effects and ambience for narrative scenes, and check they never mask the voice."],
+      "drills": ["Mix a one minute scene with voice, bed music and two effects, and check the voice is clear at low volume.", "Make a 15 second intro and test it on five listeners to see whether it is memorable."],
+      "mastery": "You can mix an episode with music and effects so speech stays clear at low volume, and every track is correctly licensed.",
+      "mistakes": ["Using a popular song without permission.", "Leaving music too loud under speech.", "Using a long intro that listeners skip."]
+    },
+    {
+      "id": "growth-and-promotion", "name": "Growth and Promotion", "tier": 3, "requires": ["hosting-and-rss", "voice-delivery"], "hours": 12,
+      "summary": "Good shows still need discovery. Consistency, reviews, cross-promotion and short clips bring new listeners.",
+      "steps": ["Publish on a fixed schedule, and ask listeners at the end of each episode to follow or share with one friend.", "Make short audiograms or video clips of the best 30 to 60 seconds for social platforms.", "Swap promos with shows of similar size, and appear as a guest on others in your niche.", "Check your host analytics for downloads, drop-off points and listener countries, and use them to improve."],
+      "drills": ["Post 3 clips a week for a month and track which one brings the most plays.", "Arrange a trailer swap with two other podcasts and record the results."],
+      "mastery": "You can show eight weeks of consistent releases and analytics that you have used to make at least two changes.",
+      "mistakes": ["Skipping weeks without telling listeners.", "Promoting only on one platform.", "Ignoring drop-off graphs showing where listeners leave."]
+    },
+    {
+      "id": "legal-and-ethics", "name": "Legal, Consent and Ethics", "tier": 3, "requires": ["interview-skills", "music-and-sound-design"], "hours": 6,
+      "summary": "Recording people and using sound brings legal duties. Consent, defamation, copyright and fairness protect you and your guests.",
+      "steps": ["Get recorded consent from every guest, ideally with a short release form that states how you will use the audio.", "Learn your local rules on recording calls, where one party or all parties may need to consent.", "Check facts before publishing claims about real people, and offer a right of reply where it matters.", "Keep a record of music licences, sponsor contracts and guest releases for each episode."],
+      "drills": ["Write a one page guest release and have a friend read it for clarity.", "Fact-check a draft script and list the source for every factual claim."],
+      "mastery": "You can show a signed release, a music licence list and a fact-check log for a published episode.",
+      "mistakes": ["Recording a call without telling the other person.", "Using clips of songs under the belief of fair use.", "Publishing a rumour as a fact."]
+    },
+    {
+      "id": "production-workflow", "name": "Production Workflow and Batching", "tier": 4, "requires": ["audio-cleanup", "growth-and-promotion"], "hours": 12,
+      "summary": "Producing a show for years needs a system. Templates, batching and a clear checklist protect quality and your energy.",
+      "steps": ["Create an episode template in your editor with intro, ad slots, outro and your processing chain already built.", "Batch record several episodes in one day and edit in a second pass, so you build a buffer of at least 3 episodes.", "Write a publishing checklist covering tags, artwork, show notes, chapters, social posts and newsletter.", "Delegate tasks such as transcripts and show notes to a freelancer or an AI-assisted tool, and check the output."],
+      "drills": ["Produce three episodes in one batch day and record the time each step took.", "Cut your editing time per episode by 25 percent by improving your template and shortcuts."],
+      "mastery": "You can keep a buffer of 3 finished episodes and publish on schedule for 12 weeks in a row.",
+      "mistakes": ["Working always one day ahead of the deadline.", "Skipping show notes and chapters.", "Doing every task yourself until you burn out."]
+    },
+    {
+      "id": "monetisation-sponsorship", "name": "Monetisation and Sponsorship", "tier": 4, "requires": ["growth-and-promotion", "legal-and-ethics"], "hours": 12,
+      "summary": "Revenue can come from ads, sponsorship, subscriptions and live shows. Selling honestly depends on knowing your audience and your numbers.",
+      "steps": ["Build a media kit with downloads per episode, audience profile, and a clear description of the show.", "Learn common models, such as CPM based ad insertion, flat sponsorships and premium subscriptions.", "Write host-read ads in your own voice, and clearly state when something is paid.", "Keep records of income and costs and follow your local tax and advertising disclosure rules."],
+      "drills": ["Write three host-read ad scripts of 30 seconds and record the best one.", "Pitch two sponsors that fit your audience and record the response."],
+      "mastery": "You can show a media kit and one live sponsorship or subscription that you have delivered under a written agreement.",
+      "mistakes": ["Taking sponsors that clash with your audience's trust.", "Hiding that an ad is paid.", "Quoting prices with no download data."]
+    },
+    {
+      "id": "live-and-multi-host", "name": "Co-hosting and Live Shows", "tier": 4, "requires": ["interview-skills", "production-workflow"], "hours": 12,
+      "summary": "Multi-host chemistry and live performance push delivery to a higher level. Both need structure, trust and quick thinking.",
+      "steps": ["Agree roles with your co-host, such as lead, foil and timekeeper, and run short rehearsals of segments.", "Use hand signals or a chat channel to cue topics without talking over each other.", "Plan a live show with a run sheet, a mic check, a backup recorder and a clear exit if something fails.", "Review the recording together and note moments of strong chemistry and moments that dragged."],
+      "drills": ["Record 3 episodes with a co-host and note interruptions per episode, aiming to halve them.", "Perform a 20 minute live set for friends and record it as a rehearsal."],
+      "mastery": "You can run a 45 minute multi-host or live show with smooth handoffs and fewer than 3 accidental overlaps.",
+      "mistakes": ["Talking over a co-host to get your point in.", "Going live without a backup recording.", "Scripting a live show so tightly it has no spark."]
+    },
+    {
+      "id": "advanced-narrative-production", "name": "Narrative Series Production", "tier": 4, "requires": ["storytelling-structure", "music-and-sound-design", "production-workflow"], "hours": 25,
+      "summary": "A multi-episode narrative series draws on research, interviews, scoring and tight editing. It is the hardest and most rewarding format.",
+      "steps": ["Plan a season with an arc, episode beats and a research folder with every source recorded.", "Gather tape from interviews and field recordings, and log it with timestamps and short notes.", "Write the narration around the tape, and revise it against a read aloud and a trusted listener's notes.", "Score and mix each episode with consistent levels, and test on speakers, earbuds and a car stereo."],
+      "drills": ["Produce one 15 minute pilot episode and collect written notes from five test listeners.", "Log 60 minutes of tape and pull the 5 best clips with timestamps."],
+      "mastery": "You can complete a 3 episode narrative mini-series with sourced facts, scored and mixed to a consistent standard.",
+      "mistakes": ["Writing a script before logging the tape.", "Spending months on the first episode and never finishing.", "Using music to force emotion that the story does not earn."]
+    },
+    {
+      "id": "podcast-mastery-launch", "name": "Run a Mature Show", "tier": 5, "requires": ["monetisation-sponsorship", "live-and-multi-host", "advanced-narrative-production"], "hours": 40,
+      "summary": "A mature podcast runs for years with a loyal audience and stable systems. It tests consistency, quality and the ability to evolve.",
+      "steps": ["Publish 50 or more episodes, tracking listener growth, retention and feedback every quarter.", "Refresh the show at a natural point, perhaps with a new format, new artwork or a bonus season.", "Build community through a newsletter, a Discord or live events, and listen to what the audience asks for.", "Submit the show to an award such as the British Podcast Awards or the Ambies, or a local festival."],
+      "drills": ["Run a listener survey of 10 questions and publish the results with your response.", "Write a quarterly review that lists three wins and three things to change."],
+      "mastery": "You can show 50 published episodes, quarterly analytics reviews and a submission to a recognised podcast award or festival.",
+      "mistakes": ["Letting the show drift with no review of the numbers.", "Chasing downloads at the cost of quality.", "Never refreshing a format that has gone stale."]
+    },
+    {
+      "id": "mentor-and-teach-podcasting", "name": "Teach and Mentor Podcasters", "tier": 5, "requires": ["production-workflow", "audio-cleanup", "legal-and-ethics"], "hours": 20,
+      "summary": "Teaching others to make good audio spreads the craft and sharpens your own. A workshop or consulting job shows you can explain what you do.",
+      "steps": ["Review a new podcaster's episode and give written feedback on audio, structure, delivery and promotion in priority order.", "Run a workshop of 60 to 90 minutes on one topic, such as recording at home, with a live demo.", "Produce a short guide or video that explains your workflow and templates.", "Follow up after a month to see what changed and which advice helped most."],
+      "drills": ["Give feedback to three new shows, each with the top three changes in order of impact.", "Run a 60 minute workshop and collect written feedback from at least five attendees."],
+      "mastery": "You can show three completed reviews and one workshop with attendee feedback, and a mentee who has published a better-sounding episode.",
+      "mistakes": ["Listing twenty problems with no priority.", "Teaching gear before teaching the room and mic technique.", "Forcing your own format on someone else's show."]
+    }
+  ]
+}

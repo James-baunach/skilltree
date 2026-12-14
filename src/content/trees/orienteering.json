@@ -1,0 +1,117 @@
+{
+  "hobby": "orienteering",
+  "nodes": [
+    {
+      "id": "map-symbols", "name": "Reading an O Map", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the colours and symbols of an orienteering map, which shows far more detail than a normal hiking map. Fast reading starts with knowing the key by heart.",
+      "steps": ["Study the international control description and map legend, noting that black is man-made, brown is landform, blue is water, green is vegetation and yellow is open land.", "Learn that white is fast running forest, and darker green means slower going with thicker vegetation.", "Check the scale, often 1:10,000 or 1:15,000, and the contour interval, usually 5 metres.", "Fold the map so your thumb sits on your current position, and keep it oriented to north as you move."],
+      "drills": ["Take a printed map and name 30 features by symbol without the key, then check yourself.", "Walk a 1 km local park route with the map, matching ten features on the ground to the map."],
+      "mastery": "You identify 25 of 30 common map symbols without the key, and name the contour interval and scale on a new map in under 30 seconds.",
+      "mistakes": ["Treating green as impassable when light green is easy.", "Ignoring the scale and misjudging distances.", "Holding the map loosely and losing your position when it flaps."]
+    },
+    {
+      "id": "compass-basics", "name": "Thumb Compass & Orienting the Map", "tier": 1, "requires": ["map-symbols"], "hours": 3,
+      "summary": "Use a thumb compass to set the map to north and find the direction of travel. It is the core tool of all navigation.",
+      "steps": ["Hold the compass flat on the map so the needle points to the top of the map, which orients the map to north.", "Turn your whole body, not just the compass, until the red needle sits in its housing.", "Read direction by pointing the compass edge at your target on the map, and rotate your body until north lines up.", "Practise holding the map and compass together in your non-writing hand, with your thumb on your position."],
+      "drills": ["Orient the map in 10 different places of a park, checking each against a known feature.", "Use a bearing to walk between five poles 50 metres apart, aiming to end within 3 metres of each."],
+      "mastery": "You orient the map correctly within 2 seconds, and walk a 200 metre compass bearing to land within 10 metres of a marker in 4 of 5 tries.",
+      "mistakes": ["Rotating the compass instead of your body.", "Using the compass near metal, phones or magnets.", "Ignoring the map orientation and reading it upside down."]
+    },
+    {
+      "id": "thumbing-handrails", "name": "Thumbing & Simple Route Reading", "tier": 1, "requires": ["compass-basics"], "hours": 4,
+      "summary": "Keep your thumb on your current position and follow handrails like paths, streams and fences. Thumbing stops you getting lost.",
+      "steps": ["Place your thumb on the map where you are and move it forward as you pass each feature.", "Look for linear features that run toward your control, called handrails, such as paths, fences, power lines or streams.", "Choose an obvious catching feature beyond your control, so you know when you have overrun it.", "Run a white or yellow-level course in a park, using only the handrails and obvious junctions."],
+      "drills": ["Walk a marked beginner course of six controls, thumbing every leg and naming the handrail used.", "Draw a handrail and a catching feature on five different legs of a local map."],
+      "mastery": "You complete a beginner course of 2 to 3 km with six controls, finding each without help or backtracking more than once.",
+      "mistakes": ["Letting your thumb slip and losing track of your position.", "Choosing a clever route when a handrail was easy.", "Not choosing a stopping feature behind the control."]
+    },
+    {
+      "id": "event-basics", "name": "First Event & Control Procedures", "tier": 1, "requires": ["thumbing-handrails"], "hours": 4,
+      "summary": "Enter a local orienteering event and learn the punching routine, start procedure and safety rules. Real events are the best classroom.",
+      "steps": ["Find a local club on your national federation website and enter a beginner course, usually White or Yellow.", "Learn to use an electronic dibber or punch card at each control and to read the control codes.", "Check in and out at the start and finish so that organisers know everyone is back, and carry a whistle.", "After the event, review your splits and route on the map or an online tool with a friend."],
+      "drills": ["Do three events at beginner level and record your time per kilometre for each.", "Practise punching quickly and checking the control code ten times at a park practice post."],
+      "mastery": "You complete three beginner events, finding every control, punching correctly and finishing within the time limit each time.",
+      "mistakes": ["Forgetting to check out at the finish.", "Punching the wrong control with a similar location.", "Starting without a whistle or enough clothing."]
+    },
+    {
+      "id": "pace-counting", "name": "Pace Counting & Distance Judgment", "tier": 2, "requires": ["event-basics"], "hours": 10,
+      "summary": "Count your paces to measure distance on the ground, and judge it by eye. Knowing how far you have gone prevents overshooting controls.",
+      "steps": ["Measure out a flat 100 metre track and count how many double steps (each time your right foot lands) it takes to run it.", "Repeat the test uphill, downhill and in rough forest to learn how your count changes.", "Use a bead counter or your fingers to keep count during a leg.", "Compare the measured distance on the map with your count, and stop when you reach it."],
+      "drills": ["Pace-count ten 100 metre sections on varied terrain and write down your counts for each type.", "Run 6 legs of 150 to 300 metres by compass and pace alone, finishing within 10 metres of the target."],
+      "mastery": "You hit a target 250 metres away by compass bearing and pace counting, within 10 metres, in 4 of 5 attempts on rough ground.",
+      "mistakes": ["Using your flat pace count on steep or rough ground.", "Losing count after a fall or a pause.", "Not adjusting for tiredness late in a course."]
+    },
+    {
+      "id": "contour-reading", "name": "Contour & Landform Reading", "tier": 2, "requires": ["event-basics"], "hours": 12,
+      "summary": "Visualise the terrain from contour lines: hills, valleys, spurs and re-entrants. Reading relief is the heart of navigation in forest.",
+      "steps": ["Learn that close contours mean steep ground and wide ones mean gentle slopes, and that V shapes pointing downhill show spurs.", "Identify re-entrants, small valleys, where contour V's point uphill, and gullies, which are steeper and darker.", "Look for key shapes such as saddles, knolls, ridges and depressions, and match them to the ground when you move.", "Plan a route that goes around a steep hill instead of straight over when the climb costs more time than the detour."],
+      "drills": ["Walk a hilly park route and call out each contour feature as you pass it, 4 sessions of 45 minutes.", "Draw the profile of ten map legs as a side view, and then walk two of them to check."],
+      "mastery": "You describe the terrain of any 500 metre map leg, naming at least four landforms, then follow it correctly in the field.",
+      "mistakes": ["Confusing a spur with a re-entrant.", "Ignoring the contour interval when judging climb.", "Always going straight when a longer flat route is faster."]
+    },
+    {
+      "id": "attack-points", "name": "Attack Points & Control Features", "tier": 2, "requires": ["thumbing-handrails", "pace-counting"], "hours": 12,
+      "summary": "Navigate quickly to a large, obvious feature near the control, the attack point, and then take a short careful approach. This is the classic technique for accurate finds.",
+      "steps": ["For every leg, find a large feature close to the control that is easy to reach, such as a path junction or a building.", "Run fast to the attack point, then slow down and use a compass bearing and pace count for the last part.", "Check the control description to know exactly what the flag will be on, such as the north side of a boulder.", "Look for the flag, a red and white marker, as you approach, and confirm the code before punching."],
+      "drills": ["On a local map, plan attack points for ten controls and discuss them with a friend or coach.", "Run a 6-control course focusing only on attack points, recording how many seconds you lose at each."],
+      "mastery": "On a 3 to 4 km intermediate course with 10 controls, you find each control with less than 90 seconds of error per control on average.",
+      "mistakes": ["Running at full speed all the way to the control.", "Skipping the control description.", "Choosing an attack point that is hard to find itself."]
+    },
+    {
+      "id": "route-choice", "name": "Route Choice", "tier": 3, "requires": ["contour-reading", "attack-points"], "hours": 20,
+      "summary": "Compare options on each leg and pick the fastest for your fitness and skill, not the shortest on the map. Good route choice wins races at every level.",
+      "steps": ["Before you start each leg, spot two or three possible routes and compare distance, climb and terrain.", "Weigh up the obstacles: dense green, marsh, rock, fences and walls that cost time, against longer but faster paths.", "Pick the route you can navigate with certainty, and not the one that is just a little shorter.", "After the race, compare your route with the elite splits or GPS tracks of faster runners and learn from their choices."],
+      "drills": ["Analyse 10 legs from a past event with route options, and then compare with the best route shown online.", "Plan three choices for each of 15 legs of a course map before running, then review how you performed."],
+      "mastery": "In an intermediate event, your chosen route is within 10 percent of the top 3 runners' time on at least 60 percent of legs.",
+      "mistakes": ["Taking the straight line through thick vegetation.", "Planning a route too complex to follow when tired.", "Not looking ahead to the next leg while still at the control."]
+    },
+    {
+      "id": "fine-navigation", "name": "Fine Navigation & Relocation", "tier": 3, "requires": ["attack-points", "contour-reading"], "hours": 22,
+      "summary": "Navigate precisely in complex terrain with many small features, and know how to relocate when you are unsure. Staying calm after a mistake saves minutes.",
+      "steps": ["Slow down in detailed areas and read every small feature: boulders, pits, knolls and cliffs, using your thumb and compass.", "Use aiming off, which means deliberately aiming to one side of a control on a linear feature so you know which way to turn.", "When unsure, stop, orient the map and use the large features around you, such as slopes and water, to relocate.", "Use the collecting feature or catching feature behind the control to recover, rather than running aimlessly."],
+      "drills": ["Run a 2 km technical practice course in dense forest at walking pace, finding every control within 30 seconds.", "Practise relocation ten times by being dropped at random points on a map and finding your location in under 2 minutes."],
+      "mastery": "You complete a 4 km technical course in complex terrain with fewer than 5 minutes total lost to mistakes, and relocate within 3 minutes of any error.",
+      "mistakes": ["Running on when you know you are not sure where you are.", "Aiming straight at the control on a long linear feature.", "Forgetting to compare the map with the real contours."]
+    },
+    {
+      "id": "speed-technique", "name": "Running Fitness & Reading at Speed", "tier": 3, "requires": ["route-choice"], "hours": 30,
+      "summary": "Navigate at running pace through rough ground while holding the map in front of you. Fitness and navigation have to work together.",
+      "steps": ["Build base fitness with trail runs and interval sessions, and train on uneven ground to strengthen ankles.", "Fold the map small and read ahead by 20 to 30 seconds, glancing at the map in short quick looks.", "Practise carrying the compass and map in one hand while you use the other to push through branches.", "Train in realistic terrain, such as a hilly forest, to learn how your running and map reading change with fatigue."],
+      "drills": ["Do a weekly 40 minute trail run with a 5-minute map reading drill every 10 minutes.", "Run 6 by 3-minute intervals on rough ground with the map in hand and recite upcoming features out loud."],
+      "mastery": "You hold a 6 min/km pace on a technical forest course for 5 km while making no navigation errors over 30 seconds.",
+      "mistakes": ["Running with your head down and not looking ahead.", "Neglecting ankle and leg strength work.", "Pushing pace so hard that you stop reading the map."]
+    },
+    {
+      "id": "competition-planning", "name": "Race Planning & Mental Control", "tier": 4, "requires": ["fine-navigation", "speed-technique"], "hours": 24,
+      "summary": "Prepare for races with a clear plan and strong mental routines. Top orienteers manage their pace, risk and focus from start to finish.",
+      "steps": ["Study the terrain type before the race with old maps and local knowledge, and decide where to push and where to be careful.", "Use the minute before the start to scan the first leg and plan your exit from the start triangle.", "Set rules for mistakes: stop, breathe, relocate, and only then move, never run in panic.", "Review each race with a split analysis, noting your time loss by cause, such as route, execution or attack point."],
+      "drills": ["Analyse splits from five of your races and build a table of time lost by error type.", "Run 4 training races with a clear pre-race plan and a post-race review each time."],
+      "mastery": "You reduce your time lost to errors to under 10 percent of total race time across three consecutive races, and can explain each loss.",
+      "mistakes": ["Starting too fast and then making errors from fatigue.", "Not reviewing mistakes and repeating them.", "Letting a single bad control ruin the whole race."]
+    },
+    {
+      "id": "map-reading-ahead", "name": "Advanced Techniques & Map Making", "tier": 4, "requires": ["fine-navigation", "competition-planning"], "hours": 24,
+      "summary": "Use advanced techniques like map memory, parallel error and contour following. Drawing your own map also deepens how you understand map detail.",
+      "steps": ["Practise memorising a leg of the map and running without looking at it for 20 to 30 seconds.", "Use parallel error to correct drift, by running along a line that you know leads you to a visible linear feature.", "Follow contours, running at a constant height around a hill using the contour lines as a guide.", "Learn basic map making by surveying a small area with a base map, compass and pace counting, and drawing it in the correct symbols."],
+      "drills": ["Run five 300 metre legs with map memory, checking the map only at two decision points.", "Survey and draw a 200 by 200 metre area, then compare it with a professional map to see errors."],
+      "mastery": "You run a 300 metre leg with a single map check and finish within 15 metres of the control, and your own sketch map correctly shows at least 80 percent of features.",
+      "mistakes": ["Memorising too much and then running with false certainty.", "Following contours when the ground makes them wander.", "Drawing maps without checking scale."]
+    },
+    {
+      "id": "elite-competition", "name": "Elite Racing & Courses", "tier": 4, "requires": ["competition-planning"], "hours": 40,
+      "summary": "Compete at national or regional level in the hardest courses. Racing at the front sharpens every skill under time pressure.",
+      "steps": ["Enter the top age class or elite category, which have the longest courses and most complex navigation.", "Train in the terrain types of major events, such as sprint, middle and long distance, each with their own technique.", "Work with a coach or training group on structured fitness, technique and mental sessions each week.", "Attend regional and national championships and treat them as learning, including post-race reviews with faster runners."],
+      "drills": ["Run a full sprint, middle and long distance race across a season and compare your performance in each.", "Train 5 hours a week for 12 weeks, mixing intervals, orienteering sessions and strength work."],
+      "mastery": "You finish in the top third of your age class at a national championship in at least one of sprint, middle or long distance.",
+      "mistakes": ["Training only fitness and neglecting map practice.", "Entering events without prepping the terrain type.", "Overtraining with no recovery weeks."]
+    },
+    {
+      "id": "course-setting-coaching", "name": "Course Setting & Coaching", "tier": 5, "requires": ["elite-competition", "map-reading-ahead"], "hours": 60,
+      "summary": "Design courses and coach other orienteers. Setting a good course shows you can see a map as a challenge for others and teaches you what makes a great leg.",
+      "steps": ["Learn the principles of course design: each leg should offer a real route choice or a navigation test, with safe and fair controls.", "Plan and set a course for a local event, visiting each control site, checking for hazards and getting landowner permission.", "Complete a course setter or coaching certification, such as your national federation's coach or controller programme.", "Coach a group of juniors or beginners through a season, giving them progressive drills and feedback."],
+      "drills": ["Design three courses of different levels for the same map and test them with experienced runners.", "Run a 10-week beginner coaching block with weekly sessions and record each runner's progress."],
+      "mastery": "You set a club event course that runners rate as fair and interesting, and a beginner you coach completes an intermediate course without errors over 2 minutes.",
+      "mistakes": ["Setting legs that all have the same obvious route.", "Placing controls at unsafe spots such as cliff edges.", "Coaching with too much theory and too little practice."]
+    }
+  ]
+}

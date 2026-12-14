@@ -1,0 +1,149 @@
+{
+  "hobby": "campfire-cooking",
+  "nodes": [
+    {
+      "id": "fire-site-safety", "name": "Fire Site and Safety", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Choose a legal, safe spot and know the rules before you light anything. Most campfire accidents are preventable with setup.",
+      "steps": ["Check local fire bans and permit rules before every trip.", "Pick bare mineral soil or an existing ring, clear of overhanging branches and dry grass.", "Keep a bucket of water and a shovel within arm's reach.", "Build a ring of rocks or use a fire pan if no ring exists."],
+      "drills": ["Walk a campsite and mark the best and worst fire spots, giving one reason each.", "Practise a 5 minute full extinguish with water, stirring until ash is cold to the touch."],
+      "mastery": "You can set up a safe fire site with water and a shovel in under 10 minutes and name the local fire restrictions.",
+      "mistakes": ["Lighting during a fire ban.", "Building under low branches.", "Leaving the fire unattended, even briefly.", "Drowning a fire with too little water, leaving hot embers."]
+    },
+    {
+      "id": "fire-lay-basics", "name": "Fire Lays and Lighting", "tier": 1, "requires": ["fire-site-safety"], "hours": 2,
+      "summary": "A reliable fire starts with tinder, kindling and fuel arranged so air can flow. Good lays make cooking fires far easier to control.",
+      "steps": ["Gather tinder, pencil thin kindling and wrist thick fuel before you strike a light.", "Build a teepee or log cabin lay with a gap on the windward side.", "Light the tinder from the windward side and feed kindling gradually.", "Add larger fuel only once the kindling is burning steadily."],
+      "drills": ["Light three fires with one match each, using a different lay each time.", "Time how long each lay takes to reach a cooking bed of coals."],
+      "mastery": "You can light a fire with one match or a single ferro rod strike and have it burning steadily within 5 minutes.",
+      "mistakes": ["Piling on big logs too soon.", "Packing fuel so tightly no air gets in.", "Using green or damp wood.", "Collecting less tinder than you need."]
+    },
+    {
+      "id": "coal-bed-management", "name": "Coals and Heat Zones", "tier": 1, "requires": ["fire-lay-basics"], "hours": 2,
+      "summary": "Cooking happens over coals, not flames. Learning to read and shape a coal bed gives you steady, controllable heat.",
+      "steps": ["Burn hardwood for 30 to 45 minutes until it turns grey and glows with few flames.", "Rake coals into a thick bed on one side, leaving a thinner area on the other.", "Test heat by holding your palm 15 cm above the grate and counting seconds.", "Feed small splits at the edge to keep coals replenished."],
+      "drills": ["Count hand seconds over high, medium and low zones and write them down.", "Keep a steady medium heat for 30 minutes without adding more than three splits."],
+      "mastery": "You can build a coal bed with distinct hot and cool zones and hold a stable medium heat for 30 minutes.",
+      "mistakes": ["Cooking over flames, which scorches the outside only.", "Using resinous softwood that leaves sooty residue.", "Making one even bed with no cool zone.", "Guessing heat instead of testing it."]
+    },
+    {
+      "id": "food-safety-camp", "name": "Camp Food Safety", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Without a fridge, food safety depends on temperature, cleanliness and separation. A bad meal outdoors can ruin a trip.",
+      "steps": ["Keep cold food below 4 C in a well packed cooler with plenty of ice.", "Store raw meat at the bottom, sealed, away from ready to eat items.", "Wash hands or use sanitiser before and after handling raw meat.", "Cook poultry to 74 C and ground meat to 71 C, checking with a thermometer."],
+      "drills": ["Practise packing a cooler so raw and cooked items stay separate.", "Probe five cooked items with a thermometer and record the readings."],
+      "mastery": "You can pack a cooler safely and confirm correct internal temperatures with a thermometer on poultry and ground meat.",
+      "mistakes": ["Leaving food out for more than 2 hours.", "Using the same plate for raw and cooked meat.", "Judging doneness by colour alone.", "Skipping hand sanitiser."]
+    },
+    {
+      "id": "foil-packets", "name": "Foil Packet Meals", "tier": 1, "requires": ["coal-bed-management", "food-safety-camp"], "hours": 2,
+      "summary": "Heavy duty foil turns a handful of ingredients into a steamed meal in the coals. It is the easiest first campfire dish.",
+      "steps": ["Cut small, even pieces so everything cooks in the same time.", "Double wrap with heavy foil, seams folded tightly on top.", "Place packets on medium coals, not in open flame, and flip halfway.", "Open carefully, venting steam away from your face."],
+      "drills": ["Cook a chicken and potato packet and test doneness after 25 minutes.", "Make a vegetable packet with and without a splash of water and compare."],
+      "mastery": "You can cook a packet meal with fully cooked protein and tender vegetables, with no burnt bottom, in about 30 minutes.",
+      "mistakes": ["Cutting potatoes too large.", "Using thin foil that tears.", "Opening the packet toward your face.", "Skipping the flip."]
+    },
+    {
+      "id": "skillet-cooking", "name": "Cast Iron Skillet Cooking", "tier": 2, "requires": ["coal-bed-management", "food-safety-camp"], "hours": 3,
+      "summary": "A cast iron skillet on a grate gives you searing, frying and sauteing. It is the workhorse of camp cooking.",
+      "steps": ["Set a grate level over a hot coal zone and preheat the skillet for 5 minutes.", "Add oil with a high smoke point and cook in small batches.", "Move the pan between hot and cool zones to control browning.", "Wipe, dry and lightly oil the skillet while still warm."],
+      "drills": ["Cook bacon and eggs, moving the pan between zones to avoid burning.", "Sear two steaks and rest them 5 minutes, checking temperature."],
+      "mastery": "You can cook bacon, eggs and a seared steak in one session with even browning and no burning.",
+      "mistakes": ["Overcrowding the pan so food steams.", "Grabbing hot handles with bare hands.", "Washing cast iron with soap then leaving it wet.", "Starting with a cold pan."]
+    },
+    {
+      "id": "skewers-spit", "name": "Skewers, Sticks and Spit Roasting", "tier": 2, "requires": ["coal-bed-management", "food-safety-camp"], "hours": 3, "partyTrick": 15,
+      "summary": "Cooking on skewers and rotating spits gives even, smoky results. It is also classic camp theatre.",
+      "steps": ["Use green hardwood sticks or metal skewers, never resinous or unknown wood.", "Thread food evenly and leave a small gap between pieces.", "Rotate every 2 to 3 minutes about 15 cm above medium coals.", "Build a tripod or forked stick spit for larger cuts and check internal temperature."],
+      "drills": ["Cook kebabs with chicken and vegetables and rotate until cooked to 74 C.", "Roast a whole sausage or sweet potato on a spit, turning every 3 minutes."],
+      "mastery": "You can cook meat and vegetable skewers evenly over coals with no raw centres and no charred outsides.",
+      "mistakes": ["Using toxic or sappy wood.", "Holding food in flames.", "Packing pieces tightly so centres stay raw.", "Not turning the food regularly."]
+    },
+    {
+      "id": "dutch-oven-basics", "name": "Dutch Oven Basics", "tier": 2, "requires": ["coal-bed-management", "food-safety-camp"], "hours": 4,
+      "summary": "A camp Dutch oven works like an oven when you place coals above and below. Mastering it opens baking, stews and roasts.",
+      "steps": ["Season a cast iron Dutch oven and preheat it before cooking.", "Place coals below and on the lid, using the rule of about 2 coals below for each 3 above for baking.", "Lift the lid with a lifter, never tilting ash into the food.", "Rotate the oven and lid in opposite directions every 15 minutes."],
+      "drills": ["Make a simple stew, holding the oven at a steady simmer for 45 minutes.", "Bake biscuits, checking the bottom for burning at 12 minutes."],
+      "mastery": "You can bake or simmer a Dutch oven dish to full doneness with no burnt base, using a coal count you chose beforehand.",
+      "mistakes": ["Putting too many coals underneath.", "Peeking so often that heat escapes.", "Dropping ash into the food.", "Cleaning with soap and skipping reseasoning."]
+    },
+    {
+      "id": "camp-breakfasts", "name": "Camp Breakfasts and Hot Drinks", "tier": 2, "requires": ["skillet-cooking"], "hours": 2,
+      "summary": "Reliable breakfasts keep a trip running. Coffee, porridge and skillet hash are easy wins with big morale payoff.",
+      "steps": ["Boil water in a kettle on a stable grate and use a pour over or cowboy coffee method.", "Soak oats the night before to cut cooking time.", "Cook hash in a skillet with par boiled potatoes for even crisping.", "Settle cowboy coffee by splashing in a little cold water."],
+      "drills": ["Cook breakfast for four in under 40 minutes from lighting a fire.", "Make cowboy coffee and measure two tablespoons grounds per 250 ml."],
+      "mastery": "You can serve a hot breakfast and coffee for four within 40 minutes of lighting the fire.",
+      "mistakes": ["Boiling coffee for too long.", "Using a wobbly kettle on uneven coals.", "Not pre cooking potatoes.", "Forgetting to wash grounds out of the pot."]
+    },
+    {
+      "id": "menu-prep", "name": "Meal Planning and Prep", "tier": 3, "requires": ["foil-packets", "skillet-cooking"], "hours": 3,
+      "summary": "Good camp cooking begins at home. Prepping, portioning and labelling shrinks your workload at the fire.",
+      "steps": ["Plan each meal for the number of people and the cooking methods available.", "Pre chop vegetables, pre mix spices and freeze marinated meat flat.", "Pack ingredients per meal in labelled bags and keep a checklist.", "Bring a simple backup meal that needs no fire."],
+      "drills": ["Plan and pack a two day menu for four with a shopping and equipment list.", "Time yourself cooking one dinner entirely from prepped components."],
+      "mastery": "You can run a two day, six meal camp menu for four with zero forgotten ingredients and a no fire backup.",
+      "mistakes": ["Bringing too many ingredients.", "Skipping spice packs.", "Not freezing raw meat first.", "Forgetting a backup meal for rain or a fire ban."]
+    },
+    {
+      "id": "dutch-oven-baking", "name": "Dutch Oven Baking", "tier": 3, "requires": ["dutch-oven-basics"], "hours": 4,
+      "summary": "Bread, cakes and cobblers need accurate heat control. This is where coal counts matter.",
+      "steps": ["Calculate temperature: add 3 to the oven diameter in inches for top coals and subtract 3 for bottom coals at about 175 C.", "Line the oven with parchment for easy release.", "Rotate lid and oven every 10 to 15 minutes.", "Check with a skewer, a toothpick or a thermometer."],
+      "drills": ["Bake a fruit cobbler and record coal count, time and result.", "Bake a no knead loaf and check the crust and crumb."],
+      "mastery": "You can bake a loaf or cobbler with a golden top, cooked centre and no burnt bottom using a recorded coal count.",
+      "mistakes": ["Using the same coals for an hour without refreshing.", "Too many coals on top.", "Skipping parchment.", "Lifting the lid too early."]
+    },
+    {
+      "id": "grill-grate-craft", "name": "Grate and Direct Grilling", "tier": 3, "requires": ["skillet-cooking", "skewers-spit"], "hours": 3,
+      "summary": "Direct grilling on a fire grate rewards precise heat management. It covers steaks, fish and vegetables.",
+      "steps": ["Oil clean grates and preheat for 10 minutes over a medium bed.", "Sear on the hot zone then finish on the cool zone.", "Let meat rest 5 minutes before cutting.", "Control flare ups by moving food, not spraying water."],
+      "drills": ["Grill whole fish and flip once with a fish basket.", "Grill a thick pork chop to 63 C and rest."],
+      "mastery": "You can grill a thick cut to the chosen doneness within 5 C using sear and rest, with no flare up burning.",
+      "mistakes": ["Moving food constantly.", "Using too much oil.", "Spraying water on flare ups.", "Cutting meat right off the grill."]
+    },
+    {
+      "id": "smoking-curing", "name": "Smoking and Plank Cooking", "tier": 3, "requires": ["grill-grate-craft"], "hours": 3,
+      "summary": "Adding smoke and wood planks gives deep flavour without extra gear. It rewards patience.",
+      "steps": ["Soak cedar planks for 1 hour and place on indirect coals.", "Add small chunks of fruitwood or hickory to coals for smoke.", "Keep the food at about 120 C in indirect heat.", "Always cook meats to safe internal temperatures."],
+      "drills": ["Plank cook a salmon fillet for 15 to 20 minutes and check the flake.", "Smoke chicken thighs for 45 minutes and probe to 74 C."],
+      "mastery": "You can plank cook or smoke a fish or poultry dish at a steady indirect heat and reach safe internal temperatures.",
+      "mistakes": ["Using treated or painted wood.", "Letting the plank catch fire.", "Smoking with too many chunks, which makes bitter food.", "Skipping the thermometer."]
+    },
+    {
+      "id": "one-pot-mastery", "name": "One Pot Meals and Stews", "tier": 4, "requires": ["dutch-oven-baking", "menu-prep"], "hours": 4,
+      "summary": "Layered, slow cooked stews and chilis pull everything together. They scale easily for groups.",
+      "steps": ["Brown meat and aromatics first for depth.", "Add liquid, then hold a gentle simmer using a few coals under and fewer on top.", "Add vegetables in order of hardness.", "Taste, season and adjust acid and salt at the end."],
+      "drills": ["Cook a beef stew for six with 90 minutes of simmering.", "Make a chili, adjusting seasoning twice during the cook."],
+      "mastery": "You can cook a stew for six at the fire with tender meat and balanced seasoning and no scorching.",
+      "mistakes": ["Adding all vegetables at once.", "Letting the pot boil hard.", "Forgetting to salt until the very end, so the stew tastes flat.", "Failing to scrape the fond."]
+    },
+    {
+      "id": "cook-for-crowd", "name": "Cooking for a Crowd", "tier": 4, "requires": ["one-pot-mastery", "grill-grate-craft"], "hours": 5,
+      "summary": "Feeding 12 or more from open fire needs coordination of fires, timings and labour.",
+      "steps": ["Run two cooking stations at different heat zones.", "Create a timed schedule from fire lighting to serving.", "Assign prep and clean up roles.", "Hold hot food above 60 C and cold food below 4 C."],
+      "drills": ["Cook dinner for 12 and have everything served within a 20 minute window.", "Plan the fuel need and bring a tally of wood."],
+      "mastery": "You can serve a hot, safe, complete dinner for 12 within 20 minutes of the target time.",
+      "mistakes": ["Starting too late.", "Using one fire for everything.", "Ignoring food holding temperatures.", "Skipping clean up planning."]
+    },
+    {
+      "id": "leave-no-trace-kitchen", "name": "Low Impact Camp Kitchen", "tier": 4, "requires": ["cook-for-crowd"], "hours": 3,
+      "summary": "A careful camp kitchen leaves no trace and protects wildlife. It marks mature outdoor cooking practice.",
+      "steps": ["Pack out all food scraps and trash and strain dishwater.", "Scatter strained greywater 60 m from water sources.", "Store food in a bear canister or hung bag where required.", "Burn only down wood and burn it to ash, then scatter cold ash."],
+      "drills": ["Run a full kitchen cycle with zero trash left on site and photograph the site after.", "Wash dishes using one pot of hot water and one rinse."],
+      "mastery": "You can cook and clean for a group and leave no trace, with the site passing an inspection by another camper.",
+      "mistakes": ["Dumping dishwater in streams.", "Leaving food in the tent.", "Burning plastic or foil.", "Cutting live branches for fuel."]
+    },
+    {
+      "id": "original-recipes", "name": "Original Campfire Recipes", "tier": 5, "requires": ["one-pot-mastery", "smoking-curing"], "hours": 8,
+      "summary": "Developing your own dishes shows true fluency. You adapt classic techniques to local ingredients and conditions.",
+      "steps": ["Pick a technique, such as Dutch oven roasting, and change ingredients while keeping timing sound.", "Test, record and refine each version across several trips.", "Write the recipe with quantities, coal counts and times.", "Share it and collect feedback."],
+      "drills": ["Develop three original recipes and cook each at least twice.", "Cook one recipe under restricted conditions, such as rain or wind."],
+      "mastery": "You can write up three tested original recipes that other cooks reproduce with good results.",
+      "mistakes": ["Not recording measurements.", "Changing too many variables at once.", "Ignoring weather impacts.", "Writing recipes that need exotic gear."]
+    },
+    {
+      "id": "teach-campfire-cooking", "name": "Teaching Campfire Cooking", "tier": 5, "requires": ["cook-for-crowd", "leave-no-trace-kitchen"], "hours": 8,
+      "summary": "Teaching others to cook safely over fire is the final test of your skill and judgment.",
+      "steps": ["Design a session covering fire safety, coals, foil, skillet and Dutch oven basics.", "Demonstrate each skill, then watch learners do it.", "Give corrective feedback and set clear safety rules.", "Gather feedback and improve the next session."],
+      "drills": ["Lead a group of four beginners through a three course meal.", "Run a short safety briefing and test it with questions."],
+      "mastery": "You can lead beginners through a full meal at the fire with zero injuries and each learner cooking a dish themselves.",
+      "mistakes": ["Talking over doing.", "Skipping the safety briefing.", "Taking over from the learner.", "Overloading the first session."]
+    }
+  ]
+}

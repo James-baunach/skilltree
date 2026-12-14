@@ -1,0 +1,149 @@
+{
+  "hobby": "rowing",
+  "nodes": [
+    {
+      "id": "erg-technique", "name": "Erg Technique", "tier": 1, "requires": [], "hours": 4,
+      "summary": "The rowing machine teaches the stroke sequence safely. Legs, then back, then arms on the drive, and the reverse on the recovery.",
+      "steps": ["Sit tall with shins vertical at the catch and arms straight.", "Drive with the legs first, then swing the back, then pull the arms.", "Recover in reverse: arms away, body over, then slide forward.", "Keep the handle in a straight line at the same height."],
+      "drills": ["Row 5 by 4 minutes at a steady rate of 20 strokes a minute.", "Do 10 pick drills of legs only, then legs and back."],
+      "mastery": "You can row 2000 metres at a steady rate of 20 to 22 strokes a minute with a consistent sequence, confirmed by a coach.",
+      "mistakes": ["Pulling with the arms before the legs finish.", "Rounding the lower back at the catch.", "Shooting the slide so the knees break before the hands pass."]
+    },
+    {
+      "id": "water-safety", "name": "Water Safety and Capsize Drill", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Rowing happens on open water. Everyone should be able to swim and handle a capsize.",
+      "steps": ["Pass a swim test as your club requires.", "Learn the club rules on steering, traffic and keeping right.", "Practise a capsize drill in calm water with a coach nearby.", "Know cold water risks and wear suitable clothing."],
+      "drills": ["Practise a boat capsize and re-entry in a supervised session.", "Review the club navigation map and hazard list."],
+      "mastery": "You can swim 100 metres in clothes and describe the club's emergency steps.",
+      "mistakes": ["Rowing alone without telling anyone.", "Wearing cotton clothes in cold weather.", "Ignoring the club's weather limit."]
+    },
+    {
+      "id": "rigging-basics", "name": "Boat Handling and Rigging", "tier": 1, "requires": ["water-safety"], "hours": 3,
+      "summary": "Carrying, launching and rigging a boat safely protects the equipment and the crew.",
+      "steps": ["Carry the boat with the crew, lifting together on a call.", "Check the gates, the oarlocks and the foot stretchers before launch.", "Set the foot stretcher so your shins are vertical at the catch.", "Put the boat in the water and stand to the side to board."],
+      "drills": ["Practise 5 carrying and launching sequences with a crew.", "Adjust the foot stretcher until you have a consistent catch position."],
+      "mastery": "You can rig a boat and launch it with a crew without damage or injury.",
+      "mistakes": ["Lifting the boat alone.", "Dropping an oar into the water.", "Leaving gate pins loose."]
+    },
+    {
+      "id": "sculling-basics", "name": "First Strokes in a Stable Boat", "tier": 1, "requires": ["erg-technique", "rigging-basics"], "hours": 6,
+      "summary": "A wide, stable training boat helps you learn balance and blade work.",
+      "steps": ["Hold the oars with a light grip, thumbs on the end.", "Square the blades at the catch and feather on the recovery.", "Row with arms only, then add the back, then the full slide.", "Sit still on the recovery and keep the boat level."],
+      "drills": ["Row 10 minutes of arms only, back and arms, then full slide.", "Row 6 by 5 minutes at light pressure."],
+      "mastery": "You can scull 1000 metres in a straight line with a level boat.",
+      "mistakes": ["Digging the blade too deep.", "Gripping the handle tightly.", "Looking down at the water."]
+    },
+    {
+      "id": "feathering-blade", "name": "Blade Work and Feathering", "tier": 1, "requires": ["sculling-basics"], "hours": 4,
+      "summary": "The blade enters, moves and exits the water in a controlled arc. Clean blade work is the heart of the stroke.",
+      "steps": ["Roll the handle with the fingers to feather at the finish.", "Square the blade before the catch, not at the last moment.", "Enter the water cleanly with the blade just covered.", "Release by lowering the hands slightly at the finish."],
+      "drills": ["Do 5 minutes of pause drills at the finish.", "Row 10 strokes with the blade just touching the surface, then at full depth."],
+      "mastery": "You can row 20 strokes with no crabs, a clean entry and an even blade height.",
+      "mistakes": ["Catching a crab from a late release.", "Washing out by lifting the blade early.", "Feathering with the wrist instead of the fingers."]
+    },
+    {
+      "id": "steering-coxing", "name": "Steering and Rules of the Water", "tier": 2, "requires": ["sculling-basics"], "hours": 5,
+      "summary": "Rowers face backwards, so you must steer by landmarks and by looking over your shoulder.",
+      "steps": ["Learn the navigation rules of your river, such as keeping to the right.", "Check over your shoulder every 10 strokes.", "Use landmarks to hold a straight line.", "Give way to larger or faster boats as the rules require."],
+      "drills": ["Row a 2 km course and look every 10 strokes.", "Practise a stop and turn in a clear space."],
+      "mastery": "You can row a 3 km course in a straight line, with correct shoulder checks.",
+      "mistakes": ["Never looking behind.", "Crossing the path of other boats.", "Rowing in poor visibility."]
+    },
+    {
+      "id": "stroke-rate", "name": "Stroke Rate and Rhythm", "tier": 2, "requires": ["feathering-blade", "steering-coxing"], "hours": 10,
+      "summary": "Rhythm and ratio matter. A relaxed recovery, about twice as long as the drive, makes the boat run.",
+      "steps": ["Count 1 for the drive and 2 to 3 for the recovery.", "Row at rates of 18, 20 and 24 strokes a minute.", "Keep the pressure the same at each rate.", "Listen to the sound of the boat for rhythm."],
+      "drills": ["Row 3 by 6 minutes at rates of 18, 20 and 22.", "Row 20 strokes at each rate and compare speed."],
+      "mastery": "You can hold a rate within 1 stroke per minute for 10 minutes while keeping an even pace.",
+      "mistakes": ["Rushing the slide.", "Pulling harder as the rate goes up.", "Losing technique at higher rates."]
+    },
+    {
+      "id": "sweep-rowing", "name": "Sweep Rowing and Crew Timing", "tier": 2, "requires": ["stroke-rate"], "hours": 12,
+      "summary": "In a sweep boat each rower has one oar. Timing with the crew is what makes the boat fast.",
+      "steps": ["Learn your side, stroke side or bow side.", "Match the blade entry with the person ahead of you.", "Follow the stroke's rhythm and keep your head up.", "Practise square-blade rowing to improve balance."],
+      "drills": ["Row 5 by 4 minutes in a pair or a four with a coach.", "Do 10 minutes of pause rowing at the catch."],
+      "mastery": "You can row 5 kilometres in a crew with synchronised blade entries, confirmed on video.",
+      "mistakes": ["Rushing your slide to catch the crew.", "Pulling over your own side.", "Ignoring the cox or coach calls."]
+    },
+    {
+      "id": "race-start", "name": "Racing Starts and Sprint", "tier": 3, "requires": ["sweep-rowing", "stroke-rate"], "hours": 12,
+      "summary": "A racing start gets the boat moving fast with shorter strokes that settle into a race pace.",
+      "steps": ["Learn the standard start sequence of half, half, three-quarter and full strokes.", "Move to a high rate, 40 or more, for 20 to 30 strokes.", "Settle to race rate and focus on length.", "Finish with a sprint in the last 250 metres."],
+      "drills": ["Do 6 starts over 250 metres with 3 minutes rest.", "Row a 500 metre piece at race rate."],
+      "mastery": "You can complete a racing start and settle to a race pace within 20 strokes, 5 times in a row.",
+      "mistakes": ["Panicking in the first 10 strokes.", "Cutting the stroke short.", "Not holding the rate at the finish."]
+    },
+    {
+      "id": "endurance-base", "name": "Aerobic Endurance Base", "tier": 3, "requires": ["erg-technique", "stroke-rate"], "hours": 40,
+      "summary": "Most rowing training is steady state. It builds the aerobic base for 2000 metre racing.",
+      "steps": ["Row 60 minutes at a heart rate of 70 to 75 percent of max.", "Do 2 to 3 long sessions a week on the water or erg.", "Keep the stroke rate at 18 to 20.", "Add a cross-training session such as cycling."],
+      "drills": ["Do a 60 minute steady erg row at 20 strokes a minute.", "Do a 10 kilometre steady piece once a week."],
+      "mastery": "You can row 10 km on the erg in under 45 minutes with consistent splits.",
+      "mistakes": ["Going too hard on steady days.", "Skipping the cross-training.", "Neglecting hydration."]
+    },
+    {
+      "id": "erg-2k", "name": "2000 metre Erg Test", "tier": 3, "requires": ["endurance-base", "race-start"], "hours": 25,
+      "summary": "The 2k erg test is the standard measure of rowing fitness. A good test needs even pacing.",
+      "steps": ["Plan splits for the first 500, middle 1000 and last 500, and write the target 500 metre split on a card.", "Warm up for 15 minutes, with several short efforts at 2k pace and a few high-rate starting strokes.", "Start about 2 seconds per 500 metres under target pace for 250 metres, then settle into your target split.", "Sprint the final 250 metres, lifting the stroke rate by 3 to 4 strokes per minute."],
+      "drills": ["Do 4 by 500 metres at 2k pace with 3 minutes rest, holding every split within 1 second.", "Do a full 2k test every 6 weeks under the same conditions and record the splits and stroke rate."],
+      "mastery": "You can complete a 2k erg test in under 7 minutes 30 seconds for men or 8 minutes 30 for women.",
+      "mistakes": ["Starting too fast and fading.", "Poor sleep before the test.", "Not warming up."]
+    },
+    {
+      "id": "strength-training", "name": "Strength and Conditioning", "tier": 3, "requires": ["erg-technique", "endurance-base"], "hours": 30,
+      "summary": "Rowing needs a strong back, hips and core. Strength training builds power and protects the lower back.",
+      "steps": ["Learn the deadlift, squat and pull-up with a trainer.", "Do core work such as planks and Russian twists.", "Do lifts twice a week at moderate loads.", "Add mobility work for the hamstrings and hips."],
+      "drills": ["Do 3 sets of 5 deadlifts at 80 percent twice a week.", "Hold a plank for 90 seconds, 3 sets."],
+      "mastery": "You can deadlift 1.5 times your body weight for 3 reps with a neutral spine.",
+      "mistakes": ["Rounding the back during lifts.", "Skipping warm-up.", "Training strength too heavily during peak racing."]
+    },
+    {
+      "id": "regatta-racing", "name": "Club Regatta Racing", "tier": 4, "requires": ["race-start", "erg-2k"], "hours": 40,
+      "summary": "Racing in regattas teaches tactics, nerves and teamwork. You race multiple heats against other clubs.",
+      "steps": ["Join a club squad and enter a local regatta.", "Practise race plans, such as the settle, the move and the sprint.", "Learn the rules of heats, repechage and finals.", "Review the race with your coach afterwards."],
+      "drills": ["Do 3 practice race pieces of 1000 metres at race pace.", "Review video of your last race."],
+      "mastery": "You can finish in the top half of a novice event at a regional regatta.",
+      "mistakes": ["Going out too hard.", "Missing the boat call.", "Ignoring the coach's plan."]
+    },
+    {
+      "id": "single-scull", "name": "Single Scull Mastery", "tier": 4, "requires": ["sculling-basics", "stroke-rate", "endurance-base"], "hours": 40,
+      "summary": "A single scull is unforgiving and honest. Mastering it shows excellent balance and technique.",
+      "steps": ["Row in a single scull on calm water after a coach signs you off and with a launch or a buddy boat nearby.", "Practise stopping the boat by squaring the blades, and turning on the spot with one blade.", "Do pause drills at the finish and at half slide to improve balance and hand height.", "Row 10 km in a single scull, keeping the boat set with level handles and a steady 20 strokes per minute."],
+      "drills": ["Row 8 by 4 minutes with pauses at the finish every 10 strokes, resting 1 minute between pieces.", "Row 10 km at a steady pace, holding a straight line using landmarks astern."],
+      "mastery": "You can row a single scull for 10 km in a straight line with no check and no capsize.",
+      "mistakes": ["Rowing alone without safety cover.", "Ignoring wind and current.", "Rushing the slide."]
+    },
+    {
+      "id": "coaching-cert", "name": "Rowing Coach Certification", "tier": 4, "requires": ["regatta-racing"], "hours": 30,
+      "summary": "A coaching qualification helps you teach safely. It also deepens your technical understanding.",
+      "steps": ["Take a national coaching course, such as British Rowing Level 1, and a powerboat course for coach boat handling.", "Assist an experienced coach for a full season, taking notes on how each session is structured and paced.", "Learn the safety rules, including cold water risk, lifejackets in the launch and the club's emergency plan.", "Plan a 6 week learn-to-row course that moves from the erg and tank to a stable boat on the water."],
+      "drills": ["Plan and lead a 90 minute novice session with a written warm-up, two technical blocks and a cool-down.", "Run a land training session on the erg for 8 novices, correcting the drive sequence at 18 strokes per minute."],
+      "mastery": "You can plan and run a safe session for 8 novices on land and water.",
+      "mistakes": ["Overloading beginners with advice.", "Neglecting safety boat cover.", "Using a heavy workload for juniors."]
+    },
+    {
+      "id": "elite-racing", "name": "Elite and Masters Racing", "tier": 5, "requires": ["regatta-racing", "strength-training"], "hours": 200,
+      "summary": "Elite rowing means national selection, squad training and twice-daily sessions. Masters racing offers a high level of competition for older rowers.",
+      "steps": ["Join a high performance squad with regular testing, trials and seat racing to decide crew selection.", "Race at national championships or Henley-style knockout events, planning your race in 500 metre splits.", "Follow a periodised plan of 10 or more sessions a week, mostly steady state with 2 hard intensity days.", "Work with a physiotherapist and sports nutrition expert, and track sleep, resting heart rate and weight daily."],
+      "drills": ["Complete a 2k erg test and a 6k test each season, comparing your 500 metre splits against your target pace.", "Review every race with your coach using video and stroke-rate data, and set one change for the next race."],
+      "mastery": "You can reach a national qualifying standard for a 2k erg test and finish in a national final.",
+      "mistakes": ["Overtraining until performance drops and illness arrives.", "Skipping rest weeks because you feel good.", "Ignoring early injury signs such as rib or lower back pain."]
+    },
+    {
+      "id": "coxswain-coach", "name": "Coach and Race Official", "tier": 5, "requires": ["coaching-cert", "regatta-racing"], "hours": 60,
+      "summary": "At the highest level you may coach crews and officiate at regattas.",
+      "steps": ["Complete a higher coaching award, such as British Rowing Level 2, with a logged number of supervised coaching hours.", "Officiate as an umpire or control commission member at regattas, learning the start procedure and course rules.", "Design a full-year plan for a squad that splits base, build, race and recovery phases with weekly load targets.", "Mentor new coaches by observing their sessions and giving specific written feedback afterwards."],
+      "drills": ["Run a 12 week training plan for a junior squad, testing 2k times at weeks 1, 6 and 12 and adjusting loads.", "Umpire 3 club races from the launch, filing a written report on each start and any incidents."],
+      "mastery": "You can hold a Level 2 coach or umpire award and run a regatta session.",
+      "mistakes": ["Giving too many technical cues at once.", "Not checking safety rules.", "Ignoring each athlete's growth stage."]
+    },
+    {
+      "id": "race-tactics", "name": "Race Tactics and Power Moves", "tier": 3, "requires": ["race-start", "sweep-rowing"], "hours": 10,
+      "summary": "A 2000 metre race is won with a plan: a strong start, a settled middle and a decisive move or sprint.",
+      "steps": ["Split the race into four 500 metre sections with target splits.", "Plan a power 10 in the third 500, a burst of 10 hard strokes.", "Call the sprint by stroke count rather than by feel.", "Debrief each race against the plan with your crew."],
+      "drills": ["Row a 1500 metre piece with a power 10 at 700 and 1100 metres.", "Practise a sprint of 20 strokes after 5 minutes of race pace."],
+      "mastery": "You can execute a planned power 10 and finish with a sprint, with your split changing by at least 2 seconds per 500 metres.",
+      "mistakes": ["Using a power move too early and fading.", "Ignoring rivals' positions.", "Skipping the debrief."]
+    }
+  ]
+}

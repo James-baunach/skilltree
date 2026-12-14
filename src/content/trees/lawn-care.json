@@ -1,0 +1,149 @@
+{
+  "hobby": "lawn-care",
+  "nodes": [
+    {
+      "id": "grass-types", "name": "Know Your Grass", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Cool-season and warm-season grasses grow and need care at different times. Identifying yours drives every later decision.",
+      "steps": ["Learn the cool-season grasses: fescue, ryegrass and bluegrass, which grow fastest in spring and autumn.", "Learn warm-season grasses such as bermuda, zoysia and St Augustine, which peak in summer heat.", "Check your lawn's colour, blade width and growth habit, or send a sample to a local garden centre.", "Note whether your site is sunny or shaded, since fine fescues suit shade while bermuda needs full sun."],
+      "drills": ["Photograph three patches of lawn and write down the likely grass type for each.", "Find your region's grass zone and list the two best species for it."],
+      "mastery": "You can name your main lawn grass and say whether it is cool- or warm-season, and when it grows fastest.",
+      "mistakes": ["Applying cool-season routines to a warm-season lawn.", "Overseeding sun grass in deep shade.", "Guessing the grass type without checking."]
+    },
+    {
+      "id": "mowing-height", "name": "Mowing Height and Frequency", "tier": 1, "requires": ["grass-types"], "hours": 2,
+      "summary": "Mowing is the most common lawn job and the most commonly done wrong. Cutting at the right height produces deeper roots and fewer weeds.",
+      "steps": ["Set a cool-season lawn between 6 and 8 cm in summer and 4 to 5 cm in cooler months.", "Follow the one-third rule: never remove more than a third of the blade height in one cut.", "Mow when the grass is dry, with sharp blades, and vary your direction each time.", "Keep clippings on the lawn when short, since they return nitrogen to the soil."],
+      "drills": ["Measure the grass height with a ruler before and after mowing and check the one-third rule.", "Alternate mowing direction over four consecutive cuts and compare the stripe pattern."],
+      "mastery": "You can mow for a month at the correct height using the one-third rule with no scalped patches.",
+      "mistakes": ["Scalping the lawn short, which thins grass and lets weeds in.", "Mowing wet grass, which clumps and tears.", "Mowing with dull blades that shred leaf tips and leave them brown."]
+    },
+    {
+      "id": "mower-safety", "name": "Mower Safety and Setup", "tier": 1, "requires": [], "hours": 1,
+      "summary": "A mower is a serious machine. Safe habits protect you from blades, flying debris and fuel hazards.",
+      "steps": ["Clear stones, toys and branches before mowing, since the blade throws them fast.", "Wear sturdy closed shoes, eye and ear protection, and never mow barefoot.", "Disconnect the spark plug or battery before clearing a clogged deck or touching the blade.", "Mow slopes across for a wheeled mower and up and down for a rotary on wheels only if safe; never mow wet banks."],
+      "drills": ["Walk the lawn and remove all debris before the first cut of the season.", "Check blade nuts, oil and fuel level on a monthly checklist."],
+      "mastery": "You can run through a full pre-mow safety and maintenance check in under five minutes every time.",
+      "mistakes": ["Clearing a jam with the engine running or plug connected.", "Refuelling a hot engine, which can ignite fumes.", "Mowing in sandals or without eye protection."]
+    },
+    {
+      "id": "watering-lawn", "name": "Watering Deeply", "tier": 1, "requires": ["grass-types"], "hours": 2,
+      "summary": "Deep, infrequent watering produces drought-tolerant roots. Frequent light sprinkling does the opposite and wastes water.",
+      "steps": ["Aim to give about 2.5 cm of water per week in total, including rainfall.", "Water early in the morning, between 4 and 9am, to cut evaporation and fungus risk.", "Measure sprinkler output by placing empty tuna cans on the lawn and timing how long they take to fill.", "Water less often but longer, so moisture reaches 10 to 15 cm into the soil."],
+      "drills": ["Run the tuna can test on your sprinkler and record minutes per 1 cm.", "Push a screwdriver into the soil after watering to check the depth of moisture."],
+      "mastery": "You can state your sprinkler's output per hour and water to a precise weekly target.",
+      "mistakes": ["Watering a little every evening, which breeds disease.", "Ignoring rainfall and overwatering.", "Letting sprinklers hit paths and roads rather than lawn."]
+    },
+    {
+      "id": "weeds-id", "name": "Identifying Lawn Weeds", "tier": 1, "requires": ["mowing-height"], "hours": 2,
+      "summary": "Weeds tell you about your lawn's conditions. Knowing which is which decides whether you pull, spot treat or fix the cause.",
+      "steps": ["Learn common broadleaf weeds: dandelion, clover, plantain, daisy and creeping buttercup.", "Learn grassy weeds such as crabgrass, which germinates when soil warms to about 13 degrees.", "Note that moss and clover often signal compacted, shaded or nutrient-poor soil.", "Pull weeds by hand after rain using a weeder to remove the full taproot."],
+      "drills": ["Photograph and name ten weeds in your lawn and note where each grows.", "Hand-pull 20 dandelions with taproots intact and check how many resprout."],
+      "mastery": "You can name eight common lawn weeds and say what each suggests about the soil or care.",
+      "mistakes": ["Pulling dandelions and leaving the root.", "Treating moss with chemicals without fixing shade or drainage.", "Spraying broadleaf killer on a new lawn that is too young."]
+    },
+    {
+      "id": "soil-testing-lawn", "name": "Testing Your Soil", "tier": 2, "requires": ["grass-types", "weeds-id"], "hours": 3,
+      "summary": "A soil test tells you pH and nutrient levels so you feed only what the lawn needs, saving money and avoiding runoff.",
+      "steps": ["Take 8 to 10 small plugs from across the lawn at 5 to 8 cm depth and mix them in a clean bucket.", "Send a dried sample to a lab or use a home kit to measure pH, phosphorus and potassium.", "Aim for pH 6.0 to 7.0 for most turf grasses.", "Add lime to raise pH or sulfur to lower it only according to the test results."],
+      "drills": ["Take a lab sample and file the results to compare with a retest next year.", "Test two areas, one mossy and one healthy, and note the pH difference."],
+      "mastery": "You can read a soil test report and write a correction plan for pH and major nutrients.",
+      "mistakes": ["Adding lime or fertiliser by guesswork.", "Sampling from one spot only.", "Using unclean tools that skew the result."]
+    },
+    {
+      "id": "fertilising", "name": "Feeding the Lawn", "tier": 2, "requires": ["soil-testing-lawn", "watering-lawn"], "hours": 4,
+      "summary": "Grass is hungry for nitrogen. Timing and rate are everything: feed at the right season and avoid burning or polluting waterways.",
+      "steps": ["Read the NPK ratio and choose a slow-release nitrogen for steady growth.", "Apply cool-season feeds in early autumn and late spring, and warm-season feeds in late spring to summer.", "Calibrate a drop or broadcast spreader and apply half the rate in two perpendicular passes for even cover.", "Water the product in lightly and sweep granules off paths and drains."],
+      "drills": ["Calibrate your spreader on a driveway by measuring how much lands per square metre.", "Mark a test strip with no feed and compare colour after four weeks."],
+      "mastery": "You can apply fertiliser evenly at the label rate with no stripes or burn marks and no granules on hard surfaces.",
+      "mistakes": ["Feeding in a heatwave, which burns the lawn.", "Applying more than the labelled rate for a faster result.", "Spreading before heavy rain that washes it into drains."]
+    },
+    {
+      "id": "edging-trimming", "name": "Edging and Trimming", "tier": 2, "requires": ["mowing-height", "mower-safety"], "hours": 3,
+      "summary": "Crisp edges make an average lawn look sharp. Trimming also handles the places the mower cannot reach.",
+      "steps": ["Cut a clean vertical edge along beds and paths using a half-moon edger and a board as a guide.", "Use a string trimmer with eye protection to cut grass beside walls and trees, angling away from bark.", "Trim around trees at ground level without hitting the trunk, which can girdle and kill them.", "Collect or blow clippings off paths after trimming."],
+      "drills": ["Edge one 5 metre run with a straight board and check the line against a string.", "Mark a 30 cm mulch ring around a tree and keep the string trimmer out of it."],
+      "mastery": "You can edge a full border with a straight line and consistent depth in one session.",
+      "mistakes": ["Damaging tree bark with a string trimmer.", "Cutting edges at an angle that crumbles.", "Skipping eye protection against flying debris."]
+    },
+    {
+      "id": "aeration-dethatch", "name": "Aeration and Dethatching", "tier": 3, "requires": ["fertilising", "soil-testing-lawn"], "hours": 6,
+      "summary": "Compacted soil and thick thatch block air, water and feed. Opening the soil gives roots what they need and revives tired lawns.",
+      "steps": ["Check thatch by cutting a wedge: more than 1.5 cm of spongy brown layer needs removing.", "Aerate with a core aerator when the soil is moist, pulling 5 to 8 cm plugs at about 8 cm spacing.", "Dethatch or scarify in early autumn for cool-season grass and late spring for warm-season lawns.", "Overseed and feed straight after, while holes and gaps are open."],
+      "drills": ["Cut a wedge from the lawn and measure the thatch layer with a ruler.", "Aerate a 20 square metre test patch, then compare it to an untreated patch after a month."],
+      "mastery": "You can run an aeration and scarifying programme and show thicker turf and fewer bare spots after eight weeks.",
+      "mistakes": ["Scarifying in drought or heat so the lawn is stressed.", "Using spike aerators on compacted clay, which just compacts it more.", "Skipping overseeding after opening the turf."]
+    },
+    {
+      "id": "overseeding", "name": "Overseeding and Repair", "tier": 3, "requires": ["aeration-dethatch", "weeds-id"], "hours": 5,
+      "summary": "Reseeding thins and bare patches keeps lawns dense and resists weeds. Success depends on seed-to-soil contact and constant moisture.",
+      "steps": ["Choose a seed blend matched to your sun, shade and traffic, using improved turf varieties.", "Rough up bare spots with a rake, mix seed with topsoil and spread at the pack rate.", "Roll or tamp lightly to press seed into the soil, then cover thinly with compost.", "Keep the surface moist with light, frequent watering for 3 to 4 weeks until seedlings are established."],
+      "drills": ["Repair three bare patches and check germination after 14 days.", "Overseed a 10 square metre area and count seedlings per square foot after three weeks."],
+      "mastery": "You can reseed a patch and bring it to the same density as the surrounding lawn within eight weeks.",
+      "mistakes": ["Sowing seed on top of hard, bare soil.", "Letting new seed dry out for a day in sun.", "Using pre-emergent weed control that also blocks your new seed."]
+    },
+    {
+      "id": "weed-control", "name": "Weed and Moss Control", "tier": 3, "requires": ["weeds-id", "fertilising"], "hours": 5,
+      "summary": "A thick lawn is the best weed control, but targeted treatments help. Timing pre-emergents and following label safety rules matter.",
+      "steps": ["Apply a pre-emergent for crabgrass when soil temperature reaches about 10 to 13 degrees, usually forsythia bloom time.", "Spot treat broadleaf weeds with a selective herbicide on a calm, dry day, following label rates and wearing gloves.", "Treat moss by raking it out and addressing the cause, such as shade, poor drainage or low pH.", "Keep children and pets off treated areas until dry, as the label directs."],
+      "drills": ["Log soil temperature weekly in spring and schedule a pre-emergent on the right day.", "Spot treat a weedy patch and record how many weeds survive after two weeks."],
+      "mastery": "You can run a season-long weed plan and cut weed cover by at least half using targeted treatments.",
+      "mistakes": ["Spraying on windy days so drift harms garden plants.", "Applying a pre-emergent too late, after seeds germinate.", "Ignoring the label's safe re-entry time."]
+    },
+    {
+      "id": "pests-lawn", "name": "Lawn Pests and Diseases", "tier": 3, "requires": ["watering-lawn", "overseeding"], "hours": 4,
+      "summary": "Grubs, fungus and chafers cause patches that look like drought. Correct diagnosis stops you treating the wrong problem.",
+      "steps": ["Peel back a 30 cm square of turf: more than 10 grubs per square foot suggests a treatment is needed.", "Recognise brown patch, dollar spot and red thread by lesion shape, colour and time of year.", "Cut back on evening watering and nitrogen to reduce fungal outbreaks.", "Apply biological controls like beneficial nematodes in humid, warm soil for grub problems."],
+      "drills": ["Check three brown patches by lifting turf and recording what you find beneath.", "Photograph disease symptoms and compare them with a trusted extension guide."],
+      "mastery": "You can diagnose a brown patch as grubs, drought, fungus or dog urine within a few checks and respond correctly.",
+      "mistakes": ["Applying insecticide when no grubs are present.", "Watering a fungus outbreak late in the evening.", "Treating symptoms without finding the cause."]
+    },
+    {
+      "id": "seasonal-plan", "name": "Annual Lawn Calendar", "tier": 4, "requires": ["overseeding", "weed-control", "pests-lawn"], "hours": 8,
+      "summary": "A year-round schedule ties together every job. Timing treatments to temperature and grass growth gives the best results for the least effort.",
+      "steps": ["Create a calendar showing spring clean, pre-emergent, feed, aeration, overseeding and autumn feed.", "Adjust each task for your grass type, since warm-season lawns follow a different calendar.", "Record dates, products and rates in a log, plus weather conditions on application days.", "Review at season end against photos and adjust the plan for the next year."],
+      "drills": ["Create a 12-month plan and tick off tasks for a full year.", "Compare two years of photographs to see what changed."],
+      "mastery": "You can follow a full-year calendar and show a denser, greener lawn year on year.",
+      "mistakes": ["Applying all treatments at once in spring.", "Not recording rates so results cannot be repeated.", "Following a generic calendar from a different climate."]
+    },
+    {
+      "id": "new-lawn", "name": "Establishing a New Lawn", "tier": 4, "requires": ["soil-testing-lawn", "overseeding", "seasonal-plan"], "hours": 14,
+      "summary": "Starting from bare soil rewards careful prep. Whether you seed or lay turf, preparation decides how well the lawn lasts for decades.",
+      "steps": ["Clear the site, kill weeds, grade for drainage with a 1 to 2 percent fall away from buildings, and loosen soil to 15 cm.", "Incorporate compost and a starter fertiliser according to the soil test, then rake level and firm by treading.", "Sow in early autumn at the rate on the pack, or lay turf in staggered brick pattern with tight joints.", "Water lightly twice daily until established and avoid walking on seed until the first mowing at 8 to 10 cm."],
+      "drills": ["Level and prepare a 4 by 4 metre plot and sow it, checking germination after 14 days.", "Lay a pallet of turf in a staggered pattern and keep a watering log for 3 weeks."],
+      "mastery": "You can establish a new lawn that is even, weed-free and fully covering within a season.",
+      "mistakes": ["Leaving low spots that hold water.", "Laying turf on unprepared, compacted ground.", "Mowing the first time too short or with a heavy mower."]
+    },
+    {
+      "id": "organic-lawn", "name": "Eco-Friendly and Low-Input Lawns", "tier": 4, "requires": ["fertilising", "weed-control", "seasonal-plan"], "hours": 8,
+      "summary": "You can cut chemicals, water and noise while keeping a good lawn. Organic feeds and tolerance for some clover go a long way.",
+      "steps": ["Feed with compost top-dressing or organic granules, and leave clippings to return nitrogen.", "Overseed with micro-clover or drought-tolerant fescues for lower inputs.", "Mow high at 7 to 8 cm to shade out weeds and hold moisture.", "Consider a robot or battery mower, and leave a no-mow patch for wildflowers and pollinators."],
+      "drills": ["Top-dress a 50 square metre area with 1 cm of compost and check colour after a month.", "Cut your watering by a third for a season and compare lawn health."],
+      "mastery": "You can maintain a healthy lawn for a full season with no synthetic pesticides and reduced water.",
+      "mistakes": ["Switching to organics but ignoring soil tests.", "Expecting an instant carpet look from clover mixes.", "Over-applying fresh manure, which burns the lawn."]
+    },
+    {
+      "id": "irrigation-design", "name": "Irrigation Systems", "tier": 4, "requires": ["watering-lawn", "seasonal-plan"], "hours": 10,
+      "summary": "A well-designed system delivers even water with little waste. Layout, pressure and zone timing are the core design points.",
+      "steps": ["Measure your water pressure and flow rate with a gauge and bucket test before choosing heads.", "Lay out pop-up sprinklers with head-to-head coverage, so each spray reaches the next head.", "Group heads into zones by sun, soil and type, since rotors and sprays use different rates.", "Fit a smart controller or rain sensor and set seasonal adjustments of cycle times."],
+      "drills": ["Do a bucket flow test and sketch a zone plan for a small lawn.", "Run a catch-can audit on one zone and adjust until coverage is within 20 percent of the average."],
+      "mastery": "You can design a lawn irrigation zone plan with head-to-head coverage and a catch-can audit within 20 percent.",
+      "mistakes": ["Mixing spray heads and rotors on one zone.", "Gaps between heads that leave dry stripes.", "Leaving the controller on the same schedule all year."]
+    },
+    {
+      "id": "show-lawn", "name": "Precision Turf and Striping", "tier": 5, "requires": ["new-lawn", "organic-lawn"], "hours": 18,
+      "summary": "A show-standard lawn needs low cutting, fine turf and exact technique. Reel mowers and rollers bring out the stripe effect.",
+      "steps": ["Switch to a reel mower and cut at 2.5 to 4 cm on suitable fine grasses such as bentgrass, fine fescue or hybrid bermuda.", "Cut every 2 to 3 days in peak season, alternating stripe directions.", "Roll or use a rear roller to bend the grass blades and create bold light and dark stripes.", "Topdress with sand, verticut and monitor with soil moisture readings to keep the surface true."],
+      "drills": ["Mow a 10 metre stripe pattern in alternate directions and check straightness with a string line.", "Log height of cut, clip yield and moisture weekly for two months."],
+      "mastery": "You can produce an even, striped lawn at 3 cm with a measured height variation of less than 5 mm.",
+      "mistakes": ["Dropping the cut height too quickly, which scalps.", "Using a reel mower on long, coarse grass.", "Striping with a dull cylinder so blades are bruised."]
+    },
+    {
+      "id": "turf-consulting", "name": "Advising and Professional Pathways", "tier": 5, "requires": ["show-lawn", "irrigation-design"], "hours": 12,
+      "summary": "Experienced lawn carers advise neighbours, volunteer on sports fields or pursue formal turf qualifications.",
+      "steps": ["Learn how to diagnose a client's lawn using a soil test, thatch check and site notes in a structured report.", "Shadow or volunteer with a local groundsman, golf course or sports club to see pro-level practice.", "Study for a recognised qualification such as a university extension turf course, or a state pesticide applicator licence where required.", "Write a clear season plan for a neighbour's lawn, and review results with them at the end of the year."],
+      "drills": ["Produce a one-page diagnostic report for a friend's lawn, with measurements and a plan.", "Spend two full days helping with a sports pitch or green and record three techniques you learned."],
+      "mastery": "You can diagnose an unfamiliar lawn and give a costed, timed treatment plan that the owner can follow.",
+      "mistakes": ["Applying pesticides commercially without the required licence.", "Giving generic advice without testing the soil.", "Promising overnight results on a failing lawn."]
+    }
+  ]
+}

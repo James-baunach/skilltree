@@ -1,0 +1,149 @@
+{
+  "hobby": "canning",
+  "nodes": [
+    {
+      "id": "canning-science", "name": "Why Canning Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Canning kills spoilage organisms with heat and creates a vacuum seal, and the acidity of the food decides which method is safe.",
+      "steps": ["Learn that high-acid foods with a pH of 4.6 or below, such as fruit and pickles, are safe in a boiling water bath.", "Learn that low-acid foods such as vegetables, meat and beans need a pressure canner reaching 116 C (240 F) to kill botulism spores.", "Understand headspace, the gap at the top of the jar, which allows a vacuum to form during cooling.", "Only use current, tested recipes from sources such as the National Center for Home Food Preservation or the Ball Blue Book."],
+      "drills": ["Sort 20 foods into high-acid and low-acid and check your answers against a trusted chart.", "Read two tested recipes and underline the headspace, process time and altitude adjustment in each."],
+      "mastery": "You can state which method suits a given food and why, and name the botulism risk for low-acid foods.",
+      "mistakes": ["Using old family recipes without checking them.", "Water-bath canning low-acid foods.", "Assuming that a sealed lid proves safety."]
+    },
+    {
+      "id": "canning-equipment", "name": "Equipment and Jar Prep", "tier": 1, "requires": ["canning-science"], "hours": 2,
+      "summary": "Correct jars, lids and tools matter for a safe seal, and they are cheap and reusable.",
+      "steps": ["Use jars made for canning, not recycled shop jars, and check each rim for nicks or cracks.", "Use new two-piece lids every time, as the sealing compound is single-use, and reuse the screw bands.", "Heat clean jars in simmering water or the dishwasher so hot food does not shock and crack them.", "Keep a jar lifter, funnel, bubble remover and magnetic lid wand in a ready kit."],
+      "drills": ["Inspect 12 jars by running a finger around each rim and discard any with chips.", "Set up a clean, laid-out workstation and practise filling and wiping 6 empty jars."],
+      "mastery": "You can set up a clean, organised canning station and prepare 7 jars without checking the guide.",
+      "mistakes": ["Reusing flat lids.", "Putting cold jars into boiling water.", "Skipping the check for rim chips."]
+    },
+    {
+      "id": "water-bath-method", "name": "The Boiling Water Bath", "tier": 1, "requires": ["canning-equipment"], "hours": 3,
+      "summary": "The water-bath method is the entry point for canning, with a simple routine that works for jams, pickles and tomatoes with added acid.",
+      "steps": ["Fill hot jars leaving the headspace in the recipe, usually 0.5 to 1 cm for jam and 2 cm for pickles.", "Remove air bubbles with a plastic tool, wipe the rim clean, and put on the lid until fingertip tight.", "Lower jars into boiling water covered by 2.5 cm, and start timing only when the water returns to a full boil.", "Cool upright for 12 to 24 hours without touching, then check the seals before storing."],
+      "drills": ["Process 4 half-pint jars of a tested jam and check that each lid has sealed after 24 hours.", "Adjust a recipe's process time for your altitude using the tested altitude chart."],
+      "mastery": "You can process a full batch of 7 jars and get every lid to seal.",
+      "mistakes": ["Starting the timer before the water is boiling.", "Over-tightening bands so air cannot escape.", "Tilting or moving jars while they cool."]
+    },
+    {
+      "id": "seal-check-storage", "name": "Checking Seals and Storage", "tier": 1, "requires": ["water-bath-method"], "hours": 1,
+      "summary": "A proper seal is your proof of vacuum, and careful storage keeps jars safe for a year or more.",
+      "steps": ["After 24 hours press the middle of each lid; a sealed lid does not flex or pop.", "Remove the bands, lift each jar by the lid edge, and see that it holds its weight.", "Refrigerate and use first any jar that has not sealed, or reprocess it within 24 hours with a new lid.", "Label each jar with contents and date, and store it in a cool, dark, dry place without bands, ideally below 21 C."],
+      "drills": ["Test every jar from your last batch by lifting it by the lid, and write down the results.", "Label and rotate a shelf of jars so the oldest are used first, and check one every month."],
+      "mastery": "You can check seals correctly and keep a labelled shelf with no unsealed jars in storage.",
+      "mistakes": ["Storing jars with the bands screwed tight, which hides a failed seal.", "Storing in a hot or sunny spot.", "Not labelling and losing track of dates."]
+    },
+    {
+      "id": "jam-making", "name": "Jam and Fruit Spreads", "tier": 1, "requires": ["water-bath-method"], "hours": 4, "partyTrick": 30,
+      "summary": "Jam teaches the balance of fruit, sugar, acid and pectin that sets a good gel.",
+      "steps": ["Weigh fruit and sugar, add lemon juice for acid, and cook in a wide pan at a rolling boil so water evaporates quickly.", "Test the set at 104 C on a thermometer, or put a drop on a frozen saucer and push it with your finger to see if it wrinkles.", "Skim the foam, rest for 5 minutes so fruit does not float, and fill hot jars to the recommended headspace.", "Use high-pectin fruit such as apples and citrus, or add commercial pectin for strawberries and cherries."],
+      "drills": ["Make a strawberry jam twice, once with pectin and once with lemon and long boiling, and compare the set.", "Test the set using the frozen saucer test at 3 points during cooking and record when it passes."],
+      "mastery": "You can make a jam that sets to a soft, spreadable gel without a recipe, and bottle it safely.",
+      "mistakes": ["Using too small a pan so the jam boils over.", "Overcooking, which gives a dull, stiff, caramelised jam.", "Cutting sugar drastically, which prevents set and shortens shelf life."]
+    },
+    {
+      "id": "quick-pickles", "name": "Vinegar Pickles", "tier": 2, "requires": ["seal-check-storage"], "hours": 4,
+      "summary": "Vinegar pickles are safe because the acid is high enough, as long as the ratios stay in the tested range.",
+      "steps": ["Use vinegar with at least 5 percent acidity and never reduce the vinegar ratio in a tested recipe.", "Pack cucumbers, beans or beets into hot jars, leaving the recommended headspace, and pour the hot brine over them.", "Process in a water bath for the time in the recipe, typically 10 to 15 minutes for pints, adjusted for altitude.", "Wait at least 2 weeks before opening so the flavours can develop."],
+      "drills": ["Make 4 pints of dill pickles, using a trimmed blossom end, and compare crispness at week 2 and 6.", "Make a batch of pickled beets and record the brine ratio and processing time."],
+      "mastery": "You can can a batch of crisp vinegar pickles following a tested ratio, with every jar sealed.",
+      "mistakes": ["Diluting the vinegar to make them less sharp.", "Using a vinegar of unknown acidity.", "Overprocessing, which makes pickles soft."]
+    },
+    {
+      "id": "tomatoes-acidified", "name": "Tomatoes and Acidification", "tier": 2, "requires": ["jam-making", "seal-check-storage"], "hours": 5,
+      "summary": "Tomatoes sit near the acidity boundary, so you must add acid to be sure of safety.",
+      "steps": ["Add 2 tablespoons of bottled lemon juice or 0.5 teaspoon of citric acid to each quart jar, regardless of the variety.", "Blanch tomatoes for 30 to 60 seconds, then chill and slip off their skins before packing.", "Pack tomatoes hot, press to release juice, and leave 1 cm headspace.", "Process quarts for the tested time of around 45 minutes in a water bath, adjusted for altitude."],
+      "drills": ["Can 6 quarts of whole tomatoes with the lemon juice added, and label the batch with the date.", "Make a plain tomato sauce, comparing the cooking-down time that gives the thickness you like."],
+      "mastery": "You can safely can tomatoes with correct acid additions and process times, and explain why acid is needed.",
+      "mistakes": ["Skipping the acid, since modern tomatoes are often less acidic.", "Using fresh lemon juice, which varies in acidity.", "Adding low-acid vegetables like peppers and onions to a tomato recipe without adjusting."]
+    },
+    {
+      "id": "chutney-relish", "name": "Chutneys, Relishes and Sauces", "tier": 2, "requires": ["quick-pickles"], "hours": 5,
+      "summary": "Chutneys and relishes combine fruit, vegetables, vinegar and spice into long-keeping condiments, as long as tested ratios are respected.",
+      "steps": ["Use a tested chutney recipe and keep to the stated proportions of vinegar to fruit and vegetables.", "Simmer slowly, stirring often, until a spoon drawn through the pan leaves a trail that fills slowly.", "Fill hot jars, leave 1 cm headspace, and process the full tested time in a water bath.", "Mature jars for 4 to 6 weeks in a dark place so the sharp vinegar edge softens."],
+      "drills": ["Make a 1 kg batch of apple chutney and taste it at week 1 and week 6.", "Make a corn or pepper relish and write a note of the process time you used."],
+      "mastery": "You can cook and can a thick, well-balanced chutney using a tested recipe.",
+      "mistakes": ["Adding extra onions or peppers to a tested recipe.", "Scorching the bottom of the pan.", "Opening a jar too soon."]
+    },
+    {
+      "id": "pressure-canning", "name": "Pressure Canning", "tier": 3, "requires": ["tomatoes-acidified", "seal-check-storage"], "hours": 8,
+      "summary": "A pressure canner reaches temperatures that kill botulism spores, and it is the only safe way to can low-acid foods at home.",
+      "steps": ["Read the manual for your canner and test the dial gauge for accuracy at your local extension office each year.", "Vent the canner with steam for 10 minutes before closing the vent, to remove air that would lower temperature.", "Process at the pressure for your altitude: for example 10 pounds for a weighted gauge below 300 m, and 11 pounds on a dial gauge.", "Let pressure drop to zero naturally, never run it under cold water, and wait 10 minutes before opening the lid."],
+      "drills": ["Process a first batch of green beans with a tested recipe, logging the pressure and time every 5 minutes.", "Practise venting and cooling the canner with an empty run to learn the sound and stability."],
+      "mastery": "You can process a full load of low-acid food at the correct pressure, holding it steady throughout.",
+      "mistakes": ["Skipping the venting step.", "Failing to adjust pressure for altitude.", "Cooling the canner quickly, which can break jars and cause siphoning."]
+    },
+    {
+      "id": "canning-veg-stock", "name": "Vegetables, Stocks and Soups", "tier": 3, "requires": ["pressure-canning"], "hours": 6,
+      "summary": "Once you have a pressure canner you can put up green beans, corn, carrots, stocks and meats for a ready pantry.",
+      "steps": ["Pack green beans raw or hot into jars with 2.5 cm headspace, and process pints for 20 minutes and quarts for 25 minutes at pressure.", "Make chicken or vegetable stock, strain well, and process pints for 20 minutes and quarts for 25 minutes.", "Can soups without thickeners such as flour, pasta or dairy, and add those when you reheat.", "Pack meat in jars with or without liquid, and follow the tested time for the cut and jar size."],
+      "drills": ["Can 7 pints of stock and store them, then test one after 3 months.", "Can a batch of carrots and compare raw pack and hot pack for texture."],
+      "mastery": "You can can green beans, stock and carrots at pressure from tested recipes with no seal failures.",
+      "mistakes": ["Adding flour or dairy to a soup before canning.", "Overfilling jars.", "Using times for pints on quart jars."]
+    },
+    {
+      "id": "troubleshoot-spoilage", "name": "Troubleshooting and Spoilage Signs", "tier": 3, "requires": ["pressure-canning", "chutney-relish"], "hours": 4,
+      "summary": "Knowing what failed seals, siphoning and spoilage look like keeps your family safe.",
+      "steps": ["Discard jars with bulging lids, leaks, spurting liquid on opening, mould, cloudiness or an off smell, without tasting.", "Understand siphoning, where liquid is lost during processing, caused by temperature swings or overfilling, and why it is generally safe if the jar seals.", "Diagnose floating fruit as too light a pack, and dark tops as air or oxidation, none of which affect safety by themselves.", "Boil low-acid home-canned vegetables for 10 minutes before eating, as the USDA recommends, as an extra safety step."],
+      "drills": ["Review the National Center for Home Food Preservation spoilage guide and list 8 warning signs.", "Open 3 jars of an older batch, inspect them, and record what each looked, smelled and sounded like."],
+      "mastery": "You can list at least 8 spoilage signs and say which are cosmetic and which mean discard the jar.",
+      "mistakes": ["Tasting a suspect jar to check.", "Ignoring a lid that is not concave.", "Composting spoiled food where animals can reach it."]
+    },
+    {
+      "id": "altitude-scaling", "name": "Altitude, Scaling and Recipe Adaptation", "tier": 4, "requires": ["troubleshoot-spoilage", "canning-veg-stock"], "hours": 6,
+      "summary": "Expert canners know what can be changed in a tested recipe, such as spices, and what can not, such as acid and ratios.",
+      "steps": ["Learn the altitude rules: increase water-bath time at 300 m and above, and increase pressure for pressure canning.", "Swap seasonings freely in tested recipes, but never change the vinegar, lemon juice, sugar in some gels or the proportions of low-acid ingredients.", "Use a pH meter to verify that your acidified creations are below 4.6, and ideally below 4.2.", "Scale batch sizes only if you can keep the same depth in the pot and the same jar size and headspace."],
+      "drills": ["Make a spiced version of a tested pickle recipe by only changing spices, and test the final pH.", "Calculate the water bath and pressure adjustments for three different altitudes."],
+      "mastery": "You can adapt a tested recipe safely and verify the final pH is below 4.6.",
+      "mistakes": ["Replacing vinegar with water to reduce sourness.", "Adding extra vegetables to a recipe designed for fruit.", "Forgetting to apply altitude adjustments."]
+    },
+    {
+      "id": "seasonal-preserving-plan", "name": "Seasonal Preserving Plan", "tier": 4, "requires": ["altitude-scaling", "chutney-relish"], "hours": 10,
+      "summary": "Planning a year of preserving around local harvests ensures you use produce at its best and spread the work out.",
+      "steps": ["Make a calendar of local harvests, from spring rhubarb to autumn apples and tomatoes, and match each to a recipe.", "Source produce directly from farms or your own garden, and process it within 24 hours of picking for best quality.", "Keep a stock list with the jar count, date and recipe, and note how much of each you actually use in a year.", "Batch similar tasks together, such as three jam sessions in a day, to use equipment and time efficiently."],
+      "drills": ["Plan and process three different preserves in one 6-hour session.", "At the end of the year, count the jars used and adjust next year's quantities."],
+      "mastery": "You can follow a full-year plan of at least 10 different preserves with an inventory log.",
+      "mistakes": ["Making far more than you can eat or give away.", "Letting produce wait for days before processing.", "Not keeping notes about what worked."]
+    },
+    {
+      "id": "specialty-preserves", "name": "Marmalade, Curds and Artisan Preserves", "tier": 4, "requires": ["jam-making", "altitude-scaling"], "hours": 8,
+      "summary": "Marmalades, fruit butters, conserves and flavoured jellies test your control of set, bitterness and clarity.",
+      "steps": ["Make a Seville orange marmalade by slicing peel thin, simmering it until soft, then boiling with sugar to 104 C.", "Make a clear jelly by dripping cooked fruit pulp through a jelly bag for 12 hours without squeezing.", "Make fruit butter by cooking purée slowly until it mounds on a spoon, using tested recipes with low-moisture finish.", "Create unusual pairings, such as tomato and basil jam, within tested acid and sugar ranges."],
+      "drills": ["Make a batch of marmalade and compare soft and firm peel by cooking one pot longer.", "Make a clear apple jelly and judge its clarity against a light."],
+      "mastery": "You can make a clear jelly and a marmalade that sets reliably, with evenly suspended peel.",
+      "mistakes": ["Squeezing the jelly bag, which makes the jelly cloudy.", "Underboiling the peel so it stays tough.", "Using low-pectin fruit without acid."]
+    },
+    {
+      "id": "teaching-canning-class", "name": "Teaching Safe Canning", "tier": 5, "requires": ["seasonal-preserving-plan", "troubleshoot-spoilage"], "hours": 10,
+      "summary": "Teaching others to can safely is among the most valuable skills here, since it passes on tested methods and corrects dangerous folklore.",
+      "steps": ["Prepare a class on water-bath canning with a tested jam or pickle, with a handout of the science and safety rules.", "Demonstrate each step, and have students fill, wipe, lid and process their own jars under your eye.", "Cover common myths, such as oven canning, open-kettle canning and paraffin sealing, which are unsafe.", "Give attendees a list of trusted sources and a test to check their understanding of acid, headspace and altitude."],
+      "drills": ["Teach a class for 6 people and have each leave with 2 sealed jars.", "Write a one-page safe-canning checklist and test it with a first-time canner."],
+      "mastery": "You can teach a first-time canner to produce safely sealed jars, and correct the five most common unsafe myths.",
+      "mistakes": ["Teaching from an untested family recipe.", "Skipping altitude adjustments.", "Not warning about low-acid foods."]
+    },
+    {
+      "id": "cottage-food-business", "name": "Selling Preserves: Rules and Labelling", "tier": 5, "requires": ["specialty-preserves", "seasonal-preserving-plan"], "hours": 12,
+      "summary": "Selling preserves means following cottage food or food business regulations, with consistent quality and correct labels.",
+      "steps": ["Check your local cottage food law to find which products are permitted, such as jams and pickles, and which need a licence.", "Have recipes tested for pH and water activity at an accredited lab or process authority when required.", "Label jars with the name, ingredients in weight order, allergens, net weight, batch code and your details.", "Cost each product including jars, ingredients, labour and fees, and price at a margin that covers waste."],
+      "drills": ["Draft a full label for one jam and check it against your local rules.", "Cost a batch of 12 jars line by line and calculate the per-jar price."],
+      "mastery": "You can produce a compliant, correctly labelled product with a tested recipe and a costed price.",
+      "mistakes": ["Selling low-acid foods without approval.", "Missing allergen declarations.", "Underpricing and ignoring your own time."]
+    },
+    {
+      "id": "fruit-in-syrup", "name": "Canning Fruit in Syrup", "tier": 2, "requires": ["water-bath-method", "seal-check-storage"], "hours": 4,
+      "summary": "Peaches, pears and berries keep their shape and flavour when packed in a light syrup and processed in a water bath.",
+      "steps": ["Make a light, medium or heavy syrup by dissolving sugar in water, or use juice or plain water, as sugar is for quality and not for safety.", "Peel stone fruit by blanching, then halve and treat with ascorbic acid or lemon water so it does not brown.", "Pack fruit hot or raw into jars, cover with hot syrup, and remove bubbles, keeping 1 cm headspace.", "Process in a boiling water bath for the tested time for the fruit and jar size, adjusted for your altitude."],
+      "drills": ["Can 6 pints of peach halves in light syrup, and check how many float after cooling.", "Compare a raw pack and a hot pack of pears for floating and colour."],
+      "mastery": "You can can fruit that is not browned, does not float badly and seals in every jar.",
+      "mistakes": ["Leaving cut fruit exposed so it browns.", "Packing raw fruit too loosely, which causes floating.", "Using sugar substitutes without a tested recipe."]
+    },
+    {
+      "id": "pie-filling-clearjel", "name": "Pie Fillings and Thickened Foods", "tier": 3, "requires": ["fruit-in-syrup", "tomatoes-acidified"], "hours": 4,
+      "summary": "Thickened products need special starch and a tested recipe, because ordinary flour or cornflour ruins heat penetration.",
+      "steps": ["Use only Clearjel, the modified starch specified in tested pie filling recipes, and never use flour or cornstarch.", "Cook the filling just until it thickens, then pack it hot into jars immediately without letting it sit.", "Add bottled lemon juice in the amount the recipe states, to keep the filling safely acidic.", "Process in a water bath for the full tested time, and store jars without the bands."],
+      "drills": ["Make 3 pints of apple pie filling from a tested recipe and bake one in a pie after a week.", "Write down your altitude-adjusted process time and check it against a trusted chart."],
+      "mastery": "You can can a thick, tested pie filling that stays safe and bakes into a good pie.",
+      "mistakes": ["Using cornstarch or flour, which blocks heat penetration.", "Delaying packing so the filling cools and thickens.", "Cutting the lemon juice for flavour."]
+    }
+  ]
+}

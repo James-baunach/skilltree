@@ -1,0 +1,149 @@
+{
+  "hobby": "navigation",
+  "nodes": [
+    {
+      "id": "map-basics", "name": "Map Basics and Symbols", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A topographic map is a scaled picture of the ground. Learning its language is the first step to trusting it.",
+      "steps": ["Study the legend and learn the symbols for paths, water, woods, fences, cliffs and buildings on your local map.", "Read the scale bar: on a 1:25,000 map, 4 cm on paper is 1 km on the ground.", "Find the grid lines, the north arrow and the magnetic declination note in the margin.", "Fold the map so your route area shows, keeping it in a clear case or zip bag."],
+      "drills": ["Cover the legend and name 20 symbols from a map you have never seen, then check.", "Measure five routes with the scale bar and estimate walking time at 4 km/h."],
+      "mastery": "You can name 20 map symbols from memory and measure a route distance to within 10 percent of the true figure.",
+      "mistakes": ["Ignoring the scale and misjudging distances badly.", "Using an outdated map that misses new tracks or fences.", "Not checking the map edition and its survey date.", "Folding the map so the route sits in the crease."]
+    },
+    {
+      "id": "contours", "name": "Reading Contours", "tier": 1, "requires": ["map-basics"], "hours": 4,
+      "summary": "Contour lines show shape and steepness. Reading them lets you picture the hills in 3D before you reach them.",
+      "steps": ["Learn that tight lines mean steep ground and wide spacing means gentle ground, then find the contour interval.", "Identify hills, valleys, ridges, spurs, saddles and re-entrants, noting that V-shapes point uphill in valleys.", "Use spot heights and index contours (the bold ones) to work out which way is up.", "Count contour lines crossed on a route to estimate total ascent and descent."],
+      "drills": ["Sketch the landform of 10 map features from the contours alone, then walk to check each one.", "Compute total height gain on three routes and compare with a phone altimeter."],
+      "mastery": "You can identify six landforms on a map and calculate total ascent on a route to within 20 metres.",
+      "mistakes": ["Confusing a ridge with a valley when reading from the contours.", "Ignoring the contour interval, so 10 m and 5 m maps feel the same.", "Missing cliffs where lines merge into one thick band.", "Reading uphill and downhill backwards on a slope."]
+    },
+    {
+      "id": "compass-parts", "name": "The Compass and Orienting", "tier": 1, "requires": ["map-basics"], "hours": 2,
+      "summary": "A baseplate compass does far more than point north. Knowing every part lets you use it quickly and correctly.",
+      "steps": ["Learn the baseplate, rotating bezel, orienting arrow, orienting lines, direction of travel arrow and magnetic needle.", "Hold the compass flat at waist height so the needle swings freely without touching the housing.", "Orient the map by turning it until the grid lines match the needle, allowing for declination.", "Keep phones, knives, belt buckles and vehicles at least a metre from the compass."],
+      "drills": ["Orient a map outdoors 10 times in different spots and check each against a visible landmark.", "Hold your compass near a car bonnet and a phone and note how far the needle deflects."],
+      "mastery": "You can name every compass part and orient a map correctly in under 30 seconds.",
+      "mistakes": ["Using the compass near metal or electronics.", "Letting the needle stick against the housing when tilted.", "Confusing the red needle with the orienting arrow.", "Holding the compass at an angle so the bubble shows."]
+    },
+    {
+      "id": "grid-refs", "name": "Grid References", "tier": 1, "requires": ["map-basics"], "hours": 3,
+      "summary": "A grid reference gives a unique location anywhere on the map. Rescuers rely on them, so accuracy matters.",
+      "steps": ["Read along the corridor first (eastings), then up the stairs (northings), always in that order.", "Divide each grid square into tenths to give a six figure reference accurate to 100 metres.", "Use a romer scale or the compass edge to measure the tenths instead of guessing.", "Plot a reference given by a partner and check it against a landmark."],
+      "drills": ["Plot 10 six figure references on a map and check each against its feature.", "Give references for five features and have a partner plot them without seeing the map."],
+      "mastery": "You can give a six figure grid reference, accurate to 100 metres, for 10 different features.",
+      "mistakes": ["Reading northings before eastings and landing in the wrong place.", "Estimating tenths by eye and drifting by 200 metres.", "Mixing up neighbouring grid squares.", "Skipping the final check against a nearby feature."]
+    },
+    {
+      "id": "bearing-map", "name": "Taking a Bearing from the Map", "tier": 2, "requires": ["compass-parts", "grid-refs"], "hours": 4,
+      "summary": "A grid bearing from the map tells you exactly which way to walk. It is the core compass skill.",
+      "steps": ["Place the compass edge along the line from start to destination, direction of travel arrow pointing at the target.", "Turn the bezel until the orienting lines run parallel to the map's north-south grid lines, north on the bezel pointing to map north.", "Convert grid to magnetic by adding or subtracting the declination, using 'grid to mag, add' where declination is west.", "Cross-check the bearing against the rough direction on the map before leaving."],
+      "drills": ["Take 10 map bearings between named features and check each against a partner's answer.", "Take five bearings and convert each to magnetic using your local declination."],
+      "mastery": "You can take a map bearing, applying declination correctly, to within 3 degrees of a reference answer on 10 legs.",
+      "mistakes": ["Adding declination when you should subtract it.", "Pointing the direction of travel arrow backwards.", "Letting the compass slip while turning the bezel.", "Using magnetic north lines instead of grid lines."]
+    },
+    {
+      "id": "bearing-field", "name": "Taking a Bearing in the Field", "tier": 2, "requires": ["compass-parts"], "hours": 3,
+      "summary": "Field bearings let you walk straight in fog and identify the feature you are looking at. They also help you plot your own position.",
+      "steps": ["Point the direction of travel arrow at a landmark and rotate the bezel until the needle sits inside the orienting arrow.", "Read the bearing at the index line and walk with the needle 'red in the shed'.", "Pick a feature on the bearing, walk to it, then take the next sight, rather than watching the needle constantly.", "Take a back bearing by adding or subtracting 180 degrees."],
+      "drills": ["Take 10 field bearings to distant features and compare each with the map-derived bearing.", "Walk a 500 m straight line using sightings and measure how far you end up from the target."],
+      "mastery": "You can walk a 500 m bearing and finish within 30 m of the target, three times in a row.",
+      "mistakes": ["Following the needle instead of picking a feature on the bearing.", "Not squaring the bezel to the baseplate edge.", "Walking while looking at the compass and tripping.", "Using a back bearing without the plus or minus 180 correction."]
+    },
+    {
+      "id": "pacing-timing", "name": "Pacing and Timing", "tier": 2, "requires": ["contours", "bearing-map"], "hours": 4,
+      "summary": "Distance estimated by pace count and time keeps you from overshooting a turn when features are scarce.",
+      "steps": ["Measure how many double paces (every time your left foot lands) you take over 100 m on flat ground.", "Build a pacing table for uphill, downhill, rough ground and with a pack.", "Apply Naismith's rule: 5 km/h plus 1 minute per 10 m of ascent, then adjust for your own speed.", "Count paces in chunks of 100 m using pace beads or a knot on a lace."],
+      "drills": ["Walk a measured 100 m course five times and record your average pace count on flat ground.", "Time three route sections and compare your Naismith estimate with the actual time."],
+      "mastery": "You can walk 400 m on a bearing by pace count and finish within 20 m, and predict a route time within 15 percent.",
+      "mistakes": ["Using one pace count for all terrain types.", "Losing count when talking with a companion.", "Forgetting that fatigue lengthens time and shortens strides.", "Using Naismith without adding rest stops."]
+    },
+    {
+      "id": "route-planning", "name": "Route Planning", "tier": 2, "requires": ["contours", "bearing-map"], "hours": 5,
+      "summary": "A good route plan matches the route to the group, the weather and the daylight. It also includes a way out.",
+      "steps": ["Break the route into legs with distance, height gain, bearing and time for each one.", "Mark escape routes, handrails, checkpoints and danger spots such as cliffs, rivers and bogs.", "Check the forecast and sunset time, and set a turn-round time before you leave.", "Leave a route card with a responsible person, including the expected return time."],
+      "drills": ["Plan two day walks of 12 km on paper with legs, timings and escape routes, then compare with a friend.", "Walk one planned route and note where your timings differed by more than 10 minutes."],
+      "mastery": "You can write a complete route card for a 15 km walk with legs, timings, escapes and a turn-round time in 20 minutes.",
+      "mistakes": ["Planning to the group's fastest pace instead of its slowest.", "Leaving no escape routes.", "Ignoring sunset and the weather forecast.", "Not telling anyone where you are going."]
+    },
+    {
+      "id": "handrails-catching", "name": "Handrails, Catching Features and Aiming Off", "tier": 3, "requires": ["route-planning", "bearing-field"], "hours": 5,
+      "summary": "Experienced navigators use the land to do most of the work. Handrails, catching features and aiming off make errors small and recoverable.",
+      "steps": ["Choose handrails (a fence, stream or ridge) to follow between points, and pick attack points close to the target.", "Place a catching feature behind the target, such as a road, so overshooting is obvious.", "Aim off by 5 to 10 degrees deliberately so you know which way to turn at a linear feature.", "Collect easy checkpoints along each leg, and tick them off as you pass."],
+      "drills": ["Plan three legs with a handrail, attack point and catching feature, then walk them without checking the compass between points.", "Aim off to a stream junction from 400 m away in five trials and record which side you reached."],
+      "mastery": "You can walk five legs of 500 m or more, hitting each target feature within 25 m using handrails and aiming off.",
+      "mistakes": ["Aiming straight at a small point feature and missing it.", "Picking handrails that quietly diverge from your route.", "Choosing attack points that are as vague as the target.", "Forgetting to define what the catching feature will look like."]
+    },
+    {
+      "id": "relocation", "name": "Relocation and Being Lost", "tier": 3, "requires": ["handrails-catching"], "hours": 5,
+      "summary": "Everyone gets temporarily lost. A calm, systematic relocation routine gets you back on the map quickly and safely.",
+      "steps": ["Stop, sit down, drink and think. Note the time and the last point you were sure of.", "Check the map orientation, look for large features around you, and take bearings on two or more landmarks.", "Use a resection: draw back bearings from two known features and mark where they cross.", "If unsure, retrace to the last known point or move to a large catching feature, and use whistle signals (six blasts a minute) if you need help."],
+      "drills": ["Have a partner lead you blindfolded off route, then relocate using only map and compass within 15 minutes.", "Practice three resections from known landmarks and compare your plotted position with the true one."],
+      "mastery": "You can relocate to within 100 m of your true position from an unknown point on open ground in under 10 minutes.",
+      "mistakes": ["Panicking and walking faster in the wrong direction.", "Forcing the map to fit instead of admitting you are unsure.", "Splitting the group instead of staying together.", "Not stopping to eat or drink when disoriented."]
+    },
+    {
+      "id": "night-poor-visibility", "name": "Night and Poor Visibility Navigation", "tier": 3, "requires": ["pacing-timing", "handrails-catching"], "hours": 6,
+      "summary": "In fog, rain or darkness, your eyes lie and the compass and pacing carry you. Short legs and strict discipline are the key.",
+      "steps": ["Use short legs of 100 to 300 m, with a pace count and a clear feature to confirm each leg.", "Send a partner ahead along the bearing to the edge of visibility, then walk to them, repeating the process.", "Use a red head torch to protect your night vision and shield the map from the beam.", "Take extra care with stream crossings and slopes, and turn back if you lose confidence."],
+      "drills": ["Navigate five legs of 200 m at dusk in a familiar park using only compass and pacing.", "Complete a 3 km night route with at least eight checkpoints, ticking each one."],
+      "mastery": "You can complete a 3 km route in fog or darkness, hitting 8 checkpoints within 20 m each.",
+      "mistakes": ["Using long legs where small errors grow large.", "Not counting paces on featureless ground.", "Trusting the eyes over the compass in whiteout.", "Forgetting spare batteries and a backup light."]
+    },
+    {
+      "id": "gps-integration", "name": "GPS and Phone Navigation", "tier": 3, "requires": ["grid-refs"], "hours": 4,
+      "summary": "GPS is a powerful backup when you set it up properly and keep map and compass skills sharp. It never replaces them.",
+      "steps": ["Set the correct datum and grid format (for example OSGB36 in Britain, or UTM with WGS84) before using any reference.", "Download offline maps and test the app in airplane mode before the trip.", "Mark waypoints at the start, car park and key decisions, and check your position against the paper map every 30 minutes.", "Carry a power bank and keep the phone warm in cold weather to protect the battery."],
+      "drills": ["Compare a GPS grid reference with a map-plotted reference at five locations and note any offset.", "Navigate a 4 km route using only the paper map, then verify with GPS and note the error."],
+      "mastery": "You can set datum and grid format correctly, plot a GPS position on the paper map within 50 m, and navigate without GPS for 4 km.",
+      "mistakes": ["Wrong datum, which shifts positions by hundreds of metres.", "Relying on a phone with a flat battery.", "Following the blue dot without reading the terrain.", "Not downloading offline maps before leaving signal."]
+    },
+    {
+      "id": "terrain-association", "name": "Terrain Association", "tier": 4, "requires": ["relocation", "night-poor-visibility"], "hours": 8,
+      "summary": "Terrain association means continually matching the map to the land and the land to the map. Advanced navigators rarely need the compass for position.",
+      "steps": ["Before each leg, visualise the next 10 contours and the features you expect to meet, then confirm each as you pass.", "Walk with the map thumbed and orientated, updating your thumb position at every feature.", "Use contour shape to find a position on a hillside, such as the exact spur or the hanging valley you are on.", "Practise on complex ground, such as a rolling moor or a broken forest, with minimal compass use."],
+      "drills": ["Navigate a 6 km route across complex contours using the compass only at three decision points.", "Stop at 10 random spots, close your eyes to the map, then describe the landform and place your finger on it."],
+      "mastery": "You can place yourself within 50 m on contour-only terrain, 10 stops in a row, without looking at a compass.",
+      "mistakes": ["Looking for features that confirm what you hope to see.", "Letting the map drift out of orientation.", "Ignoring small changes in slope angle.", "Using only large features and missing small cues."]
+    },
+    {
+      "id": "orienteering-event", "name": "Orienteering Events", "tier": 4, "requires": ["night-poor-visibility", "handrails-catching"], "hours": 10,
+      "summary": "Orienteering races test fast decisions under pressure. Competing exposes weaknesses that casual walking never reveals.",
+      "steps": ["Enter a local orienteering club event at beginner or intermediate level, using a thumb compass and map with control descriptions.", "Plan each leg before punching the control, choosing the route and the attack point while running or walking.", "Learn to read the IOF control description sheet and the colour-coded course.", "Review your splits afterwards, and identify the legs where you lost more than 90 seconds."],
+      "drills": ["Complete three timed orienteering courses of 3 km or more and log each split.", "Analyse your worst leg on each course and redo it at walking pace to find the error."],
+      "mastery": "You can finish an intermediate orienteering course of 4 km or more with no control missed and no leg losing over 3 minutes.",
+      "mistakes": ["Running before you have chosen a route.", "Punching the wrong control because you did not read the code.", "Chasing other runners instead of navigating.", "Skipping the post-race review."]
+    },
+    {
+      "id": "celestial-natural", "name": "Natural and Celestial Navigation", "tier": 4, "requires": ["terrain-association"], "hours": 8,
+      "summary": "When the compass fails, the sun, stars and landscape give direction. These methods are approximate but may be vital in a real emergency.",
+      "steps": ["Find north at night with the Plough pointing to Polaris, or the Southern Cross and its pointers in the south.", "Use a stick shadow: mark the tip, wait 15 minutes, mark again, and the line between the marks runs west to east.", "Use a watch method, pointing the hour hand at the sun and bisecting to 12 to find south in the northern hemisphere.", "Read natural clues such as prevailing wind, snow melt and wave direction as backups only."],
+      "drills": ["Find north using the shadow stick method on five sunny days and compare with a compass.", "Locate Polaris on three clear nights and check against the compass reading."],
+      "mastery": "You can find north to within 10 degrees using a shadow stick and a star method, and walk a 1 km straight line by them.",
+      "mistakes": ["Trusting moss growth or other folklore.", "Forgetting daylight saving time when using a watch.", "Confusing the Plough pointers.", "Not allowing for the latitude of your location."]
+    },
+    {
+      "id": "expedition-nav", "name": "Expedition Navigation", "tier": 5, "requires": ["terrain-association", "gps-integration"], "hours": 15,
+      "summary": "Multi-day navigation in remote terrain requires careful planning, redundancy and the ability to lead a group under fatigue.",
+      "steps": ["Plan a 3-day route with daily legs, water points, bail-out routes, and contingency days for weather.", "Carry two compasses, a paper map set, a GPS unit with spare batteries and a satellite communication device.", "Lead navigation duties in rotation so each group member practises and the leader can rest.", "Record your position hourly in a logbook and compare it with the plan at each camp."],
+      "drills": ["Complete a 2-night trip of 40 km or more with a written plan and daily logbook, navigating without electronics for one full day.", "Run a tabletop emergency drill: lose the map, then reach the nearest exit using the other tools."],
+      "mastery": "You can plan and lead a 3-day trip of 60 km or more across remote terrain, hitting every planned camp and handling one forced detour.",
+      "mistakes": ["Relying on one navigation tool without a backup.", "Planning with no contingency days.", "Leaving navigation to one person who is tired.", "Skipping position logs and being unable to explain a mistake."]
+    },
+    {
+      "id": "navigation-award", "name": "Navigation Award or Certification", "tier": 5, "requires": ["orienteering-event", "celestial-natural"], "hours": 12,
+      "summary": "A formal award proves your skills to others and exposes gaps. It is also a pathway to leading groups.",
+      "steps": ["Choose an assessed scheme such as the Mountain Training Hill and Mountain Skills or the National Navigation Award Scheme (NNAS) Silver or Gold.", "Gather the logbook evidence required, including days out and varied terrain.", "Attend the assessed day and complete night and poor-visibility legs under observation.", "Review the assessor's feedback and fix any weak areas before taking on leadership."],
+      "drills": ["Take a full mock assessment with a friend: five legs of 500 m, a relocation and a night leg, scored on accuracy.", "Complete a closed-book written test on declination, resection and route cards, scoring 90 percent or higher."],
+      "mastery": "You hold a recognised navigation award, or can pass a mock assessment with every leg within 25 m and a correct relocation.",
+      "mistakes": ["Entering assessment with gaps in night work.", "Skipping the logbook evidence.", "Memorising answers instead of understanding the method.", "Treating the award as the end of learning."]
+    },
+    {
+      "id": "teach-navigation", "name": "Teaching Navigation", "tier": 5, "requires": ["navigation-award"], "hours": 8, "partyTrick": 20,
+      "summary": "Teaching deepens your own understanding and spreads safe habits. Good instructors build confidence in small, clear steps.",
+      "steps": ["Plan a 2-hour beginner session covering map, compass and a short bearing walk, with a clear outcome for each.", "Demonstrate each skill once, let learners try it, then give specific feedback on one thing to fix.", "Set up a safe practice area with boundaries, a recall signal and a first-aid kit.", "Collect feedback after the session and adjust the next one."],
+      "drills": ["Teach a three-person group to take and follow a bearing, then test each learner on a 300 m leg.", "Run the same lesson twice, and cut 10 minutes of talk the second time in favour of practice."],
+      "mastery": "You can teach a beginner group so that every member follows a 300 m bearing leg within 30 m of the target.",
+      "mistakes": ["Talking for too long and giving learners no practice time.", "Teaching advanced tricks before the basics are solid.", "Not setting safe boundaries for the practice area.", "Giving vague feedback such as 'be more careful'."]
+    }
+  ]
+}

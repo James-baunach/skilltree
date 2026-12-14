@@ -1,0 +1,165 @@
+{
+  "hobby": "bicycle-maintenance",
+  "nodes": [
+    {
+      "id": "bike-anatomy-and-tools", "name": "Bike Anatomy & Tool Kit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the names of the parts and build a basic tool kit so you can follow any guide or talk to a bike shop.",
+      "steps": ["Learn the main parts: frame, fork, headset, stem, handlebar, saddle, seatpost, crankset, bottom bracket, cassette, derailleurs and brakes.", "Build a kit of metric Allen keys (2 to 10 mm), a Torx T25, tyre levers, a pump with a gauge and a chain lube.", "Find your bike's model, size and standards, such as axle type and brake type.", "Set up a clean workspace with a stand or turn the bike upside down on a soft mat."],
+      "drills": ["Label every part on a photo of your bike without looking at a reference.", "Match each Allen key to the bolt it fits across your bike in a 15-minute walk-around."],
+      "mastery": "You can name 25 bike parts and choose the correct tool for each of the common bolts on your bike.",
+      "mistakes": ["Using the wrong size key and rounding bolts.", "Buying a cheap multi-tool and expecting every job to work.", "Working on a bike that is not stable.", "Not knowing your axle or brake standard."]
+    },
+    {
+      "id": "pre-ride-check", "name": "The ABC Pre-Ride Check", "tier": 1, "requires": ["bike-anatomy-and-tools"], "hours": 1,
+      "summary": "A two-minute check of air, brakes, chain and quick-releases that catches most problems before they become a crash.",
+      "steps": ["Air: check tyre pressures with a gauge and look for cuts, bulges and embedded glass.", "Brakes: squeeze both levers hard with the bike stationary, and confirm that they stop well before the bars.", "Chain and cranks: check the chain is lubed and the cranks are tight, and spin the wheels to look for rubbing.", "Check skewers or thru-axles are fully closed, and give the bars a twist to check the stem is firm."],
+      "drills": ["Run the full check in under 2 minutes before your next five rides.", "Find and fix one deliberate fault, such as a low tyre, on a friend's bike."],
+      "mastery": "You can perform a full pre-ride check in under 2 minutes and catch a deliberately introduced fault.",
+      "mistakes": ["Skipping the check when you are in a hurry.", "Only checking tyre pressure by squeezing.", "Forgetting to close the quick-release.", "Ignoring a rubbing noise."]
+    },
+    {
+      "id": "fix-a-puncture", "name": "Fixing a Puncture", "tier": 1, "requires": ["pre-ride-check"], "hours": 2,
+      "summary": "Remove a wheel, replace or patch a tube and refit the tyre, the single most useful roadside skill.",
+      "steps": ["Release the brake if needed, open the quick-release or undo the thru-axle, and remove the wheel.", "Use two tyre levers to lift one bead, remove the tube, and check inside the tyre for the cause, such as glass or a thorn.", "Fit a new tube with slight air in it, seat the beads without pinching the tube, and inflate to the pressure printed on the sidewall.", "Refit the wheel, centre it in the frame and check the brakes work."],
+      "drills": ["Change an inner tube 5 times at home until you can do it in under 10 minutes.", "Patch an old tube with a glue and patch kit, then check it holds in a bucket of water."],
+      "mastery": "You can remove a wheel, change a tube and refit the wheel in under 10 minutes without pinching the tube.",
+      "mistakes": ["Pinching the tube with a tyre lever.", "Not checking the tyre for the sharp object.", "Fitting the tyre against the rotation arrow.", "Forgetting to re-engage the brakes or to tighten the axle."]
+    },
+    {
+      "id": "chain-clean-lube", "name": "Cleaning & Lubing the Drivetrain", "tier": 1, "requires": ["pre-ride-check"], "hours": 2,
+      "summary": "A clean, lubricated chain is quieter, shifts better and makes the whole drivetrain last far longer.",
+      "steps": ["Wipe the chain with a rag, then use a degreaser and a brush on the chain, cassette and chainrings.", "Rinse and dry the parts, keeping degreaser away from the brake rotors and pads.", "Apply one drop of lube to each chain roller while turning the cranks backwards, then wipe off the excess.", "Choose a wet lube for rain or a dry lube for dusty conditions."],
+      "drills": ["Clean and lube the chain every 200 km for a month and note the noise.", "Remove and clean a cassette using a lockring tool and chain whip."],
+      "mastery": "You can degrease and lube a full drivetrain without contaminating the brakes, and the chain runs quietly.",
+      "mistakes": ["Getting lube on the brake rotors or pads.", "Over-lubing so the chain attracts dirt.", "Using cooking oil or WD-40 as a lube.", "Never wiping off the excess."]
+    },
+    {
+      "id": "tyre-pressure-and-tubeless-basics", "name": "Tyre Pressure & Tyre Choice", "tier": 1, "requires": ["fix-a-puncture"], "hours": 1.5,
+      "summary": "Choose the right pressure and tyre for your riding, which affects grip, comfort, puncture risk and speed.",
+      "steps": ["Read the minimum and maximum pressure on the tyre sidewall and start in the middle of the range.", "Lower pressure for rough roads and wet grip, and higher for smooth tarmac, adjusting by 5 psi steps.", "Understand tyre sizes such as 700x28c or 29x2.4, and check your rim width for compatibility.", "Learn the difference between clincher, tubeless-ready and tubular tyres."],
+      "drills": ["Ride the same route at three different pressures and note comfort and grip.", "Check your pressures weekly for a month, and note how much air you lose."],
+      "mastery": "You can select a pressure suited to your weight, tyre size and surface, and justify it in one sentence.",
+      "mistakes": ["Never checking pressure.", "Running maximum pressure on rough roads.", "Fitting a tyre too wide for the frame.", "Mixing up the units of bar and psi."]
+    },
+    {
+      "id": "brake-pads-and-adjustment", "name": "Brake Adjustment & Pad Replacement", "tier": 2, "requires": ["fix-a-puncture", "pre-ride-check"], "hours": 4,
+      "summary": "Keep your brakes strong and quiet by centring calipers, replacing worn pads and setting lever reach.",
+      "steps": ["Inspect pad wear indicators and replace pads when the grooves are nearly gone, keeping them off contamination.", "On rim brakes, centre the caliper, set the toe-in of the pads and set the pad gap with the barrel adjuster.", "On disc brakes, loosen the caliper bolts, squeeze the lever and retighten to centre the caliper over the rotor.", "Bed in new pads with 10 firm stops from moderate speed."],
+      "drills": ["Replace a set of pads on both brakes and test with 10 hard stops in a car park.", "Adjust a rubbing disc rotor until it spins freely without a sound."],
+      "mastery": "You can replace pads and align the calipers so both brakes engage evenly with no rub and strong stopping power.",
+      "mistakes": ["Touching the rotor or pad with oily fingers.", "Leaving pads worn to the metal.", "Over-tightening the caliper bolts.", "Skipping the bed-in."]
+    },
+    {
+      "id": "cable-and-housing", "name": "Cables, Housing & Barrel Adjusters", "tier": 2, "requires": ["brake-pads-and-adjustment"], "hours": 3,
+      "summary": "Replace stretched or rusty cables and housing, which restores crisp shifting and braking.",
+      "steps": ["Cut housing with a proper cable cutter so the ends are square and the liner is open, then fit ferrules.", "Grease the cable lightly and route it along the original path without tight bends.", "Pull the cable taut with a cable puller or pliers before tightening the pinch bolt.", "Cut the cable end 3 cm beyond the bolt and crimp an end cap."],
+      "drills": ["Replace a full set of rear shifter cable and housing in under 45 minutes.", "Practise cutting and finishing 6 housing ends until each is clean."],
+      "mastery": "You can replace a cable and housing set so the shifting or braking feels smoother than before.",
+      "mistakes": ["Cutting housing with side cutters, which crush it.", "Forgetting end caps so the cable frays.", "Routing the cable in a tight loop.", "Over-tightening the pinch bolt and cutting strands."]
+    },
+    {
+      "id": "derailleur-indexing", "name": "Derailleur Indexing", "tier": 2, "requires": ["cable-and-housing"], "hours": 4,
+      "summary": "Tune the rear and front derailleurs so each click of the shifter moves the chain exactly one gear.",
+      "steps": ["Set the high and low limit screws so the chain cannot fall off the smallest or largest cog.", "Set the cable tension with the barrel adjuster, shifting up and down one gear at a time while pedalling on a stand.", "If it is slow to shift up, loosen tension, if slow to shift down, tighten it, by quarter turns.", "Check the hanger is straight, as a bent hanger prevents good indexing."],
+      "drills": ["Deliberately detune the rear derailleur and retune it in under 10 minutes.", "Shift through every gear 5 times on a stand and listen for noise."],
+      "mastery": "You can set up a rear derailleur so it shifts cleanly through every gear, in both directions, under pedalling load.",
+      "mistakes": ["Turning the barrel adjuster too far at a time.", "Ignoring a bent derailleur hanger.", "Setting limit screws too tight.", "Indexing with a worn chain."]
+    },
+    {
+      "id": "chain-wear-and-replacement", "name": "Chain Wear & Replacement", "tier": 2, "requires": ["chain-clean-lube", "derailleur-indexing"], "hours": 3,
+      "summary": "Measure chain stretch and replace chains on time, saving expensive cassettes and chainrings.",
+      "steps": ["Use a chain checker: replace the chain at 0.5 percent wear on 11 or 12 speed, or 0.75 percent on lower speeds.", "Remove the old chain at a quick link or with a chain tool, noting its routing through the derailleur.", "Size the new chain, join with the correct quick link and test it flexes freely.", "Check the cassette for shark-fin teeth and replace together if needed."],
+      "drills": ["Measure the chain on three bikes and record the wear percentage.", "Replace a chain and fit the quick link correctly, 3 times, in under 10 minutes each."],
+      "mastery": "You can measure chain wear, remove and fit a chain with a quick link and check it for correct routing.",
+      "mistakes": ["Waiting until the cassette is worn out.", "Fitting the chain through the wrong side of the derailleur.", "Reusing a quick link that is worn.", "Buying the wrong chain width for your speed."]
+    },
+    {
+      "id": "headset-and-bearings", "name": "Headset & Wheel Bearings", "tier": 3, "requires": ["chain-wear-and-replacement"], "hours": 5,
+      "summary": "Check, adjust and grease bearings so steering and wheels turn smoothly without play.",
+      "steps": ["Check headset play by holding the front brake and rocking the bike back and forth.", "Loosen the stem bolts, adjust the preload cap and retighten the stem bolts to the torque on the stem.", "Check wheel hub play by holding the axle and rocking the rim, and adjust the cones or bearing preload.", "Service by removing, cleaning and regreasing bearings annually or when rough."],
+      "drills": ["Strip, clean, regrease and reassemble a headset on a spare bike or old fork.", "Service the front hub on one wheel, and spin-test it for smoothness."],
+      "mastery": "You can adjust or service a headset and a hub so there is no play or roughness.",
+      "mistakes": ["Over-tightening the preload cap and binding the bearings.", "Reusing dried grease.", "Forgetting to retighten the stem.", "Losing bearing balls."]
+    },
+    {
+      "id": "bottom-bracket-and-cranks", "name": "Cranks & Bottom Bracket", "tier": 3, "requires": ["chain-wear-and-replacement"], "hours": 5,
+      "summary": "Remove cranks and a bottom bracket to cure creaks and play, using the correct tools for your standard.",
+      "steps": ["Identify the bottom bracket standard, such as threaded BSA, press-fit or square taper.", "Remove the crank using the crank puller or the proper extractor, never hammering the arm.", "Use the correct bottom bracket tool, noting that thread direction differs on each side.", "Grease the threads, install and torque to spec."],
+      "drills": ["Remove and refit a crank arm using a torque wrench to the manufacturer's figure.", "Identify the bottom bracket standard of three bikes from photos."],
+      "mastery": "You can remove and refit cranks and a threaded bottom bracket with the right tools and torque, and no creaking afterwards.",
+      "mistakes": ["Turning the threads the wrong way.", "Not greasing the threads.", "Skipping the torque wrench.", "Buying the wrong bottom bracket."]
+    },
+    {
+      "id": "hydraulic-brake-bleeding", "name": "Hydraulic Brake Bleeding", "tier": 3, "requires": ["brake-pads-and-adjustment"], "hours": 5,
+      "summary": "Remove air from hydraulic disc brakes to restore firm, consistent lever feel.",
+      "steps": ["Identify the fluid type, either mineral oil or DOT fluid, since using the wrong one destroys seals.", "Remove the wheel, insert the bleed block between the pads and attach the bleed syringe.", "Push fluid through slowly and tap hoses to release bubbles, then close and clean.", "Wipe everything, especially rotors and pads, with isopropyl alcohol, and bed in again."],
+      "drills": ["Bleed one brake and compare the lever feel before and after.", "Bleed both brakes on a bike twice, keeping notes of the steps that worked."],
+      "mastery": "You can bleed a hydraulic brake so the lever is firm and consistent, with no fluid on the pads.",
+      "mistakes": ["Mixing mineral oil and DOT fluid.", "Contaminating the pads with fluid.", "Leaving the bleed block out.", "Not wearing gloves and eye protection."]
+    },
+    {
+      "id": "wheel-truing", "name": "Wheel Truing & Spoke Tension", "tier": 3, "requires": ["headset-and-bearings", "tyre-pressure-and-tubeless-basics"], "hours": 8,
+      "summary": "Straighten a wobbly wheel by adjusting spoke nipples in small increments, using a truing stand.",
+      "steps": ["Mount the wheel in a truing stand and spin it, using the gauges to find the sideways wobble.", "Tighten spokes on the opposite side or loosen those on the same side of the wobble by quarter turns.", "Check the round (radial) hop and even out the tension across all spokes by plucking and listening.", "Stress-relieve by squeezing pairs of spokes and recheck the true."],
+      "drills": ["True a deliberately bent wheel to within 1 mm lateral in under 45 minutes.", "Learn the spoke-tension pitch by plucking all spokes on one side and listening for outliers."],
+      "mastery": "You can true a wheel to within 1 mm side to side and 1 mm hop, with spokes at similar tension.",
+      "mistakes": ["Turning nipples more than a quarter turn.", "Ignoring uneven tension.", "Over-tightening and cracking a rim.", "Not stress-relieving."]
+    },
+    {
+      "id": "tubeless-setup", "name": "Tubeless Tyre Setup", "tier": 3, "requires": ["wheel-truing"], "hours": 4,
+      "summary": "Convert wheels to tubeless with rim tape, valves and sealant to cut punctures and run lower pressures.",
+      "steps": ["Check that the rim and tyre are tubeless compatible, then clean the rim bed and apply tubeless tape tightly.", "Fit the valve, seat the tyre and add the recommended sealant, then inflate with a compressor or booster pump.", "Swish the wheel to spread the sealant and leave it for a few hours, then recheck pressure.", "Top up sealant every 3 to 6 months."],
+      "drills": ["Convert one wheel and check the pressure the next morning.", "Plug a puncture with a tubeless plug kit, or a bacon strip, on a spare tyre."],
+      "mastery": "You can set up a tubeless tyre that holds air overnight and plug a hole on the road.",
+      "mistakes": ["Using tape that is too narrow.", "Skipping sealant top-ups.", "Using non-tubeless tyres.", "Not carrying a plug kit."]
+    },
+    {
+      "id": "suspension-service", "name": "Suspension Fork & Shock Service", "tier": 4, "requires": ["hydraulic-brake-bleeding", "headset-and-bearings"], "hours": 10,
+      "summary": "Service air forks and shocks, changing oil and seals to restore smooth, controlled travel.",
+      "steps": ["Learn your fork's model and find the service manual with the oil volume and torque values.", "Do a lower-leg service: remove the lowers, replace the foam rings and oil bath, and wipe the stanchions.", "Reassemble with the correct seal driver and torque, and set sag to about 25 percent for trail riding.", "Use a shock pump to set the pressure and record the settings."],
+      "drills": ["Do a full lower-leg service on a fork in under 2 hours, noting every torque value.", "Set the sag three times at different pressures and ride a trail to compare."],
+      "mastery": "You can service a fork's lowers and set sag correctly, with smooth action and no leaks.",
+      "mistakes": ["Using the wrong oil volume.", "Scratching the stanchions.", "Skipping the torque specs.", "Overpressuring the air spring."]
+    },
+    {
+      "id": "frame-alignment-and-hangers", "name": "Frame Checks & Alignment", "tier": 4, "requires": ["bottom-bracket-and-cranks", "wheel-truing"], "hours": 8,
+      "summary": "Inspect frames for cracks, check hanger alignment and spot dangerous damage before it fails.",
+      "steps": ["Clean the frame and inspect welds, tube junctions and dropouts under good light for cracks.", "Use a derailleur hanger alignment gauge to check the hanger and bend it back only within the tool's limits.", "Check the wheel is centred in the frame and the rear triangle is straight.", "Retire a carbon or aluminium frame that shows cracks, delamination or deep dents, and do not repair it yourself."],
+      "drills": ["Inspect three bikes and write a short condition report on each.", "Check and straighten a hanger on a spare bike, measuring before and after."],
+      "mastery": "You can inspect a frame, find hanger misalignment and correct it, and know when a frame must be retired.",
+      "mistakes": ["Ignoring a hairline crack.", "Using brute force on a hanger.", "Riding a frame after a crash without inspection.", "Welding a heat-treated aluminium frame."]
+    },
+    {
+      "id": "e-bike-and-electronic-shifting", "name": "Electronic Shifting & E-Bike Basics", "tier": 4, "requires": ["derailleur-indexing", "chain-wear-and-replacement"], "hours": 8,
+      "summary": "Work with electronic groupsets and e-bike systems safely, including firmware, batteries and high-voltage warnings.",
+      "steps": ["Learn the system's app or software, and update firmware with the manufacturer's tool.", "Calibrate the derailleur using the system procedure, and check the battery charge.", "On e-bikes, always remove the battery and follow the manufacturer's rules before servicing the motor or wiring.", "Never open a battery pack yourself, and use only the approved charger."],
+      "drills": ["Pair, update and calibrate an electronic groupset on a spare bike.", "Check the battery, connectors and error codes on an e-bike and log the results."],
+      "mastery": "You can set up and diagnose an electronic shifting system, and you follow safe isolation steps on an e-bike.",
+      "mistakes": ["Opening the battery pack.", "Using the wrong charger.", "Ignoring firmware updates.", "Washing electronics with a pressure washer."]
+    },
+    {
+      "id": "workshop-and-diagnosis", "name": "Systematic Diagnosis & Workshop Practice", "tier": 4, "requires": ["tubeless-setup", "hydraulic-brake-bleeding", "frame-alignment-and-hangers"], "hours": 12,
+      "summary": "Diagnose any noise or fault methodically, using torque specs and a repeatable workshop routine.",
+      "steps": ["Reproduce the fault, then isolate it by pedalling, coasting, standing, sitting and braking.", "Check the common culprits in order: pedals, cranks, bottom bracket, seatpost, then the chain and wheels.", "Use a torque wrench with the manufacturer's values, particularly on carbon parts, and apply carbon assembly paste.", "Keep a service log for each bike with parts and dates."],
+      "drills": ["Trace and fix three creaks on friends' bikes, writing down the diagnosis route.", "Complete a full safety check of a bike with a 40-point checklist in 45 minutes."],
+      "mastery": "You can find and fix a creak or shifting fault methodically, and keep a written service log for each bike.",
+      "mistakes": ["Replacing parts without diagnosing.", "Over-torquing carbon parts.", "Changing many things at once.", "Skipping the service log."]
+    },
+    {
+      "id": "mechanic-certification", "name": "Professional Mechanic Qualification", "tier": 5, "requires": ["workshop-and-diagnosis", "suspension-service", "e-bike-and-electronic-shifting"], "hours": 60,
+      "summary": "Work towards a recognised mechanic qualification and the speed and quality of a shop professional.",
+      "steps": ["Choose a programme such as a Barnett's, UBI or Park Tool school course, or a national cycle-mechanic qualification.", "Work in a shop, volunteer at a community bike workshop or help at an event pit to practise under supervision.", "Build speed on standard jobs such as full services, wheel builds and brake bleeds, with a quality check each time.", "Keep a portfolio of jobs with before and after photographs."],
+      "drills": ["Complete a full bike service in under 90 minutes while following a checklist.", "Do 10 supervised repairs in a shop or workshop and ask for written feedback."],
+      "mastery": "You can complete a full service to a shop's quality standards in a set time, and you hold or are working towards a recognised qualification.",
+      "mistakes": ["Rushing and skipping the safety check.", "Not learning the manufacturer service data.", "Ignoring customer communication.", "Taking on jobs outside your skill."]
+    },
+    {
+      "id": "teach-a-repair-workshop", "name": "Teaching & Wheelbuilding", "tier": 5, "requires": ["workshop-and-diagnosis", "wheel-truing"], "hours": 40,
+      "summary": "Build wheels from scratch and teach others repair skills, the point where your knowledge becomes a service for the community.",
+      "steps": ["Lace a wheel from rim, hub and spokes, using the correct spoke length from a calculator and a standard lacing pattern such as 3-cross.", "Tension and true the wheel to an even, specified tension with a tension meter, then stress-relieve it.", "Run a community repair session teaching puncture repair, brake adjustment and chain care.", "Prepare handouts and a safety briefing, and always check each student's work on brakes."],
+      "drills": ["Build one complete wheel and compare its tension readings with a tension meter.", "Run a one-hour class for four people and test each on a puncture repair."],
+      "mastery": "You can build a wheel that is true to within 0.5 mm with even tension, and you can run a safe beginner repair class.",
+      "mistakes": ["Calculating spoke length wrongly.", "Leaving spokes under uneven tension.", "Not checking students' brake work.", "Teaching with too much theory and no hands-on time."]
+    }
+  ]
+}

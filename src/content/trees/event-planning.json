@@ -1,0 +1,118 @@
+{
+  "hobby": "event-planning",
+  "nodes": [
+    {
+      "id": "event-brief", "name": "Writing an Event Brief", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Start every event by writing down its purpose, audience, date, headcount and success measure, so every later decision has a reference.",
+      "steps": ["Write a one-page brief with purpose, target audience, expected guest count and a few possible dates.", "List your must-haves, nice-to-haves and non-negotiables, such as accessibility and dietary needs.", "Name one person who makes final decisions, to prevent endless group debates.", "Agree what success looks like, such as 80 percent attendance or a break-even budget."],
+      "drills": ["Write briefs for three different events, a birthday, a fundraiser and a team day, in 20 minutes each.", "Ask a friend to read one brief and say what the event is for in a single sentence."],
+      "mastery": "You can write a one-page brief for any event in 20 minutes, and a stranger can state its goal, audience and budget from it.",
+      "mistakes": ["Planning before the purpose is clear.", "Leaving the decision maker unnamed.", "Setting a date before checking key guests or venues.", "Guessing headcount instead of asking for RSVPs."]
+    },
+    {
+      "id": "budget-basics", "name": "Event Budgets", "tier": 1, "requires": ["event-brief"], "hours": 4,
+      "summary": "Build a line-by-line budget in a spreadsheet, with a contingency, so that you know the cost per guest before you commit.",
+      "steps": ["List costs by category: venue, food, drink, entertainment, décor, equipment, staff, insurance and marketing.", "Add a contingency of 10 to 15 percent for surprises, and never spend it in advance.", "Divide total cost by guest count to find your cost per head, and compare it with what guests will pay.", "Track quotes, deposits and final invoices in separate columns so you can see what is committed."],
+      "drills": ["Build a budget for a 50-guest party in under 45 minutes using a spreadsheet template you write yourself.", "Re-run it for 30 and 80 guests and see which costs are fixed and which are per head."],
+      "mastery": "You can build an event budget with a contingency and a per-guest cost, and the final spend comes within 5 percent of the plan.",
+      "mistakes": ["Leaving out tax, service charges and tips.", "Using only one quote per item.", "Forgetting staff meals and extra hours.", "Spending the contingency before the event."],
+      "resources": [{ "title": "Google Sheets", "kind": "tool", "by": "Google", "url": "https://sheets.google.com" }]
+    },
+    {
+      "id": "venue-selection", "name": "Choosing and Visiting Venues", "tier": 1, "requires": ["event-brief"], "hours": 4,
+      "summary": "Compare venues for capacity, layout, access, cost and rules, and learn the questions that reveal hidden charges before you sign.",
+      "steps": ["Shortlist three venues that fit your headcount, with room for 10 to 20 percent more guests than expected.", "Visit at the same time of day as the event and check parking, toilets, power and step-free access.", "Ask about included items, curfews, noise limits, outside caterers, cleaning fees and cancellation terms.", "Compare quotes in a table and ask for a written offer before you place a deposit."],
+      "drills": ["Visit two venues and fill in a checklist of 15 questions at each one.", "Draw a floor plan to scale for one venue and place tables for 40 guests."],
+      "mastery": "You can compare three venues using a written scorecard and justify your choice with costs and constraints.",
+      "mistakes": ["Choosing a venue from photos alone.", "Ignoring load-in times and delivery access.", "Not checking what the hire fee actually includes.", "Forgetting accessibility for wheelchair users."]
+    },
+    {
+      "id": "guest-list-rsvp", "name": "Guest Lists, Invitations and RSVPs", "tier": 1, "requires": ["event-brief"], "hours": 3,
+      "summary": "Manage who is coming, from a first invitation to final numbers, and collect dietary and access needs early.",
+      "steps": ["Build a guest list with names, contact details, plus-ones and dietary or access needs in one sheet.", "Send invitations 4 to 6 weeks ahead for a party, or 3 months ahead for a wedding or large event.", "Set an RSVP deadline about two weeks before the event and chase non-replies by message.", "Plan for a typical 10 to 20 percent no-show rate for free events."],
+      "drills": ["Create a guest sheet with 40 sample names and sort it by RSVP status and dietary need.", "Write an invitation and a reminder message of under 80 words each."],
+      "mastery": "You can run an RSVP process that reaches at least 90 percent of invited guests with a confirmed answer before the deadline.",
+      "mistakes": ["Setting an RSVP date too close to the event.", "Not asking about dietary needs until the day.", "Keeping the list in several places.", "Forgetting to count staff and helpers in your numbers."]
+    },
+    {
+      "id": "run-sheet", "name": "Run Sheets and Timelines", "tier": 2, "requires": ["budget-basics", "venue-selection"], "hours": 6,
+      "summary": "Write a minute-by-minute schedule for the event day, with who does what, so everyone can act without asking you.",
+      "steps": ["Work backwards from the start time, and list set-up, deliveries, rehearsals, doors, speeches and pack-down.", "Assign every task a named owner and a time, and add a contact number for each.", "Build in buffers of 10 to 15 minutes at points that often slip, such as arrival and meal service.", "Share the run sheet with every supplier and helper at least two days before."],
+      "drills": ["Write a run sheet for a 3-hour party with 25 timed entries and 6 named roles.", "Hand it to a friend and ask them to find any gap or clash in 5 minutes."],
+      "mastery": "You can produce a run sheet that a stand-in could use to run the event without you, and it leaves no task unowned.",
+      "mistakes": ["Writing tasks without owners.", "Leaving out pack-down and clean-up time.", "Scheduling back-to-back items with no buffer.", "Not sharing the sheet with suppliers."]
+    },
+    {
+      "id": "supplier-management", "name": "Working with Suppliers", "tier": 2, "requires": ["budget-basics"], "hours": 6,
+      "summary": "Find, quote, brief and confirm caterers, DJs, florists and hire companies, and protect yourself with clear written agreements.",
+      "steps": ["Request at least three quotes for each major supplier using the same brief, so prices are comparable.", "Ask for references and recent photos of similar events, and check reviews.", "Get a written contract that names date, time, price, deposit, cancellation and what happens if they fail.", "Confirm each supplier 1 week and 24 hours before, with arrival time, contact and access details."],
+      "drills": ["Request three quotes for a caterer for 40 guests and compare them in a table.", "Write a one-page supplier brief with timings, access and contacts."],
+      "mastery": "You can brief, contract and confirm five suppliers for one event, with no missed arrival or surprise charge on the day.",
+      "mistakes": ["Relying on a verbal agreement.", "Choosing the cheapest quote without checking what it covers.", "Forgetting to confirm arrival time and load-in access.", "Not asking about insurance and licences."]
+    },
+    {
+      "id": "food-and-drink-planning", "name": "Food, Drink and Dietary Needs", "tier": 2, "requires": ["guest-list-rsvp", "budget-basics"], "hours": 5,
+      "summary": "Plan catering quantities, service style and dietary options, keeping food safe and drink service responsible.",
+      "steps": ["Choose a service style, such as canapés, buffet, plated or stations, based on venue and budget.", "Estimate about 8 to 12 canapés per guest for a meal replacement, and about 1 drink per guest per hour after the first.", "Offer vegetarian, vegan, gluten-free and allergy-safe options and label every dish with its allergens.", "Check licensing for alcohol, and plan non-alcoholic drinks and water for every guest."],
+      "drills": ["Plan a menu and quantity list for 40 guests and have a friend check it against a quantity guide.", "Draft an allergen card for ten dishes."],
+      "mastery": "You can plan food and drink for 50 guests with allergen labels and a drinks plan, and the event finishes with neither shortage nor large waste.",
+      "mistakes": ["Underestimating the number of dietary requirements.", "Leaving cold food out for more than two hours.", "Serving alcohol without checking the licence.", "Forgetting water and non-alcoholic drinks."]
+    },
+    {
+      "id": "risk-and-insurance", "name": "Risk, Safety and Insurance", "tier": 2, "requires": ["venue-selection", "run-sheet"], "hours": 5,
+      "summary": "Spot what could go wrong, from fire exits and crowd flow to weather and cancellation, and put a plan and insurance in place.",
+      "steps": ["Write a risk table listing each hazard, its likelihood, its impact and your action to reduce it.", "Check fire exits, capacity limits, first aid provision and any permits for music, food or road closures.", "Buy event or public liability insurance where the venue or law requires it.", "Prepare a wet-weather or no-show plan for outdoor events and agree the cancellation trigger."],
+      "drills": ["Write a risk table with at least 12 hazards for an outdoor event.", "Walk a venue with a checklist and mark every exit, extinguisher and first-aid point."],
+      "mastery": "You can produce a risk assessment for a 100-guest event covering at least 12 hazards, and each has an owner and a control.",
+      "mistakes": ["Assuming the venue handles every safety issue.", "Ignoring the permit lead times.", "Not having a first aider on site.", "Skipping cancellation cover for large deposits."]
+    },
+    {
+      "id": "day-of-coordination", "name": "Day-of Coordination", "tier": 3, "requires": ["run-sheet", "supplier-management", "risk-and-insurance"], "hours": 10,
+      "summary": "Run the event on the day: arrive early, direct suppliers, solve problems quietly and keep the programme moving.",
+      "steps": ["Arrive at least 3 hours before doors and walk the space with your run sheet and a floor plan.", "Brief your helpers and suppliers in a five-minute huddle, and give each a radio or phone number.", "Keep an emergency kit with tape, scissors, spare batteries, pins, first aid items and phone chargers.", "Handle problems out of sight of the guests, and check in with the host at set times."],
+      "drills": ["Run a full day-of rehearsal for a small party and note every missing item.", "Pack and check an emergency kit against a list of 25 items."],
+      "mastery": "You can run an event for 50 guests where, from the guests' view, everything goes to plan, including the problems you handled quietly.",
+      "mistakes": ["Arriving just before the first guests.", "Doing every task yourself instead of delegating.", "Not carrying phone numbers for every supplier.", "Showing stress to guests."]
+    },
+    {
+      "id": "negotiation-and-contracts", "name": "Negotiation and Contracts", "tier": 3, "requires": ["supplier-management", "budget-basics"], "hours": 8,
+      "summary": "Negotiate better prices and fairer terms, and read contracts for the clauses that carry real risk.",
+      "steps": ["Ask for off-peak dates, package deals or reduced minimum spend before accepting a quote.", "Read the contract for cancellation, deposit, force majeure, liability and overtime clauses.", "Negotiate clauses in writing, and avoid trades that save money but add risk.", "Keep a log of every quote, change and approval, with dates, in one shared place."],
+      "drills": ["Review two sample venue contracts and list the five riskiest clauses.", "Role-play a price negotiation with a friend, aiming to cut one cost by 10 percent."],
+      "mastery": "You can review a venue or supplier contract and identify its main risks, and have saved at least 10 percent on a booking through negotiation.",
+      "mistakes": ["Signing before reading the cancellation terms.", "Haggling on price and ignoring hidden fees.", "Accepting verbal changes.", "Losing track of which quote is current."]
+    },
+    {
+      "id": "event-tech-and-av", "name": "Event Technology and AV", "tier": 3, "requires": ["run-sheet", "venue-selection"], "hours": 8,
+      "summary": "Plan sound, lighting, projection, ticketing and registration tools so that the technical side supports the event.",
+      "steps": ["List the AV needs: microphones, speakers, projector, screen, lighting, power and internet bandwidth.", "Test every device in the actual room at the time of day of the event, including a full tech rehearsal.", "Use an online registration or ticketing tool, and test check-in on a phone with a sample list.", "Have a backup for each critical item, such as spare microphone batteries and a printed guest list."],
+      "drills": ["Run a 30-minute tech check of a mic, projector and playlist in a real room.", "Set up a free registration form and check in five test guests."],
+      "mastery": "You can run a tech rehearsal with all AV working, and have a tested backup for each critical device.",
+      "mistakes": ["Testing AV only when guests arrive.", "Forgetting power extension leads and tape.", "Relying on venue wifi with no backup.", "Leaving the guest list on a single device."]
+    },
+    {
+      "id": "large-scale-events", "name": "Planning Large and Multi-Day Events", "tier": 4, "requires": ["day-of-coordination", "negotiation-and-contracts"], "hours": 30,
+      "summary": "Manage events of 200 or more guests or several days, with a team, a critical path and a formal reporting system.",
+      "steps": ["Build a project plan with a critical path in a Gantt chart, listing every task and its dependency.", "Recruit and brief a team of leads for programme, logistics, volunteers, marketing and finance.", "Hold weekly planning meetings and a single decision log, so changes are tracked.", "Run a full site walk and a final briefing for all team members the day before."],
+      "drills": ["Build a Gantt chart of 60 tasks for a two-day conference and mark the critical path.", "Run a mock briefing for ten volunteers in 20 minutes."],
+      "mastery": "You can plan and deliver a 200-guest or two-day event with a team, finishing within budget and with a written debrief.",
+      "mistakes": ["Starting the plan without a critical path.", "Failing to brief volunteers properly.", "Holding every decision in your own head.", "Leaving no time for a full site walk."]
+    },
+    {
+      "id": "event-debrief-and-portfolio", "name": "Debrief, Evaluation and Portfolio", "tier": 4, "requires": ["day-of-coordination", "event-tech-and-av"], "hours": 12,
+      "summary": "Measure how the event went, learn from it and build a portfolio that proves your work to future clients or employers.",
+      "steps": ["Send a short feedback survey within 48 hours, with five questions and one open comment box.", "Hold a debrief with the team within a week, covering what worked, what did not and what to change.", "Compare final costs and attendance against the budget and the success measure in the brief.", "Assemble a portfolio with photos, a summary, key figures and a client or guest quote for each event."],
+      "drills": ["Write a one-page event report with cost, attendance and three lessons.", "Build a portfolio page of three events with photos and results."],
+      "mastery": "You can produce a post-event report with figures and lessons, and a portfolio of three events that a stranger finds clear and credible.",
+      "mistakes": ["Skipping the debrief once the event is over.", "Using photos without guest permission.", "Reporting only good news.", "Failing to update your templates with what you learned."]
+    },
+    {
+      "id": "certified-professional", "name": "Professional Practice and Certification", "tier": 5, "requires": ["large-scale-events", "event-debrief-and-portfolio"], "hours": 80,
+      "summary": "Work at professional level, with recognised certification, repeat clients, a business structure and the ability to mentor new planners.",
+      "steps": ["Study for a recognised credential, such as the Certified Meeting Professional or Certified Special Events Professional, and review its exam outline.", "Set up a business with a contract template, insurance, a pricing model and a client onboarding process.", "Build a supplier network and a preferred list, with rates and ratings from past events.", "Mentor a junior planner through one event, with a written handover and feedback."],
+      "drills": ["Take a timed practice exam of 100 questions and review each wrong answer.", "Write a standard client contract and pricing sheet and have it reviewed by a professional."],
+      "mastery": "You can pass a recognised event-planning exam, or lead paid events for repeat clients, with a mentee who delivers one under your guidance.",
+      "mistakes": ["Underpricing and working for free too long.", "Operating without insurance or contracts.", "Taking on too many events at once.", "Neglecting continuing education and industry contacts."]
+    }
+  ]
+}

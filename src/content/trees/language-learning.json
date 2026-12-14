@@ -1,0 +1,173 @@
+{
+  "hobby": "language-learning",
+  "nodes": [
+    {
+      "id": "pick-goal-language", "name": "Pick a Goal and a Language", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Choose one target language and a concrete reason for learning it, because a vague goal is the main reason people quit within a month.",
+      "steps": ["Write one sentence describing what you want to do in the language, such as chat with your partner's family or read novels.", "Check the language's difficulty for English speakers, for example the FSI category list, and set a realistic timeline.", "Pick one language only for the next 90 days so your effort is not split.", "Find two reliable resources: one course or textbook and one source of real content such as a podcast or YouTube channel."],
+      "drills": ["Write your goal sentence on a card and put it where you study, then read it aloud at the start of 7 sessions.", "List 10 situations where you would use the language and rank them by how soon you need them."],
+      "mastery": "You can state your target language, your specific goal, your weekly hours and your two core resources in under 30 seconds.",
+      "mistakes": ["Starting three languages at once and finishing none.", "Choosing a goal like 'become fluent' with no way to measure it.", "Buying many courses before doing a single lesson."]
+    },
+    {
+      "id": "daily-routine", "name": "Build a Daily Routine", "tier": 1, "requires": ["pick-goal-language"], "hours": 3,
+      "summary": "Consistency beats intensity in language study. A fixed, small daily slot lets vocabulary and sounds settle into long-term memory.",
+      "steps": ["Pick a daily trigger such as after morning coffee and attach 20 to 30 minutes of study to it.", "Split the slot into three blocks: review old material, learn something new, and listen or read for enjoyment.", "Track each day on a paper calendar and never skip two days in a row.", "Keep a minimum version of 5 minutes for bad days so the streak survives."],
+      "drills": ["Complete 14 days in a row of at least 20 minutes, marking each on a calendar.", "On three of those days, practise during dead time such as a commute using audio only."],
+      "mastery": "You have studied at least 20 minutes on 21 of the last 28 days without relying on willpower or reminders from others.",
+      "mistakes": ["Planning two-hour sessions that you abandon after a week.", "Studying only when you feel motivated.", "Treating a missed day as a reason to restart from zero."]
+    },
+    {
+      "id": "sound-system", "name": "Learn the Sound System", "tier": 1, "requires": ["pick-goal-language"], "hours": 4, "partyTrick": 5,
+      "summary": "Learning the sounds first gives you a clear mental model of the pronunciation, so you stop mapping foreign words onto English sounds.",
+      "steps": ["Find a pronunciation guide for your language and note the sounds that do not exist in English.", "Listen to minimal pairs, such as Spanish pero and perro, and try to hear the difference before you say them.", "Record yourself saying 10 words and compare with a native recording, adjusting tongue and lip position.", "Learn the spelling rules so you can read any new word aloud correctly."],
+      "drills": ["Practise 5 difficult sounds for 5 minutes a day over 7 days, recording on day 1 and day 7.", "Shadow 2 minutes of a native speaker, repeating each phrase immediately after hearing it."],
+      "mastery": "You can read a short unfamiliar paragraph aloud and a native speaker understands you without asking you to repeat.",
+      "mistakes": ["Skipping pronunciation until bad habits are fossilised.", "Reading words as if they were English spelling.", "Never recording yourself, so you cannot hear your own errors."]
+    },
+    {
+      "id": "first-survival-phrases", "name": "First 100 Survival Phrases", "tier": 1, "requires": ["sound-system"], "hours": 6, "partyTrick": 5,
+      "summary": "A small set of high-frequency phrases lets you start conversations in the first week and gives you immediate proof that you are making progress.",
+      "steps": ["Learn greetings, thanks, apologies, 'I do not understand', 'Please repeat' and 'How do you say X?' first.", "Add numbers, days, simple questions and your own introduction in chunks, not as single words.", "Say every phrase aloud five times with correct rhythm and stress.", "Use each phrase in a real or imagined exchange the same day you learn it."],
+      "drills": ["Introduce yourself aloud in the language 10 times without notes.", "Do 3 five-minute role-plays of ordering food or asking directions, alone or with a tutor."],
+      "mastery": "You can hold a 60-second scripted exchange of greetings, introductions and a simple request without reading from notes.",
+      "mistakes": ["Memorising isolated words that you cannot use in a sentence.", "Learning rare vocabulary before common phrases.", "Never saying the phrases out loud."]
+    },
+    {
+      "id": "first-flashcards", "name": "First Flashcard Deck", "tier": 1, "requires": ["pick-goal-language"], "hours": 3,
+      "summary": "Flashcards with spaced repetition are the most efficient way to keep words from fading. Starting with a small, well-made deck builds the habit.",
+      "steps": ["Install a flashcard app such as Anki and learn how its 'again', 'good' and 'easy' buttons set the next review.", "Download or build a deck of the 200 most frequent words, with an audio clip on each card.", "Limit new cards to 10 to 15 per day and always do your reviews first.", "Put the word on one side and an example sentence plus a picture or meaning on the other."],
+      "drills": ["Add 10 new cards a day for 10 days and clear every due review each day.", "Rewrite 10 cards that you keep failing, adding a mnemonic image or a better sentence."],
+      "mastery": "You have reviewed your deck on 14 consecutive days and your retention on mature cards is at least 80 percent.",
+      "mistakes": ["Adding 50 new cards a day and then drowning in reviews.", "Using cards with no context or audio.", "Skipping reviews for a week and abandoning the deck."]
+    },
+    {
+      "id": "core-grammar", "name": "Core Grammar Patterns", "tier": 2, "requires": ["first-survival-phrases", "daily-routine"], "hours": 25,
+      "summary": "Grammar is the set of patterns that lets you build new sentences rather than only repeat memorised ones. Learn the patterns you actually meet most often.",
+      "steps": ["Work through a beginner course or grammar book covering present tense, questions, negation and basic word order.", "For each pattern, write five of your own sentences about your life, not the textbook examples.", "Notice the pattern in real input such as a short dialogue, highlighting each time you see it.", "Add the best of your own sentences to your flashcard deck as cloze deletions."],
+      "drills": ["Write 5 personal sentences for each new grammar point, covering at least 10 points.", "Translate 10 English sentences into the language, then check against a corrected answer."],
+      "mastery": "You can describe your day and your family in 10 grammatically correct sentences, with at most two errors.",
+      "mistakes": ["Memorising rule tables without using them in sentences.", "Waiting to speak until grammar feels perfect.", "Trying to learn every exception at once."]
+    },
+    {
+      "id": "frequency-vocab", "name": "Frequency-Based Vocabulary", "tier": 2, "requires": ["first-flashcards"], "hours": 30,
+      "summary": "The most common 1,000 words cover roughly 80 percent of everyday speech. Targeting frequency lists gets you understanding quickly.",
+      "steps": ["Get a frequency dictionary or a subtitle-based frequency list for your language.", "Learn words in sentences, preferably with a native audio clip, and group related words into small sets.", "Learn the most common verbs and their main forms first, since verbs carry most of the meaning.", "Review words weekly in actual text to confirm you recognise them outside the deck."],
+      "drills": ["Learn 15 new words a day for 30 days to reach about 450 new words, with all reviews cleared.", "Read a short text and count how many words you know; aim for 90 percent."],
+      "mastery": "You know the top 1,000 words and can recognise at least 90 percent of the words in a graded reader at your level.",
+      "mistakes": ["Learning rare, interesting words before core ones.", "Memorising from bilingual lists with no sentences.", "Ignoring word forms such as plurals and conjugated verbs."]
+    },
+    {
+      "id": "spaced-repetition-mastery", "name": "Spaced Repetition Done Well", "tier": 2, "requires": ["first-flashcards"], "hours": 10,
+      "summary": "Making good cards matters more than the app. Minimum-information, sentence-based cards are quicker to review and much more memorable.",
+      "steps": ["Follow the minimum information principle: one fact per card, with a short sentence in which the target word is clearly marked.", "Create cloze deletions so you recall the word in context, and add audio on the front for listening practice.", "Tag cards by source and review your 'leech' cards every week, rewriting or deleting the persistent failures.", "Tune settings: daily new card limit, learning steps and desired retention at 85 to 90 percent."],
+      "drills": ["Build 50 sentence cards from material you actually read or heard this week.", "Review your deck's statistics weekly and rewrite the 10 cards with the most lapses."],
+      "mastery": "You maintain a deck of 800 or more cards with at least 85 percent retention and a daily review time under 20 minutes.",
+      "mistakes": ["Making huge cards with several facts and a paragraph of notes.", "Copying cards from strangers without checking quality.", "Setting retention so high that reviews take hours."]
+    },
+    {
+      "id": "comprehensible-input", "name": "Comprehensible Input Habit", "tier": 2, "requires": ["first-survival-phrases", "daily-routine"], "hours": 40,
+      "summary": "You acquire language mainly by understanding messages slightly above your level. Beginner-friendly listening and reading is the engine of fluency.",
+      "steps": ["Find content at a 'just understandable' level, such as beginner podcasts, graded readers or children's shows with subtitles.", "Listen to the same episode three times: once for gist, once with a transcript, once without.", "Aim for at least 30 minutes of input daily, separate from your flashcard time.", "Choose topics you already care about so your attention stays high and context helps meaning."],
+      "drills": ["Complete 10 episodes of a beginner podcast, replaying each three times.", "Read a graded reader of 5,000 words without looking up more than 1 word per page."],
+      "mastery": "You can follow a 10-minute beginner podcast and summarise its main points in your own words with about 70 percent comprehension.",
+      "mistakes": ["Jumping to native-speed news that you cannot follow.", "Stopping to look up every unknown word.", "Using the language as background noise without paying attention."]
+    },
+    {
+      "id": "speak-from-day-one", "name": "Speaking From Day One", "tier": 2, "requires": ["core-grammar"], "hours": 25,
+      "summary": "Speaking is a skill that only improves by speaking. Regular conversation with a tutor or partner trains retrieval, pronunciation and confidence together.",
+      "steps": ["Book a weekly 30-minute lesson on an online tutoring platform and tell the tutor to correct only your top two error types.", "Prepare three topics and a few key phrases before each lesson, then record the session to review.", "After each session, write down 5 phrases you wished you had known and add them to your flashcards.", "Set up one free language exchange with a partner who is learning your native language."],
+      "drills": ["Hold 8 tutoring or exchange sessions in 8 weeks, each at least 30 minutes.", "Do a 2-minute monologue to your phone every day for 14 days, about your day."],
+      "mastery": "You can sustain a 15-minute conversation on familiar topics, asking for clarification when you get lost.",
+      "mistakes": ["Waiting until you feel ready, which never happens.", "Staying silent for fear of mistakes.", "Switching to English when the conversation becomes hard."]
+    },
+    {
+      "id": "shadowing-practice", "name": "Shadowing and Listening Accuracy", "tier": 3, "requires": ["comprehensible-input", "speak-from-day-one"], "hours": 30,
+      "summary": "Shadowing means repeating a native speaker a fraction of a second behind. It trains rhythm, intonation and the ability to process speech at natural speed.",
+      "steps": ["Choose a 1 to 2 minute clip with a transcript, then listen to it once while reading to understand every word.", "Play it again and speak along a half second behind, matching rhythm and pitch, not just words.", "Record yourself, compare with the original and repeat until your intonation matches.", "Next, try the clip without a transcript and write down what you hear as a dictation."],
+      "drills": ["Shadow one 90-second clip for 10 minutes daily over 14 days, using a new clip every 3 days.", "Dictate 5 short clips and correct your transcript, counting the errors each time."],
+      "mastery": "You can shadow a native clip of 2 minutes at normal speed with matching rhythm and with fewer than 5 mistakes.",
+      "mistakes": ["Choosing clips that are too fast or too noisy.", "Mumbling along without really matching the sounds.", "Never checking against the transcript."]
+    },
+    {
+      "id": "extensive-reading", "name": "Extensive Reading", "tier": 3, "requires": ["frequency-vocab", "comprehensible-input"], "hours": 60,
+      "summary": "Reading large amounts of easy text builds vocabulary, grammar intuition and speed. It is the cheapest source of massive input.",
+      "steps": ["Pick books where you know at least 95 percent of the words; if you must look up more than five words per page, choose an easier book.", "Read for 20 to 30 minutes a day and keep going without stopping at every unknown word.", "Mark only words that appear repeatedly and add those to your flashcards.", "Move up a level after each 3 to 5 books, ending with a novel or long-form articles."],
+      "drills": ["Read 10 graded readers or short novellas over 10 weeks, logging pages.", "Time yourself and increase reading speed from your baseline by 25 percent."],
+      "mastery": "You can read a 200-page book for adults, understand the plot, and need a dictionary fewer than 10 times per chapter.",
+      "mistakes": ["Choosing books that are far too hard and giving up.", "Translating every sentence into English.", "Reading only at the same level for months."]
+    },
+    {
+      "id": "writing-and-correction", "name": "Writing with Correction", "tier": 3, "requires": ["core-grammar", "speak-from-day-one"], "hours": 25,
+      "summary": "Writing gives you time to notice gaps in grammar and vocabulary. When a native speaker corrects it, you get precise, personal feedback.",
+      "steps": ["Write 150 words a day about your life, opinions or a story, without using a translator for whole sentences.", "Post each text on a correction site or send to a tutor, asking for natural alternatives and not only error fixes.", "Rewrite the corrected version from memory the next day, then save repeated mistakes as flashcards.", "Keep an error log sorted by type, such as articles, tense or word order, and review it weekly."],
+      "drills": ["Write and get corrected 20 short texts of about 150 words over 4 weeks.", "Rewrite 5 corrected texts a day later without looking, and compare."],
+      "mastery": "You can write a 300-word email on an everyday topic with fewer than 5 errors, as confirmed by a native speaker.",
+      "mistakes": ["Pasting English sentences into a machine translator and calling it practice.", "Ignoring corrections after reading them once.", "Always writing about the same safe topics."]
+    },
+    {
+      "id": "immersion-at-home", "name": "Immersion at Home", "tier": 3, "requires": ["comprehensible-input", "daily-routine"], "hours": 50,
+      "summary": "You can build an immersive environment without moving abroad by changing your devices, media and habits so the language fills your day.",
+      "steps": ["Change your phone, social media and streaming interface language to the target language.", "Follow creators, news and hobby communities in the language so your feed becomes a source of daily input.", "Watch shows with target-language subtitles instead of English, then try without subtitles at the end.", "Think aloud, label items in your home and narrate daily tasks to yourself in the language."],
+      "drills": ["Spend one full weekend using only the target language for media and self-talk.", "Watch 10 episodes of a series with target-language subtitles and write down 5 new expressions per episode."],
+      "mastery": "You spend at least 2 hours a day in the language through media, conversation and self-talk for 30 days in a row.",
+      "mistakes": ["Relying on English subtitles as a crutch.", "Passive background listening with no attention.", "Burning out by trying to live 100 percent in the language overnight."]
+    },
+    {
+      "id": "mnemonic-techniques", "name": "Mnemonics and Memory Palaces", "tier": 3, "requires": ["spaced-repetition-mastery"], "hours": 15,
+      "summary": "Mnemonic techniques turn abstract vocabulary into vivid, sticky images. Combined with spaced repetition they speed up the first encounter with hard words.",
+      "steps": ["Learn the keyword method: link the foreign word's sound to an English word and imagine a vivid scene joining the two.", "Add gender or case information as a visual code, such as a colour or character for each gender.", "Place groups of 10 words at stops along a familiar route in a memory palace and walk through them.", "Add the image to the flashcard and review at spaced intervals so the mnemonic fades into automatic recall."],
+      "drills": ["Create vivid mnemonics for 20 difficult words and test yourself after 24 hours.", "Build one 10-location palace and place 30 words over three days, then recall them in order."],
+      "mastery": "You can recall 30 new words with their genders after one session and still remember at least 24 of them a week later.",
+      "mistakes": ["Making images that are dull or too complicated to remember.", "Using mnemonics for words that you could simply meet again in context.", "Skipping spaced review because the mnemonic feels strong."]
+    },
+    {
+      "id": "conversation-fluency", "name": "Conversational Fluency", "tier": 4, "requires": ["shadowing-practice", "writing-and-correction", "immersion-at-home"], "hours": 80,
+      "summary": "At this stage you stop translating in your head and start thinking in the language. You handle unscripted talk, repair misunderstandings and keep a natural rhythm.",
+      "steps": ["Talk with natives at least 3 hours a week, mixing one-to-one sessions with group conversation meetups.", "Practise circumlocution: when you lack a word, describe it using simpler words rather than stopping or switching to English.", "Record a conversation each week, transcribe a section and mark hesitations, fillers and errors that repeat.", "Learn natural fillers, discourse markers and idioms, and use at least 5 new ones in each session."],
+      "drills": ["Hold 20 hours of conversation in 8 weeks, with at least 5 different partners.", "Do a 5-minute impromptu talk on a random topic, 3 times a week, recording each."],
+      "mastery": "You can talk for 30 minutes on a general topic with a native speaker, with no switching to English and no more than a few long pauses.",
+      "mistakes": ["Talking only to teachers who adapt to your level.", "Freezing to find the perfect word instead of working around it.", "Never reviewing your recordings to find recurring errors."]
+    },
+    {
+      "id": "native-content", "name": "Native-Level Content", "tier": 4, "requires": ["extensive-reading", "immersion-at-home"], "hours": 100,
+      "summary": "Moving from learner material to content made for natives, such as films, news and novels, shows that your comprehension works in the real world.",
+      "steps": ["Watch native films and series without subtitles, rewatching difficult scenes with a transcript and noting slang and idioms.", "Read newspapers, long articles and a novel by a native author, keeping a log of unfamiliar expressions.", "Listen to fast, unscripted podcasts or interviews with regional accents and note the accent differences.", "Extract high-value phrases, not rare words, and add them to your deck with the context you found them in."],
+      "drills": ["Finish 3 native novels or 30 hours of native video in 12 weeks.", "Summarise one 20-minute episode aloud in 3 minutes, then check against subtitles."],
+      "mastery": "You can follow a native TV series without subtitles and understand at least 85 percent of the dialogue and jokes.",
+      "mistakes": ["Judging yourself by whether you know every word.", "Avoiding dialects and fast speech until too late.", "Relying on subtitles in your own language."]
+    },
+    {
+      "id": "accent-and-register", "name": "Accent, Register and Style", "tier": 4, "requires": ["shadowing-practice", "conversation-fluency"], "hours": 60,
+      "summary": "Advanced learners polish pronunciation, intonation and register so they sound natural in formal and informal situations alike.",
+      "steps": ["Work with a pronunciation coach or phonetics course to fix your 3 most persistent sound errors, using mouth diagrams and slow recordings.", "Compare formal and informal registers: write the same message to a friend, a boss and an official body.", "Study the intonation patterns of questions, emphasis and emotion by shadowing actors and radio hosts.", "Collect idioms, proverbs and regional expressions and use them deliberately in conversation."],
+      "drills": ["Record the same 1-minute passage once a month for 6 months and compare accents.", "Write one message in three registers each week for 6 weeks and get each checked by a native speaker."],
+      "mastery": "In a blind test, 3 native speakers rate your pronunciation as clear and your register choices as appropriate in at least 9 of 10 scenarios.",
+      "mistakes": ["Using slang in formal settings or textbook formality with friends.", "Chasing a perfect accent instead of clarity.", "Ignoring intonation, which carries much of the meaning."]
+    },
+    {
+      "id": "proficiency-exam", "name": "Certified Proficiency", "tier": 4, "requires": ["conversation-fluency", "writing-and-correction"], "hours": 60,
+      "summary": "An official test such as the DELE, DELF, JLPT, HSK or Goethe exam gives an external, measurable benchmark and a clear deadline.",
+      "steps": ["Pick the exam that matches your language and set a target level on the CEFR scale, such as B2 or C1.", "Download past papers and take one under timed conditions to find your weakest skill.", "Build a study plan with weekly mock sections for reading, listening, writing and speaking.", "Book the exam at least 8 weeks ahead and take two full mock exams in the final fortnight."],
+      "drills": ["Complete 6 timed past-paper sections per skill before the exam day.", "Do 4 speaking mocks with a tutor and mark them against the official rubric."],
+      "mastery": "You pass an official exam at B2 or higher, or score at least 80 percent on two consecutive full mock exams.",
+      "mistakes": ["Studying generally without learning the exam format.", "Neglecting the weakest skill, usually speaking or writing.", "Booking too soon with no buffer to retake."]
+    },
+    {
+      "id": "teach-and-lead", "name": "Teach and Lead Others", "tier": 5, "requires": ["proficiency-exam", "accent-and-register"], "hours": 100,
+      "summary": "Teaching tests your understanding and sharpens it. Guiding other learners, running a study group or tutoring turns your method into transferable skill.",
+      "steps": ["Start a weekly conversation group or tutor a beginner, planning each session around one goal and a short activity set.", "Learn to give feedback that focuses on the top two errors, and to explain grammar with simple examples.", "Write a short study guide or blog covering your method, with your own materials and graded dialogues.", "Collect feedback from learners and revise your lessons after each series of sessions."],
+      "drills": ["Teach 20 hours of lessons to at least 3 different learners and gather written feedback.", "Plan and run a 60-minute workshop on one skill, such as spaced repetition, for 5 or more people."],
+      "mastery": "Learners you have taught for at least 10 hours report clear progress, and you can explain any grammar point you use in under 2 minutes.",
+      "mistakes": ["Over-correcting every error and killing confidence.", "Explaining rules in jargon that learners do not know.", "Teaching without a lesson plan or clear goal."]
+    },
+    {
+      "id": "second-language-launch", "name": "Learn a Second Language Efficiently", "tier": 5, "requires": ["native-content", "proficiency-exam"], "hours": 120,
+      "summary": "A seasoned learner can apply a repeatable system to a new language, reaching conversation faster by reusing methods rather than starting from scratch.",
+      "steps": ["Pick a related language to exploit shared vocabulary and grammar, or an unrelated one to test your method in a new setting.", "Run a 90-day sprint: sounds in week 1, 300 phrases in month 1, tutor sessions from week 2, and input from the start.", "Record a monthly 'speaking snapshot' to measure progress and adjust your plan.", "Document what works and fails, then refine your personal method for the next language."],
+      "drills": ["Complete a 90-day sprint with at least 60 hours total and 10 tutoring sessions.", "Hold a 15-minute conversation in the new language by day 90 and record it."],
+      "mastery": "After 90 days in a new language you can hold a 15-minute conversation about daily life and pass a CEFR A2 level test.",
+      "mistakes": ["Letting your first language's study lapse completely.", "Mixing both languages in the same study session.", "Skipping sound work because you feel experienced."]
+    }
+  ]
+}

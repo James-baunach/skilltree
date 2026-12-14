@@ -1,0 +1,149 @@
+{
+  "hobby": "scrabble",
+  "nodes": [
+    {
+      "id": "rules-scoring", "name": "Rules and Scoring", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn how tiles, premium squares and the 50-point bonus work, so you can count every move correctly.",
+      "steps": ["Learn the tile values and distribution: 100 tiles, including two blanks, with a point value for each letter.", "Learn the premium squares: double and triple letter, double and triple word, and the centre star.", "Practise scoring words with multiple premiums, remembering that letter premiums apply before word premiums.", "Learn the bingo rule: using all seven tiles in one turn earns a 50-point bonus."],
+      "drills": ["Score 20 example plays from a board diagram by hand and check them with a scoring app.", "Play 2 slow games, announcing the score and how you reached it for each move."],
+      "mastery": "You score every play in a full game correctly, including cross-words and premium squares, with no errors.",
+      "mistakes": ["Forgetting to score cross-words made in the other direction.", "Applying a word premium before letter premiums.", "Reusing a premium square already covered earlier in the game."]
+    },
+    {
+      "id": "dictionary-choice", "name": "Choosing a Word List", "tier": 1, "requires": ["rules-scoring"], "hours": 1,
+      "summary": "Know which official word list your games use, because words allowed in one are not always allowed in another.",
+      "steps": ["Find out whether your club uses Collins Scrabble Words or the North American NASPA Word List.", "Download the official list or an app, and use it to challenge or confirm words in practice games.", "Learn the rules for challenges: when you can challenge and the penalty for a wrong one.", "Agree with your opponent before the game which list you are using."],
+      "drills": ["Check 20 words you are unsure of against the official list and note which are valid.", "Play 1 game with a challenge rule and record every challenge made."],
+      "mastery": "You name the correct list for your club or event, and look up and resolve a disputed word within 30 seconds.",
+      "mistakes": ["Using an outdated dictionary that disagrees with the current list.", "Challenging without knowing the penalty.", "Assuming the two lists accept the same words."]
+    },
+    {
+      "id": "two-letter-words", "name": "Two-Letter Words", "tier": 1, "requires": ["dictionary-choice"], "hours": 4,
+      "summary": "Memorise every valid two-letter word, the cornerstone of parallel plays and tight-board scoring.",
+      "steps": ["Learn the list of valid two-letter words from your official dictionary, about 107 in Collins and 107 in NWL.", "Group them by vowel and consonant so patterns stick, such as AB, AD, AG and so on.", "Quiz yourself with flashcards or an app for 10 minutes a day until you can recall them instantly.", "Use them in games to play alongside other words, scoring in two directions at once."],
+      "drills": ["Take a timed quiz of all two-letter words daily for 10 days, aiming for a perfect score.", "In 3 games, play at least two parallel plays and record the score from each."],
+      "mastery": "You list all valid two-letter words from memory in under 3 minutes with no mistakes.",
+      "mistakes": ["Trusting a hunch rather than learning the list.", "Missing words that only count in one dictionary.", "Not using two-letter words to score in two directions."]
+    },
+    {
+      "id": "three-letter-words", "name": "Three-Letter Words and Q Without U", "tier": 1, "requires": ["two-letter-words"], "hours": 6,
+      "summary": "Learn the three-letter words, especially those with J, Q, X and Z, which help you score on a crowded board.",
+      "steps": ["Start with the three-letter words containing high-value tiles, such as ZAX, JOW, QIS and XIS.", "Learn the words that use Q without U, such as QI, QAT and QADI, which save the tile from being stuck.", "Learn the vowel-heavy words like AAH, EAU and OUK for dumping awkward vowels.", "Review about 20 new words a day with an app, then use them in games."],
+      "drills": ["Quiz yourself on 100 three-letter words that contain J, Q, X or Z, and repeat until perfect.", "Play 3 games and try to use at least one new three-letter word in each."],
+      "mastery": "You correctly identify valid and invalid three-letter words from a list of 50 with at least 48 correct.",
+      "mistakes": ["Holding the Q for too long without a plan.", "Trying to learn all 1,000 words in a week.", "Forgetting vowel-heavy words that clear a clumsy rack."]
+    },
+    {
+      "id": "tile-tracking-basics", "name": "Playing a Full Game", "tier": 1, "requires": ["rules-scoring"], "hours": 4,
+      "summary": "Play full games with correct sequence, bag draws, passing and ending conditions, and keep your score sheet.",
+      "steps": ["Learn the game flow: draw to seven tiles, play or exchange, pass, and the end condition when the bag is empty.", "Keep a score sheet for every game with moves and totals, which helps later analysis.", "Learn exchange rules, and use them to swap bad tiles for new ones when a rack has no good plays.", "Use a game clock set to 25 minutes per player to get used to time pressure."],
+      "drills": ["Play 5 full games with a clock and a score sheet and record final scores.", "Practise the end-game rules by playing three games out to the last tile."],
+      "mastery": "You complete a full timed game with a correct score sheet and no rule errors.",
+      "mistakes": ["Forgetting to count the tiles left in the bag.", "Letting the clock run down on one hard decision.", "Not recording the score sheet."]
+    },
+    {
+      "id": "rack-balance", "name": "Rack Balance and Leaves", "tier": 2, "requires": ["three-letter-words", "tile-tracking-basics"], "hours": 8,
+      "summary": "Choose plays that keep a good mix of letters on your rack, because the tiles you keep matter as much as the points you score.",
+      "steps": ["Learn which letters are good to keep: S, blank, E, R and the pattern of 3 consonants to 3 vowels roughly.", "Learn which letters are bad to keep: duplicate letters, Q without a plan, and too many vowels or consonants.", "Compare candidate plays by the score plus the value of the leave, using a published leave-value chart.", "Practise playing off two or three tiles to improve the leave even when it scores slightly less."],
+      "drills": ["Evaluate 20 racks, listing the top 3 plays by score and by leave, then pick the best.", "Play 3 games noting your leave after each move and how it did on the next turn."],
+      "mastery": "In 10 racks from a study set, you choose the same play as an engine or a strong player in at least 7.",
+      "mistakes": ["Keeping duplicate letters for too long.", "Always taking the highest score without checking the leave.", "Dumping the S for a small gain."]
+    },
+    {
+      "id": "opening-moves", "name": "Opening Moves and Early Game", "tier": 2, "requires": ["rack-balance"], "hours": 5,
+      "summary": "Make the first plays of the game with the right balance of score and safety, since the first move must cover the centre star.",
+      "steps": ["Learn that the first word must cross the centre star, and that it scores double as a double-word square.", "Choose openings that avoid placing a vowel next to a premium square, which gives your opponent a big reply.", "Consider keeping a good leave over a small score in the first turn, especially if you hold the S or a blank.", "Note whether you play first or second, since the first player has a small scoring edge."],
+      "drills": ["Practise 20 opening racks, listing the best play by score and the best by leave.", "Play 3 games and record how many points each opening gave your opponent on their reply."],
+      "mastery": "In 15 opening racks you choose a play within 3 points of an engine's best equity in at least 11.",
+      "mistakes": ["Putting a vowel beside a premium square and giving away points.", "Opening with a long word that gives a hook for a triple.", "Ignoring the leave on the first move."]
+    },
+    {
+      "id": "anagramming", "name": "Anagramming and Word Building", "tier": 2, "requires": ["three-letter-words"], "hours": 10,
+      "summary": "Rearrange your tiles mentally to find words, the core skill that powers every scoring play.",
+      "steps": ["Practise alphabetising your rack in your head or on the rack to spot word patterns.", "Learn common prefixes and suffixes such as RE-, UN-, -ING, -ED, -ER and -EST, and test them on every rack.", "Study high-probability sets of letters, such as the common four- and five-letter words with a given set of letters.", "Use an anagram app or trainer for 10 minutes a day, with timed rounds."],
+      "drills": ["Solve 20 anagram racks per day for two weeks, timing each and aiming for under 20 seconds.", "Practise finding all words from 5 random racks of 7 tiles, then check against a solver."],
+      "mastery": "From a random 7-tile rack you find the highest-scoring valid play, without help, at least 7 times in 10.",
+      "mistakes": ["Staring at the rack in its original order.", "Ignoring prefixes and suffixes.", "Playing the first word you find without looking for better ones."]
+    },
+    {
+      "id": "board-vision", "name": "Board Vision and Hooks", "tier": 2, "requires": ["two-letter-words", "tile-tracking-basics"], "hours": 8,
+      "summary": "See the spots on the board that give the most points, such as hooks, parallel plays and premium-square lanes.",
+      "steps": ["Learn front hooks and back hooks: letters you can add to the start or end of a word, such as S to the end of most nouns.", "Scan the board for triple word squares and the spots from which your tiles can reach them.", "Look for parallel plays, laying a word alongside another to score both ways.", "After every opponent move, spend 30 seconds scanning for new openings before checking your rack."],
+      "drills": ["Study 10 board diagrams and list at least 3 hooks and 3 premium lanes in each.", "Play 3 games where you always look for a parallel play before other options."],
+      "mastery": "In 10 mid-game positions, you find the best-scoring play within the top three on an engine in at least 7 cases.",
+      "mistakes": ["Focusing only on your rack and ignoring the board.", "Opening a triple-word lane for your opponent.", "Missing S hooks on long words."]
+    },
+    {
+      "id": "bingo-stems", "name": "Bingos and Stems", "tier": 3, "requires": ["anagramming", "rack-balance"], "hours": 15,
+      "summary": "Play all seven tiles for the 50-point bonus, by learning high-probability stems and the best seven- and eight-letter words.",
+      "steps": ["Learn the six-letter stems with the most bingo anagrams, such as SATIRE, RETINA and SENIOR.", "Practise playing the stem plus a seventh tile to find the bingo word, then plus any of the 26 letters.", "Study common seven- and eight-letter words, starting with the most probable, using a bingo word list.", "Learn how to set up a bingo by keeping the right leave, and how to fish for it with an exchange."],
+      "drills": ["Study 20 stems with their bingo words each week and quiz yourself on a random selection.", "Play 5 games with the goal of getting at least one bingo in each, and record how many you land."],
+      "mastery": "You play at least one bingo in 50 percent of your games across 20 consecutive games.",
+      "mistakes": ["Holding on to a bad rack for a bingo that never comes.", "Learning obscure words before the common stems.", "Playing words you are not sure of and losing the bonus to a challenge."]
+    },
+    {
+      "id": "tile-tracking", "name": "Tile Tracking", "tier": 3, "requires": ["tile-tracking-basics", "board-vision"], "hours": 10,
+      "summary": "Keep track of unseen tiles so you know what your opponent may be holding, especially in the endgame.",
+      "steps": ["Use a tile-tracking sheet to cross off each tile as it is played, and count how many vowels and consonants remain.", "Work out the unseen tiles after each move, and the probability of key letters like S, blanks and Z.", "Use the unseen pool in the end game to deduce the opponent's rack once the bag is nearly empty.", "Practise doing the count quickly, ideally while your opponent is thinking."],
+      "drills": ["In 5 games, record the unseen tiles after each of your turns and check the final result.", "Take 10 end-game positions and work out the opponent's possible rack from the unseen pool."],
+      "mastery": "In 10 games you state the exact unseen tiles with at most one mistake at the point when the bag has 6 tiles.",
+      "mistakes": ["Tracking tiles slowly and running out of time.", "Making errors in the count by missing a played blank.", "Ignoring the unseen pool until the endgame."]
+    },
+    {
+      "id": "defence-strategy", "name": "Defence and Board Control", "tier": 3, "requires": ["board-vision", "rack-balance"], "hours": 10,
+      "summary": "Close down dangerous lanes when you are ahead, and open the board when you are behind.",
+      "steps": ["Learn which spots are dangerous: triple-word lanes with a nearby hook, and open spots for bingos.", "When ahead, make plays that close those lanes, even at some cost in points.", "When behind, make plays that open the board and create chances for big plays.", "Estimate the equity of each option, using a simulation engine to learn when defence is worth it."],
+      "drills": ["Review 10 games from your history and mark where you should have closed or opened the board.", "Play 3 games using only a defensive style, then compare with 3 games in an open style."],
+      "mastery": "Over 10 positions, your choice to open or close agrees with an engine in at least 7.",
+      "mistakes": ["Opening the board while well ahead.", "Defending too much and losing the spread.", "Not looking at the opponent's likely rack."]
+    },
+    {
+      "id": "endgame-play", "name": "Endgame Technique", "tier": 4, "requires": ["tile-tracking", "defence-strategy"], "hours": 15,
+      "summary": "Win close games by playing out the last tiles with precision, going out first and planning the final three moves.",
+      "steps": ["Learn the end-game rules: the player who goes out first scores the opponent's remaining tile values.", "When the bag is empty, work out your opponent's rack from the unseen tiles and plan a sequence of plays.", "Practise 'going out in two' and 'setting up one-tile plays' for the last turns.", "Study endgame puzzles, solving at least 5 a day, to build pattern recognition."],
+      "drills": ["Solve 50 endgame puzzles over 4 weeks, tracking accuracy.", "Replay 10 of your own endgames, searching for a better sequence."],
+      "mastery": "You solve at least 8 of 10 published endgame puzzles correctly in under 3 minutes each.",
+      "mistakes": ["Going out early with a low score when you could score more.", "Forgetting to count the opponent's tile penalty.", "Leaving a big play open on the last turn."]
+    },
+    {
+      "id": "study-with-engines", "name": "Study with Engines and Analysis", "tier": 4, "requires": ["bingo-stems", "tile-tracking"], "hours": 20,
+      "summary": "Use computer analysis to review your games, find errors and improve your decision-making.",
+      "steps": ["Record every game, and enter it into an analysis tool such as Quackle for review.", "Look at each move the engine flags as a mistake, and ask why it prefers the alternative.", "Group your errors into types, such as poor leaves, missed bingos and defensive errors.", "Set a weekly study plan targeting the largest error group."],
+      "drills": ["Analyse 20 of your games and tally errors by type.", "Study the 10 biggest equity losses and replay them with the correct move."],
+      "mastery": "Your average equity loss per move falls below 4 points over 20 consecutive analysed games.",
+      "mistakes": ["Studying only wins and skipping losses.", "Trusting the engine without understanding why.", "Reviewing games without a clear goal."]
+    },
+    {
+      "id": "word-knowledge-deep", "name": "Deep Word Knowledge", "tier": 4, "requires": ["bingo-stems", "anagramming"], "hours": 25,
+      "summary": "Learn the full set of valid four- and five-letter words and the commonest eight-letter bingos for tournament use.",
+      "steps": ["Study four-letter words with J, Q, X and Z, then the vowel-heavy ones, using spaced repetition.", "Learn the valid five-letter words with the high-value tiles and the most common ones used in tournaments.", "Study the eight-letter words that play through a letter on the board, grouping them by the through-letter.", "Learn new words added to the official list at each update, adding them to your review deck."],
+      "drills": ["Review 50 new words per day for 30 days using a spaced-repetition app.", "Take 5 timed quizzes of valid and invalid words, aiming for 95 percent."],
+      "mastery": "You score at least 95 percent on a 200-word validity test containing unfamiliar words from the full list.",
+      "mistakes": ["Memorising a word without learning its hooks.", "Forgetting to learn the newest additions.", "Not reviewing old words."]
+    },
+    {
+      "id": "tournament-scrabble", "name": "Tournament Play", "tier": 4, "requires": ["rack-balance", "tile-tracking", "defence-strategy"], "hours": 20,
+      "summary": "Play in rated events with clocks, strict rules and a rating, usually 7 or more games over a weekend.",
+      "steps": ["Find a local club or event through your national Scrabble association and join its rating system.", "Learn tournament conventions: clock handling, challenges, the recorder or scorekeeping and rules on tile handling.", "Play at least 20 rated games and track your rating and win-loss record.", "Manage time using a clock, with roughly 25 minutes each, and practise an efficient scan of the board."],
+      "drills": ["Play 5 timed practice games a week for a month, finishing each in the time limit.", "Review your tournament scoresheets and tally the main sources of lost points."],
+      "mastery": "You achieve a winning record at a rated event with at least 7 rounds, and receive an official rating.",
+      "mistakes": ["Using up too much time early on.", "Not learning tournament rules on challenges and clocks.", "Playing so cautiously that you do not score enough."]
+    },
+    {
+      "id": "expert-player", "name": "Expert Rating", "tier": 5, "requires": ["endgame-play", "study-with-engines", "word-knowledge-deep"], "hours": 60,
+      "summary": "Reach a high national rating through disciplined study, thousands of games and consistent tournament results.",
+      "steps": ["Create a study schedule with a split between words, anagrams, endgames and game analysis.", "Play against stronger opponents, online or in club, and review each game with an engine.", "Compete in national championships and aim for a top-third finish over a season.", "Learn to manage nerves and fatigue across a long tournament, with rest, food and a mental routine."],
+      "drills": ["Play 200 games over six months against stronger opponents and analyse 50 of them.", "Complete a weekly study plan of 3 hours across words, endgames and review."],
+      "mastery": "You reach a rating in the top 10 percent of your national rating list, or finish in the top third at a national championship.",
+      "mistakes": ["Studying only words and ignoring strategy.", "Playing too many games without reviewing.", "Letting a bad round upset the rest of the tournament."]
+    },
+    {
+      "id": "coach-organiser", "name": "Coach and Club Organiser", "tier": 5, "requires": ["tournament-scrabble", "word-knowledge-deep"], "hours": 30,
+      "summary": "Share your skills by coaching new players, organising events and keeping a welcoming local Scrabble community.",
+      "steps": ["Start or join a club and run a weekly session with a mix of casual games and short lessons.", "Coach beginners through the two-letter words, hooks and strategy, with simple exercises and feedback.", "Organise a one-day tournament with a pairing system, a director and fair rules.", "Train as a tournament director and learn the rules enforcement and scoring procedures."],
+      "drills": ["Run 8 weekly club nights with a short lesson each, recording attendance.", "Coach 2 beginners for 6 sessions and measure their rating improvement."],
+      "mastery": "You run a rated tournament of at least 16 players, and a player you coached reaches a competitive rating.",
+      "mistakes": ["Teaching too many words at once.", "Running events with unclear rules.", "Making newcomers feel intimidated by experienced players."]
+    }
+  ]
+}

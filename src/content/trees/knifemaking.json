@@ -1,0 +1,117 @@
+{
+  "hobby": "knifemaking",
+  "nodes": [
+    {
+      "id": "shop-safety-law", "name": "Shop Safety & Knife Law", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand the hazards of grinding, heat and dust, and the laws about making, carrying and selling blades where you live.",
+      "steps": ["Wear safety glasses or a face shield, hearing protection and a P100 respirator at the grinder, and tie back hair and sleeves.", "Ground metal dust is flammable and steel sparks are hot, so keep a cleared area, a metal bin and a fire extinguisher nearby.", "Handle freshly ground blades with gloves, since edges and burrs cut and the metal is hot.", "Check your local laws on blade length, carrying, sale and shipping before selling or giving away any knife."],
+      "drills": ["Write a one-page shop safety plan and review it against a printed checklist.", "Look up your region's blade length and carry laws and note them in your notebook."],
+      "mastery": "You can set up a safe grinding station, name the protective gear required for each machine, and describe the local rules on blades.",
+      "mistakes": ["Grinding without a respirator and breathing in fine steel and handle dust.", "Wearing gloves near a spinning belt that can catch them.", "Ignoring local laws about blades and shipping.", "Working with loose sleeves or hair near the grinder."]
+    },
+    {
+      "id": "knife-anatomy-design", "name": "Knife Anatomy & Design", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn the parts of a knife and how shape, thickness and grind suit a task, before cutting any steel.",
+      "steps": ["Name the parts: edge, spine, tip, belly, choil, ricasso, plunge line, tang and handle scales.", "Study blade shapes such as drop point, clip point, chef's and skinner, and their intended uses.", "Draw a profile at full size on paper and cut it out to test the balance and feel in your hand.", "Choose a grind: flat, hollow or convex, and consider how it changes slicing, strength and ease of sharpening."],
+      "drills": ["Draw 5 full-size profiles and make paper or cardboard templates of the best two.", "Handle 3 commercial knives and write down what you like about their balance and grip."],
+      "mastery": "You can draw a knife design with correct proportions and explain why you chose its shape, grind and handle for its task.",
+      "mistakes": ["Designing a blade that is too thick to slice well.", "Making the handle too small for your hand.", "Copying a shape without understanding its purpose.", "Forgetting the plunge line position when planning the grind."]
+    },
+    {
+      "id": "steel-selection", "name": "Choosing Steel", "tier": 1, "requires": ["knife-anatomy-design"], "hours": 3,
+      "summary": "Pick a steel that matches your equipment and the knife's job, since heat treatment and performance depend on it.",
+      "steps": ["Begin with simple carbon steels such as 1075, 1084 or 1095, which are forgiving and need only a simple heat treat.", "Compare stainless steels like 154CM or 14C28N, which resist rust but need precise, often outsourced, heat treatment.", "Buy annealed bar stock 3 to 4 mm thick from a knife-supply company, and read the manufacturer's heat treatment data sheet.", "Never use mystery steel such as old files or springs without testing, since their alloy is unknown."],
+      "drills": ["Download data sheets for 3 steels and note the hardening temperature and tempering range for each.", "Order and label 3 bars of different steels, and write down the cost per knife."],
+      "mastery": "You can choose a steel for a given knife, state its target hardness and say how it will be heat treated.",
+      "mistakes": ["Starting with an exotic stainless that needs a special furnace.", "Using unknown scrap steel with no data sheet.", "Buying stock that is too thick to grind efficiently.", "Ignoring corrosion needs for kitchen or marine use."]
+    },
+    {
+      "id": "grinder-control", "name": "Belt Grinder Control Drills", "tier": 2, "requires": ["shop-safety-law"], "hours": 5,
+      "summary": "Build a steady hand and a feel for pressure and heat on scrap steel before you risk a real blade.",
+      "steps": ["Learn the belt grits from coarse 36 to fine 400, and set the machine's tracking so the belt runs centred on the wheels.", "Grind a 3 mm mild steel strip flat on the platen, keeping it square to the belt and dipping it in water every few passes.", "Practise a straight line along an edge by sighting from the end, and a smooth curve using the slack part of the belt.", "Stand with your feet apart, elbows against your body, and let the belt do the cutting rather than forcing it."],
+      "drills": ["Grind 10 mild steel strips flat to within 0.2 mm thickness variation, measured with calipers.", "Grind a 10 cm curve freehand on scrap, then compare it to a drawn arc."],
+      "mastery": "You can grind a flat, square face and a smooth curve on scrap steel without gouges and without ever letting the steel get too hot to hold.",
+      "mistakes": ["Pushing hard instead of letting a fresh belt cut.", "Holding the steel at an angle so the face is not flat.", "Letting the belt track off the wheel.", "Grinding in a dark corner where you cannot see sparks."]
+    },
+    {
+      "id": "profiling-stock-removal", "name": "Profiling & Stock Removal", "tier": 2, "requires": ["grinder-control", "steel-selection"], "hours": 8,
+      "summary": "Cut and grind the blade's outline from flat bar, the stock removal method most makers start with.",
+      "steps": ["Trace your template onto the steel with layout fluid, and mark the hole positions for the handle pins.", "Cut the profile with a hacksaw, angle grinder or bandsaw, leaving 1 mm outside the line.", "Grind to the line on a belt grinder, keeping the steel cool by dipping it in water before it gets too hot to hold.", "Drill pin holes with a drill press and cutting oil, and leave the edge at about 1 mm thickness, not sharpened."],
+      "drills": ["Profile 3 blanks and check them against the template within 0.5 mm.", "Drill 6 pin holes in a scrap bar with no wandering, measuring the spacing."],
+      "mastery": "You can cut and grind a clean, symmetrical profile within 0.5 mm of your design and with straight, fair curves.",
+      "mistakes": ["Overheating the steel so it turns blue and loses temper.", "Grinding past the line and ruining the shape.", "Drilling without securing the work in a vise.", "Sharpening the edge before heat treatment, which warps or burns it."]
+    },
+    {
+      "id": "bevel-grinding", "name": "Bevel Grinding", "tier": 2, "requires": ["profiling-stock-removal"], "hours": 15,
+      "summary": "Grind the two bevels evenly with a flat or hollow grind, the single most demanding skill in knifemaking.",
+      "steps": ["Scribe a centreline along the edge with a height gauge or a marker, and make the edge about 1 mm thick before grinding bevels.", "Grind from the plunge line toward the edge with a 36 then 60 grit belt, using a flat platen and steady pressure.", "Lock your wrists and arms against your body, and move your whole body to follow the blade, not just your hands.", "Check symmetry with your eye and a flashlight, and dip frequently to keep the steel cool enough to hold."],
+      "drills": ["Grind 5 practice blanks from 3 mm mild steel and compare the plunge lines.", "Grind both bevels to meet within 0.2 mm of the centreline on 3 blanks in a row."],
+      "mastery": "You can grind symmetrical bevels with matching plunge lines, no dips and an even edge thickness, on three blades in a row.",
+      "mistakes": ["Grinding too fast and overheating the edge.", "Rocking the blade so the bevel rounds over.", "Letting the plunge lines differ from side to side.", "Using a worn belt that burns the steel."]
+    },
+    {
+      "id": "heat-treatment", "name": "Heat Treatment & Tempering", "tier": 2, "requires": ["bevel-grinding"], "hours": 10,
+      "summary": "Harden and temper the blade so it holds an edge and resists chipping, with a controlled process in your forge or oven.",
+      "steps": ["Normalise by heating the blade to critical temperature (about 800 degrees Celsius for 1084) and air cooling, three times.", "Heat evenly until the steel is non-magnetic, then quench in preheated oil (such as canola or Parks 50) with a bucket and lid nearby.", "Temper immediately in an oven at 200 degrees Celsius for two hours, twice, and then check hardness with a file.", "Straighten any warp while the blade is warm after quench, using wood blocks or a vice."],
+      "drills": ["Heat treat 3 test strips and snap one to see the fine grain of a good hardening.", "Test the hardness of a tempered blade with a file, which should skate over the edge."],
+      "mastery": "You can heat treat a blade so it passes a file test, flexes to 30 degrees without breaking and stays straight.",
+      "mistakes": ["Quenching in water when the steel needs oil.", "Skipping the temper, leaving the blade glass-brittle.", "Heating unevenly, which causes warps or cracks.", "Quenching oil without a lid at hand in case it ignites."]
+    },
+    {
+      "id": "handle-fitting", "name": "Handle Fitting & Pins", "tier": 3, "requires": ["heat-treatment"], "hours": 12,
+      "summary": "Make comfortable, secure handle scales from wood or synthetics and attach them with pins and epoxy.",
+      "steps": ["Cut two scales from stabilised wood, micarta or G10, flatten each face on a surface plate with sandpaper, and mask the blade edge.", "Drill pin holes in the scales through the tang holes, and test fit the pins before gluing.", "Epoxy the scales and peen or tighten the pins, clamping until cured for 24 hours.", "Shape the handle with files and belt, working through grits to 400 and checking the comfort in your hand."],
+      "drills": ["Fit and shape 3 handles, noting a hand-comfort score from 1 to 5.", "Make a gap-free joint between scale and tang, checking with a thin feeler gauge."],
+      "mastery": "You can fit handle scales with no visible gaps between scales and tang, and with a shape that is comfortable for a long task.",
+      "mistakes": ["Leaving the blade unmasked so you cut yourself shaping the handle.", "Using epoxy that is not fully mixed.", "Shaping the handle too thin where it meets the guard.", "Dust inhalation from G10 and micarta, which is harmful."]
+    },
+    {
+      "id": "sharpening-finish", "name": "Sharpening & Final Finish", "tier": 3, "requires": ["handle-fitting"], "hours": 8,
+      "summary": "Put a sharp, durable edge on the knife and finish the blade to a clean, even hand-sanded surface.",
+      "steps": ["Hand sand the blade through 220, 400 and 600 grit, in a single direction along the blade, for a clean satin finish.", "Set the edge bevel on a stone or belt at about 15 to 20 degrees per side, raising a burr along the full length.", "Refine on finer stones and strop on leather with compound, until the edge slices paper cleanly.", "Test for sharpness by slicing a sheet of newsprint and for durability by cutting cardboard then checking for rolls."],
+      "drills": ["Sharpen the same knife 3 times and time each, aiming to improve by a few minutes.", "Slice 20 sheets of newsprint without tearing, and then cut 10 cardboard strips."],
+      "mastery": "You can put a razor edge on your own knife that shaves hair and cleanly slices newsprint, and finish the blade without cross-scratches.",
+      "mistakes": ["Sanding across the blade and leaving cross-grain scratches.", "Overheating the edge on a belt and softening it.", "Rolling the edge by stropping at too high an angle.", "Skipping the burr and polishing an edge that is not actually apex-sharp."]
+    },
+    {
+      "id": "sheath-making", "name": "Sheaths & Presentation", "tier": 3, "requires": ["sharpening-finish"], "hours": 10,
+      "summary": "Make a leather or Kydex sheath that holds the knife safely and securely, so it can be carried without risk.",
+      "steps": ["For leather, cut a pattern with a welt, wet-form it around the knife and stitch it with waxed thread using a saddle stitch.", "For Kydex, heat the sheet to 175 degrees Celsius, press it around the knife between foam and seal it with rivets.", "Use tape over the blade during moulding so the edge does not cut the leather or thread.", "Test retention by turning the sheath upside down and shaking it gently, and add a safe belt loop."],
+      "drills": ["Make a paper pattern and a test sheath from scrap leather before using good hide.", "Make a Kydex sheath and test for a click of retention and no rattle."],
+      "mastery": "You can make a sheath that holds the knife securely upside down, protects the edge and lets the knife be drawn safely with one hand.",
+      "mistakes": ["Stitching through the area where the edge sits.", "Forming Kydex without protecting the blade.", "A sheath that holds the knife loosely.", "Skipping the welt so the edge cuts the stitching."]
+    },
+    {
+      "id": "forging-blades", "name": "Forging Blades", "tier": 4, "requires": ["sheath-making"], "hours": 30,
+      "summary": "Forge a blade to shape in the fire, controlling the grain and bevel geometry before finishing by grinding.",
+      "steps": ["Heat a bar of 1084 or 1075 steel to forging heat, about 1000 degrees Celsius, and draw out the tip and tang.", "Forge the bevels with a flat-faced hammer, working from the edge toward the spine and keeping the edge thick.", "Normalise three times to refine the grain and anneal before grinding, cooling slowly in vermiculite.", "Grind the final shape, heat treat and finish as for a stock removal blade."],
+      "drills": ["Forge 5 blades from bar to rough shape in under 90 minutes each.", "Compare a forged and a stock removal blade of the same pattern by cutting and flexing."],
+      "mastery": "You can forge a blade to within 1 mm of final shape, free of cold shuts, that finishes and heat treats well.",
+      "mistakes": ["Hammering the edge too thin so it cracks in the quench.", "Skipping normalising so grain stays coarse.", "Forging below working heat and cracking the steel.", "Leaving too little material to grind away scale."]
+    },
+    {
+      "id": "advanced-geometry", "name": "Advanced Grinds & Specialist Knives", "tier": 4, "requires": ["sheath-making", "bevel-grinding"], "hours": 40,
+      "summary": "Master chef's knives, folders or hunting patterns with thin geometry, distal taper and precise fit.",
+      "steps": ["Grind a kitchen knife with a distal taper and thin edge at 0.3 mm behind the edge before heat treating.", "Build a liner-lock or slip-joint folder using a jig to hold pivot, liners and blade to tolerances of 0.1 mm.", "Heat treat thin blades in a fixture or between plates to prevent warping, and check them for straightness afterwards.", "Test with cutting tasks such as slicing tomatoes or carving wood, and note where geometry could improve."],
+      "drills": ["Grind a chef's knife and test it by slicing a tomato with no force.", "Assemble a folder prototype from scrap steel and check lockup and blade play."],
+      "mastery": "You can complete a thin-geometry kitchen knife or a working folder with no blade play and a consistent, sharp edge.",
+      "mistakes": ["Leaving a kitchen edge too thick behind the apex.", "Using loose tolerances on a folder pivot.", "Warping thin blades in the quench.", "Making a folder lock that releases under pressure."]
+    },
+    {
+      "id": "business-and-guild", "name": "Selling, Shows & Mentoring", "tier": 5, "requires": ["forging-blades", "advanced-geometry"], "hours": 40,
+      "summary": "Move toward professional work by pricing your knives, exhibiting, and sharing your skills with newcomers.",
+      "steps": ["Keep a log of your materials, time and costs per knife, and price at materials plus a fair hourly rate.", "Photograph each knife in even daylight against a neutral background, with scale and close-ups of the grind and handle.", "Enter a knife show, craft fair or guild, and learn the rules on selling and shipping across borders.", "Mentor a beginner through a first knife, and consider joining a guild or society that offers peer review."],
+      "drills": ["Make a 5-knife line with a consistent finish and price list.", "Photograph and describe 3 knives for an online store."],
+      "mastery": "You can produce a consistent line of knives to a professional standard, and sell or exhibit them following the legal rules.",
+      "mistakes": ["Underpricing and counting only the steel.", "Shipping knives without checking the law.", "Showing knives with unfinished edges or loose handles.", "Mentoring without covering safety first."]
+    },
+    {
+      "id": "original-signature-work", "name": "Signature Designs & Advanced Certification", "tier": 5, "requires": ["forging-blades", "advanced-geometry"], "hours": 60,
+      "summary": "Develop an original signature knife design and test it to high standards, perhaps seeking formal recognition such as a bladesmith rating.",
+      "steps": ["Refine one original pattern over at least 10 iterations, recording changes in a notebook with measurements.", "Test each prototype: edge retention in cardboard cutting, flex and impact tests, and food or wood work in real use.", "Consider the American Bladesmith Society journeyman path, which requires a defined set of forged blades and cutting tests.", "Present your finished design at a show or to a panel of experienced makers for critique."],
+      "drills": ["Make 10 revisions of one design and record the test results of each.", "Run a standardised cutting test, such as 100 cardboard slices, on your final design and graph the edge loss."],
+      "mastery": "You can present an original knife design supported by documented testing and critique from experienced bladesmiths.",
+      "mistakes": ["Changing many things at once so you cannot tell what helped.", "Testing only for sharpness and not for toughness.", "Ignoring critique from experienced makers.", "Neglecting records, so a successful knife cannot be repeated."]
+    }
+  ]
+}

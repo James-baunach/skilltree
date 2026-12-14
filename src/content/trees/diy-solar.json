@@ -1,0 +1,125 @@
+{
+  "hobby": "diy-solar",
+  "nodes": [
+    {
+      "id": "electrical-basics", "name": "Volts, Amps and Watts", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand voltage, current, power and energy so every later sizing decision makes sense to you.",
+      "steps": ["Learn that watts equal volts times amps, and that watt-hours measure energy stored or used over time.", "Read the labels on three appliances and write down their watts, volts and amps in a notebook.", "Borrow or buy a basic multimeter and measure a AA battery, a car battery and a USB charger output.", "Compare DC and AC, and note why most off-grid solar runs DC first and AC only through an inverter."],
+      "drills": ["Calculate the daily watt-hours for five household devices using watts times hours of use.", "Measure the voltage of four different batteries and record each result against its rated value."],
+      "mastery": "You can convert any appliance rating into daily watt-hours and explain the difference between a watt and a watt-hour.",
+      "mistakes": ["Confusing watts with watt-hours when sizing a battery.", "Measuring current with a multimeter set to the voltage range, which can blow its fuse.", "Assuming a 12V system and a 12V appliance always draw the same amps at any power."]
+    },
+    {
+      "id": "safety-and-tools", "name": "Safety and Tool Kit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up the protective gear and hand tools you need before touching any panel, battery or cable.",
+      "steps": ["Buy insulated gloves, eye protection and a set of insulated spanners so a dropped tool cannot short a battery.", "Get a ratchet crimping tool for lugs, a wire stripper, a heat gun and heat-shrink with adhesive lining.", "Remove rings, watches and necklaces before working near any battery, because metal across terminals can weld to skin.", "Locate your nearest dry-powder or CO2 extinguisher and keep it within reach of the work area."],
+      "drills": ["Practise crimping ten lugs onto offcuts of 6mm squared cable, then pull-test each by hand and cut one open to inspect.", "Walk through a written pre-work checklist three times: isolate, test dead, tools insulated, jewellery off."],
+      "mastery": "You can crimp ten lugs that each survive a firm hand pull test and show a uniform crimp when sliced open.",
+      "mistakes": ["Using a hammer-crimp or pliers on lugs, which leaves loose, hot connections.", "Working on live battery terminals with uninsulated spanners.", "Leaving bare lug barrels exposed without heat-shrink or boots."]
+    },
+    {
+      "id": "energy-audit", "name": "Load Audit", "tier": 1, "requires": ["electrical-basics"], "hours": 3,
+      "summary": "List every device you plan to run and total its daily energy use, the number that drives the whole design.",
+      "steps": ["Write every device on a spreadsheet with its running watts, hours per day and any startup surge.", "Use a plug-in power meter to check real consumption of fridges, laptops and pumps instead of trusting labels.", "Add up daily watt-hours and add a 20 percent margin for inverter and wiring losses.", "Mark which loads are essential and which could be run only on sunny days."],
+      "drills": ["Meter three devices for a full day each and compare against the label values.", "Cut your planned load by 25 percent by swapping to LED lighting and a more efficient fridge in the spreadsheet."],
+      "mastery": "You produce a load table for a shed or van with measured values and a total daily watt-hour figure within 15 percent of metered reality.",
+      "mistakes": ["Forgetting standby draw from inverters and chargers, which runs 24 hours a day.", "Ignoring motor startup surges when picking an inverter.", "Trusting nameplate maximum ratings instead of typical running power."]
+    },
+    {
+      "id": "sun-resource", "name": "Reading the Sun Resource", "tier": 1, "requires": ["electrical-basics"], "hours": 2,
+      "summary": "Learn peak sun hours, tilt, orientation and shading so you know how much a panel really delivers.",
+      "steps": ["Look up peak sun hours for your location in the worst month using a tool such as PVGIS or NREL PVWatts.", "Learn that panels face the equator, and that a tilt near your latitude suits year-round use while steeper tilt favours winter.", "Do a shade survey at 9am, noon and 3pm, photographing the proposed spot each time.", "Understand that partial shading on one cell can cut a whole series string sharply."],
+      "drills": ["Run three PVWatts simulations for tilts of 15, 35 and 55 degrees and compare winter output.", "Photograph your site at three times of day on three different dates and mark shade on a sketch."],
+      "mastery": "You can state your site's winter peak sun hours and justify a tilt and orientation using a shade survey and a simulation.",
+      "mistakes": ["Sizing from summer sun hours and running short every December.", "Ignoring a small chimney or branch shadow that falls across a panel for two hours.", "Mounting flat to match a roof when a tilt kit would add real winter output."]
+    },
+    {
+      "id": "panel-battery-sizing", "name": "Sizing Panels and Battery Bank", "tier": 2, "requires": ["energy-audit", "sun-resource"], "hours": 5,
+      "summary": "Turn your load figure and local sun into a panel wattage and battery capacity that actually cover your needs.",
+      "steps": ["Divide daily watt-hours by winter peak sun hours, then by 0.75 for system losses, to get required panel watts.", "Choose battery autonomy of one to three days and divide watt-hours by usable depth of discharge.", "Pick a system voltage of 12V, 24V or 48V, moving up as power rises to keep current and cable size sane.", "Compare lithium iron phosphate against lead-acid on cost per usable kilowatt-hour and cycle life."],
+      "drills": ["Size three systems on paper: a 200Wh a day shed, a 1.5kWh a day van and a 5kWh a day cabin.", "Redo your own design with LiFePO4 at 90 percent depth of discharge, then lead-acid at 50 percent, and compare costs."],
+      "mastery": "You deliver a written design with panel watts, battery amp-hours, system voltage and a parts cost that a peer cannot fault.",
+      "mistakes": ["Using the full battery rating when lead-acid should only be discharged to 50 percent.", "Choosing 12V for a multi-kilowatt system and needing huge cables.", "Sizing panels to average sun when the winter month is the real constraint."]
+    },
+    {
+      "id": "charge-controllers", "name": "MPPT and PWM Charge Controllers", "tier": 2, "requires": ["panel-battery-sizing"], "hours": 4,
+      "summary": "Pick and configure the charge controller that safely moves panel power into your battery.",
+      "steps": ["Learn why MPPT controllers harvest more from high-voltage panels, and when a cheaper PWM unit is still adequate.", "Check the controller's maximum PV input voltage using the panel's open-circuit voltage corrected for cold weather.", "Set the battery chemistry profile, absorption, float and low temperature limits from the battery maker's datasheet.", "Wire battery first, then panels, and disconnect in reverse order so the controller never sees panels without a battery."],
+      "drills": ["Calculate the cold-corrected Voc for a four-panel string and confirm it stays 10 percent under the controller's maximum.", "Program three charge profiles on a bench controller and record the absorption voltages you entered."],
+      "mastery": "You can select a controller for a given array and correctly programme the profile for LiFePO4 and flooded lead-acid.",
+      "mistakes": ["Connecting panels before the battery, which can fry the controller.", "Leaving the factory lead-acid profile active on a lithium battery.", "Ignoring cold-weather voltage rise and exceeding the PV input limit."]
+    },
+    {
+      "id": "wiring-and-fusing", "name": "Cable Sizing, Fuses and Isolators", "tier": 2, "requires": ["safety-and-tools", "panel-battery-sizing"], "hours": 5,
+      "summary": "Size cables for current and voltage drop, and protect every circuit with the right fuse or breaker.",
+      "steps": ["Use a voltage drop calculator to keep drop under 3 percent, and choose cable from the ampacity table with margin.", "Place a Class T or MRBF fuse as close as possible to the battery positive on each circuit.", "Fit a DC isolator on the panel side and a battery switch so you can safely cut every source.", "Label all cables with colour, polarity and destination, and clip them so nothing chafes on sharp edges."],
+      "drills": ["Calculate cable size for a 100A inverter run of 1.5 metres at 12V and justify the fuse rating.", "Build a bench fuse box with five fused outputs, then test each by simulating a fault with a limited power supply."],
+      "mastery": "You can wire a fused distribution board where every circuit has a correctly rated protective device and voltage drop under 3 percent.",
+      "mistakes": ["Fusing for the cable's rating instead of protecting the cable at its weakest point.", "Putting the fuse far from the battery so a short in between is unprotected.", "Using ordinary AC breakers on DC circuits."]
+    },
+    {
+      "id": "inverters", "name": "Choosing and Installing an Inverter", "tier": 2, "requires": ["wiring-and-fusing"], "hours": 4,
+      "summary": "Select a pure sine inverter that handles your surge loads and wire it safely to the battery bank.",
+      "steps": ["Choose continuous rating for your largest running load and surge rating for motor startup, adding 25 percent headroom.", "Pick pure sine wave for fridges, motors and electronics; modified sine can overheat or damage them.", "Install within a metre of the battery with short heavy cables, a fuse and a ventilated mounting space.", "Test with a resistive load first, then a motor load, watching voltage drop at the inverter terminals."],
+      "drills": ["Power a 1kW kettle for five minutes and record battery voltage sag, then compare with a 300W load.", "Calculate idle draw of three inverters from datasheets and note how many watt-hours each wastes per day."],
+      "mastery": "You can specify and install an inverter that starts a 700W compressor load without tripping or sagging below its low-voltage cutoff.",
+      "mistakes": ["Running the inverter on long thin cables, causing low-voltage shutdowns.", "Buying the cheapest modified sine unit for a fridge.", "Mounting the inverter in a sealed box that cannot shed heat."]
+    },
+    {
+      "id": "first-build", "name": "Build a Small Shed System", "tier": 3, "requires": ["charge-controllers", "inverters"], "hours": 12,
+      "summary": "Put it all together in a complete working system for a shed or small van, from roof to load.",
+      "steps": ["Mount panels on rails with stainless fixings, leaving an air gap, and seal every roof penetration with proper cable glands.", "Run PV cables in UV-rated twin core, fused at the controller, and route them away from sharp edges.", "Install battery, shunt-based monitor, controller and fuse board on a fire-resistant panel with clear access.", "Commission by checking polarity with a multimeter before each connection, then log voltage and current for a full week."],
+      "drills": ["Document the build with photos at every stage so you can revisit connections later.", "After a week, compare real daily yield with your simulation and write down the percentage error."],
+      "mastery": "You complete a working system that runs your planned loads for seven days with logged yield within 20 percent of the simulation.",
+      "mistakes": ["Connecting the final battery lead while the inverter is on, causing a large arc.", "Leaving PV cables unsupported so wind rubs through the insulation.", "Skipping a battery monitor and guessing state of charge from voltage."]
+    },
+    {
+      "id": "series-parallel", "name": "Series, Parallel and Array Design", "tier": 3, "requires": ["charge-controllers"], "hours": 6,
+      "summary": "Wire panels in series, parallel or combined strings to match the controller and minimise shading losses.",
+      "steps": ["Learn that series adds voltage and parallel adds current, and keep string voltage inside the controller's MPPT window.", "Use combiner boxes with fuses once you have three or more parallel strings.", "Place panels with different orientations on separate MPPT inputs so shade on one does not drag the other.", "Simulate your array in a tool such as PVsyst or the controller maker's string sizing calculator."],
+      "drills": ["Design three arrays for a 2kW target with different panel models and compare voltage, current and cable cost.", "Draw a full single-line diagram of your array including fuses, isolators and earth bonding."],
+      "mastery": "You can produce a single-line diagram for a 2kW array whose string voltage stays within the controller window at both temperature extremes.",
+      "mistakes": ["Mixing panels of different ratings in one series string.", "Paralleling more than two strings without per-string fusing.", "Exceeding controller voltage on a freezing sunny morning."]
+    },
+    {
+      "id": "battery-management", "name": "Battery Banks and BMS", "tier": 3, "requires": ["wiring-and-fusing"], "hours": 6,
+      "summary": "Build and maintain a battery bank with balanced cells and a proper battery management system.",
+      "steps": ["Learn why cells in a LiFePO4 pack must be top-balanced, and how a BMS protects against over-charge, over-discharge and over-current.", "Connect parallel banks with equal-length busbar cables so each battery shares load evenly.", "Set low-voltage disconnect, high-voltage cutoff and low-temperature charge inhibit on the BMS.", "Keep lead-acid banks ventilated, check electrolyte monthly and equalise only when the maker recommends it."],
+      "drills": ["Top-balance four cells using a bench supply at 3.65V and measure their resting voltages after 24 hours.", "Log cell voltages through five full discharge cycles and note the largest spread."],
+      "mastery": "You can assemble a 4S LiFePO4 pack that keeps cell voltage spread under 30mV across a full cycle with the BMS limits verified.",
+      "mistakes": ["Charging lithium below freezing, which permanently damages cells.", "Mixing old and new batteries in one bank.", "Using a BMS rated for lower current than the inverter can draw."]
+    },
+    {
+      "id": "monitoring-and-troubleshooting", "name": "Monitoring and Fault Finding", "tier": 3, "requires": ["first-build"], "hours": 6,
+      "summary": "Use shunts, clamp meters and logging to find why a system underperforms or trips.",
+      "steps": ["Install a battery shunt monitor so you can read state of charge, amps in and out, and consumed amp-hours.", "Use a DC clamp meter to track which circuit draws unexpected current at night.", "Check connections for heat with a thermal camera or non-contact thermometer after a high-load hour.", "Compare daily yield with expected values and investigate drops using shade, soiling and string voltage."],
+      "drills": ["Hunt a hidden parasitic load by switching off breakers one by one while watching the shunt.", "Clean panels and log yield before and after to measure soiling losses over three days."],
+      "mastery": "You can diagnose and fix three simulated faults, such as a loose lug, a shaded string and a wrong profile, within one hour each.",
+      "mistakes": ["Replacing parts before checking terminals for loose or hot connections.", "Reading battery voltage under load as state of charge.", "Ignoring a controller error code in the manual."]
+    },
+    {
+      "id": "large-offgrid", "name": "Cabin and Home-Scale Off-Grid System", "tier": 4, "requires": ["series-parallel", "battery-management", "monitoring-and-troubleshooting"], "hours": 40,
+      "summary": "Design and build a 48V multi-kilowatt system with a hybrid inverter-charger, generator input and critical-load panel.",
+      "steps": ["Design for 48V with a split-phase or single-phase hybrid inverter-charger, a busbar, Class T fuses and a rated enclosure.", "Add generator or grid input with automatic transfer and set charger limits so the generator runs at its efficient load.", "Install rapid shutdown, arc fault protection and signage where local code requires them, and document earthing carefully.", "Commission with a staged load test, recording inverter temperature, cable heating and battery current during peak demand."],
+      "drills": ["Run a three-hour full-load test while logging every connection temperature with an infrared thermometer.", "Simulate a grid or generator outage and verify the transfer switch moves critical loads within the inverter's specified time."],
+      "mastery": "You complete a 5kW plus system that passes inspection or a documented peer review and runs a full week with no thermal or protection faults.",
+      "mistakes": ["Skipping an earthing and bonding plan, leaving fault paths undefined.", "Sizing the generator charge rate above what the battery bank accepts.", "Not labelling shutdown procedures for others who might need to isolate the system."]
+    },
+    {
+      "id": "grid-and-regulations", "name": "Grid-Tie, Codes and Inspection", "tier": 4, "requires": ["large-offgrid"], "hours": 20,
+      "summary": "Understand grid-tied systems, local electrical codes and when you must hire a licensed installer.",
+      "steps": ["Read your national code sections on solar PV, such as NEC Article 690 in the US or BS 7671 section 712 in the UK.", "Learn how grid-tied inverters anti-island and why you need utility approval before export, even for small systems.", "Prepare drawings, datasheets and calculations in the format your inspector or distributor requires.", "Know where DIY stops: connection to the consumer unit and any grid-tied work usually require a licensed electrician."],
+      "drills": ["Prepare a complete permit submission pack for a 3kW system, including single-line diagram and equipment datasheets.", "Review a published installation for five code violations and write the correction for each."],
+      "mastery": "You can assemble a permit-ready submission for a grid-tied array and name the exact points where a licensed professional must sign off.",
+      "mistakes": ["Connecting a grid-tie inverter without distributor approval.", "Assuming off-grid rules apply once any link to the mains exists.", "Ignoring insurance requirements after a self-installed system."]
+    },
+    {
+      "id": "teach-and-certify", "name": "Teach, Audit and Certify", "tier": 5, "requires": ["grid-and-regulations"], "hours": 40,
+      "summary": "Lead other builders, audit installs and work toward a recognised qualification such as NABCEP PV Associate or a local MCS route.",
+      "steps": ["Study for a recognised credential such as the NABCEP PV Associate exam or your country's equivalent training scheme.", "Run a weekend workshop where five beginners each wire a bench system with fuses, a controller and a load.", "Audit three friends' systems using a written checklist covering fusing, cable sizing, labelling and battery condition.", "Publish a design with full calculations and photos so others can reproduce it and critique your decisions."],
+      "drills": ["Teach a two-hour session on load audits and sizing, and have every attendee leave with a worked design.", "Complete a mock exam under timed conditions and review every missed question against the code book."],
+      "mastery": "You pass a recognised solar certification or lead a workshop where all attendees build a correctly fused working bench system.",
+      "mistakes": ["Teaching shortcuts that skip fusing or isolation to save time.", "Giving design advice for grid-tied work you are not licensed to perform.", "Not following up to see how students' systems perform after a season."]
+    }
+  ]
+}

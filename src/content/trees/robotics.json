@@ -1,0 +1,181 @@
+{
+  "hobby": "robotics",
+  "nodes": [
+    {
+      "id": "robot-anatomy", "name": "Anatomy of a Robot", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the three loops every robot runs: sense, think, act, and which parts do each job.",
+      "steps": ["Sketch a simple robot and label its sensors, controller, actuators, power source and chassis.", "Take apart a toy or kit robot and trace which wire goes from which sensor to which board.", "Write one sentence describing what your robot senses, decides and does in a single loop.", "Compare an open-loop robot (a timed drive) with a closed-loop robot (a sensor-corrected drive)."],
+      "drills": ["Label 5 household machines (vacuum, printer, drone) as sensors, controller and actuators in 15 minutes.", "Draw a block diagram of a line-following robot from memory, twice."],
+      "mastery": "You can draw a block diagram of any simple robot and explain its sense-think-act loop in under 2 minutes.",
+      "mistakes": ["Thinking the robot is only the code or only the hardware.", "Ignoring the power source until the motors stall.", "Buying parts before deciding what the robot must actually do."]
+    },
+    {
+      "id": "circuits-basics", "name": "Circuit Basics", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Voltage, current, resistance and a breadboard: the electrical foundation under every robot.",
+      "steps": ["Learn Ohm's law and use it to pick a resistor for an LED on a 5 volt supply.", "Build an LED circuit on a solderless breadboard, then add a push button.", "Use a multimeter to measure voltage across a battery and continuity along a wire.", "Check polarity on batteries and capacitors before connecting power, every single time."],
+      "drills": ["Build 3 LED circuits with different resistor values and measure the current in each.", "Probe 10 points on a breadboard circuit with a multimeter and write down the readings."],
+      "mastery": "You can build a working button-and-LED circuit from a schematic and predict its voltage and current within 10 percent.",
+      "mistakes": ["Connecting a battery backwards and cooking a component.", "Forgetting the current-limiting resistor on an LED.", "Measuring current with the meter in parallel and blowing its fuse."]
+    },
+    {
+      "id": "microcontroller-hello", "name": "Your First Microcontroller Program", "tier": 1, "requires": ["circuits-basics"], "hours": 5,
+      "summary": "Get an Arduino-style board running code that blinks lights and reads a button.",
+      "steps": ["Install the Arduino IDE, select your board and port, and upload the Blink example.", "Change the delay values and re-upload to see how timing affects the LED.", "Read a push button with digitalRead and print its state to the Serial Monitor.", "Use a pull-up or pull-down resistor, or INPUT_PULLUP, so the pin never floats."],
+      "drills": ["Make an LED blink in an SOS pattern, then upload it 3 times from a fresh sketch.", "Print a button state to Serial at 9600 baud and count 20 clean presses."],
+      "mastery": "You can write and upload a sketch from scratch that reads a button and controls an LED with no copy-paste.",
+      "mistakes": ["Leaving a button input floating so it reads random noise.", "Choosing the wrong board or port and blaming the code.", "Using delay for everything and freezing the whole program."]
+    },
+    {
+      "id": "dc-motors-driver", "name": "Driving DC Motors", "tier": 1, "requires": ["microcontroller-hello"], "hours": 6,
+      "summary": "Make wheels turn safely using a motor driver, because a microcontroller pin cannot power a motor directly.",
+      "steps": ["Wire a motor driver such as an L298N or TB6612 between the board, the motors and a separate battery pack.", "Join the grounds of the logic supply and motor supply so signals have a common reference.", "Use PWM with analogWrite to set speed and two direction pins to set forward or reverse.", "Add a flyback diode or use a driver with built-in protection to absorb voltage spikes."],
+      "drills": ["Ramp a motor from 0 to full speed and back over 5 seconds, 10 times.", "Drive two wheels forward, turn left, turn right and stop, on a 20 second sequence."],
+      "mastery": "You can drive a two-wheeled chassis in a straight line, a 90 degree turn and a stop using only a driver and PWM.",
+      "mistakes": ["Powering motors from the board's 5 volt pin and resetting it.", "Forgetting a common ground between supplies.", "Mixing up motor leads so the robot spins in circles."]
+    },
+    {
+      "id": "chassis-assembly", "name": "Chassis & Mechanical Assembly", "tier": 1, "requires": ["robot-anatomy"], "hours": 5,
+      "summary": "Put a rolling base together with solid mounting, sensible weight distribution and tidy wiring.",
+      "steps": ["Assemble a two-wheel-plus-caster chassis from a kit, tightening screws with thread-locker on motor mounts.", "Place the battery low and centred so the robot does not tip when braking.", "Route and tie down wires so they cannot catch in wheels or snag on obstacles.", "Wear safety glasses when cutting, drilling or snipping, and deburr any cut edges."],
+      "drills": ["Drive your chassis 2 metres into a soft stop 10 times and check that nothing loosens.", "Re-wire a chassis so every connector is labelled and strain-relieved."],
+      "mastery": "You can build a chassis that survives 20 collisions at half speed with no loose parts or pulled wires.",
+      "mistakes": ["Mounting the battery high so the robot flips on a sharp stop.", "Leaving loose wires near wheels or gears.", "Using stripped screws or no thread-locker so parts rattle free."]
+    },
+    {
+      "id": "sensor-basics", "name": "Reading Sensors", "tier": 2, "requires": ["microcontroller-hello"], "hours": 8,
+      "summary": "Connect and read the sensors robots rely on: distance, light, line, touch and motion.",
+      "steps": ["Read an ultrasonic sensor such as the HC-SR04 by timing its echo pulse and converting to centimetres.", "Read an analogue infrared or light sensor with analogRead and print values across a range.", "Average 5 to 10 readings to smooth noise before making a decision.", "Calibrate by recording values on black, white and open air, then set thresholds from the data."],
+      "drills": ["Measure distance to a wall at 10, 20, 50 and 100 cm and chart the error.", "Log 100 readings from one sensor while standing still and note the spread."],
+      "mastery": "You can read a distance sensor to within 1 cm at 30 cm and explain how you filtered its noise.",
+      "mistakes": ["Trusting a single noisy reading.", "Hard-coding thresholds that fail under different room lighting.", "Pointing ultrasonic sensors at soft or angled surfaces and getting no echo."]
+    },
+    {
+      "id": "obstacle-avoider", "name": "Obstacle Avoiding Robot", "tier": 2, "requires": ["dc-motors-driver", "sensor-basics", "chassis-assembly"], "hours": 10, "partyTrick": 5,
+      "summary": "Combine sensing and driving into a robot that wanders a room without crashing.",
+      "steps": ["Mount a distance sensor facing forward on your chassis and test its range.", "Write a loop: if the distance is under 20 cm stop, back up briefly, turn a random direction, then continue.", "Add a second sensor or a servo-mounted sensor to look left and right before choosing a turn.", "Tune speeds so the robot can stop within its sensor range at full speed."],
+      "drills": ["Let the robot roam a 2 by 2 metre box for 5 minutes and count collisions.", "Place 5 obstacles randomly and time how long it takes to cross the arena."],
+      "mastery": "Your robot roams a cluttered 3 by 3 metre area for 3 minutes without a single collision.",
+      "mistakes": ["Setting the stop distance shorter than the braking distance.", "Making the robot turn the same way every time and getting trapped in corners.", "Running tests on a table with no edge protection."]
+    },
+    {
+      "id": "line-follower", "name": "Line Following", "tier": 2, "requires": ["dc-motors-driver", "sensor-basics"], "hours": 10, "partyTrick": 5,
+      "summary": "Follow a black line using reflectance sensors, your first taste of feedback control.",
+      "steps": ["Mount 2 to 5 infrared reflectance sensors close to the floor, about 3 to 8 mm.", "Calibrate each sensor on black tape and white paper, and store the thresholds.", "Start with simple on-off steering: turn toward the side that sees the line.", "Upgrade to a weighted position value and steer in proportion to how far you are off-centre."],
+      "drills": ["Run an oval track 10 laps and record the lap time each lap.", "Add a sharp 90 degree corner and a gap, and see how many runs succeed out of 10."],
+      "mastery": "Your robot completes 10 consecutive laps of a track with curves and a right-angle corner without leaving the line.",
+      "mistakes": ["Mounting sensors too high so they read ambient light.", "Skipping calibration when the room lighting changes.", "Driving too fast for the control loop to react."]
+    },
+    {
+      "id": "servo-control", "name": "Servos & Arms", "tier": 2, "requires": ["microcontroller-hello", "chassis-assembly"], "hours": 8,
+      "summary": "Position-controlled motion for steering, grippers and pan-tilt heads.",
+      "steps": ["Wire a hobby servo with its own 5 volt supply and a shared ground, then sweep it with the Servo library.", "Find the safe angle limits of your mechanism and clamp commands to them.", "Build a two-servo pan-tilt or a simple gripper and move it through positions smoothly.", "Move in small steps with short delays rather than jumping to the target angle."],
+      "drills": ["Sweep a servo 0 to 180 and back 20 times and listen for buzzing at the end stops.", "Program a gripper to pick up and put down a small block 10 times."],
+      "mastery": "You can run a two-servo arm through a scripted 5-position sequence smoothly and repeatably 10 times.",
+      "mistakes": ["Powering servos from the board and causing brownouts.", "Commanding angles beyond the mechanical limit and stalling the motor.", "Snapping to targets so fast the mechanism shakes."]
+    },
+    {
+      "id": "soldering-skills", "name": "Soldering & Wiring", "tier": 2, "requires": ["circuits-basics"], "hours": 6,
+      "summary": "Make permanent, reliable electrical joints so connections do not fail mid-match.",
+      "steps": ["Tin a clean iron tip at around 330 to 350 C and heat the pad and lead together, then feed in solder.", "Aim for a shiny concave joint, and reflow any grey, balled or cracked joint.", "Use heat-shrink tubing and crimp connectors for wire-to-wire joins, with strain relief.", "Work in ventilated space, wear eye protection, and keep the iron in its stand when not in hand."],
+      "drills": ["Solder 20 through-hole joints on a practice board and inspect each under magnification.", "Make a battery lead with a proper connector and test it with a multimeter."],
+      "mastery": "You can solder 20 joints on a perfboard with zero bridges or cold joints and a continuity check on every one.",
+      "mistakes": ["Applying solder to the iron tip instead of the joint.", "Using too little heat and making cold joints.", "Leaving the iron on a table edge or touching the barrel."]
+    },
+    {
+      "id": "pid-control", "name": "PID Control", "tier": 3, "requires": ["line-follower"], "hours": 14,
+      "summary": "Use proportional, integral and derivative terms to make motion smooth, fast and stable.",
+      "steps": ["Compute error as the target minus the measured value, and drive correction as Kp times error.", "Raise Kp until the robot oscillates, then back off to about half of that value.", "Add Kd to damp oscillation by reacting to the change in error between loops.", "Add a small Ki only if a steady offset remains, and clamp the integral to prevent windup."],
+      "drills": ["Tune a line follower from sloppy to smooth in 10 logged test runs, recording Kp, Kd and lap time.", "Plot error versus time for two different gain sets and compare."],
+      "mastery": "Your tuned controller cuts lap time by at least 20 percent compared to simple on-off steering with no oscillation.",
+      "mistakes": ["Changing all three gains at once.", "Letting the integral term wind up and overshoot.", "Using a loop rate that varies wildly, so the derivative is meaningless."]
+    },
+    {
+      "id": "encoders-odometry", "name": "Encoders & Odometry", "tier": 3, "requires": ["dc-motors-driver", "sensor-basics"], "hours": 12,
+      "summary": "Count wheel rotations to know how far and how fast you have driven.",
+      "steps": ["Attach quadrature encoders and read them with interrupts so no pulses are missed.", "Convert counts to distance using wheel diameter and counts per revolution.", "Run a speed PID loop for each wheel so the robot drives straight regardless of motor differences.", "Estimate position and heading by integrating left and right wheel distances over time."],
+      "drills": ["Drive 2 metres 10 times and record the distance error each time.", "Drive a 1 metre square and measure the gap between start and end."],
+      "mastery": "Your robot drives a 1 metre square and ends within 5 cm of its start point on 8 of 10 runs.",
+      "mistakes": ["Polling encoders in the main loop and missing counts.", "Using the nominal wheel diameter without measuring it.", "Ignoring wheel slip on smooth floors."]
+    },
+    {
+      "id": "pcb-design", "name": "Custom Circuit Boards", "tier": 3, "requires": ["soldering-skills", "microcontroller-hello"], "hours": 14,
+      "summary": "Design your own PCB so the robot's electronics are compact, robust and repeatable.",
+      "steps": ["Draw a schematic in KiCad, assign footprints and run the electrical rules check.", "Lay out the board with short power traces, a ground plane and decoupling capacitors near each chip.", "Export Gerber files and order a small run from a board house.", "Assemble, test power rails with a current-limited supply first, then program the board."],
+      "drills": ["Redesign a breadboard sensor circuit as a PCB and have it fabricated.", "Review your layout against a checklist of 10 common errors before ordering."],
+      "mastery": "You can design, order, assemble and bring up a two-layer board that works on the first or second revision.",
+      "mistakes": ["Wrong footprint size so parts do not fit.", "Skipping decoupling capacitors and getting random resets.", "Powering a new board from a battery with no current limit."]
+    },
+    {
+      "id": "cad-printed-parts", "name": "Designing & 3D Printing Parts", "tier": 3, "requires": ["chassis-assembly"], "hours": 14,
+      "summary": "Model brackets, mounts and enclosures in CAD and print them to fit your robot.",
+      "steps": ["Model a motor bracket in parametric CAD such as Fusion 360 or FreeCAD with measured dimensions.", "Add tolerances of 0.2 to 0.4 mm to holes and mating parts, then print a test fit.", "Orient prints so layers run across the load direction for strength.", "Iterate once or twice, adding fillets and ribs where parts crack."],
+      "drills": ["Print 3 versions of a sensor mount and compare fit and strength.", "Design a battery tray that holds a pack securely through a drop test of 30 cm."],
+      "mastery": "You can design and print a mount that fits first or second try and survives a 1 metre robot crash test.",
+      "mistakes": ["Designing without measuring with calipers.", "Printing with layers aligned to the load and snapping parts.", "Making holes exact size so screws will not enter."]
+    },
+    {
+      "id": "state-machines", "name": "Behaviour & State Machines", "tier": 3, "requires": ["obstacle-avoider", "line-follower"], "hours": 10,
+      "summary": "Structure robot code as clear states and transitions instead of one tangled loop.",
+      "steps": ["List the behaviours your robot needs, such as search, approach, grab and return.", "Write each as a state with explicit entry conditions and exit conditions.", "Replace delay calls with millis-based timers so sensing never stops.", "Add a safe default state that stops motors when something unexpected happens."],
+      "drills": ["Convert an obstacle avoider into a 4-state machine and log every transition for 5 minutes.", "Add a 'stuck' state that triggers after 3 seconds of no movement."],
+      "mastery": "Your robot completes a 4-state mission three times in a row, and you can read its state log to explain any failure.",
+      "mistakes": ["Using blocking delays that make the robot deaf to sensors.", "Allowing two states to fight over the motors.", "Having no fallback state when a sensor fails."]
+    },
+    {
+      "id": "ros-intro", "name": "ROS 2 & Software Architecture", "tier": 4, "requires": ["state-machines", "encoders-odometry"], "hours": 25,
+      "summary": "Use the Robot Operating System to split a robot into nodes that talk over topics and services.",
+      "steps": ["Install ROS 2 on Ubuntu and work through the publisher and subscriber tutorials in Python or C++.", "Write nodes for a sensor, a controller and a motor driver connected through topics.", "Record and replay data with rosbag and visualise it in rviz.", "Run the same code in a simulator such as Gazebo before putting it on hardware."],
+      "drills": ["Build a 3-node pipeline and record a 60 second rosbag, then replay it into your controller.", "Simulate a differential-drive robot and drive it with teleop for 10 minutes."],
+      "mastery": "You can run a ROS 2 robot with at least 4 nodes, record a bag, and reproduce a bug from the recording alone.",
+      "mistakes": ["Putting everything in one giant node.", "Mismatched message types or frame names.", "Testing only on hardware and never in simulation."]
+    },
+    {
+      "id": "slam-navigation", "name": "Mapping & Autonomous Navigation", "tier": 4, "requires": ["ros-intro"], "hours": 30,
+      "summary": "Have a robot build a map of a room, localise itself within it and plan a route to a goal.",
+      "steps": ["Mount a 2D lidar and publish scans with the correct sensor frame offsets.", "Run SLAM Toolbox or Cartographer while driving slowly to build an occupancy grid map.", "Save the map, localise with AMCL and send goals through the Nav2 stack.", "Tune the costmap inflation radius and velocity limits until the robot clears doorways cleanly."],
+      "drills": ["Map a room of 20 square metres and compare against a tape measure on 5 distances.", "Send 10 navigation goals and record how many succeed without human help."],
+      "mastery": "Your robot maps a room and reaches 9 of 10 random goals autonomously, avoiding people who walk in front of it.",
+      "mistakes": ["Driving too fast so scans smear and the map warps.", "Wrong transform tree between lidar and base frame.", "Testing near stairs without cliff sensors or a physical stop."]
+    },
+    {
+      "id": "computer-vision-robot", "name": "Vision & Machine Learning", "tier": 4, "requires": ["state-machines", "encoders-odometry"], "hours": 25,
+      "summary": "Give the robot eyes: detect objects, track targets and estimate where things are.",
+      "steps": ["Use OpenCV to capture camera frames and detect a coloured ball in HSV space.", "Convert the target's pixel position into steering commands with a PID loop.", "Run a small neural network such as a MobileNet detector on a Raspberry Pi or Jetson.", "Collect your own labelled images and fine-tune the model for your robot's actual environment."],
+      "drills": ["Track a ball at 15 or more frames per second and keep it centred for 60 seconds.", "Build a 200-image dataset and measure detection accuracy on 50 held-out images."],
+      "mastery": "Your robot detects and drives to a chosen object from 3 metres with over 90 percent success across 20 trials.",
+      "mistakes": ["Tuning colour thresholds under one light only.", "Training and testing on the same images.", "Ignoring camera latency in the control loop."]
+    },
+    {
+      "id": "competition-robot", "name": "Compete in a Robot Competition", "tier": 4, "requires": ["pid-control", "state-machines", "cad-printed-parts"], "hours": 40,
+      "summary": "Design, build and run a robot to a rulebook and a clock, in events like FIRST, VEX, RoboCup Junior or sumo.",
+      "steps": ["Read the game manual and list every scoring action, size limit and safety rule before designing.", "Prototype the riskiest mechanism first, and set a build freeze date a week before the event.", "Practise full runs under match timing, and record every failure with its cause.", "Bring spares, a tool kit and a pit checklist, and inspect battery and wiring between matches."],
+      "drills": ["Run 20 full practice matches and cut your failure rate to under 10 percent.", "Hold a 30 minute pre-event inspection using the official rules checklist."],
+      "mastery": "You complete a competition event with a robot that passes inspection and finishes every match, with a written post-event review.",
+      "mistakes": ["Building a complex machine with no time to test it.", "Ignoring rule changes or inspection limits until the event.", "Never practising battery swaps and recovery under time pressure."]
+    },
+    {
+      "id": "functional-safety", "name": "Robot Safety & Reliability", "tier": 4, "requires": ["pcb-design", "state-machines"], "hours": 15,
+      "summary": "Make robots fail safe: stop on faults, protect people and survive abuse in the field.",
+      "steps": ["Add a hardware emergency stop that cuts motor power independent of software.", "Add a watchdog timer so a hung program stops the robot instead of leaving motors running.", "Fuse the battery line, use proper wire gauges and add undervoltage cutoff for lithium packs.", "Write a pre-run checklist and test every fault: sensor unplugged, battery low, comms lost."],
+      "drills": ["Pull each sensor cable mid-run and confirm the robot stops within 1 second, 5 times.", "Run a 10 item failure-mode review on your robot and fix the top 3 risks."],
+      "mastery": "You can demonstrate an e-stop, watchdog and low-voltage cutoff, each tested and documented, on your own robot.",
+      "mistakes": ["Relying on a software-only stop.", "Charging lithium batteries unattended or without a fireproof bag.", "Using wire that is too thin for motor stall current."]
+    },
+    {
+      "id": "original-robot-project", "name": "Original Robot Project", "tier": 5, "requires": ["slam-navigation", "computer-vision-robot", "functional-safety"], "hours": 80,
+      "summary": "Conceive, build and document a robot that solves a real problem you chose, from mechanics to autonomy.",
+      "steps": ["Write a one-page spec with measurable goals such as payload, runtime, accuracy and cost.", "Integrate mechanics, power, custom electronics, perception and planning, with weekly integration tests.", "Run at least 50 hours of logged testing, track failures and fix root causes, not symptoms.", "Publish build files, code and a video, and ask others to build or test your design."],
+      "drills": ["Do a 2 hour endurance test and log every fault.", "Present a 10 minute design review to peers and address their top 3 critiques."],
+      "mastery": "You deliver a documented robot that meets its written spec in a public demonstration, with open build files others can reproduce.",
+      "mistakes": ["Starting with no measurable goals.", "Leaving integration until the last month.", "Keeping the design undocumented so nobody, including you, can repair it."]
+    },
+    {
+      "id": "mentor-robotics", "name": "Mentor & Teach Robotics", "tier": 5, "requires": ["competition-robot", "functional-safety"], "hours": 40,
+      "summary": "Pass your skills on by coaching a team or running workshops, which is the surest test of understanding.",
+      "steps": ["Plan a 6 session curriculum that takes beginners from blinking an LED to a moving robot.", "Teach with hands-on builds in small groups and let learners debug their own mistakes first.", "Set shop rules for soldering, batteries and tools, and enforce them consistently.", "Collect feedback after each session and revise the next one."],
+      "drills": ["Run a 90 minute workshop for 5 beginners and record how many finish a working build.", "Coach a team through one full competition season."],
+      "mastery": "You lead a group of beginners to build working robots, and at least 80 percent can explain their own sense-think-act loop afterwards.",
+      "mistakes": ["Fixing learners' robots for them instead of guiding.", "Skipping safety briefings to save time.", "Assuming every learner has the same electronics background."]
+    }
+  ]
+}

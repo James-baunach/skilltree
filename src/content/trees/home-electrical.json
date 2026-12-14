@@ -1,0 +1,117 @@
+{
+  "hobby": "home-electrical",
+  "nodes": [
+    {
+      "id": "safe-isolation", "name": "Safe Isolation Procedure", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the only routine that makes electrical work safe: isolate, lock off, prove dead, then work.",
+      "steps": ["Identify the circuit at the consumer unit, switch it off and fit a lock-off device with a tag so nobody can restore it.", "Test your two-pole voltage tester on a known live source such as a working socket before using it.", "Prove the circuit dead at the point of work, testing line to neutral, line to earth and neutral to earth.", "Re-test your tester on the known live source afterwards, to be sure it did not fail during the check."],
+      "drills": ["Run through the isolate, lock, prove, re-prove cycle on three circuits, speaking each step aloud.", "Time your full safe isolation routine until it takes under four minutes without skipped steps."],
+      "mastery": "You perform the full prove-test-prove routine on three different circuits without missing a step.",
+      "mistakes": ["Trusting a non-contact voltage pen alone to say a wire is dead.", "Assuming a switched-off light switch has isolated the fitting.", "Working without a lock-off and having someone switch the circuit back on."]
+    },
+    {
+      "id": "know-your-board", "name": "Consumer Unit and Circuits", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand what each breaker, RCD and circuit in your home does, without opening anything live.",
+      "steps": ["With the cover on, read the labels on each MCB or breaker and note its rating, such as 6A lighting or 32A ring final.", "Learn what an RCD does, and press its test button monthly to confirm it trips within the expected time.", "Map every circuit by switching breakers off one by one and noting which lights and sockets lose power.", "Look for old fuse boards, rewirable fuses or cracked cover plates and note them for an electrician to assess."],
+      "drills": ["Draw a floor plan with each room's lighting and socket circuit marked and labelled.", "Test every RCD in the home and record the trip result and date."],
+      "mastery": "You produce an accurate circuit chart for your home that an electrician can verify, including the rating of every protective device.",
+      "mistakes": ["Opening the consumer unit cover with the supply live.", "Replacing a tripping breaker with a larger one to stop the nuisance.", "Never testing the RCD and finding out it is stuck during a fault."]
+    },
+    {
+      "id": "tools-and-testers", "name": "Tools and Test Equipment", "tier": 1, "requires": ["safe-isolation"], "hours": 2,
+      "summary": "Assemble the proper insulated tools and a two-pole tester for safe home electrical jobs.",
+      "steps": ["Buy VDE-rated insulated screwdrivers, side cutters and pliers rated for 1000V, and a good wire stripper.", "Get a GS38-style two-pole voltage tester with fused probes, plus a basic multimeter for continuity checks.", "Add a socket tester plug, which shows live, neutral and earth wiring faults from the outlet.", "Keep spare lugs, ferrules, terminal blocks and insulating tape in a small tool bag so you are not improvising."],
+      "drills": ["Use the socket tester on every socket in your home and log any fault indications.", "Measure the resistance of three known cables on the multimeter continuity setting and record readings."],
+      "mastery": "You can check a socket for correct polarity and earth with a plug-in tester and a two-pole tester in under two minutes.",
+      "mistakes": ["Using a cheap uninsulated screwdriver near live parts.", "Relying on a continuity test to prove a circuit is dead.", "Using worn leads on a test meter with cracked insulation."]
+    },
+    {
+      "id": "wire-and-cable", "name": "Cables, Colours and Connections", "tier": 1, "requires": ["know-your-board"], "hours": 3,
+      "summary": "Read cable types and colours, and learn to terminate wires properly in screw and lever connectors.",
+      "steps": ["Learn your region's colour code, such as brown live, blue neutral and green-yellow earth in the UK, and black, white and green in the US.", "Strip insulation to the exact length shown on the terminal, without nicking the copper conductor.", "Tighten screw terminals firmly and tug each wire to confirm it will not pull out.", "Use sleeves on bare earth conductors and never leave bare copper exposed outside the terminal."],
+      "drills": ["Terminate 20 wire ends in a practice socket and lighting rose on a bench, tug testing each one.", "Practise stripping 2.5mm cable ten times, checking under a bright light for any nicked strands."],
+      "mastery": "You terminate 20 conductors on a bench with no nicks, no exposed copper and all passing a firm tug test.",
+      "mistakes": ["Nicking conductors with a strip tool, leaving a weak point that overheats.", "Trapping insulation under the screw instead of bare copper.", "Mixing up live and neutral colours on old and new wiring."]
+    },
+    {
+      "id": "swap-light-fitting", "name": "Replace a Ceiling Light", "tier": 2, "requires": ["safe-isolation", "tools-and-testers", "wire-and-cable"], "hours": 3,
+      "summary": "Swap a ceiling rose or pendant light safely, the most common first DIY electrical job.",
+      "steps": ["Isolate and prove dead, then photograph the existing connections before disconnecting anything.", "Identify loop-in wiring with several cables and label each, or use a junction box when connections are crowded.", "Connect the new fitting using screw or lever terminals, keeping earth connected and sleeved.", "Check the fitting's weight rating, secure it to a joist or suitable bracket and test with the lamp and switch."],
+      "drills": ["Replace a pendant on a practice board three times, timing yourself and aiming for under 30 minutes.", "Photograph, label and then rebuild a loop-in rose from your own reference photo."],
+      "mastery": "You fit a ceiling light so it works from the switch, with all connections secure and earth proven by test.",
+      "mistakes": ["Skipping the earth on a metal fitting.", "Hanging a heavy fitting from the rose alone instead of a joist.", "Forgetting to check whether the cable is old rubber or fabric insulated."]
+    },
+    {
+      "id": "swap-socket-switch", "name": "Replace Sockets and Switches", "tier": 2, "requires": ["swap-light-fitting"], "hours": 3,
+      "summary": "Replace a faceplate, socket or switch with correct connections and a tidy back box.",
+      "steps": ["Isolate the circuit, prove dead, unscrew the faceplate and photograph the wiring before removing any wires.", "Check the cable insulation for brittleness or heat damage and the back box for scorch marks.", "Connect each wire to the matching terminal, fold the cable neatly and refit the faceplate without trapping any conductor.", "Test with a socket tester and the RCD test button before telling anyone the circuit is back in use."],
+      "drills": ["Replace five sockets or switches on a test board and perform a plug-in tester check each time.", "Time yourself replacing one socket from isolation to restored supply and aim for under 20 minutes."],
+      "mastery": "You swap a socket and the tester shows correct wiring with RCD trip within the expected time.",
+      "mistakes": ["Pinching a conductor between faceplate and back box.", "Swapping live and neutral on a one-way switch.", "Ignoring signs of overheating, such as brown insulation, at the old socket."]
+    },
+    {
+      "id": "fit-extractor-fan", "name": "Fit an Extractor Fan or Doorbell", "tier": 2, "requires": ["swap-light-fitting"], "hours": 4,
+      "summary": "Wire a small fused appliance such as a bathroom fan or low-voltage doorbell, practising switched live and fused spur work.",
+      "steps": ["Isolate and prove dead, then check whether the fan needs a switched live, a permanent live for an overrun timer, or a fused connection unit.", "Cut the wall or ceiling hole with a hole saw after scanning for pipes and cables, and fit the duct with a slight fall outward.", "Connect through a fused connection unit with the fuse rating the fan maker states, usually 3A, and keep wires sleeved and earthed.", "Run the fan, check airflow with a tissue held to the grille and listen for rattles from loose fixings."],
+      "drills": ["Wire a fan on a test board with a timer overrun and check the delay with a stopwatch.", "Install a low-voltage doorbell transformer and push button, then measure the secondary voltage with a meter."],
+      "mastery": "You fit a fan or doorbell that runs on its own circuit settings, with correct fuse, earth and a verified overrun time.",
+      "mistakes": ["Fitting a 13A fuse in a unit that should have a 3A fuse.", "Pointing the duct so condensation runs back into the fan.", "Cutting the hole before checking for hidden pipes and cables."]
+    },
+    {
+      "id": "circuit-theory", "name": "Circuits, Loads and Protection", "tier": 2, "requires": ["know-your-board", "wire-and-cable"], "hours": 4,
+      "summary": "Understand ring finals, radials, cable ratings and how protective devices match to the load.",
+      "steps": ["Learn the difference between a ring final circuit and a radial circuit, and why each uses particular cable sizes.", "Match cable size to breaker rating, such as 1.5mm for lighting at 6A and 2.5mm for sockets at 20A or 32A.", "Study voltage drop, and why long runs need larger cable even when the load is below the breaker rating.", "Understand earth fault loop impedance and why it ensures the breaker trips fast enough in a fault."],
+      "drills": ["Calculate the maximum length for a 2.5mm cable at 20A with a 3 percent drop and check against a table.", "Draw a ring final and a radial circuit and mark where each socket sits on it."],
+      "mastery": "You can explain to a peer why a particular cable and breaker pairing is correct and work out a simple voltage drop.",
+      "mistakes": ["Assuming a bigger breaker means more capacity without changing the cable.", "Spurs added to a ring without understanding the maximum number allowed.", "Ignoring that bundled or insulated cables carry less current."]
+    },
+    {
+      "id": "extra-sockets-and-spurs", "name": "Add a Spur or Extra Socket", "tier": 3, "requires": ["circuit-theory", "swap-socket-switch"], "hours": 8,
+      "summary": "Extend an existing circuit with a fused spur or additional socket, only where local rules allow DIY work.",
+      "steps": ["Check your country's rules, because adding a circuit or extending one often needs notification or an electrician's sign-off.", "Choose the connection point, checking the existing cable condition and the number of spurs already on the ring.", "Route cable in safe zones, using conduit or protective plates behind plaster and fitting RCD protection for new sockets.", "Test earth continuity, insulation resistance and polarity with a proper instrument, or have a registered electrician certify it."],
+      "drills": ["Plan three spur additions on paper and check the safe zones and cable lengths against the standard.", "Practise cable routing and clipping on a test board before touching a real house."],
+      "mastery": "You plan a spur extension with correct cable, protection and zones, and can name the tests needed before energising.",
+      "mistakes": ["Running cable diagonally through plaster where nails could hit it.", "Adding a spur to a spur, which the rules forbid.", "Energising without testing insulation resistance and earth continuity."]
+    },
+    {
+      "id": "fault-finding", "name": "Fault Finding Without Danger", "tier": 3, "requires": ["circuit-theory", "tools-and-testers"], "hours": 6,
+      "summary": "Find why a breaker trips or a socket is dead using a structured isolation and testing approach.",
+      "steps": ["Note the symptoms, which breaker trips, when, and whether it trips on load, on switch-on or immediately on reset.", "Unplug all appliances and see if the trip persists, since faulty devices cause many nuisance trips.", "Isolate sections of the circuit and use a multimeter to find which part has low insulation or a short.", "Stop and call an electrician at any sign of burning, buzzing, scorching or when the cause is not found."],
+      "drills": ["Diagnose three simulated faults on a practice board: open circuit, short and swapped neutral.", "Write a flow chart for a tripping RCD and test it on a friend's problem scenario."],
+      "mastery": "You identify the cause in three simulated faults using only isolation and a meter, with no live probing.",
+      "mistakes": ["Resetting a tripping breaker repeatedly instead of investigating.", "Probing live terminals with a multimeter instead of isolating first.", "Ignoring a warm plug or a smell of burning."]
+    },
+    {
+      "id": "outdoor-and-wet-areas", "name": "Bathrooms and Outdoor Circuits", "tier": 3, "requires": ["extra-sockets-and-spurs"], "hours": 6,
+      "summary": "Learn the stricter rules for zones near water and for outdoor wiring, where mistakes are most dangerous.",
+      "steps": ["Learn bathroom zones 0, 1 and 2 and which IP ratings are required for fittings in each one.", "Use RCD protection of 30mA on all outdoor sockets and in bathrooms, and outdoor-rated cable and glands.", "Know that garden outlets, buried cable and electric vehicle chargers are generally notifiable work in many regions.", "Seal enclosures with the correct grommets and inspect gaskets every year for cracks."],
+      "drills": ["Draw the bathroom zone diagram for your own bathroom and note each fitting's IP rating.", "Check every outdoor outlet and fitting on your property for gaskets, cracks and RCD protection."],
+      "mastery": "You can identify the zones in a bathroom and name the minimum protection and IP rating for each fitting.",
+      "mistakes": ["Fitting an indoor-rated light in a shower zone.", "Using ordinary extension leads outdoors through a wet door gap.", "Burying cable without armour or protective conduit."]
+    },
+    {
+      "id": "testing-and-certification", "name": "Testing, Inspection and Certificates", "tier": 4, "requires": ["fault-finding", "outdoor-and-wet-areas"], "hours": 20,
+      "summary": "Understand formal testing, including insulation resistance, earth loop impedance, and the paperwork behind a safe install.",
+      "steps": ["Learn the order of tests: continuity of protective conductors, ring continuity, insulation resistance, polarity, earth fault loop impedance and RCD times.", "Use a calibrated multifunction tester or watch a qualified electrician record the readings step by step.", "Learn to read an Electrical Installation Condition Report and its code classifications such as C1, C2 and C3.", "Record results on a schedule of test results and keep copies for resale and insurance."],
+      "drills": ["Shadow a registered electrician for one inspection and record the values and observations in a notebook.", "Practise reading three sample EICR reports and rank the faults by urgency."],
+      "mastery": "You can interpret an EICR and explain what each test proves and what a failing value means in practice.",
+      "mistakes": ["Testing insulation resistance with electronics still plugged in.", "Treating C3 advisory items as if they were dangerous faults.", "Skipping paperwork, which can invalidate home insurance."]
+    },
+    {
+      "id": "consumer-unit-upgrade-knowledge", "name": "Consumer Unit Replacement Knowledge", "tier": 4, "requires": ["testing-and-certification"], "hours": 12,
+      "summary": "Understand what happens when a consumer unit is replaced so you can brief, specify and check a registered installer.",
+      "steps": ["Learn the benefits of RCBO protection, metal enclosures, surge protection and the importance of main bonding.", "Prepare a clear circuit list and photograph the existing board so the installer starts with accurate information.", "Review the installer's quote for circuit breaker types, tests, certificate and building notification.", "Check the completion paperwork, including the Electrical Installation Certificate and test schedule."],
+      "drills": ["Write a brief for a consumer unit replacement listing every circuit, its load and any special requirements.", "Compare three quotes against your brief and mark what each includes and omits."],
+      "mastery": "You can supply a complete brief and verify the paperwork for a consumer unit change performed by a registered electrician.",
+      "mistakes": ["Choosing a quote that omits testing and certification.", "Attempting a consumer unit swap without supply isolation by the network operator.", "Accepting a board with no surge protection where required."]
+    },
+    {
+      "id": "electrical-mentor", "name": "Mentor and Know the Limits", "tier": 5, "requires": ["consumer-unit-upgrade-knowledge"], "hours": 30,
+      "summary": "Help others do safe small jobs, and know when to stop, with a path toward formal qualification.",
+      "steps": ["Consider a formal route such as a City and Guilds 2392 or 2365 course, or a local electrician's apprenticeship scheme.", "Teach a friend safe isolation, tester use and a sensible limit list before supervising a simple switch or light swap.", "Write a short checklist for your family covering RCD testing, warning signs and the rule that burning smells mean call a professional.", "Review your own past jobs once a year, retesting sockets and checking terminals for heat marks or loose connections."],
+      "drills": ["Run a one-hour session teaching a beginner safe isolation, with them performing the prove-dead steps themselves.", "Revisit three previous jobs and retest each, recording any change."],
+      "mastery": "You can teach safe isolation to a beginner who then performs it correctly, and you can list every job you would refuse to do yourself.",
+      "mistakes": ["Supervising work beyond your own competence.", "Treating a DIY certificate as the same thing as legal sign-off.", "Skipping annual retests because everything worked last time."]
+    }
+  ]
+}

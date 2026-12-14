@@ -1,0 +1,117 @@
+{
+  "hobby": "koi-ponds",
+  "nodes": [
+    {
+      "id": "pond-planning", "name": "Planning and Legal Checks", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Size, depth and position decide whether a pond thrives. A bad site is costly to fix, so plan before you dig.",
+      "steps": ["Choose a spot with partial shade, away from overhanging trees that drop leaves, and away from buried pipes and cables.", "Plan for at least 1,000 gallons or 4,000 litres and a depth of 1 metre or more, since koi grow large and need stable temperatures.", "Check local rules on pond depth, fencing and planning permission, and call your utility locator before digging.", "Think about child and pet safety, and plan a cover, fence or shelf design to reduce drowning risk."],
+      "drills": ["Mark out a pond shape with a hose or rope and look at it from the house and garden for a week.", "Work out volume from length, width and average depth and convert it into litres and gallons."],
+      "mastery": "You can present a written plan with the volume, depth, site, permit status and a safety measure, and it fits your local rules.",
+      "mistakes": ["Building a pond too small and shallow for koi.", "Digging without locating buried services.", "Placing it right under a tree where leaves foul the water."]
+    },
+    {
+      "id": "water-chemistry", "name": "Water Chemistry Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Koi live or die by water quality. Ammonia, nitrite, nitrate, pH and KH each tell part of the story, and a test kit is your most important tool.",
+      "steps": ["Buy a liquid test kit that reads ammonia, nitrite, nitrate, pH and KH, and learn how to take a sample from mid-depth.", "Learn the nitrogen cycle: fish waste becomes ammonia, bacteria turn it into nitrite and then into nitrate, and plants and water changes remove it.", "Aim for zero ammonia, zero nitrite, nitrate under 40 ppm, pH between 7.0 and 8.5 and KH above 100 ppm.", "Treat tap water with a dechlorinator, since chlorine and chloramine can kill fish and filter bacteria."],
+      "drills": ["Test tap water and a bucket of water that has sat out overnight, then compare the readings.", "Log pH, KH and temperature on 7 successive mornings and note any swings."],
+      "mastery": "You can run a full water test in 10 minutes and explain what each result means and what to do if it is off.",
+      "mistakes": ["Using test strips alone without checking them against liquid tests.", "Adding tap water without dechlorinator.", "Ignoring KH, which stops pH from crashing."]
+    },
+    {
+      "id": "pond-construction", "name": "Building the Pond", "tier": 1, "requires": ["pond-planning"], "hours": 25,
+      "summary": "A good pond has steep sides, a deep centre and a bottom drain, with a strong liner. Careful digging and levelling saves years of trouble.",
+      "steps": ["Dig with a level rim and a gently sloping bottom toward a bottom drain, with steep sides rather than shallow shelves that let herons wade in.", "Lay underlay and then an EPDM or similar liner with plenty of overlap, and fold corners neatly.", "Fit a bottom drain and skimmer if the design needs them, using proper bulkhead fittings and following the manufacturer's directions.", "Have an electrician or use a qualified person for any mains power, with a residual current device on every outdoor socket."],
+      "drills": ["Check the rim is level with a long board and spirit level at 8 points around the pond.", "Fill a test section of liner with a garden hose and look for leaks over 24 hours."],
+      "mastery": "You can show a finished pond with a level rim, no leaks over 48 hours and all electrics on a residual current device.",
+      "mistakes": ["Skipping underlay and letting stones puncture the liner.", "Mixing mains electrics and water without an RCD.", "Making the rim uneven so water spills on one side."]
+    },
+    {
+      "id": "filtration", "name": "Filtration and Circulation", "tier": 2, "requires": ["water-chemistry", "pond-construction"], "hours": 20,
+      "summary": "Mechanical and biological filtration remove solids and convert ammonia. Getting flow and filter size right keeps the water clear and the fish healthy.",
+      "steps": ["Size the pump to turn the full volume of the pond over about once every hour and size the biofilter for your expected stock.", "Use mechanical filtration, such as a settlement chamber or a vortex, to catch solids before they enter the biofilter.", "Use a biofilter media with plenty of surface area, such as K1 or brushes, and keep it running continuously.", "Add a UV clarifier if green water persists, and clean mechanical media often but biological media only gently in pond water."],
+      "drills": ["Time how long it takes the pump to fill a 20 litre bucket and compute litres per hour and turnover time.", "Clean one mechanical stage weekly for a month and log how the water clarity changes."],
+      "mastery": "You can run a pond whose water stays clear for a month with ammonia and nitrite at zero, and you can explain each stage of your filter.",
+      "mistakes": ["Switching the pump off overnight, which kills filter bacteria.", "Washing biological media in tap water.", "Buying a filter rated for far fewer fish than you will keep."]
+    },
+    {
+      "id": "cycling-and-stocking", "name": "Cycling and Adding Fish", "tier": 2, "requires": ["filtration"], "hours": 15,
+      "summary": "A new pond needs weeks to grow bacteria before fish go in. Stocking slowly keeps ammonia low and protects fish from stress.",
+      "steps": ["Fill with dechlorinated water and run the filter for 4 to 6 weeks while adding a source of ammonia or a bacterial starter.", "Test every two days and wait until ammonia and nitrite both read zero with nitrate present.", "Add a few small, healthy koi at first, with a plan of about one fish per 1,000 litres per metre of fish length being a cautious guide.", "Float the bag for 20 minutes and mix pond water in slowly, since temperature and chemistry changes shock fish."],
+      "drills": ["Log ammonia, nitrite and nitrate every two days for the whole cycling period and chart the peaks.", "Practise acclimation using a bucket and a small container of water, mixing pond water in steps."],
+      "mastery": "You can cycle a pond to zero ammonia and zero nitrite and add your first fish with no losses in the first month.",
+      "mistakes": ["Adding a full stock of fish on day one.", "Ignoring ammonia spikes after a new fish arrives.", "Pouring the bag water into the pond, which can carry disease."]
+    },
+    {
+      "id": "feeding", "name": "Feeding and Seasons", "tier": 2, "requires": ["cycling-and-stocking"], "hours": 15,
+      "summary": "What and how much you feed depends on water temperature. Good feeding grows healthy fish, and overfeeding is the main cause of poor water.",
+      "steps": ["Feed a quality pellet with a protein content that matches the season, such as a high-protein summer food and a wheatgerm food in spring and autumn.", "Feed only what the fish eat in 2 to 3 minutes, a few times a day in warm weather.", "Cut feeding below about 12 degrees Celsius and stop completely under 8 degrees, when fish cannot digest it.", "Store food in a cool, dry place and use it within a few months of opening."],
+      "drills": ["Weigh a daily ration for a week and compare to a 1 to 2 percent of fish body weight rule.", "Watch the fish for 3 minutes at each feed and adjust the amount if food is left over."],
+      "mastery": "You can set a seasonal feeding plan with temperature thresholds and keep nitrate under 40 ppm for a month.",
+      "mistakes": ["Feeding in cold water when koi cannot digest.", "Overfeeding because the fish beg.", "Using cheap food with a lot of filler."]
+    },
+    {
+      "id": "plants-and-wildlife", "name": "Plants, Predators and Wildlife", "tier": 2, "requires": ["pond-construction"], "hours": 10,
+      "summary": "Plants shade the water and use up nutrients, but koi eat and dig them. Predators such as herons and cats are the other big threat.",
+      "steps": ["Keep plants like water lilies in baskets with gravel to stop koi digging, and use marginal plants in a separate planted filter.", "Check that any plant is not an invasive species banned in your area, and never release pond plants into the wild.", "Protect against herons with netting, a deep steep-sided design and a sheltered hiding spot for fish.", "Stop cats and raccoons with fencing, and check any pest repellent is safe for fish."],
+      "drills": ["Pot up 3 lilies in baskets and cover the soil with gravel and check them after a month.", "Walk the pond at dawn and dusk for a week and note any visiting animals."],
+      "mastery": "You can show a planted pond with covered baskets and a predator defence, and no fish losses over a full season.",
+      "mistakes": ["Planting directly in soil on the pond floor.", "Releasing unwanted plants into rivers.", "Ignoring herons until fish go missing."]
+    },
+    {
+      "id": "water-changes-routine", "name": "Maintenance Routine and Logbook", "tier": 2, "requires": ["filtration"], "hours": 12,
+      "summary": "Steady habits beat emergency fixes. A weekly schedule with a logbook shows trends in water quality before fish show symptoms.",
+      "steps": ["Change 10 percent of the pond water weekly with dechlorinated water of similar temperature, using a hose with a flow regulator.", "Clean the skimmer basket and mechanical stage every week, and rinse biological media gently in pond water monthly.", "Record temperature, ammonia, nitrite, nitrate, pH, KH and any unusual fish behaviour in a notebook or spreadsheet.", "Check pump flow and electrics each month, keeping the residual current device tested using its test button."],
+      "drills": ["Follow the weekly routine for 6 weeks and chart nitrate against each water change.", "Time a full cleaning of skimmer and mechanical filter and aim to finish in under 30 minutes."],
+      "mastery": "You can show a 6-week logbook with every test recorded and nitrate steady under 40 ppm.",
+      "mistakes": ["Changing a large portion of the water at once with a different temperature.", "Skipping logs so slow trends go unseen.", "Never testing the residual current device."]
+    },
+    {
+      "id": "health-and-quarantine", "name": "Quarantine and Fish Health", "tier": 3, "requires": ["cycling-and-stocking", "feeding"], "hours": 20,
+      "summary": "Most koi problems come from new fish or bad water. A quarantine tank and a calm routine for checking symptoms prevent most losses.",
+      "steps": ["Set up a separate quarantine tank with filtration and keep every new fish there for at least 4 weeks.", "Check fish for flashing, clamped fins, white spots, red patches and lethargy, and take a skin scrape under a microscope if you can.", "Test water first, since poor water causes many symptoms, then treat with the correct medication, following label doses exactly.", "Seek a vet experienced with fish for serious cases, and never mix medicines."],
+      "drills": ["Observe each fish for 5 minutes a day for a week and log breathing rate and behaviour.", "Set up a mock quarantine tank, cycle it and check it is ready before the next purchase."],
+      "mastery": "You can run a 4-week quarantine for a new fish with clean water throughout and name the common signs of parasites and bacterial disease.",
+      "mistakes": ["Adding new fish straight to the pond.", "Medicating without testing water first.", "Overdosing medicine and harming the filter."]
+    },
+    {
+      "id": "seasonal-care", "name": "Winter and Summer Management", "tier": 3, "requires": ["feeding", "plants-and-wildlife"], "hours": 15,
+      "summary": "Temperature swings test a pond. Ice, heat and oxygen shortages are the main seasonal threats, and each has a clear fix.",
+      "steps": ["Keep a hole open in winter ice using a floating heater or air pump, and never smash ice since the shock hurts the fish.", "Add extra aeration in summer with air stones or a waterfall, since warm water holds less oxygen.", "Shade part of the pond with plants or a sail, and top up with dechlorinated water in heat waves.", "Clear autumn leaves with a net and cover the pond if needed so rotting leaves do not foul the water."],
+      "drills": ["Measure surface and bottom temperature at dawn and mid-afternoon for 10 days in summer.", "Set up and test an air pump and stone before the first frost."],
+      "mastery": "You can carry a pond through a full winter and summer with no fish losses and oxygen kept up in hot weather.",
+      "mistakes": ["Smashing ice with a hammer.", "Skipping aeration on hot, still nights.", "Letting autumn leaves rot in the pond."]
+    },
+    {
+      "id": "handling-and-transport", "name": "Netting, Handling and Transport", "tier": 3, "requires": ["health-and-quarantine"], "hours": 10,
+      "summary": "Koi are strong but easily damaged when caught badly. Safe netting, bagging and moving protects their slime coat and your back.",
+      "steps": ["Use a soft knotless koi net or a sock net, and herd the fish gently into a corner rather than chasing them around.", "Wet your hands and any sheet before touching a fish, and support the belly while holding it still, head slightly down.", "Bag fish in a third water and two thirds oxygen, double-bagged inside a box, and keep them cool and dark during transport.", "Lift heavy fish in a stretcher or a bucket, using two people for fish over 60 cm, and watch your footing near the pond edge."],
+      "drills": ["Practise netting a single fish from a 1,000 litre pond in under 2 minutes without it jumping.", "Bag and seal a practice load with water only and check the bag holds with no leaks for an hour."],
+      "mastery": "You can net, examine and bag a koi in under 5 minutes with no scale loss or jumping.",
+      "mistakes": ["Chasing fish round the pond until they are exhausted.", "Handling with dry hands.", "Overfilling transport bags with air only."]
+    },
+    {
+      "id": "koi-varieties", "name": "Koi Varieties and Quality", "tier": 3, "requires": ["health-and-quarantine"], "hours": 20,
+      "summary": "Japanese varieties such as Kohaku, Sanke and Showa are judged on body, skin and pattern. Knowing them helps you buy well and appreciate what you keep.",
+      "steps": ["Learn the main groups: Kohaku, Sanke, Showa, Utsuri, Bekko, Asagi, Shusui and Ogon, and what colour patterns define each.", "Study the judging criteria of body shape, skin quality, pattern balance and swimming deportment.", "Visit koi dealers and shows, ask about the breeder and age, and watch the fish swim in a viewing tank.", "Buy from reputable dealers and ask about health history and quarantine."],
+      "drills": ["Photograph 10 koi at a dealer or show and write the variety and your quality notes for each.", "Compare two Kohaku of the same size and write what makes one better balanced."],
+      "mastery": "You can name 8 varieties on sight and justify a purchase using body, skin and pattern.",
+      "mistakes": ["Buying on price alone from an unknown source.", "Ignoring body shape in favour of bright colour.", "Not asking where the fish was quarantined."]
+    },
+    {
+      "id": "breeding-and-growout", "name": "Breeding and Grow-out", "tier": 4, "requires": ["koi-varieties", "seasonal-care"], "hours": 40,
+      "summary": "Spawning koi and raising the fry is a project in itself. Culling and grow-out teach you pattern selection and demanding water management.",
+      "steps": ["Choose a healthy pair or trio and condition them with high-protein food as the water warms to about 20 degrees.", "Provide spawning brushes in a separate tank and remove the adults after spawning, since they eat eggs.", "Feed fry with infusoria or powdered food, then brine shrimp and finely crushed pellets, with careful daily water changes.", "Cull weak or deformed fry humanely and in stages, and plan the space for those that remain."],
+      "drills": ["Run a trial spawning with 100 eggs and note the hatch rate and survival at 2 weeks.", "Sort grow-out fish into size groups every 2 weeks to prevent bullying."],
+      "mastery": "You can raise a spawn to 3 months with at least 50 healthy fry and a written plan for how many fish you can house.",
+      "mistakes": ["Not planning space for hundreds of fry.", "Leaving adults with the eggs.", "Overfeeding fry and fouling the water."]
+    },
+    {
+      "id": "show-and-judging", "name": "Showing and Judging", "tier": 5, "requires": ["breeding-and-growout"], "hours": 40,
+      "summary": "A master can prepare fish for competition, understand the judging system and teach others. It combines husbandry, aesthetic judgement and community.",
+      "steps": ["Join a national koi society or local club and learn the show classes and size categories for your area.", "Prepare show fish with excellent water, stable diet, good growth and gentle handling in the weeks before a show.", "Transport fish in oxygenated bags inside insulated boxes and quarantine them again on return.", "Complete a judge training programme with your society and study under experienced judges."],
+      "drills": ["Enter one local show with at least two fish and record the judges' feedback.", "Judge a set of 10 fish privately and compare your ranking to an experienced judge."],
+      "mastery": "You can prepare and enter fish in a sanctioned show and place a set of fish in the same order as an experienced judge in at least 7 of 10 cases.",
+      "mistakes": ["Bringing show fish back without a quarantine period.", "Overhandling fish before judging.", "Ignoring feedback because the fish is a favourite."]
+    }
+  ]
+}

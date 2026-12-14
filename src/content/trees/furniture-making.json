@@ -1,0 +1,117 @@
+{
+  "hobby": "furniture-making",
+  "nodes": [
+    {
+      "id": "wood-and-grain", "name": "Wood, Grain and Movement", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Understand hardwoods, grain direction and seasonal movement, the foundation of every joint that will not fail later.",
+      "steps": ["Learn to read long grain, end grain and quartersawn versus flatsawn boards, and sketch how each cuts.", "Check moisture content with a pin meter and let boards acclimatise in your shop for two weeks before use.", "Compare oak, maple, walnut and cherry for hardness, workability and price at a lumber yard.", "Plan so that tabletop movement across the grain of about 3 mm per 300 mm can happen without cracking."],
+      "drills": ["Plane a board with the grain, then against it, and note the tear-out difference.", "Measure five boards with a moisture meter and record readings."],
+      "mastery": "You can select boards, read the grain to plan every cut and explain how a tabletop will move across the seasons.",
+      "mistakes": ["Using wet wood that shrinks after assembly.", "Gluing a solid top rigidly to its base.", "Planing against the grain and tearing the surface."]
+    },
+    {
+      "id": "shop-safety-setup", "name": "Shop Safety and Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Build a safe, organised workshop with good dust control, lighting and a solid workbench before you cut any joinery.",
+      "steps": ["Wear safety glasses, hearing protection and a dust mask, and tie back hair and loose clothing near machines.", "Fit a dust collector or shop vacuum to the saw and sander, since hardwood dust is a respiratory hazard.", "Build or buy a bench at about wrist height with a face vice and bench dogs for holding work.", "Keep a fire extinguisher and first aid kit in reach and never work tired or rushed."],
+      "drills": ["Run a ten point safety audit of your shop and fix every item.", "Practise a lockout of each machine's power before changing blades."],
+      "mastery": "You can run a full safety check of your shop in ten minutes and your bench holds a board rock steady while you plane it.",
+      "mistakes": ["Reaching over a spinning blade.", "Working without hearing protection.", "Letting offcuts pile up around the saw."]
+    },
+    {
+      "id": "measure-mark-saw", "name": "Measuring, Marking and Sawing", "tier": 1, "requires": ["shop-safety-setup"], "hours": 8,
+      "summary": "Mark accurately with knife and square, then saw to the line by hand and by machine.",
+      "steps": ["Use a marking knife and a try square to scribe crisp lines across the grain, with a marking gauge for parallel lines.", "Saw to the waste side of the line with a handsaw, starting on the back corner with light strokes.", "Check squareness of cuts against a combination square and trim with a shoulder plane.", "Cut identical parts together with a stop block rather than measuring each one."],
+      "drills": ["Cut 20 pieces to 200 mm length and check they are all within 0.5 mm.", "Saw ten square cuts across a 50 mm board and test with a square."],
+      "mastery": "You can cut ten pieces to the same length within 0.5 mm and square within half a degree using hand and machine tools.",
+      "mistakes": ["Marking with a thick pencil.", "Sawing on the wrong side of the line.", "Measuring each piece separately and compounding errors."]
+    },
+    {
+      "id": "sharpening-and-planes", "name": "Sharpening and Hand Planes", "tier": 1, "requires": ["shop-safety-setup"], "hours": 10,
+      "summary": "Sharpen chisels and plane irons to a shaving edge and tune a bench plane so it flattens and smooths boards.",
+      "steps": ["Flatten the back of a chisel on a 1000 grit waterstone, then hone a 25 degree bevel and strop it.", "Tune a No. 4 smoothing plane by flattening the sole, setting the chipbreaker and adjusting the mouth.", "Take a full-width thin shaving of about 0.05 mm from a board, adjusting depth with the lateral lever.", "Keep fingers behind the cutting edge and store chisels with guards."],
+      "drills": ["Sharpen a chisel until it shaves arm hair and pares end grain cleanly.", "Plane a 400 mm board flat and check it with winding sticks."],
+      "mastery": "You can sharpen a chisel in under five minutes and plane a board flat and smooth with a gossamer shaving across its full width.",
+      "mistakes": ["Skipping the flat back so the edge never gets sharp.", "Rocking the blade and rounding the bevel.", "Cutting towards your hand."]
+    },
+    {
+      "id": "milling-stock", "name": "Milling Stock Flat and Square", "tier": 2, "requires": ["measure-mark-saw", "sharpening-and-planes", "wood-and-grain"], "hours": 10,
+      "summary": "Turn rough lumber into flat, square, consistently sized parts, which every accurate joint depends on.",
+      "steps": ["Joint one face flat, then one edge square to it, either by hand plane or on a jointer.", "Thickness plane the opposite face to final size and rip to width on the table saw.", "Crosscut to length oversize, then label the face and edge marks on every piece.", "Let milled stock rest a day before final dimensioning, as it may move."],
+      "drills": ["Mill four legs 40 mm square and 700 mm long, and compare them for twist.", "Check each face with a straightedge and winding sticks."],
+      "mastery": "You can mill four table legs flat, square and the same size within 0.3 mm with face and edge marks on each.",
+      "mistakes": ["Skipping the reference faces.", "Forcing a bowed board through the planer, which keeps the bow.", "Milling and assembling on the same day."]
+    },
+    {
+      "id": "mortise-and-tenon", "name": "Mortise and Tenon", "tier": 2, "requires": ["milling-stock"], "hours": 15,
+      "summary": "Cut the strongest classic frame joint by hand or with a router or mortiser, with a snug fit that needs no filler.",
+      "steps": ["Lay out the mortise one third the thickness of the piece with a mortise gauge, and the tenon shoulders with a knife line.", "Chop the mortise with a sharp mortise chisel or drill it out, working from the centre toward both ends.", "Saw the tenon cheeks and shoulders, then pare for a fit that goes in with hand pressure.", "Test the joint dry, and add a small haunch or draw-bore pin where the frame needs extra strength."],
+      "drills": ["Cut ten practice joints and aim for a fit that holds together dry.", "Make a small frame of four joints and check that it is square across the diagonals."],
+      "mastery": "You can cut a mortise and tenon with no visible gaps that holds together dry and squares within 1 mm on a diagonal check.",
+      "mistakes": ["A tenon that is too loose, which glue cannot rescue.", "Cutting the mortise too close to the end, which can split.", "Not marking which joint belongs to which piece."]
+    },
+    {
+      "id": "dovetails", "name": "Dovetail Joints", "tier": 2, "requires": ["milling-stock", "sharpening-and-planes"], "hours": 15,
+      "summary": "Cut through and half-blind dovetails for drawers and carcasses, the signature of fine cabinetwork.",
+      "steps": ["Mark tails at a 1:6 slope for softwood or 1:8 for hardwood, and knife a baseline all round.", "Saw the tails to the line, chop out the waste with a chisel from both sides and pare to the baseline.", "Transfer the tails to the pin board with a knife and cut the pins the same way.", "Assemble dry first, tapping gently with a mallet, and glue with a thin coat."],
+      "drills": ["Cut one joint a day for a week, timing yourself and aiming to halve the time.", "Make a small box of four dovetailed corners with tight fit."],
+      "mastery": "You can cut a set of through dovetails in under 40 minutes with no gaps wider than a sheet of paper.",
+      "mistakes": ["Sawing over the baseline.", "Pins and tails of random sizes that look sloppy.", "Hammering a tight joint in and splitting the wood."]
+    },
+    {
+      "id": "glue-ups-and-clamping", "name": "Glue-ups and Panel Making", "tier": 2, "requires": ["milling-stock"], "hours": 8,
+      "summary": "Edge-join boards into wide panels with strong glue lines and flat, even clamping pressure.",
+      "steps": ["Joint matching edges, then check for a tight fit with no light showing through the seam.", "Alternate the growth rings to reduce cupping, and mark a cabinetmaker's triangle on the boards.", "Apply PVA glue sparingly, clamp in alternate directions, and wipe squeeze-out after 20 minutes.", "Scrape and plane the panel flat the next day after the glue cures."],
+      "drills": ["Glue up a 400 by 600 mm panel from three boards and check it with a straightedge.", "Do a dry run of a ten clamp glue-up with a stopwatch."],
+      "mastery": "You can glue up a 600 mm wide panel with invisible seams that is flat to within 1 mm.",
+      "mistakes": ["Over-tightening clamps and starving the joint of glue.", "No dry run before the glue goes on.", "Clamping with the boards out of line so the surface steps."]
+    },
+    {
+      "id": "design-and-drawing", "name": "Design and Technical Drawing", "tier": 3, "requires": ["mortise-and-tenon", "dovetails"], "hours": 15,
+      "summary": "Design furniture with good proportion, ergonomics and construction, and draw full-size plans before cutting.",
+      "steps": ["Learn standard dimensions such as a 720 mm table height and a 450 mm seat height, and adapt them to the user.", "Use the golden ratio and the rule of thirds to proportion legs, aprons and tops.", "Draw plan, elevation and section views to scale, then a full-size rod with every joint marked.", "Build a 1:5 scale or cardboard mock-up to test stance and proportion."],
+      "drills": ["Design three small tables with different leg styles and compare them.", "Draw a full-size rod for a side table."],
+      "mastery": "You can produce a scaled drawing set and cut list for a table that another woodworker could build without questions.",
+      "mistakes": ["Designing without checking ergonomics.", "Heavy tops on thin legs.", "Starting to cut before the joinery is resolved on paper."]
+    },
+    {
+      "id": "table-build", "name": "Building a Table", "tier": 3, "requires": ["design-and-drawing", "glue-ups-and-clamping"], "hours": 30,
+      "summary": "Build a complete table with an apron frame, mortise and tenon legs and a top attached to allow wood movement.",
+      "steps": ["Mill and join the legs and aprons with haunched mortise and tenons, and dry-fit the frame on a flat surface.", "Taper or shape the legs if designed, then glue the two ends first and join them with the long aprons.", "Fit the top with figure-eight fasteners or buttons that let it move, then flatten and sand to 220 grit.", "Check that all four feet touch a flat floor and adjust before finishing."],
+      "drills": ["Build a small side table 500 by 500 mm as a first project.", "Check diagonals, wind and level at each stage of assembly."],
+      "mastery": "You can build a table that does not rock, with diagonals equal within 1 mm and a top that is fixed to allow seasonal movement.",
+      "mistakes": ["Gluing the top rigidly to the aprons.", "Assembling all joints at once with no time to adjust.", "Leaving the legs of unequal lengths."]
+    },
+    {
+      "id": "finishing-furniture", "name": "Finishing and Surface Prep", "tier": 3, "requires": ["table-build"], "hours": 12,
+      "summary": "Prepare surfaces and apply oil, shellac or varnish so that the grain glows and the piece stands up to use.",
+      "steps": ["Scrape or plane the surface, then sand through 120, 180 and 220 grit, removing all dust.", "Raise the grain with a damp cloth and sand lightly, so the finish does not roughen later.", "Apply thin coats of hardwax oil, shellac or water-based varnish, sanding lightly between coats.", "Spread oily rags flat to dry or soak them in water, because they can self-ignite."],
+      "drills": ["Test three finishes on offcuts of the same wood and compare them after a week.", "Apply four coats of shellac with a pad and rub out."],
+      "mastery": "You can apply a streak-free finish in three coats with no dust nibs, and explain how to repair a scratch in it.",
+      "mistakes": ["Skipping the finer grits and leaving scratches that stain reveals.", "Leaving oily rags in a pile.", "Applying thick coats that run."]
+    },
+    {
+      "id": "chair-making", "name": "Chair Construction", "tier": 4, "requires": ["table-build", "design-and-drawing"], "hours": 50,
+      "summary": "Build a chair, the hardest common furniture form, with angled joints, ergonomics and the strength to carry a person for decades.",
+      "steps": ["Design for a seat height of 450 mm, a seat tilt of about 3 to 5 degrees and a back rake of 10 to 15 degrees.", "Cut compound angle mortises using a bevel gauge and a jig, and test them on scrap.", "Shape back legs and splats with a spokeshave, and steam bend or laminate curved parts safely.", "Load-test the finished chair with a seated adult and check every joint for movement."],
+      "drills": ["Build a stool with splayed legs first to learn angles.", "Make a full-size mock-up from scrap and sit in it before cutting."],
+      "mastery": "You can build a dining chair that is comfortable for a 90 minute meal, with no movement in any joint under a 100 kg load test.",
+      "mistakes": ["Ignoring comfort until the chair is built.", "Weak short grain in curved back legs.", "Not testing angled joints on scrap."]
+    },
+    {
+      "id": "cabinet-with-drawers", "name": "Cabinet and Drawer Construction", "tier": 4, "requires": ["dovetails", "table-build", "finishing-furniture"], "hours": 60,
+      "summary": "Build a carcase with frame-and-panel doors, dovetailed drawers and precise reveals that open smoothly.",
+      "steps": ["Cut frame-and-panel sides that float the panel in grooves, so that the wood can move.", "Build drawers with half-blind dovetail fronts, and fit them to the carcase with a 1.5 mm reveal on each side.", "Hang doors on hinges after mortising, then set the gaps evenly using a feeler gauge.", "Wax the runners so each drawer slides with a light push."],
+      "drills": ["Fit three drawers to one carcase, aiming for matching gaps.", "Build a small wall cabinet with a single frame-and-panel door."],
+      "mastery": "You can build a cabinet with drawers and doors that all close flush with even 1.5 mm gaps and slide smoothly.",
+      "mistakes": ["Gluing panels into their frames.", "Fitting drawers too tight in dry weather.", "Doors that bind because the carcase is out of square."]
+    },
+    {
+      "id": "original-commission", "name": "Original Piece and Commission", "tier": 5, "requires": ["chair-making", "cabinet-with-drawers"], "hours": 120,
+      "summary": "Design and build an original piece for a client or exhibition, managing the brief, price, schedule and quality to a professional standard.",
+      "steps": ["Interview the client about use, size and style, then present sketches, a mock-up and a fixed quote.", "Cost timber, hardware and hours, and add a 15 to 20 percent contingency.", "Build to the drawings, documenting each step with photographs for your portfolio.", "Deliver and install it, then show the work at a craft fair, guild show or gallery."],
+      "drills": ["Quote three imaginary projects and compare the quotes with real hours.", "Photograph a piece under daylight with a plain backdrop."],
+      "mastery": "You can complete a paid or exhibited original piece on budget and on schedule, and the client or judges rate its craft as professional.",
+      "mistakes": ["Under-quoting for the hours.", "Changing the design without client sign-off.", "Skipping documentation, which loses future work."]
+    }
+  ]
+}

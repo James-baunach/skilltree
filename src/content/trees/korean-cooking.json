@@ -1,0 +1,125 @@
+{
+  "hobby": "korean-cooking",
+  "nodes": [
+    {
+      "id": "korean-pantry", "name": "The Korean Pantry", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Learn the core ingredients that give Korean food its flavour: gochujang, gochugaru, doenjang, ganjang, sesame oil and fish sauce.",
+      "steps": ["Buy gochugaru (coarse flakes), gochujang, doenjang, soup soy sauce (guk-ganjang), toasted sesame oil and roasted sesame seeds from a Korean or Asian grocer.", "Taste each paste on its own with a little rice to learn which is sweet, salty, funky or hot.", "Store pastes in the fridge and flakes in the freezer so they keep colour and aroma.", "Learn the holy trinity of seasoning: garlic, scallion and sesame oil."],
+      "drills": ["Taste gochujang, doenjang and ssamjang side by side with plain rice and write one line on each.", "Make a basic dipping sauce of soy, vinegar, sugar and gochugaru and adjust it three times to taste."],
+      "mastery": "You can name the role of ten pantry items and build a balanced sweet, salty, sour and spicy dipping sauce without a recipe.",
+      "mistakes": ["Buying fine gochugaru powder when a recipe wants coarse flakes.", "Mixing up regular soy sauce and soup soy, which is saltier and lighter in colour.", "Leaving open pastes at room temperature for weeks."]
+    },
+    {
+      "id": "perfect-rice", "name": "Short-Grain Rice and Nurungji", "tier": 1, "requires": ["korean-pantry"], "hours": 2,
+      "summary": "Rice is the centre of every Korean meal. Cooking sticky short-grain rice well sets the base for everything else on the table.",
+      "steps": ["Rinse short-grain rice in cold water, swirling and draining until the water runs mostly clear, about 3 to 4 changes.", "Soak 20 to 30 minutes, then cook at roughly 1 part rice to 1 part water by volume in a rice cooker or heavy pot.", "Rest the rice covered for 10 minutes, then fold with a paddle to release steam.", "Try a stone pot or cast iron pot to make toasted nurungji crust, then pour hot water over it for sungnyung tea."],
+      "drills": ["Cook 3 batches changing only the water ratio by a few tablespoons and note which texture you like best.", "Make rice in a heavy pot on the stove twice without lifting the lid."],
+      "mastery": "You cook rice that is tender, separate but sticky and not mushy three times in a row, with or without a rice cooker.",
+      "mistakes": ["Skipping the rinse, which leaves gummy surface starch.", "Lifting the lid during cooking and losing steam.", "Using long-grain rice and expecting sticky results."]
+    },
+    {
+      "id": "simple-banchan", "name": "Simple Banchan: Namul and Pickles", "tier": 1, "requires": ["korean-pantry"], "hours": 3, "partyTrick": 30,
+      "summary": "Banchan are the small side dishes that fill the table. Quick seasoned vegetables are the easiest way to learn the flavour logic of Korean cooking.",
+      "steps": ["Blanch spinach for 30 seconds, shock in cold water, squeeze dry and dress with sesame oil, minced garlic, soy sauce and sesame seeds for sigeumchi namul.", "Blanch soybean sprouts covered for 5 minutes to avoid a raw smell, then season the same way for kongnamul muchim.", "Slice cucumber thin, salt for 10 minutes, squeeze and toss with gochugaru, vinegar and sugar for oi muchim.", "Serve 3 small dishes together with rice."],
+      "drills": ["Make three namul in one hour, using one pot for blanching in sequence.", "Prepare a table of 3 banchan and rice for two people in under 90 minutes."],
+      "mastery": "You make three different banchan and rice in one session, seasoned well enough that each tastes distinct.",
+      "mistakes": ["Leaving the vegetables wet so the dressing turns watery.", "Overcooking spinach and sprouts until limp.", "Over-salting before adding soy sauce."]
+    },
+    {
+      "id": "knife-prep", "name": "Knife Cuts and Kitchen Prep", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Korean recipes lean on scallions, garlic, onion, radish and zucchini cut in specific ways. Clean prep makes stews and stir-fries cook evenly.",
+      "steps": ["Slice scallions thin on the bias for garnish and into 5 cm lengths for stews and pa-jeon.", "Cut mu (Korean radish) into thick half-moons for soups and into matchsticks for salads.", "Mince garlic and ginger fine, and grate onion or pear for marinades.", "Cut zucchini and potatoes into half-moon pieces of equal thickness so they cook together."],
+      "drills": ["Cut one radish into 2 mm matchsticks in under 10 minutes.", "Mince 10 garlic cloves and 5 cm of ginger in under 5 minutes."],
+      "mastery": "You prep an entire stew's worth of vegetables with even cuts in 15 minutes, with knuckles tucked and a stable board.",
+      "mistakes": ["Using a dull knife that crushes instead of slicing.", "Cutting unevenly so some pieces turn to mush.", "Not stabilising the board with a damp towel."]
+    },
+    {
+      "id": "kimchi-fried-rice", "name": "Kimchi Fried Rice and Quick Pan Dishes", "tier": 2, "requires": ["perfect-rice", "knife-prep"], "hours": 3, "partyTrick": 15,
+      "summary": "Fast weeknight dishes like kimchi bokkeumbap teach you heat control and how to use aged kimchi as a cooking ingredient.",
+      "steps": ["Use day-old rice so grains stay separate, and chop sour, well-fermented kimchi plus a spoon of its brine.", "Stir-fry kimchi in oil with a little gochujang and sugar until the edges caramelise, then add rice and break up clumps.", "Finish with a splash of sesame oil, scallions, and a fried egg with a runny yolk on top.", "Repeat the technique with spam, tuna or pork belly as a protein."],
+      "drills": ["Make kimchi fried rice 4 times, varying only the kimchi brine amount.", "Cook a sunny-side egg with crisp lacy edges in under 3 minutes, 5 times."],
+      "mastery": "You make kimchi fried rice in 15 minutes with separate, lightly crisp grains and balanced sourness.",
+      "mistakes": ["Using fresh warm rice which clumps and steams.", "Adding too much kimchi juice so the rice turns soggy.", "Not stir-frying the kimchi first, which leaves it raw-tasting."]
+    },
+    {
+      "id": "stews-jjigae", "name": "Everyday Stews: Doenjang and Kimchi Jjigae", "tier": 2, "requires": ["kimchi-fried-rice", "simple-banchan"], "hours": 4,
+      "summary": "Jjigae are bubbling stews eaten with rice. Doenjang-jjigae and kimchi-jjigae teach broth building and seasoning with fermented pastes.",
+      "steps": ["Make a quick anchovy and kelp stock (dasima and myeolchi): simmer 10 minutes, remove the anchovy heads and guts first to avoid bitterness.", "For doenjang-jjigae, dissolve doenjang in stock, add zucchini, onion, tofu and a chilli, and simmer 10 to 12 minutes.", "For kimchi-jjigae, saute aged kimchi and pork in oil first, then add stock and simmer 20 minutes.", "Serve boiling in a stone pot (ttukbaegi) with rice."],
+      "drills": ["Make the stock and both stews in two sessions and compare saltiness at 10 and 20 minutes.", "Cook 3 batches of doenjang-jjigae adjusting paste by 1 teaspoon each time."],
+      "mastery": "You make both stews from scratch in 40 minutes with a clear, balanced broth and tender vegetables.",
+      "mistakes": ["Leaving anchovy guts in the stock, which makes it bitter.", "Boiling the doenjang too long, which dulls its aroma.", "Using fresh unfermented kimchi in kimchi-jjigae."]
+    },
+    {
+      "id": "korean-bbq-marinades", "name": "Bulgogi, Galbi and Table Grilling", "tier": 2, "requires": ["knife-prep", "korean-pantry"], "hours": 4, "partyTrick": 60,
+      "summary": "Marinated beef and pork grilled at the table are the best-known Korean dishes. Marinade chemistry and heat control make the difference.",
+      "steps": ["Slice ribeye or sirloin very thin against the grain (freeze 30 minutes first to make slicing easier) for bulgogi.", "Marinate with soy sauce, sugar, grated Asian pear, garlic, sesame oil and pepper for 2 to 4 hours.", "Score and marinate short ribs for galbi overnight, then grill over high heat to caramelise the sugar.", "Serve with lettuce, perilla leaves, ssamjang, sliced garlic and rice for wraps (ssam)."],
+      "drills": ["Make bulgogi twice, with and without grated pear, and compare tenderness.", "Grill a batch in a hot grill pan in small batches of 200 g so the meat sears, not steams."],
+      "mastery": "You host a four-person Korean barbecue spread with two meats, wraps and banchan, all served hot and together.",
+      "mistakes": ["Overcrowding the pan so meat boils in its juices.", "Marinating beef over 24 hours with pear, which turns the texture mushy.", "Ventilating poorly when grilling indoors with smoke."]
+    },
+    {
+      "id": "pancakes-jeon", "name": "Jeon, Pajeon and Tteokbokki", "tier": 2, "requires": ["stews-jjigae"], "hours": 3,
+      "summary": "Savoury pancakes and chewy rice cakes show Korean street food at home and teach batter consistency and sauce reduction.",
+      "steps": ["Whisk flour, a little rice flour or cornstarch, cold water and salt into a thin batter for pajeon with scallions and seafood.", "Pan-fry in generous oil on medium-high, pressing flat, and flip once when the edge is golden and crisp.", "Make tteokbokki sauce from gochujang, gochugaru, sugar and anchovy stock, and simmer soaked rice cakes 10 minutes until sauce clings.", "Serve with a soy and vinegar dipping sauce."],
+      "drills": ["Fry 4 pancakes aiming for even golden crisp edges and note oil amount.", "Reduce tteokbokki sauce until it coats a spoon in under 15 minutes."],
+      "mastery": "You fry a pajeon with a crisp edge and tender centre and make tteokbokki with a glossy, non-watery sauce.",
+      "mistakes": ["Making the batter too thick, giving a doughy pancake.", "Using too little oil so the pancake is pale and soft.", "Letting rice cakes dry out or stick; keep them soaked and stir often."]
+    },
+    {
+      "id": "napa-kimchi", "name": "Napa Cabbage Kimchi (Baechu Kimchi)", "tier": 3, "requires": ["stews-jjigae", "knife-prep"], "hours": 6, "partyTrick": 90,
+      "summary": "The signature Korean ferment. Brining, paste making and controlled fermentation turn cabbage into a living food that develops through weeks.",
+      "steps": ["Quarter napa cabbage, salt between leaves with coarse sea salt and brine 2 to 6 hours, turning every 30 minutes, then rinse well three times.", "Cook glutinous rice flour with water into a thin porridge, cool it, then mix with gochugaru, garlic, ginger, fish sauce, salted shrimp (saeujeot) and sugar.", "Add radish matchsticks and scallions, and rub paste between every leaf wearing gloves.", "Pack tightly into a clean jar, leaving 3 cm headspace; ferment 1 to 2 days at room temperature, then refrigerate and taste weekly."],
+      "drills": ["Make a 1 kg batch and taste on day 1, 3, 7 and 21, noting acidity and fizz.", "Repeat a second batch with a different salt level (2 percent less) and compare."],
+      "mastery": "You produce a 2 kg batch with evenly coated leaves, 2 to 3 percent salt in the final brine, and a pleasant sour tang by day 7.",
+      "mistakes": ["Using iodised salt, which can interfere with fermentation.", "Packing jars full to the top so they overflow while fermenting.", "Leaving cabbage under-brined so it stays tough or turns slimy."]
+    },
+    {
+      "id": "kimchi-varieties", "name": "Kimchi Varieties: Kkakdugi, Oi Sobagi and Mul Kimchi", "tier": 3, "requires": ["napa-kimchi"], "hours": 5,
+      "summary": "Moving beyond napa shows how salt, time and ingredients create very different kimchis, from crunchy radish cubes to cool water kimchi.",
+      "steps": ["Cut Korean radish into 2 cm cubes, salt lightly, mix with gochugaru, fish sauce, garlic and scallion for kkakdugi.", "Stuff salted Korean cucumbers with seasoned chive and radish filling for oi sobagi, eaten within a week.", "Make mul kimchi with a light salted brine, sliced radish and Asian pear, and ferment 1 to 2 days at cool room temperature.", "Weigh every ingredient and note salt percentage on each jar label."],
+      "drills": ["Make three kimchi varieties across one month and keep a log of salt percent, temperature and taste.", "Ferment one batch at 18 C and one at 24 C and compare speed."],
+      "mastery": "You make at least three different kimchi types, and can describe how to fix too-salty, too-sour or too-mild batches.",
+      "mistakes": ["Estimating salt by eye, which makes batches inconsistent.", "Letting cucumber kimchi sit for weeks when it is meant for quick eating.", "Not keeping vegetables below the brine, which invites mould."]
+    },
+    {
+      "id": "gochujang-doenjang-basics", "name": "Home Gochujang and Ssamjang", "tier": 3, "requires": ["stews-jjigae", "korean-bbq-marinades"], "hours": 5,
+      "summary": "Making your own pastes shows how fermentation shapes Korean flavour. Quick versions use miso and meju-free shortcuts, and traditional versions take months.",
+      "steps": ["Mix gochugaru, glutinous rice syrup or malt syrup, fermented soybean powder (meju garu) and salt with warm rice porridge for a traditional style gochujang.", "Pack in a clean crock, smooth the top, add a salt layer and cover loosely.", "Keep in a sunny, dry spot for several weeks, stirring weekly, then refrigerate.", "Blend doenjang, gochujang, sesame oil, garlic and scallion for a quick ssamjang."],
+      "drills": ["Make a small 500 g batch and taste it at week 1, 4 and 8.", "Create two ssamjang versions with different sweetness levels and test on friends."],
+      "mastery": "You produce a gochujang that is thick, glossy and balanced between sweet, salty and spicy, and use it in three dishes.",
+      "mistakes": ["Introducing dirty utensils, which invite mould.", "Adding too little salt so the paste spoils.", "Rushing the heat-up of rice porridge so enzymes die or sugar scorches."]
+    },
+    {
+      "id": "jjim-braises", "name": "Braises and Soups: Galbi-jjim, Samgyetang and Seolleongtang", "tier": 4, "requires": ["gochujang-doenjang-basics", "stews-jjigae"], "hours": 8,
+      "summary": "Long-cooked dishes show Korean technique at depth: parboiling, skimming, layered seasoning and milky bone broths take patience and a stock pot.",
+      "steps": ["Soak beef short ribs in cold water for 1 hour, parboil 10 minutes and rinse to remove blood and scum.", "Braise with soy, pear, garlic, radish, carrots, jujubes and chestnuts for 1.5 to 2 hours until tender but intact for galbi-jjim.", "Simmer a whole young chicken stuffed with glutinous rice, ginseng, garlic and jujubes for 60 to 70 minutes for samgyetang.", "For seolleongtang, boil ox bones and cuts for 6 to 10 hours, skimming constantly, and chill to remove fat."],
+      "drills": ["Make galbi-jjim and check that the meat releases from the bone with a gentle tug.", "Skim a bone broth for 2 hours, pouring off the first water, then compare clarity with a non-parboiled batch."],
+      "mastery": "You serve a three-dish festive table including a braise and a clear, milky bone broth, correctly seasoned at the table.",
+      "mistakes": ["Skipping the parboil, leaving a muddy, gamey broth.", "Salting bone broth in the pot rather than at the table.", "Letting braises boil hard so meat turns stringy."]
+    },
+    {
+      "id": "royal-court-dishes", "name": "Festive Dishes: Japchae, Gujeolpan and Hanjeongsik Layout", "tier": 4, "requires": ["jjim-braises", "kimchi-varieties"], "hours": 8,
+      "summary": "Celebration dishes demand precision: each component is cooked separately for colour, texture and the five Korean colours (obangsaek).",
+      "steps": ["For japchae, soak and boil sweet potato starch noodles for 6 to 7 minutes, then season warm with soy sauce and sesame oil.", "Stir-fry each vegetable (carrot, spinach, onion, shiitake, bell pepper) separately with its own light seasoning, then combine.", "Make thin egg garnish (jidan) by frying white and yolk separately in a nonstick pan and slicing into ribbons.", "Plan a full table with rice, soup, 6 to 9 banchan, a main dish and a drink using the traditional five-colour balance."],
+      "drills": ["Cook japchae and time how long each vegetable takes so everything finishes together.", "Plan a 12-dish menu on paper with a prep timeline working backwards from serving time."],
+      "mastery": "You cook a 6-dish festive meal for 6 guests with every component finished at the right temperature in a single afternoon.",
+      "mistakes": ["Cooking all the vegetables together so they turn the same colour and texture.", "Rinsing starch noodles cold, which stiffens them and stops seasoning from soaking in.", "Underestimating prep time and serving dishes cold."]
+    },
+    {
+      "id": "fermentation-craft", "name": "Advanced Fermentation: Jangs, Makgeolli and Jeotgal", "tier": 5, "requires": ["gochujang-doenjang-basics", "kimchi-varieties"], "hours": 12,
+      "summary": "Mastery of Korean cuisine rests on fermentation: meju bricks, ganjang, salted seafood and rice wine that give the food its depth.",
+      "steps": ["Boil and mash soybeans, shape into meju blocks, dry and ferment them for 6 to 8 weeks in a warm, ventilated place.", "Brine the meju in salted water for 2 months, then separate the liquid (ganjang) from the solids (doenjang), and age.", "Brew makgeolli from steamed rice, nuruk and water, ferment 5 to 7 days at 20 to 25 C, then strain and chill.", "Make saeujeot by layering small shrimp with 20 to 25 percent salt, weighted, for at least 2 months."],
+      "drills": ["Keep a fermentation journal with dates, temperatures and weights for every batch.", "Brew 3 makgeolli batches varying nuruk quantity and compare sweetness and fizz."],
+      "mastery": "You finish a full meju-to-jang cycle or a successful makgeolli and use the product in a dish served to guests.",
+      "mistakes": ["Fermenting at uncontrolled temperatures, leading to off flavours.", "Using unclean jars; sanitise everything and discard any batch with fuzzy pink or black mould.", "Selling or serving ferments without checking local food safety rules."]
+    },
+    {
+      "id": "teach-and-menu", "name": "Teaching, Menu Design and Regional Cooking", "tier": 5, "requires": ["royal-court-dishes", "fermentation-craft"], "hours": 15,
+      "summary": "The final level is sharing and creating: teaching a class, designing a seasonal menu and exploring regional specialities like Jeolla, Busan and Jeju cooking.",
+      "steps": ["Research a regional cuisine such as Jeolla's rich banchan or Jeju's seafood and cook five authentic dishes from it.", "Write clear recipes with weights and times, and test each with another cook at least once.", "Teach a 2-hour class for 4 to 6 people covering three recipes and one fermentation demo.", "Design a seasonal menu using local produce, tying in kimchi types and fermented sauces for each course."],
+      "drills": ["Cook one regional menu for 8 guests and collect written feedback on every dish.", "Rewrite three of your recipes in metric weights and test them again with a stranger."],
+      "mastery": "You run a class or a multi-course dinner for 6 or more people, and your tested recipes work reliably for others.",
+      "mistakes": ["Teaching too many recipes in a single session.", "Writing recipes in volume without testing them.", "Changing authentic dishes so much that the core flavour is lost."]
+    }
+  ]
+}

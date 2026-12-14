@@ -1,0 +1,165 @@
+{
+  "hobby": "data-science",
+  "nodes": [
+    {
+      "id": "python-environment", "name": "Python and Notebook Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Install Python, create an isolated environment and run code in Jupyter so every later project starts from a clean, repeatable base.",
+      "steps": ["Install Python 3 and create a virtual environment per project with venv or conda, so package versions never clash between projects.", "Install JupyterLab, pandas, numpy and matplotlib into that environment, then launch a notebook and run your first cell.", "Learn the notebook basics: code versus markdown cells, running in order, restarting the kernel and clearing outputs.", "Write a short markdown cell at the top of each notebook stating the question you are trying to answer."],
+      "drills": ["Create three fresh environments from scratch and install the same four packages in each, timing yourself until it takes under 10 minutes.", "Restart the kernel and run all cells top to bottom on 3 notebooks to confirm they still work."],
+      "mastery": "You can build a new environment, install pandas and Jupyter, and run a notebook top to bottom from a clean kernel in under 10 minutes.",
+      "mistakes": ["Installing everything into the system Python and breaking other tools.", "Running cells out of order so the notebook only works by accident.", "Never recording package versions, so results cannot be reproduced later."]
+    },
+    {
+      "id": "python-for-data", "name": "Python for Data Work", "tier": 1, "requires": ["python-environment"], "hours": 10,
+      "summary": "Learn the parts of Python you use daily in analysis: types, lists, dictionaries, loops, functions and list comprehensions.",
+      "steps": ["Work through lists, dictionaries, sets and tuples, and decide which one fits a given problem such as counting words or looking up a customer.", "Write functions with clear arguments and return values, and add a one line docstring to each.", "Use list and dictionary comprehensions to replace simple loops, and read tracebacks from the bottom up to find errors.", "Read and write CSV and JSON files with the standard library before touching pandas."],
+      "drills": ["Solve 15 small exercises such as word counts, FizzBuzz variants and group-by-hand on a list of dictionaries.", "Rewrite 5 of your own for-loops as comprehensions and confirm the outputs match."],
+      "mastery": "You can load a CSV with the csv module, compute totals per category using a dictionary and write the result to JSON without looking anything up.",
+      "mistakes": ["Modifying a list while looping over it.", "Copying code from tutorials without being able to explain each line.", "Using mutable default arguments in functions."]
+    },
+    {
+      "id": "pandas-basics", "name": "pandas DataFrames", "tier": 1, "requires": ["python-for-data"], "hours": 12,
+      "summary": "pandas is the workhorse for tabular data. Learn to load, inspect, select, filter and sort DataFrames confidently.",
+      "steps": ["Load a CSV with read_csv, then inspect it with head, info, describe and shape before doing anything else.", "Select columns and rows with loc and iloc, and filter using boolean masks combined with & and |.", "Create new columns from existing ones and sort with sort_values.", "Write results back out with to_csv and check the file opens correctly."],
+      "drills": ["Take a public dataset such as city bike trips and answer 10 questions using only selection, filtering and sorting.", "Redo the same 10 questions a day later from a blank notebook and compare your time."],
+      "mastery": "Given an unfamiliar CSV, you can describe its columns, types and size, then answer five filtering and sorting questions in under 20 minutes.",
+      "mistakes": ["Chained indexing like df[a][b] = x that triggers SettingWithCopy warnings.", "Forgetting parentheses around each condition in a boolean mask.", "Skipping info and describe, then missing that a numeric column was loaded as text."]
+    },
+    {
+      "id": "descriptive-statistics", "name": "Descriptive Statistics", "tier": 1, "requires": ["python-environment"], "hours": 8,
+      "summary": "Summarise data honestly with centre, spread and shape, and know which summary fits which kind of data.",
+      "steps": ["Compute mean, median, mode, variance and standard deviation by hand on 10 numbers, then confirm with numpy.", "Learn percentiles and the interquartile range, and use them to flag outliers with the 1.5 times IQR rule.", "Compare skewed and symmetric data and decide when the median describes the data better than the mean.", "Measure association with correlation, and write down why correlation does not show cause."],
+      "drills": ["Summarise 5 different columns from one dataset with the most suitable statistic for each, and justify each choice in a sentence.", "Add one extreme outlier to a sample of 20 values and record how the mean, median and standard deviation each change."],
+      "mastery": "You can explain, with a worked example, why the median beats the mean for income data and compute the IQR outlier fences by hand.",
+      "mistakes": ["Reporting a mean for heavily skewed data without the median.", "Using the population standard deviation when you have a sample.", "Reading a high correlation as proof that one variable causes the other."]
+    },
+    {
+      "id": "basic-plotting", "name": "Exploratory Plotting", "tier": 1, "requires": ["pandas-basics"], "hours": 8,
+      "summary": "Use histograms, scatter plots, box plots and bar charts to see patterns and problems that summary numbers hide.",
+      "steps": ["Plot a histogram of each numeric column and a bar chart of each categorical column to see distributions.", "Use scatter plots for pairs of numeric variables and add colour or size for a third variable sparingly.", "Draw box plots grouped by category to compare spreads, and label axes with units.", "Learn matplotlib's figure and axes objects, then try seaborn for faster statistical plots."],
+      "drills": ["Produce a one page profile of a new dataset with 6 plots, each with a title, axis labels and one sentence about what it shows.", "Plot the same variable with 5, 20 and 100 histogram bins and note what changes."],
+      "mastery": "You can take an unseen dataset and produce six labelled exploratory plots, naming at least two real patterns or oddities they reveal, within an hour.",
+      "mistakes": ["Leaving axes unlabelled so nobody knows the units.", "Using pie charts with many slices.", "Truncating a bar chart axis so small differences look huge."]
+    },
+    {
+      "id": "data-cleaning", "name": "Data Cleaning and Missing Values", "tier": 2, "requires": ["pandas-basics", "descriptive-statistics"], "hours": 15,
+      "summary": "Real data is messy. Fix types, duplicates, inconsistent labels and missing values without quietly distorting the answer.",
+      "steps": ["Audit each column with isna, nunique and value_counts, and list every problem you find before fixing any.", "Convert types with to_datetime and to_numeric, and standardise text with str.strip, str.lower and replace.", "Drop exact duplicates, but first decide what defines a duplicate record in this dataset.", "Handle missing values by deleting, filling with a constant or median, or flagging with an indicator column, and record why."],
+      "drills": ["Clean a deliberately messy dataset such as a survey export with typos, mixed date formats and blanks, and write a changelog of every fix.", "Compare the mean of one column after dropping versus median-filling its missing values, and explain the gap."],
+      "mastery": "You can clean a raw 10,000 row export with mixed formats and 5 percent missing values, and document each decision in a notebook someone else can follow.",
+      "mistakes": ["Filling missing values with zero when zero is a real value.", "Cleaning by hand in a spreadsheet so the steps cannot be repeated.", "Dropping every row with any missing value and losing most of the data."]
+    },
+    {
+      "id": "sql-querying", "name": "SQL Querying", "tier": 2, "requires": ["python-for-data"], "hours": 14,
+      "summary": "Most real data lives in databases. SQL lets you pull exactly the rows and aggregates you need before analysis begins.",
+      "steps": ["Practise SELECT, WHERE, ORDER BY and LIMIT against SQLite or PostgreSQL with a sample database.", "Aggregate with GROUP BY and HAVING, and know the difference between WHERE and HAVING.", "Combine tables with INNER and LEFT JOIN, checking row counts before and after every join.", "Use common table expressions and window functions such as ROW_NUMBER and running totals."],
+      "drills": ["Answer 20 questions on a sample store database, including 5 that need a join and 3 that need a window function.", "For 5 joins, predict the row count first, then run the query and investigate any mismatch."],
+      "mastery": "You can write a query joining three tables with a CTE and a window function that returns the top three products per region, without help.",
+      "mistakes": ["Joining on a non-unique key and silently multiplying rows.", "Selecting star in production queries.", "Filtering a LEFT JOIN in WHERE, which turns it into an inner join."]
+    },
+    {
+      "id": "data-wrangling", "name": "Reshaping, Grouping and Merging", "tier": 2, "requires": ["data-cleaning"], "hours": 14,
+      "summary": "Move data between wide and long formats, aggregate by group and merge sources so analysis questions become one-line operations.",
+      "steps": ["Use groupby with agg to compute several statistics per group, and name the output columns clearly.", "Reshape with pivot_table, melt and stack so each variable is a column and each observation is a row.", "Merge DataFrames with merge using how=left or inner, validating the relationship with the validate argument.", "Work with datetimes: resample to weekly or monthly, build rolling windows and extract day of week."],
+      "drills": ["Take daily sales data and produce monthly totals by region in both wide and long form.", "Merge two tables with a deliberately duplicated key, then use validate to catch the problem."],
+      "mastery": "You can combine three raw tables into one tidy analysis table with correct row counts and verify every join with assertions.",
+      "mistakes": ["Merging without checking the key is unique.", "Looping over rows when a vectorised groupby would do.", "Resampling timestamps without setting the index to the datetime column."]
+    },
+    {
+      "id": "probability-inference", "name": "Probability and Statistical Inference", "tier": 2, "requires": ["descriptive-statistics"], "hours": 20,
+      "summary": "Reason about uncertainty with distributions, sampling, confidence intervals and hypothesis tests so you know when a result is real.",
+      "steps": ["Learn the normal, binomial and Poisson distributions and simulate each in numpy to see their shapes.", "Understand the central limit theorem by plotting means of many samples from a skewed distribution.", "Build confidence intervals and run t-tests and chi-squared tests with scipy, stating the null hypothesis first.", "Bootstrap a statistic by resampling to get an interval without distribution assumptions."],
+      "drills": ["Simulate 1,000 coin-flip experiments of 100 flips each and plot the distribution of heads against the binomial formula.", "Run a t-test on two groups, then bootstrap the same difference and compare the intervals."],
+      "mastery": "You can explain a p-value and a 95 percent confidence interval correctly in plain words and pick a suitable test for a new two-group comparison.",
+      "mistakes": ["Treating a p-value as the probability the hypothesis is true.", "Running many tests and reporting only the significant one.", "Assuming normality without plotting the data."]
+    },
+    {
+      "id": "regression-modeling", "name": "Linear and Logistic Regression", "tier": 2, "requires": ["probability-inference", "basic-plotting"], "hours": 18,
+      "summary": "Regression is the first predictive model to master: it is interpretable, fast and often hard to beat on small tabular data.",
+      "steps": ["Fit simple linear regression with statsmodels and read the coefficients, standard errors, R-squared and p-values.", "Extend to multiple regression, encode categorical predictors with dummy variables and check for multicollinearity.", "Inspect residual plots for non-linearity and unequal variance.", "Fit logistic regression for yes or no outcomes and interpret coefficients as odds ratios."],
+      "drills": ["Predict house prices from 5 features, then write a plain sentence explaining each coefficient.", "Fit a logistic model on a churn dataset and report accuracy, precision and recall."],
+      "mastery": "You can fit, diagnose and explain a multiple regression, including what each coefficient means holding the others fixed.",
+      "mistakes": ["Interpreting coefficients causally from observational data.", "Ignoring residual plots.", "Including highly correlated predictors and trusting each coefficient individually."]
+    },
+    {
+      "id": "ml-with-sklearn", "name": "Machine Learning with scikit-learn", "tier": 3, "requires": ["regression-modeling", "data-wrangling"], "hours": 25,
+      "summary": "Train, tune and compare predictive models such as random forests and gradient boosting using a consistent, leak-free workflow.",
+      "steps": ["Split data into train, validation and test sets, and keep the test set untouched until the final check.", "Build scikit-learn Pipelines with ColumnTransformer so scaling and encoding are fitted only on training folds.", "Compare logistic regression, random forest and gradient boosting using 5-fold cross-validation.", "Tune hyperparameters with randomised search and keep a simple baseline such as the majority class to beat."],
+      "drills": ["Run the same 3 models on one dataset with identical folds and tabulate the cross-validated scores.", "Deliberately introduce leakage by scaling before the split, and measure how the score is inflated."],
+      "mastery": "You can deliver a pipeline that beats a naive baseline on a held-out test set, with cross-validation scores and no data leakage.",
+      "mistakes": ["Fitting the scaler on the whole dataset before splitting.", "Tuning repeatedly against the test set.", "Reporting accuracy alone on imbalanced classes."]
+    },
+    {
+      "id": "model-evaluation", "name": "Model Evaluation and Metrics", "tier": 3, "requires": ["ml-with-sklearn"], "hours": 15,
+      "summary": "Choose metrics that match the real cost of mistakes and test whether a model will hold up on new data.",
+      "steps": ["Read confusion matrices and compute precision, recall, F1 and ROC AUC, and know when precision-recall curves are more honest.", "Pick a decision threshold based on the relative cost of false positives and false negatives.", "Check calibration with a reliability curve so predicted probabilities mean what they say.", "Use time-based splits for temporal data and grouped splits when rows from one entity must stay together."],
+      "drills": ["On a dataset with 5 percent positives, compare accuracy, F1 and PR AUC for a model that predicts all negatives and a real model.", "Choose a threshold for a fraud example where a missed fraud costs 50 times a false alarm."],
+      "mastery": "You can justify your metric and threshold in terms of business cost, and show a split strategy that matches how the model will be used.",
+      "mistakes": ["Random-splitting time series so the future leaks into training.", "Optimising ROC AUC when the positive class is rare.", "Forgetting that predicted probabilities may be miscalibrated."]
+    },
+    {
+      "id": "feature-engineering", "name": "Feature Engineering", "tier": 3, "requires": ["ml-with-sklearn"], "hours": 16,
+      "summary": "Good features usually beat fancier models. Turn raw columns into signals a model can use, without leaking the target.",
+      "steps": ["Create ratios, counts, lags and date parts such as hour and weekday, guided by the domain.", "Encode high-cardinality categories with target encoding computed inside cross-validation folds.", "Handle skew with log transforms and handle text with TF-IDF as a first approach.", "Rank features with permutation importance and drop ones that add noise."],
+      "drills": ["Add 10 engineered features to a baseline model and keep only those that improve cross-validated score.", "Build a leak on purpose with a feature computed from the target, then find it using importance plots."],
+      "mastery": "You can lift a baseline model's cross-validated score with domain-driven features and show through ablation which features helped.",
+      "mistakes": ["Computing aggregates over the whole dataset including the validation rows.", "Adding hundreds of features without checking each.", "Using an identifier column as a predictor."]
+    },
+    {
+      "id": "data-storytelling", "name": "Visualisation and Data Storytelling", "tier": 3, "requires": ["basic-plotting", "probability-inference"], "hours": 14,
+      "summary": "Turn analysis into a clear message for non-technical readers using the right chart, honest scales and a single takeaway per figure.",
+      "steps": ["Choose the chart from the question: comparison, trend, distribution, relationship or composition.", "Strip clutter, put the takeaway in the title and use colour only to direct attention.", "Show uncertainty with error bars or intervals and label the sample size.", "Build a short slide or report that moves from question to evidence to recommendation."],
+      "drills": ["Redesign 3 poor charts from news articles and write what you changed and why.", "Present one finding to a friend in 2 minutes and note every question that shows a gap in the story."],
+      "mastery": "A non-technical colleague reads your one page report and can state the finding and the recommended action correctly without you explaining.",
+      "mistakes": ["Showing every plot instead of the three that matter.", "Using red and green together for colour-blind readers.", "Hiding uncertainty to make the result look clean."]
+    },
+    {
+      "id": "experiments-ab-testing", "name": "Experiment Design and A/B Testing", "tier": 4, "requires": ["probability-inference", "model-evaluation"], "hours": 20,
+      "summary": "Design randomised experiments, size them with power analysis and read the results without fooling yourself.",
+      "steps": ["Define one primary metric, the minimum detectable effect and the guardrail metrics before launching.", "Run a power analysis to set the sample size and fix the run length in advance.", "Randomise at the right unit and check sample ratio mismatch to catch assignment bugs.", "Analyse with the planned test, correct for multiple comparisons and consider variance reduction such as CUPED."],
+      "drills": ["Simulate 2,000 A/A tests and confirm roughly 5 percent come out significant, then repeat with peeking each day and see the false positive rate climb.", "Compute the sample needed to detect a 2 point lift on a 10 percent conversion rate at 80 percent power."],
+      "mastery": "You can plan, size and analyse a full A/B test on paper or in simulation, and explain why stopping early on a significant result is invalid.",
+      "mistakes": ["Peeking daily and stopping when p dips below 0.05.", "Testing 15 metrics and celebrating the one that moved.", "Ignoring novelty effects and weekly seasonality."]
+    },
+    {
+      "id": "causal-inference", "name": "Causal Inference", "tier": 4, "requires": ["regression-modeling", "experiments-ab-testing"], "hours": 25,
+      "summary": "When you cannot randomise, use methods such as matching, difference-in-differences and instrumental variables to estimate effects carefully.",
+      "steps": ["Draw a causal diagram with DAGs to separate confounders, mediators and colliders before choosing controls.", "Estimate effects with propensity score matching or weighting and check covariate balance afterwards.", "Apply difference-in-differences and test the parallel trends assumption with pre-period data.", "Run sensitivity checks and state clearly which assumptions your causal claim rests on."],
+      "drills": ["Reproduce a published difference-in-differences example and plot the pre-trends.", "Build a simulated dataset with a known confounder and show that naive regression gets the effect wrong while adjustment recovers it."],
+      "mastery": "You can take an observational question, draw its DAG, estimate the effect with one suitable method and list its untestable assumptions.",
+      "mistakes": ["Controlling for a collider and creating bias.", "Treating matching as proof of causation.", "Skipping balance checks after matching."]
+    },
+    {
+      "id": "reproducible-pipelines", "name": "Reproducible Pipelines and Version Control", "tier": 4, "requires": ["ml-with-sklearn", "sql-querying"], "hours": 18,
+      "summary": "Make analyses rerunnable by others: version your code and data, pin dependencies and move logic from notebooks into tested modules.",
+      "steps": ["Use Git with small commits, branches and pull requests, and keep large data out of the repository.", "Move reusable code into a package with functions, type hints and pytest tests for the key transformations.", "Pin dependencies with a lock file, set random seeds and track experiments with a tool such as MLflow.", "Orchestrate steps with a simple Makefile or a workflow tool so one command rebuilds everything."],
+      "drills": ["Take an old notebook and refactor it into a repo with 5 tested functions and a README that a friend can run from scratch.", "Clone your own repo on a clean machine and fix every failure until make all succeeds."],
+      "mastery": "A stranger can clone your project, run one command and reproduce your headline numbers within rounding error.",
+      "mistakes": ["Committing raw data or credentials to Git.", "Leaving hidden state in notebooks.", "Forgetting to set random seeds."]
+    },
+    {
+      "id": "deployment-monitoring", "name": "Deploying and Monitoring Models", "tier": 4, "requires": ["reproducible-pipelines", "model-evaluation"], "hours": 22,
+      "summary": "A model only helps when it runs on live data. Serve it reliably and watch for drift after launch.",
+      "steps": ["Wrap a trained pipeline in a FastAPI service with input validation and containerise it with Docker.", "Log inputs, predictions and latency, and compare live feature distributions to training data to detect drift.", "Schedule retraining and keep a champion and challenger comparison before swapping models.", "Document the model with a model card covering intended use, data, metrics and known limits."],
+      "drills": ["Deploy a model locally in a container and send it 1,000 requests, recording p95 latency.", "Simulate drift by shifting a feature mean and confirm your monitor raises an alert."],
+      "mastery": "You can ship a containerised prediction service with validation, logging and a working drift alert, and explain its rollback plan.",
+      "mistakes": ["Skipping input validation so one bad request crashes the service.", "Monitoring only uptime and not data quality.", "Retraining automatically with no comparison against the current model."]
+    },
+    {
+      "id": "end-to-end-project", "name": "Original End-to-End Project", "tier": 5, "requires": ["causal-inference", "deployment-monitoring", "data-storytelling"], "hours": 60, "partyTrick": 5,
+      "summary": "Own a full project from a real question to a deployed, documented result, using data you gathered yourself.",
+      "steps": ["Pick a question that matters to someone, then collect data through an API, scraping within the site's terms or a survey.", "Clean, explore, model and test your conclusions, including at least one check that could have disproved them.", "Deploy or publish the output as a dashboard, API or report with a clear methodology section.", "Write a public post or portfolio page that states limits, ethical concerns and what you would do next."],
+      "drills": ["Present the project in a 15 minute talk to people outside the field and collect their questions.", "Have another data scientist review your repo and fix every point they raise."],
+      "mastery": "You have a public, reproducible project that a hiring manager or domain expert reads and judges as sound, with a stated question, evidence and limits.",
+      "mistakes": ["Choosing a project because the dataset is famous rather than the question being useful.", "Hiding negative results.", "Ignoring privacy and consent when handling personal data."]
+    },
+    {
+      "id": "mentoring-and-leading", "name": "Review, Mentoring and Leading Analysis", "tier": 5, "requires": ["end-to-end-project", "causal-inference"], "hours": 40,
+      "summary": "Mastery shows in how well you raise other people's work: reviewing analyses, teaching methods and setting standards.",
+      "steps": ["Review other people's notebooks for leakage, bad joins, p-hacking and unclear claims, using a written checklist.", "Teach a workshop or write a tutorial on a method you know well, and test it on beginners.", "Set team conventions for project structure, code review and experiment registration.", "Translate vague stakeholder requests into answerable questions with success criteria and deadlines."],
+      "drills": ["Review 5 real analyses from open repos and write a structured critique for each.", "Run a 60 minute session teaching one topic, then rewrite the material from the feedback."],
+      "mastery": "Someone you mentored delivers a sound analysis independently, and your review checklist catches a real error in a colleague's work.",
+      "mistakes": ["Rewriting a junior's work instead of explaining the flaw.", "Reviewing only the code and not the question.", "Letting stakeholders define the answer before the analysis."]
+    }
+  ]
+}

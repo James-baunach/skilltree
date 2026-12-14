@@ -1,0 +1,117 @@
+{
+  "hobby": "bridge",
+  "nodes": [
+    {
+      "id": "trick-taking-basics", "name": "Trick-Taking Basics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Bridge is a trick-taking game with trumps. Learn how a trick is won, what following suit means and how 13 tricks make a deal.",
+      "steps": ["Deal 13 cards to each of four players, who sit in two partnerships: North-South against East-West.", "Lead a card, then each player in turn must follow suit if able; the highest card of the suit led wins, unless a trump is played.", "Learn the rank of cards from ace high to two, and the four suits: spades, hearts, diamonds and clubs.", "Play several hands of Minibridge with no bidding, simply choosing a trump suit, to feel how tricks are won."],
+      "drills": ["Play 10 hands of Minibridge and count tricks won by each side after every hand.", "Deal yourself a hand and sort it by suit in under 15 seconds, 10 times."],
+      "mastery": "You play a whole hand following suit correctly and name the winner of every trick without help.",
+      "mistakes": ["Failing to follow suit when you hold a card of the suit led.", "Forgetting that a trump beats any card of a non-trump suit.", "Mixing up who leads the next trick."]
+    },
+    {
+      "id": "hand-evaluation", "name": "Counting High-Card Points", "tier": 1, "requires": ["trick-taking-basics"], "hours": 3,
+      "summary": "High-card points tell you how strong your hand is. This one number drives your first bid and your partnership's decisions.",
+      "steps": ["Count 4 points for each ace, 3 for each king, 2 for each queen and 1 for each jack; the whole deck has 40.", "Add distribution points: 3 for a void, 2 for a singleton and 1 for a doubleton, when you plan to support a partner.", "Learn that about 26 combined points are needed for game in a major suit or notrump.", "Evaluate 10 sample hands, listing points, longest suit and shape such as 4-3-3-3 or 5-4-2-2."],
+      "drills": ["Count high-card points of 30 dealt hands within 10 seconds each.", "Write out the shape of 20 hands and mark whether each is balanced, semi-balanced or unbalanced."],
+      "mastery": "You count points and name the shape of any 13-card hand correctly in under 15 seconds, 10 times in a row.",
+      "mistakes": ["Counting distribution points while planning to play notrump.", "Forgetting a quacky holding such as unprotected queens and jacks is worth less.", "Miscounting a hand because the cards are not sorted by suit."]
+    },
+    {
+      "id": "contracts-and-scoring", "name": "Contracts, Trump & Scoring", "tier": 1, "requires": ["hand-evaluation"], "hours": 3,
+      "summary": "A contract is a promise to take a number of tricks with a named trump suit or none. Understanding contracts and scores gives purpose to bidding.",
+      "steps": ["Learn that a bid of 1 means 7 tricks (6 plus the bid), so 4 hearts means 10 tricks with hearts as trumps.", "Know the game levels: 3NT, 4 hearts, 4 spades and 5 clubs or diamonds; 6 is small slam, 7 is grand slam.", "Score a few contracts using a simple chart, with trick points, game bonuses and undertricks.", "Understand vulnerability: a vulnerable side scores more for making game, and pays more for failing."],
+      "drills": ["Score 20 made or failed contracts using a printed scoring card.", "State the number of tricks needed for 10 different contracts from memory."],
+      "mastery": "You compute the duplicate score of any basic contract, including a vulnerable game and a one-trick penalty, in under 20 seconds.",
+      "mistakes": ["Counting a 4-level contract as 4 tricks instead of 10.", "Forgetting the minor suit game level is 5, not 4.", "Ignoring vulnerability when choosing how high to bid."]
+    },
+    {
+      "id": "opening-bids", "name": "Opening Bids", "tier": 1, "requires": ["contracts-and-scoring"], "hours": 5,
+      "summary": "With 12 or more points you open the bidding. Standard American or a similar system tells your partner the point range and shape.",
+      "steps": ["Open at the one level with 12 to 21 high-card points, choosing your longest suit; open 1 notrump with 15 to 17 balanced.", "Choose between 5-card majors: open 1 spade or 1 heart with at least five, otherwise bid a minor.", "Pass with fewer than 12 points, or open a weak two with a good six-card suit and 5 to 10 points.", "Practise opening hands with a partner or bot, naming both suit and point range."],
+      "drills": ["Open the bidding on 40 dealt hands, checking each against a bidding chart.", "Play 5 online practice sessions where only opening bids are scored."],
+      "mastery": "You choose the correct opening bid in 18 of 20 quiz hands.",
+      "mistakes": ["Opening a five-card minor when you have a five-card major.", "Opening 1NT with an unbalanced hand.", "Opening light because the hand seems pretty."]
+    },
+    {
+      "id": "responding-and-raises", "name": "Responding & Raising Partner", "tier": 2, "requires": ["opening-bids"], "hours": 8,
+      "summary": "The responder decides the destination: pass, raise partner's suit, bid a new suit or bid notrump. Point ranges give clear rules.",
+      "steps": ["Raise partner's major to level two with 6 to 9 points and three-card support, to level three with 10 to 12.", "Respond in a new suit at the one level with 6 or more points, even without support.", "Use Stayman (2 clubs) after a 1NT opening to ask for a 4-card major, and Jacoby transfers for 5-card majors.", "Plan ahead: choose a bid that leaves room for your next bid."],
+      "drills": ["Respond to 30 opening bids with a given hand, then check each against a convention card.", "Role-play 10 auctions with a partner starting at 1NT and finishing at the right level."],
+      "mastery": "You respond correctly to a 1-level opening in 18 of 20 test hands, and to 1NT with Stayman or transfers in 9 of 10.",
+      "mistakes": ["Raising partner's major with only two-card support.", "Forgetting that a new suit by responder is forcing for one round.", "Using Stayman with no 4-card major."]
+    },
+    {
+      "id": "declarer-play-basics", "name": "Declarer Play Basics", "tier": 2, "requires": ["trick-taking-basics", "contracts-and-scoring"], "hours": 10,
+      "summary": "Once the bidding ends, declarer plays two hands. A clear plan before the first card, based on counting winners, wins more contracts than luck.",
+      "steps": ["After the opening lead, view the dummy and count sure winners in notrump, or losers in a trump contract.", "Plan to develop extra tricks: long suits, finesses, and giving up a trick to set up winners.", "Draw trumps first in most suit contracts, unless you need ruffs in the short hand.", "Win the first trick in the hand that keeps entries to both hands."],
+      "drills": ["Solve 20 single-suit problems such as how to play A-Q-5 opposite 4-3-2 for the most tricks.", "Play 10 declarer hands online and write a plan before the first play for each."],
+      "mastery": "You make 7 out of 10 standard 3NT and 4-major contracts on training deals after stating a plan before playing.",
+      "mistakes": ["Playing quickly to the first trick without a plan.", "Drawing trumps when you needed them to ruff.", "Blocking a suit by winning with the wrong honour."]
+    },
+    {
+      "id": "defence-and-leads", "name": "Opening Lead & Defence", "tier": 2, "requires": ["declarer-play-basics"], "hours": 10,
+      "summary": "Defenders cannot see each other's cards, so signals and sensible leads are their only communication. Good defence often beats good bidding.",
+      "steps": ["Lead the top of a sequence such as K-Q-J, or fourth highest from your longest suit against notrump.", "Against a suit contract, prefer to lead a singleton or partner's bid suit, or a safe passive card.", "Signal attitude with the first discard: a high card says you like the suit, a low card says you do not.", "Count the declarer's hand using the bidding, and track played cards in each suit."],
+      "drills": ["Pick an opening lead on 30 hands using a leads chart and compare with the recommended choice.", "Defend 10 hands online and record how often your signals were read correctly."],
+      "mastery": "You choose a sensible opening lead on 16 of 20 quiz hands and give correct attitude and count signals in 8 of 10 practice hands.",
+      "mistakes": ["Leading away from an unsupported ace against a suit contract.", "Using the same signal for every purpose.", "Not noticing which cards partner is signalling about."]
+    },
+    {
+      "id": "finesses-and-squeezes-intro", "name": "Finesses, Ruffs & Entries", "tier": 3, "requires": ["declarer-play-basics"], "hours": 15,
+      "summary": "The standard card-play techniques that create extra tricks: finesses, ruffing losers and managing entries to a hand.",
+      "steps": ["Take a finesse when a missing honour lies with the player on your left, such as leading toward K-J-3 to find the ace.", "Ruff losers in the dummy, the hand with fewer trumps, before drawing all of the enemy's trumps.", "Unblock suits by playing high cards early from the short hand, so you can reach long winners.", "Keep entries: plan the order of plays so you can cross to the hand with winners."],
+      "drills": ["Solve 25 declarer problems from a textbook, noting which technique each needs.", "Play 10 hands from the hand records of a club session, and replay each one to find a better line."],
+      "mastery": "You make 15 of 20 intermediate play problems and can name the technique used in each.",
+      "mistakes": ["Finessing in the wrong direction.", "Drawing all the trumps and losing the chance to ruff.", "Leaving an entry out of the plan and stranding long winners."]
+    },
+    {
+      "id": "conventions-and-competitive", "name": "Conventions & Competitive Bidding", "tier": 3, "requires": ["responding-and-raises"], "hours": 15,
+      "summary": "Modern bidding adds tools for strong hands and for fighting for the contract: takeout doubles, overcalls, Blackwood and cue bids.",
+      "steps": ["Learn the overcall (8 to 16 points with a good five-card suit) and the takeout double (opening strength with shape in the other suits).", "Use Blackwood (4NT) to ask for aces, and Gerber (4 clubs) after notrump, once you know you have a slam-level hand.", "Learn the Law of Total Tricks: compete to the level of your combined trump length.", "Agree a convention card with your partner and review it before each session."],
+      "drills": ["Practise 20 competitive auctions in an online bidding trainer, tracking the score on each.", "Write out your own convention card, then go through it with a partner for 30 minutes."],
+      "mastery": "You and a regular partner complete a 24-board session with no bidding misunderstandings.",
+      "mistakes": ["Overcalling with a poor five-card suit.", "Using Blackwood without a plan for the response.", "Forgetting what you and partner agreed."]
+    },
+    {
+      "id": "duplicate-bridge", "name": "Duplicate Bridge Play", "tier": 3, "requires": ["finesses-and-squeezes-intro", "defence-and-leads"], "hours": 20,
+      "summary": "Duplicate bridge scores you against others who played the same deals, removing luck. It is the standard for clubs and tournaments.",
+      "steps": ["Learn the board system: play the pre-dealt hands, return cards to the slot, and compare scores with other tables.", "Understand matchpoints: your score is ranked against every other pair on the same board, so overtricks matter.", "Practise table etiquette: no hesitations or remarks, and call the director when something goes wrong.", "Play at an ACBL or local club game weekly for at least 6 sessions."],
+      "drills": ["Play 6 club sessions and record your percentage score for each.", "Review 5 bad boards after each session to find the cause."],
+      "mastery": "You score 50 percent or better in 4 of 6 club sessions at your level.",
+      "mistakes": ["Discussing a hand in earshot of other tables.", "Playing for safety when matchpoints reward overtricks.", "Giving unauthorised information with a long pause."]
+    },
+    {
+      "id": "advanced-play-squeezes", "name": "Squeezes, Endplays & Safety Plays", "tier": 4, "requires": ["duplicate-bridge"], "hours": 30,
+      "summary": "Advanced declarer technique forces defenders into losing discards or leads. Safety plays protect a contract against bad breaks.",
+      "steps": ["Learn the simple squeeze: you run a long suit until one opponent must discard a guarded winner.", "Learn the throw-in or endplay: you leave a defender on lead with only losing choices.", "Learn safety plays, such as leading low to the nine to guard against a 4-0 split.", "Study the elimination play, where you strip a side suit before throwing the defender in."],
+      "drills": ["Work through 20 squeeze and endplay positions from a textbook, writing out the full line.", "Practise 15 safety-play hands where the goal is to make the contract against any distribution."],
+      "mastery": "You solve 15 of 20 squeeze and endplay problems and explain why each line works.",
+      "mistakes": ["Cashing winners too soon and losing the squeeze entries.", "Trying a finesse when a safety play guarantees the contract.", "Missing the need to count the hand before the squeeze."]
+    },
+    {
+      "id": "bidding-system-design", "name": "Partnership Systems & Slam Bidding", "tier": 4, "requires": ["conventions-and-competitive"], "hours": 30,
+      "summary": "Serious partnerships build a full system: two-over-one, forcing notrump, control bidding and Keycard Blackwood for slams.",
+      "steps": ["Learn Two-over-One Game Force, where a new suit at the two level forces the auction to game.", "Use Roman Keycard Blackwood, counting the four aces and the trump king as five key cards.", "Practise cue-bidding controls such as first-round and second-round controls to explore slam.", "Write up your system notes into a 20-page file with examples, then test them over 100 hands."],
+      "drills": ["Bid 30 slam hands with a partner and list every misunderstanding.", "Rehearse five specific competitive sequences each week until both players give the same answer."],
+      "mastery": "You and your partner bid 10 slam-level deals using your system with no disagreement and reach the right contract in at least 8.",
+      "mistakes": ["Adding too many conventions to remember.", "Using Keycard Blackwood with a void or no trump agreement.", "Forgetting to define what a bid means after interference."]
+    },
+    {
+      "id": "tournament-bridge", "name": "Tournament & Team Play", "tier": 5, "requires": ["advanced-play-squeezes", "bidding-system-design"], "hours": 60,
+      "summary": "Regional and national tournaments test endurance, discipline and consistency. Team events (IMPs) reward different strategy than pairs.",
+      "steps": ["Enter a sectional or regional tournament and play in events at your masterpoint level.", "Learn IMP scoring for teams: aim for game and slam contracts, and avoid risky overtricks.", "Prepare a routine for long sessions, including breaks, food and a quick post-board reset.", "Earn masterpoints toward Life Master (ACBL) or the equivalent rank in your national federation."],
+      "drills": ["Play 3 tournament sessions and review 10 hands from each with a stronger player.", "Practise 20 IMP-style hands, deciding between a safe and an ambitious line."],
+      "mastery": "You place in the overall scores of at least one sectional or regional open-pairs event.",
+      "mistakes": ["Playing matchpoint strategy in a team game.", "Letting a bad board affect the next one.", "Skipping rest and making errors late in the day."]
+    },
+    {
+      "id": "teaching-bridge", "name": "Teaching & Directing", "tier": 5, "requires": ["tournament-bridge"], "hours": 60,
+      "summary": "Mastery includes growing the game. Teach beginners, mentor partners and qualify as a club director.",
+      "steps": ["Plan an 8-lesson beginner course using Minibridge first, then bidding, then play, with 12 hands each lesson.", "Qualify as a club director by studying the laws of duplicate bridge and passing your national federation's course.", "Write a short lesson on a topic such as the 25-point rule or Stayman, and test it on a new student.", "Mentor a newer partner by reviewing their hands after each session with a single main lesson."],
+      "drills": ["Teach 3 students for 8 weeks and track their ability to bid and play a hand alone.", "Direct 10 club games, handling at least 5 rulings by the laws of the game."],
+      "mastery": "A student you taught for 8 weeks plays a full duplicate session and scores above 40 percent.",
+      "mistakes": ["Teaching conventions before beginners understand tricks.", "Giving a ruling without checking the laws.", "Overloading a lesson with too many ideas."]
+    }
+  ]
+}

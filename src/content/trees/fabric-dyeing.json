@@ -1,0 +1,117 @@
+{
+  "hobby": "fabric-dyeing",
+  "nodes": [
+    {
+      "id": "fibres-and-dye-classes", "name": "Fibres and Dye Classes", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Different fibres take different dyes, so matching dye to fabric is the first decision in every project.",
+      "steps": ["Learn that cellulose fibres (cotton, linen, viscose) take fibre reactive dye, and protein fibres (wool, silk) take acid dye.", "Check fabric labels and burn-test a snippet outdoors if unsure, noting how it smells and what ash remains.", "Choose scoured, undyed fabric labelled prepared for dyeing, or PFD.", "Keep a notebook with fibre, dye, date and result for each test."],
+      "drills": ["Test five scrap fabrics from your drawer and write down fibre content.", "Sort a pile of 10 fabrics into cellulose, protein and synthetic."],
+      "mastery": "You can sort ten fabrics by fibre and choose the right dye class for each without looking it up.",
+      "mistakes": ["Dyeing polyester with cotton dye and getting a pale result.", "Using fabric with a stain-resistant or wrinkle-free finish.", "Skipping the label check."]
+    },
+    {
+      "id": "safety-workspace", "name": "Safe Workspace and Protective Gear", "tier": 1, "requires": ["fibres-and-dye-classes"], "hours": 1.5,
+      "summary": "Dye powders, soda ash and mordants can irritate skin and lungs, so set up a safe, dedicated workspace first.",
+      "steps": ["Wear nitrile gloves, an apron and eye protection when mixing; add a dust mask for powders.", "Mix powder dyes in a ventilated area and wipe surfaces afterwards with a damp cloth.", "Never use dye tools for food, and label every bucket and spoon.", "Dispose of leftover dye by diluting it and following local guidance on drains."],
+      "drills": ["Set up a labelled dye station and photograph it from above.", "Mix a 1 percent stock solution carefully, wiping down afterwards."],
+      "mastery": "You can set up and clean down a dye station with labelled tools and no powder residue on surfaces.",
+      "mistakes": ["Breathing in dye powder when mixing.", "Using kitchen pots for dyeing and cooking.", "Pouring strong dye straight into a drain."]
+    },
+    {
+      "id": "scour-prepare", "name": "Scouring and Preparing Fabric", "tier": 1, "requires": ["safety-workspace"], "hours": 2,
+      "summary": "Washing out oils and finishes lets the dye penetrate evenly, avoiding blotches and pale patches.",
+      "steps": ["Machine wash cotton hot with a little synthrapol or washing soda and no fabric softener.", "Wash wool gently in warm water with pH neutral soap to avoid felting.", "Keep fabric damp if the recipe calls for wet dyeing.", "Weigh dry fabric, known as weight of fibre or WOF, to calculate dye amounts."],
+      "drills": ["Scour four cotton T-shirts and weigh each dry.", "Scour and weigh a silk scarf, noting the difference."],
+      "mastery": "You can scour and weigh a batch of fabrics, labelling each with its WOF.",
+      "mistakes": ["Using fabric softener, which blocks dye.", "Agitating wool in hot water and felting it.", "Skipping the weighing step, so shades differ between batches."]
+    },
+    {
+      "id": "tie-dye-basics", "name": "Tie-Dye Folds and Binding", "tier": 1, "requires": ["scour-prepare"], "hours": 3, "partyTrick": 60,
+      "summary": "Tie-dye with fibre reactive dye gives bright results using simple folds, rubber bands and squeeze bottles.",
+      "steps": ["Soak cotton in a soda ash solution for 15 minutes and wring it out.", "Fold or twist the fabric into a spiral, bullseye or stripes and bind with rubber bands.", "Apply dye with squeeze bottles, working both sides until the colour soaks in.", "Wrap in plastic and leave 8 to 24 hours, then rinse until water runs clear."],
+      "drills": ["Make three T-shirts using spiral, bullseye and stripe folds.", "Test two dye concentrations on scrap cotton and compare saturation."],
+      "mastery": "You can make a spiral tie-dye with crisp, saturated wedges and no muddy colour bleeding.",
+      "mistakes": ["Skipping soda ash and getting pale colours.", "Mixing complementary colours that overlap into brown.", "Rinsing in hot water before the dye has cured."]
+    },
+    {
+      "id": "shibori-folding", "name": "Shibori Folding and Resists", "tier": 2, "requires": ["tie-dye-basics"], "hours": 6,
+      "summary": "Shibori uses folds, clamps and stitches to resist dye, producing geometric and organic patterns.",
+      "steps": ["Fold cloth accordion style into a square or triangle for itajime, then clamp it between wooden blocks.", "Gather lines of running stitch for nui shibori and pull tight before dyeing.", "Wrap fabric around a pole and scrunch it for arashi shibori.", "Dye in a bath and open slowly after rinsing."],
+      "drills": ["Make an itajime square with a 6 cm folded block pattern.", "Make a nui line with 10 stitches, 1 cm apart, and compare the pattern to the stitching."],
+      "mastery": "You can produce three shibori patterns on a 50 cm square of cotton with crisp resist edges.",
+      "mistakes": ["Clamping too loosely so dye seeps in.", "Using thread that is too weak to pull tight.", "Unfolding before the fabric is rinsed."]
+    },
+    {
+      "id": "color-mixing-swatches", "name": "Colour Mixing and Swatch Cards", "tier": 2, "requires": ["scour-prepare"], "hours": 5,
+      "summary": "Mixing primaries and recording recipes lets you repeat shades reliably instead of hoping for luck.",
+      "steps": ["Mix a 1 percent stock solution of each primary, such as turquoise, fuchsia and yellow.", "Dye 5 by 5 cm cotton swatches with measured dye in millilitres and water.", "Record the recipe next to each swatch in a notebook.", "Dry the swatches, because colour darkens or lightens after drying."],
+      "drills": ["Make a 12-swatch grid of tints and mixes from three primaries.", "Reproduce one swatch to within a visible match in a second batch."],
+      "mastery": "You can mix a target shade, record the recipe and reproduce it on a second batch so the two match closely.",
+      "mistakes": ["Judging colour while the fabric is wet.", "Not recording volumes, so recipes cannot be repeated.", "Using tap water with high mineral content."]
+    },
+    {
+      "id": "natural-dyes-basics", "name": "Natural Dyes: Onion Skins, Avocado and Madder", "tier": 2, "requires": ["scour-prepare", "safety-workspace"], "hours": 6,
+      "summary": "Plants such as onion skins, avocado stones and madder root give earthy colours, but need mordants for permanence.",
+      "steps": ["Simmer onion skins at 80 C for an hour, strain and add pre-mordanted fabric.", "Mordant cotton with aluminium acetate or soy milk, and wool with alum, wearing gloves.", "Simmer for an hour at 80 C and let the cloth cool in the bath overnight.", "Rinse and test lightfastness by leaving half a swatch in a sunny window for four weeks."],
+      "drills": ["Dye three swatches from onion, avocado and madder, with mordanted and unmordanted pairs.", "Run a lightfastness test on each colour and note fading."],
+      "mastery": "You can dye a mordanted wool or cotton piece with a natural dye and show it fully rinsed and lightfast.",
+      "mistakes": ["Skipping the mordant and getting dull, fugitive colour.", "Boiling madder, which turns the red to brown.", "Using the same pot for dye and food."]
+    },
+    {
+      "id": "acid-dyeing-wool-silk", "name": "Acid Dyeing Wool and Silk", "tier": 2, "requires": ["scour-prepare", "color-mixing-swatches"], "hours": 5,
+      "summary": "Acid dyes with heat and vinegar or citric acid give bright, even colour on wool and silk, but demand careful temperature control.",
+      "steps": ["Dissolve 1 percent WOF acid dye in hot water and add it to a pot of warm water with the wet fibre.", "Add citric acid or white vinegar once the fibre is in the bath, not before.", "Raise the temperature slowly to about 85 C over 30 minutes and hold for another 30.", "Let the bath cool to the touch before lifting and rinsing wool to avoid felting."],
+      "drills": ["Dye three 50 g wool skeins in one colour at 0.5, 1 and 2 percent and compare depth.", "Dye a silk scarf in a pale solid and check for streaks."],
+      "mastery": "You can dye 100 g of wool evenly in a single colour with a clear bath at the end and no felting.",
+      "mistakes": ["Heating too fast and getting streaks.", "Shocking wool with a sudden temperature change and felting it.", "Using a dye pot later for food."]
+    },
+    {
+      "id": "indigo-vat", "name": "Indigo Vat Dyeing", "tier": 3, "requires": ["shibori-folding", "natural-dyes-basics"], "hours": 8,
+      "summary": "Indigo is a reduction vat that dyes blue when fabric re-oxidises in the air, and demands careful vat management.",
+      "steps": ["Mix a fructose or thiourea dioxide vat according to a trusted recipe, and check for a yellow-green liquor.", "Dip fabric gently, keeping air out, for 1 to 3 minutes.", "Lift and let it oxidise, watching it turn from green to blue.", "Repeat dips for deeper blues and rinse and wash at the end."],
+      "drills": ["Dye six swatches with 1, 2, 3, 4, 5 and 6 dips and compare the depth of blue.", "Make a shibori piece in the vat with at least four dips."],
+      "mastery": "You can maintain a working indigo vat for a day and dye a shibori piece with deep, even blue.",
+      "mistakes": ["Splashing air into the vat and oxidising it.", "Making the pH too low so it stops reducing.", "Dipping for too long instead of repeating shorter dips."]
+    },
+    {
+      "id": "shaded-surface-design", "name": "Gradients, Dip-Dye and Surface Design", "tier": 3, "requires": ["color-mixing-swatches", "tie-dye-basics"], "hours": 6,
+      "summary": "Controlled gradients and resist methods like batik give you precise, designer-level results.",
+      "steps": ["Dip-dye fabric by lowering it into the bath in stages, raising it every few minutes.", "Apply wax with a tjanting tool for batik, and wash out in hot water afterwards.", "Use thickener, such as sodium alginate, to paint dye on fabric.", "Heat set with an iron where the dye type needs it."],
+      "drills": ["Dip-dye a 1 metre length with five tonal bands.", "Make a small batik piece with two wax stages and two colours."],
+      "mastery": "You can dye a smooth five-band gradient and a two-colour batik piece with clear wax lines.",
+      "mistakes": ["Letting wax get too hot, which is a fire risk.", "Lifting the fabric too fast and getting stripes.", "Painting thickened dye too wet so the lines run."]
+    },
+    {
+      "id": "mordant-chemistry", "name": "Mordants, Modifiers and Fastness", "tier": 3, "requires": ["natural-dyes-basics"], "hours": 6,
+      "summary": "Understanding mordants and pH modifiers lets you shift natural colours and make them survive washing and light.",
+      "steps": ["Dye matching swatches with alum, iron and copper mordants and compare colours.", "Shift colour with pH, using vinegar or washing soda in a small test bath.", "Wash each swatch at 40 C ten times and compare against a control strip.", "Handle iron and copper carefully, as they can damage fibres and are toxic."],
+      "drills": ["Make a chart of one dye on four mordants with fabric samples.", "Wash and light test four swatches and rank them for fastness."],
+      "mastery": "You can build a fastness chart for one dye across four mordants and explain which one to use for each need.",
+      "mistakes": ["Using too much iron, which weakens the fibre.", "Disposing of mordant baths down the drain.", "Judging fastness before washing."]
+    },
+    {
+      "id": "eco-printing-bundles", "name": "Eco Printing and Bundle Dyeing", "tier": 4, "requires": ["mordant-chemistry", "indigo-vat"], "hours": 10,
+      "summary": "Wrap leaves and flowers in mordanted fabric and steam them to transfer their shapes and colours directly.",
+      "steps": ["Mordant silk or wool, then lay eucalyptus or maple leaves face down on the cloth.", "Roll tightly around a dowel and bind with string.", "Steam for 90 minutes over simmering water, never letting the bundle touch the water.", "Unwrap after cooling and iron to set."],
+      "drills": ["Make three bundles with different leaves, and record the plant and result of each.", "Repeat one bundle with iron modified water to compare."],
+      "mastery": "You can produce a scarf with clear leaf prints across the whole length, and a record of which plants gave which colours.",
+      "mistakes": ["Wrapping loosely so prints blur.", "Boiling the bundle in water instead of steaming.", "Using plants that are toxic without ventilation."]
+    },
+    {
+      "id": "production-dyeing", "name": "Production Dyeing and Colour Matching", "tier": 4, "requires": ["color-mixing-swatches", "shaded-surface-design"], "hours": 12,
+      "summary": "Dyeing yardage evenly and matching colours across batches is a professional skill that needs careful recording.",
+      "steps": ["Calculate dye percent of WOF and use enough water for fabric to move freely.", "Add salt and soda ash in stages, with the fabric turning constantly for the first 20 minutes.", "Dye a lot of 5 metres and measure a swatch from each end.", "Match a target shade to a Pantone or paint chip by adjusting in a test bath."],
+      "drills": ["Dye 5 metres of cotton in one bath and check evenness across both ends.", "Match a target colour on three attempts, logging each recipe."],
+      "mastery": "You can dye 5 metres of cotton evenly and match a target shade within a visible tolerance on a second batch.",
+      "mistakes": ["Overcrowding the vat so fabric streaks.", "Adding soda ash all at once.", "Failing to log each recipe."]
+    },
+    {
+      "id": "teach-and-exhibit", "name": "Teaching, Selling and Exhibiting", "tier": 5, "requires": ["eco-printing-bundles", "production-dyeing"], "hours": 20,
+      "summary": "Mastery means making work with a recognisable voice, teaching others safely and presenting it in shows or shops.",
+      "steps": ["Develop a body of six pieces with a consistent palette and technique.", "Write a safe, step-by-step handout for a beginner workshop, including PPE and waste disposal.", "Teach a small group of six, with enough stations that nobody crowds the dye table.", "Photograph and label work for a juried show or online shop."],
+      "drills": ["Run one two-hour tie-dye or shibori class for four people.", "Write care instructions for your fabrics and test them on a washed piece."],
+      "mastery": "You can teach a safe two-hour class, and present a six-piece body of consistent work with care instructions.",
+      "mistakes": ["Teaching without enough protective gear.", "Selling dyed goods without wash-fastness tests.", "Overloading a class with techniques."]
+    }
+  ]
+}

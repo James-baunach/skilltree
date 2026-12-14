@@ -1,0 +1,117 @@
+{
+  "hobby": "home-butchery",
+  "nodes": [
+    {
+      "id": "knife-safety-setup", "name": "Knives, Board & Safe Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A sharp boning knife, a steady board and a clean station make butchery safe and efficient. Most cuts happen when a knife slips on a bad setup.",
+      "steps": ["Set a large board on a damp cloth or non-slip mat so it cannot slide while you cut.", "Keep your boning knife razor sharp and learn to steel it lightly every few minutes of work.", "Hold the knife with a pinch grip near the bolster and keep your guide hand curled, fingertips tucked.", "Always cut away from your body and never reach for a falling knife.", "Wear a cut-resistant glove on your guide hand when starting out."],
+      "drills": ["Sharpen and test a knife until it slices a sheet of paper cleanly, then repeat on two other knives.", "Practise 20 slow boning strokes on a pork belly with your guide hand curled the whole time."],
+      "mastery": "You can set up a stable station and make 20 consecutive controlled cuts through a pork belly without the board moving or your guide hand leaving its curled position.",
+      "mistakes": ["Working with a dull knife, which forces pressure and causes slips.", "Cutting towards your own hand or thigh.", "Using a board that slides on a wet counter.", "Leaving knives under cloths or in sink water where hands find them."]
+    },
+    {
+      "id": "food-safety-cold-chain", "name": "Food Safety & Cold Chain", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Raw meat spoils fast and spreads bacteria easily. Keeping it cold and your tools clean protects everyone who eats your work.",
+      "steps": ["Keep meat at or below 4 C (40 F) and only pull out what you can break down in 20 minutes.", "Use separate boards and knives for raw meat, and wash everything in hot soapy water, then sanitise.", "Check a fridge thermometer before every session and chill trimmings in a tray over ice.", "Learn the signs of spoilage: sour or ammonia smell, slimy surface, grey-green discolouration.", "Wash hands and forearms before and after, and never touch your phone while handling raw meat."],
+      "drills": ["Log your fridge temperature twice a day for a week and fix anything above 4 C.", "Break down a chicken while timing how long the meat is out of the fridge, aiming for under 30 minutes."],
+      "mastery": "You can run a full session with meat never above 7 C on a probe thermometer, and describe the sanitising routine for every surface you touched.",
+      "mistakes": ["Leaving trays of meat on the counter while you work on the next piece.", "Wiping a board with a cloth instead of properly washing it.", "Rinsing raw chicken in the sink and splashing bacteria around.", "Trusting smell alone when a pack is past its date."]
+    },
+    {
+      "id": "meat-anatomy-basics", "name": "Reading Muscle, Bone & Seam", "tier": 1, "requires": ["food-safety-cold-chain"], "hours": 3,
+      "summary": "Good butchery follows natural seams between muscles instead of cutting through them. Knowing the skeleton and muscle groups tells you where the knife should go.",
+      "steps": ["Study a diagram of the chicken, pig and cow skeleton, naming the main bones and joints.", "Feel along a whole chicken to find the breastbone, wishbone, hip joint and thigh bone before cutting.", "Learn which muscles do heavy work and are tough, such as shoulder and leg, versus tender ones like loin.", "Identify silverskin, fat caps and connective tissue so you can tell what to trim.", "Compare a pork shoulder and loin by touch and appearance."],
+      "drills": ["Label a printed pig diagram from memory with 15 cuts and check against a reference.", "Point out and name 8 bones on a raw whole chicken before touching a knife."],
+      "mastery": "You can identify 10 bones or joints on a whole chicken and explain which cuts follow seams instead of crossing muscle.",
+      "mistakes": ["Hacking randomly instead of finding the joint gap first.", "Confusing tough working muscle with tender cuts and cooking both the same way.", "Ignoring the grain direction when planning slices."]
+    },
+    {
+      "id": "chicken-breakdown", "name": "Breaking Down a Whole Chicken", "tier": 1, "requires": ["knife-safety-setup", "meat-anatomy-basics"], "hours": 4,
+      "summary": "A whole chicken is the classic first project. You get two breasts, two legs, two wings and a carcass for stock, and it costs less than parts.",
+      "steps": ["Pat the bird dry and cut the skin between thigh and body, then pop the hip joint back.", "Slice through the joint and skin to remove each leg, then split thigh from drumstick at the knee gap.", "Remove the wings at the shoulder joint, then cut along the breastbone and ribs to lift each breast.", "Cut the wishbone free first to get a cleaner breast, and keep the oyster meat on the thigh.", "Save the carcass and trim for stock."],
+      "drills": ["Break down 5 chickens, timing each, and aim to drop under 8 minutes by the fifth.", "Weigh your yield each time and record how much meat is left on the carcass after stock."],
+      "mastery": "You can break a whole chicken into 8 clean pieces in under 8 minutes with almost no meat left on the carcass.",
+      "mistakes": ["Cutting through bone instead of finding the joint.", "Ripping skin when removing breasts.", "Wasting the oysters and carcass.", "Working with a chicken that is too warm and slippery."]
+    },
+    {
+      "id": "spatchcock-roast-cuts", "name": "Spatchcock, Crown & Roast Cuts", "tier": 2, "requires": ["chicken-breakdown"], "hours": 4,
+      "summary": "Different cuts from one bird suit different cooking. Spatchcocking, crowns and airline breasts give even cooking and a better plate.",
+      "steps": ["Use poultry shears to cut along both sides of the backbone and remove it.", "Flip the bird and press hard on the breastbone to flatten it for even roasting.", "Build a crown by removing legs and wings but leaving breasts on the bone.", "Trim a breast with the first wing joint attached to make an airline cut.", "Tie a bird with butcher's twine so it holds a compact shape."],
+      "drills": ["Spatchcock 3 birds and roast each, checking that breast and thigh finish within 5 minutes of each other.", "Make one crown and one airline breast, then compare plating and cooking times."],
+      "mastery": "You can spatchcock a bird in under 3 minutes and produce a trussed crown that holds its shape through roasting.",
+      "mistakes": ["Cutting the backbone off-centre and leaving it ragged.", "Not flattening the breastbone enough.", "Tying twine too loose so the legs spring open."]
+    },
+    {
+      "id": "pork-primals", "name": "Pork Primals & Sub-Primals", "tier": 2, "requires": ["chicken-breakdown"], "hours": 5,
+      "summary": "A half pig or a large primal teaches how a carcass divides into shoulder, loin, belly and leg. Pork is forgiving and cheap, so it is the ideal practice animal.",
+      "steps": ["Start with a bone-in pork shoulder and separate the butt from the picnic along the natural seam.", "Remove the blade bone from a butt by following it with the tip of the knife, keeping the cut close to bone.", "Break a loin into chops by sawing or slicing between ribs.", "Skin a belly by slipping the knife between skin and fat at a shallow angle.", "Trim silverskin from tenderloin with the blade angled slightly upward."],
+      "drills": ["Bone and tie 3 pork shoulders, aiming for even 4 cm string spacing.", "Cut a loin into 8 chops of equal 2.5 cm thickness."],
+      "mastery": "You can bone a pork shoulder in under 15 minutes with under 2 percent meat left on the bone and chops within 3 mm of the same thickness.",
+      "mistakes": ["Leaving big strips of meat on the bone while chasing speed.", "Cutting chops at uneven thicknesses so they cook unevenly.", "Trimming off all the fat when you need it for sausage or rendering."]
+    },
+    {
+      "id": "trimming-grinding", "name": "Trim, Dice & Grind", "tier": 2, "requires": ["pork-primals"], "hours": 3,
+      "summary": "Nothing gets wasted when trim goes into stew meat, mince or sausage. Cold grinding keeps fat distinct and the texture clean.",
+      "steps": ["Cut trim into 3 cm cubes and chill them in the freezer for 20 minutes until stiff but not frozen.", "Chill the grinder head and plates the same way.", "Grind through a 6 mm plate using firm pressure and no forcing, keeping the output cold.", "Keep fat and lean separate and weigh them to get the ratio you want, such as 80/20.", "Clean and dry the grinder immediately after use."],
+      "drills": ["Grind 1 kg of shoulder at 80/20 and fry a small patty to check texture.", "Do a smear test by pressing ground meat on your palm and checking whether fat has smeared."],
+      "mastery": "You can grind 2 kg of meat and fat at 80/20 with no visible smearing and meat temperature below 4 C at the plate.",
+      "mistakes": ["Grinding warm meat so fat smears and turns pasty.", "Using a dull blade that mashes instead of cutting.", "Overfilling the hopper and forcing meat through."]
+    },
+    {
+      "id": "stock-and-waste-use", "name": "Stock, Rendering & Using Every Part", "tier": 2, "requires": ["chicken-breakdown"], "hours": 4,
+      "summary": "Bones, skin and fat become stock, schmaltz, lard and crackling. Using every part is the economic and ethical heart of home butchery.",
+      "steps": ["Roast bones until browned, then simmer with cold water, onion, carrot and celery for 4 to 6 hours.", "Skim scum early and never boil hard so the stock stays clear.", "Render fat slowly in a low oven or pot with a little water until it melts, then strain.", "Chill stock and lift off the fat cap, then freeze in 250 ml portions.", "Crisp rendered skin or pork rind into cracklings."],
+      "drills": ["Make one batch of chicken stock and one batch of rendered lard in a single week.", "Label and freeze 8 portions, tracking how many weeks of use you get out of one carcass."],
+      "mastery": "You can turn a whole animal's trim, bones and fat into stock, rendered fat and at least one eaten byproduct with nothing thrown away.",
+      "mistakes": ["Boiling stock aggressively and clouding it.", "Rendering fat at too high a heat so it scorches.", "Storing stock warm in the fridge instead of chilling it fast."]
+    },
+    {
+      "id": "beef-primals", "name": "Beef Primals & Steaks", "tier": 3, "requires": ["pork-primals", "trimming-grinding"], "hours": 6,
+      "summary": "Beef brings bigger muscles, firmer fat and higher stakes. Breaking a sub-primal into steaks, roasts and trim rewards careful seam work.",
+      "steps": ["Start with a boneless sub-primal such as a striploin or ribeye roll and trim the fat cap to about 6 mm.", "Remove silverskin by sliding the knife flat just under it and pulling it taut.", "Cut steaks across the grain at 3 cm thickness using a long slicing knife in one stroke.", "Separate a chuck into its muscles along natural seams to find the flat iron and other small cuts.", "Tie roasts evenly and label by cut and date."],
+      "drills": ["Cut a striploin into 8 steaks of equal weight within 10 percent of each other.", "Seam out a chuck roll into its separate muscles and name each one."],
+      "mastery": "You can trim a striploin, remove silverskin, and portion it into 8 steaks within 10 percent of the same weight in under 25 minutes.",
+      "mistakes": ["Sawing back and forth instead of using long single strokes.", "Cutting steaks with the grain, making them chewy.", "Trimming off the flavour-carrying fat completely."]
+    },
+    {
+      "id": "lamb-and-saddle", "name": "Lamb, Saddle & Rack", "tier": 3, "requires": ["pork-primals"], "hours": 6,
+      "summary": "Lamb is a smaller, delicate carcass that teaches precision. A saddle, rack and leg make an impressive roast table from one animal.",
+      "steps": ["Remove the legs from the saddle by cutting at the hip joint and following the aitch bone.", "Bone a leg and butterfly it for even grilling or roll and tie it.", "French a rack by scoring and scraping the rib bones clean with a small knife.", "Split a saddle into loins and flaps, trimming the fell, which is the thin papery outer membrane.", "Cut chops from the rack or loin at 3 cm thickness."],
+      "drills": ["French two racks and compare the neatness of your bones.", "Bone and tie 2 legs of lamb, checking that the roll is the same diameter along its length."],
+      "mastery": "You can French a rack and bone a leg of lamb to restaurant standard, with clean bones and a uniform roast, in under 30 minutes each.",
+      "mistakes": ["Leaving the fell on, which toughens the finished cut.", "Over-scraping the bones and tearing the eye meat.", "Tying a roll unevenly so it cooks in dumbbell shape."]
+    },
+    {
+      "id": "game-and-rabbit", "name": "Game, Rabbit & Field Dressing Basics", "tier": 3, "requires": ["chicken-breakdown", "trimming-grinding"], "hours": 6,
+      "summary": "Game birds, rabbit and venison need extra care with hygiene, hanging and tough sinew. Skills here suit hunters and anyone buying whole wild animals.",
+      "steps": ["Skin a rabbit by cutting around the hind legs and pulling the pelt off like a sock, then gut it carefully without puncturing the bladder.", "Joint rabbit into saddle, two hind legs and two forelegs.", "Pluck and draw a pheasant or pigeon, removing the crop and the shot-damaged meat.", "Trim venison of all silverskin and hair, and cut along the muscle seams.", "Check local laws on game handling, tagging and sale before processing."],
+      "drills": ["Skin and joint 2 rabbits, timing each to under 15 minutes.", "Breast out a game bird and check for shot pellets by running fingers over the meat."],
+      "mastery": "You can skin, gut and joint a rabbit in under 15 minutes without puncturing the intestines, and breast out a bird, leaving meat free of pellets.",
+      "mistakes": ["Puncturing the gut and tainting the meat.", "Skipping the check for lead or steel shot.", "Leaving hair on venison, which gives a gamey taste.", "Ignoring local game laws and tag rules."]
+    },
+    {
+      "id": "dry-aging-and-portion", "name": "Dry Aging, Portion Control & Yield", "tier": 4, "requires": ["beef-primals", "lamb-and-saddle"], "hours": 8,
+      "summary": "Experts think in yield and cost per portion as well as flavour. Controlled dry aging and exact portioning turn butchery into a small business skill.",
+      "steps": ["Age a primal in a fridge at 1 to 3 C and 80 percent humidity with a fan and a clean cloth for 21 to 35 days.", "Weigh the primal before and after aging and trim the dry crust to calculate yield loss.", "Cost your cuts by dividing total price by usable weight, not purchase weight.", "Portion steaks to exact weights using a scale and a thickness guide.", "Keep a cut log noting which animals and ages gave the best results."],
+      "drills": ["Age one striploin for 28 days, recording weight and humidity every 3 days.", "Portion a 4 kg primal into 200 g steaks and calculate cost per portion."],
+      "mastery": "You can age a primal safely for 28 days, record its yield loss, and portion it to within 5 g of target weight per steak.",
+      "mistakes": ["Aging at a warm fridge temperature that invites spoilage.", "Skipping the humidity and airflow control.", "Pricing from purchase weight and ignoring trim loss.", "Cutting before calculating the usable yield."]
+    },
+    {
+      "id": "whole-carcass-breakdown", "name": "Whole or Half Carcass Breakdown", "tier": 4, "requires": ["beef-primals", "lamb-and-saddle", "dry-aging-and-portion"], "hours": 12,
+      "summary": "Breaking a half pig or whole lamb from hanging carcass to bagged cuts is the real test. It demands a plan, stamina, a saw and tight hygiene.",
+      "steps": ["Plan your cuts in advance on paper, deciding which parts become roasts, sausage trim, stock bones and cured pieces.", "Use a bone saw or hacksaw with a clean push stroke to split the carcass and separate the primals.", "Work in a cold room or clean space, moving finished primals back into the fridge every 20 minutes.", "Break each primal into retail cuts, saving fat, bone and trim in labelled bins.", "Wrap, label with cut and date, and chill or freeze within two hours."],
+      "drills": ["Break down a half pig in a single session of 3 hours, with every cut bagged and labelled.", "Record the yield by weight for each category and compare it with published yield charts."],
+      "mastery": "You can break a half pig into labelled primals and retail cuts in under 3 hours, with at least 70 percent of the carcass weight ending up as edible product.",
+      "mistakes": ["Starting with no plan and making cuts you cannot use.", "Letting meat warm up during a long session.", "Using a dirty or loose saw that wanders.", "Forgetting to label and losing track of cuts in the freezer."]
+    },
+    {
+      "id": "teaching-and-butchery-class", "name": "Teaching & Running a Butchery Session", "tier": 5, "requires": ["whole-carcass-breakdown", "game-and-rabbit"], "hours": 15,
+      "summary": "At master level you pass the craft on. Teaching a class or sourcing from small farms shows you understand technique, safety and the whole supply chain.",
+      "steps": ["Plan a 3-hour lesson that covers knife safety, a chicken breakdown and a pork shoulder with clear demonstration points.", "Source a whole animal from a small farm and learn their slaughter, ageing and tagging records.", "Demonstrate each cut slowly, explaining why you follow a seam or joint, then supervise students' first attempts.", "Check local licensing for teaching, selling or processing meat commercially.", "Take feedback after each session and revise your lesson."],
+      "drills": ["Teach two friends to break down a chicken, correcting their grip and cuts in real time.", "Write a one-page handout for your class with the cuts, temperatures and safety rules."],
+      "mastery": "You can run a 3-hour butchery class for 4 beginners where each person breaks down a chicken safely, with no knife injuries and a clear hygiene routine.",
+      "mistakes": ["Teaching too many cuts in one session and overwhelming beginners.", "Skipping licensing or insurance for paid classes.", "Demonstrating too fast for students to see the seam.", "Not supervising knife handling closely enough."]
+    }
+  ]
+}

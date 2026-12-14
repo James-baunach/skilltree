@@ -1,0 +1,117 @@
+{
+  "hobby": "bookbinding",
+  "nodes": [
+    {
+      "id": "paper-grain-and-tools", "name": "Paper, Grain and Tools", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn to find the grain direction of paper and board, and meet the basic tools. Grain decides whether a book opens easily or fights you.",
+      "steps": ["Fold a sheet of paper in half both ways and note which fold is smoother and tears straighter; that fold runs with the grain.", "Lay out a bone folder, awl, ruler, set square, PVA glue, a brush and a cutting mat, and learn what each one does.", "Cut a sheet into signature-sized pieces using a steel ruler and a sharp scalpel or knife, always cutting away from your holding hand.", "Mark the grain with a small pencil arrow on every offcut so you never lose track of it."],
+      "drills": ["Test the grain on 5 different papers and label each one with an arrow.", "Cut 10 sheets to exactly A5 with a tolerance of 1 mm, checking each against a set square."],
+      "mastery": "You can identify grain on any sheet in under 30 seconds and cut 10 sheets to within 1 mm of the same size.",
+      "mistakes": ["Cutting with a blunt blade, which tears paper and causes slips.", "Folding across the grain, so pages ripple and the spine will not flex.", "Cutting toward your fingers instead of away from your holding hand.", "Using school glue instead of acid-free PVA."]
+    },
+    {
+      "id": "folding-signatures", "name": "Folding Signatures", "tier": 1, "requires": ["paper-grain-and-tools"], "hours": 2,
+      "summary": "Fold sheets into crisp, aligned signatures, the small folded bundles every sewn book is built from. Clean folds make a clean spine.",
+      "steps": ["Fold each sheet in half with the grain, matching the corners exactly before you press down the crease.", "Run the flat side of the bone folder from the centre of the fold outward to set a sharp crease.", "Nest 4 to 6 folded sheets inside each other to make one signature, keeping the folds tight against each other.", "Press the stack under a heavy book for 20 minutes so the signatures sit flat before sewing."],
+      "drills": ["Fold and nest 6 signatures of 5 sheets each, with edges matching to within 1 mm.", "Fold 20 single sheets and discard any where the corners are off by more than 1 mm."],
+      "mastery": "You can produce 6 signatures whose heads and fore-edges line up so evenly that a ruler laid against them shows no step.",
+      "mistakes": ["Creasing before aligning the corners, which makes a crooked fold.", "Nesting too many sheets, so the inner pages stick out at the fore-edge.", "Using fingernails instead of a bone folder and leaving shiny scuffs.", "Skipping the pressing stage and sewing puffy signatures."]
+    },
+    {
+      "id": "pamphlet-stitch", "name": "Pamphlet Stitch", "tier": 1, "requires": ["folding-signatures"], "hours": 2, "partyTrick": 20,
+      "summary": "Sew a single signature with a three-hole pamphlet stitch. It is the quickest route to a finished handmade booklet.",
+      "steps": ["Make a paper template with three marks, one in the centre and two about 2 cm from head and tail, and prick holes through the fold with an awl.", "Start from the inside at the centre hole, leaving a 10 cm tail, then go out through the top hole and back in through the bottom hole.", "Come out through the centre hole on the opposite side of the long stitch, so both thread ends sit on either side of it.", "Tie a square knot over the long stitch, trim the tails to 2 cm and press the booklet flat."],
+      "drills": ["Sew 3 pamphlets in a row, aiming for the same thread tension each time.", "Make a small booklet from a single A4 sheet cut into 8 pages and sew it with a pamphlet stitch."],
+      "mastery": "You can sew a pamphlet in under 10 minutes that lies flat with no gaps or loose thread at the spine.",
+      "mistakes": ["Pricking holes from the outside, which tears the paper outward.", "Pulling the thread too tight and crumpling the fold.", "Using thin sewing thread instead of waxed linen or bookbinding thread.", "Tying the knot off-centre so it sits against the cover."]
+    },
+    {
+      "id": "japanese-stab-binding", "name": "Japanese Stab Binding", "tier": 1, "requires": ["folding-signatures"], "hours": 3, "partyTrick": 30,
+      "summary": "Bind loose sheets with a decorative four-hole Japanese stab binding. It teaches hole planning, thread paths and neat knotting without any folding.",
+      "steps": ["Stack the sheets and covers, clamp them with binder clips and mark four holes about 10 mm in from the spine edge.", "Pierce all layers with an awl, keeping it vertical, or drill through using a small bit over a scrap board.", "Wrap the spine edge once with thread, then sew through each hole in order, looping over the spine between holes.", "Finish by tying off inside the spine, trimming and gluing the knot end under a cover so it hides."],
+      "drills": ["Bind 2 notebooks of 20 sheets each with four holes and a consistent hole spacing.", "Practise the corner wrap, where thread loops around the spine, on a 10-sheet sample 5 times."],
+      "mastery": "You can bind a 40-page notebook with straight, evenly spaced stitches and a hidden knot, and it opens and closes without gaping.",
+      "mistakes": ["Drilling at an angle, so the holes are off on the lower pages.", "Making the margin too narrow so the pages tear out.", "Pulling the thread unevenly, which makes the spine pucker.", "Leaving the knot visible on the outer cover."]
+    },
+    {
+      "id": "kettle-stitch-sewing", "name": "Kettle Stitch Sewing", "tier": 2, "requires": ["pamphlet-stitch"], "hours": 4,
+      "summary": "Sew several signatures together with a kettle stitch at each end, which links them into a stable text block. This is the core skill behind most hardcover and softcover books.",
+      "steps": ["Make a sewing template with kettle stitch holes about 15 mm from head and tail, plus evenly spaced stations between them, and prick each signature.", "Sew the first signature from the outside in, then out through the next station, travelling station by station along the spine.", "At the last station of the second signature, catch the thread under the previous signature's link, which is the kettle stitch, and pull snug.", "Repeat for every signature, tie off with a double knot against the last link and check that the spine sits square."],
+      "drills": ["Sew a text block of 6 signatures with kettle stitches at both ends and measure its spine thickness at head and tail for evenness.", "Do 3 practice kettle stitches on scrap signatures until you can make them without losing the loop."],
+      "mastery": "You can sew an 8-signature text block that stands upright when held by its spine, with no slack in the stitching and a spine within 1 mm of even thickness.",
+      "mistakes": ["Pulling every stitch tight, which crushes the spine and makes it swollen.", "Forgetting to catch the previous link, so the signatures slide apart.", "Starting with a thread too short and having to join midway.", "Skipping the knocking-up step so the signatures are not square."]
+    },
+    {
+      "id": "coptic-stitch", "name": "Coptic Stitch", "tier": 2, "requires": ["kettle-stitch-sewing"], "hours": 5, "partyTrick": 40,
+      "summary": "Sew exposed-spine books directly to their covers with a chain of linked stitches. The coptic stitch lets a book open fully flat and shows off your sewing.",
+      "steps": ["Cut two boards slightly larger than your signatures and prick matching sewing holes in the covers and in each signature.", "Start at the first station of the first signature, leaving a tail, and loop around the cover hole before sewing in.", "At each signature's end station, wrap the thread around the chain from the previous signature to link them in a chain.", "Work your way along all signatures, then tie off inside the last signature with a double knot hidden between two sheets."],
+      "drills": ["Sew a coptic book with 4 stations and 5 signatures, checking tension by looking at how evenly the chain stitches sit.", "Practise the linking loop on a throwaway pair of signatures 10 times until you can do it without looking."],
+      "mastery": "You can sew a five-signature coptic book that opens flat on a table to the middle of any signature and has a neat, consistent chain along the spine.",
+      "mistakes": ["Lining up the holes in the covers and signatures inconsistently so the chain slants.", "Letting the needle split the thread and weaken it.", "Using too thin a thread so the covers wobble.", "Pulling stitches too tight at the head, causing signatures to bunch."]
+    },
+    {
+      "id": "headbands-and-spine-glue-up", "name": "Gluing Up the Spine", "tier": 2, "requires": ["kettle-stitch-sewing"], "hours": 3,
+      "summary": "Prepare a sewn text block for casing by rounding off, gluing and lining the spine. A well glued spine keeps pages from falling out and gives the cover something to grip.",
+      "steps": ["Knock the text block on a flat table so the spine is square, then clamp it between boards with 3 mm of spine proud of the edge.", "Brush on a thin layer of PVA, working it into the gaps between signatures, and let it set for 10 minutes before a second coat.", "Glue on a strip of mull or open-weave cloth, leaving 25 mm overhanging each side, and rub it down with a bone folder.", "Add a strip of kraft paper over the mull and leave the block pressed for 2 hours to dry fully."],
+      "drills": ["Glue up 3 text blocks of different thickness and check each with a gentle flex test after drying.", "Practise the thin first coat of PVA on scrap until you can cover a 15 cm spine in under a minute without squeeze-out."],
+      "mastery": "You can glue up a text block so the spine is firm, the mull is smooth, and signatures do not shift when you flex the book.",
+      "mistakes": ["Using too much glue so it seeps into the pages.", "Leaving the block unclamped, which lets the spine bow.", "Forgetting to leave overhang of mull for attaching the boards.", "Moving on before the glue has dried."]
+    },
+    {
+      "id": "case-binding-hardcover", "name": "Hardcover Case Binding", "tier": 2, "requires": ["headbands-and-spine-glue-up"], "hours": 6, "partyTrick": 60,
+      "summary": "Build a hardcover case from boards and cloth, then attach it to your text block with endpapers. This is the standard method used for most published hardbacks.",
+      "steps": ["Cut two boards for the covers and a spine strip, leaving a 3 mm square around the text block and a spine width equal to the book thickness.", "Lay the boards on glued cloth with 6 mm gaps for the hinges, miter the corners and turn in the edges, smoothing with a bone folder.", "Paste down the endpapers onto the board with thin PVA, with a sheet of waxed paper between the endpaper and first page, and set the case.", "Leave the book pressed overnight under weight, then trim any protruding fibres and check that the hinge opens cleanly."],
+      "drills": ["Make 2 empty cases with identical dimensions, checking them against a ruler to within 1 mm.", "Case in 1 small text block and compare the result with a store-bought hardback."],
+      "mastery": "You can case-bind a hardcover book with straight squares, flat endpapers and a hinge that opens without cracking.",
+      "mistakes": ["Cutting boards too tight so the book will not close.", "Using wet paste that warps the boards.", "Pressing without waxed paper, which glues the pages together.", "Ignoring grain direction in the boards, which makes them curl."]
+    },
+    {
+      "id": "rounding-and-backing", "name": "Rounding and Backing", "tier": 3, "requires": ["case-binding-hardcover"], "hours": 8,
+      "summary": "Shape the spine into a gentle curve and form shoulders so the book holds its shape. Rounding and backing is the traditional step that separates trade binding from simple casing.",
+      "steps": ["After gluing up, tap the spine with a hammer from the centre outward to shape a round, working the signatures gently into an arc.", "Clamp the block between backing boards, leaving a shoulder of roughly one board thickness above the boards.", "Hammer the spine edges over the boards at about 45 degrees to form shoulders, keeping blows light and even.", "Check the shape by laying a straight edge across the spine; it should be an even curve with equal shoulders on both sides."],
+      "drills": ["Round and back 2 text blocks of 120 pages each, measuring shoulder height with a ruler.", "Practise hammer strokes on a dummy block of waste paper for 15 minutes before doing a real book."],
+      "mastery": "You can round and back a text block so that the spine is a smooth, even arc, the shoulders are symmetrical, and the block fits snugly into a hardcover case.",
+      "mistakes": ["Hammering too hard and cracking the glue.", "Rounding a thin book, which gives an awkward bulge.", "Leaving uneven shoulders so the cover warps.", "Backing a book with no mull and watching the signatures split."]
+    },
+    {
+      "id": "leather-paring-and-covering", "name": "Leather Paring and Covering", "tier": 3, "requires": ["rounding-and-backing"], "hours": 10,
+      "summary": "Pare binding leather thin at the edges and cover a book in it, using paste and careful tooling. Leather covers are the mark of traditional fine binding.",
+      "steps": ["Cut the leather about 20 mm larger than the cover boards, then pare the edges with a sharp French paring knife on a stone or marble slab.", "Brush on starch paste or PVA-paste mix, let it soak in, and lay the book on the leather, wrapping the spine first.", "Pull the leather over the boards, smooth it with a bone folder and form the head and tail caps with fingers and a folder.", "Turn in the edges, use a pair of tweezers to tidy them, and press the book under weights while drying overnight."],
+      "drills": ["Pare 5 leather offcuts to a consistent thin edge about 0.3 mm, checking by feel and by torchlight.", "Cover 1 small book in goatskin, then compare your corners to a published hardback."],
+      "mastery": "You can cover a book in leather with smooth edges, neat head and tail caps and no visible paring ridges.",
+      "mistakes": ["Paring too deep and cutting through the leather.", "Letting the paste dry before covering.", "Stretching the leather too hard, so it tears at the joint.", "Using a dull knife and tearing instead of slicing."]
+    },
+    {
+      "id": "headbands-and-endbands", "name": "Endbands and Headbands", "tier": 3, "requires": ["rounding-and-backing"], "hours": 6, "partyTrick": 90,
+      "summary": "Sew a decorative silk endband at the head and tail of the spine. It is functional as well as beautiful, and it signals fine craftsmanship.",
+      "steps": ["Cut a length of cord or a roll of leather for the bead, and glue it lightly to the spine at head and tail.", "Sew with silk thread around the bead, passing under the signatures at kettle stitches and tying in each pair of loops.", "Alternate two coloured threads to make a stripe, pulling each stitch snug over the bead.", "Finish with a tie-down at the middle and trim the thread neatly against the spine."],
+      "drills": ["Sew 3 endbands on practice text blocks with a single colour and then with two colours.", "Do 10 minutes of tie-down practice on scrap, aiming for identical stitches."],
+      "mastery": "You can sew a two-colour endband with even stitches that sits square to the spine and stays tight when you pull on it.",
+      "mistakes": ["Using thread that is too thick, so the endband looks bulky.", "Letting the bead slip while sewing.", "Pulling the stitches unevenly and making wavy stripes.", "Forgetting to anchor at the kettle stitch so the endband loosens."]
+    },
+    {
+      "id": "gold-tooling-and-decoration", "name": "Tooling and Decoration", "tier": 4, "requires": ["leather-paring-and-covering"], "hours": 14,
+      "summary": "Decorate leather covers with blind and gold tooling, using heated brass tools and gold leaf. Tooling is the final flourish on a fine binding and takes steady hands.",
+      "steps": ["Practise on scrap leather by pressing a heated brass finishing tool at about 110 to 130 degrees Celsius until it leaves a crisp blind impression.", "Prepare the leather with a thin coat of glair, then lay on gold leaf and press the hot tool firmly for a few seconds.", "Brush away excess gold with a soft cloth, and check that the lines are clean and the pattern is evenly spaced.", "Plan the design on paper first, measuring from the centre of the cover to keep the layout balanced, and wear gloves when handling hot tools."],
+      "drills": ["Tool a row of 10 identical impressions on scrap leather, aiming for the same depth and spacing.", "Complete a framed border on a small book cover, checking symmetry with a ruler."],
+      "mastery": "You can tool a gold border and title on a leather cover with sharp lines, even gold coverage and no scorch marks.",
+      "mistakes": ["Overheating the tool and scorching the leather.", "Applying glair unevenly so the gold patches.", "Leaving fingerprints on the leaf.", "Placing the tool in different positions on each press and spoiling the pattern."]
+    },
+    {
+      "id": "restoration-and-repair", "name": "Repair and Restoration", "tier": 4, "requires": ["leather-paring-and-covering", "headbands-and-endbands"], "hours": 14,
+      "summary": "Repair damaged books by tightening hinges, mending tears and rebacking spines, without harming the original. Good conservation ethics matter as much as technique.",
+      "steps": ["Examine the book and write down every fault, such as loose hinges, torn pages and flaking leather, before touching anything.", "Mend tears using Japanese tissue and wheat starch paste, feathering the edges so the repair is thin and reversible.", "Reback a worn spine by lifting the old leather, attaching a new spine piece and laying the original piece back over it.", "Record what you did with photographs before and after, and use only reversible, archival-grade materials."],
+      "drills": ["Mend 10 deliberate tears in scrap pages with tissue and paste and compare how invisible each repair is.", "Re-hinge 1 practice casebound book from a charity shop."],
+      "mastery": "You can reback a damaged book in a way that is reversible, structurally sound and documented, and the book can be opened and closed 50 times without further damage.",
+      "mistakes": ["Using sticky tape or PVA on valuable books, which discolours and cannot be reversed.", "Throwing away original pieces instead of keeping them.", "Over-repairing and hiding the book's history.", "Working with damp paste on already fragile paper."]
+    },
+    {
+      "id": "fine-binding-and-teaching", "name": "Fine Binding and Teaching", "tier": 5, "requires": ["gold-tooling-and-decoration", "restoration-and-repair"], "hours": 25,
+      "summary": "Design and execute original fine bindings, exhibit them, and teach others. This is the master stage, where you work to a professional or competition standard.",
+      "steps": ["Choose a text and design a binding that responds to it, sketching the cover, endpapers and tooling before cutting any material.", "Execute the binding to the highest standard, using the structure, leather and decoration that best suit your concept, and keep a process journal.", "Submit your work to an exhibition such as a guild show, or to a competition such as those run by Designer Bookbinders.", "Teach a beginner workshop of 4 to 8 people, with a prepared handout and a finished sample for each stage."],
+      "drills": ["Produce 1 design binding and photograph each construction step for your portfolio.", "Run a 3-hour pamphlet and stab-binding workshop and gather written feedback from each participant."],
+      "mastery": "You can produce an original, fully finished fine binding that is accepted into a juried exhibition, and you can teach a beginner to bind a stab-sewn book in one session.",
+      "mistakes": ["Letting the design overpower the text.", "Rushing the finishing, which shows in the final result.", "Teaching too many techniques at once.", "Skipping documentation, so the work cannot be reproduced or shown."]
+    }
+  ]
+}

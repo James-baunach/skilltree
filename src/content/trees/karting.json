@@ -1,0 +1,157 @@
+{
+  "hobby": "karting",
+  "nodes": [
+    {
+      "id": "kit-and-safety", "name": "Kit, Seating & Safety Briefing", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Understand the gear, the flags and the track rules before you turn a wheel, because karts are fast, low and unforgiving of loose clothing.",
+      "steps": ["Wear a fitted helmet, closed shoes, gloves and a neck brace or collar if offered, and tie back long hair.", "Remove scarves, drawstrings and loose items that could catch on the wheel or pedals.", "Learn the flags: yellow means caution and no overtaking, red means stop, black means come into the pits, chequered ends the race.", "Adjust the seat or pedals so your knees stay bent and you can reach the wheel with slightly bent elbows."],
+      "drills": ["Recite all the flag meanings to a friend, without looking, in under 30 seconds.", "Sit in the kart and do five practice reaches of the pedals and wheel, checking comfort before you go."],
+      "mastery": "You can name every flag, dress safely and adjust your seating position without help.",
+      "mistakes": ["Wearing loose clothing that can snag.", "Ignoring the briefing.", "Setting the seat so far back you cannot press the brake fully.", "Forgetting to fasten the helmet strap."]
+    },
+    {
+      "id": "pedals-and-wheel", "name": "Pedals, Steering & Smooth Inputs", "tier": 1, "requires": ["kit-and-safety"], "hours": 2,
+      "summary": "Learn how the two pedals and the direct steering respond, because smooth inputs are the base of all kart speed.",
+      "steps": ["Hold the wheel at 9 and 3 with relaxed grip, and keep your elbows slightly bent.", "Learn that the right pedal is throttle and the left is brake, and use only your right foot for the throttle and left for the brake if the kart allows.", "Squeeze the throttle progressively, never stamping, and press the brake firmly before releasing gradually.", "Notice how little steering a kart needs, because it has no suspension and turns quickly."],
+      "drills": ["Do 10 laps focusing on smooth progressive throttle with no jerks you can hear in the engine note.", "Do 5 laps using only a few degrees of steering at each corner."],
+      "mastery": "You can complete 10 consecutive laps with no spins and no wheel-lock moments, and your lap times vary by less than 2 seconds.",
+      "mistakes": ["Gripping the wheel too hard.", "Jabbing the throttle.", "Over-steering and scrubbing speed.", "Looking at the front tyres, not ahead."]
+    },
+    {
+      "id": "vision-and-track-layout", "name": "Looking Ahead & Learning the Track", "tier": 1, "requires": ["kit-and-safety"], "hours": 2,
+      "summary": "Learn to look where you want to go and memorise the layout, because your hands follow your eyes.",
+      "steps": ["Walk or watch the track map before the session, naming each corner by number and type.", "Look through the corner to the exit, not at the kerb or the kart ahead.", "Pick visual marks for braking, such as a sign, a tyre stack or a change in tarmac colour.", "Notice where the surface is cleaner or dirtier, and where the grip changes."],
+      "drills": ["Draw the track from memory, with corner numbers and braking marks, after your first session.", "Do 5 laps where you call out the next corner number aloud before you reach it."],
+      "mastery": "You can sketch the full circuit from memory with correct corner order and name a braking reference for each major corner.",
+      "mistakes": ["Staring at the kart in front.", "Looking at the apex kerb too early.", "Using no braking reference.", "Not noticing flag marshals."]
+    },
+    {
+      "id": "braking-and-cornering-basics", "name": "Brake, Turn, Accelerate", "tier": 1, "requires": ["pedals-and-wheel", "vision-and-track-layout"], "hours": 3,
+      "summary": "Use the basic sequence of braking in a straight line, turning in, then accelerating out of the corner.",
+      "steps": ["Brake before the corner while the kart is straight, then release the brake as you begin to turn.", "Turn in smoothly towards the inside kerb, aiming for the apex, the point nearest the inside.", "Open the steering and apply the throttle progressively after the apex as the kart straightens.", "Aim to have the kart pointing straight before full throttle."],
+      "drills": ["Do 15 laps focusing on a single slow corner and exit speed, noting what happens to your lap time.", "Brake at a marker, then do five runs moving the marker 5 metres later each time to find the limit."],
+      "mastery": "You can drive a clean lap using the brake, turn, accelerate sequence at every corner, with no lock-ups and no running wide.",
+      "mistakes": ["Braking while turning, which causes a spin.", "Turning too early and missing the apex.", "Getting on the throttle before the steering is straight.", "Braking too late and running wide."]
+    },
+    {
+      "id": "racing-line", "name": "The Racing Line", "tier": 2, "requires": ["braking-and-cornering-basics"], "hours": 5,
+      "summary": "Use the full width of the track, wide in, apex, wide out, to carry the most speed through each corner.",
+      "steps": ["Position the kart on the outside before the corner, turn in to the apex, then drift out to the exit kerb.", "Learn that a later apex is better for corners that lead onto a long straight.", "Use the kerbs only as far as the track rules allow, and never cut where it is forbidden.", "Review a sequence of corners together: sacrifice the first for a better exit onto the longest straight."],
+      "drills": ["Do 20 laps on one circuit, aiming for the same turn-in, apex and exit points each time.", "Place cones or imaginary markers and hit the apex within one kart width in 8 of 10 laps."],
+      "mastery": "You can lap within 1 second of your best time for 10 laps in a row, using a repeatable line.",
+      "mistakes": ["Turning in too early.", "Hugging the inside for the whole corner.", "Ignoring the corner exit.", "Using the same line on every corner."]
+    },
+    {
+      "id": "weight-transfer", "name": "Weight Transfer & Kart Balance", "tier": 2, "requires": ["racing-line"], "hours": 4,
+      "summary": "Learn how braking, turning and throttle move weight around the kart, changing grip at each wheel.",
+      "steps": ["Feel how braking shifts weight forwards, giving the front tyres more grip for turning in.", "Notice that lifting a rear inside wheel is normal in a rigid kart, and that it affects balance.", "Use your body weight, leaning into the corner slightly, to help the kart rotate.", "Practice smooth transitions, since sudden input breaks grip."],
+      "drills": ["Do 10 laps with trail braking into one corner, noting whether the front bites more.", "Try two different seat positions and compare lap times over 10 laps each."],
+      "mastery": "You can describe where weight is at each phase of a corner and show a measurable lap improvement from deliberate balance changes.",
+      "mistakes": ["Making abrupt inputs.", "Not using body weight.", "Releasing the brake suddenly mid-corner.", "Ignoring understeer and oversteer signs."]
+    },
+    {
+      "id": "understeer-oversteer", "name": "Reading Understeer & Oversteer", "tier": 2, "requires": ["weight-transfer"], "hours": 4,
+      "summary": "Recognise whether the front or the rear is sliding, and correct it before it costs time or causes a spin.",
+      "steps": ["Understeer: the front slides wide, so ease the throttle and unwind a little steering to regain grip.", "Oversteer: the rear slides out, so look where you want to go, ease the throttle and steer smoothly into the slide.", "Learn which corners on your track tend to cause each, and adjust your entry speed.", "Notice that tyre wear and temperature change the balance during a session."],
+      "drills": ["Do 8 laps deliberately driving 5 percent slower at the corner that gives understeer, and compare your exit speed.", "Practise catching small slides in a safe area or session, with a coach or instructor if available."],
+      "mastery": "You can identify understeer or oversteer within a second of it starting and correct it without spinning in 9 of 10 incidents.",
+      "mistakes": ["Adding more steering when the front slides.", "Lifting off abruptly mid-corner.", "Staring at the wall.", "Blaming the kart when entry speed was too high."]
+    },
+    {
+      "id": "overtaking-basics", "name": "Safe Overtaking & Defending", "tier": 2, "requires": ["racing-line"], "hours": 5,
+      "summary": "Pass and defend with respect, using the braking zone and the exit, while avoiding contact.",
+      "steps": ["Stay close behind and watch for the other driver's mistakes, then pick a corner where you can get alongside.", "Pass on the inside by braking later, or set up an outside move by getting a better exit.", "Leave at least a kart's width of space, and always leave room when you are alongside.", "When defending, make one move to take the inside line, not weave, as weaving is penalised."],
+      "drills": ["In a practice session, follow another kart for 10 laps and attempt to pass once at each of three corners.", "Do 5 starts and restarts, holding your line and staying clear of contact."],
+      "mastery": "You can complete three clean overtakes in a race session without contact or being flagged for a driving standard.",
+      "mistakes": ["Diving in with no room.", "Weaving on straights.", "Ignoring the flags and marshals.", "Giving up after a failed pass."]
+    },
+    {
+      "id": "racecraft-starts", "name": "Standing & Rolling Starts", "tier": 2, "requires": ["overtaking-basics"], "hours": 3,
+      "summary": "Get a clean launch and survive the first corner, where most race positions are won or lost.",
+      "steps": ["On a rolling start, hold formation, stay within a kart length of the car in front and accelerate when the lights or flag say.", "Keep the wheel straight and apply the throttle progressively to avoid wheelspin.", "Pick a line into turn one that avoids the pack, and avoid late dives into gaps.", "Keep your elbows in and your eyes on the exit."],
+      "drills": ["Practice 10 starts, noting your position at the end of the first lap.", "Have a friend watch and tell you if your launch was smooth or jerky."],
+      "mastery": "You can gain or hold a position on a start in 7 of 10 race starts without any contact.",
+      "mistakes": ["Jumping the start.", "Over-accelerating and spinning the rear.", "Diving into a gap that closes.", "Stopping the kart in a blocking position."]
+    },
+    {
+      "id": "consistency-and-timing", "name": "Lap Consistency & Data", "tier": 3, "requires": ["understeer-oversteer", "racecraft-starts"], "hours": 6,
+      "summary": "Use lap times and timing screens to find where you lose time and develop a repeatable pace.",
+      "steps": ["Record your lap times in a notebook or an app, and mark your best and average lap.", "Compare sector times to see which part of the track costs you most.", "Aim for consistency first: your average should be within 0.5 seconds of your best.", "Review each session by naming one corner to improve next time."],
+      "drills": ["Do a 15-lap run and calculate the spread between best and worst, aiming to shrink it by 0.3 seconds over three sessions.", "Spend a full session on a single corner and record your sector time each lap."],
+      "mastery": "You can hold laps within 0.5 seconds of your best for 15 laps in a row.",
+      "mistakes": ["Chasing a single fast lap.", "Not recording any times.", "Changing everything at once.", "Ignoring tyre wear in a long session."]
+    },
+    {
+      "id": "trail-braking", "name": "Trail Braking & Late Apexes", "tier": 3, "requires": ["understeer-oversteer"], "hours": 6,
+      "summary": "Carry a little brake into the corner to rotate the kart, then release smoothly to use all the available grip.",
+      "steps": ["Brake hard in a straight line, then gradually ease off as you turn in, keeping some pressure until the apex.", "Use it to help the front tyres bite and the rear to rotate in slow corners.", "Combine it with a later apex to get a better exit on a long straight.", "Test in small steps, because too much overloads the front and causes understeer."],
+      "drills": ["Do 12 laps adding a little trail brake at one corner and compare it to 12 laps without.", "Practise a smooth release of 2 seconds from full braking to zero."],
+      "mastery": "You can use trail braking to rotate the kart at three different corners, with measured lap gains of at least 0.2 seconds.",
+      "mistakes": ["Trail braking too long and understeering.", "Releasing the brake abruptly.", "Using it in fast corners.", "Locking the front wheel."]
+    },
+    {
+      "id": "wet-weather-karting", "name": "Wet-Weather Driving", "tier": 3, "requires": ["consistency-and-timing"], "hours": 5,
+      "summary": "Adapt your line and inputs to a slippery track, where grip is far lower and smoothness matters even more.",
+      "steps": ["Brake earlier and softer, and avoid the usual rubbered-in racing line, which can be slippery in the wet.", "Use a wider, rounder line and look for grip on the sides of the track.", "Apply the throttle gently out of corners to avoid spinning the rear.", "Watch for puddles and standing water that can cause aquaplaning, and slow down before them."],
+      "drills": ["Do a wet session of 15 laps and compare your braking points with the dry.", "Find the grippiest line at three corners by testing different lines."],
+      "mastery": "You can complete a wet session of 15 laps without a spin, and you can name the line you used in each corner.",
+      "mistakes": ["Using the dry line.", "Braking at the dry marker.", "Being too aggressive with the throttle.", "Ignoring aquaplaning risk."]
+    },
+    {
+      "id": "kart-setup", "name": "Basic Kart Setup & Maintenance", "tier": 3, "requires": ["weight-transfer"], "hours": 6,
+      "summary": "Adjust tyre pressures, chain, seat position and basic checks so the kart is safe and balanced.",
+      "steps": ["Check tyre pressures cold and hot, and adjust by small amounts such as 1 to 2 psi at a time.", "Lubricate and tension the chain according to the manual, and inspect sprockets for wear.", "Check bolts, steering column, brakes and bodywork before every session.", "Change one setting at a time and record the result."],
+      "drills": ["Run three sessions with pressures varied by 2 psi each and record your lap times.", "Do a full pre-session checklist on a rental or own kart in under 10 minutes."],
+      "mastery": "You can do a safe pre-run inspection and make a setup change that results in a measurable lap improvement.",
+      "mistakes": ["Changing many things at once.", "Skipping checks.", "Over-tightening bolts.", "Ignoring a loose chain."]
+    },
+    {
+      "id": "race-weekend-strategy", "name": "Race Weekend & Strategy", "tier": 4, "requires": ["trail-braking", "wet-weather-karting", "kart-setup"], "hours": 10,
+      "summary": "Manage a whole race weekend, including practice, qualifying, heats and a final, with a clear plan.",
+      "steps": ["Use practice to find your best line and set up, then focus on a single lap in qualifying.", "Plan the race: manage tyres, avoid early mistakes and pick the right moments to attack.", "Study the rules of the series, including weight limits, flags and penalties.", "Review video or data after each session and set one goal for the next."],
+      "drills": ["Do a mock race weekend with practice, qualifying and a 15-lap race, and write a debrief.", "Practise a qualifying lap three times in a row, aiming for within 0.2 seconds of your best."],
+      "mastery": "You can complete a full club race weekend, finishing in the top half of the field with no penalties.",
+      "mistakes": ["Attacking too early in the race.", "Ignoring tyre wear.", "Skipping the driver briefing.", "Not reviewing the data afterwards."]
+    },
+    {
+      "id": "advanced-overtaking", "name": "Advanced Race Craft", "tier": 4, "requires": ["trail-braking", "racecraft-starts"], "hours": 10,
+      "summary": "Use set-ups, slipstreaming and defending lines to pass and defend in close competition.",
+      "steps": ["Use the slipstream on long straights to get alongside a kart ahead before the braking zone.", "Set up passes over two corners, sacrificing the first corner for a better exit.", "Defend by taking the inside line early and then covering the exit, without moving more than once.", "Learn to read other drivers' habits and plan passes where they are weakest."],
+      "drills": ["In a 20-lap race, attempt three planned overtakes, each with a different technique.", "Hold off a faster kart for five laps using a defensive line and no weaving."],
+      "mastery": "You can make a clean, planned overtake in each race and defend a position for at least five laps against a faster kart.",
+      "mistakes": ["Defending with a late move.", "Leaving no room.", "Forgetting the following kart's pace.", "Making contact with the rear tyre."]
+    },
+    {
+      "id": "fitness-and-mental", "name": "Fitness & Mental Preparation", "tier": 4, "requires": ["consistency-and-timing"], "hours": 8,
+      "summary": "Build the neck, core and forearm strength and the focus to stay quick for a full race.",
+      "steps": ["Train neck, shoulders, core and forearms with planks, farmers carries and neck exercises twice a week.", "Do cardiovascular work such as running or cycling 3 times a week to keep your heart rate manageable.", "Use visualisation before a race, mentally driving each lap with the correct line and braking points.", "Hydrate and eat light before racing, and avoid fatigue before a long race."],
+      "drills": ["Hold a plank for 2 minutes and do 3 sets of 15 neck raises.", "Visualise a full lap in your head in the same time it takes to drive it."],
+      "mastery": "You can maintain your lap pace in the last 5 laps of a 20-lap race with no more than 0.3 seconds of drop-off.",
+      "mistakes": ["Ignoring neck strength.", "Skipping hydration.", "Over-training before a race.", "Letting a mistake affect the next laps."]
+    },
+    {
+      "id": "licence-and-club-racing", "name": "Licence & Club Championship", "tier": 4, "requires": ["race-weekend-strategy"], "hours": 12,
+      "summary": "Get the licence and enter a club championship, where you race the same drivers over a season.",
+      "steps": ["Check your national motorsport body for the junior or adult kart licence requirements, including medical and a test.", "Find a local club and learn the entry procedure, the class rules and weights.", "Buy or lease a kart suitable for your class, and make sure the helmet and suit meet the standards.", "Plan a season, tracking points and learning each circuit."],
+      "drills": ["Complete a licence test or briefing and keep your documents in a folder.", "Enter three club races in a season and record your results."],
+      "mastery": "You hold a valid licence and finish a club championship round in the top half of your class.",
+      "mistakes": ["Using non-approved safety gear.", "Missing the signing-on.", "Entering a class that is too fast.", "Not budgeting for tyres and fuel."]
+    },
+    {
+      "id": "championship-pace", "name": "Championship-Level Pace", "tier": 5, "requires": ["advanced-overtaking", "licence-and-club-racing", "fitness-and-mental"], "hours": 40,
+      "summary": "Compete for podiums by combining pace, consistency, race craft and setup across a full season.",
+      "steps": ["Work with a coach or experienced driver to analyse onboard video and data, and fix one weakness each month.", "Develop a setup notebook for each circuit and weather condition.", "Practise qualifying laps and starts until they are repeatable under pressure.", "Manage a season: points, tyre budget and risk, knowing when to settle for a safe finish."],
+      "drills": ["Analyse two onboard laps with a coach and identify at least three time-losing corners.", "Run a 30-lap practice stint and keep every lap within 0.4 seconds of your best."],
+      "mastery": "You finish on the podium in a club or regional championship round, and you can explain what set up and tactics produced it.",
+      "mistakes": ["Over-driving to chase the leader.", "Neglecting setup records.", "Ignoring fitness.", "Making risky moves in the final laps of a championship."]
+    },
+    {
+      "id": "coaching-others", "name": "Coaching New Drivers", "tier": 5, "requires": ["advanced-overtaking", "licence-and-club-racing"], "hours": 20,
+      "summary": "Teach beginners the basics safely, from the flags to the racing line, and give useful feedback.",
+      "steps": ["Plan a short session with a clear goal, such as smooth inputs or braking points, and brief it before driving.", "Ride along or watch from the infield and give one or two simple pieces of feedback at a time.", "Teach safety first: flags, marshals, overtaking etiquette and what to do after a spin.", "Use video or timing to show progress and celebrate small gains."],
+      "drills": ["Coach one beginner through a three-session plan and track their lap times.", "Write a one-page briefing covering flags, rules and key techniques."],
+      "mastery": "You can take a complete beginner through a session so that they drive safely and improve their lap time by at least 2 seconds.",
+      "mistakes": ["Giving too much feedback at once.", "Skipping safety explanations.", "Coaching when you are tired.", "Comparing the student to yourself."]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "hobby": "photo-editing",
+  "nodes": [
+    {
+      "id": "workspace-and-import", "name": "Workspace and Import", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A tidy catalogue and a sensible workspace keep thousands of photos findable. Good habits here save hours every month.",
+      "steps": ["Install an editor such as Lightroom, Darktable, RawTherapee or Photoshop, and learn where its library and develop modules live.", "Import photos into dated folders, and add keywords or a star rating while you cull.", "Shoot or save in RAW when you can, and keep the original files untouched so edits stay non-destructive.", "Back up with a 3-2-1 rule: three copies, two kinds of media, one stored away from home."],
+      "drills": ["Import 100 photos, cull to the best 20 using flags in a single 15 minute pass.", "Set up an automatic backup and restore one test file from it."],
+      "mastery": "You can import a shoot, cull to a selection in under 20 minutes and show a verified backup of the originals.",
+      "mistakes": ["Overwriting original files instead of editing non-destructively.", "Keeping all photos on one drive with no backup.", "Never culling, so the good frames get lost."]
+    },
+    {
+      "id": "raw-vs-jpeg", "name": "RAW Files and Exposure", "tier": 1, "requires": ["workspace-and-import"], "hours": 3,
+      "summary": "RAW files hold far more tonal detail than JPEGs. Knowing how to read a histogram and set exposure is the base of all editing.",
+      "steps": ["Open a RAW photo and read the histogram, noting whether shadows or highlights clip against the edges.", "Adjust exposure first, then highlights and shadows, rather than reaching for contrast straight away.", "Set the white and black points so the tone range fills the histogram without clipping.", "Compare the before and after with the toggle key, and step back to judge from a smaller view."],
+      "drills": ["Edit five photos using only exposure, highlights, shadows, whites and blacks, then compare to the originals.", "Take an under-exposed RAW and recover it by 2 stops without visible noise or banding."],
+      "mastery": "You can bring a flat or dark RAW to a balanced exposure with no clipped highlights, in under 3 minutes.",
+      "mistakes": ["Pushing exposure so far that highlights burn out.", "Judging brightness on a dim or tinted monitor.", "Starting with contrast and saturation before fixing exposure."]
+    },
+    {
+      "id": "white-balance-color", "name": "White Balance and Basic Colour", "tier": 1, "requires": ["raw-vs-jpeg"], "hours": 4,
+      "summary": "A wrong colour cast makes skin look sick and snow look blue. Setting white balance and gentle colour gives a natural base.",
+      "steps": ["Use the white balance eyedropper on a neutral grey or white object, then fine tune temperature and tint by eye.", "Add vibrance before saturation, since vibrance protects skin tones and already vivid colours.", "Check skin tones and neutrals against a reference, and avoid pushing any channel too far.", "Compare against a grey card shot if you have one, to learn how your camera renders neutrals."],
+      "drills": ["Fix the white balance on 10 photos from mixed lighting and note the temperature values you settled on.", "Edit one photo three ways, flat, natural and bold, then choose which fits the scene."],
+      "mastery": "You can neutralise a colour cast in a mixed light photo so whites read as white, in under 2 minutes.",
+      "mistakes": ["Maxing saturation until skin turns orange.", "Setting white balance on a coloured object.", "Editing at night with a warm screen filter on."]
+    },
+    {
+      "id": "crop-composition", "name": "Cropping and Straightening", "tier": 1, "requires": ["raw-vs-jpeg"], "hours": 3,
+      "summary": "A crop can rescue a weak composition. Straight horizons, clean edges and a considered aspect ratio make a photo feel intentional.",
+      "steps": ["Use the straighten tool to level horizons and vertical lines against a grid overlay.", "Try thirds, golden ratio and diagonal overlays to see where the subject sits best.", "Crop to common ratios such as 4 by 5 for Instagram or 3 by 2 for print before you export.", "Remove distracting edges, such as bright spots or partial subjects touching the frame."],
+      "drills": ["Re-crop 10 old photos three different ways each and pick the strongest.", "Level the horizon on 10 landscape shots using the grid and compare the before and after."],
+      "mastery": "You can crop and level a photo to a specified ratio without losing the key subject, in under 1 minute.",
+      "mistakes": ["Cropping so hard that the photo loses resolution.", "Leaving tilted horizons on seascapes.", "Cutting off limbs at joints."]
+    },
+    {
+      "id": "export-and-sharpen", "name": "Sharpening and Export", "tier": 1, "requires": ["crop-composition", "white-balance-color"], "hours": 3,
+      "summary": "Export settings decide whether your edit looks right on screen, on the web or in print. Output sharpening and the correct colour space matter.",
+      "steps": ["Apply capture sharpening to RAW files at a modest amount, using a mask so smooth skin and sky stay clean.", "Export web images in sRGB at 2048 pixels on the long edge and 80 to 90 percent JPEG quality.", "Export print files at the print size and resolution, usually 300 pixels per inch, with output sharpening for matte or glossy paper.", "Name exports clearly and keep a separate folder from the originals."],
+      "drills": ["Export one photo in three sizes and check each on a phone, a laptop and a print proof.", "Compare an export in sRGB and in Adobe RGB when viewed in a web browser."],
+      "mastery": "You can export a finished photo for web and print with the right size, colour space and sharpening, and the colours match across devices.",
+      "mistakes": ["Over-sharpening until halos appear.", "Exporting wide-gamut files for the web.", "Saving a heavily compressed JPEG as the master file."]
+    },
+    {
+      "id": "tone-curve-contrast", "name": "Tone Curve and Contrast", "tier": 2, "requires": ["export-and-sharpen"], "hours": 6,
+      "summary": "The tone curve is the most precise tool for contrast and mood. It lets you shape shadows, midtones and highlights independently.",
+      "steps": ["Open the tone curve and pull a gentle S shape to add contrast, lifting the highlights and lowering the shadows.", "Raise the bottom left point slightly for a faded matte look, and lower the top right point for a softer white.", "Use the targeted adjustment tool to click on an area of the image and drag the curve there.", "Edit the red, green and blue channels separately for subtle colour shifts in shadows and highlights."],
+      "drills": ["Apply three different curves to one photo, a punchy S, a matte fade and a low-key moody one, and compare them.", "Match the contrast of a reference photo by eye using only the tone curve."],
+      "mastery": "You can reproduce the contrast of a reference photo to within a visible match, using only the curve, in under 5 minutes.",
+      "mistakes": ["Pulling an extreme S curve that crushes shadow detail.", "Adjusting curves per channel without seeing the colour shift.", "Using contrast sliders when a curve gives finer control."]
+    },
+    {
+      "id": "local-adjustments", "name": "Masks and Local Adjustments", "tier": 2, "requires": ["tone-curve-contrast"], "hours": 8,
+      "summary": "Local masks let you brighten a face or darken a sky without touching the rest. Most professional edits are built from many small, targeted changes.",
+      "steps": ["Use a graduated filter to darken the sky and a radial filter to lift a face, feathering the edges heavily.", "Try AI masks such as Select Subject and Select Sky, then refine the mask with a brush.", "Use a range mask by luminance or colour so an adjustment affects only the bright or the green parts.", "Show the mask overlay to check for halos and hard edges, and lower the effect until it looks invisible."],
+      "drills": ["Edit a landscape with three local masks, the sky, the foreground and a highlight on the subject.", "Dodge and burn a portrait in four passes using a soft brush at 5 percent flow."],
+      "mastery": "You can apply at least three local adjustments to a photo with no visible mask edges or halos at 100 percent zoom.",
+      "mistakes": ["Leaving hard mask edges that glow around a subject.", "Over-darkening skies until they look fake.", "Applying one global edit to a photo with mixed light."]
+    },
+    {
+      "id": "colour-grading-hsl", "name": "HSL and Colour Grading", "tier": 2, "requires": ["white-balance-color", "tone-curve-contrast"], "hours": 8,
+      "summary": "HSL sliders and colour grading wheels let you control each hue and tint shadows and highlights. This creates a consistent look across a set.",
+      "steps": ["Open the HSL panel and adjust hue, saturation and luminance for single colours, such as muting green foliage.", "Use the colour grading wheels to add a cool tone to shadows and a warm tone to highlights.", "Keep skin tones consistent by checking the orange and red channels as you edit other colours.", "Save the result as a preset, then apply it to a second photo and adjust only exposure and white balance."],
+      "drills": ["Create a look and apply it to 10 photos from one shoot, adjusting only exposure for each.", "Replicate the colour palette of a film still on a photo of your own."],
+      "mastery": "You can create a preset and apply it to a set of 10 photos so they read as one series, with skin tones remaining natural.",
+      "mistakes": ["Pushing teal and orange so hard that skin looks unnatural.", "Applying a preset without adjusting exposure.", "Shifting hue so far that colours look posterised."]
+    },
+    {
+      "id": "noise-and-detail", "name": "Noise Reduction and Detail", "tier": 2, "requires": ["export-and-sharpen"], "hours": 5,
+      "summary": "High ISO photos carry noise, and over-processing removes real detail. Balancing the two keeps images clean but crisp.",
+      "steps": ["Zoom to 100 percent and apply luminance noise reduction slowly, stopping when grain softens but fine texture remains.", "Reduce colour noise separately, since it can be removed with little loss of detail.", "Try AI denoise tools such as Lightroom Denoise or DxO PureRAW on very high ISO shots, and compare.", "Use masking on sharpening so that smooth areas such as sky do not pick up noise."],
+      "drills": ["Denoise the same ISO 6400 photo at three strengths and choose the one that holds eyelashes or feather detail.", "Print or view a denoised image at actual size and compare to the 100 percent screen view."],
+      "mastery": "You can clean an ISO 3200 or higher photo so noise is invisible at normal viewing size while fine detail remains.",
+      "mistakes": ["Smoothing skin into plastic.", "Sharpening before noise reduction.", "Judging the result at 25 percent zoom only."]
+    },
+    {
+      "id": "retouch-spot-healing", "name": "Spot Healing and Cleanup", "tier": 2, "requires": ["local-adjustments"], "hours": 6,
+      "summary": "Removing dust spots, blemishes and small distractions is the simplest retouching. The aim is a clean image, not a fake one.",
+      "steps": ["Use the healing brush to remove sensor dust spots, showing the spot visualiser to find them in skies.", "Clone or heal stray hairs, litter and power lines, sampling from nearby texture of similar tone.", "Use generative or content aware remove tools for larger objects and check the edges at 100 percent zoom.", "Work on a separate layer or step so you can compare before and after."],
+      "drills": ["Clean 20 dust spots from a sky image in under 5 minutes using the visualise spots tool.", "Remove three distractions from a street photo, and ask a friend to find where you edited."],
+      "mastery": "You can remove a distraction from a photo so that a viewer cannot find the edit, even at 100 percent zoom.",
+      "mistakes": ["Cloning with a repeating pattern that is easy to spot.", "Removing features that make a place or person recognisable.", "Healing near edges and smearing them."]
+    },
+    {
+      "id": "layers-and-masks", "name": "Layers, Blend Modes and Masks", "tier": 3, "requires": ["local-adjustments", "retouch-spot-healing"], "hours": 10,
+      "summary": "Layers in Photoshop, Affinity or GIMP let you stack non-destructive edits. Blend modes and layer masks form the base for retouching and compositing.",
+      "steps": ["Create adjustment layers such as curves and hue and saturation, and paint on their masks with black and white.", "Learn blend modes: Multiply to darken, Screen to lighten, Overlay and Soft Light for contrast, Color for tinting.", "Use smart objects so filters and transforms can be edited later without quality loss.", "Group and name layers so a file with 30 layers can still be opened and understood next month."],
+      "drills": ["Rebuild a basic edit using only adjustment layers and masks, no destructive changes.", "Make the same retouch with Multiply, Screen and Soft Light and note how each behaves."],
+      "mastery": "You can complete a 10 layer edit that is fully non-destructive and labelled, and revert any step in under a minute.",
+      "mistakes": ["Flattening layers too early.", "Painting directly on the photo layer.", "Leaving layers named Layer 1 to Layer 40."]
+    },
+    {
+      "id": "portrait-retouching", "name": "Portrait Retouching", "tier": 3, "requires": ["layers-and-masks"], "hours": 14,
+      "summary": "Professional portrait retouching keeps skin texture while evening tone. Frequency separation and dodge and burn are the main tools.",
+      "steps": ["Remove temporary blemishes with healing, but leave permanent features such as freckles and moles where the subject expects them.", "Use frequency separation or a texture-preserving approach so you smooth colour and tone without erasing pores.", "Dodge and burn with a 3 to 5 percent soft brush on a grey layer to even out uneven highlights and shadows.", "Whiten eyes and teeth by a small amount and sharpen the iris, checking at 100 percent and at full image size."],
+      "drills": ["Retouch one portrait in under 30 minutes and compare to the original at 50 percent.", "Edit a second portrait with half the effect and ask two people which looks more natural."],
+      "mastery": "You can retouch a portrait so skin looks smooth but textured and the subject still looks like themselves, confirmed by two outside viewers.",
+      "mistakes": ["Blurring skin until it looks like plastic.", "Slimming or reshaping a body without the subject's agreement.", "Over-whitening teeth and eyes."]
+    },
+    {
+      "id": "compositing-basics", "name": "Compositing and Sky Replacement", "tier": 3, "requires": ["layers-and-masks"], "hours": 12,
+      "summary": "A convincing composite matches light, colour, perspective and grain. Replacing a sky or combining two photos teaches all of these.",
+      "steps": ["Select the subject with Select Subject or the pen tool and refine edges with Select and Mask to catch hair detail.", "Match the light direction, colour temperature and contrast of both sources before you blend them.", "Add a matching shadow and a subtle edge blur so the subject sits in the scene.", "Add a final shared grain and colour grade over everything to unify the layers."],
+      "drills": ["Swap the sky in three landscape photos, matching the light direction and sun colour.", "Cut a subject out of one photo and place it into another, then ask someone to find the edit."],
+      "mastery": "You can build a two photo composite where light, shadow and grain match and a viewer cannot spot the join.",
+      "mistakes": ["Using a sky with the light from the wrong direction.", "Leaving a bright halo around a cutout.", "Forgetting a cast shadow or reflection."]
+    },
+    {
+      "id": "batch-workflow", "name": "Batch Workflow and Presets", "tier": 3, "requires": ["colour-grading-hsl", "noise-and-detail"], "hours": 8,
+      "summary": "Editing 500 wedding or event photos needs a fast, repeatable workflow. Presets, syncing and keyboard shortcuts cut hours of work.",
+      "steps": ["Edit one hero photo from each lighting situation and sync those settings to the matching group of frames.", "Learn shortcuts for rating, flagging, next photo and toggling before and after.", "Use auto settings and masks across a batch, then fix only the frames that need individual attention.", "Create an export preset with watermarking, size and metadata for your common delivery formats."],
+      "drills": ["Edit 200 photos from one event in under 2 hours by syncing and exceptions only.", "Time yourself on a 50 photo batch for three weeks and cut the time each week."],
+      "mastery": "You can deliver 200 consistent photos from raw to export in under 3 hours with a matched look across the set.",
+      "mistakes": ["Syncing settings across photos with different exposure.", "Editing every frame at full depth.", "Skipping a final sweep for inconsistent frames."]
+    },
+    {
+      "id": "advanced-compositing-hdr", "name": "HDR, Focus Stacking and Panoramas", "tier": 4, "requires": ["compositing-basics", "batch-workflow"], "hours": 14,
+      "summary": "Merging multiple exposures, focus points or frames extends what a single shot can capture. The craft is making the result look natural.",
+      "steps": ["Merge bracketed exposures to HDR and tone map gently, avoiding the glowing halo look.", "Focus stack macro or landscape shots using auto-align and blend, then clean any ghosted edges by hand.", "Stitch panoramas with correct projection, fill edges with content-aware fill and check for stitching errors.", "Compare each merged file to a single frame to confirm it is truly better and not simply more processed."],
+      "drills": ["Merge three bracketed interiors and produce a natural looking result with visible window detail.", "Stack 8 macro frames and compare sharpness from front to back at 100 percent."],
+      "mastery": "You can produce an HDR, a focus stack and a panorama, each with no visible halos, ghosting or stitching errors at 100 percent.",
+      "mistakes": ["Pushing tone mapping into a cartoon look.", "Merging moving subjects without ghost removal.", "Shooting a panorama with the camera set to auto exposure."]
+    },
+    {
+      "id": "colour-management-print", "name": "Colour Management and Printing", "tier": 4, "requires": ["batch-workflow"], "hours": 12,
+      "summary": "What you see must match what prints or appears on a client's screen. Calibration, ICC profiles and soft proofing make that predictable.",
+      "steps": ["Calibrate your monitor with a hardware colorimeter such as a SpyderX or i1Display, and repeat every month.", "Soft proof against the paper profile of your printer or lab, and adjust to fit the gamut warnings.", "Choose paper and finish to suit the image, such as matte fine art for low contrast and lustre for portraits.", "Make a test print, compare it to the screen under daylight balanced light, and note the difference."],
+      "drills": ["Print the same photo on two paper types and write down the differences in contrast and colour.", "Soft proof 5 images and note which colours go out of gamut in the printer profile."],
+      "mastery": "You can supply a print that matches your calibrated screen closely enough that a first proof needs no more than one correction.",
+      "mistakes": ["Editing on a monitor that is far too bright.", "Skipping a test print before a large order.", "Using the wrong colour profile at export."]
+    },
+    {
+      "id": "advanced-retouch-beauty", "name": "High-End Retouching and Restoration", "tier": 4, "requires": ["portrait-retouching", "advanced-compositing-hdr"], "hours": 20,
+      "summary": "Commercial beauty retouching and photo restoration demand total control. You work at a pixel level, yet the result must look untouched.",
+      "steps": ["Restore a damaged old print by scanning at 600 dpi, repairing cracks with healing and rebuilding missing areas.", "Colourise a black and white photo using colour layers set to a Color blend mode, researching true period tones.", "Use separate frequency, tone and colour layers for beauty work, with a named group and mask for each fix.", "Check the work in black and white and at 200 percent zoom to confirm tone is smooth and detail is intact."],
+      "drills": ["Restore one damaged family print and compare before and after with the owner.", "Colourise a historical photo and cite the references you used for clothing and skin tones."],
+      "mastery": "You can restore a damaged print or retouch a beauty image to a standard that a paying client or family accepts without further changes.",
+      "mistakes": ["Colourising from guesswork with no reference.", "Erasing texture that makes a face real.", "Working without saving the layered file."]
+    },
+    {
+      "id": "personal-style-portfolio", "name": "Personal Style and Portfolio", "tier": 4, "requires": ["colour-grading-hsl", "advanced-compositing-hdr"], "hours": 15,
+      "summary": "A recognisable style shows in a consistent portfolio. Curating a small set of your best edited work is how people hire or follow you.",
+      "steps": ["Pick 15 to 20 of your best images and look for a shared look in colour, contrast and subject.", "Remove anything weaker, even a favourite, if it does not fit the rest of the set.", "Present the portfolio on a simple site or platform with consistent sizing and short captions.", "Collect feedback from three people whose taste you trust, and revise the set once."],
+      "drills": ["Build a 12 image set that reads as a single series and test it on 5 strangers.", "Edit one photo in three different personal styles and decide which one you keep."],
+      "mastery": "You can show a curated portfolio of at least 15 images where an outsider can name the shared style within a minute.",
+      "mistakes": ["Showing 60 mixed images instead of 15 strong ones.", "Copying a trending preset with no thought.", "Never asking for outside opinions."]
+    },
+    {
+      "id": "edit-ethics-and-disclosure", "name": "Ethics, Copyright and Disclosure", "tier": 4, "requires": ["compositing-basics", "portrait-retouching"], "hours": 6,
+      "summary": "Photo editing carries responsibility for truth and rights. Knowing the rules protects you, your subjects and your viewers.",
+      "steps": ["Learn the difference between enhancing and altering, and follow the rules of any contest or news outlet that you submit to.", "Disclose composites and heavy retouching where the context expects realistic photography.", "Check licences for any stock, sky or texture you use, and keep a record of the source for each.", "Obtain model releases for commercial portraits, and respect requests to remove or not alter a person's body."],
+      "drills": ["Read the rules of one photo contest and list the three edits it forbids.", "Make a one page checklist of licences and releases you will apply to every paid job."],
+      "mastery": "You can explain what edits are allowed in documentary, contest and commercial work, and show a licence and release record for your own images.",
+      "mistakes": ["Using an unlicensed image from an online search.", "Altering a news or documentary photo.", "Reshaping a person's body without consent."]
+    },
+    {
+      "id": "teach-and-professional-practice", "name": "Professional Practice and Teaching", "tier": 5, "requires": ["advanced-retouch-beauty", "colour-management-print", "personal-style-portfolio"], "hours": 25,
+      "summary": "Working as a professional editor means reliable turnaround, clear contracts and the ability to teach your method. It is the top of the craft.",
+      "steps": ["Take a paid editing job, such as event cull and edit or product retouching, with a written scope, price and revision limit.", "Document your workflow in a written guide so another editor can reproduce your look from the same files.", "Teach a workshop or a one to one lesson on one technique, such as masking, and gather written feedback.", "Review your turnaround time, number of revisions and client feedback after each job and refine your process."],
+      "drills": ["Deliver three paid or volunteer jobs on schedule with no more than one revision round each.", "Teach a 60 minute session and ask attendees to apply the technique in a task."],
+      "mastery": "You can show three completed client jobs delivered on time with written scope, plus a workflow guide that another editor can follow to match your look.",
+      "mistakes": ["Taking work with no written scope or revision limit.", "Underpricing and burning out on every job.", "Teaching tools without teaching how to see."]
+    },
+    {
+      "id": "exhibit-publish-master", "name": "Exhibit or Publish Your Work", "tier": 5, "requires": ["personal-style-portfolio", "colour-management-print", "edit-ethics-and-disclosure"], "hours": 25,
+      "summary": "A print exhibition, photo book or published series is the finish line for an editor with a voice. It joins editing, sequencing and finishing.",
+      "steps": ["Define a theme and select 12 to 20 images, then sequence them for rhythm, colour and pace.", "Make test prints at final size and revise edits so the whole set looks consistent in print.", "Arrange a venue, a self-published photo book or a magazine submission, with a short artist statement.", "Present the work, take questions and write a short review of what you would change next time."],
+      "drills": ["Print a 12 image set at A3 and lay it out on the floor to refine the sequence and edit consistency.", "Write a 150 word artist statement and test it on three viewers who have not seen the images."],
+      "mastery": "You can show a finished exhibition, book or published series of at least 12 images with consistent edits, in print, seen by an outside audience.",
+      "mistakes": ["Sequencing by favourites instead of flow.", "Printing without a test at final size.", "Writing a statement full of vague art terms."]
+    }
+  ]
+}

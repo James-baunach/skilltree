@@ -1,0 +1,117 @@
+{
+  "hobby": "cheesemaking",
+  "nodes": [
+    {
+      "id": "ch-sanitation", "name": "Sanitation and Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Cheese is milk, microbes and time, so cleanliness is the first skill. Good sanitation keeps harmful bacteria out and desired cultures working.",
+      "steps": ["Use a stainless steel or enamel pot, never aluminium or chipped enamel, which can react with acid.", "Wash all tools with hot soapy water, then sanitise with a food-safe no-rinse sanitiser or by boiling for 5 minutes.", "Wipe worktops with sanitiser and tie back hair, wash hands and keep pets out of the kitchen.", "Buy a reliable digital thermometer accurate to 0.5 C and calibrate it in ice water."],
+      "drills": ["Check your thermometer in ice water (0 C) and boiling water (about 100 C) and note any error.", "Sanitise a full set of tools and lay them out before each session."],
+      "mastery": "You prepare a clean, sanitised workspace and calibrated thermometer before every batch, without prompting.",
+      "mistakes": ["Using aluminium pots that react with acid.", "Skipping sanitiser because tools look clean.", "Trusting a cheap thermometer without checking it."]
+    },
+    {
+      "id": "ch-milk", "name": "Choosing and Handling Milk", "tier": 1, "requires": ["ch-sanitation"], "hours": 2,
+      "summary": "The milk decides the cheese. Pasteurisation level, fat content and freshness affect whether curds set properly.",
+      "steps": ["Use pasteurised, non-homogenised whole milk where possible, or raw milk from a trusted source where legal.", "Avoid ultra-high-temperature (UHT) milk, which has damaged proteins and will not set a firm curd.", "Check the label for added calcium chloride needs: store-bought milk often needs 1 to 2 ml per 4 litres.", "Keep milk cold until you start and use it within a few days of purchase."],
+      "drills": ["Try the same simple recipe with two milks and compare curd firmness.", "Add calcium chloride diluted in cool water and note the improvement in set."],
+      "mastery": "You can pick suitable milk for a given cheese and explain why UHT milk fails.",
+      "mistakes": ["Using UHT milk and getting a weak curd.", "Using homogenised milk for aged cheese and expecting a firm curd.", "Warming milk too fast and scorching the bottom."]
+    },
+    {
+      "id": "ch-ricotta", "name": "Ricotta and Paneer by Acid", "tier": 1, "requires": ["ch-milk"], "hours": 2, "partyTrick": 30,
+      "summary": "Heat and acid make curds with no cultures or rennet. This is the easiest first cheese and teaches temperature and draining.",
+      "steps": ["Heat 4 litres of whole milk with a teaspoon of salt to 90 C, stirring gently to prevent scorching.", "Remove from heat and stir in 60 to 80 ml of lemon juice or white vinegar, then stop stirring and rest 10 minutes.", "Ladle the curds into a cheesecloth-lined colander and drain 10 to 30 minutes depending on desired dryness.", "For paneer, press the drained curds under a weight for 30 to 60 minutes."],
+      "drills": ["Make ricotta 3 times, draining for 10, 20 and 30 minutes, and compare texture.", "Fry cubes of pressed paneer until golden without crumbling."],
+      "mastery": "You make a creamy ricotta and a firm paneer that holds its shape in a pan.",
+      "mistakes": ["Stirring after adding the acid, which breaks curds into tiny pieces.", "Overheating milk and scorching it.", "Squeezing curds hard and getting dry, rubbery ricotta."]
+    },
+    {
+      "id": "ch-yogurt-cream", "name": "Cultured Basics: Yogurt, Crème Fraîche and Quark", "tier": 1, "requires": ["ch-milk"], "hours": 3,
+      "summary": "Mesophilic and thermophilic cultures are the basis of most cheese. Making cultured dairy teaches you to control temperature and time.",
+      "steps": ["Heat milk to 82 C for 10 minutes for thicker yogurt, then cool to 43 C and stir in a starter culture.", "Hold at 43 C for 6 to 8 hours in an insulated container or yogurt maker, then chill.", "For crème fraîche, add buttermilk culture to cream and leave at 21 C for 12 to 24 hours.", "Drain yogurt through cloth for 6 hours to make labneh or thicker quark-style cheese."],
+      "drills": ["Make yogurt 3 times, changing the incubation time by 2 hours each time.", "Drain a batch of yogurt for 4, 8 and 12 hours and compare texture."],
+      "mastery": "You make yogurt that sets firm with a clean tang, three batches in a row.",
+      "mistakes": ["Adding culture to milk that is too hot, which kills it.", "Moving the jar while it sets.", "Using old starter that has lost its strength."]
+    },
+    {
+      "id": "ch-rennet-basics", "name": "Rennet and the Clean Break", "tier": 2, "requires": ["ch-ricotta", "ch-yogurt-cream"], "hours": 4,
+      "summary": "Rennet enzymes coagulate casein into a gel. Reading a clean break tells you when the curd is ready to cut.",
+      "steps": ["Dilute the correct dose of liquid rennet in 60 ml of cool, non-chlorinated water just before use.", "Stir into milk at the target temperature for 1 minute, then stop the milk and keep it still.", "Wait the flocculation time, then test: insert a clean finger at an angle and lift, a clean break splits cleanly with clear whey.", "Cut the curd with a long knife at the size the recipe specifies."],
+      "drills": ["Make a simple rennet curd and practise judging a clean break 3 times.", "Time the set for 3 batches and record the milk temperature each time."],
+      "mastery": "You judge a clean break accurately and cut curds to a consistent size on three batches.",
+      "mistakes": ["Using chlorinated water, which weakens rennet.", "Stirring after rennet has begun to set.", "Cutting before a clean break and losing butterfat in the whey."]
+    },
+    {
+      "id": "ch-fresh-cheeses", "name": "Fresh Cheeses: Mozzarella, Feta and Chèvre", "tier": 2, "requires": ["ch-rennet-basics"], "hours": 6, "partyTrick": 45,
+      "summary": "Fresh cheeses are ready in hours to days and give fast feedback on technique. Pasta filata mozzarella is a rewarding stretch and shape.",
+      "steps": ["For 30-minute mozzarella, acidify milk with citric acid, add rennet at 32 C, cut curds and heat to 41 C.", "Drain the curds, microwave or dip in 80 C water until they reach about 57 C and stretch like taffy, wearing rubber gloves.", "Fold, stretch and shape into balls, then chill in cold brine.", "Make feta by brining firm pressed curds for 24 hours then storing in 7 percent brine for 1 to 4 weeks."],
+      "drills": ["Make mozzarella 3 times and aim for a smooth glossy stretch.", "Set chèvre with a mesophilic culture for 12 hours and drain it in cloth."],
+      "mastery": "You make a stretchy mozzarella, a firm feta and a creamy chèvre, each with a clean flavour.",
+      "mistakes": ["Overheating curd so it turns rubbery.", "Handling hot water without gloves.", "Under-draining curds, which gives watery cheese."]
+    },
+    {
+      "id": "ch-curd-handling", "name": "Curd Cutting, Cooking, Washing and Pressing", "tier": 2, "requires": ["ch-rennet-basics"], "hours": 5,
+      "summary": "Moisture and acid are controlled by how you cut, stir, heat and wash curds. These steps define whether a cheese is soft, semi-hard or hard.",
+      "steps": ["Cut curds smaller (rice size) for harder cheeses, larger (walnut size) for softer ones.", "Raise the temperature slowly, about 1 C every 5 minutes, stirring gently to expel whey and firm the curd.", "For washed styles, replace some whey with warm water to lower lactose and acidity, giving a milder, sweeter cheese.", "Press in cloth-lined moulds, starting light and increasing weight in stages over several hours, turning and re-dressing the cheese."],
+      "drills": ["Record the curd size, temperature ramp and pressing weights for every batch in a log.", "Make two batches differing only in cooking temperature and compare moisture."],
+      "mastery": "You can control moisture by cutting, cooking and pressing, and predict the texture before you press.",
+      "mistakes": ["Raising temperature too quickly and forming a skin on the curd.", "Applying full press weight immediately, trapping whey.", "Not turning the cheese during pressing."]
+    },
+    {
+      "id": "ch-brining-salting", "name": "Salting, Brining and Rind Care", "tier": 2, "requires": ["ch-curd-handling"], "hours": 3,
+      "summary": "Salt controls moisture, flavour and microbes. How and when you salt shapes rind and safety.",
+      "steps": ["Make a saturated brine with 20 percent salt, adjust pH with a little calcium chloride and vinegar and chill it to 10 to 12 C.", "Float the cheese in brine for roughly 1 hour per 500 g, flipping once and dusting the top with salt.", "Air dry cheese on a mat for 1 to 3 days until the surface is dry to touch before ageing.", "Dry-salt cheddar-style curds by mixing salt into milled curds, 2 percent by weight."],
+      "drills": ["Weigh curds and calculate the salt needed at 2 percent before each batch.", "Brine two wheels for different times and taste after 4 weeks."],
+      "mastery": "You salt consistently at a measured percentage and your rinds dry evenly with no slime.",
+      "mistakes": ["Using iodised salt, which can inhibit cultures.", "Leaving cheese wet before ageing, which invites slime and mould.", "Salting by eye so batches differ."]
+    },
+    {
+      "id": "ch-cheddar-gouda", "name": "Hard Cheeses: Gouda, Cheddar and Colby", "tier": 3, "requires": ["ch-brining-salting", "ch-fresh-cheeses"], "hours": 10,
+      "summary": "Pressed, aged cheeses are the heart of home cheesemaking. They need careful temperature, acid development and weeks to months of ageing.",
+      "steps": ["Ripen milk with mesophilic culture, add rennet, cut curds and stir while cooking them to the specified temperature.", "For cheddar, drain, then cheddar the curd by stacking and flipping slabs for 1.5 to 2 hours until stretchy, and mill them.", "Salt, press under 20 to 50 pounds of pressure for 12 hours and dry the wheel for 3 days.", "Wax or vacuum-bag the wheel, and age at 10 to 12 C and 80 to 85 percent humidity for 2 to 12 months, turning weekly."],
+      "drills": ["Make a Colby or Gouda and age one wheel for 8 weeks, tasting a plug at 4 and 8 weeks.", "Keep a cheese journal with pH or taste notes at each step."],
+      "mastery": "You produce a hard cheese with a smooth paste, no cracks, and even flavour after 3 months.",
+      "mistakes": ["Skipping the drying step and getting mould on wax.", "Ageing in a fridge that is too cold and dry.", "Opening the wheel too early out of impatience."]
+    },
+    {
+      "id": "ch-cave-ageing", "name": "Building an Ageing Cave", "tier": 3, "requires": ["ch-cheddar-gouda"], "hours": 6,
+      "summary": "Temperature and humidity control are essential to ageing. A modified wine fridge or dedicated cheese fridge gives repeatable results.",
+      "steps": ["Use a wine fridge with an external controller, holding 10 to 13 C, and a humidifier or tub of salt water to keep 85 to 90 percent humidity.", "Add a digital hygrometer and check daily during the first month.", "Place cheeses on sanitised bamboo or plastic mats with air gaps and clean the cave with vinegar-water every 2 weeks.", "Use separate boxes for blue cheese and washed rinds to avoid cross-contamination."],
+      "drills": ["Monitor and log temperature and humidity twice daily for a month.", "Wipe rinds with a brine-soaked cloth weekly and note unwanted mould."],
+      "mastery": "You hold the cave to within 2 C and 5 percent humidity over a month.",
+      "mistakes": ["Mixing blues and clean cheeses in one box.", "Letting condensation drip onto cheeses.", "Ignoring slimy or pink mould growth."]
+    },
+    {
+      "id": "ch-bloomy-washed", "name": "Bloomy and Washed-Rind Cheeses", "tier": 4, "requires": ["ch-cave-ageing"], "hours": 12,
+      "summary": "Camembert-style and washed-rind cheeses rely on surface moulds and bacteria. They need good hygiene and close monitoring.",
+      "steps": ["Add Penicillium candidum and Geotrichum candidum to the milk and ladle curds into moulds without cutting or stirring.", "Drain and flip moulds over 24 hours, salt, and ripen at 11 to 13 C until a white bloom covers the surface in 7 to 10 days.", "Wrap in cheese paper and finish ageing 3 to 5 weeks at 4 to 6 C.", "For washed rinds, wipe with a Brevibacterium linens brine every 2 or 3 days to build an orange, aromatic rind."],
+      "drills": ["Make one batch of 4 small Camemberts and open one per week to track ripening.", "Wash a rind 8 times over 4 weeks and note aroma changes."],
+      "mastery": "You produce bloomy cheese with even white rind and a creamy interior that is not bitter or ammoniated.",
+      "mistakes": ["Over-ripening so the cheese smells of ammonia.", "Letting humidity drop so the rind cracks.", "Wrapping too early while the surface is still wet."]
+    },
+    {
+      "id": "ch-blue", "name": "Blue Cheese and Penicillium roqueforti", "tier": 4, "requires": ["ch-bloomy-washed"], "hours": 12,
+      "summary": "Blues combine surface and interior moulds. They need piercing for air and careful control to stay balanced and safe.",
+      "steps": ["Add Penicillium roqueforti spores to the milk at the start, and keep curds open and unpressed so air can circulate.", "Ladle curds loosely into moulds, turn frequently, salt on the surface and dry the wheel for 2 to 3 days.", "Pierce the wheel with sanitised needles, 30 to 50 times per face, to let oxygen reach the interior.", "Age at 10 C and 90 to 95 percent humidity for 2 to 3 months and then wrap in foil."],
+      "drills": ["Pierce wheels at two spacing levels and compare how the blue veins spread.", "Taste a plug at 6, 10 and 14 weeks and log the sharpness."],
+      "mastery": "You produce a blue with even veining, a creamy paste and a balanced, not bitter, flavour.",
+      "mistakes": ["Not piercing, giving a plain cheese with only surface mould.", "Ageing blues next to other cheeses and spreading spores.", "Using unsanitised needles that carry in unwanted microbes."]
+    },
+    {
+      "id": "ch-troubleshooting", "name": "Troubleshooting and Food Safety", "tier": 4, "requires": ["ch-cheddar-gouda"], "hours": 6,
+      "summary": "Experienced cheesemakers diagnose faults: weak curd, gassy cheese, bitterness, cracks and unwanted moulds. They also know the hazards of raw milk.",
+      "steps": ["Diagnose weak curds: check milk type, calcium chloride, rennet age and temperature before blaming technique.", "Identify early blowing from coliforms (many small holes and a yeasty smell) and discard affected cheese.", "Test pH with a meter at key stages: draining, pressing and after 24 hours.", "Understand that raw milk cheeses are legally required to age at least 60 days in the US and learn local rules."],
+      "drills": ["Build a fault table of 8 problems with causes and fixes from your own batches.", "Take pH readings across 3 batches at the same stages and compare."],
+      "mastery": "You can diagnose at least 6 common faults and discard unsafe cheese without hesitation.",
+      "mistakes": ["Eating a suspect cheese rather than discarding it.", "Ignoring pH data.", "Using raw milk without understanding the legal and safety limits."]
+    },
+    {
+      "id": "ch-teach-craft", "name": "Original Recipes, Teaching and Sharing", "tier": 5, "requires": ["ch-blue", "ch-troubleshooting"], "hours": 20,
+      "summary": "Mastery means producing consistent, characterful cheese from your own recipes and passing the craft on safely.",
+      "steps": ["Develop an original cheese by changing one variable at a time: milk type, culture, wash, brine or ageing time.", "Keep a full make sheet for every wheel and a tasting score sheet at set ages.", "Run a hands-on workshop for 6 people making ricotta and mozzarella, covering sanitation and safety.", "Share your cheeses at a tasting or cheese club and gather blind feedback."],
+      "drills": ["Make the same recipe 4 times and aim for tasting scores within 1 point.", "Host a tasting of 5 of your own cheeses at different ages."],
+      "mastery": "You make a signature cheese consistently across batches and teach others to produce a safe fresh cheese.",
+      "mistakes": ["Changing multiple variables at once.", "Skipping make sheets, so winning batches cannot be repeated.", "Teaching raw milk techniques without legal and safety context."]
+    }
+  ]
+}

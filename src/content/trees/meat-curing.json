@@ -1,0 +1,117 @@
+{
+  "hobby": "meat-curing",
+  "nodes": [
+    {
+      "id": "salt-and-cure-science", "name": "Salt, Nitrite & Why Curing Works", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Curing works by lowering water activity and blocking harmful bacteria. Understanding salt, nitrite and nitrate keeps you safe before you cut your first piece.",
+      "steps": ["Read about water activity and how salt, drying and acidity stop bacteria from growing.", "Learn the difference between plain salt, Cure #1 (nitrite) for short cures and Cure #2 (nitrite plus nitrate) for long dry cures.", "Understand that curing salts are dyed pink and used at about 0.25 percent of meat weight, never like table salt.", "Study the risk of botulism in low-oxygen, low-acid, moderate-temperature environments.", "Choose one proven book or tested recipe source and follow it exactly while you learn."],
+      "drills": ["Calculate the cure weight for 1 kg, 2.5 kg and 4 kg of meat at 2.5 percent total salt and 0.25 percent Cure #1.", "Write a one-page summary of which cure suits which product, then check it against your reference book."],
+      "mastery": "You can explain from memory why a dry-cured salami uses Cure #2 and calculate its cure salt weight for any meat weight within 0.1 g.",
+      "mistakes": ["Treating curing salt as ordinary seasoning.", "Using Cure #1 for a months-long dry cure.", "Guessing amounts by eye instead of weighing.", "Mixing up curing salt and table salt in the same container."]
+    },
+    {
+      "id": "scale-and-sanitation", "name": "Precision Weighing & Sanitation", "tier": 1, "requires": ["salt-and-cure-science"], "hours": 2,
+      "summary": "Curing demands gram accuracy and a clean workspace. A 0.1 g scale and a sanitising routine are the cheapest safety equipment you can own.",
+      "steps": ["Buy a scale that reads to 0.1 g for cure and 1 g for meat, and test it with a known weight.", "Weigh everything in grams and write the figures in a notebook before you start.", "Label curing salt containers clearly and store them away from regular salt.", "Wash boards and knives, then sanitise with a food-safe sanitiser or diluted bleach, and rinse as directed.", "Wash hands and keep raw and finished product on separate surfaces."],
+      "drills": ["Weigh 10 portions of 2.5 g cure and check each is within 0.1 g.", "Run a full clean and sanitise routine on a work area and time it, aiming to finish in 10 minutes."],
+      "mastery": "You can weigh 2.5 g of cure salt ten times in a row with every reading within 0.1 g, and describe your sanitation steps from memory.",
+      "mistakes": ["Using a kitchen scale that only reads to 1 g for cure.", "Not calibrating or checking the scale.", "Reusing a board that held raw meat without sanitising.", "Leaving curing salts unlabelled."]
+    },
+    {
+      "id": "quick-cured-bacon", "name": "Wet and Dry Cured Bacon", "tier": 1, "requires": ["scale-and-sanitation"], "hours": 6,
+      "summary": "Bacon is the friendliest first cure: short, forgiving and delicious. A fridge and a pork belly are all you need.",
+      "steps": ["Weigh a skinless pork belly, then calculate 2 percent salt, 1 percent sugar and 0.25 percent Cure #1 by weight.", "Rub the mix thoroughly over every surface and seal the belly in a zip bag.", "Refrigerate at 2 to 4 C for 7 days, turning the bag each day and massaging the liquid.", "Rinse, pat dry and rest uncovered in the fridge overnight to form a tacky pellicle.", "Smoke or roast at 107 C until the centre hits 65 C, then chill and slice."],
+      "drills": ["Make one 1 kg bacon cure and record the weights you used.", "Fry a test slice and adjust the salt in your next batch by 0.25 percent if it tastes too salty."],
+      "mastery": "You can produce a 1 kg slab of bacon from raw belly to sliced, with measured cure weights and a core temperature verified at 65 C.",
+      "mistakes": ["Skipping the weighing and using spoonfuls of cure.", "Curing at room temperature.", "Not rinsing, leaving a salty surface.", "Cutting the cure time short on a thick belly."]
+    },
+    {
+      "id": "fridge-temperature-control", "name": "Fridge, Humidity & Airflow Basics", "tier": 1, "requires": ["scale-and-sanitation"], "hours": 3,
+      "summary": "A cured product dries well only at the right temperature, humidity and airflow. Learning to read a hygrometer is your first dry-curing skill.",
+      "steps": ["Place two calibrated digital thermometer-hygrometers in your fridge or chamber, one near the top and one near the bottom.", "Log the temperature and relative humidity three times a day for a week.", "Aim for 12 to 15 C and 70 to 80 percent RH for most dry cures, and 2 to 4 C for wet cures.", "Test calibration with a salt-and-water test, since a saturated salt solution should read 75 percent RH.", "Add a small fan for gentle airflow, avoiding a direct blast on the meat."],
+      "drills": ["Calibrate your hygrometer using the salt test and record the offset.", "Hold a chamber at 13 C and 75 percent RH for 24 hours, adjusting with a humidifier or tray of salt water."],
+      "mastery": "You can hold a chamber within 2 C and 5 percent RH of your target for a continuous 72 hours with a logged record.",
+      "mistakes": ["Trusting an uncalibrated hygrometer.", "Placing the sensor next to the fan or wall.", "Letting the temperature climb above 15 C in the first week.", "Opening the door too often and shocking the humidity."]
+    },
+    {
+      "id": "whole-muscle-bresaola", "name": "Bresaola & Whole-Muscle Cures", "tier": 2, "requires": ["quick-cured-bacon", "fridge-temperature-control"], "hours": 10,
+      "summary": "Whole-muscle dry cures such as bresaola, coppa and lonzino teach weight-loss tracking and gentle drying. They are simpler and safer than fermented salami.",
+      "steps": ["Trim a beef eye of round, silverskin removed, and weigh it precisely.", "Apply 3 percent salt, 0.25 percent Cure #2 and spices to the surface and vacuum bag or zip bag for 10 to 14 days in the fridge.", "Rinse, tie in netting or twine and record the starting weight.", "Hang at 13 C and 75 percent RH, weighing weekly.", "Slice thinly once the piece has lost about 30 to 35 percent of its weight."],
+      "drills": ["Make one bresaola, weighing it every 7 days and plotting the weight loss curve.", "Slice a thin piece at 30 percent loss and note texture, then compare at 35 percent."],
+      "mastery": "You can cure a bresaola to 33 percent weight loss with even drying and no case hardening, confirmed by a uniform cut surface.",
+      "mistakes": ["Drying too fast so the outside hardens and traps moisture inside.", "Skipping the weekly weigh-in.", "Not trimming silverskin, which blocks salt penetration.", "Slicing it too early when still wet in the centre."]
+    },
+    {
+      "id": "guanciale-pancetta", "name": "Guanciale & Pancetta", "tier": 2, "requires": ["quick-cured-bacon", "fridge-temperature-control"], "hours": 8,
+      "summary": "These fatty cuts cure to a silky texture and anchor Italian cooking. Fat is more forgiving than lean muscle, which makes them ideal early dry-hang projects.",
+      "steps": ["Trim pork jowl for guanciale or belly for pancetta and weigh each piece.", "Cure with 3 percent salt, 0.25 percent Cure #2, black pepper and herbs for 7 to 10 days in the fridge.", "Rinse and dry, then roll belly into a pancetta tesa roll or hang the jowl flat.", "Hang in the chamber at 13 C and 75 percent RH for 3 to 4 weeks.", "Check by firmness and weight loss of about 30 percent."],
+      "drills": ["Make one guanciale and one rolled pancetta in the same chamber and compare weight loss.", "Use guanciale in one carbonara and note the rendering and flavour against supermarket pancetta."],
+      "mastery": "You can cure a guanciale to 30 percent weight loss with a clean, even surface, fully safe and ready to use in cooking.",
+      "mistakes": ["Hanging fatty cuts where they drip and spoil neighbours.", "Over-salting a thin cut by using the same percentage regardless of thickness.", "Tying pancetta too loosely so air gaps trap moisture."]
+    },
+    {
+      "id": "mold-and-pellicle", "name": "Noble Mould, Pellicle & Spoilage", "tier": 2, "requires": ["fridge-temperature-control"], "hours": 5,
+      "summary": "A fine white mould protects a cured surface, while green, black or fuzzy mould means trouble. Telling the two apart is a key practical skill.",
+      "steps": ["Learn the look of Penicillium nalgiovense or similar white powdery mould and how it protects against bad growth.", "Compare it with black, green or blue fuzz and with slimy patches, which are signs of spoilage.", "Wipe unwanted mould with vinegar-soaked cloth if it is superficial and the product is firm.", "Inoculate sausages with a purchased mould culture if you want a consistent white bloom.", "Discard any product that smells sour, putrid or ammonia-like."],
+      "drills": ["Compare photographs of good and bad mould from your reference book and sort 10 examples correctly.", "Inoculate one test salami with mould culture and track its bloom over 10 days."],
+      "mastery": "You can correctly identify protective white mould versus spoilage in 10 reference photographs and describe what to do for each.",
+      "mistakes": ["Panicking at harmless white mould.", "Ignoring slime or foul smells and eating a spoiled piece.", "Wiping with oil so mould returns thicker.", "Hanging cured pieces too close together so mould spreads."]
+    },
+    {
+      "id": "equilibrium-curing", "name": "Equilibrium Curing & Vacuum Bags", "tier": 3, "requires": ["whole-muscle-bresaola"], "hours": 8,
+      "summary": "Equilibrium curing sets salt and cure as a fixed percentage of the meat weight, so the piece can never end up too salty. It is a precise, repeatable way to cure loins and bellies.",
+      "steps": ["Weigh the meat and any bones or skin you will leave on, then calculate 2.3 percent salt and the legal cure dose from that total.", "Rub the mix evenly on all surfaces and seal in a vacuum or zip bag with the air pressed out.", "Cure in the fridge at 2 to 4 C, allowing about 1 day per 5 mm of thickness plus several extra days to equalise.", "Turn the bag every other day, then open, rinse lightly and dry before hanging.", "Compare the finished saltiness with a traditional cure and adjust the percentage by 0.2 for your taste."],
+      "drills": ["Equilibrium cure two 1 kg pork loins at 2.0 and 2.5 percent salt and compare them after drying.", "Weigh each piece before bagging and after 14 days, recording how much moisture it lost."],
+      "mastery": "You can equilibrium cure a loin to a measured salt level and hit your intended saltiness within 0.3 percent on a repeat batch.",
+      "mistakes": ["Leaving bone or skin out of the weight calculation.", "Bagging with air pockets so the rub does not touch the meat.", "Cutting the equalisation time short on thick pieces."]
+    },
+    {
+      "id": "fermented-salami-basics", "name": "Fermented Salami Basics", "tier": 3, "requires": ["whole-muscle-bresaola", "mold-and-pellicle"], "hours": 14,
+      "summary": "Salami adds fermentation to curing: a starter culture produces lactic acid that lowers pH and makes the sausage safe. It demands careful temperature, humidity and measurement.",
+      "steps": ["Grind cold pork and back fat separately, keeping both near 0 C.", "Mix with 2.8 percent salt, 0.25 percent Cure #2, dextrose and a starter culture such as T-SPX, weighed to the supplier's dose.", "Stuff into 55 mm fibrous or natural casings, prick any air pockets and weigh each piece.", "Ferment at 22 to 24 C and 85 to 90 percent RH for 48 hours, then dry at 13 C and 75 percent RH.", "Check pH with a meter, aiming for 5.3 or lower, and dry to 35 percent weight loss."],
+      "drills": ["Make a 2 kg batch of salami and test pH after 48 hours with a calibrated meter.", "Weigh every piece weekly and plot the weight loss for all of them."],
+      "mastery": "You can make a fermented salami that reaches pH 5.3 or lower within 72 hours and dries to 35 percent loss with even texture throughout.",
+      "mistakes": ["Skipping pH testing and trusting guesswork.", "Using fat that was warm or smeared.", "Failing to remove air pockets, which breed bad growth.", "Drying too quickly so the surface hardens."]
+    },
+    {
+      "id": "brining-and-smoking", "name": "Hams, Brining & Cold Smoking", "tier": 3, "requires": ["guanciale-pancetta", "whole-muscle-bresaola"], "hours": 12,
+      "summary": "Wet brines and cold smoke create ham, speck and smoked loin. Cold smoking must stay below 25 C, so airflow and temperature control are essential.",
+      "steps": ["Make a brine of 8 percent salt with Cure #1 at the manufacturer's rate and chill it below 4 C.", "Submerge a pork leg or loin completely, weighed down, and cure it for 1 day per 5 mm of thickness plus extra.", "Rinse, rest to form a pellicle and hang for 24 hours in the fridge.", "Cold smoke below 25 C for 4 to 8 hours using a cold-smoke generator and a thermometer in the chamber.", "Cook hams to an internal 65 C unless they are fully dry-cured."],
+      "drills": ["Brine and smoke a pork loin, tracking brine temperature and smoker temperature through the process.", "Smoke a small test piece at 3 different lengths to compare the flavour."],
+      "mastery": "You can brine and cold smoke a loin while keeping smoker air below 25 C throughout, and finish it to a safe measured core temperature.",
+      "mistakes": ["Letting the smoker climb above 25 C and partly cooking the meat.", "Brining in a warm kitchen.", "Not weighing down the meat so the top stays dry and unsalted.", "Smoking without airflow, giving a bitter, sooty surface."]
+    },
+    {
+      "id": "troubleshooting-case-hardening", "name": "Troubleshooting Dry Cures", "tier": 3, "requires": ["fermented-salami-basics"], "hours": 8,
+      "summary": "Case hardening, uneven drying and slow ferments are normal problems. Diagnosing them from weight, pH and appearance lets you save batches.",
+      "steps": ["Learn case hardening as a dry, hard crust trapping moisture, and fix it by raising humidity to 85 percent for a few days.", "Recognise slow drying from low airflow or high humidity and adjust fan speed or reduce humidity by 5 percent.", "Spot a failed ferment by a pH above 5.6 after 72 hours and discard if unsafe.", "Keep a log for every batch with weights, pH, temperature, RH and tasting notes.", "Compare logs across batches and change only one variable at a time."],
+      "drills": ["Review the logs for three batches and write down one cause for each problem observed.", "Fix a deliberately over-dry test piece by wrapping it in a humid environment for 7 days and re-weighing."],
+      "mastery": "You can diagnose three common cure problems from a logbook and describe the correction, with a record of a rescued batch.",
+      "mistakes": ["Changing several settings at once so you never learn the cause.", "Ignoring a slow pH drop.", "Keeping no records.", "Eating a doubtful product to save the batch."]
+    },
+    {
+      "id": "whole-leg-prosciutto", "name": "Whole-Leg Ham & Long-Aged Cures", "tier": 4, "requires": ["brining-and-smoking", "troubleshooting-case-hardening"], "hours": 25,
+      "summary": "A bone-in leg of pork cured for a year or more is the pinnacle of dry curing. It demands exact salt, temperature and patience over many months.",
+      "steps": ["Source a fresh bone-in leg from a trusted farm, trim it into the classic round shape and weigh it.", "Salt it in stages with 3.5 to 4 percent salt and Cure #2, resting it in the fridge about 1 day per kilogram.", "Wash, dry, and rest at 3 to 4 C for 2 months with weekly weight checks.", "Pack the exposed meat face with a fat and flour paste to slow drying.", "Hang at 13 to 16 C and 70 to 75 percent RH for 12 to 18 months until 30 to 35 percent weight loss."],
+      "drills": ["Cure a boneless pork leg or shoulder first at 4 percent salt and compare it with the whole-leg plan.", "Probe the bone with a sacrificial needle at 6 months and smell for any off aromas."],
+      "mastery": "You can cure a whole bone-in leg for 12 months or longer, with documented weights and sensory checks, and slice it for guests with a clean, even cut.",
+      "mistakes": ["Starting with a leg that was not properly chilled.", "Under-salting near the bone where spoilage starts.", "Losing patience and cutting before 30 percent weight loss.", "Skipping the needle-probe smell test."]
+    },
+    {
+      "id": "recipe-design-and-formulation", "name": "Designing Your Own Cure Formulas", "tier": 4, "requires": ["fermented-salami-basics", "troubleshooting-case-hardening"], "hours": 15,
+      "summary": "Once you understand the safety margins, you can design original salami and cured meats. Every new recipe must still respect salt, nitrite, pH and weight-loss targets.",
+      "steps": ["Build recipes in percentages of total meat weight so you can scale any batch.", "Keep salt between 2.5 and 3.5 percent, nitrite at the legal limit, and pH below 5.3 for fermented items.", "Test new flavours such as fennel, chilli or wine by changing one ingredient per batch.", "Run small 1 kg trial batches before scaling up to 5 kg.", "Record sensory notes, aroma, firmness and slice cohesion for each trial."],
+      "drills": ["Create two new salami recipes and run each as a 1 kg test batch.", "Hold a blind tasting with 3 people and score each batch on a 1 to 5 scale."],
+      "mastery": "You can write an original salami formula in percentages, run it safely to pH 5.3 or lower and 35 percent weight loss, and reproduce it consistently across two batches.",
+      "mistakes": ["Changing salt or cure percentages for taste alone.", "Scaling up before a small trial passes.", "Using fruit or alcohol that alters the pH without testing.", "Forgetting to write down what you changed."]
+    },
+    {
+      "id": "teaching-and-certification", "name": "Teaching, Sharing & Formal Training", "tier": 5, "requires": ["whole-leg-prosciutto", "recipe-design-and-formulation"], "hours": 20,
+      "summary": "A master shares safe practice and understands the rules for selling product. Formal food-safety training and clear teaching keep the craft safe and growing.",
+      "steps": ["Complete a recognised food-safety course such as a HACCP or ServSafe certificate for your region.", "Write a safe-cure checklist that covers weights, temperatures, pH, labelling and records.", "Run a class for 4 beginners on bacon, then supervise them making their first bresaola.", "Research your local rules on selling cured meats, since many areas require licensed facilities and inspection.", "Share your logs and failures openly so others learn from them."],
+      "drills": ["Teach one friend to cure bacon from scratch while they weigh every ingredient.", "Write and test a one-page checklist and ask two experienced curers to review it."],
+      "mastery": "You can run a supervised curing class for 4 beginners with zero safety incidents, using a written checklist and verified cure weights, and you hold a current food-safety certificate.",
+      "mistakes": ["Selling product without checking local law.", "Teaching shortcuts that cut safety margins.", "Claiming a recipe is safe without pH or weight data.", "Hiding failed batches instead of learning from them."]
+    }
+  ]
+}

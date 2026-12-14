@@ -1,0 +1,157 @@
+{
+  "hobby": "synthesizers",
+  "nodes": [
+    {
+      "id": "signal-flow-basics", "name": "Signal Flow and Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand how sound travels through a synth from oscillator to filter to amplifier to your speakers, and connect your gear without noise or clipping.",
+      "steps": ["Connect your synth with balanced or quality cables to powered monitors or headphones, with the volume low.", "Press keys and sweep the master volume up slowly until the level sits below any distortion.", "Learn the basic chain: oscillator, filter, amplifier, with envelopes and LFOs modifying them.", "If using a soft-synth, set the audio buffer to 128 or 256 samples and route MIDI from your keyboard in your host."],
+      "drills": ["Draw the signal path of your own synth from memory 3 times until it is right.", "Set levels so a loud chord peaks around minus 6 dB on a meter, 5 sessions in a row."],
+      "mastery": "You can describe and trace the signal path of your synth, and you can get a clean, undistorted sound from a cold start in under 2 minutes.",
+      "mistakes": ["Turning monitors up before checking the synth volume.", "Using unbalanced cables that pick up hum.", "Setting soft-synth buffers so high that notes lag.", "Mixing up MIDI and audio connections."]
+    },
+    {
+      "id": "oscillators-and-waveforms", "name": "Oscillators and Waveforms", "tier": 1, "requires": ["signal-flow-basics"], "hours": 4,
+      "summary": "Oscillators generate the raw tone. Learn how sine, triangle, sawtooth, square and pulse waves sound and why each suits different jobs.",
+      "steps": ["Turn off the filter and effects, and play one note on each waveform, listening to the buzz.", "Note that sine is pure, triangle is soft, saw is bright and full, and square is hollow.", "Change the octave or range setting and tune a second oscillator a fifth or octave above the first.", "Detune two saws slightly, by around 5 to 10 cents, and listen to the thickening."],
+      "drills": ["Play the same note on 5 waveforms and write one word to describe each.", "Detune two oscillators in 8 steps from 0 to 20 cents and note when it turns from rich to out of tune."],
+      "mastery": "You can identify sine, triangle, saw and square waves by ear in a blind test of 10 notes, getting at least 8 right.",
+      "mistakes": ["Judging waveforms with the filter and effects still on.", "Detuning too far so the note sounds out of tune.", "Forgetting octave settings between oscillators.", "Believing a bright waveform always needs more volume."]
+    },
+    {
+      "id": "filters-and-resonance", "name": "Filters and Resonance", "tier": 1, "requires": ["oscillators-and-waveforms"], "hours": 4,
+      "summary": "The filter shapes tone by removing frequencies. The low-pass filter and its cutoff knob are the most expressive controls on a typical synth.",
+      "steps": ["Play a held saw wave and slowly sweep the low-pass cutoff from fully open to closed.", "Raise resonance to about halfway and sweep again, hearing the peak at the cutoff frequency.", "Try high-pass and band-pass modes and note what each removes.", "Compare 12 dB and 24 dB slopes if your synth offers both."],
+      "drills": ["Sweep the cutoff by hand over 8 bars while holding a chord, 5 times with different resonance levels.", "Create 3 sounds using only the filter on one saw wave."],
+      "mastery": "You can take a raw saw wave and, using only cutoff and resonance, produce a dull bass, a bright lead and a vocal-like band-pass tone on request.",
+      "mistakes": ["Setting resonance so high that it self-oscillates and hurts your ears.", "Leaving the cutoff fully open and wondering why it sounds harsh.", "Ignoring filter slope and mode differences.", "Not lowering volume before dramatic sweeps."]
+    },
+    {
+      "id": "envelopes-adsr", "name": "Envelopes and ADSR", "tier": 1, "requires": ["filters-and-resonance"], "hours": 4,
+      "summary": "Envelopes control how a sound changes over time. ADSR (attack, decay, sustain, release) defines whether a note is a pluck, pad or swell.",
+      "steps": ["Set the amp envelope to attack 0, decay short, sustain 0 and release short for a pluck.", "Raise attack to around 500 ms and release to 1 second for a slow pad.", "Route a second envelope to the filter cutoff, with moderate amount, for a classic filter pluck.", "Match your envelopes to famous sounds, such as a brass stab or a string swell."],
+      "drills": ["Build a pluck, a pad, a stab and a swell in 15 minutes using only ADSR changes.", "Save each as a named patch and repeat the build from scratch the next day."],
+      "mastery": "You can build a convincing pluck, pad, brass stab and swell from an init patch in under 5 minutes each, without presets.",
+      "mistakes": ["Setting sustain to zero and wondering why held notes go silent.", "Making release too long so notes blur together.", "Forgetting to assign the envelope to the filter.", "Never saving a patch and losing the settings."]
+    },
+    {
+      "id": "play-keyboard-basics", "name": "Basic Keyboard Technique", "tier": 1, "requires": ["signal-flow-basics"], "hours": 8,
+      "summary": "Play simple chords and melodies so your sound design is expressed musically. You do not need grade-level piano, only a steady hand and a handful of shapes.",
+      "steps": ["Learn the C major scale with a five-finger position, then move it up and down.", "Learn major and minor triads in root position and play C, F, G and Am.", "Use the right hand for melody and left for bass notes or octaves.", "Learn to use the pitch and mod wheels with your left hand while playing."],
+      "drills": ["Play a four-chord loop of C, Am, F and G for 5 minutes at 80 bpm, daily for a week.", "Play a simple melody with the right hand while holding bass notes with the left."],
+      "mastery": "You can play a 4 chord progression with a steady bass and melody at 90 bpm for 2 minutes with no stops.",
+      "mistakes": ["Hitting keys with flat, stiff fingers.", "Ignoring velocity and playing everything at the same force.", "Never using the pitch and mod wheels.", "Rushing the tempo when changing chords."]
+    },
+    {
+      "id": "lfo-modulation", "name": "LFOs and Modulation", "tier": 2, "requires": ["envelopes-adsr"], "hours": 8,
+      "summary": "Low frequency oscillators add motion: vibrato, tremolo, wobble and filter sweeps. Modulation is what makes a patch feel alive.",
+      "steps": ["Route a triangle LFO to pitch at a low depth and 5 Hz rate for classic vibrato.", "Route the LFO to filter cutoff and set the rate to match a quarter note for a rhythmic wobble.", "Try sample-and-hold or random LFO shapes for stepped, bubbling movement.", "Control LFO depth with the mod wheel so you can add motion while playing."],
+      "drills": ["Create 5 different LFO effects, each routed to a different destination, in 20 minutes.", "Play a sustained note while moving the mod wheel to introduce vibrato over 8 bars."],
+      "mastery": "You can build a wobble bass, a vibrato lead and a random-bubble sequence patch, each with the LFO synced or tuned to a given tempo.",
+      "mistakes": ["Setting vibrato depth so deep that it sounds seasick.", "Leaving the LFO free-running when you need it synced to tempo.", "Routing the LFO to too many destinations at once.", "Forgetting to reset phase and getting inconsistent starts."]
+    },
+    {
+      "id": "subtractive-patch-design", "name": "Building Patches from Scratch", "tier": 2, "requires": ["lfo-modulation", "play-keyboard-basics"], "hours": 14,
+      "summary": "Move from tweaking presets to designing sounds on an initialised patch. A structured method gets you to a bass, a lead and a pad quickly.",
+      "steps": ["Start from an init patch and decide the target sound: bass, lead, pad, pluck or keys.", "Choose waveforms and oscillator layout, then set the filter and amp envelopes for the shape.", "Add modulation, such as slow LFO on cutoff or detune, for movement.", "Compare to a reference sound, adjust, and save the patch with a clear name."],
+      "drills": ["Design 3 basses, 3 leads and 3 pads from scratch in 10 sessions.", "Recreate 5 sounds from your favourite songs by ear as closely as possible."],
+      "mastery": "Given an init patch and a target recording, you can create a similar sound within 10 minutes that a friend picks in a blind test with 3 options.",
+      "mistakes": ["Starting from presets and never learning why they work.", "Adding effects before the raw sound is good.", "Overcomplicating with too many oscillators.", "Not saving or naming patches."]
+    },
+    {
+      "id": "midi-and-daw", "name": "MIDI and DAW Recording", "tier": 2, "requires": ["play-keyboard-basics", "signal-flow-basics"], "hours": 12,
+      "summary": "Record synth parts into a digital audio workstation, edit notes, quantise timing and automate parameters to build full tracks.",
+      "steps": ["Set up your DAW with a MIDI track and record a 4 bar loop from your keyboard.", "Quantise notes to 1/16 with partial strength so the feel stays human.", "Edit velocity in the piano roll and draw automation for cutoff over 8 bars.", "Bounce the part to audio and export a mix at 24 bit."],
+      "drills": ["Record and quantise 5 different 4 bar loops in one week.", "Automate cutoff across a 16 bar build and a drop."],
+      "mastery": "You can record, edit and automate a 16 bar synth part in a DAW and export it cleanly in under 30 minutes.",
+      "mistakes": ["Quantising to 100 percent and killing the groove.", "Leaving all velocities identical.", "Recording at a latency so high that timing is off.", "Forgetting to save the project before experimenting."]
+    },
+    {
+      "id": "effects-chain", "name": "Effects: Delay, Reverb, Chorus and Distortion", "tier": 2, "requires": ["subtractive-patch-design"], "hours": 10,
+      "summary": "Effects place a sound in space and add character. Learn when to use delay, reverb, chorus, phaser and saturation, and how to keep the mix clear.",
+      "steps": ["Add a delay with tempo-sync at 1/8 dotted and set feedback to 3 repeats.", "Add a plate or hall reverb with a short pre-delay and low-pass the reverb return.", "Use chorus on pads and a gentle drive or saturation to add harmonics to a bass.", "Order effects sensibly: distortion first, then modulation, then delay and reverb."],
+      "drills": ["Apply 5 different effect chains to the same patch and compare.", "Make a lead sit forward then far back using only reverb and pre-delay."],
+      "mastery": "You can set up a delay and reverb on a lead so repeats lock to the tempo and the dry note stays clear, as judged by a friend in a mix.",
+      "mistakes": ["Drowning every sound in reverb.", "Setting delay time out of sync with the song.", "Putting distortion after reverb and making a mess.", "Not cutting low end from reverb returns."]
+    },
+    {
+      "id": "fm-and-wavetable", "name": "FM and Wavetable Synthesis", "tier": 3, "requires": ["subtractive-patch-design"], "hours": 25,
+      "summary": "Move beyond subtractive: frequency modulation makes bells, electric pianos and metallic tones; wavetable synths morph between waveforms for evolving textures.",
+      "steps": ["Learn operators, carriers and modulators and play with a 2-operator FM patch.", "Set a 1:1 ratio, then 2:1 and 3.5:1, and note how integer ratios sound harmonic and non-integer ones clang.", "Use the modulator envelope for a bright attack that fades, for electric piano and bell tones.", "On a wavetable synth, modulate wavetable position with an LFO or envelope."],
+      "drills": ["Build an electric piano, a bell and a bass using FM in 3 sessions.", "Create 3 evolving pads by modulating wavetable position with different sources."],
+      "mastery": "You can program an FM bell, an FM electric piano and a morphing wavetable pad from scratch in under 15 minutes each.",
+      "mistakes": ["Using extreme modulation index and getting harsh noise.", "Ignoring operator ratios.", "Leaving the wavetable position static.", "Copying FM presets without understanding the ratios."]
+    },
+    {
+      "id": "sequencing-and-arpeggios", "name": "Sequencing and Arpeggios", "tier": 3, "requires": ["midi-and-daw", "lfo-modulation"], "hours": 20,
+      "summary": "Step sequencers and arpeggiators turn a few notes into rhythmic motion. They underlie much electronic music, from trance to techno.",
+      "steps": ["Program a 16-step bass sequence with accents and slides on a step sequencer.", "Use an arpeggiator with up, down and random patterns, and set gate length and swing.", "Combine a sequence with parameter locks or automation on filter cutoff.", "Layer a slow arpeggio with a bass pattern in a different rhythm."],
+      "drills": ["Program 5 different 16-step basslines at 120 to 140 bpm.", "Create an arpeggio that evolves over 32 bars by changing octave range and gate."],
+      "mastery": "You can build a 16-step sequence with accents, slides and filter movement that loops for 2 minutes without sounding repetitive.",
+      "mistakes": ["Making every step the same velocity.", "Not using rests, so the pattern is relentless.", "Leaving swing at zero when a groove is needed.", "Ignoring the key so the sequence clashes with other parts."]
+    },
+    {
+      "id": "sound-design-genres", "name": "Genre Sound Design", "tier": 3, "requires": ["subtractive-patch-design", "effects-chain"], "hours": 30,
+      "summary": "Learn the classic synth sounds of genres such as synthwave, house, ambient, dubstep and film scoring, and how to build them.",
+      "steps": ["Build a detuned saw supersaw lead for trance or synthwave with unison voices and a gentle filter.", "Create a sub bass with a sine and layered saw for mid range grit.", "Create an evolving ambient pad using slow LFOs, long attacks and big reverb.", "Make a riser using filter sweeps, noise and pitch automation over 8 bars."],
+      "drills": ["Build 2 signature patches per genre for 4 genres in a month.", "Make a 32 bar demo for each genre using only your own patches."],
+      "mastery": "You can produce a convincing 32 bar demo in 4 different genres with original patches and a friend can name each genre.",
+      "mistakes": ["Stacking every layer in the same frequency range.", "Using unison so wide that the sound loses its centre.", "Copying a preset and calling it design.", "Ignoring mono compatibility of wide sounds."]
+    },
+    {
+      "id": "mixing-synths", "name": "Mixing Synth Parts", "tier": 3, "requires": ["effects-chain", "midi-and-daw"], "hours": 25,
+      "summary": "Make synths sit together in a track using EQ, compression, panning and sidechain so bass, pads and leads each have their own space.",
+      "steps": ["High-pass pads and leads around 100 to 200 Hz so the bass owns the low end.", "Use subtractive EQ to carve room where two sounds clash, usually 200 to 500 Hz.", "Apply sidechain compression from the kick to the bass or pad to create pumping and clarity.", "Pan layered sounds and check the mix in mono."],
+      "drills": ["Mix a 4 part synth arrangement 3 times, using a different approach to EQ each time.", "Check the mix on 3 different playback systems and note differences."],
+      "mastery": "You can mix a 4 minute track with bass, pad, lead and arpeggio parts so each is clear, and the mix translates well on headphones, speakers and a phone.",
+      "mistakes": ["Boosting EQ instead of cutting.", "Compressing so hard that the sound loses life.", "Ignoring mono compatibility.", "Mixing only on headphones."]
+    },
+    {
+      "id": "modular-and-semi-modular", "name": "Modular and Semi-Modular Patching", "tier": 4, "requires": ["fm-and-wavetable", "sequencing-and-arpeggios"], "hours": 60,
+      "summary": "Patch cables replace fixed signal paths. Learn control voltage, gates, clocks and generative patching on a semi-modular or Eurorack system.",
+      "steps": ["Learn the difference between audio, control voltage (CV) and gate signals and how to patch them safely.", "Patch a basic voice: oscillator into filter into VCA, with an envelope on the VCA and a keyboard or sequencer for pitch and gate.", "Add a clock divider and a random source to create generative melodies in a chosen scale.", "Document each patch with a diagram or photo so you can recall it later."],
+      "drills": ["Build a complete voice from scratch 5 times without a diagram.", "Make a 4-minute generative patch that plays itself in key without repeating."],
+      "mastery": "You can patch a complete voice with envelope, sequencer and a random modulation source from scratch in 15 minutes, and record a 4 minute performance from it.",
+      "mistakes": ["Plugging outputs into outputs.", "Powering modules with reversed ribbon cables, which can damage them.", "Buying too many modules before learning a few well.", "Not documenting patches."]
+    },
+    {
+      "id": "advanced-sound-design", "name": "Advanced Sound Design: Granular, Additive and Physical Modelling", "tier": 4, "requires": ["fm-and-wavetable", "sound-design-genres"], "hours": 60,
+      "summary": "Explore synthesis types that go beyond classic subtractive and FM: additive harmonics, granular textures and physically modelled strings and tubes.",
+      "steps": ["Build a sound in an additive synth by drawing harmonic levels and animating them with envelopes.", "Load a sample into a granular engine and tune grain size, density, position and spray.", "Use a physical model of a plucked string or blown tube and vary excitation and damping.", "Combine two techniques, such as a granular pad layered under an FM bell."],
+      "drills": ["Create 3 distinct textures from the same sample using granular settings.", "Build an additive pad where the harmonics shift across 16 bars."],
+      "mastery": "You can build, from scratch, an additive pad, a granular texture from a field recording and a modelled pluck, and place all three in one arrangement.",
+      "mistakes": ["Using huge grain density that eats the CPU.", "Treating physical models like standard oscillators.", "Never resampling and layering to build complexity.", "Chasing novelty with no musical context."]
+    },
+    {
+      "id": "live-performance-rig", "name": "Live Performance Rig", "tier": 4, "requires": ["mixing-synths", "sequencing-and-arpeggios"], "hours": 50,
+      "summary": "Build a reliable stage setup for gigs: a keyboard rig or hardware set with clean routing, backups, patch recall and confident performance.",
+      "steps": ["Design a rig with a main keyboard, a sound module or laptop and a small mixer with a DI for each stereo output.", "Organise patches in a set list order using program change or a patch list so you never fumble.", "Carry spare cables, a power supply, a sustain pedal and a printed set list.", "Run 3 full rehearsals, including a soundcheck, with a time limit for setup and teardown."],
+      "drills": ["Perform a full 30 minute set 5 times, noting any failures.", "Set up and strike your rig in under 20 minutes, 3 times."],
+      "mastery": "You perform a 30 minute live set with at least 10 patch changes and no technical failures, and you set up within a 15 minute changeover.",
+      "mistakes": ["Relying on a laptop with no backup.", "Not testing patches at gig volume.", "Missing DI boxes and getting hum in the PA.", "Skipping a pre-gig power and cable check."]
+    },
+    {
+      "id": "original-composition", "name": "Original Compositions and Release", "tier": 4, "requires": ["sound-design-genres", "mixing-synths"], "hours": 80,
+      "summary": "Complete and release original synth music: arrangement, mixing, mastering to a loudness target and distribution to streaming platforms.",
+      "steps": ["Write and arrange a 3 to 4 minute track with an intro, build, drop or chorus, break and outro.", "Mix with reference tracks and check levels, stereo width and balance.", "Master to around minus 14 LUFS integrated for streaming, with a true peak under minus 1 dB.", "Choose a distributor, add metadata and artwork and release a 3 to 5 track EP."],
+      "drills": ["Finish a full track every 3 weeks for 3 months.", "A/B your mix against 3 reference tracks at matched loudness."],
+      "mastery": "You release an EP of at least 3 original tracks to streaming platforms, mastered to a loudness target with no clipping.",
+      "mistakes": ["Never finishing tracks.", "Mastering louder and louder, losing dynamics.", "Using samples without licence.", "Releasing with missing metadata or credits."]
+    },
+    {
+      "id": "build-or-mod-synth", "name": "Building or Modifying Hardware", "tier": 5, "requires": ["modular-and-semi-modular", "advanced-sound-design"], "hours": 100,
+      "summary": "Design or build your own instrument: assemble a DIY kit, mod a vintage synth or create a custom software instrument, so you control every part of the sound.",
+      "steps": ["Read a schematic and learn the parts of a simple analogue voice: oscillator core, filter and VCA.", "Build a DIY kit with a temperature-controlled iron and lead-free solder, working in a ventilated space with eye protection.", "Test with a multimeter and oscilloscope before applying full power, and unplug before touching the board.", "Optionally design a custom patch or plug-in in a visual or code environment such as a modular software tool."],
+      "drills": ["Build a simple kit and test each stage as you complete it.", "Document one modification and keep a log of changes."],
+      "mastery": "You complete a working synth or module from a kit or your own design, calibrate it and use it in a recorded piece.",
+      "mistakes": ["Soldering with no ventilation or eye protection.", "Skipping power checks before powering on.", "Opening mains-powered vintage gear while plugged in or charged, which can shock.", "Making permanent changes without a backup of original parts."]
+    },
+    {
+      "id": "teach-and-share", "name": "Teaching and Sharing Your Craft", "tier": 5, "requires": ["live-performance-rig", "original-composition"], "hours": 80,
+      "summary": "Pass your knowledge on through tutorials, workshops or preset packs, and build a reputation by sharing your sounds and methods clearly.",
+      "steps": ["Plan a 45 minute workshop covering signal flow, filters and envelopes with live demonstrations.", "Record a clear video tutorial with clean audio, showing parameters on screen.", "Release a pack of 20 to 30 original presets with names and short descriptions.", "Collect feedback and revise your materials."],
+      "drills": ["Deliver 3 workshops or tutorials and collect written feedback after each.", "Test your presets on 3 other people's setups for compatibility."],
+      "mastery": "You teach a group of beginners to make a basic patch from scratch in a single session, and release a documented preset pack used by others.",
+      "mistakes": ["Skipping the basics because they feel obvious.", "Unlabelled presets.", "Muddy audio in tutorials.", "Ignoring licence terms when sharing samples."]
+    }
+  ]
+}

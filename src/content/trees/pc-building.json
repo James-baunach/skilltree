@@ -1,0 +1,149 @@
+{
+  "hobby": "pc-building",
+  "nodes": [
+    {
+      "id": "pc-components", "name": "Know Your Components", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand what the CPU, GPU, RAM, storage, motherboard, PSU and case each do before spending a cent.",
+      "steps": ["Read about each component and write one line on what bottleneck it can cause.", "Look at a teardown video or an open case and find each part and its connectors.", "Learn the difference between SSD types: SATA, and NVMe over PCIe.", "Identify what RAM generation, such as DDR4 or DDR5, your target platform requires."],
+      "drills": ["Label every part in a photo of an open PC in 5 minutes.", "Explain to a friend why a fast GPU alone does not guarantee a fast PC."],
+      "mastery": "You can name each major component, its connector and its job, and point to them inside a real case.",
+      "mistakes": ["Assuming more cores always means faster for your use.", "Ignoring storage speed and building around a slow hard drive.", "Mixing up RAM generations that are not physically compatible."]
+    },
+    {
+      "id": "build-goals-budget", "name": "Set a Purpose & Budget", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Decide what the computer is for, then allocate money to the parts that matter for that job.",
+      "steps": ["Write down your top 3 uses, such as gaming at 1440p, video editing or a quiet home office machine.", "Split your budget by priority, giving the most to GPU for gaming and to CPU and RAM for editing.", "Set aside 10 percent for the case, cooling and a quality power supply.", "Decide whether to buy the operating system licence and peripherals now."],
+      "drills": ["Make two budget splits for the same total, one for gaming and one for rendering, and compare them.", "Check 3 review sites for the target performance in your top game or app."],
+      "mastery": "You can state your use case, target resolution or workload and a budget split in writing before opening a shop page.",
+      "mistakes": ["Buying the most expensive CPU for a gaming build and starving the GPU.", "Forgetting the cost of the operating system, monitor or peripherals.", "Choosing parts from hype instead of benchmarks for your use."]
+    },
+    {
+      "id": "compatibility-check", "name": "Check Compatibility", "tier": 1, "requires": ["pc-components"], "hours": 3,
+      "summary": "Make sure every part physically and electrically fits together before you order.",
+      "steps": ["Match the CPU to the motherboard socket and chipset, and check the BIOS version supports your chip.", "Confirm RAM type and speed, and the number of M.2 and SATA ports you need.", "Check GPU length and cooler height against the case clearance in millimetres.", "Use a tool such as PCPartPicker to flag conflicts, then verify its result on the manufacturers' pages."],
+      "drills": ["Build a full parts list for 3 different budgets and resolve every flagged warning.", "Measure a case's GPU and radiator clearance from the spec sheet and write down the limits."],
+      "mastery": "You produce a parts list with zero compatibility warnings, and can explain why each major pair fits.",
+      "mistakes": ["Buying a CPU the motherboard BIOS does not yet support.", "Ignoring GPU length and fan clearance in a small case.", "Trusting a listing without checking the exact motherboard revision."]
+    },
+    {
+      "id": "esd-safety-tools", "name": "Workspace, Tools & Safety", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Prepare a clean workspace and the few tools you need, and protect parts and yourself.",
+      "steps": ["Pick a large clear table with good light and put a non-conductive mat or the motherboard box underneath.", "Use a magnetic Phillips number 2 screwdriver and keep screws sorted in small dishes.", "Ground yourself by touching bare case metal often, or use an anti-static strap clipped to the chassis.", "Unplug the power cable and press the power button to drain residual charge before touching anything inside a used PC."],
+      "drills": ["Set up your bench and lay out every part and tool in 10 minutes.", "Sort the screw types from a case, motherboard and drive kit into labelled dishes."],
+      "mastery": "You have a clean bench, one correct screwdriver, labelled screws and a grounding habit in place before the build starts.",
+      "mistakes": ["Building on carpet or in a rush with static building up.", "Working with the PSU still plugged in at the wall.", "Using a drill or power driver and cracking the board."]
+    },
+    {
+      "id": "cpu-ram-install", "name": "Install CPU, RAM & M.2 on the Board", "tier": 2, "requires": ["compatibility-check", "esd-safety-tools"], "hours": 2,
+      "summary": "Fit the delicate parts on the motherboard outside the case, where it is easy to see what you are doing.",
+      "steps": ["Lay the motherboard on its box, lift the socket lever and drop the CPU in aligned with the triangle mark, with no force.", "Close the retention arm firmly, then fit the RAM in the slots your manual recommends, usually 2 and 4, until both clips click.", "Fit the M.2 SSD at a shallow angle and secure with the standoff and screw.", "Check pin alignment on AMD AM4 style sockets, and never touch socket pins on Intel LGA boards."],
+      "drills": ["Practise seating and removing a RAM stick on an old board 10 times until the clip action is smooth.", "Photograph each stage so you can check work before moving on."],
+      "mastery": "You can install CPU, RAM and an M.2 SSD on a bare board with no bent pins and every module fully seated on the first try.",
+      "mistakes": ["Forcing a CPU that is not aligned and bending pins.", "Half-seating RAM and getting a no-boot with no obvious cause.", "Overtightening the M.2 screw and cracking the board."]
+    },
+    {
+      "id": "cooler-mounting", "name": "Mount the CPU Cooler & Thermal Paste", "tier": 2, "requires": ["cpu-ram-install"], "hours": 2,
+      "summary": "Transfer the CPU heat to the cooler correctly using a thin, even layer of paste and proper mounting pressure.",
+      "steps": ["Remove the plastic film from the cooler base, and check if it has pre-applied paste before adding more.", "Apply a pea-sized dot of paste at the centre of the CPU, or a thin line for long chips.", "Lower the cooler straight down, then tighten the screws in a cross pattern a little at a time.", "Plug the cooler fan into the CPU_FAN header, not a case fan header."],
+      "drills": ["Mount and remove a cooler twice on a test board and inspect the paste spread pattern.", "Check idle CPU temperature after the first boot and note it as a baseline."],
+      "mastery": "Your CPU idles below about 45 C in a normal room with a clean paste spread and an even cooler mount.",
+      "mistakes": ["Leaving the plastic film on the cooler base.", "Using too much paste so it squeezes out onto the board.", "Tightening one screw fully before the others, tilting the cooler."]
+    },
+    {
+      "id": "case-psu-install", "name": "Install Board, PSU & Drives in the Case", "tier": 2, "requires": ["cooler-mounting"], "hours": 2.5,
+      "summary": "Put the motherboard into the case on the correct standoffs and fit the power supply.",
+      "steps": ["Check the standoffs match your board size, ATX or micro-ATX, and remove any extras that could short the board.", "Fit the I/O shield if it is separate, then lower the board and secure all the screws lightly.", "Mount the PSU with the fan facing a vent, and the cable side towards the back panel.", "Install storage drives in bays or on brackets and plan cable routes before connecting."],
+      "drills": ["Do a dry run to place the board with no screws first, and note any alignment problems.", "Time yourself mounting a PSU and drives, aiming under 15 minutes."],
+      "mastery": "The board sits flat on standoffs in the correct positions, the PSU is secure with proper airflow, and nothing touches the board backplate.",
+      "mistakes": ["Leaving an extra standoff under the board that shorts it.", "Forgetting the I/O shield and having to remove the board again.", "Mounting the PSU fan facing a blocked surface."]
+    },
+    {
+      "id": "power-connections", "name": "Connect Power & Front-Panel Cables", "tier": 2, "requires": ["case-psu-install"], "hours": 2,
+      "summary": "Wire the 24-pin, CPU power, GPU power and the tiny front-panel headers correctly.",
+      "steps": ["Connect the 24-pin ATX cable and the 8-pin CPU EPS cable, and press until the latches click.", "Use a separate cable from the PSU for each GPU power connector rather than daisy-chaining high-draw cards.", "Connect front-panel power, reset and LED leads by following the diagram in the board manual.", "Attach USB, audio and fan headers, and count them against the manual to be sure none are missed."],
+      "drills": ["Identify every PSU cable by its connector shape and label it, in 5 minutes.", "Trace each front-panel connector to its header, and check with the manual."],
+      "mastery": "Every power and front-panel connector is fully latched, the right way round, and you can check them against the manual with no gaps.",
+      "mistakes": ["Plugging the CPU EPS cable into a PCIe GPU port.", "Using cables from a different modular PSU, which have incompatible pinouts.", "Not pressing the 12VHPWR GPU connector fully home."]
+    },
+    {
+      "id": "gpu-install", "name": "Install the Graphics Card", "tier": 2, "requires": ["power-connections"], "hours": 1,
+      "summary": "Fit the heaviest and most expensive part safely into the PCIe slot and give it clean power.",
+      "steps": ["Remove the matching rear slot covers and open the PCIe slot latch.", "Line up the card, press down evenly until the latch clicks and screw the bracket into the case.", "Connect the PCIe power cables firmly, with no sharp bend right at the plug.", "Plug your monitor into the graphics card output, not the motherboard."],
+      "drills": ["Insert and remove the card three times on a practice rig to learn the click.", "Check that the card does not sag by looking at it from the side."],
+      "mastery": "Your GPU is fully seated, secured with screws, powered with correct cables, and the monitor shows a signal on first boot.",
+      "mistakes": ["Plugging the monitor into the motherboard and seeing no picture.", "Bending the 12VHPWR cable too tightly at the connector.", "Leaving the PCIe latch unlocked so the card is half-seated."]
+    },
+    {
+      "id": "first-boot-bios", "name": "First Boot, BIOS & OS Install", "tier": 3, "requires": ["gpu-install"], "hours": 3,
+      "summary": "Power on, check the BIOS sees everything, update it if needed and install the operating system.",
+      "steps": ["Power on and enter BIOS with Delete or F2, then confirm the CPU, RAM amount and drives are all detected.", "Enable the XMP or EXPO profile so your RAM runs at its rated speed.", "Create an installer USB, boot from it and install Windows or Linux onto the SSD.", "Install chipset, GPU and network drivers from the manufacturer, then run Windows Update."],
+      "drills": ["Recreate the install from a blank drive in under 45 minutes.", "Check the BIOS hardware monitor and confirm fan speeds respond."],
+      "mastery": "You boot, enable XMP, install an OS and verify full RAM speed and GPU driver in a system information tool.",
+      "mistakes": ["Skipping XMP and running RAM at a slow default.", "Installing the OS with several drives connected and putting the boot loader on the wrong one.", "Using drivers from random download sites."]
+    },
+    {
+      "id": "cable-management", "name": "Cable Management & Airflow", "tier": 3, "requires": ["first-boot-bios"], "hours": 3,
+      "summary": "Route cables behind the tray and tidy the case so air flows freely and the build looks clean.",
+      "steps": ["Run the 24-pin, CPU and GPU cables through the back cut-outs and bundle them with Velcro ties.", "Plan intake fans at the front and bottom and exhaust at the rear and top for a positive-pressure airflow.", "Keep cable bundles clear of fan blades and GPU intake.", "Close up and check every fan spins in the right direction using the arrow on its frame."],
+      "drills": ["Redo one cable run until it is straight and hidden, timing yourself to under 10 minutes.", "Compare GPU temperature under a stress test before and after cable tidying."],
+      "mastery": "All cables are routed behind the tray with ties, no cable touches a fan, and the airflow path is intake front, exhaust rear.",
+      "mistakes": ["Pulling ties so tight they crush cable insulation.", "Putting every fan as an intake and trapping hot air.", "Blocking the GPU's intake with a cable bundle."]
+    },
+    {
+      "id": "stress-testing", "name": "Stress Testing & Benchmarks", "tier": 3, "requires": ["first-boot-bios"], "hours": 4,
+      "summary": "Prove the build is stable and cool before you trust it with real work.",
+      "steps": ["Run a memory test such as MemTest86 for at least 4 passes to detect RAM faults.", "Run a CPU load test such as Prime95 or Cinebench for 30 minutes while watching temperatures in HWiNFO.", "Run a GPU benchmark such as 3DMark or a looped game scene for 20 minutes and compare to published scores.", "Investigate any crash, thermal throttling or score more than 10 percent below typical."],
+      "drills": ["Log CPU and GPU peak temperatures and clocks across a 30 minute test in a spreadsheet.", "Compare your 3DMark score with 5 other public results for the same parts."],
+      "mastery": "Your PC completes 30 minutes of combined CPU and GPU load without a crash or throttling and scores within 5 percent of average for the same parts.",
+      "mistakes": ["Skipping memory testing and chasing random blue screens later.", "Ignoring temperatures above 90 C under load.", "Comparing scores to different settings and resolutions."]
+    },
+    {
+      "id": "fan-curves-undervolt", "name": "Fan Curves & Efficient Tuning", "tier": 3, "requires": ["stress-testing"], "hours": 5,
+      "summary": "Balance noise and temperature by shaping fan curves and trimming power draw.",
+      "steps": ["Set a custom fan curve in BIOS or software so fans stay quiet below 60 C and ramp smoothly above.", "Undervolt the GPU with a curve editor such as MSI Afterburner, lowering voltage at a fixed clock.", "Test each change for stability with a 20 minute loop before keeping it.", "Measure the noise in decibels from your seat before and after the changes."],
+      "drills": ["Create 3 fan profiles, silent, balanced and performance, and measure temperature for each.", "Find the lowest stable GPU voltage in 25 mV steps."],
+      "mastery": "You cut GPU power by at least 10 percent with under 3 percent lost performance, with fans quiet at idle and stable under load.",
+      "mistakes": ["Making huge fan curve jumps that cause pulsing noise.", "Declaring an undervolt stable after only a short test.", "Changing several settings at once."]
+    },
+    {
+      "id": "troubleshooting-pc", "name": "Troubleshooting a No-Boot PC", "tier": 4, "requires": ["stress-testing", "cable-management"], "hours": 8,
+      "summary": "Diagnose power, POST and display problems methodically, instead of replacing parts at random.",
+      "steps": ["Check the PSU switch, the wall socket and the 24-pin and CPU cables, then try the PSU paperclip test only with all devices disconnected.", "Read the motherboard debug LEDs or beep codes and look them up in the manual.", "Strip to minimum: CPU, one RAM stick, no GPU or drives, then add parts back one at a time.", "Swap known good parts when you can, and log each change and result."],
+      "drills": ["Deliberately unseat the RAM and then the GPU on a test build and time how long it takes to find each.", "Write a 10 step troubleshooting flowchart and test it on a friend's PC."],
+      "mastery": "You find and fix three different faults, a loose cable, a bad RAM seat and a wrong monitor port, using only a logical process.",
+      "mistakes": ["Changing many things at once so the real cause is lost.", "Assuming a part is dead before checking cables and seating.", "Doing the paperclip test with the PSU connected to components."]
+    },
+    {
+      "id": "custom-water-cooling", "name": "Liquid Cooling & Custom Loops", "tier": 4, "requires": ["fan-curves-undervolt", "cable-management"], "hours": 14,
+      "summary": "Build all-in-one coolers into the airflow plan, or design a custom hard-tube or soft-tube loop.",
+      "steps": ["Plan radiator position and pump height, with the pump never at the highest point and tubing free of kinks.", "Leak test the loop for 24 hours with the PC off and not connected to the main PSU, powering the pump only.", "Fill and bleed slowly, tilting the case to push out bubbles, and use only the manufacturer's recommended coolant.", "Check for leaks and temperature after the first hour and after the first week."],
+      "drills": ["Plan a loop layout on paper with component order and tube lengths, and have it reviewed.", "Run a 24 hour leak test and check all fittings with a paper towel."],
+      "mastery": "You complete a loop that passes a 24 hour leak test and keeps a CPU under load at least 10 C cooler than the stock air cooler.",
+      "mistakes": ["Skipping the leak test and powering up the whole PC.", "Mixing metals such as copper and aluminium and causing corrosion.", "Using tap water or random coolants."]
+    },
+    {
+      "id": "small-form-factor", "name": "Small Form Factor & Custom Builds", "tier": 4, "requires": ["fan-curves-undervolt", "compatibility-check"], "hours": 12,
+      "summary": "Work in tight cases where every millimetre, watt and cable length matters.",
+      "steps": ["Choose a mini-ITX case and check GPU thickness, cooler height and PSU form factor, such as SFX, against its limits.", "Pick a cooler and fans that fit the airflow path, and decide on a slim or low-profile option when needed.", "Order short or custom-sleeved cables and plan a build order, often fitting the PSU first.", "Thermally test with the case closed and tune fan curves to balance noise and temperature."],
+      "drills": ["Do a paper fit with printed dimensions of every part before ordering.", "Run a 30 minute stress test in the closed case and log the peak temperatures."],
+      "mastery": "You deliver a mini-ITX build where no part throttles under 30 minutes of combined load with the case closed.",
+      "mistakes": ["Buying a GPU that is a few millimetres too thick.", "Ignoring that SFF cases have little airflow headroom.", "Routing cables that block the main fans."]
+    },
+    {
+      "id": "build-for-others", "name": "Plan & Build for Other People", "tier": 5, "requires": ["troubleshooting-pc", "small-form-factor"], "hours": 20,
+      "summary": "Turn your skill into reliable builds for friends, family or clients with clear needs, budgets and support.",
+      "steps": ["Interview the owner about their uses, space, noise tolerance and budget, and write a short parts proposal.", "Offer two options at different price points and explain the trade-offs in plain language.", "Test the machine for 24 hours, then hand over with a short care and backup guide.", "Keep a log of parts, serial numbers and warranty dates for each build."],
+      "drills": ["Write 3 proposals for different people, with budgets, in under 2 hours each.", "Do a handover walkthrough with a non-technical friend."],
+      "mastery": "You complete a build for someone else on budget, with a 24 hour burn-in and written handover, and they run it for 3 months without a fault.",
+      "mistakes": ["Over-speccing instead of matching the real use.", "Skipping the burn-in before handing over.", "Giving no warranty or backup guidance."]
+    },
+    {
+      "id": "teach-pc-building", "name": "Teach & Publish Build Guides", "tier": 5, "requires": ["build-for-others", "custom-water-cooling"], "hours": 15,
+      "summary": "Show others how to build by running a live build session or publishing clear step-by-step guides.",
+      "steps": ["Write a build guide with a complete parts list, photos at each stage and a section on common faults.", "Run a live build with a first-timer, letting them do the hands-on steps while you coach.", "Update your guide when parts change and note real prices and tested compatibility.", "Collect questions and add them as an FAQ."],
+      "drills": ["Guide a first-time builder through a complete build in under 3 hours.", "Get 3 readers to follow your guide and note where they got stuck."],
+      "mastery": "A first-time builder follows your guide to a booting PC without your hands touching a part.",
+      "mistakes": ["Skipping steps that seem obvious to you.", "Letting your guide go out of date as parts change.", "Doing the hard parts for the learner."]
+    }
+  ]
+}

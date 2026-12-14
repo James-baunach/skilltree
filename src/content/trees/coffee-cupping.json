@@ -1,0 +1,120 @@
+{
+  "hobby": "coffee-cupping",
+  "nodes": [
+    {
+      "id": "cupping-setup", "name": "Cupping Table Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the standard cupping protocol: identical bowls, dose, water and timing, so differences come from the coffee and not your setup.",
+      "steps": ["Weigh 8.25 g of coffee per 150 ml bowl, a ratio close to the SCA standard of 55 g per litre.", "Grind all samples to a medium-coarse setting, about 70 percent passing a US 20 mesh sieve, just before you pour.", "Heat clean filtered water to about 93 C and pour it to the brim, wetting every ground evenly.", "Set a timer for four minutes and leave the crust untouched while it steeps."],
+      "drills": ["Set up three identical bowls of the same coffee and check the cupped dose varies by less than 0.1 g.", "Run the whole timing sequence five times with a stopwatch until it feels automatic."],
+      "mastery": "You can lay out a four-bowl cupping table, with correct dose, grind and water temperature, in under 15 minutes without notes.",
+      "mistakes": ["Grinding samples early so aromas fade before you smell them.", "Using tap water with strong chlorine or hardness, which masks flavour.", "Weighing doses by eye instead of on a scale.", "Using different bowl sizes so extraction differs between samples."],
+      "resources": [{ "title": "SCA Cupping Protocol", "kind": "site", "by": "Specialty Coffee Association" }]
+    },
+    {
+      "id": "break-and-slurp", "name": "Breaking the Crust and Slurping", "tier": 1, "requires": ["cupping-setup"], "hours": 2, "partyTrick": 5,
+      "summary": "Master the physical rhythm of cupping: smelling the crust, breaking it, skimming and slurping to spray coffee across your palate.",
+      "steps": ["At 4 minutes, lean in and push the crust back with the spoon three times while inhaling deeply each time.", "Skim the foam and floating grounds from each bowl with two spoons, rinsing the spoon in hot water between bowls.", "Wait until about 70 C, then slurp sharply from the spoon so the coffee aerates across your whole tongue.", "Spit or swallow consistently so your palate stays comparable from bowl to bowl."],
+      "drills": ["Practise slurping plain water from a spoon for 5 minutes until the sound is crisp and does not dribble.", "Break and smell the crust on three coffees, writing one word for each aroma you notice."],
+      "mastery": "You can break, skim and slurp a four-bowl table smoothly, with no spills and a rinse between every bowl.",
+      "mistakes": ["Slurping too gently so the coffee never aerates.", "Forgetting to rinse spoons, which carries flavour between bowls.", "Tasting while the coffee is scalding hot and burning your palate.", "Stirring the crust instead of breaking it, which releases aromas too early."]
+    },
+    {
+      "id": "flavour-vocabulary", "name": "Building a Flavour Vocabulary", "tier": 1, "requires": ["cupping-setup"], "hours": 3,
+      "summary": "Train your nose and memory to name what you taste, using a flavour wheel as a shared language with other tasters.",
+      "steps": ["Print the SCA Coffee Taster's Flavor Wheel and work from the centre outward, from fruity to berry to blueberry.", "Smell fresh fruit, spices, nuts and chocolate daily and attach a name to each aroma.", "Describe each coffee in three words before reading any bag notes, then compare.", "Keep a one-line note for every coffee you cup, so your vocabulary grows from real samples."],
+      "drills": ["Smell ten kitchen items blind with your eyes closed and name each one, aiming for at least seven correct.", "Describe one coffee using only wheel terms, three layers deep, and write it down."],
+      "mastery": "You can name five distinct flavour notes in a coffee and place each on the flavour wheel without checking the bag.",
+      "mistakes": ["Writing only vague words like good or strong.", "Reading the bag description first and then tasting what it says.", "Inventing flavours that are not truly present.", "Skipping aroma and only judging taste."],
+      "resources": [{ "title": "Coffee Taster's Flavor Wheel", "kind": "tool", "by": "Specialty Coffee Association" }]
+    },
+    {
+      "id": "basic-tastes", "name": "Acidity, Sweetness and Bitterness", "tier": 1, "requires": ["break-and-slurp"], "hours": 3,
+      "summary": "Recognise the basic tastes in coffee and learn to separate them: acidity is a quality, not a fault, and bitterness is not the same as body.",
+      "steps": ["Taste a sugar, citric acid, caffeine and salt solution side by side to calibrate your tongue.", "Cup a bright Kenyan or Ethiopian beside a low-acid Brazilian and describe the acidity difference.", "Notice sweetness as the coffee cools below 50 C, when it often becomes clearer.", "Separate sourness from bitterness by noting where on the tongue and how long each lingers."],
+      "drills": ["Make four solutions of citric acid at increasing strength and rank them correctly three times in a row.", "Cup two contrasting coffees daily for a week and write down which is brighter and which is sweeter."],
+      "mastery": "You can correctly rank three coffees from lowest to highest acidity in a blind test, twice in a row.",
+      "mistakes": ["Confusing sourness from under-extraction with pleasant acidity.", "Tasting only hot coffee and missing how flavour changes as it cools.", "Assuming dark roast means more bitter-tasting coffee only.", "Tasting too many samples without a water or cracker break."]
+    },
+    {
+      "id": "sca-scoring", "name": "SCA Scoring Basics", "tier": 2, "requires": ["flavour-vocabulary", "basic-tastes"], "hours": 6,
+      "summary": "Learn the ten attributes on the SCA cupping form and score coffees on the 6 to 10 scale that gives a final score out of 100.",
+      "steps": ["Learn the attributes: fragrance and aroma, flavour, aftertaste, acidity, body, balance, uniformity, clean cup, sweetness and overall.", "Score each attribute in quarter points, from 6.00 for good up to 9.75 for outstanding.", "Rate acidity and body for intensity and quality separately, since a strong acid is not automatically a high score.", "Add the scores and subtract defects to reach a total, with 80 or above counting as specialty grade."],
+      "drills": ["Score the same coffee on two separate days and aim to land within 1.5 points both times.", "Fill out the complete form for five different coffees and compare totals with a friend."],
+      "mastery": "You can score a coffee on a full SCA form and land within two points of a trained cupper's total on at least three of five coffees.",
+      "mistakes": ["Scoring everything between 7 and 8 and never using the full range.", "Letting the first impression set every attribute score.", "Ignoring uniformity and clean cup because they feel boring.", "Scoring what you like instead of what is well made."]
+    },
+    {
+      "id": "defects-and-taints", "name": "Spotting Defects and Taints", "tier": 2, "requires": ["sca-scoring"], "hours": 5,
+      "summary": "Identify common faults such as ferment, baggy, rioy, phenolic and quakers so you can tell a flawed cup from a merely unusual one.",
+      "steps": ["Learn the main defect families: sour or fermented, musty or baggy, rioy or medicinal, and green or grassy.", "Mark any cup with a taint as a defect and note whether it affects one cup or the whole lot.", "Compare a good cup against one with deliberately old, stale beans to feel the difference in sweetness and aroma.", "Practise spotting an odd bowl among five by smell alone, using the uniformity check."],
+      "drills": ["Do a triangle test with two same coffees and one different, 10 rounds, aiming for at least 8 correct.", "Cup a deliberately stale coffee and a fresh one and list three concrete differences."],
+      "mastery": "You can pick out the single defective cup in a five-bowl uniformity test in at least four of five attempts.",
+      "mistakes": ["Calling every unfamiliar flavour a defect.", "Blaming the coffee for a taint that came from dirty bowls or spoons.", "Tasting a defective cup too late and never noting it.", "Forgetting that natural process coffees can taste fermented by design in small amounts."]
+    },
+    {
+      "id": "origin-profiles", "name": "Origin and Process Profiles", "tier": 2, "requires": ["basic-tastes"], "hours": 6,
+      "summary": "Learn how origin, altitude, variety and processing shape the cup, so you can taste Ethiopia, Colombia and Sumatra as different places.",
+      "steps": ["Cup a washed Ethiopian, a Colombian and a Sumatran side by side and write the key difference for each.", "Compare washed, natural and honey process lots of the same farm if you can find them.", "Learn the effect of altitude: higher grown beans are denser and tend to show more acidity.", "Read the farm, variety and process on each bag, then predict the flavour before tasting."],
+      "drills": ["Cup three origins weekly for four weeks and write one signature note per origin.", "Predict the origin of two blind samples from three choices and check your guess."],
+      "mastery": "You can correctly identify washed versus natural process in a blind pair in at least four of five attempts.",
+      "mistakes": ["Assuming one origin always tastes the same year to year.", "Ignoring variety and process and crediting everything to country.", "Comparing coffees roasted to very different levels.", "Trusting marketing descriptions instead of your own cup."]
+    },
+    {
+      "id": "roast-level-cupping", "name": "Cupping Across Roast Levels", "tier": 2, "requires": ["sca-scoring"], "hours": 5,
+      "summary": "Learn how roast level changes sweetness, acidity and body, and how to judge a roast fairly on a cupping table.",
+      "steps": ["Cup the same bean roasted light, medium and dark and list what rises and falls with each.", "Check roast colour with an Agtron score or a simple colour card, aiming for about 58 to 63 for cupping roast.", "Notice roast flaws such as baked, scorched and underdeveloped, which taste flat, ashy or grassy.", "Rest cupping samples 8 to 24 hours after roasting and no more than 24 hours before cupping."],
+      "drills": ["Cup one coffee at three roast levels and write which attribute changed most.", "Try four roast samples blind and rank them from lightest to darkest in under 10 minutes."],
+      "mastery": "You can rank four roast levels of one coffee from light to dark in a blind cupping, and name one flaw per roast.",
+      "mistakes": ["Judging a coffee only by its roast and not its origin.", "Cupping coffee that is too fresh and still releasing gas.", "Cupping samples roasted at different ages as if they were equal.", "Mistaking smoky dark roast flavour for complexity."]
+    },
+    {
+      "id": "blind-triangulation", "name": "Blind Cupping and Triangulation", "tier": 3, "requires": ["defects-and-taints", "origin-profiles"], "hours": 10,
+      "summary": "Remove bias by cupping blind, so your scores reflect the liquid and not the price, label or story.",
+      "steps": ["Have a friend code the bowls with random numbers and keep the key hidden until scoring is done.", "Run triangulation sets: three cups where two match, and pick the odd one out.", "Score coffees before you hear any price or origin story, and lock your scores in writing.", "Review scores against the key, then taste again to understand each surprise."],
+      "drills": ["Complete 20 triangle tests across four sessions, aiming for 80 percent correct.", "Blind cup six coffees of two origins and sort them into groups without labels."],
+      "mastery": "You can score 80 percent or better on 20 triangulation sets and hold your score to within one point on a repeat cup.",
+      "mistakes": ["Peeking at labels or bag sizes while tasting.", "Changing scores after the reveal.", "Cupping too many triangles in one sitting and fatiguing your palate.", "Talking out loud before everybody has scored."]
+    },
+    {
+      "id": "sample-roast-prep", "name": "Sample Roasting and Lot Preparation", "tier": 3, "requires": ["roast-level-cupping"], "hours": 8,
+      "summary": "Prepare fair cupping samples from green coffee by roasting small batches consistently, because a sloppy roast ruins a good lot.",
+      "steps": ["Roast 100 to 150 g green samples on a small sample roaster in 8 to 10 minutes to a light-medium colour.", "Log charge temperature, first crack time and drop temperature for every sample roast.", "Rest the coffee for 8 to 24 hours and cup it within 24 hours of roasting for consistency.", "Roast each lot in duplicate or triplicate so you can check bowl uniformity."],
+      "drills": ["Roast the same green coffee three times and aim for colour readings within 2 Agtron points.", "Roast and cup a four-lot flight and log one-line notes per lot."],
+      "mastery": "You can roast three sample batches of one coffee with Agtron readings within 2 points of each other and cup them as a uniform set.",
+      "mistakes": ["Using different roast times for different lots, then comparing them.", "Roasting too dark and hiding origin character.", "Failing to log the roast, so results cannot be repeated.", "Overloading a small roaster and scorching beans."]
+    },
+    {
+      "id": "calibration-sessions", "name": "Calibration with Other Tasters", "tier": 3, "requires": ["blind-triangulation"], "hours": 8,
+      "summary": "Cup with a group, compare scores openly and align your judgement with other tasters, which is how professional cupping panels work.",
+      "steps": ["Cup the same set alone first, write scores, then discuss attribute by attribute without changing your numbers.", "Note where your scores differ by more than 1 point and ask the group what they tasted.", "Agree shared descriptors for common reference coffees, such as a low-acid Brazilian and a bright Kenyan.", "Rotate who leads the table and who writes the consensus notes."],
+      "drills": ["Join or host a cupping at least twice a month for three months and track your score gap to the group average.", "Pick one reference coffee and cup it every week to keep your scale steady."],
+      "mastery": "Your scores sit within one point of the group average on at least 8 of 10 attributes across five consecutive cuppings.",
+      "mistakes": ["Adjusting your scores to match the loudest person.", "Skipping the silent first pass and being swayed by others.", "Treating disagreement as a mistake when it can be real palate difference.", "Never revisiting a reference coffee to keep your scale stable."]
+    },
+    {
+      "id": "cupping-lead", "name": "Leading a Public Cupping", "tier": 4, "requires": ["calibration-sessions", "sample-roast-prep"], "hours": 12,
+      "summary": "Host a cupping for beginners, with clear flights, a calm tempo and explanations, and teach tasting without making it feel like an exam.",
+      "steps": ["Build a flight of 4 to 6 coffees with a clear contrast, such as origin, process or roast, so people can taste the difference.", "Prepare handouts with a flavour wheel and a short scoring guide, and write a one-line brief for each coffee.", "Guide the group through each step out loud: smell, break, skim and slurp, then pause for questions.", "Collect notes from every guest and close by revealing origins and farms for the table to compare."],
+      "drills": ["Run a mock cupping for three friends and ask for written feedback on pace and clarity.", "Time a full table from setup to reveal and aim to finish in about 60 minutes."],
+      "mastery": "You can host a six-coffee public cupping for ten guests that finishes on time and leaves a clear majority able to name the key difference between flights.",
+      "mistakes": ["Overloading beginners with ten coffees in one sitting.", "Using jargon without explaining it.", "Revealing the coffees before guests have written notes.", "Running over time so late bowls are cold and flat."]
+    },
+    {
+      "id": "q-grader-prep", "name": "Q Grader Preparation", "tier": 4, "requires": ["calibration-sessions", "defects-and-taints"], "hours": 40,
+      "summary": "Prepare for the Coffee Quality Institute Q Grader exam, the recognised professional certification for grading arabica coffee.",
+      "steps": ["Study the CQI Q Arabica Grader course outline, which covers green grading, roast ID, cupping, sensory skills and acid ID.", "Practise the 20 tests: triangulation, olfactory identification of 36 aromas, and organic acid matching.", "Grade green coffee samples by defect count, using primary and secondary defects on a 350 g sample.", "Cup at speed, calibrating with a certified Q Grader, and aim for scores within one point of group averages."],
+      "drills": ["Do daily 10-minute aroma identification with a 36-aroma kit for six weeks.", "Complete 50 triangulation sets with a score of at least 80 percent correct."],
+      "mastery": "You can pass a mock Q exam, scoring above 80 on the cupping calibration and at least 5 of 6 on the roast identification test.",
+      "mistakes": ["Starting the course before your basic cupping is steady.", "Neglecting green grading while only practising cupping.", "Not training the 36 aromas until the last week.", "Cramming sensory skills, when they need repeated short sessions."],
+      "resources": [{ "title": "Coffee Quality Institute", "kind": "site", "by": "Coffee Quality Institute", "url": "https://www.coffeeinstitute.org" }]
+    },
+    {
+      "id": "cupping-judge", "name": "Competition Judging and Lot Selection", "tier": 5, "requires": ["cupping-lead", "q-grader-prep"], "hours": 60,
+      "summary": "Judge competitions or select lots for a roaster or importer, applying calibrated scores to decisions with real money and reputations behind them.",
+      "steps": ["Join a cupping panel for a regional barista or Cup of Excellence style competition as a trainee or scribe.", "Cup 80 to 100 samples across multiple days while managing palate fatigue with rest breaks and water.", "Write defensible scorecards with notes that a producer can use to improve the next harvest.", "Build a buying shortlist by cupping fresh arrivals blind and reporting the price-to-quality ratio of each lot."],
+      "drills": ["Cup 30 samples in one day, resting every 8 bowls, and compare the final scores with the first.", "Write a one-page feedback report to a producer for a lot scored 82 or lower."],
+      "mastery": "You can judge a full competition flight and agree within one point of the head judge on at least 80 percent of scores.",
+      "mistakes": ["Letting fatigue lower scores late in a long session.", "Favouring a familiar origin or producer.", "Giving feedback that names problems but not solutions.", "Skipping calibration before the competition begins."]
+    }
+  ]
+}

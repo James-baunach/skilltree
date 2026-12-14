@@ -1,0 +1,117 @@
+{
+  "hobby": "weaving",
+  "nodes": [
+    {
+      "id": "loom-types-terms", "name": "Looms and Weaving Vocabulary", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the parts of a loom and the words warp, weft, shed and selvedge so every tutorial makes sense.",
+      "steps": ["Identify warp as the lengthwise threads held under tension and weft as the crosswise threads you weave through them.", "Compare a frame loom, rigid heddle loom and floor loom, noting how each makes a shed.", "Pick a smooth, firm yarn such as cotton or wool at about worsted weight for your first warp.", "Label the parts of your loom: beams, heddle, reed or comb and shuttle."],
+      "drills": ["Draw a diagram of your loom and label ten parts without looking at notes.", "Hold three yarns and decide which is suitable as warp by pulling hard on each."],
+      "mastery": "You can explain warp, weft, shed and selvedge to a friend and point to each on your own loom.",
+      "mistakes": ["Choosing fluffy or stretchy yarn as warp.", "Mixing up warp and weft when reading patterns.", "Buying a large floor loom before trying a small one."]
+    },
+    {
+      "id": "warping-frame", "name": "Warping a Frame or Rigid Heddle Loom", "tier": 1, "requires": ["loom-types-terms"], "hours": 3,
+      "summary": "Putting the warp on the loom with even tension is the most important setup skill in weaving.",
+      "steps": ["Calculate warp width as ends per inch times width, for example 10 epi times 6 inches is 60 ends.", "Wind warp around the loom, tying off with a slip knot or tied bow so tension can be adjusted.", "Check every thread is the same tightness by running your palm across the warp.", "Insert a stick or card at the base as a spacer and to hold the weft lines."],
+      "drills": ["Warp a small frame loom with 30 threads, aiming for equal tension.", "Re-warp the same loom a second time in half the time."],
+      "mastery": "You can warp a loom with 40 or more ends so that the whole warp has an even, firm tension with no loose threads.",
+      "mistakes": ["Winding warp too loosely and getting a baggy weave.", "Tying a knot that cannot be undone.", "Skipping a thread or crossing two ends."]
+    },
+    {
+      "id": "plain-weave-selvedge", "name": "Plain Weave and Clean Selvedges", "tier": 1, "requires": ["warping-frame"], "hours": 4,
+      "summary": "Plain weave, over one and under one, is the base of nearly all cloth, and neat edges show care.",
+      "steps": ["Weave over-under across the warp, then back under-over on the next row.", "Lay the weft in at a gentle angle, called bubbling, so it does not pull the edges in.", "Beat gently with a fork or comb until the warp is just covered.", "Check the width every 2 cm and keep it constant."],
+      "drills": ["Weave a 15 cm sampler in plain weave and measure width at five points.", "Weave three rows with weft tight and three with it loose to see the difference."],
+      "mastery": "You can weave 20 cm of plain weave with straight selvedges that vary less than 3 mm in width.",
+      "mistakes": ["Pulling the weft tight so the piece narrows.", "Beating too hard and making the cloth stiff.", "Skipping bubbling and getting wavy edges."]
+    },
+    {
+      "id": "color-stripes", "name": "Colour, Stripes and Joining Wefts", "tier": 1, "requires": ["plain-weave-selvedge"], "hours": 3, "partyTrick": 15,
+      "summary": "Changing weft colours and joining new yarn invisibly lets you make stripes, checks and bands.",
+      "steps": ["Weave a few rows in colour A, then overlap tails with colour B within the same shed.", "Leave tails about 5 cm and weave them in once the piece is off the loom.", "Plan stripes by weaving widths of 1 cm, 2 cm and 4 cm to see proportion.", "Alternate two colours in the warp and weft to get a plaid effect."],
+      "drills": ["Weave a sampler with five stripes of different widths, joining each one cleanly.", "Weave a 10 cm square of checks using two warp and two weft colours."],
+      "mastery": "You can weave a striped cloth of five colour changes where joins are hidden and edges stay straight.",
+      "mistakes": ["Knotting new yarn in the middle of the shed.", "Leaving tails too short so they pull out.", "Choosing colours of identical value so the stripes vanish."]
+    },
+    {
+      "id": "twill-basketweave", "name": "Twill, Basketweave and Rib Patterns", "tier": 2, "requires": ["color-stripes"], "hours": 6,
+      "summary": "Changing which threads you lift or skip creates new structures with different drape and texture.",
+      "steps": ["On a rigid heddle loom, weave basketweave by repeating each pick twice in the same shed.", "On a frame loom or with a pick-up stick, weave 2 over 2 under twill, shifting one thread each row.", "Weave a rib by using two thicker warps or wefts as a pair.", "Take notes on each structure with a swatch and the draft."],
+      "drills": ["Weave a 15 cm sampler with four structures: plain, basketweave, rib and twill.", "Weave the same twill in a thick and a thin yarn to compare drape."],
+      "mastery": "You can weave a 20 cm swatch of 2/2 twill with a clear diagonal and consistent beat.",
+      "mistakes": ["Losing the twill sequence halfway.", "Using weft too thick for the warp spacing.", "Not recording the pattern so you cannot repeat it."]
+    },
+    {
+      "id": "pick-up-sticks", "name": "Pick-Up Sticks and Supplementary Patterns", "tier": 2, "requires": ["twill-basketweave"], "hours": 6,
+      "summary": "A pick-up stick lets you lift chosen threads by hand to make patterns beyond what the heddle gives you.",
+      "steps": ["Open a shed with the heddle up, then use a flat stick to pick up selected threads with your fingers.", "Weave a row with the stick turned on edge to open that pattern shed.", "Chart your design on graph paper with each square as one warp thread.", "Alternate pattern picks with plain weave ground picks for stability."],
+      "drills": ["Weave a 10-thread diamond motif using pick-up, repeating it three times.", "Weave a sampler of three motifs, each with a chart beside it."],
+      "mastery": "You can weave a charted pick-up motif of at least 12 threads wide with no stray picks.",
+      "mistakes": ["Picking the wrong thread and not noticing until later.", "Forgetting the ground pick row between motifs.", "Using thin warp that cuts under strain."]
+    },
+    {
+      "id": "rya-soumak-textures", "name": "Textured Weft: Rya, Soumak and Twining", "tier": 2, "requires": ["color-stripes"], "hours": 5,
+      "summary": "Rya knots, soumak wrapping and twining add raised texture and strong lines to wall hangings and rugs.",
+      "steps": ["Tie rya knots by looping 12 cm lengths of yarn around two warp threads and pulling the tails down.", "Work soumak by wrapping the weft around each warp group in a diagonal, then stacking rows to form a braid.", "Twine with two wefts twisting around each other between warps for a firm edge or border.", "Beat each textured row down gently so it does not distort the width."],
+      "drills": ["Weave a 15 cm sampler with two rows each of rya, soumak and twining.", "Tie 20 rya knots at equal length and trim them with a ruler."],
+      "mastery": "You can weave a sampler of rya, soumak and twining with even texture and edges that stay within 3 mm of the starting width.",
+      "mistakes": ["Pulling soumak wraps tight and narrowing the piece.", "Cutting rya tails before the row is secured.", "Mixing wrap directions within one soumak row."]
+    },
+    {
+      "id": "finishing-hemstitch", "name": "Finishing, Hemstitching and Fringes", "tier": 2, "requires": ["plain-weave-selvedge"], "hours": 4,
+      "summary": "Proper finishing keeps your cloth from unravelling and decides how professional it looks.",
+      "steps": ["Weave a few rows of waste yarn at the beginning and end of the piece, then secure with hemstitching.", "Hemstitch by bundling four threads together and tying them with a needle thread.", "Twist fringe in groups or tie overhand knots near the cloth edge.", "Wash the finished piece in warm water to full the yarn and press flat."],
+      "drills": ["Hemstitch both ends of a 20 cm sampler with groups of four threads.", "Wet-finish a swatch and measure shrinkage in width and length."],
+      "mastery": "You can finish a cloth with hemstitched edges and a fringe that stays put after washing.",
+      "mistakes": ["Cutting the cloth off the loom before securing ends.", "Making knots uneven so the fringe looks messy.", "Skipping wet finishing and getting stiff cloth."]
+    },
+    {
+      "id": "tapestry-techniques", "name": "Tapestry Techniques", "tier": 3, "requires": ["finishing-hemstitch", "color-stripes"], "hours": 10,
+      "summary": "Tapestry weaves colour areas with discontinuous weft, letting you draw pictures and shapes in cloth.",
+      "steps": ["Weave small blocks of colour using a bobbin for each area rather than a full-width weft.", "Join colour areas using interlocking, dovetailing or a slit, and note the look of each.", "Weave shapes such as triangles by stepping one warp at a time.", "Tape a cartoon behind the warp as a guide."],
+      "drills": ["Weave a 10 cm sampler with slit, dovetail and interlock joins.", "Weave a simple triangle motif at 45 degrees."],
+      "mastery": "You can weave a 20 cm tapestry with at least three colour areas and tidy joins that do not gap.",
+      "mistakes": ["Leaving long slits that weaken the cloth.", "Pulling weft tight and narrowing the tapestry.", "Not drawing a cartoon, so shapes drift."]
+    },
+    {
+      "id": "reading-drafts", "name": "Reading Weaving Drafts", "tier": 3, "requires": ["pick-up-sticks", "twill-basketweave"], "hours": 6,
+      "summary": "Drafts describe threading, tie-up and treadling, and reading them opens the door to hundreds of patterns.",
+      "steps": ["Learn the four parts of a draft: threading, tie-up, treadling and drawdown.", "Read a simple 4-shaft twill draft and trace which shafts rise on each pick.", "Draw a drawdown for a point twill on graph paper.", "Use free software such as WeaveIt or Fiberworks to confirm your drawdown."],
+      "drills": ["Hand-draw three drawdowns, one each for plain weave, twill and basket weave.", "Pick one draft from a book and weave a 15 cm sample from it."],
+      "mastery": "You can read a 4-shaft draft and predict the pattern before weaving, then match it in a sample.",
+      "mistakes": ["Mixing up threading rows and treadling columns.", "Skipping the drawdown and relying on guesswork.", "Using the wrong sett for the yarn in the draft."]
+    },
+    {
+      "id": "sett-yardage", "name": "Sett, Yardage and Project Planning", "tier": 3, "requires": ["reading-drafts"], "hours": 6,
+      "summary": "Choosing the right sett and calculating yardage prevents wasted warp and cloth that is too stiff or too loose.",
+      "steps": ["Wrap yarn around a ruler for 1 inch and divide by two to estimate plain weave sett.", "Add shrinkage and take-up, usually 10 to 15 percent, to the length you need.", "Calculate warp ends times warp length to find total yardage.", "Warp a short sample first to check handle and width."],
+      "drills": ["Calculate sett, ends and yardage for a 25 cm wide, 150 cm long scarf.", "Weave a 15 cm sample, wet-finish it and compare to the prediction."],
+      "mastery": "You can plan a scarf and weave one within 5 percent of your planned finished width and length.",
+      "mistakes": ["Skipping the sample and discovering stiff cloth too late.", "Forgetting loom waste when calculating length.", "Using one sett for every yarn."]
+    },
+    {
+      "id": "multi-shaft-floor", "name": "Floor Loom Warping and Treadling", "tier": 4, "requires": ["sett-yardage"], "hours": 14,
+      "summary": "A multi-shaft floor loom offers many more structures, but needs careful warping, threading and tie-up.",
+      "steps": ["Wind a warp on a warping board, keeping the cross to preserve thread order.", "Sley the reed, thread the heddles in draft order and tie on to the front beam.", "Tie up the treadles according to the draft and test every shed before weaving.", "Weave in rhythm: shed, throw, beat, change shed."],
+      "drills": ["Warp a 4-shaft loom with 100 ends and weave 1 metre of point twill.", "Check each shed for crossed threads before every new pattern."],
+      "mastery": "You can dress a 4-shaft loom unaided and weave a metre of cloth with no threading errors.",
+      "mistakes": ["Losing the cross while winding the warp.", "Threading a heddle out of sequence and not checking.", "Beating on an open shed and distorting the cloth."]
+    },
+    {
+      "id": "complex-structures", "name": "Complex Structures: Overshot, Double Weave and Lace", "tier": 4, "requires": ["multi-shaft-floor", "tapestry-techniques"], "hours": 16,
+      "summary": "Advanced structures such as overshot, double weave and huck lace build cloth with layered, textured or open designs.",
+      "steps": ["Weave overshot with a fine tabby ground and a thicker pattern weft, alternating each pick.", "Weave double weave on four shafts to make two layers that can be joined or separated.", "Weave huck lace using floats and watch float length to avoid snagging.", "Wet-finish each sample and record the effect."],
+      "drills": ["Weave a 20 cm sampler of overshot, double weave and huck, each with notes.", "Weave a two-layer pouch with a joined edge."],
+      "mastery": "You can weave a sample set of three complex structures with clean pattern, correct floats and recorded drafts.",
+      "mistakes": ["Allowing floats to grow too long and snag.", "Dropping the tabby between pattern picks.", "Using yarn too thick for the structure."]
+    },
+    {
+      "id": "original-cloth", "name": "Designing and Exhibiting Original Cloth", "tier": 5, "requires": ["complex-structures"], "hours": 30,
+      "summary": "Master weavers design their own drafts and finished pieces, document them, share them and show work in juried exhibitions.",
+      "steps": ["Develop a concept with sketches, a colour palette and a draft you wrote yourself.", "Weave a full-size piece, such as a throw of 120 by 150 cm, with consistent beat and edges.", "Document the project with draft, sett, yarn lot numbers and finishing details.", "Apply to a guild exhibit or juried show with a statement and photographs."],
+      "drills": ["Weave and finish a piece from your own draft, then give it to a stranger for critique.", "Teach a beginner to warp a rigid heddle loom in one session."],
+      "mastery": "You can design, weave, finish and exhibit a full-size original cloth, documented so someone else can reproduce it.",
+      "mistakes": ["Skipping documentation and losing the draft.", "Overloading one piece with too many techniques.", "Submitting to shows without good photographs."]
+    }
+  ]
+}

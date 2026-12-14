@@ -1,0 +1,125 @@
+{
+  "hobby": "backgammon",
+  "nodes": [
+    {
+      "id": "board-setup-movement", "name": "Board, Setup & Movement", "tier": 1, "requires": [], "hours": 1, "partyTrick": 5,
+      "summary": "Learn the 24 points, the starting position and the direction each colour travels, so every later idea has a map to sit on.",
+      "steps": ["Set the board with two checkers on your 24-point, five on your 13-point, three on your 8-point and five on your 6-point.", "Number the points from your own home board: your 1-point is your last point, and your opponent's 24-point is the same spot.", "Move each die separately: you may use one checker for both dice, or one checker per die, as long as each landing point is legal.", "Learn that you can land on empty points, your own points or a point holding a single enemy checker, but never on a point with two or more."],
+      "drills": ["Set up the board from memory 5 times, naming every point number aloud as you place the stack.", "Roll 20 times and say every legal move for each roll before moving anything."],
+      "mastery": "You set up the board in under 60 seconds and play a whole game against a friend without a single illegal move.",
+      "mistakes": ["Counting your opponent's point numbers instead of your own.", "Moving a checker with one die and forgetting the second die must be played if any legal move exists.", "Setting up the board mirrored the wrong way so both players travel the same direction."]
+    },
+    {
+      "id": "hitting-the-bar", "name": "Hitting, the Bar & Entering", "tier": 1, "requires": ["board-setup-movement"], "hours": 1.5,
+      "summary": "A lone checker, called a blot, can be hit and sent to the bar. Understanding hits and re-entry is the core tactical tension of the game.",
+      "steps": ["Hit a blot by landing exactly on it with either die or with the combined total; the hit checker goes to the middle bar.", "Enter from the bar into your opponent's home board: a roll of 1 enters on their 24-point side, a 6 enters on their 6-point.", "Remember you cannot move any other checker until every one of your checkers has entered from the bar.", "If both entry points are blocked by made points, you lose that turn completely, which is called dancing."],
+      "drills": ["Play 10 short positions where you have one blot and your opponent has a checker 6 pips away, and note whether you can be hit.", "Practice entering from the bar against boards with 1, 2, 3 and 4 points closed, noting which numbers work."],
+      "mastery": "You instantly name which entry numbers work against any board and correctly count how many rolls hit a blot at a given distance.",
+      "mistakes": ["Trying to move other checkers while one is still on the bar.", "Forgetting that a point with two enemy checkers blocks entry.", "Leaving blots in front of enemy builders for no gain."]
+    },
+    {
+      "id": "points-and-blocking", "name": "Making Points & Blocking", "tier": 1, "requires": ["hitting-the-bar"], "hours": 2,
+      "summary": "Two or more checkers on a point make it safe and block your opponent. Building points in front of enemy checkers is the main plan of most games.",
+      "steps": ["Pair up checkers on one point to make it safe; two checkers are enough, extra checkers there are spares.", "Prioritise your 6-point, 5-point, 4-point and bar point (7-point) because they block the most useful enemy rolls.", "Bring builders, single checkers aimed at a point, to within 1 to 6 pips of the spot you want to make.", "Aim for three or more consecutive points, which form a prime that is hard to escape."],
+      "drills": ["Play 5 games against a bot using only the goal of making your 5-point and 4-point as early as possible.", "Set up 8 opening positions and count how many rolls make a new point for you."],
+      "mastery": "In 3 out of 5 games you make at least three home-board or bar points before your opponent does.",
+      "mistakes": ["Stacking five checkers on one point and leaving the rest bare.", "Making low-value points like your 2-point too early.", "Running every checker home and giving up on blocking."]
+    },
+    {
+      "id": "bearing-in-and-off", "name": "Bearing In & Bearing Off", "tier": 1, "requires": ["points-and-blocking"], "hours": 2,
+      "summary": "You win by getting all 15 checkers home and then off the board first. Efficient bear-in and bear-off turns a won race into an actual win.",
+      "steps": ["Bring all checkers into your six home points, then remove checkers with exact rolls or the highest checker if the roll is larger.", "When a die is larger than your highest occupied point, take a checker off from that highest point.", "Keep your points spread so each roll takes a checker off, instead of wasting pips moving inside the board.", "If you are hit during the bear-off, enter against the opponent's board and race home again."],
+      "drills": ["Bear off 15 checkers from a standard stack 10 times and record the average number of rolls.", "Play out 5 contact bear-offs where you leave one blot, and study how often it is hit."],
+      "mastery": "You finish a bear-off from the standard start position in under 9 rolls on average over 10 trials.",
+      "mistakes": ["Moving a checker down inside the board when a bear-off move was available.", "Leaving gaps on high points that later cause wasted pips.", "Panicking and abandoning a good bear-off to hit a blot."]
+    },
+    {
+      "id": "pip-count-and-racing", "name": "Pip Count & Racing", "tier": 2, "requires": ["bearing-in-and-off"], "hours": 5, "partyTrick": 5,
+      "summary": "Counting pips tells you who is ahead in a race, and that single number drives every decision about whether to run or fight.",
+      "steps": ["Count pips by multiplying each checker's point number by the number of checkers there, then sum the 15 checkers.", "Start position is 167 pips for each side; track the count after every turn so you always know the lead.", "Learn that an 8 percent lead (around 10 pips at 120) is enough to make racing your plan.", "Practise the quick method: count your pips in chunks of the home board, outer board and bar side."],
+      "drills": ["Count the pip total of 20 random positions in under 30 seconds each, checking with a pip counter app.", "Track the count at every move in 5 full games, noting when the lead changed hands."],
+      "mastery": "You count a mid-game position to within 2 pips in under 30 seconds and say whether to race or hold.",
+      "mistakes": ["Counting from the wrong end of the board.", "Ignoring the roll your opponent will get next when you decide to run.", "Stopping the count updates and playing by feel."]
+    },
+    {
+      "id": "opening-rolls", "name": "Opening Rolls", "tier": 2, "requires": ["points-and-blocking"], "hours": 5,
+      "summary": "Each of the 15 distinct opening rolls has a known best play. Learning them gives you a strong start and saves thinking time.",
+      "steps": ["Memorise the standard 3-1 play (make your 5-point) and 4-2 (make your 4-point) first, because they build points straight away.", "Learn 6-1 (make the bar point), 5-3 (make the 3-point) and 6-5 (run the back checker, called Lover's Leap).", "Study the 2-1, 4-1 and 5-2 plays where a split of the back checkers or a slot is best, with their risks.", "Learn what changes when the opponent replies with a hit, and when to hit loose in return."],
+      "drills": ["Quiz yourself on all 15 rolls using flash cards until you answer each in under 5 seconds.", "Play 20 games with a bot and compare every opening against its recommended move."],
+      "mastery": "You play all 15 opening rolls correctly from memory with no hesitation in a 15-question quiz.",
+      "mistakes": ["Slotting your 5-point every time without checking the opponent's reply.", "Running with every 6-x roll even when it leaves a blot behind.", "Never splitting the back checkers and getting primed."]
+    },
+    {
+      "id": "probability-of-hits", "name": "Hit Probability & Safe Plays", "tier": 2, "requires": ["pip-count-and-racing"], "hours": 6,
+      "summary": "Out of 36 rolls, how many hit your blot depends on its distance and which points are blocked. Knowing these odds lets you choose safe plays confidently.",
+      "steps": ["Learn the direct shot rule: a blot 1 to 6 pips away is hit by 11 to 17 rolls depending on distance, with 6 away being 17.", "Learn indirect shots: 7 to 12 pips away require combination numbers and are hit far less often, 6 or fewer rolls for 10 and up.", "Subtract rolls where the intermediate landing point is blocked by your made points.", "When two choices expose a blot, pick the one with fewer hitting rolls, unless the extra risk wins a point."],
+      "drills": ["Calculate the hit count for 25 blot positions and compare with a bot's evaluation.", "Memorise the table: 1 away 11, 2 away 12, 3 away 14, 4 away 15, 5 away 15, 6 away 17."],
+      "mastery": "You state the exact number of hitting rolls for any blot at any distance in under 10 seconds for 10 test positions.",
+      "mistakes": ["Counting only the single-die shots and missing combinations.", "Forgetting that a blocked intermediate point removes a combination.", "Always playing safe even when a bold play wins a point."]
+    },
+    {
+      "id": "doubling-cube-basics", "name": "Doubling Cube Basics", "tier": 2, "requires": ["pip-count-and-racing"], "hours": 5,
+      "summary": "The doubling cube turns backgammon into a game of equity. Know when to offer, when to take and when to pass.",
+      "steps": ["Learn the rules: a double raises the stakes by a factor of two and only the player who accepted it can redouble.", "Use the 25 percent rule: take a double if you have at least 25 percent chance to win, otherwise pass.", "Learn the Cube Basics: double when you are ahead and the position is volatile, before a big swing makes your opponent pass.", "Distinguish no double, double and take, double and pass, and too good to double when you want to play for a gammon."],
+      "drills": ["Run 20 positions from a cube quiz and state double or no double, and take or pass, for each.", "Play 5 money games with a bot using the cube, and note every missed double."],
+      "mastery": "You pass the correct take-or-pass decision in 16 of 20 standard cube positions drawn from a reference book.",
+      "mistakes": ["Doubling too early when the position is not volatile.", "Refusing every double because losing points feels bad.", "Forgetting to double when a roll of the dice could wipe out your lead."]
+    },
+    {
+      "id": "priming-and-holding", "name": "Priming & Holding Games", "tier": 3, "requires": ["opening-rolls", "probability-of-hits"], "hours": 10,
+      "summary": "Two strategic plans for the midgame: build a wall of consecutive points to trap the enemy, or hold an anchor on his side to wait for a late shot.",
+      "steps": ["Build a prime of 4 to 6 consecutive points, then walk it forward by moving the rear points to the front.", "Trap the enemy back checkers behind the prime, and escape your own back checkers before the enemy builds a block.", "Hold a strong anchor such as the 20-point or bar point when you are behind in the race, to wait for a late shot.", "Time your plays: count spare pips so you do not have to break your prime or anchor before the opponent breaks first."],
+      "drills": ["Play 10 priming positions against a bot until you trap a back checker 6 out of 10 times.", "Study 8 holding-game positions and count timing as the pip difference after the opponent's wastage."],
+      "mastery": "In a 10-game session you complete a 5-point prime at least twice and win at least one game from a holding position.",
+      "mistakes": ["Breaking the prime too soon to chase a hit.", "Keeping a holding game with no timing and crunching the board.", "Moving the prime forward leaving blots for easy shots."]
+    },
+    {
+      "id": "back-games-and-gammons", "name": "Back Games & Gammon Play", "tier": 3, "requires": ["priming-and-holding", "doubling-cube-basics"], "hours": 8,
+      "summary": "When far behind, a back game with two anchors aims for a late shot. Gammons, wins by 2 points, change how aggressive you should be.",
+      "steps": ["Hold two anchors on your opponent's side, such as the 1-point and 3-point, or the 2-point and 3-point.", "Keep timing: you must be able to wait for a shot without having to break your own board.", "Learn that a gammon wins double stakes, so you attack when the enemy has checkers trapped.", "Evaluate whether to play for a gammon or save a sure single win with a cautious bear-off."],
+      "drills": ["Set up 6 back-game positions and count the timing for each, noting good and bad ones.", "Review 10 games that ended in a gammon and note which choices increased the gammon chance."],
+      "mastery": "You correctly pick between a back game and a simple race or hold in 8 of 10 test positions.",
+      "mistakes": ["Choosing a back game when timing is already bad.", "Playing all-out for a gammon with no safety margin.", "Breaking the anchors too early in the endgame."]
+    },
+    {
+      "id": "bot-analysis", "name": "Error Analysis with a Bot", "tier": 3, "requires": ["opening-rolls", "doubling-cube-basics"], "hours": 10,
+      "summary": "Use a strong analysis engine like GNU Backgammon or XG to find your biggest leaks. Reviewing your own games is the fastest route to Expert.",
+      "steps": ["Install GNU Backgammon and play 10 games against its 2-ply setting, saving each match file.", "Run an analysis and sort errors by equity loss, focusing on checker plays above 0.080 and cube errors above 0.100.", "Group your mistakes into categories: bad cube decisions, missed priming plays, and bad blot exposure.", "Play the same position again on a fresh board to confirm that you now find the best move."],
+      "drills": ["Analyse 20 of your games and record your average error rate per move for each.", "Spend 30 minutes a week on the top five errors using the bot's position replay tool."],
+      "mastery": "You bring your average error rate below 5.0 on the bot's rating scale over a 20-game set.",
+      "mistakes": ["Reading only the final rating and not the individual errors.", "Analysing games against a weak setting and learning bad habits.", "Memorising a move without understanding the reason for it."]
+    },
+    {
+      "id": "match-play-and-met", "name": "Match Play & Match Equity", "tier": 4, "requires": ["back-games-and-gammons", "bot-analysis"], "hours": 15,
+      "summary": "In a match to a set number of points, the score changes everything. Use the match equity table to decide cube actions and risk levels.",
+      "steps": ["Learn the Crawford rule: the game after a player reaches match point minus one has no cube for the trailing player.", "Memorise key entries of the match equity table (Kazaross-XG2 or Rockwell-Kazaross) for scores up to 7-away.", "Adapt: at 2-away 2-away, always take and double more freely, since gammons count as a full win.", "Study the post-Crawford games where the trailer should double at once because he has nothing to lose."],
+      "drills": ["Play 10 matches to 5 points against a bot and review cube choices at each score.", "Quiz yourself on 30 match-score positions and check them against the table."],
+      "mastery": "You play a full 7-point match with fewer than 3 cube errors, as measured by a bot analysis.",
+      "mistakes": ["Using money-game cube strategy in a match.", "Forgetting the Crawford and post-Crawford rules.", "Taking gammon risks when the score does not reward them."]
+    },
+    {
+      "id": "complex-cube-and-rollouts", "name": "Complex Cube Decisions & Rollouts", "tier": 4, "requires": ["match-play-and-met"], "hours": 20,
+      "summary": "Advanced cube play balances market losers, gammon chances and recube vig. Rollouts let you test hard positions by playing them hundreds of times.",
+      "steps": ["Learn the idea of market losers: sequences after which the opponent would pass, making the double correct now.", "Study the effect of the recube vigorish, the extra value of owning the cube, on borderline takes.", "Run rollouts of 1,296 trials at 2-ply or better on unclear positions to check your judgement.", "Compare your intuition with the rollout and record which factors you underestimated."],
+      "drills": ["Roll out 15 hard cube positions and note where your take-or-pass decision differed.", "Create a personal file of 30 tricky positions and review them monthly."],
+      "mastery": "Your cube-error rate falls under 0.5 per game in 20 analysed tournament-length games.",
+      "mistakes": ["Trusting a rollout with too few trials.", "Ignoring gammon chances in a take decision.", "Treating a bot's single evaluation as certain."]
+    },
+    {
+      "id": "tournament-play", "name": "Tournament Play", "tier": 5, "requires": ["complex-cube-and-rollouts"], "hours": 40,
+      "summary": "Play in live or online tournaments with clocks, match scores and psychological pressure. Etiquette and consistency count as much as theory.",
+      "steps": ["Enter a local club or an event run by a national backgammon association, starting with the intermediate section.", "Learn the clock rules (Fischer or Bronstein delay), the touch-move rule and the rule for illegal moves.", "Prepare a pre-match routine: a pip count habit, a cube checklist and a plan to avoid tilt after bad luck.", "Review every match with a bot within 24 hours of finishing it."],
+      "drills": ["Play 5 tournaments of at least 3 rounds and log your error rate for each.", "Practise 20 timed games with a clock set to 2 minutes of delay."],
+      "mastery": "You reach the later rounds of an intermediate tournament section at least twice with a bot error rate under 5.0.",
+      "mistakes": ["Playing faster under pressure and missing simple pip counts.", "Letting a lucky opponent roll change your approach.", "Skipping the post-match review."]
+    },
+    {
+      "id": "teaching-and-original-study", "name": "Teaching & Original Study", "tier": 5, "requires": ["tournament-play"], "hours": 40,
+      "summary": "The top level is passing on the game and adding to it. Coach beginners, annotate matches and design positions that illustrate a principle.",
+      "steps": ["Coach two or three new players over 8 sessions, using the first-year curriculum of points, pips, openings and the cube.", "Write annotated analysis of one of your tournament matches, explaining the key decisions with probabilities.", "Build a set of 20 original problem positions with the bot's verified answer and a short written reason for each.", "Run a club evening: lead a group in solving problems and giving reasons, not just moves."],
+      "drills": ["Annotate 3 full matches in writing with the main turning points and equity swings.", "Present one 15-minute lesson on a topic such as the 25 percent take point."],
+      "mastery": "A student you coached for 8 sessions wins a first club match and can explain the cube using the 25 percent rule.",
+      "mistakes": ["Teaching a list of moves instead of the ideas behind them.", "Overloading a beginner with cube theory.", "Presenting a bot's result as proof without reasoning."]
+    }
+  ]
+}

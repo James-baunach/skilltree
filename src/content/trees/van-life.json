@@ -1,0 +1,117 @@
+{
+  "hobby": "van-life",
+  "nodes": [
+    {
+      "id": "van-life-reality-check", "name": "Reality Check & Trial Trips", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Test the lifestyle before building: rent a camper van and see what you actually need, miss and enjoy.",
+      "steps": ["Rent a camper van for a long weekend, then for a week, and live in it as you would full time.", "Note daily friction points such as cooking, toilet, sleeping, privacy, heat, cold and work internet.", "List the things you used every day and the things you never touched.", "Talk to people living in vans to hear their running costs and the downsides they do not post online."],
+      "drills": ["Spend 7 nights in a rented van and write a short log each day.", "Create a one-page list of must-have, nice-to-have and unnecessary features."],
+      "mastery": "You have lived in a van for a week and can state your top 5 must-have features with reasons.",
+      "mistakes": ["Buying a van before ever sleeping in one.", "Copying a build that suits someone else.", "Ignoring winter and summer extremes."]
+    },
+    {
+      "id": "choosing-a-van", "name": "Choosing & Inspecting a Van", "tier": 1, "requires": ["van-life-reality-check"], "hours": 10,
+      "summary": "The base vehicle sets your budget, reliability and living space, so inspect it as carefully as you would any big purchase.",
+      "steps": ["Choose a platform, such as Ford Transit, Mercedes Sprinter, Ram ProMaster or Fiat Ducato, by height, length and parts availability.", "Check for rust on the sills, wheel arches and under the body, and for accident repair.", "Look at service history and mileage, and pay a mechanic to inspect engine, gearbox and brakes.", "Check weight limits, since the payload must cover your build, water, gear and passengers."],
+      "drills": ["Inspect 3 candidate vans with a printed checklist and score each one.", "Calculate the payload for a planned build with realistic weights for each item."],
+      "mastery": "You can complete a van inspection checklist and justify one choice with numbers on price, payload and condition.",
+      "mistakes": ["Ignoring rust underneath.", "Buying a van with no service history.", "Choosing a size you cannot park or drive confidently."]
+    },
+    {
+      "id": "layout-and-planning", "name": "Layout & Build Planning", "tier": 1, "requires": ["van-life-reality-check"], "hours": 12,
+      "summary": "A good layout is drawn to scale and tested with cardboard before any wood is cut.",
+      "steps": ["Measure the interior and draw it to scale on paper or in free design software such as SketchUp.", "Place bed, kitchen, storage, seating and any toilet, and check you can move around them.", "Mock up the layout with tape on the floor and cardboard boxes, and live with it for a weekend.", "Plan weight distribution with heavy items low and near the axles, and write a budget."],
+      "drills": ["Draw 3 layout options to scale and score each on bed size, headroom and storage.", "Build a cardboard mock-up of the chosen layout and test sleeping and cooking in it."],
+      "mastery": "You have a scaled plan with measurements, weight estimates and a line-by-line budget for the whole build.",
+      "mistakes": ["Skipping the cardboard test.", "Putting heavy water tanks high or at the rear.", "Forgetting where to store bikes or gear."]
+    },
+    {
+      "id": "tools-and-basic-skills", "name": "Tools & Basic Build Skills", "tier": 1, "requires": [], "hours": 12,
+      "summary": "Cutting, drilling, fixing and measuring accurately are the core skills of any van conversion.",
+      "steps": ["Learn to use a jigsaw, drill driver, circular saw and sander safely, with eye, ear and dust protection.", "Practice measuring twice, marking with a square and cutting a straight line on scrap plywood.", "Learn rivnuts, self-tapping screws and adhesives made for vehicles, and how to seal any hole in the body.", "Treat any cut in the van's metal with primer and seam sealer to stop rust."],
+      "drills": ["Build a small plywood box with square joints and no gaps larger than 1 mm.", "Fit 10 rivnuts into scrap sheet steel and test each with a pulled bolt."],
+      "mastery": "You can build a plywood unit to a 2 mm tolerance and fit rivnuts that hold securely.",
+      "mistakes": ["Cutting without eye and ear protection.", "Drilling into the body without checking behind the panel.", "Leaving bare metal edges that rust."]
+    },
+    {
+      "id": "insulation-and-ventilation", "name": "Insulation, Condensation & Ventilation", "tier": 2, "requires": ["layout-and-planning", "tools-and-basic-skills"], "hours": 20,
+      "summary": "Insulation and airflow decide whether the van is comfortable in heat and cold and whether it grows mould.",
+      "steps": ["Clean and treat any rust, then fit sound-deadening mats on large flat panels to reduce rattle.", "Insulate with a closed or breathable material such as Thinsulate, wool or rigid foam, filling every cavity.", "Fit a roof fan such as a Maxxair or Fiamma to extract moist air while cooking and sleeping.", "Add a vapor-sealed layer where needed, and keep gaps for air to avoid trapped condensation."],
+      "drills": ["Insulate one door panel as a test, then log the interior temperature on a cold night.", "Monitor humidity with a hygrometer for 7 nights and adjust ventilation to keep it under 65 percent."],
+      "mastery": "The van stays above freezing inside without heating on a cold night and shows no condensation on the walls after 7 nights.",
+      "mistakes": ["Using fibreglass in open cavities that can hold water.", "Cutting the roof vent without checking for bows and wiring.", "Sealing the van with no ventilation."]
+    },
+    {
+      "id": "electrical-basics", "name": "12V Electrical System Basics", "tier": 2, "requires": ["layout-and-planning"], "hours": 25,
+      "summary": "A leisure battery, fuse box and wiring let you run lights, a fridge and chargers, and need careful safe installation.",
+      "steps": ["Add up the daily watt-hours of every device to size the battery, with a safety margin of 20 percent.", "Choose a lithium iron phosphate battery or a deep-cycle AGM, and a fuse box and bus bars.", "Fit a fuse or breaker within 30 cm of each battery terminal and size cable thickness for the current.", "Use crimped ring terminals and heat-shrink, and follow a standard wiring diagram checked by a qualified person."],
+      "drills": ["Make a spreadsheet of every device with watts and hours, and total the daily consumption.", "Crimp 10 lugs on scrap cable and pull-test each one by hand."],
+      "mastery": "You can size a battery for a daily load and draw a fused wiring diagram that an electrician approves.",
+      "mistakes": ["Skipping fuses near the battery.", "Using undersized cable that heats under load.", "Mixing different batteries in one bank."]
+    },
+    {
+      "id": "solar-and-charging", "name": "Solar Panels & Charging", "tier": 2, "requires": ["electrical-basics"], "hours": 20,
+      "summary": "Solar, alternator and shore power charging keep your batteries full, and each has limits worth understanding.",
+      "steps": ["Size solar to your daily use, and remember that winter output can be a quarter of summer output.", "Choose an MPPT charge controller and match panel voltage and current to its limits.", "Add a DC to DC charger so the alternator charges the battery safely while you drive.", "Fit a battery monitor with a shunt so you see state of charge, not just voltage."],
+      "drills": ["Log solar yield in amp-hours for 14 days and compare with your estimate.", "Test your DC to DC charger on a 1 hour drive and record the charge delivered."],
+      "mastery": "Your system fully recharges the battery on a typical sunny day and you can read your battery state from the monitor.",
+      "mistakes": ["Wiring panels in series beyond the controller's voltage limit.", "Relying on voltage alone to judge charge.", "Fitting panels with no cable strain relief or sealant."]
+    },
+    {
+      "id": "living-small-and-routines", "name": "Living Small: Routines & Hygiene", "tier": 2, "requires": ["van-life-reality-check"], "hours": 15,
+      "summary": "Daily life in a few square meters depends on routines for washing, laundry, food shopping, waste and keeping the space tidy.",
+      "steps": ["Plan showers using gyms, campsites, swimming pools or a solar shower, and set a weekly laundry routine.", "Shop for food in small amounts, keep a compact pantry and cook simple one-pot meals.", "Decide on a toilet solution, such as a cassette or a composting toilet, and learn the disposal rules.", "Tidy and stow everything before driving, since loose items become dangerous in a sudden stop."],
+      "drills": ["Live for 14 days with only a weekly gym or campsite shower and track what works.", "Time a full stow and pack-down before driving and aim to cut it under 10 minutes."],
+      "mastery": "You can run a full week in the van with clean laundry, fresh food and a tidy space, and pack down in 10 minutes.",
+      "mistakes": ["Leaving heavy items unsecured while driving.", "Emptying toilet waste in unapproved places.", "Letting clutter build up until the van is unlivable."]
+    },
+    {
+      "id": "water-gas-and-kitchen", "name": "Water, Gas & Kitchen Systems", "tier": 3, "requires": ["insulation-and-ventilation", "electrical-basics"], "hours": 25,
+      "summary": "Fresh water, a sink and a safe cooking setup make a van feel like a home, and gas needs special care.",
+      "steps": ["Fit a food-grade water tank and a 12V pump, and use food-grade hose and clamps.", "Choose induction or a single-burner gas hob, and store any gas in a vented locker that drains outside.", "Fit a carbon monoxide alarm and a smoke alarm, and a fire extinguisher near the door.", "Plan grey water disposal, using sink strainers and drain only at approved points."],
+      "drills": ["Test your water system for leaks by running it for 30 minutes under full pressure.", "Test the CO alarm monthly and log each test."],
+      "mastery": "You have a leak-free water system and a vented gas setup that has passed a safe check by a qualified person.",
+      "mistakes": ["Cooking with a gas hob in a closed van.", "Skipping the carbon monoxide alarm.", "Using non-food-grade hose for drinking water."]
+    },
+    {
+      "id": "heating-and-climate", "name": "Heating & Climate Control", "tier": 3, "requires": ["insulation-and-ventilation", "solar-and-charging"], "hours": 20,
+      "summary": "A diesel or gas heater and good airflow let you live comfortably in cold or hot places, but burning fuel needs an exhaust and alarms.",
+      "steps": ["Choose a diesel air heater such as an Autoterm or Webasto and size it to your van's volume.", "Fit the exhaust and intake outside the van, away from openings, with proper heat shields.", "Ventilate while heating and keep a working CO alarm on at all times.", "For heat, add reflective window covers, a fan and park in shade, and consider a roof-mounted fan."],
+      "drills": ["Run the heater for 4 hours on a cold night and record the temperature and fuel use.", "Test the van's interior on a hot day with and without window covers."],
+      "mastery": "You keep the interior within 10 degrees of your target on a day 15 degrees colder or hotter than that.",
+      "mistakes": ["Using a portable gas heater inside while sleeping.", "Routing an exhaust near an opening.", "Running a heater on a depleted battery."]
+    },
+    {
+      "id": "legal-and-parking", "name": "Legal, Insurance & Parking", "tier": 3, "requires": ["choosing-a-van"], "hours": 15,
+      "summary": "Registration, insurance and parking rules vary widely and an illegal conversion can void your cover.",
+      "steps": ["Check local rules on converting a van, such as registering it as a motor caravan, and on weight limits.", "Talk to a specialist campervan insurer and disclose the conversion, so cover is valid.", "Learn where overnight parking is legal, using apps such as iOverlander or Park4Night and local signage.", "Practice leaving no trace and keeping a low profile, as complaints close spots for everyone."],
+      "drills": ["Get quotes from 3 specialist insurers and compare what each covers.", "Plan a 7 day route with a legal overnight spot for each night and a backup."],
+      "mastery": "You have valid registration and insurance for your conversion and a list of 10 legal overnight spots.",
+      "mistakes": ["Not telling the insurer about the conversion.", "Parking overnight where it is prohibited.", "Dumping waste in the wrong place."]
+    },
+    {
+      "id": "work-and-connectivity", "name": "Working from the Road", "tier": 4, "requires": ["solar-and-charging", "legal-and-parking"], "hours": 40,
+      "summary": "Reliable internet, a proper desk and a routine are what allow you to work while travelling.",
+      "steps": ["Combine multiple SIMs, a 4G or 5G router with an external antenna, and a satellite backup such as Starlink where needed.", "Build a desk setup with a good chair, a monitor and a battery budget for each working day.", "Plan routes around signal coverage and know which days are for driving, working and exploring.", "Set boundaries and tax residency rules, and check you may legally work in each country."],
+      "drills": ["Test connection speed and latency at 10 sites and record the best carrier at each.", "Work a full 5 day week from the van and record power use and productivity."],
+      "mastery": "You complete a full working week from the van with no more than 2 hours of lost connectivity.",
+      "mistakes": ["Planning a video call in a signal dead zone.", "Underestimating power for monitors and router.", "Ignoring visa and tax rules."]
+    },
+    {
+      "id": "maintenance-and-breakdowns", "name": "Maintenance, Safety & Breakdowns", "tier": 4, "requires": ["water-gas-and-kitchen", "heating-and-climate"], "hours": 40,
+      "summary": "Staying roadworthy means regular servicing, recovery cover and the ability to fix small faults yourself.",
+      "steps": ["Follow the manufacturer's service schedule and check oil, coolant, tyre pressure and brakes every week.", "Carry a spare wheel or repair kit, jack, jump leads, tow strap, tools and a first aid kit.", "Join a breakdown service with European or national coverage and know your recovery number.", "Learn to diagnose basics with an OBD reader and fix common faults like fuses and battery terminals."],
+      "drills": ["Change a tyre and check torque on the wheel nuts in under 20 minutes.", "Complete a full weekly check of fluids, tyres, lights and wiring for 8 weeks."],
+      "mastery": "You can change a wheel, jump-start the van and read fault codes without help, and your van passes inspection with no advisories.",
+      "mistakes": ["Ignoring warning lights.", "Overloading beyond payload.", "Jacking on soft ground or without chocks."]
+    },
+    {
+      "id": "full-time-nomad", "name": "Full-Time Nomad & Build Mentor", "tier": 5, "requires": ["work-and-connectivity", "maintenance-and-breakdowns"], "hours": 200,
+      "summary": "Living on the road for a year or more, with sound finances, and helping others build safe, legal conversions.",
+      "steps": ["Plan a yearly budget covering fuel, insurance, servicing, food, campsites and an emergency fund of at least 3 months.", "Travel through a full set of seasons and adapt your van, routine and routes to each climate.", "Document your build with drawings, wiring diagrams and costs so others can learn from it.", "Mentor first-time builders on safety, weight and legal compliance, and refer them to qualified professionals for gas and electrics."],
+      "drills": ["Live in the van for 12 months and keep a monthly cost and incident log.", "Help 3 people plan or review their builds and write up what you advised."],
+      "mastery": "You have lived in your van for a full year within budget and have helped others complete safe, legal conversions.",
+      "mistakes": ["Running with no emergency fund.", "Advising on gas or electrics beyond your qualification.", "Never taking a break from the road."]
+    }
+  ]
+}
