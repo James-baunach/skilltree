@@ -1,0 +1,117 @@
+{
+  "hobby": "pet-first-aid",
+  "nodes": [
+    {
+      "id": "normal-vitals", "name": "Know Normal Vitals", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "You cannot spot an emergency unless you know what normal looks like. Resting heart rate, breathing, gum color and temperature are the baseline.",
+      "steps": ["Count your pet's resting breaths for 30 seconds while they sleep and double it, a healthy dog or cat is usually under 30 per minute.", "Feel the pulse on the inside of the back leg near the groin and count beats for 15 seconds, then multiply by four.", "Lift the lip and check that the gums are moist and pink, and press to see color return in under two seconds.", "Record your pet's normal numbers on a card for your first aid kit."],
+      "drills": ["Measure resting breath rate, pulse and gum color on three different days and write each result on your card.", "Take your pet's temperature rectally with a digital thermometer and lubricant once, aiming for the normal range of about 38 to 39.2 C."],
+      "mastery": "You can find your pet's pulse and count breath rate correctly within 10 seconds and know the normal range for your species.",
+      "mistakes": ["Counting breaths right after exercise.", "Using a mercury thermometer.", "Not knowing your pet's normal values until an emergency."]
+    },
+    {
+      "id": "first-aid-kit", "name": "Build a Pet First Aid Kit", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "A well-stocked kit lets you act quickly. Pet kits share some items with human kits but must also include pet-specific safe supplies.",
+      "steps": ["Stock gauze pads, self-adhesive bandage, non-stick pads, saline, blunt scissors, tweezers and a digital thermometer.", "Add a tick remover, styptic powder, a muzzle or cloth strip and a towel or blanket.", "Write your vet's number, the nearest emergency clinic and the pet poison hotline on a card inside the lid.", "Check expiry dates every six months and restock anything you used."],
+      "drills": ["Assemble a complete kit and check every item against a printed checklist.", "Practice finding five named items in the kit in under 30 seconds with your eyes closed."],
+      "mastery": "You keep a labelled kit with all core items and phone numbers and can find any item in the kit within 20 seconds.",
+      "mistakes": ["Packing human pain relievers like ibuprofen or paracetamol which are toxic to pets.", "Never checking expiry dates.", "Leaving the kit in a hot car."]
+    },
+    {
+      "id": "approach-restraint", "name": "Safe Approach and Restraint", "tier": 1, "requires": ["normal-vitals"], "hours": 2,
+      "summary": "An injured animal in pain may bite even its owner. Staying safe and keeping the animal calm comes before any treatment.",
+      "steps": ["Approach slowly from the side, speak softly and watch for growling, flattened ears or bared teeth.", "Make a quick muzzle from a cloth strip or use a basket muzzle on a dog, but never muzzle an animal that is vomiting or struggling to breathe.", "Wrap a cat firmly in a towel with the head free and limbs tucked in to examine it safely.", "Have a helper hold the head and body while you treat."],
+      "drills": ["Practice tying a gauze muzzle on a stuffed dog 5 times, aiming to finish in under 20 seconds.", "Do three towel wraps on a cat or a stuffed toy and check that the head stays free."],
+      "mastery": "You can tie an improvised muzzle in under 30 seconds and wrap a cat in a towel safely on the first try.",
+      "mistakes": ["Reaching for an injured dog's face without warning.", "Muzzling an animal that has trouble breathing or is vomiting.", "Trying to restrain without help when you can get it."]
+    },
+    {
+      "id": "wounds-bleeding", "name": "Wounds and Bleeding", "tier": 2, "requires": ["first-aid-kit", "approach-restraint"], "hours": 4,
+      "summary": "Cuts, bites and torn pads are common. Controlling bleeding and keeping wounds clean buys time until the vet can treat them.",
+      "steps": ["Apply direct pressure with a clean pad and keep it there for at least five minutes without peeking.", "Add more pads on top if blood soaks through rather than removing the first layer.", "Rinse minor wounds with saline and cover with a non-stick pad and bandage that is snug but allows two fingers underneath.", "Go to a vet for any deep, gaping, bite or chest and belly wound, even if bleeding stops."],
+      "drills": ["Bandage a paw and a leg on a stuffed toy or willing helper 5 times each, checking tightness by sliding two fingers under.", "Practice holding pressure on a simulated wound for a timed five minutes."],
+      "mastery": "You apply a pressure bandage to a leg in under two minutes that stays on, is not too tight and keeps toes visible for checking.",
+      "mistakes": ["Applying a tourniquet that cuts off blood supply.", "Removing soaked pads and breaking the clot.", "Bandaging so tightly the paw swells."]
+    },
+    {
+      "id": "choking-breathing", "name": "Choking and Breathing Emergencies", "tier": 2, "requires": ["normal-vitals", "approach-restraint"], "hours": 4,
+      "summary": "When an airway is blocked there are only minutes to act. Knowing the steps for choking and rescue breaths can save a life.",
+      "steps": ["If your dog is pawing at its mouth and gagging, open the mouth and look for an object you can sweep out with your finger only if you can see it.", "For a conscious choking dog, give firm back blows between the shoulder blades, then abdominal thrusts if needed.", "If the pet is unconscious and not breathing, close the mouth, breathe into the nose every few seconds and begin chest compressions.", "Get to a vet immediately even if the object comes out."],
+      "drills": ["Practice back blows and abdominal thrusts on a stuffed toy dog 10 times, then run through the whole sequence in under 60 seconds.", "Rehearse the chest compression rate of about 100 to 120 per minute while listening to a metronome for two minutes."],
+      "mastery": "You can state and demonstrate the full choking and rescue breathing sequence for a small and a large dog in under two minutes without notes.",
+      "mistakes": ["Blind finger sweeps that push the object deeper.", "Waiting at home instead of heading for a vet.", "Compressing in the wrong spot or too slowly."]
+    },
+    {
+      "id": "heatstroke-cold", "name": "Heatstroke and Cold Exposure", "tier": 2, "requires": ["normal-vitals"], "hours": 3,
+      "summary": "Heatstroke can kill a dog within minutes, especially flat-faced breeds. Quick, gentle cooling and a fast trip to a vet are essential.",
+      "steps": ["Recognize heavy panting, drooling, bright red gums, weakness or collapse in hot weather or after exercise.", "Move the pet to shade, pour cool but not ice cold water over the body and fan them, and offer small sips of water.", "Stop cooling when the rectal temperature reaches 39.4 C to avoid overcooling and then head to a vet straight away.", "For cold exposure, wrap the pet in blankets and warm it gradually with warm water bottles wrapped in towels."],
+      "drills": ["Run a mock heatstroke scenario with a stuffed toy and a timer, and talk through each step until you can do it in 3 minutes.", "Check your car and garden for 10 heat risks, such as no shade or a parked car, and fix each one."],
+      "mastery": "You can describe the early signs of heatstroke, take a temperature, and run the cooling steps while arranging transport in under five minutes.",
+      "mistakes": ["Using ice water, which constricts blood vessels and slows cooling.", "Leaving a dog in a parked car even for a short while.", "Stopping care once the pet looks better and skipping the vet."]
+    },
+    {
+      "id": "poison-response", "name": "Poisoning Response", "tier": 3, "requires": ["first-aid-kit", "choking-breathing"], "hours": 4,
+      "summary": "Chocolate, xylitol, grapes, lilies and antifreeze are common household poisons. Acting fast and getting the right advice matters most.",
+      "steps": ["Remove your pet from the source and collect the packaging or plant sample and note how much was eaten and when.", "Call a vet or an animal poison control line straight away and follow their instructions.", "Do not induce vomiting unless a vet tells you to, as it is harmful for corrosive substances and some animals.", "Bring the sample and your notes to the clinic and keep your pet calm and warm in transit."],
+      "drills": ["List 15 toxic foods, plants and products in your home and move or secure each one out of reach.", "Do a phone rehearsal where you read out the details a poison line would ask for in under two minutes."],
+      "mastery": "You can name 15 common toxins for dogs and cats and give the poison line a complete, accurate report in under two minutes.",
+      "mistakes": ["Inducing vomiting with salt, which can itself be fatal.", "Waiting for symptoms before calling.", "Not keeping the packaging to show the vet."]
+    },
+    {
+      "id": "seizure-collapse", "name": "Seizures, Collapse and Shock", "tier": 3, "requires": ["wounds-bleeding", "heatstroke-cold"], "hours": 4,
+      "summary": "Seizures and collapse are frightening to watch. Protecting the animal and timing the event helps the vet find the cause.",
+      "steps": ["During a seizure, clear the area of hard objects, dim lights and keep your hands away from the mouth.", "Time the seizure on your phone and film it if safe, since duration over five minutes is an emergency.", "After it ends, keep the pet quiet and warm and head to a vet for any first seizure or cluster.", "For collapse or pale gums, lay the pet on one side, keep them warm and travel to emergency care at once."],
+      "drills": ["Rehearse a seizure plan on paper listing who to call, what to move and how to time the event.", "Practice laying a stuffed toy in the recovery position and covering it with a blanket 5 times."],
+      "mastery": "You can run a seizure and collapse response from memory, including timing, safe space, transport and the details to report to a vet.",
+      "mistakes": ["Putting fingers in a seizing animal's mouth.", "Not timing the event.", "Giving food or water to a pet that is not fully alert."]
+    },
+    {
+      "id": "bites-stings-snake", "name": "Bites, Stings and Snake Encounters", "tier": 3, "requires": ["wounds-bleeding", "poison-response"], "hours": 3,
+      "summary": "Insect stings, animal bites and snakebites each need a different plan. Regional risks matter, so learn what lives where you walk.",
+      "steps": ["For a bee sting, scrape out the stinger sideways with a card and watch for facial swelling or difficulty breathing.", "Wash animal bite wounds with saline and get a vet check for infection or rabies risk.", "After a suspected snakebite, keep the pet still and carry them to a vet at once without cutting, sucking or using a tourniquet.", "Learn which venomous snakes and spiders occur in your region and take a photo of the animal only if it is safe."],
+      "drills": ["Research and write down the three most dangerous local species and the emergency number of your nearest antivenom-equipped clinic.", "Practice removing a tick with a tick tool on a model, pulling straight up with steady pressure 5 times."],
+      "mastery": "You can describe the correct response to a sting, a bite and a snakebite and know the location of your nearest emergency clinic.",
+      "mistakes": ["Cutting or sucking a snakebite wound.", "Squeezing a stinger and injecting more venom.", "Ignoring a bite wound that looks small."]
+    },
+    {
+      "id": "cpr-practice", "name": "Pet CPR and Transport", "tier": 4, "requires": ["choking-breathing", "seizure-collapse"], "hours": 8,
+      "summary": "When breathing and heartbeat stop, CPR gives a pet a chance. You also need to know how to move an injured animal without causing further harm.",
+      "steps": ["Check for response, breathing and a pulse for no more than 10 seconds before starting CPR.", "Give compressions at 100 to 120 per minute over the widest part of the chest for large dogs, or over the heart for cats and small dogs, with 30 compressions to 2 breaths.", "Rotate with a helper every two minutes and keep going until the pet recovers or veterinary staff take over.", "Slide an injured pet onto a board or blanket to carry them with the spine supported."],
+      "drills": ["Run four rounds of 30 compressions and 2 breaths on a pet CPR manikin and check your rate with a metronome.", "Carry a stuffed dog on a blanket stretcher with a helper, over 20 meters and into a car."],
+      "mastery": "You complete three cycles of CPR on a manikin at the right depth and rate with correct hand placement, and move a pet onto a stretcher in under a minute.",
+      "mistakes": ["Compressing too slowly or too shallowly.", "Stopping to check the pulse repeatedly.", "Lifting an injured pet by the legs or belly."]
+    },
+    {
+      "id": "senior-chronic-care", "name": "Emergencies for Special Cases", "tier": 4, "requires": ["poison-response", "seizure-collapse"], "hours": 6,
+      "summary": "Puppies, kittens, seniors and pets with conditions such as diabetes or heart disease have different emergency signs and needs.",
+      "steps": ["Learn the warning signs for common conditions in your pet, such as low blood sugar in diabetic animals or blockage in male cats.", "Keep a medical sheet with medications, doses, allergies and vet contact for every pet.", "Know that a male cat straining in the litter tray with no urine is an emergency that needs a vet the same day.", "Adapt your kit and plan for age, such as softer bandaging for fragile skin and warm bedding for kittens."],
+      "drills": ["Write an emergency card for each of your pets with medical history and medications, and review it every six months.", "Practice measuring a medication dose with a syringe 10 times using water and compare each to the label."],
+      "mastery": "You hold an up-to-date medical record for each pet and can list the emergency signs specific to their age and conditions.",
+      "mistakes": ["Treating a diabetic pet's collapse like ordinary tiredness.", "Waiting a day with a blocked cat.", "Using adult dosing on puppies and kittens."]
+    },
+    {
+      "id": "eye-ear-injuries", "name": "Eye, Ear and Mouth Problems", "tier": 2, "requires": ["approach-restraint", "first-aid-kit"], "hours": 3,
+      "summary": "Eye scratches, foreign bodies in the ear and broken teeth are painful and can worsen quickly, so basic first aid and fast referral matter.",
+      "steps": ["Flush a squinting or dirty eye gently with sterile saline from the inner corner outward, and stop the pet from rubbing it.", "Fit a soft cone or a cut-down collar to prevent pawing at the eye or ear while you travel to a vet.", "Do not remove objects stuck in the eye or deep in the ear, and cover the area lightly instead.", "Check the mouth for a stick or burr lodged across the roof, and see a vet for bleeding gums or a broken tooth."],
+      "drills": ["Practice flushing an eye with saline on a stuffed toy 5 times, directing the stream from the inner corner outward.", "Fit and adjust a soft cone on your pet three times so two fingers slide under the collar."],
+      "mastery": "You can flush an eye safely, fit a protective cone correctly and explain which eye and ear problems need a vet within hours.",
+      "mistakes": ["Using human eye drops or tap water in an injured eye.", "Pulling out an embedded object.", "Letting the pet rub a sore eye on the carpet."]
+    },
+    {
+      "id": "digestive-emergencies", "name": "Vomiting, Diarrhea and Bloat", "tier": 3, "requires": ["normal-vitals", "poison-response"], "hours": 3,
+      "summary": "Most stomach upsets pass, but bloat in deep-chested dogs and repeated vomiting are emergencies. Knowing which is which saves time.",
+      "steps": ["Recognise bloat signs: a swollen hard belly, unproductive retching, restlessness and drooling, and go to a vet immediately.", "For mild vomiting or diarrhea, withhold food for a few hours in adult dogs, offer small sips of water and then a bland diet if the vet agrees.", "Seek help if vomiting continues, blood appears, or a puppy, kitten or senior pet is affected.", "Check for dehydration by lifting the skin at the shoulder and seeing if it snaps back quickly."],
+      "drills": ["Do a skin tent test on your pet three times on different days to learn what normal feels like.", "Write down the early signs of bloat and the nearest emergency clinic with its travel time from your home."],
+      "mastery": "You can tell a minor stomach upset from a bloat or dehydration emergency and name the action for each within 30 seconds.",
+      "mistakes": ["Waiting overnight with a swollen belly.", "Withholding food from puppies and kittens.", "Giving human anti-diarrhea medicine."]
+    },
+    {
+      "id": "pet-first-aid-teaching", "name": "Certification and Teaching Others", "tier": 5, "requires": ["cpr-practice", "senior-chronic-care", "bites-stings-snake"], "hours": 20,
+      "summary": "Master-level preparation means holding a recognized pet first aid certificate and passing your skills on to family, neighbors and volunteers.",
+      "steps": ["Enroll in an accredited course such as one from the Red Cross or a veterinary-led pet first aid provider and complete the practical assessment.", "Build a one-hour presentation covering vitals, wounds, choking and poisoning, with hands-on stations.", "Run a session for a local group, shelter or dog club and collect feedback.", "Keep your certification current and update your teaching with new veterinary guidance each year."],
+      "drills": ["Teach a full scenario run-through, such as heatstroke with a stuffed dog, to 3 volunteers and time how long each takes.", "Run a quiz of 20 questions with your group and aim for 80 percent correct on the second attempt."],
+      "mastery": "You hold a current pet first aid certificate and have taught at least one group to apply core skills correctly in a practical test.",
+      "mistakes": ["Teaching outdated methods like inducing vomiting.", "Letting your certification lapse.", "Presenting first aid as a replacement for veterinary care."]
+    }
+  ]
+}

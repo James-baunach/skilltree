@@ -1,0 +1,117 @@
+{
+  "hobby": "weather-reading",
+  "nodes": [
+    {
+      "id": "sky-and-wind-log", "name": "Sky and Wind Log", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Start a simple daily log of sky, wind and temperature so you have your own baseline to forecast against.",
+      "steps": ["Pick one spot with a wide view of the sky and note the time, cloud cover in eighths (oktas), wind direction and temperature.", "Describe wind direction as where it comes FROM, using a compass or phone app, and rate strength with the Beaufort scale.", "Add a one-line prediction for the next six hours before you close each entry.", "Check your prediction later the same day and mark it right, wrong or partly right."],
+      "drills": ["Log three times a day (morning, midday, evening) for 14 days, always from the same spot.", "Estimate cloud cover in oktas, then compare with an official station reading for the same hour on 10 occasions."],
+      "mastery": "You keep a 14-day log with three entries a day, and your six-hour predictions are right at least 6 times out of 10.",
+      "mistakes": ["Describing wind by where it is going instead of where it comes from.", "Changing observation spots, so readings cannot be compared.", "Skipping the prediction line and only recording what already happened."]
+    },
+    {
+      "id": "ten-cloud-types", "name": "The Ten Cloud Types", "tier": 1, "requires": ["sky-and-wind-log"], "hours": 4, "partyTrick": 5,
+      "summary": "Learn to name the ten main cloud genera by height and shape. Clouds are the sky's labels for what the air is doing.",
+      "steps": ["Sort the genera into three levels: high (cirrus, cirrocumulus, cirrostratus), middle (altocumulus, altostratus) and low (stratus, stratocumulus, nimbostratus, cumulus, cumulonimbus).", "Use the prefixes: cirro for high, alto for middle, nimbo for rain-bearing, and stratus versus cumulus for layered versus heaped.", "Photograph each type when you see it and label it using a cloud atlas or the WMO International Cloud Atlas online.", "Note which cloud types came before rain, clear spells or wind in your log."],
+      "drills": ["Name every cloud you see at five different sky checks without looking at a guide first, then verify.", "Collect a photo of each of the ten genera over a month and caption each with its height band."],
+      "mastery": "You correctly name the cloud genus in 9 of 10 unseen sky photos and state whether it is high, middle or low.",
+      "mistakes": ["Calling every grey sky stratus when it might be altostratus or nimbostratus.", "Confusing altocumulus with stratocumulus because both are lumpy.", "Ignoring cloud height and judging only by colour."]
+    },
+    {
+      "id": "wind-direction-signs", "name": "Wind Direction Signs", "tier": 1, "requires": ["sky-and-wind-log"], "hours": 3,
+      "summary": "Learn what wind direction usually means for your region, and how a shifting wind warns of a changing airmass.",
+      "steps": ["Find which compass direction brings your rain, your cold and your fair weather by comparing a month of log entries.", "Use the back-to-wind rule: in the northern hemisphere, stand with your back to the wind and low pressure is on your left.", "Watch for a veer (clockwise shift) or a back (anticlockwise shift) over a few hours and note what follows.", "Compare low cloud motion with high cloud motion to spot wind that changes with height."],
+      "drills": ["Record wind direction every 3 hours on five different days and mark every shift of 45 degrees or more.", "Use the back-to-wind rule to locate the nearest low on a synoptic chart on 5 separate days and check it."],
+      "mastery": "You state your local rain-bringing and fair-weather wind directions and correctly place the low relative to you on 4 of 5 weather maps.",
+      "mistakes": ["Forgetting that the rule flips in the southern hemisphere.", "Treating one gust as a real wind shift.", "Applying another region's wind lore without checking it against your own log."]
+    },
+    {
+      "id": "pressure-basics", "name": "Barometer and Pressure Basics", "tier": 1, "requires": ["sky-and-wind-log"], "hours": 3,
+      "summary": "Pressure trend is the single best short-term forecasting number. Learn to read a barometer and why its direction matters more than its value.",
+      "steps": ["Set up a barometer or a phone barometer app and calibrate it against a nearby official station's sea-level pressure in hectopascals.", "Record pressure every 3 hours and mark whether it is rising, steady or falling.", "Learn the rule of thumb: a fall of about 1 hPa per hour is notable, 3 hPa per 3 hours is a clear warning.", "Compare the trend to what happened in the sky and wind in the next 12 hours."],
+      "drills": ["Chart the 3-hourly pressure for seven days and shade periods of falling pressure.", "On 10 occasions, predict rain or no rain from the pressure trend alone, then check."],
+      "mastery": "You correctly tell rising, steady and falling trends from a 12-hour chart and predict wet or dry within 12 hours on 7 of 10 tries.",
+      "mistakes": ["Reading the absolute value (\"1013 means fair\") instead of the trend.", "Forgetting to correct for altitude to sea level.", "Reading an indoor barometer next to a heater or open window."]
+    },
+    {
+      "id": "fronts-and-cloud-sequence", "name": "Warm Fronts, Cold Fronts and the Cloud Sequence", "tier": 2, "requires": ["ten-cloud-types", "wind-direction-signs"], "hours": 6,
+      "summary": "Fronts arrive in a recognisable order of clouds. Learn the sequence and you can see rain coming hours ahead.",
+      "steps": ["Learn the warm front sequence: cirrus, cirrostratus with a halo, altostratus, then nimbostratus with steady rain, over about 12 to 24 hours.", "Learn the cold front sequence: cumulonimbus line, a sudden wind veer, a sharp temperature drop and clearing behind it.", "Match each stage to its wind and pressure behaviour in your own log.", "Compare to a surface analysis chart from your national weather service when a front crosses your area."],
+      "drills": ["Track two fronts from first cirrus to clearing and write the timing of each stage.", "Sketch both front cross-sections from memory and label the clouds, wind shift and pressure change for each, three times."],
+      "mastery": "You identify an approaching warm or cold front from the sky and wind alone and estimate its arrival within about 3 hours on 3 separate occasions.",
+      "mistakes": ["Expecting a warm front to behave like a sharp cold front.", "Mistaking a lone cirrus patch for a guaranteed front.", "Ignoring the wind shift that marks the front passing."]
+    },
+    {
+      "id": "temperature-dew-point", "name": "Humidity, Dew Point and Fog", "tier": 2, "requires": ["pressure-basics"], "hours": 5,
+      "summary": "Dew point tells you how close the air is to making cloud, fog or dew. It is the key to predicting overnight lows and fog.",
+      "steps": ["Learn that dew point is the temperature at which air becomes saturated, and that it only changes slowly with the airmass.", "Measure it with a sling psychrometer or read it from an official station each afternoon.", "Predict the overnight minimum: on a clear calm night, temperature tends to fall towards the evening dew point.", "Judge fog risk when temperature and dew point are within 2 degrees C and winds are light."],
+      "drills": ["For seven clear evenings, predict the overnight low from the 6 pm dew point and compare with the morning reading.", "Note the temperature and dew point spread at five dawns and record whether fog or dew formed."],
+      "mastery": "You predict the overnight minimum within 2 degrees C on 5 of 7 clear nights and call fog correctly on at least 3 of 4 chances.",
+      "mistakes": ["Confusing relative humidity with dew point.", "Expecting radiation fog under cloud or with a stiff breeze.", "Forgetting that moist airmasses keep nights mild."]
+    },
+    {
+      "id": "convection-and-cumulus", "name": "Convection and Cumulus Development", "tier": 2, "requires": ["ten-cloud-types", "temperature-dew-point"], "hours": 5,
+      "summary": "Watch cumulus grow through the day to judge whether showers or thunderstorms are likely, a key skill for hikers, sailors and pilots.",
+      "steps": ["Learn the life cycle: fair-weather cumulus humilis, cumulus mediocris, towering cumulus congestus, then cumulonimbus with an anvil.", "Time the growth, because clouds that tower in the late morning give a stormy afternoon.", "Watch the base: flat dark bases suggest rain, a ragged base suggests a gust front.", "Check upper-level wind direction against the cloud tops to guess where an anvil will drift."],
+      "drills": ["On five summer days, photograph the sky hourly from 9 am to 5 pm and mark when cumulus turned to congestus.", "Predict whether showers will occur by 4 pm from the 11 am sky on 8 different days."],
+      "mastery": "You forecast afternoon showers from morning cumulus growth correctly on 6 of 8 days.",
+      "mistakes": ["Calling every cumulus a rain cloud.", "Ignoring how fast the vertical growth occurs.", "Watching only overhead instead of the clouds on the horizon."]
+    },
+    {
+      "id": "weather-folklore-test", "name": "Folklore, Tested", "tier": 2, "requires": ["fronts-and-cloud-sequence"], "hours": 4, "partyTrick": 10,
+      "summary": "Many weather sayings hold a grain of truth. Learn which ones work, why, and which fail, by testing them against your log.",
+      "steps": ["List 10 sayings, such as \"red sky at night\", \"mackerel sky\", \"ring around the moon\" and \"swallows fly low\".", "Find the physical reason for each: red sky at night means dry air and high pressure to the west in mid-latitudes.", "Score each saying against 30 days of log entries as hit or miss.", "Keep the ones that score above chance for your region and drop the rest."],
+      "drills": ["Score three sayings daily against your next 20 days of weather.", "Explain the physics of the halo, mackerel sky and red sky sayings aloud in under two minutes each."],
+      "mastery": "You explain the physical cause of five folklore signs and report a hit rate for each from your own records.",
+      "mistakes": ["Treating a saying as a law instead of a probability.", "Using sayings in regions where the prevailing wind differs from their origin.", "Remembering hits and forgetting misses."]
+    },
+    {
+      "id": "reading-synoptic-charts", "name": "Reading Synoptic and Surface Charts", "tier": 3, "requires": ["fronts-and-cloud-sequence", "pressure-basics"], "hours": 8,
+      "summary": "Surface pressure charts show highs, lows and fronts. Read them and your sky observations turn into a forecast for the next 48 hours.",
+      "steps": ["Learn the symbols: isobars, H and L, warm fronts (red semicircles), cold fronts (blue triangles), occluded fronts and troughs.", "Use isobar spacing for wind strength: close lines mean strong wind, wide spacing means light wind.", "Predict the movement of each system by following its path over three successive charts at 12-hour intervals.", "Compare the chart forecast with what your own sky shows and note any disagreements."],
+      "drills": ["Download the surface analysis each morning for 14 days and write a 24-hour forecast for your area before looking at the official one.", "Estimate wind speed from isobar spacing on 10 charts, then compare with the listed station winds."],
+      "mastery": "You write a 24-hour forecast from a chart that matches the official forecast in precipitation and wind direction on 10 of 14 days.",
+      "mistakes": ["Ignoring that charts show sea-level pressure, not local terrain effects.", "Reading fronts as lines instead of zones that bring changes over hours.", "Trusting a single chart without checking the next time step."]
+    },
+    {
+      "id": "local-terrain-effects", "name": "Terrain, Sea Breezes and Local Winds", "tier": 3, "requires": ["convection-and-cumulus", "wind-direction-signs"], "hours": 7,
+      "summary": "Hills, coasts and valleys bend the big picture. Local effects such as sea breezes and mountain waves often decide the weather where you actually stand.",
+      "steps": ["Learn sea and land breeze cycles: onshore by midday when land heats, offshore at night, and the convergence line that triggers showers inland.", "Study valley winds: upslope in the day, downslope at night, and cold-air drainage that pools frost in hollows.", "Learn orographic cloud, such as lenticulars, banner clouds and the rain shadow on the lee side.", "Map your region's three most common local effects on a sketch with arrows and times."],
+      "drills": ["Record wind at your coast or valley site every 2 hours across five clear summer days and plot the cycle.", "Walk a transect at dawn and measure temperature at three heights on a still night to find the cold pools."],
+      "mastery": "You predict the time of a sea breeze onset to within 1 hour on 4 of 5 days and explain where cold air will pool on a calm night.",
+      "mistakes": ["Assuming a regional forecast applies equally to the valley floor and the ridge.", "Ignoring thermal effects on days of strong synoptic wind.", "Forgetting that lee slopes can see sudden gusty foehn-type winds."]
+    },
+    {
+      "id": "storm-signs-safety", "name": "Storm Signs and Weather Safety", "tier": 3, "requires": ["convection-and-cumulus", "reading-synoptic-charts"], "hours": 6,
+      "summary": "Know the warning signs of thunderstorms, squalls and rapidly deepening lows, and turn them into clear go or no-go decisions outdoors.",
+      "steps": ["Learn the signs: rapidly towering cumulus, a dark greenish base, a sudden temperature drop, a gust front arcus cloud and distant thunder.", "Use the 30-30 rule: seek shelter if the flash-to-bang gap is under 30 seconds, and wait 30 minutes after the last thunder.", "Set clear turn-around criteria for hikes, boating or flying, such as pressure falling 4 hPa in 3 hours or gusts above a set limit.", "Know where lightning-safe shelter is on your usual routes: a building or hard-topped vehicle, never an isolated tree."],
+      "drills": ["Write personal go or no-go rules for three activities and test them against 10 past forecasts.", "Count flash-to-bang gaps on three storms and compute the distance (3 seconds per km)."],
+      "mastery": "You hold written weather limits for your activities and can name five storm warning signs and the correct shelter response.",
+      "mistakes": ["Sheltering under isolated trees or in open water during lightning.", "Waiting for rain before deciding to turn around.", "Resuming activity right after the last thunder instead of waiting 30 minutes."]
+    },
+    {
+      "id": "nowcasting-practice", "name": "Nowcasting with Radar and Satellite", "tier": 4, "requires": ["reading-synoptic-charts", "storm-signs-safety"], "hours": 10,
+      "summary": "Combine your own observations with radar, satellite and observation networks to forecast the next one to six hours precisely.",
+      "steps": ["Learn radar basics: reflectivity colours, how to extrapolate a rain cell's speed and direction over 30 to 60 minutes, and beam-height limits in hills.", "Use visible and infrared satellite loops to see cloud edges, convective initiation and clearing lines before they arrive.", "Cross-check with hourly station reports upwind of you to see temperature, wind and pressure changes approaching.", "Write a timed nowcast, for example \"rain begins around 14:20, lasts 40 minutes, clearing from the west\" and score it."],
+      "drills": ["Write 20 nowcasts of one to three hours each, with start and end times, and score the timing error.", "On five showery days, extrapolate a cell's path with a ruler on three consecutive radar frames and compare with the real arrival."],
+      "mastery": "You give a rain arrival time within 20 minutes on 14 of 20 nowcasts, with an honest log of misses.",
+      "mistakes": ["Assuming radar echoes move in a straight line forever.", "Ignoring that new cells can grow or die in the next hour.", "Trusting radar over hills where the beam overshoots low rain."]
+    },
+    {
+      "id": "probabilistic-forecasting", "name": "Probabilistic Forecasting and Model Comparison", "tier": 4, "requires": ["reading-synoptic-charts", "local-terrain-effects"], "hours": 12,
+      "summary": "Forecasts are probabilities. Compare weather models, judge their spread and issue your own forecasts with honest confidence levels.",
+      "steps": ["Compare at least two global models, such as ECMWF and GFS, and one local high-resolution model, noting where they agree or diverge.", "Read ensemble spreads or plume charts to see how certain a forecast is, and learn why confidence drops after about 5 days.", "Learn typical model biases in your region, such as over-forecast light rain, cold-air pooling errors or timing of fronts.", "Issue your own forecasts with explicit probabilities, for example 60 percent rain, and score them with a Brier score."],
+      "drills": ["Issue a daily 3-day forecast with percentage chances for 30 days and compute your Brier score against outcomes.", "Pick five days where models disagreed, record which model verified and note the pattern in your region."],
+      "mastery": "You log 30 days of probabilistic forecasts that are well calibrated, so events given 70 percent happen between 55 and 85 percent of the time.",
+      "mistakes": ["Treating a single deterministic model run as certain.", "Quoting 50 percent for everything to avoid being wrong.", "Never scoring your forecasts, so you cannot tell if you improve."]
+    },
+    {
+      "id": "seasonal-patterns-teaching", "name": "Climate Patterns, Teaching and Mastery", "tier": 5, "requires": ["nowcasting-practice", "probabilistic-forecasting"], "hours": 25, "partyTrick": 30,
+      "summary": "A master weather reader understands the larger patterns behind the sky, such as jet streams, ENSO and blocking, and can teach others to forecast.",
+      "steps": ["Study the jet stream, Rossby waves and blocking highs, and how they steer the pattern in your region over weeks.", "Learn the effects of ENSO, the NAO or monsoon cycles on your seasonal expectations, and keep a multi-year record of your local climate.", "Pursue formal learning: a university meteorology course, the Royal Meteorological Society or the American Meteorological Society materials, or a sailing or pilot weather course.", "Teach a group a sky-reading session, using their live observations to run a forecast from scratch and score it later."],
+      "drills": ["Run three teaching sessions of 45 minutes for beginners, each ending with a recorded group forecast that you verify.", "Compare your seasonal expectation with the actual month for 6 months and write a short review of what the pattern did."],
+      "mastery": "You deliver a forecast to a group that beats a persistence baseline on 7 of 10 days, and explain the large-scale pattern behind it.",
+      "mistakes": ["Overstating seasonal outlooks beyond their real skill.", "Teaching only cloud names without the physics that explain them.", "Letting a long run of good forecasts hide systematic local biases."]
+    }
+  ]
+}

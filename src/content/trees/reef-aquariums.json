@@ -1,0 +1,117 @@
+{
+  "hobby": "reef-aquariums",
+  "nodes": [
+    {
+      "id": "reef-basics-and-planning", "name": "Reef Basics & Planning", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Understand what a reef tank is, what it costs and which type suits you before spending money on equipment.",
+      "steps": ["Compare fish-only with live rock, soft coral, LPS and SPS systems, and pick a beginner-friendly soft coral and fish setup.", "Choose a tank of 40 to 75 gallons, since larger volumes dilute mistakes and stay more stable than nano tanks.", "Budget for the tank, stand, lights, skimmer, return pump, heater, live rock, salt and a test kit, plus monthly running costs.", "Read the care needs of any livestock before buying, including adult size and reef compatibility."],
+      "drills": ["Write a one-page plan listing tank size, equipment, budget and your first five livestock, then check each animal's needs.", "Visit a local reef club or store and ask three experienced keepers what they would do differently."],
+      "mastery": "You can explain the role of each major piece of equipment and present a complete budget and stocking plan for your first reef.",
+      "mistakes": ["Buying a tiny nano tank, which swings quickly in temperature and salinity.", "Buying fish and corals before the tank is cycled.", "Ignoring the adult size of a fish and running out of space."]
+    },
+    {
+      "id": "saltwater-and-salinity", "name": "Saltwater Mixing & Salinity", "tier": 1, "requires": ["reef-basics-and-planning"], "hours": 4,
+      "summary": "Mix reef-grade salt and RO/DI water accurately and keep salinity steady, because swings stress every animal in the tank.",
+      "steps": ["Use RO/DI water only, never tap water, since copper, phosphate and chlorine in tap water cause algae and kill invertebrates.", "Mix salt in a bucket with a powerhead and heater overnight and check salinity with a refractometer calibrated to 35 ppt.", "Aim for a specific gravity of about 1.025 and a temperature of 25 to 26 degrees C or 77 to 78 F.", "Wipe up spills and keep mains-powered equipment on a drip loop with an RCD or GFCI outlet."],
+      "drills": ["Mix and test three separate batches of saltwater, recording the salinity and temperature of each to within 1 ppt of target.", "Calibrate a refractometer with 35 ppt calibration fluid five times until the readings agree."],
+      "mastery": "You can mix a batch of saltwater and have it read 35 ppt plus or minus 0.5 on a calibrated refractometer on the first try.",
+      "mistakes": ["Using a cheap swing-arm hydrometer instead of a calibrated refractometer.", "Topping off with saltwater instead of fresh RO/DI, which drives salinity up.", "Adding salt directly to the display tank with animals in it."]
+    },
+    {
+      "id": "cycling-the-tank", "name": "Cycling the Tank", "tier": 1, "requires": ["saltwater-and-salinity"], "hours": 6,
+      "summary": "Grow the beneficial bacteria that turn toxic ammonia into nitrite and then nitrate before any livestock goes in.",
+      "steps": ["Add cured live rock and sand, or dry rock with a bottled bacteria source, and run the pump, skimmer and heater.", "Introduce an ammonia source such as pure ammonia or a piece of raw shrimp, and test daily.", "Watch for ammonia to spike, then nitrite, then both fall to zero while nitrate rises.", "Do a large water change once the cycle finishes, and then add your first hardy fish."],
+      "drills": ["Test ammonia, nitrite and nitrate daily for 3 to 6 weeks and plot the results on a simple chart.", "Dose ammonia to 2 ppm and confirm the tank processes it to zero in 24 hours before adding animals."],
+      "mastery": "You can show a log proving ammonia and nitrite both read zero 24 hours after dosing, with a nitrate reading above zero.",
+      "mistakes": ["Adding fish during the ammonia spike.", "Rushing the cycle because of impatience.", "Changing too much water mid-cycle and stalling bacteria growth."]
+    },
+    {
+      "id": "water-testing", "name": "Water Testing Routine", "tier": 1, "requires": ["cycling-the-tank"], "hours": 4,
+      "summary": "Learn to test the core reef parameters and read the results correctly so you catch problems early.",
+      "steps": ["Test salinity, temperature, pH, ammonia, nitrite and nitrate weekly, then alkalinity, calcium and magnesium once the tank holds corals.", "Use quality test kits or a digital checker, and check expiry dates because reagents degrade.", "Record every result in a log or an app, noting the date and any changes you made.", "Look at trends rather than single numbers and avoid chasing a value with rapid corrections."],
+      "drills": ["Test all core parameters twice a week for four weeks and write them in a log.", "Run the same sample on two different test kits to see how much they agree."],
+      "mastery": "You can run a complete set of tests in under 20 minutes and spot a drifting trend from your log before livestock shows stress.",
+      "mistakes": ["Trusting an expired test kit.", "Testing only when something looks wrong.", "Changing parameters quickly and shocking the animals."]
+    },
+    {
+      "id": "lighting-and-flow", "name": "Reef Lighting & Water Flow", "tier": 2, "requires": ["water-testing"], "hours": 8,
+      "summary": "Give corals the right spectrum, intensity and current so their symbiotic algae thrive without being burned.",
+      "steps": ["Pick LED fixtures with blue and white channels and a programmable ramp, and set a photoperiod of 8 to 10 hours.", "Start at 30 to 50 percent intensity and increase by about 5 percent a week while watching coral colour.", "Place wavemakers so there is random, turbulent flow of 20 to 40 times the tank volume per hour for soft and LPS corals.", "Measure PAR if possible and match each coral to a low, medium or high light zone."],
+      "drills": ["Run a 4-week light acclimation schedule, raising intensity by 5 percent each week and taking weekly photos.", "Adjust powerheads until sand stays put but coral tips sway gently, checking each coral's position."],
+      "mastery": "You can describe your tank's PAR zones, photoperiod and flow plan, and show corals growing without bleaching or tissue recession.",
+      "mistakes": ["Running new lights at full power.", "Pointing a powerhead directly at a coral.", "Leaving dead spots with no flow where detritus collects."]
+    },
+    {
+      "id": "filtration-and-skimming", "name": "Filtration & Protein Skimming", "tier": 2, "requires": ["cycling-the-tank"], "hours": 8,
+      "summary": "Use a protein skimmer, live rock, filter socks and chemical media to keep nutrients low and water clear.",
+      "steps": ["Set up the skimmer so its water level is stable and let it break in for a week until the foam is thick and dark.", "Empty and clean the collection cup every one to two weeks and rinse the neck with a soft brush.", "Use activated carbon or GFO in a reactor only when needed, rinsing it well to avoid dust clouding the tank.", "Rinse or replace filter socks every two to three days to stop trapped waste rotting."],
+      "drills": ["Clean the skimmer and filter sock on a fixed schedule for four weeks and record the nitrate change.", "Test phosphate before and after adding GFO to see how fast it drops."],
+      "mastery": "You can keep nitrate between 2 and 10 ppm and phosphate between 0.02 and 0.1 ppm for a month with a documented maintenance schedule.",
+      "mistakes": ["Leaving the skimmer wet and overflowing through an unsealed lid.", "Overfeeding and expecting the skimmer to fix it.", "Letting filter socks sit unchanged for weeks."]
+    },
+    {
+      "id": "stocking-fish-and-cleanup-crew", "name": "Stocking Fish & Cleanup Crew", "tier": 2, "requires": ["water-testing", "reef-basics-and-planning"], "hours": 10,
+      "summary": "Add reef-safe fish and invertebrates slowly and with proper quarantine so disease does not enter your tank.",
+      "steps": ["Quarantine every new fish in a separate bare tank for four to six weeks, observing for ich and velvet before moving it.", "Add a few snails, hermit crabs and a sea hare or urchin for algae control, matching numbers to tank size.", "Add fish one species at a time, two to four weeks apart, so the bacteria can handle the extra waste.", "Acclimate each animal with a slow drip over 45 to 60 minutes, matching salinity and temperature."],
+      "drills": ["Set up and maintain a quarantine tank with a heater and sponge filter for one four-week cycle.", "Acclimate five new animals by the drip method, testing salinity in the bag and the display each time."],
+      "mastery": "You can stock a tank gradually over three months with zero fish losses and a documented quarantine routine for every addition.",
+      "mistakes": ["Buying several fish on the same day.", "Skipping quarantine because the store looked clean.", "Buying a fish that nips at corals or outgrows the tank."]
+    },
+    {
+      "id": "soft-corals-and-lps", "name": "Soft Corals & LPS Care", "tier": 2, "requires": ["lighting-and-flow", "stocking-fish-and-cleanup-crew"], "hours": 12,
+      "summary": "Keep hardy corals such as zoanthids, mushrooms, leathers, torches and hammers alive and growing.",
+      "steps": ["Start with forgiving species like zoanthids, mushrooms and leather corals, which tolerate small errors.", "Place each coral low and acclimate it under reduced light, then move it up gradually.", "Give LPS such as hammer, torch and frogspawn enough space because their sweeper tentacles sting neighbours.", "Wear gloves and eye protection when handling coral, as zoanthids can contain palytoxin, and never touch them with an open cut."],
+      "drills": ["Frag a soft coral into 4 pieces with a clean blade and glue, and track growth for 6 weeks.", "Photograph each coral weekly in the same spot to compare polyp extension and colour."],
+      "mastery": "You can keep five species of soft and LPS corals healthy for six months, with visible growth and a propagated frag.",
+      "mistakes": ["Placing corals too close so they sting one another.", "Moving corals around often and stressing them.", "Handling zoanthids without gloves or eye protection."]
+    },
+    {
+      "id": "alk-calcium-magnesium", "name": "Alkalinity, Calcium & Magnesium", "tier": 3, "requires": ["soft-corals-and-lps", "filtration-and-skimming"], "hours": 20,
+      "summary": "Balance the big three of reef chemistry so stony corals can build their skeletons without parameter swings.",
+      "steps": ["Aim for alkalinity of 8 to 9 dKH, calcium 400 to 450 ppm and magnesium 1300 to 1400 ppm.", "Use two-part dosing or a calcium reactor, adding small amounts spread across the day with a dosing pump.", "Test alkalinity daily at first and change dosing by no more than 0.5 dKH per day.", "Keep magnesium in range because low magnesium causes calcium and alkalinity to precipitate."],
+      "drills": ["Test alkalinity at the same time daily for 14 days and chart the stability to within 0.3 dKH.", "Calibrate a dosing pump by measuring 5 runs into a graduated cylinder."],
+      "mastery": "You can hold alkalinity within 0.3 dKH and calcium within 20 ppm for 30 days using automated dosing.",
+      "mistakes": ["Dosing alkalinity and calcium together in one spot where they react.", "Raising alkalinity by more than 1 dKH in a day.", "Ignoring magnesium until nothing stays balanced."]
+    },
+    {
+      "id": "sps-corals", "name": "SPS Corals & Acropora", "tier": 3, "requires": ["alk-calcium-magnesium"], "hours": 25,
+      "summary": "Keep demanding small-polyp stony corals such as acropora, montipora and stylophora in colourful, fast-growing colonies.",
+      "steps": ["Ensure the tank is at least six months old with stable parameters before buying SPS.", "Start with montipora and stylophora, then move to acropora once alkalinity stays steady.", "Provide strong random flow and high light, and acclimate with a dip such as a coral-safe iodine bath.", "Keep nitrate and phosphate low but never zero, since starved corals pale and lose colour."],
+      "drills": ["Dip and inspect five new frags for pests like acropora-eating flatworms and red bugs, twice each over 2 weeks.", "Measure and photograph frag growth each month for six months."],
+      "mastery": "You can grow an acropora frag into a colony over 10 cm wide with full colour and no tissue loss over six months.",
+      "mistakes": ["Adding SPS to a young unstable tank.", "Skipping dips and importing pests.", "Letting nutrients bottom out so the coral pales."]
+    },
+    {
+      "id": "automation-and-monitoring", "name": "Automation, Controllers & Backup", "tier": 3, "requires": ["alk-calcium-magnesium", "lighting-and-flow"], "hours": 15,
+      "summary": "Use auto top-off, controllers and probes so the tank runs safely while you are at work or away.",
+      "steps": ["Install an auto top-off with a reservoir of RO/DI and a backup float switch to prevent salinity swings and overflows.", "Connect a controller such as an Apex or similar to log temperature, pH and power, with phone alerts.", "Add a battery backup for key pumps and a spare heater and controller for emergencies.", "Use a GFCI outlet and drip loops, and keep power strips off the floor away from splashes."],
+      "drills": ["Simulate a power cut for 2 hours and check that the battery pump keeps flow and the alarm fires.", "Test the top-off backup switch by lifting the sensor and watching the pump stop."],
+      "mastery": "You can leave the tank for a week with automation, alerts and a house sitter and return to stable parameters and no losses.",
+      "mistakes": ["Relying on one float switch to stop a top-off flood.", "Setting a heater with no controller backup.", "Leaving equipment on a power strip beneath the tank."]
+    },
+    {
+      "id": "diagnosing-problems", "name": "Diagnosing Pests & Disease", "tier": 4, "requires": ["sps-corals", "automation-and-monitoring"], "hours": 25,
+      "summary": "Identify and treat algae outbreaks, coral pests and fish disease before they take over the tank.",
+      "steps": ["Learn to identify cyanobacteria, dinoflagellates, hair algae, aiptasia, majano, flatworms and nudibranchs.", "Treat fish disease such as ich and velvet in a hospital tank with copper or hyposalinity, never in the reef.", "Use test data to trace algae to causes such as nitrate, phosphate, lighting or poor flow.", "Do a controlled rescue, for example a siphon and a blackout for dinoflagellates, and log the results."],
+      "drills": ["Examine the tank with a magnifier for 10 minutes a week and note any pests in a log.", "Run a 3-day blackout in a test tank and record algae changes with photos."],
+      "mastery": "You can diagnose a cyanobacteria or dino outbreak from tests and symptoms and clear it without losing livestock.",
+      "mistakes": ["Dosing copper in the display tank, killing all invertebrates.", "Treating symptoms without finding the cause.", "Changing five things at once so you cannot tell what worked."]
+    },
+    {
+      "id": "propagating-and-fragging", "name": "Propagating & Fragging Corals", "tier": 4, "requires": ["sps-corals"], "hours": 25,
+      "summary": "Cut, glue and grow coral colonies, trade frags with other hobbyists and reduce pressure on wild reefs.",
+      "steps": ["Use a bone cutter, saw or flush cutters to cut branches cleanly, and wear gloves and glasses.", "Mount frags with cyanoacrylate gel glue or epoxy on ceramic plugs, and place them on a rack in good flow.", "Keep a growth chart and name each piece, noting source, date and parameters.", "Trade or sell through a local club, always labelling the species and sharing any pest history."],
+      "drills": ["Make 10 frags from a single colony and track survival for 6 weeks.", "Grow out a rack of 12 frags and trade or sell 6 at a reef club meeting."],
+      "mastery": "You can propagate a coral with 90 percent frag survival and trade a labelled frag with a local reef club.",
+      "mistakes": ["Cutting without eye protection, since coral shards fly.", "Gluing frags in poor flow where they get covered in algae.", "Trading frags without dipping them first."]
+    },
+    {
+      "id": "mixed-reef-mastery", "name": "Mature Reef & Showcase Build", "tier": 5, "requires": ["diagnosing-problems", "propagating-and-fragging"], "hours": 80,
+      "summary": "Run a mature, balanced, aquascaped reef for years, then share your knowledge as a mentor or competitor.",
+      "steps": ["Design an aquascape with open swim spaces and a stable rockwork structure that leaves flow behind every piece.", "Keep a mixed reef through several years, maintaining parameters, logging the results and photographing growth.", "Mentor new hobbyists at a reef club, running a frag swap and talking through your own mistakes.", "Enter a reef contest or publish a build thread with parameters, equipment and a maintenance schedule."],
+      "drills": ["Document your tank monthly with the same camera settings for 12 months.", "Run a club talk of 20 minutes on one topic such as cycling, dosing or quarantine."],
+      "mastery": "You can show a tank running with stable parameters for at least 18 months with dense coral growth and mentor two beginners to a working reef.",
+      "mistakes": ["Overstocking a mature tank until nutrients rise.", "Dismissing a boring week of maintenance and falling behind.", "Giving advice without sharing your own test data."]
+    }
+  ]
+}

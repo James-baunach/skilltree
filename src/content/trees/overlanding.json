@@ -1,0 +1,117 @@
+{
+  "hobby": "overlanding",
+  "nodes": [
+    {
+      "id": "know-your-vehicle", "name": "Know Your Vehicle", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn your vehicle's capabilities, weight limits and dimensions before you take it anywhere remote.",
+      "steps": ["Read the manual for payload, towing capacity, ground clearance, and approach, breakover and departure angles.", "Learn how to engage 4 high and 4 low, locking differentials and traction control on your model.", "Locate the jack points, spare tyre, tow hooks and fuse box, and practise changing a wheel.", "Weigh the loaded vehicle at a public scale to confirm you are under the gross vehicle weight rating."],
+      "drills": ["Change a wheel using your own jack in under 15 minutes, 3 times.", "Engage and disengage 4 low and any lockers in a car park, 5 times each."],
+      "mastery": "You can state your vehicle's three key angles and payload, and swap a flat tyre in under 15 minutes.",
+      "mistakes": ["Overloading beyond the payload rating.", "Never testing the jack or lug nut wrench until a flat occurs.", "Not knowing how to engage low range."]
+    },
+    {
+      "id": "tyres-and-pressures", "name": "Tyres and Pressures", "tier": 1, "requires": ["know-your-vehicle"], "hours": 3,
+      "summary": "Tyre choice and pressure make the biggest difference to grip, comfort and punctures off the pavement.",
+      "steps": ["Choose all-terrain tyres with a strong sidewall, load rating suited to your weight, and a size your vehicle can accommodate.", "Drop pressures to about 20 to 25 psi on sand or rocky tracks to spread the contact patch, and raise them again on tarmac.", "Carry a compressor and a pressure gauge, and a plug kit for punctures.", "Check for sidewall cuts and bulges before and after each trip."],
+      "drills": ["Air down and back up all four tyres with your compressor, timing it at under 10 minutes.", "Plug a punctured test tyre, or a practice tyre, 2 times following the kit instructions."],
+      "mastery": "You can air down four tyres to a target pressure, plug a puncture and re-inflate, all in under 25 minutes.",
+      "mistakes": ["Driving fast on tarmac with deflated tyres.", "Leaving the compressor at home.", "Ignoring sidewall damage."]
+    },
+    {
+      "id": "basic-camping-kit", "name": "Vehicle Camping Basics", "tier": 1, "requires": ["know-your-vehicle"], "hours": 6,
+      "summary": "Build a simple camp kit around your vehicle, from rooftop tent or ground tent to a basic kitchen and bedding.",
+      "steps": ["Choose a sleeping setup, such as a rooftop tent, ground tent or sleeping platform in the vehicle.", "Pack a stove, cookware, a cooler or fridge, a water jerry can and a camp chair and table.", "Use storage boxes and drawers so everything has one home and can be found in the dark.", "Keep heavy items low and in front of the rear axle to protect handling."],
+      "drills": ["Set up and pack down a full camp 5 times in a backyard, getting under 20 minutes each.", "Cook a hot dinner and breakfast from your kit on a 1 night practice trip."],
+      "mastery": "You can set up a complete camp, including bed and kitchen, in 20 minutes and pack it all away in 15.",
+      "mistakes": ["Packing everything loose so it rattles and breaks.", "Putting heavy items on the roof.", "Skipping a practice night before a long trip."]
+    },
+    {
+      "id": "route-planning", "name": "Route Planning and Navigation", "tier": 2, "requires": ["tyres-and-pressures"], "hours": 8,
+      "summary": "Plan a route with maps, apps and local knowledge, and carry navigation that works without a phone signal.",
+      "steps": ["Use apps like onX Offroad, Gaia GPS or iOverlander with downloaded offline maps, and carry paper maps as a backup.", "Check land status, road closures, seasonal restrictions and track conditions with land managers.", "Plan fuel stops with a range at least 50 percent beyond the longest leg between stations.", "Leave a trip plan with a contact, including route, dates and expected return."],
+      "drills": ["Plan a 3 day route with daily distances, fuel and camping spots and send it to a contact.", "Navigate a 20 mile route using only a paper map and compass for the middle 10 miles."],
+      "mastery": "You can plan a 3 day remote route with fuel, water and legal camping, and follow it using offline maps and paper.",
+      "mistakes": ["Relying on a single app with no offline download.", "Underestimating fuel on long stretches.", "Driving closed or private tracks."]
+    },
+    {
+      "id": "basic-off-road-driving", "name": "Basic Off-Road Driving", "tier": 2, "requires": ["tyres-and-pressures"], "hours": 8,
+      "summary": "Read the track, choose a line and apply smooth throttle and steering on gravel, ruts and mild obstacles.",
+      "steps": ["Walk a tricky section first, then pick a line that keeps tyres on the highest, firmest ground.", "Use a low gear, with steady throttle and without sudden braking or steering.", "Place your wheels on the high points and straddle ruts, keeping your thumbs outside the steering wheel spokes.", "Use a spotter outside the vehicle with clear hand signals for blind obstacles."],
+      "drills": ["Drive a graded gravel track at 15 mph, practising smooth lines through 10 ruts.", "Practise hill ascent and descent on a gentle slope using low range and engine braking, 5 times."],
+      "mastery": "You can drive a moderate rutted track, using low range and a spotter, with no bottoming out or wheel spin.",
+      "mistakes": ["Driving too fast for the surface.", "Riding the brakes downhill instead of using engine braking.", "Not walking the obstacle first."]
+    },
+    {
+      "id": "recovery-gear-basics", "name": "Recovery Gear Basics", "tier": 2, "requires": ["basic-off-road-driving"], "hours": 6,
+      "summary": "Carry and understand the gear that gets you unstuck, and learn which items are safe to use and which are not.",
+      "steps": ["Carry recovery boards, a shovel, a kinetic recovery rope and rated soft shackles.", "Attach only to rated recovery points, never to tow balls or bumper tie-downs.", "Learn that a snatch rope stores energy, so keep people clear of the line and use a damper blanket.", "Use a high-lift jack or a winch only after studying the manufacturer's instructions."],
+      "drills": ["Dig out and place recovery boards under a wheel in soft ground, 3 times, in under 5 minutes.", "Practise rigging a kinetic recovery with a friend, using clear hand signals, in a safe field."],
+      "mastery": "You can safely rig a snatch recovery to rated points, with all bystanders clear and a damper in place.",
+      "mistakes": ["Attaching to non-rated points that break and become projectiles.", "Standing near a tensioned line.", "Using chains with stored energy."]
+    },
+    {
+      "id": "water-and-food", "name": "Water, Food and Power", "tier": 2, "requires": ["basic-camping-kit"], "hours": 6,
+      "summary": "Remote travel means carrying enough water, food and electricity to be independent for days.",
+      "steps": ["Carry at least 1 gallon of water per person per day, plus a filter for backup.", "Run a 12 volt fridge from a second battery or a portable power station, with solar for longer trips.", "Plan meals by day, with simple one-pot dinners and some emergency food in reserve.", "Use a dual battery system or a jump pack so you can always start the engine."],
+      "drills": ["Run a camping fridge and a light for 48 hours from the power system and log the battery state.", "Cook 3 simple meals on a 2 night trip and note the water used."],
+      "mastery": "You can sustain a 4 day trip with enough water, cooked meals and power, with at least a 1 day reserve.",
+      "mistakes": ["Running the starter battery flat with a fridge.", "Packing too little water.", "Carrying food that needs lots of fuel and cooking."]
+    },
+    {
+      "id": "advanced-driving", "name": "Sand, Mud and Water Crossings", "tier": 3, "requires": ["recovery-gear-basics"], "hours": 12,
+      "summary": "Handle the surfaces that stick most vehicles: deep sand, mud and water, each needing different techniques.",
+      "steps": ["On sand, air down to 15 to 18 psi, keep momentum and avoid sudden steering or braking.", "In mud, use steady throttle with a low gear, keep wheels turning and choose a line along the firmer edges.", "Check water depth by walking it, entering slowly with a bow wave and exiting without stopping.", "Know your vehicle's wading depth and the location of the air intake, and keep that in mind before any crossing."],
+      "drills": ["Drive a 1 mile dune or beach route with correct pressures, then recover from a deliberate soft spot.", "Cross a shallow ford 5 times at walking pace, checking brakes and the air filter afterwards."],
+      "mastery": "You can cross sand, mud and a half-metre ford with no stuck vehicle, and recover if you get stuck.",
+      "mistakes": ["Stopping in deep sand.", "Charging into water of unknown depth.", "Staying with high tyre pressures on sand."]
+    },
+    {
+      "id": "vehicle-repairs", "name": "Field Repairs and Maintenance", "tier": 3, "requires": ["know-your-vehicle", "recovery-gear-basics"], "hours": 12,
+      "summary": "A well-maintained vehicle and the skills for basic repairs keep small problems from stranding you.",
+      "steps": ["Service the vehicle before every trip, checking oil, coolant, belts, brakes, and fluids, and inspect suspension and bushes.", "Carry spare belts, hoses, fuses, a multimeter, tools, zip ties, tape and spare fluids.", "Learn to fix a flat, replace a belt, bypass a failed sensor and jump-start a vehicle.", "Take a hands-on mechanics course or work with a skilled friend on your vehicle."],
+      "drills": ["Replace a serpentine belt in your driveway in under 45 minutes.", "Diagnose and fix 3 deliberate faults, such as a pulled fuse and a loose battery lead, with a friend."],
+      "mastery": "You can service your vehicle fully and fix 5 common roadside problems with the tools you carry.",
+      "mistakes": ["Skipping pre-trip checks.", "Carrying parts you cannot install.", "Ignoring squeaks and leaks."]
+    },
+    {
+      "id": "advanced-recovery", "name": "Winch and Complex Recovery", "tier": 4, "requires": ["advanced-driving", "recovery-gear-basics"], "hours": 12,
+      "summary": "Use a winch, anchors and snatch blocks safely to get yourself and others out of serious situations.",
+      "steps": ["Spool the winch line out fully and re-spool it under tension, keeping a gloved hand clear of fairlead.", "Rig a double-line pull with a snatch block to double the pulling force and halve the load on the motor.", "Use a ground anchor, tree trunk protector or another vehicle as an anchor point.", "Place a damper blanket on the cable and keep everyone at least 1.5 times the line length away."],
+      "drills": ["Rig and winch a vehicle through a mud hole, 3 times, using single line and double line.", "Complete a tree-anchor winch with a protector strap, in 10 minutes, with a partner."],
+      "mastery": "You can rig a double-line winch recovery safely and complete it in under 15 minutes, with a clear briefing for the helpers.",
+      "mistakes": ["Winching with fewer than five wraps on the drum.", "Letting people stand near the line.", "Wrapping the cable around a tree with no protector."]
+    },
+    {
+      "id": "remote-safety", "name": "Remote Safety and Communications", "tier": 4, "requires": ["route-planning", "water-and-food"], "hours": 8,
+      "summary": "Prepare for emergencies far from help with satellite communications, first aid training and a clear survival plan.",
+      "steps": ["Carry a satellite messenger or phone, such as an inReach or Zoleo, and test it before each trip.", "Take a wilderness first aid course and keep a well-stocked kit with trauma supplies.", "Know the rule to stay with your vehicle if lost, since it is easier to spot and shelter.", "Carry survival gear, such as extra water, a space blanket, signal mirror and fire starters."],
+      "drills": ["Send a test message and an SOS test through your device with the provider's test mode, once per trip.", "Complete a 2 day wilderness first aid course and practise a patient assessment 5 times."],
+      "mastery": "You can run a full emergency plan with comms, first aid and a decision on stay or walk, and you hold a first aid certificate.",
+      "mistakes": ["Assuming mobile signal covers backcountry.", "Walking away from the vehicle when lost.", "Carrying a first aid kit without training."]
+    },
+    {
+      "id": "expedition-planning", "name": "Expedition Planning", "tier": 4, "requires": ["remote-safety", "vehicle-repairs"], "hours": 20,
+      "summary": "Organise multi-week trips across countries with permits, carnets, vehicle prep and a realistic budget.",
+      "steps": ["Research borders, visas, insurance and temporary import permits, which can take months to arrange.", "Prepare the vehicle with a second spare, upgraded suspension, extra fuel and filtration for dusty or bad fuel.", "Plan a budget and a timeline with buffer days for weather, repairs and border delays.", "Build a travel group with matched vehicle capability and agreed rules for pace and decisions."],
+      "drills": ["Create a 3 week plan with border steps, insurance and a daily distance cap of 200 miles.", "Do a 5 day shakedown trip at home with a loaded vehicle, then fix every issue found."],
+      "mastery": "You can produce a complete expedition plan with documents, budget and vehicle prep that an experienced overlander would approve.",
+      "mistakes": ["Underestimating border and paperwork delays.", "Overbuilding the vehicle until it is too heavy.", "Travelling with people of mismatched skill."]
+    },
+    {
+      "id": "leave-no-trace-land-rules", "name": "Land Access and Low-Impact Camping", "tier": 3, "requires": ["route-planning", "basic-camping-kit"], "hours": 5,
+      "summary": "Know where you may drive and camp, and leave tracks and campsites as you found them so access stays open.",
+      "steps": ["Learn land categories such as national forest, BLM and private land, and which allow dispersed camping.", "Stay on designated tracks, and never drive around obstacles or across fragile soil or wet trails.", "Camp on durable existing sites, 200 feet from water, and pack out all trash and human waste.", "Follow fire restrictions and use a fire pan or a stove when fires are banned."],
+      "drills": ["Check land rules and fire status for a planned route, writing a one page summary.", "Break camp and photograph the site to confirm no visible trace remains."],
+      "mastery": "You can name the camping and driving rules of three land types and leave a camp with no trace.",
+      "mistakes": ["Driving off the track to avoid a puddle.", "Camping beside water sources.", "Lighting a fire during a ban."]
+    },
+    {
+      "id": "lead-expedition", "name": "Leading and Teaching Overland Trips", "tier": 5, "requires": ["expedition-planning", "advanced-recovery"], "hours": 40,
+      "summary": "Lead a multi-week international overland trip and teach others the skills to be self-reliant.",
+      "steps": ["Lead a convoy with radios, a lead and tail vehicle, and clear rules about spacing and stops.", "Run a skills day teaching tyre pressure, recovery and navigation to newer overlanders.", "Make go or no-go decisions on weather, river levels and security with a written criteria.", "Debrief after each trip and publish a route and lessons learnt for others."],
+      "drills": ["Lead a 5 vehicle convoy on a 3 day trip and brief the group each morning.", "Teach a 4 hour recovery workshop to 6 people, with each person completing a safe recovery."],
+      "mastery": "You can lead a 2 week overland trip across varied terrain, with a safe group and clear decisions, and finish with everyone healthy.",
+      "mistakes": ["Pressing on in poor weather to hold the schedule.", "Letting the convoy string out so it loses contact.", "Skipping a debrief so lessons are lost."]
+    }
+  ]
+}

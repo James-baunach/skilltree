@@ -1,0 +1,117 @@
+{
+  "hobby": "paper-airplanes",
+  "nodes": [
+    {
+      "id": "paper-and-creases", "name": "Paper Choice and Sharp Creases", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Every good plane starts with flat, symmetrical folds on the right paper. Sloppy creases create drag and make the plane veer.",
+      "steps": ["Use standard 80 gsm printer paper (A4 or letter) that is flat and free of curls or old folds.", "Fold along the centre line by matching corner to corner, and run a fingernail along the crease.", "Check symmetry by holding the folded plane up to the light and looking for any gap between the layers.", "Unfold and refold any crease that is off by more than a millimetre."],
+      "drills": ["Fold ten sheets in half and check each one against a ruler for corner alignment.", "Fold the same sheet three times and compare how the crease holds up."],
+      "mastery": "You fold a centre crease on ten sheets with edges matching to within one millimetre every time.",
+      "mistakes": ["Skipping the fingernail pass so the crease springs open.", "Using sheets that were already folded or curled.", "Folding by eye and letting corners drift apart."]
+    },
+    {
+      "id": "classic-dart", "name": "The Classic Dart", "tier": 1, "requires": ["paper-and-creases"], "hours": 1.5, "partyTrick": 2,
+      "summary": "The dart is the plane everyone knows: a fast, straight flier that teaches the basic nose and wing folds.",
+      "steps": ["Fold the sheet in half lengthwise, unfold, and fold the top two corners into the centre crease.", "Fold the new angled edges into the centre crease again to make a sharper point.", "Fold the whole plane in half along the centre crease, with the folds on the outside.", "Fold each wing down so the top edge meets the bottom of the body, leaving a flat wing."],
+      "drills": ["Build five darts and throw each ten times, noting which flies straightest.", "Throw one from shoulder height at three speeds and see which lasts longest."],
+      "mastery": "You fold a dart that flies straight for at least 8 metres in 8 of 10 throws.",
+      "mistakes": ["Making the nose folds uneven so the plane turns.", "Leaving the wings at different angles.", "Throwing it too hard and stalling it into a dive."]
+    },
+    {
+      "id": "throwing-basics", "name": "Throwing and Launching", "tier": 1, "requires": ["classic-dart"], "hours": 2,
+      "summary": "Half of a flight is in the throw. A smooth, level launch gives the plane its best chance at a long glide.",
+      "steps": ["Hold the plane under the body about a third of the way back, pinching the fold between thumb and finger.", "Aim slightly above horizontal, about 10 degrees, and push forward with a smooth arm motion.", "Release without flicking the wrist, letting the plane leave your hand level.", "Throw outdoors on a still day or in a large hallway, free from fans and open windows."],
+      "drills": ["Throw one plane twenty times from the same spot and mark each landing with tape.", "Throw at three angles, flat, slightly up and steeply up, and measure the distance of each."],
+      "mastery": "You launch the same plane ten times and land every throw within a one metre circle of the average distance.",
+      "mistakes": ["Throwing steeply upward, which causes a stall and a nosedive.", "Gripping the wings and bending them out of shape.", "Testing in wind and blaming the plane."]
+    },
+    {
+      "id": "trim-and-adjust", "name": "Trimming and Adjusting", "tier": 1, "requires": ["throwing-basics"], "hours": 2,
+      "summary": "Small bends in the trailing edge change a plane's flight. Learning to trim lets you fix a plane rather than start over.",
+      "steps": ["Bend the back edges of both wings up slightly to make elevators that lift the nose when the plane dives.", "If the plane turns left, bend the right trailing edge down a hair and the left edge up.", "Throw after each tweak, changing only one thing at a time so you know what helped.", "Add a small vertical fold at the tail if the plane yaws, and check for improvement."],
+      "drills": ["Fix a plane that dives by adding elevator bends, and throw ten times to confirm.", "Deliberately make a plane turn left, then trim it to fly straight again."],
+      "mastery": "You trim a misbehaving plane to fly straight for 8 metres within five adjustments.",
+      "mistakes": ["Making big bends instead of tiny ones.", "Changing three things at once.", "Bending the leading edge, which spoils lift."]
+    },
+    {
+      "id": "glider-fold", "name": "Wide-Wing Glider", "tier": 2, "requires": ["trim-and-adjust"], "hours": 2.5,
+      "summary": "Gliders trade speed for long, floating flights. Their wide wings and heavy nose are the key to a slow, steady descent.",
+      "steps": ["Fold the top corners into the centre, then fold the top edge down to make a thick nose.", "Fold the new top corners into the centre again, then fold the nose point back over.", "Fold the plane in half and fold wings wide and flat, about 2 cm from the bottom edge.", "Add a slight upward bend to the wing tips for stability."],
+      "drills": ["Throw a glider gently 15 times and time each flight with a stopwatch.", "Compare the glider to your dart and record the flight time of each."],
+      "mastery": "You fold a glider that stays aloft for at least 4 seconds indoors in 8 of 10 throws.",
+      "mistakes": ["Throwing a glider as hard as a dart.", "Wings too short so it behaves like a dart.", "Leaving the nose too light so it stalls."]
+    },
+    {
+      "id": "aerodynamics-basics", "name": "Why Planes Fly", "tier": 2, "requires": ["trim-and-adjust"], "hours": 2,
+      "summary": "Understanding lift, drag, weight and thrust turns trial and error into design choices.",
+      "steps": ["Learn the four forces: lift from the wings, weight from the paper, thrust from your throw and drag from air.", "Explore centre of gravity by balancing a folded plane on a finger and noting the balance point.", "Add a paperclip to the nose and see how the balance point and flight change.", "Compare wing area and wingspan across your planes and link them to the flight you see."],
+      "drills": ["Add a paperclip to three positions on one plane and throw ten times each.", "Draw a diagram of your best plane and label the four forces."],
+      "mastery": "You explain what causes a stall and a dive, and fix both on a test plane by moving its centre of gravity.",
+      "mistakes": ["Assuming heavier planes always fly farther.", "Ignoring the balance point.", "Treating all wings as the same."]
+    },
+    {
+      "id": "stunt-plane", "name": "Stunt and Looping Planes", "tier": 2, "requires": ["classic-dart", "aerodynamics-basics"], "hours": 2.5, "partyTrick": 5,
+      "summary": "A stunt plane uses strong elevator bends to loop, boomerang and return, a fun party piece.",
+      "steps": ["Fold a dart with a wider body and narrow wings, then add large upturned elevators at the rear.", "Throw gently upward so the nose rises and the plane starts a loop.", "Adjust the elevator angle: more bend makes a tighter loop, less makes a wider one.", "Add a slight rudder bend to make the loop curve back toward you."],
+      "drills": ["Throw a stunt plane ten times and record how many complete a full loop.", "Tune the elevators until it returns within 2 metres of your feet."],
+      "mastery": "You throw a plane that loops and lands within two metres of you in 5 of 10 throws.",
+      "mistakes": ["Over-bending the elevators so it stalls at the top.", "Throwing too hard and flying straight past the loop.", "Using worn paper with floppy folds."]
+    },
+    {
+      "id": "delta-wing", "name": "Delta Wing and Speed Planes", "tier": 3, "requires": ["stunt-plane", "glider-fold"], "hours": 3,
+      "summary": "Delta wings are triangular and fast, with a small span and a long body that cuts through air with little drag.",
+      "steps": ["Fold the nose to a narrow point and fold the sides in twice for a sharp, thin body.", "Fold the wings down to form a flat delta with the trailing edge level.", "Tape a small piece of cardboard under the nose for weight if the plane floats.", "Throw hard and level, and watch for a straight, fast flight."],
+      "drills": ["Measure the flight of a delta over 15 metres, timing with a phone.", "Compare a delta with and without nose weight over ten throws each."],
+      "mastery": "You fold a delta that flies 12 metres or more straight and level in 7 of 10 throws.",
+      "mistakes": ["Folding the wings unevenly so it rolls.", "Adding too much nose weight so it dives.", "Throwing in a way that adds sideways spin."]
+    },
+    {
+      "id": "distance-record", "name": "Distance Design", "tier": 3, "requires": ["delta-wing", "aerodynamics-basics"], "hours": 4,
+      "summary": "A distance plane balances speed and lift. Small changes in nose weight, wing sweep and throwing angle decide the result.",
+      "steps": ["Pick a base design, such as a refined dart, and fold ten copies with identical measurements.", "Change a single variable, like nose weight or winglet size, in each copy and test all ten.", "Throw each at the same angle and speed and measure the distance on a tape measure.", "Record the data in a notebook and pick the best configuration."],
+      "drills": ["Run three test rounds of ten throws each and record the average distance.", "Pick the best design and test it on a different day to see if it holds."],
+      "mastery": "You reach a repeatable average of 20 metres with a hand launched plane, tested across at least 20 throws.",
+      "mistakes": ["Testing in changing wind.", "Changing several variables at once.", "Judging by one lucky throw."]
+    },
+    {
+      "id": "duration-design", "name": "Duration and Thermal Gliders", "tier": 3, "requires": ["glider-fold", "aerodynamics-basics"], "hours": 4,
+      "summary": "Duration planes aim for hang time rather than distance. They are launched high and floated gently, using smooth air and sometimes thermals.",
+      "steps": ["Fold a high aspect ratio glider with a long, narrow wing and a very light body.", "Launch at a steep angle, about 45 degrees, and let the plane transition into a slow glide.", "Practise in a tall room or a gym, where ceiling height lets you time long flights.", "Time every flight with a stopwatch and adjust the trim by tiny amounts."],
+      "drills": ["Time ten high launches and record your best three.", "Trim the plane to circle slowly rather than fly straight, and keep it in the air for 6 seconds."],
+      "mastery": "You achieve a time aloft of at least 7 seconds indoors in 5 of 10 launches.",
+      "mistakes": ["Launching too flat so the glide never starts.", "Using thick paper that adds weight.", "Making the wings floppy so they twist."]
+    },
+    {
+      "id": "advanced-folds", "name": "Advanced Folds and Variants", "tier": 4, "requires": ["distance-record", "duration-design"], "hours": 6,
+      "summary": "Experts fold complex designs with winglets, canards and layered noses, each with a specific purpose.",
+      "steps": ["Fold a plane with winglets by turning up the wing tips by 90 degrees to reduce wingtip vortices.", "Try a canard layout with a small forward wing, which improves pitch stability.", "Learn a bi-plane style fold to make a short, stable flier.", "Record your folds with photographs so each design can be reproduced exactly."],
+      "drills": ["Fold five variants of a single base plane and test each with ten throws.", "Compare winglets of 1 cm, 2 cm and 3 cm on the same plane and record the results."],
+      "mastery": "You fold four distinct advanced designs from memory, each flying consistently for 10 metres or more.",
+      "mistakes": ["Adding winglets without balancing the plane.", "Overcomplicating a design that already works.", "Not recording folds so a good plane is lost."]
+    },
+    {
+      "id": "competition-prep", "name": "Competition Preparation", "tier": 4, "requires": ["advanced-folds"], "hours": 8,
+      "summary": "Paper plane contests judge distance, time aloft and aerobatics under set rules. Preparing means knowing the rules and building a reliable team of planes.",
+      "steps": ["Read the rules of a contest, such as Red Bull Paper Wings or a local event, and note limits on paper size, glue and cuts.", "Prepare a set of at least five test planes of the winning design, folded from the specified paper.", "Practise throwing in the style of the contest: indoor for duration, outdoor for distance.", "Plan a warm-up routine: five practice throws, then choose the best plane for the round."],
+      "drills": ["Do a mock contest with ten throws for distance and record the average.", "Do a mock duration round and record your best three flights."],
+      "mastery": "You enter a local or online contest and place in the top third using a plane you designed yourself.",
+      "mistakes": ["Breaking a rule on paper size or glue and being disqualified.", "Bringing only one plane.", "Skipping the warm-up throws."]
+    },
+    {
+      "id": "record-grade", "name": "Record Level Flight", "tier": 5, "requires": ["competition-prep", "advanced-folds"], "hours": 14,
+      "summary": "World records for paper plane distance and time aloft come from engineered folds, careful materials and a trained thrower, working within strict rules.",
+      "steps": ["Study published world record designs and the rules set by Guinness World Records for paper aircraft.", "Develop your own design through at least 30 iterations, logging each one with measurements.", "Train throwing strength and technique, working on a consistent overhand launch.", "Test in a controlled indoor space and record every flight on video for judging."],
+      "drills": ["Run 50 recorded throws of your best design in one session and compute the average and best distance.", "Review video of each throw and note any release error."],
+      "mastery": "You achieve a recorded flight in the top percentile of your own data, and have a documented design that others can reproduce for a result within 10 percent.",
+      "mistakes": ["Chasing a single great throw with no repeatable design.", "Not filming the attempt, so it cannot be verified.", "Ignoring the strict rules for paper and folding."]
+    },
+    {
+      "id": "teaching-planes", "name": "Teaching and Outreach", "tier": 5, "requires": ["advanced-folds", "competition-prep"], "hours": 10,
+      "summary": "Teaching paper planes is rewarding and tests your understanding. A good workshop ties folding to the physics of flight.",
+      "steps": ["Plan a 60 minute workshop for children or a club, with one simple fold, one glider and one stunt plane.", "Prepare a set of pre-folded examples so beginners see the target before folding.", "Run a flight contest at the end with categories for distance, time and style.", "Gather feedback and refine the workshop for next time."],
+      "drills": ["Teach a one hour class to at least six people and note where they struggled.", "Revise your handouts and repeat the class with a new group."],
+      "mastery": "You run a workshop where at least 80 percent of attendees finish a plane that flies 6 metres or more.",
+      "mistakes": ["Explaining physics before anyone has folded anything.", "Using paper too thin for beginners' hands.", "Running a contest without safe throwing zones."]
+    }
+  ]
+}
