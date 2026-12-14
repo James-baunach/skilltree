@@ -1,0 +1,117 @@
+{
+  "hobby": "composing",
+  "nodes": [
+    {
+      "id": "notation-setup", "name": "Notation Software and Score Reading", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Get fluent with a notation program and read full scores so you can write down exactly what you hear.",
+      "steps": ["Install a notation editor such as MuseScore, Dorico or Sibelius and enter a 16 bar tune using both keyboard and mouse.", "Learn clefs, key signatures, transpositions and the order of instruments in a full orchestral score.", "Follow a score from a Haydn or Mozart symphony while listening to a recording, tracking each line with your finger.", "Print or export a clean lead sheet with title, tempo, rehearsal marks and bar numbers."],
+      "drills": ["Enter one page of a Bach chorale into your software in under 20 minutes.", "Follow three symphony movements with the score, naming each instrument entry as it happens."],
+      "mastery": "You can notate a 32 bar piece for string quartet with correct transpositions and print parts with no layout errors.",
+      "mistakes": ["Entering transposing instruments at concert pitch without checking.", "Relying on playback instead of reading the score.", "Ignoring layout and leaving overlapping text or missing bar numbers."]
+    },
+    {
+      "id": "melody-writing", "name": "Melody Writing", "tier": 1, "requires": ["notation-setup"], "hours": 10,
+      "summary": "Write memorable melodies with a clear shape, rhythm and phrase structure, which every later skill builds on.",
+      "steps": ["Write an 8 bar melody in a major key using stepwise motion with one leap, and sing it back without an instrument.", "Use a motif of 2 to 4 notes and vary it by repetition, sequence and rhythm change across the phrase.", "Build a 4 plus 4 bar period, with a half cadence at the end of the first phrase and an authentic cadence at the end of the second.", "Sing or play every melody to check it is breathable and fits the range of the instrument."],
+      "drills": ["Write 10 eight bar melodies in different keys and metres, one a day.", "Take a favourite tune and rewrite its rhythm while keeping the pitches, then do the reverse."],
+      "mastery": "You can write an 8 bar melody that a friend hums back correctly after hearing it twice.",
+      "mistakes": ["Writing too many leaps and no shape.", "Repeating a motif unchanged until it sounds mechanical.", "Ignoring the singer's or player's range and breath."]
+    },
+    {
+      "id": "harmony-voice-leading", "name": "Harmony and Voice Leading", "tier": 1, "requires": ["notation-setup"], "hours": 14,
+      "summary": "Understand chords, progressions and how voices move smoothly between them, so your harmony supports the melody.",
+      "steps": ["Learn triads and seventh chords in root position and inversion, and label them with Roman numerals in a Bach chorale.", "Write a four part progression I IV V I using smooth voice leading with no parallel fifths or octaves.", "Add a passing chord or a secondary dominant such as V of V to a 4 bar phrase and listen to the colour.", "Harmonise your own melody from the previous node, trying three different chord choices and comparing them."],
+      "drills": ["Harmonise 5 chorale melodies in four parts, checking for parallels with the software's analysis tool.", "Label the Roman numerals of 10 pop or classical songs by ear and with the score."],
+      "mastery": "You can write a 16 bar four part chorale with clean voice leading and at least two secondary chords.",
+      "mistakes": ["Moving every voice in the same direction.", "Doubling the leading tone.", "Choosing chords by sound without checking the melody note."]
+    },
+    {
+      "id": "rhythm-form", "name": "Rhythm, Metre and Basic Form", "tier": 1, "requires": ["melody-writing"], "hours": 8,
+      "summary": "Control time and structure: syncopation, changing metre, and the building blocks of binary, ternary and rondo forms.",
+      "steps": ["Write short pieces in 3/4, 6/8 and 5/4, and tap each while counting aloud.", "Learn binary (AB), ternary (ABA) and rondo (ABACA) forms by following one example of each in a score.", "Create contrast between sections by changing key, texture, register or rhythm.", "Make a one minute piece in ABA form with a clear return of the opening theme."],
+      "drills": ["Write four 8 bar rhythmic patterns that use syncopation and play them on a drum pad.", "Draw a form map of three pieces with section length in bars."],
+      "mastery": "You can compose a one minute ABA piece where listeners can point out the return of A.",
+      "mistakes": ["Changing everything between sections so there is no unity.", "Writing in odd metres without feeling the pulse.", "Ending without a clear cadence."]
+    },
+    {
+      "id": "instrument-ranges", "name": "Instrument Ranges and Writing Idiomatically", "tier": 2, "requires": ["harmony-voice-leading", "rhythm-form"], "hours": 14,
+      "summary": "Learn what each orchestral instrument can play comfortably, so your writing sounds natural and is playable.",
+      "steps": ["Chart the playable range, best register and transposition of each woodwind, brass and string instrument.", "Learn string techniques such as pizzicato, arco, divisi, and tremolo, and when to avoid double stops.", "Write a short phrase for flute and clarinet in their best registers, respecting breath length.", "Ask a real player to try your passage and note what feels awkward."],
+      "drills": ["Rewrite a 4 bar melody for violin, oboe, horn and trumpet, adjusting range and articulation each time.", "Make a one page cheat sheet of ranges and transpositions from memory in 20 minutes."],
+      "mastery": "You can write a 16 bar piece for wind quintet where a player confirms that every line is playable at sight.",
+      "mistakes": ["Writing high notes that a player cannot sustain.", "Forgetting players need time to breathe.", "Writing fast repeated notes on a slow instrument."]
+    },
+    {
+      "id": "counterpoint", "name": "Counterpoint", "tier": 2, "requires": ["harmony-voice-leading"], "hours": 20,
+      "summary": "Write independent melodic lines that work together, the foundation of rich textures and fugal writing.",
+      "steps": ["Work through first species (note against note) with a cantus firmus, avoiding parallel perfect intervals.", "Move to second and third species, adding passing notes, suspensions and dissonance rules.", "Write a two part invention on a short subject, imitating it at the fifth in the second voice.", "Study a Bach two part invention and mark each statement of the subject."],
+      "drills": ["Write 10 first species exercises on different cantus firmi, checking each against the rules.", "Compose an 8 bar two part invention with at least two imitative entries."],
+      "mastery": "You can write a 16 bar two voice invention with correct imitation, clean dissonance treatment and a cadence.",
+      "mistakes": ["Making both voices move in parallel.", "Letting lines cross awkwardly.", "Treating counterpoint as a list of rules without listening."]
+    },
+    {
+      "id": "development-technique", "name": "Thematic Development", "tier": 2, "requires": ["melody-writing", "rhythm-form"], "hours": 14,
+      "summary": "Turn a small idea into a whole piece by varying, sequencing, fragmenting and transforming it.",
+      "steps": ["Take a 2 bar motif and write five variations: sequence, inversion, augmentation, diminution and a change of mode.", "Study the opening of Beethoven's Fifth Symphony to see how a four note motif spawns a whole movement.", "Write a theme and variations with 4 variations, each with a distinct character.", "Mark each transformation in your score so you can explain it."],
+      "drills": ["Write 6 variations on 'Twinkle Twinkle' in different styles.", "Develop one 2 bar motif across 32 bars and annotate every transformation."],
+      "mastery": "You can write a 2 minute piece in which a single motif appears in at least 5 recognisable guises.",
+      "mistakes": ["Introducing new ideas instead of developing one.", "Making variations too similar.", "Not keeping the original recognisable."]
+    },
+    {
+      "id": "orchestration-basics", "name": "Orchestration Fundamentals", "tier": 3, "requires": ["instrument-ranges", "counterpoint"], "hours": 25,
+      "summary": "Combine instruments for balance, blend and contrast, by voicing chords, doubling lines and choosing colour.",
+      "steps": ["Orchestrate a piano piece for strings only, then for winds, then full orchestra, comparing results.", "Study balance: brass is louder than woodwinds, and low instruments need fewer players to hold their weight.", "Use doublings carefully, such as flute over oboe for brightness, or clarinet with horn for warmth.", "Read Rimsky-Korsakov's Principles of Orchestration or Adler's Study of Orchestration alongside scores."],
+      "drills": ["Orchestrate 16 bars of a Chopin prelude for chamber orchestra in 3 different ways.", "Reduce 3 pages of an orchestral score to piano and compare balance with the original."],
+      "mastery": "You can orchestrate a 2 minute piano piece for 20 players where every line is audible and the balance is judged good by a conductor.",
+      "mistakes": ["Doubling every line.", "Using full tutti throughout.", "Ignoring the weak register of each instrument."]
+    },
+    {
+      "id": "sample-libraries", "name": "Sample Libraries and Mockups", "tier": 3, "requires": ["orchestration-basics"], "hours": 25,
+      "summary": "Make convincing digital mockups using sample libraries, with expressive control of dynamics, articulation and space.",
+      "steps": ["Set up a DAW with an orchestral sample library such as Spitfire, Orchestral Tools or a free alternative like BBC Symphony Orchestra Discover.", "Use CC1 (dynamics) and CC11 (expression) to shape each phrase, not just note velocity.", "Layer short and long articulations for natural attacks and sustain.", "Add reverb as a shared space to put instruments in the same hall, and balance with a simple mix."],
+      "drills": ["Mock up a 32 bar string passage with expressive dynamics and compare it to a real recording.", "Programme a flute solo with 3 different articulations and automate vibrato across the phrase."],
+      "mastery": "You can produce a 3 minute orchestral mockup where listeners could not tell which sections are samples in a blind test of 5 people.",
+      "mistakes": ["Leaving everything quantised and at one velocity.", "Using too much reverb per instrument.", "Writing parts that real players could not play just because the sample allows it."]
+    },
+    {
+      "id": "style-and-genre", "name": "Writing for Film, Games and Stage", "tier": 3, "requires": ["development-technique", "sample-libraries"], "hours": 25,
+      "summary": "Compose to picture and interactivity: hit points, mood, leitmotif and loopable game music.",
+      "steps": ["Score a 1 minute film clip with hit points, tempo map and a theme that supports the emotion.", "Learn leitmotif by studying Howard Shore's Lord of the Rings or John Williams's themes.", "Write a looping game cue that works with a seamless loop and a layered intensity version.", "Deliver stems and a cue sheet with timings, as a professional client would expect."],
+      "drills": ["Score three different 60 second clips in different genres, each in a single day.", "Write a 2 minute loop where the transition from end to start is seamless."],
+      "mastery": "You can score a 3 minute scene to picture with synced hit points and deliver clean stems that a director approves.",
+      "mistakes": ["Underscoring dialogue with a busy melody.", "Hitting every cut instead of the key moments.", "Making a loop with an audible gap."]
+    },
+    {
+      "id": "live-players", "name": "Working with Live Players and Parts", "tier": 4, "requires": ["orchestration-basics"], "hours": 30,
+      "summary": "Prepare clean scores and parts, rehearse efficiently and revise based on what the players tell you.",
+      "steps": ["Extract parts with rehearsal letters, page turns at rests, cues for long rests and clear dynamics.", "Book a small ensemble for a 1 hour reading session, and rehearse the hardest passages first.", "Listen carefully, and mark each change right away in the score with bar numbers.", "Thank the players and ask for notes on playability, then revise and re-send corrected parts."],
+      "drills": ["Prepare full parts for a string quartet piece and have a proofreader find fewer than 3 errors.", "Run one recorded rehearsal and list 10 specific revisions."],
+      "mastery": "You have heard a piece of yours performed live by a real ensemble and delivered a revised score and parts afterwards.",
+      "mistakes": ["Arriving with unclear parts and no page turns.", "Defending a passage that players find unplayable.", "Failing to number bars or add rehearsal marks."]
+    },
+    {
+      "id": "advanced-harmony", "name": "Advanced Harmony and Modern Language", "tier": 4, "requires": ["counterpoint", "development-technique"], "hours": 30,
+      "summary": "Explore chromatic harmony, modal mixture, extended chords and post-tonal ideas to widen your palette.",
+      "steps": ["Study Neapolitan, augmented sixth and borrowed chords, and write a short example of each.", "Learn modes, quartal harmony and pitch class sets, and analyse a piece by Debussy or Messiaen.", "Write a 32 bar piece that modulates through at least three keys using common chord and pivot techniques.", "Rework a tonal piece with reharmonisation, keeping the melody but changing at least half the chords."],
+      "drills": ["Analyse 5 bars of a Debussy prelude chord by chord, naming the scale source.", "Reharmonise a hymn tune three times in different styles."],
+      "mastery": "You can compose a 2 minute piece with at least three key areas and one non-functional passage, with a written analysis of your choices.",
+      "mistakes": ["Adding exotic chords with no harmonic purpose.", "Modulating without preparing the new key.", "Copying a style without understanding the theory."]
+    },
+    {
+      "id": "extended-work", "name": "Extended Work and Voice", "tier": 4, "requires": ["live-players", "style-and-genre"], "hours": 60,
+      "summary": "Write a large scale piece of 10 minutes or more that holds structure, pacing and a personal sound.",
+      "steps": ["Plan the architecture on paper: sections, key plan, climax at around two thirds, and a satisfying ending.", "Write a short score first, then expand it into full orchestration section by section.", "Get feedback from a mentor or composer peer at three stages: sketch, draft and finished score.", "Record the best available performance, even a mockup, and listen as an audience."],
+      "drills": ["Draw a form map for a 10 minute piece and mark tempo, key and texture for each section.", "Complete a first draft of one section per week for 8 weeks."],
+      "mastery": "You have completed a 10 minute work with a clear arc and personal voice, with a score, parts and a recording.",
+      "mistakes": ["Starting to orchestrate before the structure is clear.", "Putting the climax too early.", "Copying a favourite composer instead of finding your own sound."]
+    },
+    {
+      "id": "professional-practice", "name": "Professional Practice, Competitions and Teaching", "tier": 5, "requires": ["extended-work", "advanced-harmony"], "hours": 60,
+      "summary": "Move into public work: submit to competitions, join a society, and teach or mentor other composers.",
+      "steps": ["Prepare a portfolio with 3 scores, recordings and a short biography, and submit to a call for scores.", "Join a performing rights organisation such as PRS, ASCAP or BMI and register your works.", "Apply for a residency, a young composers programme or a workshop with an ensemble.", "Teach a beginner composition class or mentor a student through a first piece."],
+      "drills": ["Submit to 3 calls for scores or competitions in a year and keep a log of the results.", "Teach a 6 session composition course with a finished piece for each student."],
+      "mastery": "You have had a work performed in public, registered with a rights body and mentored at least one other composer to a finished piece.",
+      "mistakes": ["Submitting without reading the instrumentation rules.", "Taking rejection personally.", "Giving away rights without understanding the contract."]
+    }
+  ]
+}

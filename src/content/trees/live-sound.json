@@ -1,0 +1,125 @@
+{
+  "hobby": "live-sound",
+  "nodes": [
+    {
+      "id": "signal-flow", "name": "Signal Flow Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand the path a sound takes from microphone to speaker, so you can find any fault by following the chain.",
+      "steps": ["Trace a signal on a small desk: source, cable, stage box or input, preamp, channel, bus, master fader, amp, speaker.", "Learn the difference between mic level, line level and speaker level, and which connectors usually carry each.", "Label every input and output on a channel strip with tape, then explain out loud what each knob and button does.", "Unplug one link at a time while a signal plays and note exactly where the sound disappears."],
+      "drills": ["Draw the full signal path of a venue's PA from memory in 10 minutes, then check it against the real rig.", "Patch a mic, a DI box and a keyboard into six channels in under 5 minutes, three times."],
+      "mastery": "You can start from silence on a faulty channel and locate the broken link in the chain within 3 minutes.",
+      "mistakes": ["Plugging a speaker output into a line input.", "Assuming a dead channel is a desk fault before checking the cable.", "Leaving phantom power on while plugging in or unplugging gear."]
+    },
+    {
+      "id": "cables-connectors", "name": "Cables, DI Boxes and Stage Hygiene", "tier": 1, "requires": ["signal-flow"], "hours": 4,
+      "summary": "Know your XLR, TRS, TS and speakon connectors, balanced versus unbalanced lines, and how to keep a stage tidy and safe.",
+      "steps": ["Identify XLR, quarter inch TS, TRS, speakon and RCA connectors and say which are balanced and which are not.", "Learn the over under coil so cables last longer and never tangle, practising on a 10 metre lead.", "Use a DI box on a bass, keyboard or acoustic guitar and hear how it removes hum compared with a long unbalanced lead.", "Tape down or ramp every cable that crosses a walkway, and keep power cables away from signal cables."],
+      "drills": ["Coil and uncoil 10 cables with the over under method until none twist, timing yourself.", "Build a labelled snake plan for an 8 piece band on paper in 15 minutes."],
+      "mastery": "You can set up a 12 input stage with tidy, labelled, taped cables and no hum in 25 minutes.",
+      "mistakes": ["Wrapping cables tightly around your elbow.", "Running mains cable parallel to mic cable and picking up hum.", "Leaving trip hazards across the stage or the front of house walkway."]
+    },
+    {
+      "id": "gain-staging", "name": "Gain Staging", "tier": 1, "requires": ["signal-flow"], "hours": 5,
+      "summary": "Set the preamp gain so each channel is strong and clean, with headroom before clipping. Everything after it depends on this.",
+      "steps": ["Ask the performer to play at their loudest, then raise the gain until the meter peaks around minus 10 to minus 6 dBFS on a digital desk.", "Keep faders near unity (the zero mark) after setting gain, rather than pulling gain up high and faders down low.", "Learn what the PFL or solo button and the clip light tell you about each channel.", "Re-check gain at the first loud chorus, because soundcheck is often quieter than the real show."],
+      "drills": ["Gain 8 channels at soundcheck with a band playing at full volume, in under 6 minutes.", "Deliberately clip one channel, listen to the distortion, then fix it, three times with different sources."],
+      "mastery": "You set gain on a full band so that no channel clips at show volume and every fader sits within 6 dB of unity.",
+      "mistakes": ["Setting gain while the player is only strumming softly.", "Using faders as the main level control while gain sits near zero.", "Ignoring the clip light because the music still sounds fine."]
+    },
+    {
+      "id": "mic-basics", "name": "Microphone Types and Placement", "tier": 1, "requires": ["signal-flow"], "hours": 6,
+      "summary": "Choose between dynamic and condenser, understand polar patterns, and place a mic where it captures the sound you actually want.",
+      "steps": ["Compare a dynamic cardioid (like a Shure SM58 or SM57) with a condenser on the same voice, noting the difference in sensitivity.", "Learn cardioid, supercardioid and omni patterns and find the null points on a stage monitor setup.", "Test the proximity effect by moving a vocal mic from 2 cm to 20 cm away and listening to the bass change.", "Place mics for vocals, an acoustic guitar and a guitar amp, moving each in small steps while a friend plays."],
+      "drills": ["Record the same voice at 5 distances and 3 angles and note which one you would pick for a gig.", "Mic a guitar cabinet with an SM57 at three positions on the speaker cone and describe each tone."],
+      "mastery": "You can place and select mics for a 5 piece band's vocals and guitars so the sound is clear before touching any EQ.",
+      "mistakes": ["Pointing a vocal mic towards the wedge monitor.", "Placing an SM57 on the cone edge and wondering why it sounds dull.", "Forgetting to use a windscreen or pop filter on a close vocal."]
+    },
+    {
+      "id": "eq-fundamentals", "name": "EQ Fundamentals", "tier": 2, "requires": ["gain-staging", "mic-basics"], "hours": 8,
+      "summary": "Shape tone with high pass filters, shelves and parametric bands so each instrument has its own space in the mix.",
+      "steps": ["Learn the frequency ranges: low rumble below 80 Hz, mud around 200 to 400 Hz, presence around 3 to 5 kHz, air above 10 kHz.", "High pass every channel that does not need bass, such as vocals at 80 to 100 Hz and acoustic guitar near 80 Hz.", "Sweep a narrow boosted band across a source to find a problem frequency, then cut it by 3 to 6 dB.", "Prefer cutting over boosting, and A/B with the EQ bypassed every time you make a change."],
+      "drills": ["Take a muddy recorded vocal and clear it with three cuts or fewer, in 10 minutes.", "Play pink noise through a pair of speakers and identify 5 boosted frequencies by ear using a sweep."],
+      "mastery": "You can name the frequency of a boomy, harsh or nasal sound within one third octave band in 8 out of 10 blind tests.",
+      "mistakes": ["Boosting high frequencies on everything until the mix is fatiguing.", "Solo-ing channels and EQing them in isolation.", "Making large boosts with a narrow Q, which causes ringing."]
+    },
+    {
+      "id": "monitor-mixing", "name": "Monitor Mixes and Sidefills", "tier": 2, "requires": ["gain-staging", "mic-basics"], "hours": 8,
+      "summary": "Give each performer a stage mix they can hear and trust, without making the front of house sound worse.",
+      "steps": ["Learn the difference between wedges, sidefills and in ear monitors, and what each does to stage volume.", "Build each mix from the singer's request: usually their own voice first, then the instrument they pitch from.", "Position wedges on the null of the cardioid vocal mic, usually behind the capsule axis, to reduce bleed.", "Do a monitor check by asking each person, one by one, for 'a bit more of X' and giving small 1 to 2 dB moves."],
+      "drills": ["Create five separate monitor mixes on an aux set for a band in 15 minutes.", "Ring out each wedge to just below feedback, then reduce its level by 3 dB for headroom."],
+      "mastery": "You deliver stable monitor mixes for 5 players in a single soundcheck with no feedback and at most one repeat request each.",
+      "mistakes": ["Turning every wedge up until stage volume floods the room.", "Giving everyone everything in their wedge.", "Ignoring in ear users' need for ambience mics."]
+    },
+    {
+      "id": "feedback-control", "name": "Feedback Control and Ringing Out", "tier": 2, "requires": ["eq-fundamentals"], "hours": 7,
+      "summary": "Learn why feedback happens and how to get maximum gain before it, using placement first and a graphic or parametric EQ second.",
+      "steps": ["Understand the loop: mic hears speaker, amplifies it, repeats. Fix it with distance, angle and gain, then EQ.", "Ring out each monitor by raising the mic gain until it just rings, then cut that frequency 3 to 6 dB with a narrow filter.", "Identify feedback by ear: low howls around 100 to 300 Hz, midrange squeal around 1 to 3 kHz, whistle above 4 kHz.", "Pull the fader or mute immediately when feedback starts, then fix the cause."],
+      "drills": ["Ring out four wedges in a hall in under 10 minutes, noting every frequency you cut.", "With a friend generating feedback on purpose, kill the squeal in under 2 seconds by fader or mute 10 times."],
+      "mastery": "You can ring out a 4 wedge stage to at least 6 dB of gain before feedback using no more than 6 EQ cuts per monitor.",
+      "mistakes": ["Cutting too many bands and hollowing the sound.", "Fixing the EQ when the real problem is a mic pointing at a speaker.", "Waiting for the squeal to stop on its own."]
+    },
+    {
+      "id": "compression-dynamics", "name": "Compression and Gates", "tier": 2, "requires": ["eq-fundamentals"], "hours": 8,
+      "summary": "Use compressors to even out a vocal or bass and gates to clean up drums, hearing what the settings actually do.",
+      "steps": ["Learn the controls: threshold, ratio, attack, release, makeup gain, and set a vocal with ratio 3:1 and 3 to 6 dB of gain reduction.", "Use a slower attack on a bass or snare to let the transient through, then a faster attack to tame a loud vocalist.", "Set a gate on a floor tom so the threshold opens only for the hit and release closes before the next bleed.", "A/B each setting with the effect bypassed at matched volume, so you hear the change and not simple loudness."],
+      "drills": ["Compress a singer to hit 4 dB of reduction on loud notes only, at 3 different ratios.", "Gate a 3 piece drum kit so no tom opens on the snare hits, in under 10 minutes."],
+      "mastery": "You can explain every compressor setting you use in a mix and show with the meter that gain reduction does not exceed 6 dB on the lead vocal.",
+      "mistakes": ["Crushing everything with heavy compression.", "Setting a gate too tight and cutting off the tails of notes.", "Judging compression at a louder level after makeup gain."]
+    },
+    {
+      "id": "effects-reverb", "name": "Reverb, Delay and Effects", "tier": 3, "requires": ["compression-dynamics", "monitor-mixing"], "hours": 10,
+      "summary": "Add space and depth with reverb and delay sends, matched to the tempo and style of the song.",
+      "steps": ["Route effects through aux sends and returns, not as inserts, so one reverb can serve many channels.", "Pick a plate or small hall for vocals and a short room for drums, and keep the decay time under 1.5 seconds in dense songs.", "Set a delay to the song tempo using 60000 divided by the BPM in milliseconds, and mix it just below the point where you can hear repeats.", "High pass and low pass the effect return so reverb does not muddy the bass or sizzle in the top."],
+      "drills": ["Calculate quarter note and dotted eighth delay times for 5 different songs and dial them in during soundcheck.", "Mix a ballad and a fast rock song using different reverbs and decay times, noting how the vocal sits."],
+      "mastery": "You can set a tempo-matched delay and a reverb that a bandleader says helps the vocal without making it wash out.",
+      "mistakes": ["Using the same long reverb on every song.", "Leaving big reverb on the snare and kick in a small room.", "Making the effect louder than the dry signal."]
+    },
+    {
+      "id": "digital-desk", "name": "Digital Desk Workflow", "tier": 3, "requires": ["effects-reverb"], "hours": 10,
+      "summary": "Work fluently on a digital console with scenes, DCAs, mute groups and remote control from a tablet.",
+      "steps": ["Build a template scene with channel names, colours, high passes, gates and compressors already set, so soundcheck starts from a sensible base.", "Use DCA groups for drums, vocals and band so one fader gives you quick control during a song.", "Use mute groups and scene recall safely, with recall safes on channels you do not want to change.", "Walk the room with a tablet remote, listening in different seats while moving the main mix."],
+      "drills": ["Build a 24 channel template with labels and colour coding in 20 minutes, and save it.", "Recall three scenes in a row on a mock set and verify nothing has jumped, repeating until it is routine."],
+      "mastery": "You can take over an unfamiliar digital desk, load a scene and be mixing a 16 input band within 15 minutes.",
+      "mistakes": ["Recalling a scene and overwriting the monitor mix.", "Trusting the screen over your ears.", "Forgetting to save the scene before the venue's power cycle."]
+    },
+    {
+      "id": "system-tuning", "name": "PA System Setup and Tuning", "tier": 3, "requires": ["feedback-control", "digital-desk"], "hours": 12,
+      "summary": "Position speakers, check coverage, and tune the system with measurement so the mix you build translates across the room.",
+      "steps": ["Set mains at ear height or higher, in front of the microphones, and angle them to cover seats without hitting walls.", "Use a pink noise source and an RTA or a measurement tool such as Smaart or REW to see a rough room curve.", "Time align fills and delays to the main speakers using distance in metres and the speed of sound, roughly 343 m/s.", "Walk the room with music you know and fix the biggest problem first, usually low frequency buildup or harshness."],
+      "drills": ["Measure a room with pink noise from 5 positions and write down the three largest peaks.", "Calculate the delay in milliseconds for a delay stack 18 metres from the stage."],
+      "mastery": "You can tune a PA for a 150 seat room so that your reference tracks sound consistent in four different seats.",
+      "mistakes": ["Setting speakers behind the microphones.", "Fixing every room problem with the master EQ.", "Skipping a reference track you know well."]
+    },
+    {
+      "id": "mixing-live-band", "name": "Mixing a Full Band Live", "tier": 4, "requires": ["system-tuning", "effects-reverb"], "hours": 25,
+      "summary": "Balance a complete band in real time, riding vocals, supporting solos and shaping the arrangement with fader moves.",
+      "steps": ["Start with drums, then bass, then rhythm instruments, then vocals, listening for the point where the lead singer sits clear without being pushed.", "Ride the vocal fader through verses and choruses by 1 to 3 dB, keeping lyrics intelligible.", "Lift solos by 2 to 3 dB for the first bars, then bring them back.", "Listen for the whole band, scanning from kick to cymbals once per minute, so no instrument slowly drifts."],
+      "drills": ["Mix three full band gigs in a month, writing a one line note afterwards on what to change.", "Record the desk output and listen back the next day, listing three fixes for next time."],
+      "mastery": "You can mix a 6 piece band for a whole set with no feedback, no intelligibility complaints and the band asking you back.",
+      "mistakes": ["Letting the mix grow louder through the set.", "Burying the singer under the guitars.", "Making one big change instead of small moves."]
+    },
+    {
+      "id": "troubleshooting-show", "name": "Troubleshooting Under Pressure", "tier": 4, "requires": ["mixing-live-band"], "hours": 15,
+      "summary": "Diagnose hum, crackles, dead channels and power problems quickly during a show without panic.",
+      "steps": ["Build a fault checklist: mute, cable, input, phantom power, gain, fader, bus, output, amp, speaker.", "Fix ground loop hum by lifting the ground on a DI box, or by using a single mains source for the whole rig.", "Keep a spare kit: XLRs, a DI, a battery pack, gaffer tape, a spare SM58 and a torch.", "Talk to the artist and venue staff calmly, and fix the loudest problem first."],
+      "drills": ["Have a friend secretly unplug or mute 3 items on a rig, and find each fault in under 2 minutes.", "Pack and test a spares kit and verify each item works before every gig for a month."],
+      "mastery": "You can diagnose and fix a mid-set dead channel in under 60 seconds without stopping the song.",
+      "mistakes": ["Replacing parts at random instead of following the chain.", "Working with live mains without checking power safety.", "Leaving the desk unattended to fix a cable."]
+    },
+    {
+      "id": "festival-touring", "name": "Festival and Touring Workflow", "tier": 4, "requires": ["mixing-live-band", "troubleshooting-show"], "hours": 25,
+      "summary": "Handle changeovers, input lists, tech riders and shared systems for multi-act events where time is short and everything is a first.",
+      "steps": ["Read a tech rider, build an input list and stage plot, and send a clear version to the venue before the show.", "Run a 15 minute changeover by using line check sheets, patching from a prepared list and soundchecking only what matters.", "Share system tuning with the house engineer and agree who controls what.", "Keep a hearing safe level, typically under 100 dB(A) over a long set, and ask for a measurement if the venue has a limit."],
+      "drills": ["Write an input list and stage plot for 3 imaginary bands in 30 minutes each.", "Run a mock changeover with a timer, aiming to line check 16 channels in under 10 minutes."],
+      "mastery": "You can run front of house for 4 acts at a festival day, hitting every changeover within the 15 minute slot.",
+      "mistakes": ["Starting without an input list.", "Retuning the house system for each band.", "Ignoring sound level limits and neighbours' complaints."]
+    },
+    {
+      "id": "teach-certify", "name": "Teaching, Certification and Sound Design", "tier": 5, "requires": ["festival-touring"], "hours": 40,
+      "summary": "Reach a professional level: mix touring shows, train others and pursue recognised qualifications such as those in networked audio and rigging safety.",
+      "steps": ["Take a recognised course such as Dante certification Level 1 to 3 or a manufacturer's console training.", "Mentor a newer engineer through three full gigs, giving written feedback after each.", "Design a system for a new venue, including speaker choice, coverage maps, power plans and a budget.", "Learn to work with show control, timecode and lighting, collaborating with the production team."],
+      "drills": ["Teach a 2 hour beginner workshop on gain, EQ and feedback to 4 people and gather written feedback.", "Complete a Dante certification Level 1 exam and keep your certificate on file."],
+      "mastery": "You hold a recognised audio certification and have trained at least 2 other engineers to run a gig independently.",
+      "mistakes": ["Treating certification as a replacement for experience.", "Teaching only technical settings, not listening.", "Taking on a big system design without a power and safety review."]
+    }
+  ]
+}

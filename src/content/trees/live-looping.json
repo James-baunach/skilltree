@@ -1,0 +1,125 @@
+{
+  "hobby": "live-looping",
+  "nodes": [
+    {
+      "id": "pedal-setup", "name": "Pedal Setup and Signal Chain", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Connect a loop pedal, microphone and instrument correctly so you get clean, noise-free loops with no feedback.",
+      "steps": ["Connect your microphone or instrument to the input and the output to a small amplifier or PA, with the volume at zero.", "Set the input level so that the loudest sound lights the signal LED green, not red, to avoid clipping.", "Learn the footswitch: one press to record, one to play, one to overdub, and a long press to undo or clear.", "Keep the microphone away from the speaker, and test for feedback by raising the volume slowly."],
+      "drills": ["Record and play back a 4-second loop 20 times, with no clipping.", "Set up the full chain from scratch in under 5 minutes, 5 times."],
+      "mastery": "You set up the full chain unaided in under 5 minutes, and record a clean loop with no distortion or feedback.",
+      "mistakes": ["Turning the volume up with the microphone facing the speaker.", "Setting the input too hot, which causes distortion.", "Forgetting to check cables before a show."]
+    },
+    {
+      "id": "timing-first-loop", "name": "Timing the First Loop", "tier": 1, "requires": ["pedal-setup"], "hours": 3, "partyTrick": 5,
+      "summary": "Press the footswitch exactly on the beat so that your loop repeats seamlessly. Timing the start and end of a loop is the key skill.",
+      "steps": ["Tap a steady beat with your foot at 80 bpm, and count 1 2 3 4 aloud before pressing record.", "Record exactly 4 beats of a simple sound, such as a clap, and press the pedal again on beat 1 of the next bar.", "Listen to see if the loop repeats evenly, and if it drifts, record it again with a clean press.", "Use a metronome at first, and then try the loop with no click, relying on your internal pulse."],
+      "drills": ["Record 20 loops of 4 beats at 80 bpm, and check each for a clean seam.", "Record a 2-bar loop 10 times and note if the seam is early or late."],
+      "mastery": "You record 10 loops in a row of one bar or two with a seam so tight that you hear no click or gap on playback.",
+      "mistakes": ["Pressing the footswitch early or late and cutting the first note.", "Stopping the foot tap after recording.", "Choosing a loop length that is too long to remember."]
+    },
+    {
+      "id": "overdub-layers", "name": "Overdubbing Layers", "tier": 1, "requires": ["timing-first-loop"], "hours": 4,
+      "summary": "Stack sounds on top of the first loop to build a simple arrangement: a rhythm, a bass line and a melody.",
+      "steps": ["Record a rhythm loop of a clap, a tap or a simple shaker, and then press overdub to add a second layer.", "Add a bass line or a low hum in the next layer, keeping it quieter than the rhythm.", "Add a melody layer last, and stop the overdub on the beat so the loop continues smoothly.", "Learn to use undo to remove the last layer if you make a mistake."],
+      "drills": ["Build a 3-layer loop of 4 bars, 10 times, with each layer clean.", "Build a 4-layer loop and keep the level of each layer balanced."],
+      "mastery": "You build a 4-layer loop of rhythm, bass, harmony and melody in under 60 seconds, with no mistakes and a balanced mix.",
+      "mistakes": ["Overdubbing too loudly, which causes the loop to build up and distort.", "Adding too many layers too soon.", "Forgetting to count in before each layer."]
+    },
+    {
+      "id": "vocal-percussion-loops", "name": "Voice and Beat Loops", "tier": 1, "requires": ["overdub-layers"], "hours": 4, "partyTrick": 10,
+      "summary": "Use your voice as the first layers of a loop, with simple beats and bass sounds that give structure to the rest.",
+      "steps": ["Make a basic beat with a kick, a snare and a hi-hat sound and record two bars at 90 bpm.", "Add a hummed bass line below it, and a rhythmic 'doo' as a pad layer.", "Hold the microphone close for the bass sounds and further away for the loud hits.", "Test the loop with the volume up, listening for the level of each layer."],
+      "drills": ["Record a 2-bar beat loop 10 times, trying to get it clean each time.", "Add a bass and pad layer to a beat, and loop for 3 minutes."],
+      "mastery": "You record a beat, a bass and a pad layer in under 40 seconds and loop it for 3 minutes without drifting out of time.",
+      "mistakes": ["Popping the microphone with plosive sounds.", "Making the beat too busy.", "Pushing the bass too loud."]
+    },
+    {
+      "id": "song-structure-looping", "name": "Song Structure with Loops", "tier": 2, "requires": ["vocal-percussion-loops"], "hours": 8,
+      "summary": "Shape loops into a real song with verse, chorus and bridge, by adding and removing layers and changing loops through the piece.",
+      "steps": ["Plan a short song with an intro, a verse, a chorus and an outro, and write down which layers play in each section.", "Build the verse with 2 layers and add 2 more layers for the chorus, using overdub.", "Use the stop and undo functions to drop layers for the bridge so that the song breathes.", "Play the song through with no stops, 5 times, and record it to check the transitions."],
+      "drills": ["Perform a 3-minute song with 3 sections, 10 times.", "Practise the transitions between sections for 5 minutes each session."],
+      "mastery": "You perform a 3-minute song with distinct verse, chorus and bridge from loops, with smooth transitions and no stops.",
+      "mistakes": ["Letting the loop run unchanged for too long.", "Adding layers without a plan.", "Not rehearsing the footswitch sequence."]
+    },
+    {
+      "id": "pedal-features", "name": "Pedal Features: Reverse, Half Speed and Multiple Tracks", "tier": 2, "requires": ["overdub-layers"], "hours": 6,
+      "summary": "Use the extra features of your pedal, such as reverse, half speed, multiple tracks and quantise, for rich textures.",
+      "steps": ["Learn the reverse function and play a melody loop backwards for an eerie effect.", "Use half speed to drop a loop an octave, and double speed to raise it an octave.", "Set up two tracks, A and B, and switch between them for verse and chorus.", "Turn on quantise, if your pedal has it, so loops lock to a master tempo."],
+      "drills": ["Make 5 different textures using reverse and half speed, each 30 seconds long.", "Switch between two tracks on the beat 20 times with no gaps."],
+      "mastery": "You use at least three special features in a 2-minute piece, and each effect is clear and in time.",
+      "mistakes": ["Using effects with no musical reason.", "Changing the speed while a layer is recording.", "Failing to read the pedal manual."]
+    },
+    {
+      "id": "harmony-and-chords", "name": "Harmony Layers and Chords", "tier": 2, "requires": ["song-structure-looping"], "hours": 8,
+      "summary": "Layer vocal and instrument harmonies on chord progressions, singing thirds and fifths in tune with the loop.",
+      "steps": ["Loop a simple chord progression on a guitar or keyboard, such as I, V, vi, IV, in 4 bars.", "Sing the root note of each chord in a loop, and then add a third above it in a second layer.", "Add a fifth or a seventh in a third layer, listening for the chord to ring.", "Listen to each layer on its own to check pitch, then together to check blend."],
+      "drills": ["Record a 3-part harmony loop on a 4-chord progression, 10 times.", "Sing each chord tone with a tuner and keep within 15 cents."],
+      "mastery": "You build a 3-part vocal harmony over a 4-chord loop that is in tune and blended, as shown by a clean recording.",
+      "mistakes": ["Recording harmony before the chord loop is solid.", "Letting pitch drift in later layers.", "Using too many harmony layers in a row."]
+    },
+    {
+      "id": "live-sound-mixing", "name": "Live Sound and Mix Balance", "tier": 2, "requires": ["pedal-features"], "hours": 6,
+      "summary": "Control the volume and tone of every layer so that loops sit well in the mix and the audience hears a clear sound.",
+      "steps": ["Set the loop level so that it sits just below your live voice or instrument.", "Use an equaliser pedal or the amplifier to cut mud in the lows around 200 Hz.", "Add reverb to the voice, a small amount to the loop, and test in the room before the show.", "Ask a friend to listen from the back of the room and tell you the balance."],
+      "drills": ["Run a 10-minute soundcheck with 3 layers, adjusting the level 5 times.", "Record yourself in a room, and compare it to a professional loop track."],
+      "mastery": "In a live test, a listener at the back of a room hears your loop and live part in clear balance and says there is no muddy sound.",
+      "mistakes": ["Putting the loop too loud and covering the live part.", "Using too much reverb in small rooms.", "Not testing sound in the venue."]
+    },
+    {
+      "id": "instrument-looping", "name": "Looping with Guitar and Instruments", "tier": 3, "requires": ["harmony-and-chords", "live-sound-mixing"], "hours": 14,
+      "summary": "Combine your instrument with the loop: rhythm guitar, a bass line, a lead part, and the voice, in a flowing live arrangement.",
+      "steps": ["Record a rhythm guitar loop of 2 bars with a clear, even strumming pattern and a steady tempo.", "Add a bass line by playing low notes on the guitar, or use an octave pedal.", "Add a lead melody or a sung part on top, and leave gaps so the layers can breathe.", "Practise muting the strings at the end of each loop to keep the seam clean."],
+      "drills": ["Play a 3-layer instrumental loop for 5 minutes with no timing slip.", "Add a vocal layer to the loop and repeat 10 times."],
+      "mastery": "You perform a 4-minute piece with guitar and voice layers, with a clean seam on every loop and a clear arrangement.",
+      "mistakes": ["Letting guitar notes ring over the loop seam.", "Playing the same part in every layer.", "Playing out of time with the loop after the first minute."]
+    },
+    {
+      "id": "improvising-over-loops", "name": "Improvising Over Loops", "tier": 3, "requires": ["harmony-and-chords"], "hours": 14,
+      "summary": "Use a looping bed as a backing track and improvise a melody or a solo on top, with a sense of story and variation.",
+      "steps": ["Build a 4-bar loop of chords and rhythm, and then stop adding layers and play over it.", "Improvise using a pentatonic scale in the key of the loop, keeping to short phrases of 2 bars.", "Repeat a motif and change it each time, building up energy in 8 repeats.", "Record a 5-minute improvisation and listen for the best moments."],
+      "drills": ["Improvise for 10 minutes over one loop, with 5 different motifs.", "Record 3 improvisations and pick the best 30 seconds."],
+      "mastery": "You improvise for 5 minutes over a self-built loop with clear phrasing and development, without repeating the same lick.",
+      "mistakes": ["Playing non-stop with no space.", "Choosing notes that clash with the chord.", "Forgetting to listen to the loop."]
+    },
+    {
+      "id": "advanced-timing-tricks", "name": "Advanced Rhythm and Polyrhythms", "tier": 3, "requires": ["song-structure-looping", "pedal-features"], "hours": 12,
+      "summary": "Move beyond a steady 4 beats, with odd time signatures, polyrhythms, and loops of different lengths that shift against each other.",
+      "steps": ["Record a loop in 3/4 and another in 4/4, then play them together to see how they line up after 12 beats.", "Learn to loop in 5/4 and 7/8 by counting out the beats in groups of 2 and 3.", "Use two pedals or tracks of different length to make a phase pattern, and let it evolve.", "Record the piece, then listen to see how the patterns create a changing groove."],
+      "drills": ["Loop in 5/4 for 5 minutes with a metronome at 100 bpm.", "Build a 3-against-4 polyrhythm for 3 minutes without losing the count."],
+      "mastery": "You perform a 3-minute piece in an odd time signature or polyrhythm, with a steady count and all loops lining up when they should.",
+      "mistakes": ["Counting beats wrongly and drifting out of sync.", "Making the pattern too complex to hear.", "Forgetting the pulse when the loops move."]
+    },
+    {
+      "id": "original-loop-compositions", "name": "Original Loop Compositions", "tier": 4, "requires": ["instrument-looping", "improvising-over-loops"], "hours": 25,
+      "summary": "Write and perform your own music built entirely from loops, with strong melodies, interesting layers and a story across 4 to 6 minutes.",
+      "steps": ["Write a song with a clear structure, and decide which layers to record live and what to prepare.", "Rehearse the building of each section until every footswitch press is automatic.", "Add dynamics and surprise, such as a sudden drop, a key change or a layer reversed.", "Record the final performance on video and listen back for timing and balance."],
+      "drills": ["Perform an original 5-minute piece 10 times with no stops.", "Write a new loop piece every 3 weeks for 3 months."],
+      "mastery": "You perform an original 5-minute loop piece from memory, with no stops and no loop errors, that an audience finds engaging.",
+      "mistakes": ["Relying on one trick for the whole piece.", "Writing music that needs more layers than your pedal has.", "Not rehearsing recovery from mistakes."]
+    },
+    {
+      "id": "gear-and-midi", "name": "Advanced Gear, MIDI and Syncing", "tier": 4, "requires": ["advanced-timing-tricks", "instrument-looping"], "hours": 20,
+      "summary": "Expand your rig with multiple pedals, MIDI sync, a drum machine and a controller, so you can play bigger, more complex shows.",
+      "steps": ["Learn what MIDI clock does and set one pedal as the master tempo for a drum machine and a second looper.", "Connect a controller or a pedal board to switch loops, effects and patches with one press.", "Build a power and cable layout that is safe, tidy and quick to set up, with a spare of each cable.", "Test your rig for 30 minutes with the full set, checking for noise, latency and sync loss."],
+      "drills": ["Set up the full rig in under 10 minutes, 5 times.", "Run a 20-minute set with MIDI sync and no dropouts."],
+      "mastery": "You set up and run a multi-pedal rig with synced tempo and a stable 30-minute set, with no sync loss.",
+      "mistakes": ["Adding gear without a clear musical need.", "Poor cable care, which causes crackles.", "No backup plan for gear failure."]
+    },
+    {
+      "id": "stage-performance-looping", "name": "Stage Performance and Recovery", "tier": 4, "requires": ["original-loop-compositions"], "hours": 25, "partyTrick": 30,
+      "summary": "Perform a full set of looped music for a live audience, with confident stagecraft and calm recovery when a loop goes wrong.",
+      "steps": ["Plan a 30-minute set with contrast in tempo, key and mood, and write the footswitch plan for each song.", "Practise recovery drills, such as clearing a bad loop and restarting on the next bar, until it feels calm.", "Talk with the audience between songs, and explain the looping process briefly to draw them in.", "Perform at an open mic and a small gig, and review the video of each."],
+      "drills": ["Run the full 30-minute set 5 times in rehearsal, deliberately making 3 mistakes each time to practise recovery.", "Play 3 open mic slots and note the audience reaction."],
+      "mastery": "You perform a 30-minute loop set at a live event, recover from at least one error without stopping, and the audience stays engaged.",
+      "mistakes": ["Freezing when a loop is out of time.", "Explaining the gear for too long.", "Not checking the sound before the audience arrives."]
+    },
+    {
+      "id": "teaching-and-release", "name": "Teaching, Releasing and Mastery", "tier": 5, "requires": ["stage-performance-looping", "gear-and-midi"], "hours": 40,
+      "summary": "Reach mastery by sharing your craft: release a looped album or video series, teach workshops and develop a personal sound.",
+      "steps": ["Record and release an EP of 4 to 5 original loop pieces, with a clean mix and mastering.", "Make a tutorial video series on timing, layering and recovery, with clear examples.", "Run a looping workshop for beginners, with a short plan of 90 minutes and hands-on practice.", "Apply to play at a looping festival or a music conference, and prepare a signature set."],
+      "drills": ["Record a full EP in 8 weeks, with weekly goals for each track.", "Teach 2 workshops and gather written feedback from each group."],
+      "mastery": "You release an EP of original looped music, teach at least one workshop, and perform a signature set at a public festival or similar event.",
+      "mistakes": ["Releasing music with loop timing errors.", "Teaching gear but not musical choices.", "Copying another looper's sound instead of developing your own."]
+    }
+  ]
+}
