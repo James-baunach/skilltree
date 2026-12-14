@@ -1,0 +1,149 @@
+{
+  "hobby": "cold-exposure",
+  "nodes": [
+    {
+      "id": "cold-safety-check", "name": "Safety Screening", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Cold water stresses the heart and breathing. Knowing your limits before you start is the most important step.",
+      "steps": ["Read about cold shock response, which causes a gasp and rapid heart rate in the first 60 seconds.", "Talk to a doctor first if you have heart disease, high blood pressure, Raynaud's, are pregnant or take heart medication.", "Decide on a rule: never plunge alone, never after alcohol, never when ill.", "Know your signs to get out: numb hands, shivering that will not stop, confusion or slurred speech."],
+      "drills": ["Write your personal stop rules on a card and keep it by the tub.", "Rehearse getting out and drying off in under 2 minutes."],
+      "mastery": "You can list five reasons to stop a cold session and the medical conditions that need a doctor's approval.",
+      "mistakes": ["Starting without any medical check despite a heart condition.", "Plunging alone or after drinking.", "Treating the cold as a test of toughness."]
+    },
+    {
+      "id": "cold-tracking-log", "name": "Practice Log", "tier": 1, "requires": [], "hours": 1,
+      "summary": "A simple log of water temperature, duration and how you felt keeps progress gradual and shows if you are overdoing it.",
+      "steps": ["Record date, water temperature, time in water and how you felt before and after.", "Note any odd reactions such as dizziness or numb fingers.", "Review weekly and increase only when sessions feel calm.", "Add sleep and mood notes if you are curious about effects."],
+      "drills": ["Log every session for 4 weeks.", "Compare your average time at week 1 and week 4."],
+      "mastery": "You have a log of 10 or more sessions with temperatures and durations recorded.",
+      "mistakes": ["Guessing the water temperature instead of measuring.", "Increasing time every session.", "Ignoring early signs of overdoing it."]
+    },
+    {
+      "id": "cold-gear-setup", "name": "Gear and Setup", "tier": 1, "requires": ["cold-safety-check"], "hours": 1,
+      "summary": "A thermometer, timer and warm kit for afterwards make cold sessions safe and repeatable.",
+      "steps": ["Buy a floating thermometer and a waterproof timer.", "Lay out a towel, hat, warm dry clothes and a warm drink before you start.", "Use non-slip footwear to cross wet floors or rocks.", "Set up a stable entry point or step so you can get out easily."],
+      "drills": ["Prepare your station and time how long it takes to get dressed afterwards.", "Check the thermometer in your tub or shower at the start of each session."],
+      "mastery": "You can set up a full session station, including warm clothes and a timer, in under 3 minutes.",
+      "mistakes": ["Leaving warm clothes in another room.", "Trusting your hand to judge temperature.", "Entering without a safe exit."]
+    },
+    {
+      "id": "cold-shower-basics", "name": "Cold Shower Finish", "tier": 1, "requires": ["cold-safety-check"], "hours": 2,
+      "summary": "Ending a normal shower with 20 to 30 seconds of cold water is the gentlest way to start building tolerance.",
+      "steps": ["Finish your usual warm shower, then turn the dial to cold.", "Start by running cold water over your legs and arms, then your chest and back.", "Breathe slowly through the nose and keep the shoulders relaxed.", "Start with 15 seconds and add 5 seconds each week."],
+      "drills": ["Do a 20 second cold finish every day for 7 days.", "Time 30 seconds of cold on 3 separate days."],
+      "mastery": "You can stand under a cold shower for 60 seconds with calm, steady breathing.",
+      "mistakes": ["Jumping straight to 3 minutes on the first day.", "Holding the breath at the first shock.", "Putting the face under the stream while gasping."]
+    },
+    {
+      "id": "calm-breathing", "name": "Calming the Breath", "tier": 1, "requires": ["cold-safety-check"], "hours": 2,
+      "summary": "The first minute of cold is the most dangerous because of the gasp reflex. Slow exhalation helps you ride it out.",
+      "steps": ["Practise slow nasal breathing, 4 seconds in and 6 seconds out, before the shower.", "In the cold, extend the exhale and keep your jaw loose.", "Keep your shoulders low and your hands relaxed.", "Avoid deep hyperventilation just before entering the water."],
+      "drills": ["Do 5 minutes of 4-6 breathing daily for a week.", "Try 5 slow exhales on entry in every session."],
+      "mastery": "You can bring your breathing down to 6 breaths per minute within 30 seconds of cold contact.",
+      "mistakes": ["Hyperventilating before the plunge.", "Panic breathing in the first seconds.", "Clenching the jaw and chest."]
+    },
+    {
+      "id": "progressive-showers", "name": "Longer Cold Showers", "tier": 2, "requires": ["cold-shower-basics", "cold-tracking-log"], "hours": 3,
+      "summary": "Building to 2 to 3 minutes under a cold shower trains your body and mind before you try an ice bath.",
+      "steps": ["Add 15 seconds every few sessions until you reach 2 minutes.", "Cover neck, upper back and chest, where the sensation is strongest.", "Keep the water below about 15 degrees Celsius for real benefit.", "Stop if you feel dizzy or your hands go numb."],
+      "drills": ["Do a 60 second cold shower daily for 7 days, then 90 seconds for 7 days.", "Test the water temperature twice a week."],
+      "mastery": "You can finish a 2 minute cold shower on 5 days in a row without panic.",
+      "mistakes": ["Increasing time too quickly.", "Skipping rest days after a difficult session.", "Warming up with a hot shower right after in a way that causes dizziness."]
+    },
+    {
+      "id": "contrast-showers", "name": "Contrast Showers", "tier": 2, "requires": ["cold-shower-basics"], "hours": 2,
+      "summary": "Alternating warm and cold water is a gentle way to practise the transition and is popular for recovery after exercise.",
+      "steps": ["Spend 2 minutes under comfortably warm water, then 30 seconds under cold.", "Repeat for 3 to 4 rounds.", "Always finish on cold if your goal is alertness, or on warm to wind down.", "Keep breathing slow throughout."],
+      "drills": ["Do 3 rounds of 2 minutes warm and 30 seconds cold, three times a week.", "Try a morning and evening version and note the difference in your log."],
+      "mastery": "You can complete 4 rounds of contrast showers without gasping at the transition.",
+      "mistakes": ["Making the warm phase too hot.", "Skipping rounds when it feels hard.", "Doing it right before bed and hindering sleep."]
+    },
+    {
+      "id": "cold-shock-response", "name": "Handling Cold Shock", "tier": 2, "requires": ["calm-breathing", "progressive-showers"], "hours": 3,
+      "summary": "Cold shock peaks within the first 30 to 60 seconds. Learning to stay calm until it passes makes cold water far safer.",
+      "steps": ["Enter slowly, up to the waist, then lower your shoulders in.", "Exhale hard and long when the gasp begins.", "Count slow breaths to 10, then check your breathing again.", "Get out if the shock does not settle within 2 minutes."],
+      "drills": ["Practise 5 controlled entries into a cold bath, timing how long the gasp lasts.", "Hold your body still for 60 seconds after entry, then relax."],
+      "mastery": "You can lower yourself into 12 to 15 degree water and settle your breathing within 60 seconds.",
+      "mistakes": ["Jumping in all at once.", "Holding your breath.", "Splashing around instead of staying calm."]
+    },
+    {
+      "id": "first-ice-bath", "name": "First Cold Bath", "tier": 2, "requires": ["cold-shock-response", "cold-gear-setup"], "hours": 3,
+      "summary": "A cold bath at 12 to 15 degrees Celsius for 1 to 2 minutes is the first real plunge.",
+      "steps": ["Fill a tub with cold tap water and measure the temperature.", "Sit with the water at chest level and breathe slowly.", "Stay for 1 to 2 minutes and get out when the timer rings.", "Dry off, dress and drink something warm."],
+      "drills": ["Do 3 baths at 15 degrees for 1 minute across a week.", "Add 15 seconds per session once calm."],
+      "mastery": "You can sit in water at 15 degrees Celsius for 2 minutes with calm breathing, and rewarm normally.",
+      "mistakes": ["Adding too much ice at once.", "Staying in until your hands are numb.", "Taking a very hot shower directly after."]
+    },
+    {
+      "id": "rewarming", "name": "Rewarming Safely", "tier": 2, "requires": ["first-ice-bath"], "hours": 2,
+      "summary": "After you leave cold water, your core temperature can keep dropping. Rewarming correctly keeps you safe.",
+      "steps": ["Dry off straight away and put on dry layers and a hat.", "Move gently with light activity like walking or arm swings.", "Drink a warm, non-alcoholic drink.", "Avoid a very hot shower for the first 10 minutes, as it can cause dizziness."],
+      "drills": ["Time how long you shiver after 3 sessions and note it.", "Practise a 5 minute walking rewarm in each session."],
+      "mastery": "You can rewarm without shivering strongly within 15 minutes of a plunge.",
+      "mistakes": ["Standing around wet in the wind.", "Using a very hot shower straight away.", "Drinking alcohol to warm up."]
+    },
+    {
+      "id": "ice-bath-routine", "name": "Regular Ice Baths", "tier": 3, "requires": ["first-ice-bath", "rewarming"], "hours": 6,
+      "summary": "Cold baths of 10 to 12 degrees Celsius for 2 to 4 minutes are a common routine, practised 2 to 4 times a week.",
+      "steps": ["Reduce temperature gradually towards 10 to 12 degrees.", "Aim for total weekly cold exposure of 11 minutes, a figure often cited from one study.", "Keep your hands out of the water if they become painful.", "Exit at the first sign of shaking, numb limbs or confusion."],
+      "drills": ["Do 3 baths a week for 4 weeks at 2 to 3 minutes.", "Record a before and after mood score out of 10 each time."],
+      "mastery": "You can sit in water at 10 to 12 degrees Celsius for 3 minutes, 3 times a week, for a month.",
+      "mistakes": ["Going colder instead of staying consistent.", "Ignoring numb fingers.", "Doing it right after intense exercise without checking."]
+    },
+    {
+      "id": "mind-under-cold", "name": "Mental Framing", "tier": 3, "requires": ["calm-breathing", "first-ice-bath"], "hours": 4,
+      "summary": "The hardest part of a cold plunge is mental. Simple techniques help you stay calm instead of fighting the cold.",
+      "steps": ["Name the sensation, such as 'cold, sharp, tingling', instead of saying 'bad'.", "Focus on a point ahead and on your slow exhale.", "Break the plunge into 30 second chunks.", "Release tension in the face, hands and shoulders on each exhale."],
+      "drills": ["Do a 3 minute plunge counting exhales to 20 three times.", "Practise the 30 second chunk method for 5 sessions."],
+      "mastery": "You can stay calm in cold water for 3 minutes using a breathing count, with a heart rate that settles.",
+      "mistakes": ["Fighting the cold with tense muscles.", "Distracting with a phone near water.", "Pushing to the limit every time."]
+    },
+    {
+      "id": "cold-and-exercise", "name": "Cold and Exercise", "tier": 3, "requires": ["ice-bath-routine"], "hours": 3,
+      "summary": "Cold immersion after training can ease soreness but may blunt muscle growth if used straight after strength sessions. Timing matters.",
+      "steps": ["Use cold water after endurance sessions or hot-weather efforts to cool down.", "Leave at least 4 to 6 hours between strength training and a cold plunge if muscle gain is your goal.", "Keep sessions to 5 to 10 minutes at 10 to 15 degrees Celsius.", "Never plunge while still breathing hard or dizzy; wait until your pulse settles."],
+      "drills": ["Try a 5 minute plunge after 3 separate endurance sessions and rate soreness the next day.", "Compare a plunge on a strength day with one on a rest day across two weeks."],
+      "mastery": "You can explain when to use or avoid cold around training and show it in your log.",
+      "mistakes": ["Plunging straight after heavy lifting.", "Getting in while overheated and breathless.", "Expecting cold to replace sleep and food."]
+    },
+    {
+      "id": "cold-water-risks", "name": "Cold Water Safety Knowledge", "tier": 3, "requires": ["ice-bath-routine"], "hours": 3,
+      "summary": "Natural cold water is far riskier than a tub, since you lose swimming ability within minutes. Knowing the risks is vital.",
+      "steps": ["Learn the four stages: cold shock, swim failure, hypothermia, and afterdrop.", "Never enter alone, and tell someone where you are.", "Check ice thickness, currents and exit points before entering.", "Learn to recognise early hypothermia in others and know to call emergency services."],
+      "drills": ["Complete a cold water safety or first aid course.", "Walk through an entry and exit plan for your local lake or beach."],
+      "mastery": "You can describe the four stages of cold water immersion and the signs of hypothermia, and have a safety plan for open water.",
+      "mistakes": ["Swimming far from shore in cold water.", "Ignoring local currents and weather.", "Wearing too many layers that weigh you down."]
+    },
+    {
+      "id": "winter-swimming", "name": "Winter Swimming", "tier": 4, "requires": ["cold-water-risks", "ice-bath-routine"], "hours": 15,
+      "summary": "Swimming in open water below 10 degrees Celsius is rewarding but dangerous. Go with a group and a plan.",
+      "steps": ["Join a local winter swimming group with experienced members.", "Acclimatise through autumn so water cools gradually.", "Wear a bright cap, swim close to shore and keep sessions short, often 1 to 5 minutes.", "Have warm clothes and a spotter ready at the exit."],
+      "drills": ["Swim 5 times through autumn, staying near the edge.", "Practise a rescue plan with the group once."],
+      "mastery": "You can swim 5 minutes in water under 10 degrees Celsius with a group and exit calmly.",
+      "mistakes": ["Going in without a spotter.", "Swimming too far.", "Staying in too long because you feel fine."]
+    },
+    {
+      "id": "long-term-adaptation", "name": "Long-term Adaptation", "tier": 4, "requires": ["ice-bath-routine", "mind-under-cold"], "hours": 12,
+      "summary": "Over months the body habituates to cold, but the skills of caution and consistency still matter.",
+      "steps": ["Keep a routine of 3 sessions a week through a season.", "Track mood, sleep and recovery, and decide if the practice helps.", "Take a break if you are ill, stressed or sleeping poorly.", "Avoid using cold immediately after strength training if you want muscle growth."],
+      "drills": ["Do a 3 month log review comparing mood and sleep.", "Try a 4 week break and compare."],
+      "mastery": "You have completed 12 weeks of regular cold exposure with a log and can say whether it helps you.",
+      "mistakes": ["Using cold as a cure-all.", "Chasing colder or longer sessions.", "Continuing through illness."]
+    },
+    {
+      "id": "cold-safety-leader", "name": "Cold Safety Leader", "tier": 5, "requires": ["winter-swimming", "long-term-adaptation"], "hours": 20,
+      "summary": "Leading others means sharing your safety knowledge and spotting trouble early.",
+      "steps": ["Complete first aid and open water rescue training.", "Brief newcomers on cold shock and exit rules before they enter.", "Run a group session with a clear buddy and exit plan.", "Review incidents and near misses after each season."],
+      "drills": ["Lead 5 group sessions with a written safety brief.", "Practise a throw bag rescue 5 times."],
+      "mastery": "You have led at least 5 group sessions with a safety plan and no incident, and hold a current first aid certificate.",
+      "mistakes": ["Pushing newcomers to match your limit.", "Skipping briefings.", "Relying on experience alone."]
+    },
+    {
+      "id": "cold-exposure-habit", "name": "Sustainable Practice", "tier": 5, "requires": ["long-term-adaptation", "cold-water-risks"], "hours": 10,
+      "summary": "The mark of expertise is a safe, enjoyable routine that you keep for years without needing to chase extremes.",
+      "steps": ["Choose a routine that fits your schedule and stick to it.", "Adjust for seasons, travel and illness.", "Share your safety rules with friends who wish to join.", "Revisit your medical status every year."],
+      "drills": ["Keep a year-long calendar of sessions.", "Check in with a doctor annually."],
+      "mastery": "You have kept a safe routine for 12 months with no injuries and with annual medical review.",
+      "mistakes": ["Setting a record each time.", "Dropping safety rules once confident.", "Neglecting rest."]
+    }
+  ]
+}

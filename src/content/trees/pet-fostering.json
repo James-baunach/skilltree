@@ -1,0 +1,149 @@
+{
+  "hobby": "pet-fostering",
+  "nodes": [
+    {
+      "id": "shelter-basics", "name": "Understanding Fostering and Your Local Rescue", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Before you take an animal, you learn what rescues need, their policies and who covers costs.",
+      "steps": ["Research local shelters and rescues and read their foster programme requirements.", "Ask who pays for food, vet care and supplies, and what the foster agreement says.", "Attend an orientation or a volunteer session if offered.", "Talk to a current foster about the typical weeks."],
+      "drills": ["List 3 rescues and compare their foster policies.", "Interview 2 fosters about the typical time and cost."],
+      "mastery": "You can explain your chosen rescue's foster agreement, support and emergency contact process.",
+      "mistakes": ["Signing up without reading the agreement.", "Assuming all rescues are the same.", "Not checking your landlord's pet policy."]
+    },
+    {
+      "id": "home-readiness", "name": "Home and Household Readiness", "tier": 1, "requires": ["shelter-basics"], "hours": 3,
+      "summary": "Your household must be safe and agreed upon. This includes space, pets, children and your schedule.",
+      "steps": ["Check that all household members agree to fostering.", "Ask your vet whether your own pets are up to date on vaccinations.", "Set up a quiet room that can be closed off, with water and bedding.", "Remove toxic plants, cords and small items from reach."],
+      "drills": ["Walk each room on your hands and knees and note 10 hazards.", "Set up a separate foster space and test the door latch."],
+      "mastery": "Your home has a quiet, secure room for a foster, and every household member agrees to the plan.",
+      "mistakes": ["Letting pets meet immediately.", "Leaving gates and doors unlatched.", "Underestimating the time needed."]
+    },
+    {
+      "id": "basic-care", "name": "Daily Care: Feeding, Hygiene and Routine", "tier": 1, "requires": ["home-readiness"], "hours": 4,
+      "summary": "A steady routine helps a stressed animal settle. You manage food, water, toileting and quiet time.",
+      "steps": ["Ask the rescue for the animal's feeding plan and follow it exactly.", "Set mealtimes and walking or litter routines at the same hours each day.", "Use gloves and wash hands before and after handling, especially with new arrivals.", "Keep a log of food, toilet habits and behaviour each day."],
+      "drills": ["Log care for 7 days without missing an entry.", "Prepare a weekly feeding schedule with portions."],
+      "mastery": "You keep a complete daily care log for a week and the animal maintains a stable weight.",
+      "mistakes": ["Changing food abruptly.", "Skipping logs, then missing health clues.", "Overfeeding to comfort the animal."]
+    },
+    {
+      "id": "decompression", "name": "The First Days: Decompression", "tier": 1, "requires": ["basic-care"], "hours": 5,
+      "summary": "Newly arrived animals are scared. A quiet first two weeks lets them relax and show their real personality.",
+      "steps": ["Give the animal a quiet room, a hiding place and minimal visitors.", "Let it approach you, sitting on the floor and avoiding direct eye contact.", "Keep meetings with other pets behind a gate or door for at least a week.", "Follow the 3-3-3 pattern: three days to decompress, three weeks to learn the routine, three months to feel at home."],
+      "drills": ["Spend 10 minutes sitting quietly near the animal, 3 times a day.", "Do 5 supervised, brief sessions of play."],
+      "mastery": "Your foster eats, rests and explores its room calmly within the first week.",
+      "mistakes": ["Overwhelming the animal with visitors.", "Forcing cuddles on a scared animal.", "Expecting good behaviour in the first days."]
+    },
+    {
+      "id": "body-language", "name": "Reading Body Language and Stress Signals", "tier": 1, "requires": ["decompression"], "hours": 4,
+      "summary": "Animals communicate by posture, ears, tail and sound. Spotting stress early helps you prevent bites and scratches.",
+      "steps": ["Learn signs of fear and stress, such as lip licking, whale eye, flattened ears, dilated pupils and tucked tails.", "Watch videos of experts and compare with your foster's behaviour.", "Stop any interaction at the first sign of stress and give space.", "Note what triggers the reaction in your log."],
+      "drills": ["Identify 5 stress signals in your foster over a week.", "Quiz yourself on 10 body-language photos."],
+      "mastery": "You name three early warning signals in your foster and what you do in response.",
+      "mistakes": ["Ignoring growling as bad behaviour.", "Mistaking a wagging tail for friendliness.", "Punishing warning signals."]
+    },
+    {
+      "id": "health-monitoring", "name": "Health Checks and Medication", "tier": 2, "requires": ["basic-care"], "hours": 5,
+      "summary": "Fosters often arrive with illness or parasites. You monitor appetite, stool, breathing and administer meds as directed.",
+      "steps": ["Check the eyes, nose, ears, coat and weight weekly and write down changes.", "Learn how to give pills, drops or liquids from a vet tech or rescue staff.", "Keep the vet and emergency numbers on the fridge.", "Quarantine new animals from your pets if the rescue advises, and wash hands between animals."],
+      "drills": ["Take a weekly weight and log 4 weeks.", "Practise giving a treat-wrapped pill 5 times."],
+      "mastery": "You deliver prescribed medication on schedule for a full course and report any changes the same day.",
+      "mistakes": ["Waiting to report a sick animal.", "Stopping medicine early.", "Sharing bowls or bedding between animals."]
+    },
+    {
+      "id": "socialisation", "name": "Socialisation and Confidence Building", "tier": 2, "requires": ["body-language", "decompression"], "hours": 8,
+      "summary": "Gradual, positive exposure to people, sounds and places prepares animals for adoptive homes.",
+      "steps": ["Introduce one new thing per day, such as a hat, a vacuum in another room or a visitor.", "Pair every new experience with treats or play.", "Arrange short sessions with calm, adult visitors.", "Stop if the animal shows fear, and retry at a lower level."],
+      "drills": ["Introduce 10 new objects over two weeks with treats.", "Host 3 short, calm visitor sessions."],
+      "mastery": "Your foster greets a new, calm visitor with relaxed body language within 5 minutes.",
+      "mistakes": ["Flooding a shy animal with many people.", "Skipping the treats.", "Introducing children without supervision."]
+    },
+    {
+      "id": "basic-manners", "name": "Basic Manners and Training", "tier": 2, "requires": ["socialisation"], "hours": 8,
+      "summary": "Teaching a foster simple skills like sit, litter use or leash walking makes them more adoptable.",
+      "steps": ["Teach sit, name recognition and a recall using treats.", "Crate or carrier train gradually using food and short closings.", "Practise polite leash walking with short, loose-lead outings.", "House-train with scheduled trips outside and rewards."],
+      "drills": ["Do 3 five-minute sessions daily for 2 weeks.", "Teach 3 cues and test them in 2 rooms."],
+      "mastery": "Your foster performs 3 basic cues in two rooms, 8 of 10 times.",
+      "mistakes": ["Using punishment for accidents.", "Training for long sessions.", "Skipping crate training."]
+    },
+    {
+      "id": "introducing-pets", "name": "Introducing Fosters to Resident Pets", "tier": 2, "requires": ["health-monitoring", "body-language"], "hours": 6,
+      "summary": "A slow, structured introduction reduces fights and disease. You use scent swaps and parallel walks.",
+      "steps": ["Swap bedding between the animals for several days before the first meeting.", "Hold the first meeting on neutral ground, with both on leads or in carriers.", "Keep sessions short and end on a good note.", "Separate the animals when unattended until you are confident."],
+      "drills": ["Do 5 scent-swap sessions before meeting.", "Run 3 short, supervised introductions."],
+      "mastery": "Resident pet and foster share space calmly for 30 minutes with no tension.",
+      "mistakes": ["Letting them meet nose to nose without a plan.", "Leaving them alone together too soon.", "Ignoring a resident pet's stress."]
+    },
+    {
+      "id": "special-needs", "name": "Fostering Kittens, Puppies and Medical Cases", "tier": 3, "requires": ["health-monitoring"], "hours": 12,
+      "summary": "Neonates and sick animals need frequent care. Training from the rescue is essential.",
+      "steps": ["Learn bottle-feeding, stimulating toileting and warmth management from the rescue.", "Weigh kittens or puppies daily and record each measurement.", "Know the vaccination and deworming schedule and keep the dates.", "Know warning signs that need an emergency vet visit, such as lethargy, cold body or no weight gain."],
+      "drills": ["Bottle-feed under supervision 5 times.", "Keep a daily weight chart for a litter for 4 weeks."],
+      "mastery": "You raise a litter or recover a medical case to the rescue's standard, with a complete weight and care chart.",
+      "mistakes": ["Feeding the wrong formula.", "Overheating or chilling the animal.", "Skipping hygiene between litters."]
+    },
+    {
+      "id": "behaviour-challenges", "name": "Handling Fear, Aggression and Anxiety", "tier": 3, "requires": ["basic-manners", "body-language"], "hours": 12,
+      "summary": "Some animals show fear aggression, resource guarding or separation anxiety. You handle them calmly and safely.",
+      "steps": ["Identify triggers, such as food, touch or visitors, with notes in a log.", "Use distance and counter-conditioning, pairing the trigger with food at a low level.", "Use gates, leads and management to prevent bites.", "Consult the rescue's behaviour team or a qualified trainer."],
+      "drills": ["Run 10 counter-conditioning sessions at a safe distance.", "Record behaviour notes for 14 days."],
+      "mastery": "You reduce a trigger reaction by increasing the distance to the trigger over 2 weeks, documented in your log.",
+      "mistakes": ["Using force or punishment.", "Putting yourself at risk of a bite.", "Ignoring professional advice."]
+    },
+    {
+      "id": "photos-and-profiles", "name": "Photos, Bios and Marketing", "tier": 3, "requires": ["socialisation"], "hours": 6,
+      "summary": "A great profile gets adopters. Good photos and an honest bio help animals find the right home.",
+      "steps": ["Take photos in natural light at the animal's eye level.", "Write a bio that includes personality, needs and quirks, and avoids misleading phrases.", "Take a short video of the animal playing or walking.", "Share the profile on rescue channels and social media."],
+      "drills": ["Take 30 photos and select the best 5.", "Write 3 versions of a bio and test with a friend."],
+      "mastery": "Your foster's profile has 5 clear photos and an accurate bio approved by the rescue.",
+      "mistakes": ["Using stressed or blurry photos.", "Hiding behaviour issues.", "Posting private information."]
+    },
+    {
+      "id": "adopter-matching", "name": "Matching and Meeting Adopters", "tier": 4, "requires": ["photos-and-profiles", "behaviour-challenges"], "hours": 8,
+      "summary": "A good match prevents returns. You screen adopters, host meet-and-greets and share honest information.",
+      "steps": ["Learn the rescue's adoption application process and what references and checks they require.", "Prepare a care sheet covering routine, diet, quirks and triggers.", "Host a meet-and-greet with a calm setting and short time.", "Observe the animal and adopter interacting and share your honest view."],
+      "drills": ["Run 3 mock meet-and-greets with friends.", "Write a one-page care sheet."],
+      "mastery": "You host a meeting where the adopter understands the animal's needs and signs the paperwork via the rescue.",
+      "mistakes": ["Overselling the animal.", "Pressuring adopters.", "Hiding known problems."]
+    },
+    {
+      "id": "transition", "name": "Handover and Follow-Up", "tier": 4, "requires": ["adopter-matching"], "hours": 5,
+      "summary": "A good handover reduces stress for the animal. You share routines, food and tips, then follow up.",
+      "steps": ["Send the food, toys and bedding with the animal.", "Give the adopter a written routine and vet history.", "Offer to check in at 1 week and 1 month.", "Have a plan to take the animal back if the match fails, through the rescue."],
+      "drills": ["Prepare a handover pack for 2 animals.", "Make follow-up calls at 1 week and 1 month."],
+      "mastery": "The adopter reports the animal settling after a week and you have provided a complete handover pack.",
+      "mistakes": ["Skipping the follow-up.", "Not telling the adopter about quirks.", "Cutting off contact too fast."]
+    },
+    {
+      "id": "foster-emotions", "name": "Managing Attachment and Burnout", "tier": 3, "requires": ["decompression"], "hours": 5,
+      "summary": "Saying goodbye is hard. Managing emotions and setting limits makes fostering sustainable.",
+      "steps": ["Remind yourself that your role is a stepping stone to a permanent home.", "Take breaks between fosters when needed.", "Talk with other fosters or the rescue about difficult goodbyes.", "Celebrate each adoption by saving photos and updates."],
+      "drills": ["Write down 3 reasons you foster, and re-read them after each adoption.", "Take a one-week break between 2 fosters."],
+      "mastery": "You complete 3 fosters, with a break between each, and still want to continue.",
+      "mistakes": ["Taking on too many animals at once.", "Feeling guilty about not adopting.", "Hiding burnout from the rescue."]
+    },
+    {
+      "id": "foster-lead", "name": "Experienced Foster: Taking Difficult Cases", "tier": 4, "requires": ["special-needs", "behaviour-challenges"], "hours": 15,
+      "summary": "Experienced fosters take on animals that others can't, such as large litters, aggression cases or post-surgery recoveries.",
+      "steps": ["Discuss with the rescue which cases fit your skills and home.", "Plan a care protocol with the vet and behaviourist before accepting.", "Keep a detailed record and share updates weekly.", "Take time to recover between hard cases."],
+      "drills": ["Complete 2 difficult cases with full records.", "Hold weekly check-ins with the vet team."],
+      "mastery": "You foster a difficult case from intake to adoption, meeting the rescue's care plan.",
+      "mistakes": ["Taking on cases beyond your ability.", "Not asking for help.", "Skipping protocols for infectious disease."]
+    },
+    {
+      "id": "mentoring-fosters", "name": "Mentoring New Fosters", "tier": 5, "requires": ["foster-lead", "transition"], "hours": 12,
+      "summary": "Experienced fosters teach newcomers. Mentoring improves welfare across the whole programme.",
+      "steps": ["Shadow the rescue's volunteer coordinator.", "Write a first-week guide for new fosters.", "Run a short orientation session or answer questions in a support group.", "Check in weekly with 2 new fosters for their first month."],
+      "drills": ["Mentor 2 new fosters through a first foster.", "Write a one-page FAQ."],
+      "mastery": "Two new fosters you mentor each complete their first foster successfully.",
+      "mistakes": ["Giving advice outside your experience.", "Overwhelming newcomers.", "Ignoring the rescue's policies."]
+    },
+    {
+      "id": "programme-support", "name": "Rescue Support, Fundraising and Advocacy", "tier": 5, "requires": ["foster-lead", "photos-and-profiles"], "hours": 15,
+      "summary": "Beyond your home, you can help the rescue by fundraising, organising events and advocating for animals.",
+      "steps": ["Help plan an adoption event or a fundraiser with a clear goal.", "Talk to local businesses about donating supplies.", "Share rescue stories on social media with the rescue's permission.", "Advocate for local animal welfare policy or spay and neuter programmes."],
+      "drills": ["Plan one event with a written budget.", "Raise a donation target set with the rescue."],
+      "mastery": "You organise an event or campaign that meets a fundraising or adoption target set with your rescue.",
+      "mistakes": ["Sharing private adopter details.", "Starting without the rescue's approval.", "Overpromising on results."]
+    }
+  ]
+}

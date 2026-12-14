@@ -1,0 +1,149 @@
+{
+  "hobby": "bodybuilding",
+  "nodes": [
+    {
+      "id": "gym-basics", "name": "Gym Basics and Form", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the machines and free weights safely before chasing size.",
+      "steps": ["Take a gym induction and learn how to adjust the seat, pad and pin on each machine to your body.", "Start with light weights and learn each movement slowly, one exercise at a time.", "Use a mirror or phone video to check your technique from the side and the front.", "Wipe down equipment, rerack plates and collars, and never leave a loaded bar unattended."],
+      "drills": ["Do a 3 day full-body routine of 8 exercises, 2 sets of 10 each, with a day of rest between.", "Film one set per exercise and check your form against a trusted tutorial video."],
+      "mastery": "You can set up and perform 8 basic exercises with controlled form and no help from staff.",
+      "mistakes": ["Using too much weight too soon.", "Skipping warm-up sets before the working weight.", "Swinging the weights with momentum."]
+    },
+    {
+      "id": "compound-lifts", "name": "Compound Lifts", "tier": 1, "requires": ["gym-basics"], "hours": 8,
+      "summary": "Learn squat, press, row and hinge variations as the base of your physique.",
+      "steps": ["Learn the squat, bench or incline press, barbell or cable row, and Romanian deadlift one at a time.", "Start light and add weight only while form stays sharp, in jumps of 1 to 2.5 kg.", "Lower the weight for 2 to 3 seconds on every rep and pause briefly at the bottom.", "Set the safety bars or find a spotter for heavy presses and squats, and learn how to bail out."],
+      "drills": ["Do 3 x 8 on each of the four lifts twice per week for 4 weeks.", "Do a tempo set of 3 x 6 on each lift with a 3 second descent and 1 second pause."],
+      "mastery": "You can perform each compound lift for 8 clean reps at a weight you can progress weekly.",
+      "mistakes": ["Dropping the weight with no control on the way down.", "Bouncing the bar off the chest during bench press.", "Rounding the lower back on rows and deadlifts."]
+    },
+    {
+      "id": "mind-muscle", "name": "Mind-Muscle Connection", "tier": 1, "requires": ["gym-basics"], "hours": 4,
+      "summary": "Feel the target muscle working so reps stimulate growth, not just move the weight.",
+      "steps": ["Use lighter weights and squeeze the target muscle hard for 1 second at the top of each rep.", "Slow the lowering phase to 3 seconds and feel the stretch in the working muscle.", "Touch the working muscle between sets to check that it is engaged and warm.", "Practise on isolation moves such as cable flyes, lateral raises and curls before heavy lifts."],
+      "drills": ["Do 3 x 12 slow lateral raises with 2 seconds up and 3 seconds down.", "Do 3 x 12 cable curls with a 1 second squeeze at the top and a controlled lowering."],
+      "mastery": "You can name and feel the target muscle on 10 exercises and say which muscle is working on each set.",
+      "mistakes": ["Letting momentum do the work instead of the muscle.", "Using the lower back to heave the weight up.", "Chasing heavier weight over feeling the muscle."]
+    },
+    {
+      "id": "nutrition-basics", "name": "Nutrition Basics", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Eat enough protein and calories to fuel growth, and understand what a calorie surplus is.",
+      "steps": ["Estimate your maintenance calories with an online calculator and check it against 2 weeks of weigh-ins.", "Aim for 1.6 to 2.2 g of protein per kg of body weight spread across the day.", "Eat three to five meals that include protein, a carbohydrate and some vegetables or fruit.", "Drink water through the day, about 2 to 3 litres, and get 7 to 9 hours of sleep."],
+      "drills": ["Track your food in an app for 2 weeks, including weekends, and note your average calories.", "Weigh yourself each morning after the toilet and calculate the weekly average."],
+      "mastery": "You can hit your protein target within 10 percent on 6 of 7 days for four weeks in a row.",
+      "mistakes": ["Under-eating while trying to build muscle.", "Relying on supplements instead of real meals.", "Skipping sleep and then blaming the programme."]
+    },
+    {
+      "id": "training-split", "name": "Choosing a Split", "tier": 1, "requires": ["compound-lifts"], "hours": 5,
+      "summary": "Pick a weekly structure that hits each muscle twice a week.",
+      "steps": ["Compare full-body, upper-lower and push-pull-legs splits and list the pros and cons of each.", "Pick the one that fits your schedule, from 3 to 6 days a week, and stick to it for 8 weeks.", "Hit each muscle group at least twice per week with 48 hours between sessions on the same muscle.", "Plan sessions of 45 to 75 minutes with the hardest exercises first."],
+      "drills": ["Run an upper-lower split four days a week for 4 weeks without swapping days.", "Log each session and rate recovery from 1 to 5 the next morning."],
+      "mastery": "You can follow a written 4 week split with at least 90 percent adherence.",
+      "mistakes": ["Training chest every day of the week.", "Neglecting legs because they are uncomfortable.", "Changing splits every week before they can work."]
+    },
+    {
+      "id": "progressive-overload", "name": "Progressive Overload", "tier": 2, "requires": ["training-split"], "hours": 15,
+      "summary": "Add reps, load or sets over time so muscles have a reason to grow.",
+      "steps": ["Use double progression: add reps until you reach the top of the range, then add weight and drop to the bottom.", "Log every set with weight, reps and a note on how hard it felt.", "Work mostly in the 6 to 12 rep range, finishing 1 to 3 reps short of failure.", "Review your log monthly and swap out exercises that have stalled for 4 weeks."],
+      "drills": ["Add 1 rep or 1 to 2.5 kg every week for 8 weeks on three lifts.", "Count weekly hard sets per muscle and keep them within 10 to 16."],
+      "mastery": "You can show a written log with progression on at least 6 lifts over 8 weeks.",
+      "mistakes": ["Not tracking so you cannot tell if you progressed.", "Adding weight while form falls apart.", "Staying on the same weights and reps for months."]
+    },
+    {
+      "id": "hypertrophy-volume", "name": "Volume and Proximity to Failure", "tier": 2, "requires": ["progressive-overload"], "hours": 12,
+      "summary": "Set weekly sets and reps in reserve for steady growth without wrecking recovery.",
+      "steps": ["Aim for 10 to 20 hard sets per muscle per week, starting at the low end.", "Leave 0 to 3 reps in reserve on working sets, using the RIR scale to rate each set.", "Spread volume across at least two sessions a week so no single session has more than 8 sets per muscle.", "Cut volume back by a third if joints ache or performance drops for two sessions."],
+      "drills": ["Run 12 sets per muscle per week for 4 weeks and log your reps in reserve.", "Take the final set of each isolation move to 1 rep in reserve and note how it felt."],
+      "mastery": "You can plan a week with the right sets per muscle and report fatigue and RIR in a log.",
+      "mistakes": ["Doing too many junk sets that are far from failure.", "Taking every set to absolute failure.", "Ignoring recovery signs such as poor sleep and joint pain."]
+    },
+    {
+      "id": "isolation-exercises", "name": "Isolation and Machine Work", "tier": 2, "requires": ["mind-muscle", "progressive-overload"], "hours": 10,
+      "summary": "Use isolation work to target lagging muscles and finish what the compound lifts leave behind.",
+      "steps": ["Use curls, triceps extensions, lateral raises, leg curls and calf raises as your core isolation set.", "Choose machines for stable heavy loading close to failure where a spotter would otherwise be needed.", "Use the full range of motion with a controlled stretch at the bottom of each rep.", "Add a drop set or rest-pause on the very last set once your form is reliable."],
+      "drills": ["Do 3 x 12 on three isolation moves for each lagging muscle, twice a week.", "Do a drop set on the last set of leg extensions, dropping the weight by 20 percent twice."],
+      "mastery": "You can perform 12 strict reps on each isolation move with a full range of motion and no swing.",
+      "mistakes": ["Cutting range of motion to lift more weight.", "Overtraining small muscles such as biceps and delts.", "Using only machines and skipping free weights."]
+    },
+    {
+      "id": "cutting-bulking", "name": "Bulking and Cutting", "tier": 2, "requires": ["nutrition-basics", "progressive-overload"], "hours": 15,
+      "summary": "Use phases of calorie surplus and deficit to add muscle and then reveal it.",
+      "steps": ["Bulk with a 5 to 10 percent calorie surplus and gain 0.25 to 0.5 percent of body weight per week.", "Cut with a 10 to 25 percent deficit and keep protein at 2 g per kg or higher.", "Keep lifting heavy while cutting to hold muscle, and reduce volume if recovery suffers.", "Take diet breaks at maintenance for 1 to 2 weeks and avoid very long deficits."],
+      "drills": ["Plan a 12 week bulk with weekly weigh-ins and adjust calories by 100 to 200 each time the rate drifts.", "Plan an 8 week cut with a 0.5 percent weekly loss and monthly photos."],
+      "mastery": "You can complete a 12 week bulk or cut that stays within 20 percent of your weight change targets.",
+      "mistakes": ["Dirty bulking on junk food and gaining far too much fat.", "Crash dieting that costs you muscle and mood.", "Dropping protein and training volume while cutting."]
+    },
+    {
+      "id": "recovery-sleep", "name": "Recovery and Sleep", "tier": 2, "requires": ["hypertrophy-volume"], "hours": 8,
+      "summary": "Manage sleep, stress and deloads so the work turns into muscle.",
+      "steps": ["Aim for 7 to 9 hours of sleep with a consistent bed and wake time, including weekends.", "Take a deload week every 6 to 8 weeks with half the sets and the same weights.", "Track resting heart rate and mood each morning and look for a week-long trend.", "Keep 1 to 2 full rest days per week and use light walking on those days."],
+      "drills": ["Log hours slept and sleep quality for 4 weeks and average each week.", "Run one planned deload week at half sets and compare your strength the week after."],
+      "mastery": "You can show 4 weeks of 7 or more hours of sleep and a planned deload built into your programme.",
+      "mistakes": ["Skipping sleep to fit in a session.", "Training through exhaustion for weeks.", "Ignoring work and life stress as part of recovery."]
+    },
+    {
+      "id": "advanced-techniques", "name": "Advanced Intensity Techniques", "tier": 3, "requires": ["hypertrophy-volume", "isolation-exercises"], "hours": 15,
+      "summary": "Use drop sets, supersets and myo-reps selectively to add stimulus once basic progression has slowed.",
+      "steps": ["Learn drop sets, myo-reps (an activation set then 3 to 5 short mini-sets) and supersets.", "Use them only on the last set of isolation moves, never on heavy squats or deadlifts.", "Limit them to one or two per session so fatigue does not crush your main lifts.", "Track reps and load to judge whether each technique really adds progress."],
+      "drills": ["Do 2 drop sets per session for 4 weeks and compare weekly volume to the previous block.", "Do a biceps and triceps superset for 4 rounds of 10 to 12 reps with 60 seconds rest."],
+      "mastery": "You can add one intensity technique to a session and show it raised your volume or progression over 4 weeks.",
+      "mistakes": ["Using techniques on every set until you are always tired.", "Sacrificing form for intensity.", "Adding them too early in your training history."]
+    },
+    {
+      "id": "weak-point-specialisation", "name": "Weak Point Specialisation", "tier": 3, "requires": ["advanced-techniques", "cutting-bulking"], "hours": 20,
+      "summary": "Fix lagging body parts with extra volume, better exercise choice and patience.",
+      "steps": ["Photograph your physique every 4 weeks in the same light and poses, and measure each lagging area.", "Add 4 to 6 weekly sets to the lagging muscle and remove them from a muscle that is already strong.", "Choose exercises that load the muscle at long lengths, such as incline curls and overhead extensions.", "Reassess after 8 weeks with photos and tape and keep what worked."],
+      "drills": ["Add 6 sets of calf or rear delt work per week for 8 weeks and measure progress.", "Add a dedicated 30 minute session for your most lagging muscle once a week."],
+      "mastery": "You can show before and after photos and a tape measurement gain in a lagging muscle after 12 weeks.",
+      "mistakes": ["Adding volume without removing it elsewhere.", "Ignoring overall balance while chasing one part.", "Chasing symmetry with ego lifts and bad form."]
+    },
+    {
+      "id": "physique-assessment", "name": "Physique Assessment", "tier": 3, "requires": ["cutting-bulking"], "hours": 8,
+      "summary": "Judge your progress using photos, measurements and body-fat estimates rather than the mirror.",
+      "steps": ["Measure arms, chest, waist, hips and thighs every 4 weeks at the same landmarks.", "Use skinfold calipers with a trained person or a DEXA scan to estimate body fat.", "Compare photos in the same pose, light and time of day, ideally morning and fasted.", "Choose a division such as men's physique, classic physique, bikini or wellness to aim at."],
+      "drills": ["Take front, side and back photos each month in the same spot for 3 months.", "Take tape measurements first thing in the morning and record them in a spreadsheet."],
+      "mastery": "You can compare 3 months of photos and measurements and state three specific changes.",
+      "mistakes": ["Judging by the mirror alone on a single day.", "Obsessing over daily weight swings.", "Comparing yourself with elite chemically enhanced athletes."]
+    },
+    {
+      "id": "posing-practice", "name": "Posing Practice", "tier": 4, "requires": ["physique-assessment"], "hours": 20,
+      "summary": "Learn the mandatory poses and transitions for your division, because posing is half of what is judged on stage.",
+      "steps": ["Study the compulsory poses for your division, such as front double biceps, side chest and back lat spread.", "Practise holding each pose for 30 seconds, flexing the whole body from the feet upward.", "Film yourself and compare with the federation's judging criteria and with top competitors in your class.", "Book at least two lessons with a posing coach and apply their feedback."],
+      "drills": ["Practise each mandatory pose for 10 minutes every day for 6 weeks.", "Run a 60 second posing routine to music three times a week and film every second run."],
+      "mastery": "You can hit every mandatory pose in your division on a call-out and hold each for 30 seconds with good form.",
+      "mistakes": ["Holding your breath so your face turns red.", "Standing flat-footed with no leg tension.", "Ignoring symmetry and angles between poses."]
+    },
+    {
+      "id": "contest-prep", "name": "Contest Prep", "tier": 4, "requires": ["posing-practice", "advanced-techniques"], "hours": 40,
+      "summary": "Diet down for a show over 12 to 20 weeks, manage conditioning and arrive on stage lean and full.",
+      "steps": ["Plan a 12 to 20 week prep with a slow deficit and weekly check-ins, ideally under an experienced coach.", "Keep protein high and carbohydrates around training, cutting calories in small steps of 100 to 150.", "Rehearse your peak week plan in a trial run weeks before the show, never for the first time on show week.", "Prepare tan, posing trunks, show-day food and a checklist for the week of the show."],
+      "drills": ["Track weight, photos and tape measurements weekly and chart the trend.", "Rehearse the full show-day eating and pumping plan on a Saturday 3 weeks out."],
+      "mastery": "You can complete a full prep reaching a stage-ready condition on a written plan, with body fat under about 10 percent for men or 15 percent for women.",
+      "mistakes": ["Cutting too fast and losing muscle.", "Neglecting mental health and social life during prep.", "Using untested peak week tricks such as dehydration."]
+    },
+    {
+      "id": "first-show", "name": "Your First Show", "tier": 4, "requires": ["contest-prep"], "hours": 30,
+      "summary": "Step on stage in a sanctioned show and learn from the experience, win or lose.",
+      "steps": ["Register with a federation, check its rules, weigh-in times and divisions, and enter early.", "Pack your bag the night before with trunks, tan, music, snacks, water and ID.", "Pump up backstage with light resistance bands for a few minutes, not heavy sets.", "Ask the judges for feedback after the show and write down their notes within an hour."],
+      "drills": ["Do a full dress rehearsal with tan, trunks and music two weeks before the show.", "Practise your 60 second routine with the exact music and stage size."],
+      "mastery": "You have competed at a sanctioned show, completed the pose-down and written a review with 3 improvements for next time.",
+      "mistakes": ["Arriving late and missing weigh-in or check-in.", "Overpumping so you look flat or cramp on stage.", "Ignoring judges' feedback after the show."]
+    },
+    {
+      "id": "coaching-others", "name": "Coaching Others", "tier": 5, "requires": ["first-show"], "hours": 60,
+      "summary": "Coach clients through training and nutrition ethically, within the limits of your qualifications.",
+      "steps": ["Study exercise science, programme design and coaching ethics through textbooks and a recognised course.", "Take a recognised personal trainer or nutrition coaching certification and keep it current.", "Design programmes for different clients and goals, including a beginner, a fat loss client and an intermediate lifter.", "Review each client's progress monthly with photos, logs and measurements and adjust the plan."],
+      "drills": ["Coach one beginner for 12 weeks and record their lifts, weight and adherence.", "Write a full 4 week programme for a client with a stated injury and have a physio read it."],
+      "mastery": "You hold a recognised certification and have coached at least 3 clients for 12 weeks each to their stated goals.",
+      "mistakes": ["Copying your own plan for every client.", "Overpromising results or timelines.", "Ignoring medical limits and prescribing outside your scope."]
+    },
+    {
+      "id": "pro-level", "name": "Pro Level Physique", "tier": 5, "requires": ["first-show", "weak-point-specialisation"], "hours": 300,
+      "summary": "Chase a pro card through years of training, competition and careful health management.",
+      "steps": ["Train year-round with periodised blocks of off-season growth, pre-prep refinement and prep.", "Compete in national qualifiers and learn how your federation awards pro cards.", "Work with a coach and a team including a posing coach and, if needed, a sports doctor.", "Monitor your health with regular blood work, blood pressure and cardiac checks at least yearly."],
+      "drills": ["Do an annual health check with full blood panel and write down any flagged markers.", "Plan a 3 year progression with target weight, measurements and show dates for each year."],
+      "mastery": "You have placed at a national qualifier or earned a pro card in a recognised federation, with a documented health plan.",
+      "mistakes": ["Using unsafe drugs without medical oversight.", "Neglecting health markers until something goes wrong.", "Letting the sport take over your work and relationships."]
+    }
+  ]
+}
