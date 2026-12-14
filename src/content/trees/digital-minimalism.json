@@ -1,0 +1,118 @@
+{
+  "hobby": "digital-minimalism",
+  "nodes": [
+    {
+      "id": "usage-audit", "name": "Auditing Your Screen Time", "tier": 1, "requires": [], "hours": 2,
+      "summary": "You cannot change what you have not measured. A one week audit shows where your attention really goes, which is often a surprise.",
+      "steps": ["Open your phone's screen time or digital wellbeing report and record daily totals and the top five apps for seven days.", "Note your pickups per day and the time of your first and last unlock.", "For each top app, write whether it gives you value, entertainment or nothing you would choose.", "Share the numbers with a friend for honesty, and set no targets yet."],
+      "drills": ["Record daily screen time and pickups in a notebook for 7 days.", "Rate each of your top 5 apps from 1 to 5 on how glad you are you used it."],
+      "mastery": "You can state your weekly average screen time, pickups and top five apps from your own records, with a value rating for each.",
+      "mistakes": ["Changing your habits during the audit.", "Guessing instead of measuring.", "Judging yourself harshly."]
+    },
+    {
+      "id": "notification-cleanup", "name": "Notification Clean-up", "tier": 1, "requires": ["usage-audit"], "hours": 1.5,
+      "summary": "Most interruptions come from alerts you never chose. Turning off nearly all of them is the quickest win in digital minimalism.",
+      "steps": ["Open notification settings and switch off everything except calls, messages from real people and calendar alerts.", "Disable badges and red dots, which pull your eyes even when a phone is silent.", "Set Do Not Disturb to run overnight and during your main focus block.", "Review after one week and re-enable only what you truly missed."],
+      "drills": ["Turn off notifications for 20 apps in one 30 minute sitting.", "Count notifications received per day for 5 days and aim for under 15."],
+      "mastery": "You receive fewer than 15 notifications a day, all from people or time-critical sources.",
+      "mistakes": ["Leaving social apps on 'just in case'.", "Muting everyone including family.", "Never checking back to see what you truly missed."]
+    },
+    {
+      "id": "home-screen-reset", "name": "Home Screen Reset", "tier": 1, "requires": ["usage-audit"], "hours": 1.5,
+      "summary": "Your home screen is a menu of temptations. A minimal layout adds friction to impulsive checking and makes intentional use easier.",
+      "steps": ["Move all social, news and video apps off the first screen, or into a folder on the last page.", "Keep only tools on the home screen: phone, maps, camera, notes, calendar and banking.", "Switch to a plain wallpaper and consider greyscale mode for evenings.", "Open apps by searching for them, so each launch is a conscious choice."],
+      "drills": ["Rebuild your home screen with no more than 8 icons and keep it for a week.", "Use greyscale mode for 3 evenings and compare screen time."],
+      "mastery": "You keep a home screen of 8 or fewer tool apps for 14 days and your daily pickups fall by at least 20 percent.",
+      "mistakes": ["Hiding apps and then searching for them constantly.", "Keeping social icons one tap away.", "Reverting the layout after a bad day."]
+    },
+    {
+      "id": "phone-free-zones", "name": "Phone-Free Times and Places", "tier": 1, "requires": ["notification-cleanup"], "hours": 2,
+      "summary": "Boundaries in time and space are easier than willpower. Charging overnight outside your bedroom is a classic first step.",
+      "steps": ["Buy a cheap alarm clock and charge your phone in the kitchen or hallway overnight.", "Choose two phone-free zones, such as the dining table and the bedroom.", "Make your first and last hour of the day phone-free, using a book or a walk instead.", "Tell people what you are doing so they know when you will be offline."],
+      "drills": ["Keep the phone out of the bedroom for 14 nights straight.", "Do 3 phone-free meals a day for a week."],
+      "mastery": "You keep the phone out of the bedroom and off the table for 14 nights and 14 days without breaking the rule.",
+      "mistakes": ["Using the phone as your alarm clock.", "Making rules without telling others.", "Treating a slip as total failure."]
+    },
+    {
+      "id": "declutter-month", "name": "The Thirty-Day Digital Declutter", "tier": 2, "requires": ["home-screen-reset", "phone-free-zones"], "hours": 8,
+      "summary": "Cal Newport's declutter asks you to step away from optional technologies for 30 days and then reintroduce only what earns its place.",
+      "steps": ["List every optional app, site and service you use, such as social media, news, streaming and games.", "Decide which are truly essential, such as work email, and which can be paused for 30 days.", "Fill the gap with real activities: walking, reading, calls and a hobby, and note how you feel each week.", "After 30 days, reintroduce each item only if it supports something you deeply value, with clear rules for use."],
+      "drills": ["Write a list of 10 activities you will do instead of scrolling and pick one each day.", "Keep a one line daily journal during the 30 days."],
+      "mastery": "You finish 30 days of declutter, with a written list of which items you restored and the rules for each.",
+      "mistakes": ["Quitting without a replacement activity.", "Declaring everything essential.", "Restoring everything on day 31."],
+      "resources": [{ "title": "Digital Minimalism", "kind": "book", "by": "Cal Newport" }]
+    },
+    {
+      "id": "single-tasking", "name": "Single-Tasking and Focus Blocks", "tier": 2, "requires": ["notification-cleanup"], "hours": 6,
+      "summary": "Switching between apps and tabs drains attention. Working in clear blocks, one task at a time, recovers a lot of focus.",
+      "steps": ["Pick one task and set a timer for 25 to 50 minutes with the phone out of the room.", "Close all tabs not needed for the task and mute desktop alerts.", "Keep a pad nearby to jot down distractions and return to them after the block.", "Rest for 5 to 10 minutes away from screens between blocks, then start the next."],
+      "drills": ["Complete 3 focus blocks of 45 minutes every working day for a week.", "Log every interruption in a tally and aim to halve it by week two."],
+      "mastery": "You complete 3 uninterrupted 45 minute blocks a day for 10 days in a row.",
+      "mistakes": ["Keeping the phone on the desk.", "Using breaks to scroll.", "Setting blocks too long at the start."]
+    },
+    {
+      "id": "email-and-messaging-rules", "name": "Email and Messaging Rules", "tier": 2, "requires": ["notification-cleanup"], "hours": 4,
+      "summary": "Constant message checking splits your day. Setting batch times and clear expectations makes communication calmer.",
+      "steps": ["Check email and messages at fixed times, such as 10:00, 13:00 and 16:30, and close the app between them.", "Unsubscribe from at least 20 newsletters and use filters for the rest.", "Set an auto-reply or status that explains when you reply.", "Move urgent contact to calls or one agreed channel so that people can still reach you."],
+      "drills": ["Unsubscribe from 5 senders per day for a week.", "Check mail only 3 times a day for 10 days and track inbox size."],
+      "mastery": "You check messaging at three set times a day for 14 days and your colleagues and family know how to reach you urgently.",
+      "mistakes": ["Not telling people about your new schedule.", "Keeping inbox open all day.", "Replying instantly to everything."]
+    },
+    {
+      "id": "replacement-activities", "name": "Analogue Replacements", "tier": 2, "requires": ["declutter-month"], "hours": 6,
+      "summary": "Minimalism works best when you add rewarding offline activities, not just remove apps. Every hour freed needs a better use.",
+      "steps": ["Choose 3 high-quality leisure activities such as reading, cooking, cycling or a craft, and schedule them weekly.", "Use paper for notes, maps and books to remove common reasons to pick up the phone.", "Plan one longer weekend activity that involves no screens at all.", "Track hours spent on these activities against hours scrolling."],
+      "drills": ["Spend 3 evenings a week on an offline hobby for a month.", "Read for 30 minutes a day for 14 days and record pages."],
+      "mastery": "You spend at least 5 hours a week on offline hobbies for four weeks in a row, replacing time previously spent scrolling.",
+      "mistakes": ["Removing apps without choosing new activities.", "Picking activities you feel you should like.", "Expecting instant pleasure from them."]
+    },
+    {
+      "id": "social-media-rules", "name": "Rules for Social Media and Feeds", "tier": 3, "requires": ["declutter-month", "single-tasking"], "hours": 6,
+      "summary": "If you keep a social platform, use it deliberately: on a computer, at set times, for specific people and purposes.",
+      "steps": ["Delete the app from your phone and use the site on a computer for 20 minutes a day at most.", "Unfollow or mute accounts that make you anxious, and keep close friends and useful sources.", "Replace scrolling with purposeful actions: message a friend, post once, or check an event.", "Review monthly whether the platform adds value, and be ready to delete the account."],
+      "drills": ["Cut your social feed use to 20 minutes a day for 21 days.", "Unfollow 30 accounts in one sitting and note the effect on mood."],
+      "mastery": "You use social media for under 20 minutes a day, on a computer only, for 30 days, and can explain what you use it for.",
+      "mistakes": ["Keeping apps on the phone as a test of willpower.", "Replacing one feed with another.", "Never reviewing whether it adds value."]
+    },
+    {
+      "id": "attention-practices", "name": "Solitude and Attention Practices", "tier": 3, "requires": ["single-tasking", "replacement-activities"], "hours": 8,
+      "summary": "Time alone with your thoughts, without input, rebuilds your ability to think deeply and to be bored without panic.",
+      "steps": ["Take a 30 minute walk each day with no phone, headphones or podcast, and let your thoughts run.", "Bring a notebook and write down ideas, worries or plans you notice.", "Practise 10 minutes of sitting meditation or quiet breathing after your morning drink.", "Handle boredom in queues by looking around instead of reaching for the phone."],
+      "drills": ["Walk 30 minutes alone with no devices for 14 days.", "Sit for 10 minutes a day without input for 21 days."],
+      "mastery": "You can spend 30 minutes alone with no devices without restlessness and do it at least five times a week for a month.",
+      "mistakes": ["Filling every gap with audio.", "Quitting after the first restless session.", "Treating solitude as a punishment."]
+    },
+    {
+      "id": "family-and-workplace", "name": "Digital Norms with Family and Work", "tier": 3, "requires": ["email-and-messaging-rules", "social-media-rules"], "hours": 6,
+      "summary": "Your habits live inside relationships. Agreeing shared norms with household and colleagues makes the change stick.",
+      "steps": ["Hold a family conversation about devices at meals and bedtimes, and agree on two shared rules.", "At work, propose meeting rules: phones away, one agenda and no multitasking on laptops.", "Offer alternatives to those who expect instant replies, such as a call for urgent matters.", "Review the rules after a month and adjust them together."],
+      "drills": ["Run one 20 minute family meeting and write down the rules agreed.", "Propose one team norm at work and track its use for 4 weeks."],
+      "mastery": "You have written, shared norms in at least one household or team that stayed in place for 30 days.",
+      "mistakes": ["Imposing rules without discussion.", "Judging others for their use.", "Setting too many rules at once."]
+    },
+    {
+      "id": "intentional-tech-use", "name": "Intentional Use of Tools", "tier": 4, "requires": ["attention-practices", "family-and-workplace"], "hours": 10,
+      "summary": "Mature minimalism is not rejecting technology but using it on your terms, with each tool serving a clear purpose.",
+      "steps": ["Write a one page technology policy listing each tool, its purpose, and the time and place you use it.", "Apply the test: does this tool support something I value, and is it the best way to do so?", "Try single-purpose devices such as an e-reader, a paper map or a camera for tasks the phone does badly.", "Review the policy each quarter and prune anything that has crept back."],
+      "drills": ["Write and sign your tech policy and keep it on the fridge for 90 days.", "Do a quarterly review where you cut or change at least 3 items."],
+      "mastery": "You keep to a written tech policy for 90 days and can justify every app on your phone by purpose.",
+      "mistakes": ["Writing a policy too strict to follow.", "Never reviewing it.", "Buying new gadgets to solve old problems."]
+    },
+    {
+      "id": "relapse-and-recovery", "name": "Handling Relapse and Stressful Periods", "tier": 4, "requires": ["intentional-tech-use"], "hours": 6,
+      "summary": "Old habits return in stressful times. A plan for relapse keeps one bad week from undoing months of progress.",
+      "steps": ["Identify your triggers, such as boredom, loneliness or work stress, and write the usual app that follows each.", "Prepare a rescue plan: a short walk, a call, or a task you can start in 5 minutes.", "After a slip, run a quick audit of the past week and restore your boundaries the same day.", "Keep a streak-free record, such as a monthly summary, to avoid shame spirals."],
+      "drills": ["Write a trigger list with three responses each.", "Practise the 5 minute rescue plan on three real urges."],
+      "mastery": "You can recover from a relapse within 24 hours using a written plan, at least twice.",
+      "mistakes": ["Treating a slip as failure.", "Waiting for Monday to restart.", "Ignoring the underlying stress."]
+    },
+    {
+      "id": "teaching-minimalism", "name": "Helping Others Reclaim Attention", "tier": 5, "requires": ["intentional-tech-use", "relapse-and-recovery"], "hours": 15,
+      "summary": "Teaching others consolidates your own practice and spreads healthier norms. It calls for empathy rather than evangelism.",
+      "steps": ["Offer a friend a guided 7 day audit and a simple first step, such as clearing notifications.", "Run a small group declutter challenge of 4 weeks, with a weekly check-in and shared reflection.", "Share your tools, such as the audit sheet, policy template and rescue plan, without pushing a single method.", "Collect feedback and keep refining what works for different ages and jobs."],
+      "drills": ["Guide 3 people through the 7 day audit and record their results.", "Run a 4 week group with at least 5 people and a weekly meeting."],
+      "mastery": "You can lead a group of 5 or more through a 4 week programme where most report lower screen time and better focus.",
+      "mistakes": ["Preaching to people who have not asked.", "Offering a rigid one size plan.", "Forgetting to follow up."]
+    }
+  ]
+}
