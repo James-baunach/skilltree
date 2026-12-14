@@ -1,0 +1,117 @@
+{
+  "hobby": "mechanical-puzzles",
+  "nodes": [
+    {
+      "id": "puzzle-families", "name": "Puzzle Families and Vocabulary", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Mechanical puzzles fall into families: disentanglement, burrs, interlocking, sliding block, puzzle boxes and dexterity. Knowing the names helps you find and discuss them.",
+      "steps": ["Browse a well-known collection or maker's catalogue and note the family each puzzle belongs to.", "Learn the terms: burr, notchable, level, key piece, disentanglement and sequential discovery.", "Pick three cheap starter puzzles from different families, such as a wire puzzle, a simple burr and a tavern puzzle.", "Set up a clean tray or towel on a table so loose pieces cannot roll away."],
+      "drills": ["Name the family of 15 puzzle pictures from a catalogue and check your answers.", "Spend 15 minutes on each starter puzzle and note which family you enjoyed most."],
+      "mastery": "You can sort 15 unfamiliar puzzles into the right family and explain what makes each type different.",
+      "mistakes": ["Buying an expensive puzzle before you know what you enjoy.", "Using force on a puzzle that should move freely.", "Playing over a floor where small pieces can be lost."]
+    },
+    {
+      "id": "wire-and-tavern", "name": "Wire and Tavern Disentanglement", "tier": 1, "requires": ["puzzle-families"], "hours": 4,
+      "summary": "Disentanglement puzzles ask you to separate two loops or rings that seem locked together. They teach you to track how shapes pass through each other.",
+      "steps": ["Hold the puzzle loosely and look at where each loop, ring or bar passes through the other.", "Make small, slow moves and note which movement makes slack, rather than pulling hard.", "Try to reverse your last two moves to confirm you can always go back to the start.", "Look for the one gap or loop that is big enough to pass a part through."],
+      "drills": ["Solve three different wire disentanglement puzzles, taking no more than 20 minutes each.", "After solving, re-lock and solve again from memory in under two minutes."],
+      "mastery": "You can solve a basic wire disentanglement puzzle and put it back together without help in under three minutes.",
+      "mistakes": ["Bending wire puzzles to force them apart.", "Making random moves rather than tracking what changed.", "Forgetting how you started so that you cannot reset."]
+    },
+    {
+      "id": "sliding-and-tilting", "name": "Sliding and Tilting Puzzles", "tier": 1, "requires": ["puzzle-families"], "hours": 4,
+      "summary": "Sliding block and maze-ball puzzles teach spatial planning. You learn to think several moves ahead, not just push pieces around.",
+      "steps": ["Start with a 15-puzzle or a small sliding block puzzle, and note that you need to move pieces out of the way.", "Solve one edge or row at a time, then lock that piece and work on the rest.", "For a tilt maze, plan the route and tilt slowly, using small, controlled angles.", "Write down your move sequence if you find a useful trick, so you can repeat it."],
+      "drills": ["Solve a 15-puzzle three times, trying to reduce your move count each time.", "Complete a tilt maze puzzle five times and record the best time."],
+      "mastery": "You can solve a 15-puzzle in under five minutes using row-by-row strategy.",
+      "mistakes": ["Moving pieces randomly instead of solving one section at a time.", "Disturbing a solved row to fix the last tile.", "Tilting too fast so the ball escapes the path."]
+    },
+    {
+      "id": "first-burrs", "name": "Six-Piece Burrs", "tier": 2, "requires": ["wire-and-tavern", "sliding-and-tilting"], "hours": 8,
+      "summary": "A burr is a set of notched sticks that lock together in a three-dimensional cross. Solving one means finding the key piece and a sequence of sliding moves.",
+      "steps": ["Take the assembled burr apart by testing which piece slides first, a method called finding the key.", "Pull the key piece slowly, a few millimetres at a time, and feel where other pieces stop it.", "Lay pieces out in order as they come off so you can reverse the process to reassemble.", "Check each piece for notches and compare them, noting which two pieces are mirror images."],
+      "drills": ["Take apart and reassemble a classic six-piece burr three times without looking at notes.", "Solve three different six-piece burrs and time each assembly."],
+      "mastery": "You can disassemble and reassemble a six-piece burr in under five minutes without help.",
+      "mistakes": ["Pulling pieces with force, which can chip the notches.", "Dropping pieces onto a hard floor where the wood can crack.", "Failing to lay out the pieces in order and then losing the reassembly sequence."]
+    },
+    {
+      "id": "interlocking-assembly", "name": "Assembly and Packing Puzzles", "tier": 2, "requires": ["first-burrs"], "hours": 10,
+      "summary": "Assembly puzzles, such as Soma cubes, pentominoes and packing puzzles, ask you to build a given shape from pieces. They train spatial memory.",
+      "steps": ["Identify unique pieces, then place the most awkward ones first, such as the piece with a long arm.", "Work from the corners and edges inward, and consider which gaps can only be filled in one way.", "Rotate and flip pieces in your hand before trying them, to see every orientation.", "Keep a record of each solved arrangement so you can search for new solutions."],
+      "drills": ["Solve a Soma cube set to make the 3 by 3 by 3 cube, then make five other shapes.", "Solve a 12-piece pentomino rectangle puzzle, aiming to find a second solution."],
+      "mastery": "You can build the Soma cube in under five minutes and find at least three different shapes from the set.",
+      "mistakes": ["Trying the same arrangement again after it has failed.", "Starting with easy pieces and leaving awkward ones for last.", "Not recording a solution when you find one."]
+    },
+    {
+      "id": "packing-and-symmetry", "name": "Symmetry and Parity Thinking", "tier": 2, "requires": ["interlocking-assembly"], "hours": 8,
+      "summary": "Many puzzles are unsolvable until you notice a symmetry or parity rule. Learning this saves hours and shows why some arrangements cannot exist.",
+      "steps": ["Colour a grid like a chessboard and count squares of each colour to test whether a shape can tile it.", "Look for pieces that can only fit in one place because of their symmetry or unique corners.", "Use symmetry to halve the work: when you find one solution, check its reflections and rotations.", "Learn to spot when two pieces are mirror images, which affects whether flipping is allowed."],
+      "drills": ["Do the chessboard dominoes puzzle with two opposite corners removed and write out why it is impossible.", "Find all 12 pentomino shapes and test which can tile a 6 by 10 rectangle."],
+      "mastery": "You can explain a parity argument for an impossible tiling and use symmetry to cut a search in half.",
+      "mistakes": ["Searching for hours before checking whether a solution is possible.", "Counting reflections as different when the rules treat them as the same.", "Ignoring colouring tricks that show a puzzle is impossible."]
+    },
+    {
+      "id": "rope-and-string", "name": "String, Rope and Knot Puzzles", "tier": 2, "requires": ["wire-and-tavern"], "hours": 6,
+      "summary": "Rope and string puzzles, such as the handcuff puzzle or the ring on a loop, depend on passing a loop through a hole in the right direction. They build topological intuition.",
+      "steps": ["Start with the classic handcuff puzzle: two people tied by loops around their wrists must separate without untying.", "Pass a bight, meaning a doubled section of rope, through the loop rather than the end of the rope.", "Work slowly and note which direction the loop travels, since the reverse direction undoes your progress.", "Lay the rope flat on a table to study how the strands cross before you move anything."],
+      "drills": ["Solve the handcuff puzzle three times with a partner, aiming for under one minute by the third try.", "Make a string and bead puzzle of your own and test it on two people."],
+      "mastery": "You can solve a handcuff puzzle and one other rope disentanglement from a cold start in under two minutes each.",
+      "mistakes": ["Trying to slip the loop over a hand, which does not work and tires you.", "Pulling the rope tight, which blocks the loop from passing through.", "Using thin cord that cuts into wrists during long attempts."]
+    },
+    {
+      "id": "puzzle-boxes", "name": "Secret Puzzle Boxes", "tier": 3, "requires": ["first-burrs"], "hours": 15,
+      "summary": "Japanese-style puzzle boxes open through hidden sliding panels in a precise order. Solving them takes gentle probing and careful observation.",
+      "steps": ["Hold the box in both hands and look for seams, tiny gaps and any panel that moves a little.", "Try each moving panel in turn, sliding it gently, and note the order in which others become free.", "Listen for clicks and feel for resistance, since those suggest a hidden lock or catch.", "Keep a log of every successful move with the face and direction, so you can reverse the sequence."],
+      "drills": ["Open a 5-step puzzle box and write out the sequence, then repeat it from your notes three times.", "Open a 10-step box within a 45-minute session, logging every move."],
+      "mastery": "You can open and close a 10-step puzzle box in under 30 minutes and write out the full sequence afterwards.",
+      "mistakes": ["Forcing a panel, which can crack veneer or break a catch.", "Making moves without logging them and then getting lost.", "Shaking the box repeatedly, which can jam the internal bolts."]
+    },
+    {
+      "id": "advanced-burrs", "name": "Level Burrs and Notchable Burrs", "tier": 3, "requires": ["first-burrs", "packing-and-symmetry"], "hours": 20,
+      "summary": "A level counts how many moves are needed to remove the first piece. Level 5 or higher burrs need long sequences that reward careful mapping.",
+      "steps": ["Learn the level notation: a burr that needs 5 moves to release its first piece is level 5.", "Make a move diagram on paper showing each state and which pieces can move at each stage.", "Track the shortest route and any dead ends so that you can back out when stuck.", "Solve increasingly hard puzzles, moving from level 3 to level 5, then level 8 or more."],
+      "drills": ["Solve three level 4 to 6 burrs with a written move diagram for each.", "Time yourself assembling a level 7 burr after having solved it once, targeting under ten minutes."],
+      "mastery": "You can solve a level 8 or higher burr and draw a map of its moves, then reassemble it from memory.",
+      "mistakes": ["Moving pieces without writing down the state, then repeating loops.", "Mixing two similar pieces because they look the same.", "Giving up at level 5 instead of mapping the states."]
+    },
+    {
+      "id": "computer-aided-analysis", "name": "Using Software and Notation", "tier": 3, "requires": ["advanced-burrs"], "hours": 12,
+      "summary": "Burr solvers and design programs let you analyse puzzles and design new ones. Learning notation and software extends your reach beyond physical trial and error.",
+      "steps": ["Learn a standard burr notation that describes each piece as a grid of cubes with notches.", "Install free burr tools software and enter a puzzle you own to check your solution.", "Use the program to count the number of solutions and find the level of a puzzle.", "Compare the computer's solution with your own and study any shorter route."],
+      "drills": ["Enter five puzzles from your collection into a solver and record their levels and solution counts.", "Design a six-piece burr in the software and check it has a unique solution."],
+      "mastery": "You can model a burr in solver software, read its solution count and level, and use the output to guide a physical solve.",
+      "mistakes": ["Trusting a solver over your puzzle without checking you entered the notches correctly.", "Using the solver on every puzzle and losing the joy of solving.", "Ignoring orientation, which changes the solution count."]
+    },
+    {
+      "id": "sequential-discovery", "name": "Sequential Discovery and Cast Puzzles", "tier": 4, "requires": ["puzzle-boxes", "advanced-burrs"], "hours": 30,
+      "summary": "Sequential discovery puzzles reveal tools and new mechanisms as you progress. They demand patience, a good log and a systematic approach to hidden features.",
+      "steps": ["Begin with a log: record each discovery, with its trigger, to avoid repeating steps later.", "Test every surface, edge and moving part, using magnets, tiny holes and loose pieces as clues.", "Use any tools that appear in the puzzle only for their intended purpose, with gentle force.", "When stuck for over an hour, step away and re-read your log for something you did not try."],
+      "drills": ["Solve two sequential discovery puzzles of 10 steps or more, noting every discovery in a notebook.", "Teach a friend how to solve one, using your log to walk through without spoilers."],
+      "mastery": "You can complete a 20-step sequential discovery puzzle and give a clear, ordered account of every step.",
+      "mistakes": ["Using excessive force on a mechanism that should slide smoothly.", "Failing to log, then undoing earlier progress by accident.", "Looking for a solution online before exhausting your own ideas."]
+    },
+    {
+      "id": "collecting-and-care", "name": "Collecting, Care and Etiquette", "tier": 4, "requires": ["puzzle-boxes", "computer-aided-analysis"], "hours": 20,
+      "summary": "Serious collectors store, document and share puzzles carefully. Good habits protect wood, metal and value, and make you welcome at puzzle parties.",
+      "steps": ["Photograph each puzzle and record maker, year, material and solved state in a catalogue spreadsheet.", "Store wooden puzzles away from damp and direct sunlight, and wipe metal ones to prevent tarnish.", "Keep the solution to any boxed puzzle in a sealed envelope or note, in case you forget.", "At puzzle parties, ask before touching others' puzzles, and avoid spoiling the solution."],
+      "drills": ["Catalogue 20 puzzles with photos and notes, plus a sealed solution for each.", "Attend one local puzzle party or online meet and swap two puzzles with other collectors."],
+      "mastery": "You can maintain a documented collection of at least 30 puzzles, each in a safe state and with solution notes.",
+      "mistakes": ["Leaving wooden puzzles on a window sill, where they warp.", "Telling others the answer to a puzzle they are enjoying.", "Not recording solutions and being unable to reset a complex puzzle."]
+    },
+    {
+      "id": "puzzle-design-making", "name": "Designing and Making Puzzles", "tier": 4, "requires": ["computer-aided-analysis", "sequential-discovery"], "hours": 40,
+      "summary": "Makers design and build their own puzzles in wood, metal or 3D prints. Good design creates a clear, surprising solution with reliable mechanisms.",
+      "steps": ["Sketch the mechanism and the solution first, then build a cardboard or 3D printed prototype to test it.", "Choose materials and tolerances: for wood, allow about 0.2 to 0.5 mm clearance for sliding parts.", "Wear eye and dust protection when sawing, sanding or routing, and clamp work securely.", "Give prototypes to testers who have not seen the design and watch how they approach it."],
+      "drills": ["Design and print a simple burr, and test four versions with different tolerances.", "Make a puzzle in wood with at least five pieces and have three testers solve it."],
+      "mastery": "You can design and build an original puzzle that three testers solve without breaking it, and which has a documented solution.",
+      "mistakes": ["Making tolerances too tight so pieces jam as the wood swells.", "Skipping testers and missing an unintended shortcut.", "Working with power tools without eye protection."]
+    },
+    {
+      "id": "puzzle-community", "name": "Exhibiting and Contributing to the Community", "tier": 5, "requires": ["puzzle-design-making", "collecting-and-care"], "hours": 40,
+      "summary": "Masters share their work: entering design competitions, publishing solutions and mentoring newcomers. The community values clear documentation and generosity.",
+      "steps": ["Enter a puzzle design competition, such as one run at an international puzzle party, with a written description.", "Publish a solution guide or a design write-up with diagrams, and tag the spoiler level clearly.", "Run a beginners' table at a local event, with a selection of graded puzzles and friendly help.", "Mentor a new designer through their first prototype and test cycle, giving specific feedback."],
+      "drills": ["Run a beginners' table for two hours and note which puzzles hold their attention.", "Submit one original design to a competition or exchange with a written solution."],
+      "mastery": "You can enter an original puzzle in a design competition, publish a clear solution write-up, and mentor at least one new designer.",
+      "mistakes": ["Publishing solutions without spoiler warnings.", "Copying another maker's mechanism without credit.", "Giving harsh feedback to beginners rather than useful, kind notes."]
+    }
+  ]
+}

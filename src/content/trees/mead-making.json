@@ -1,0 +1,125 @@
+{
+  "hobby": "mead-making",
+  "nodes": [
+    {
+      "id": "sanitation-basics", "name": "Cleaning and Sanitising", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Every good mead starts with clean, sanitised gear. Honey is resistant to spoilage, but a warm must is an open invitation to unwanted microbes.",
+      "steps": ["Wash all equipment with unscented detergent or an oxygen-based cleaner and rinse until no residue is left.", "Mix a no-rinse sanitiser such as Star San at the label ratio and use fresh, clear solution each session.", "Soak or spray everything that touches the must, including spoons, funnels, airlock and bung, for at least the contact time on the label.", "Let foam drain rather than rinsing it away; sanitiser foam is harmless in the amounts left behind."],
+      "drills": ["Sanitise a fermenter, airlock, spoon and funnel in under 10 minutes and time the full routine twice.", "Write a one-page checklist of every item that touches your must and tick it off for three brew days."],
+      "mastery": "You can set up a complete sanitised station in 10 minutes and name the contact time of your sanitiser without looking.",
+      "mistakes": ["Using bleach or scented soap that leaves flavours behind.", "Touching sanitised surfaces with bare hands afterwards.", "Mixing sanitiser with hard water and skipping the pH check on the label."]
+    },
+    {
+      "id": "honey-and-water", "name": "Honey Types and Must Basics", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Mead is honey, water and yeast, and each choice changes the result. Learn how honey variety and honey-to-water ratio set sweetness and strength.",
+      "steps": ["Buy raw or lightly processed honey; wildflower is forgiving, while orange blossom and clover show floral notes.", "Learn the rough rule that about 1.2 kg of honey in 4 litres total volume gives a medium mead near 12 percent.", "Warm the honey gently in its jar in a water bath rather than boiling it, to keep delicate aromas.", "Mix honey and water by stirring or shaking in the fermenter until fully dissolved."],
+      "drills": ["Taste three single-varietal honeys side by side and write two descriptors for each.", "Calculate honey weights for 4 litres of dry, medium and sweet mead, then check them against an online calculator."],
+      "mastery": "You can calculate the honey needed for a target starting gravity and strength to within 100 grams of a trusted calculator.",
+      "mistakes": ["Boiling honey, which drives off aroma and creates scum.", "Using honey blends labelled with added syrup.", "Skipping measurement and guessing the water volume."]
+    },
+    {
+      "id": "yeast-and-hydration", "name": "Yeast Choice and Pitching", "tier": 1, "requires": ["honey-and-water"], "hours": 2,
+      "summary": "Wine and ale yeasts both work in mead, but they differ in alcohol tolerance and flavour. Rehydrating yeast correctly gets fermentation off to a clean start.",
+      "steps": ["Pick a robust wine yeast such as Lalvin D47 for floral meads or EC-1118 for high-alcohol meads that need to finish dry.", "Rehydrate dry yeast in 35 to 40 degree Celsius water for 15 minutes, following the packet instructions.", "Match the temperature of the yeast slurry to the must within about 10 degrees before pitching.", "Pitch, seal with an airlock, and keep the fermenter in a spot holding 18 to 22 degrees."],
+      "drills": ["Rehydrate a pack of yeast with a thermometer and log temperature and time on paper.", "Start two one-litre test batches with different yeasts and compare how long each takes to show airlock activity."],
+      "mastery": "You can rehydrate and pitch yeast so that visible fermentation starts within 24 hours in three batches in a row.",
+      "mistakes": ["Pitching yeast into a hot must above 35 degrees.", "Sprinkling dry yeast onto a high-gravity must with no rehydration.", "Sealing the fermenter tightly with no airlock, risking a burst."]
+    },
+    {
+      "id": "first-traditional", "name": "First Traditional Mead", "tier": 1, "requires": ["sanitation-basics", "yeast-and-hydration"], "hours": 3,
+      "summary": "A traditional mead is only honey, water and yeast, which makes flaws easy to hear. A one-gallon batch teaches the whole process cheaply.",
+      "steps": ["Mix about 1.2 kg honey with water to make 4 litres in a sanitised fermenter, leaving headspace for foaming.", "Take a hydrometer reading of the starting gravity and write it down along with the date.", "Pitch rehydrated yeast and add yeast nutrient in the staggered schedule given with your product.", "Ferment for four to six weeks until the airlock slows and gravity stays the same across three days."],
+      "drills": ["Take gravity readings every three days for two weeks and plot them on a simple graph.", "Make a one-gallon batch and taste a small sample after four weeks, noting any off flavours."],
+      "mastery": "You can complete a one-gallon traditional mead from must to a stable final gravity with readings logged in a notebook.",
+      "mistakes": ["Filling the fermenter to the top, causing foam to push through the airlock.", "Opening the fermenter repeatedly to check on it.", "Skipping the starting gravity reading so you can never calculate strength."]
+    },
+    {
+      "id": "nutrients-degassing", "name": "Nutrient Schedules and Degassing", "tier": 2, "requires": ["first-traditional"], "hours": 4,
+      "summary": "Honey lacks the nutrients yeast need, and stressed yeast makes sulphur and fusel flavours. A staggered nutrient plan and daily degassing keep fermentation healthy.",
+      "steps": ["Use a staggered nutrient addition protocol such as TOSNA, adding portions over the first 72 hours or first third of sugar break.", "Stir the must gently for a minute each day to release dissolved carbon dioxide and let yeast breathe.", "Keep temperature steady in the middle of the yeast's range, since heat stresses yeast and creates hot, solvent flavours.", "Stop nutrient additions at the one-third sugar break, as late additions can leave bitter residues."],
+      "drills": ["Run two identical one-gallon batches, one with staggered nutrients and one with a single dose, and compare taste after three months.", "Log a daily temperature and gravity table for the first 10 days of a batch."],
+      "mastery": "You can run a fermentation with a written nutrient schedule and finish a batch with no sulphur or solvent character.",
+      "mistakes": ["Adding all the nutrient on day one.", "Degassing so hard you add oxygen late in the ferment.", "Letting the fermenter sit in a warm spot above 26 degrees."]
+    },
+    {
+      "id": "racking-clearing", "name": "Racking and Clearing", "tier": 2, "requires": ["first-traditional"], "hours": 3,
+      "summary": "Moving mead off the dead yeast lees stops off flavours and brings clarity. Racking is the core transfer skill for all fermented drinks.",
+      "steps": ["Wait for fermentation to finish and for the lees to compact, usually four to eight weeks.", "Siphon with a sanitised auto-siphon and tubing, keeping the intake just above the sediment.", "Avoid splashing by running the tube to the bottom of the receiving carboy, which limits oxidation.", "Top up headspace with a similar mead or sanitised marbles, and rack again after another one to two months."],
+      "drills": ["Rack a one-gallon batch twice and measure how much volume you lose each time, aiming under 150 millilitres.", "Practise starting a siphon with water until you can do it without spilling in under a minute."],
+      "mastery": "You can rack a batch to a clean carboy with under 5 percent loss and no visible splashing.",
+      "mistakes": ["Letting the siphon tip suck up sediment.", "Leaving large headspace that exposes mead to oxygen.", "Racking before fermentation has finished."]
+    },
+    {
+      "id": "gravity-math", "name": "Hydrometer, ABV and Sweetness", "tier": 2, "requires": ["first-traditional"], "hours": 3,
+      "summary": "Reading gravity lets you know when a mead is finished, how strong it is, and how much sweetness remains. It is the main data tool for meadmakers.",
+      "steps": ["Sanitise the hydrometer and test jar, draw a sample, and read at eye level at the bottom of the meniscus.", "Calculate ABV as (original gravity minus final gravity) times 131.25.", "Adjust readings for temperature using the chart printed with your hydrometer, or calibrate with 20 degree water.", "Use final gravity to classify the mead as dry under 1.006, semi-sweet around 1.010 to 1.020, or sweet above 1.020."],
+      "drills": ["Calculate ABV for five sample readings and verify with a spreadsheet.", "Measure two commercial meads by taste, then predict which has higher residual sugar before reading."],
+      "mastery": "You can take temperature-corrected readings and compute ABV within half a percentage point of a refractometer or reference calculation.",
+      "mistakes": ["Reading the hydrometer at the top of the meniscus.", "Putting the sample back into the batch after tasting.", "Trusting a refractometer for finished mead without an alcohol correction."]
+    },
+    {
+      "id": "stabilise-backsweeten", "name": "Stabilising and Backsweetening", "tier": 2, "requires": ["racking-clearing", "gravity-math"], "hours": 4,
+      "summary": "To keep a sweet mead sweet you must stop yeast from restarting in the bottle. Stabilising with the right chemistry and adding honey at the end sets the final taste.",
+      "steps": ["Confirm fermentation is finished with identical gravity readings across three days after clearing.", "Add potassium metabisulphite and potassium sorbate at the doses on the label, stirring well to remove gas.", "Wait at least 48 hours, then add honey in small stages to taste, up to your target gravity.", "Wait another two weeks and check gravity again to confirm nothing restarted."],
+      "drills": ["Backsweeten five small 100 millilitre samples with different honey amounts and rank them blind.", "Stabilise a one-gallon batch and bottle one plastic test bottle to check for pressure after two weeks."],
+      "mastery": "You can backsweeten a mead to a chosen gravity and show no refermentation over four weeks in the bottle.",
+      "mistakes": ["Adding sorbate without sulphite, which can produce geranium off flavours.", "Backsweetening before the mead is stable and bottling bombs.", "Adding honey all at once and overshooting."]
+    },
+    {
+      "id": "melomel-fruit", "name": "Melomels and Fruit Additions", "tier": 3, "requires": ["stabilise-backsweeten"], "hours": 6,
+      "summary": "Fruit adds acid, tannin and colour to honey wine. Handling fruit properly gives bright flavour without spoilage.",
+      "steps": ["Freeze and thaw fruit to break cell walls, or use pasteurised purees, then add to the primary or the secondary.", "Use roughly 0.5 to 1 kg fruit per 4 litres for berries, adjusting for strength of flavour.", "Add pectic enzyme if the fruit is high in pectin to avoid haze later.", "Taste after two weeks in the secondary and remove the fruit once the flavour is where you like it."],
+      "drills": ["Make three small melomels using raspberries, cherries and blackcurrants and rank aroma.", "Compare adding fruit in primary versus secondary in two one-gallon batches."],
+      "mastery": "You can make a fruit mead with clear flavour that is balanced against honey sweetness and shows no haze or fruit-fly spoilage.",
+      "mistakes": ["Using fresh fruit without washing or freezing.", "Leaving fruit in too long and extracting grassy flavours.", "Forgetting that fruit adds sugar that changes your gravity."]
+    },
+    {
+      "id": "spices-metheglin", "name": "Metheglin, Spices and Oaking", "tier": 3, "requires": ["stabilise-backsweeten"], "hours": 6,
+      "summary": "Spices, herbs and oak turn mead into metheglin and give complexity, but they are easy to overdo. Small, tested additions are the key.",
+      "steps": ["Start with spice tinctures in vodka, so you can dose drops into a sample glass before committing the batch.", "Add whole spices such as cinnamon or vanilla in the secondary for 1 to 3 weeks and taste daily.", "Use oak cubes or spirals at around 2 to 5 grams per litre and taste weekly for tannin and vanilla.", "Remember that spice flavours fade and rounden with age, so err on the side of less."],
+      "drills": ["Make a tincture of cinnamon, clove and orange peel and blend three ratios in a 100 millilitre sample.", "Oak one-litre samples for one, three and five weeks and describe the difference."],
+      "mastery": "You can add a spice or oak element to a batch so that tasters name it as a supporting note rather than the dominant flavour.",
+      "mistakes": ["Adding whole spices for months, giving a medicinal bitterness.", "Using too much oak and covering the honey.", "Skipping the tincture test and dosing the full batch by guess."]
+    },
+    {
+      "id": "bottling-aging", "name": "Bottling and Aging", "tier": 3, "requires": ["stabilise-backsweeten"], "hours": 4,
+      "summary": "Mead often improves for a year or more. Bottling cleanly and storing correctly lets harsh young flavours soften into smooth ones.",
+      "steps": ["Sanitise bottles, a bottling wand and corks or caps, then fill to about 2 cm below the cork.", "Use a floor corker or crown capper and press gently so the closure seats fully.", "Label every bottle with the recipe name, date and starting and final gravity.", "Store bottles at 12 to 16 degrees away from light and open one every three months to track development."],
+      "drills": ["Bottle a batch and set aside six bottles to open at 3, 6, 9 and 12 months with tasting notes.", "Practise corking ten bottles of water to check consistent insertion depth."],
+      "mastery": "You can bottle a batch with no leakage and show a written tasting log across four ages.",
+      "mistakes": ["Bottling still-active mead and getting bottle bombs.", "Storing bottles in warm, bright places.", "Judging a mead at its harsh young stage and discarding it."]
+    },
+    {
+      "id": "high-gravity-sack", "name": "Sack Mead and High-Gravity Fermentation", "tier": 4, "requires": ["nutrients-degassing", "melomel-fruit", "bottling-aging"], "hours": 10,
+      "summary": "Sack meads start at 1.120 or higher and finish at 14 to 18 percent. They need careful yeast handling, step feeding and patience to avoid solvent flavours.",
+      "steps": ["Pick a high-tolerance yeast such as EC-1118 or a Lalvin 71B variant and build a starter in diluted must.", "Start at 1.090 and add honey in two or three stages as gravity drops, so yeast never meets osmotic shock.", "Keep temperature near 18 degrees with controlled nutrient doses and daily degassing.", "Age for at least 12 months to let high alcohol notes mellow, tasting every quarter."],
+      "drills": ["Plan a staged feeding schedule on paper with target gravities on day 0, 5 and 10.", "Compare the same recipe with a single honey addition and with step feeding in two small batches."],
+      "mastery": "You can ferment a 16 percent sack mead to completion with a clean profile and no hot, solventy character after 12 months.",
+      "mistakes": ["Pitching a single dose of yeast into a very high-gravity must.", "Letting the temperature rise during the strong early phase.", "Judging the mead before it has aged a full year."]
+    },
+    {
+      "id": "recipe-design", "name": "Recipe Design and Balance", "tier": 4, "requires": ["melomel-fruit", "spices-metheglin"], "hours": 10,
+      "summary": "Experienced meadmakers build original recipes by balancing sweetness, acid, tannin, alcohol and aroma. Notes and test batches turn ideas into repeatable results.",
+      "steps": ["Define a target profile in writing, such as semi-sweet, bright acid, light tannin, subtle floral aroma.", "Adjust acid with tartaric acid or acid blend and tannin with tea or grape tannin in small test glasses.", "Make a 500 millilitre bench trial before scaling up to a full batch.", "Record every change and score finished batches on aroma, flavour, balance and finish."],
+      "drills": ["Design three recipes on paper using a spreadsheet and predict gravity, ABV and acid for each.", "Brew two variants of one recipe that differ by only one variable and taste them blind."],
+      "mastery": "You can design and brew an original recipe that a blind panel of five describes close to your written target profile.",
+      "mistakes": ["Changing five variables at once so you cannot learn from results.", "Ignoring acid balance and producing flabby, sweet mead.", "Not recording what you did."]
+    },
+    {
+      "id": "judging-competition", "name": "Competition Entry and BJCP Judging", "tier": 4, "requires": ["bottling-aging", "recipe-design"], "hours": 12,
+      "summary": "Entering competitions gives honest feedback, and learning the BJCP mead guidelines makes you a sharper maker. Judges grade on aroma, appearance, flavour, mouthfeel and overall impression.",
+      "steps": ["Read the BJCP style guidelines for traditional mead, melomel, metheglin and other categories before choosing an entry.", "Enter a clean, aged bottle and note the category, strength and sweetness on the entry form as requested.", "Read each score sheet carefully and list the three most common comments across judges.", "Taste commercial examples with the guideline in hand, and score them using the BJCP sheet."],
+      "drills": ["Score five commercial meads using the BJCP sheet and compare your numbers with a friend.", "Enter two local or national competitions in one year and track your scores."],
+      "mastery": "You can enter a competition, earn a score of 38 or higher, or place in a category at a sanctioned event.",
+      "mistakes": ["Entering mead that is too young and harsh.", "Choosing the wrong category and being scored against the wrong style.", "Ignoring judge comments because of a lower score."]
+    },
+    {
+      "id": "teach-mentor", "name": "Teaching, Mentoring and Cellar Management", "tier": 5, "requires": ["high-gravity-sack", "judging-competition"], "hours": 15,
+      "summary": "A true master can run a cellar of many batches and pass the craft on. Teaching forces you to explain why each step matters.",
+      "steps": ["Keep a master log of every batch with recipe, dates, readings, process notes and tasting scores over time.", "Run a beginner workshop covering sanitation, must calculations and pitching, using a live batch as the demonstration.", "Mentor one new maker through a full first batch and review their records together.", "Rotate and inventory the cellar every six months, using vintage notes to decide which bottles to open or enter."],
+      "drills": ["Teach a one-hour session to three beginners and collect written feedback.", "Maintain a cellar sheet with at least 20 bottles and update it quarterly for a year."],
+      "mastery": "You can run a workshop where beginners start sanitised batches, and maintain a cellar log showing 12 months of consistent, tracked batches.",
+      "mistakes": ["Overloading beginners with advanced theory on the first day.", "Letting the cellar log fall out of date.", "Treating your own recipes as perfect and ignoring tasting notes."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "rummy",
+  "nodes": [
+    {
+      "id": "melds-and-turns", "name": "Melds, Sets & Runs", "tier": 1, "requires": [], "hours": 1, "partyTrick": 10,
+      "summary": "Rummy games revolve around melds: sets of equal rank and runs of consecutive cards in one suit. Learn what counts, and a simple turn.",
+      "steps": ["Learn a set: three or four cards of the same rank in different suits, such as 7 of hearts, 7 of clubs and 7 of spades.", "Learn a run: three or more consecutive cards of one suit, such as 4, 5 and 6 of diamonds.", "On your turn, draw one card from the stock or the discard pile, then optionally meld, then discard one card.", "Play a simple game of basic rummy with 7 cards each to practise this loop."],
+      "drills": ["Deal a 10-card hand 10 times and pick out every possible meld within 20 seconds.", "Play 3 full rounds of basic rummy, naming each meld as you lay it down."],
+      "mastery": "You identify all legal melds in a dealt hand within 20 seconds and play a complete round with no rule errors.",
+      "mistakes": ["Counting a run that wraps around, such as queen, king, ace, two, unless the variant allows it.", "Melding two cards of the same suit in a set.", "Forgetting to discard at the end of the turn."]
+    },
+    {
+      "id": "gin-rummy-basics", "name": "Gin Rummy Basics", "tier": 1, "requires": ["melds-and-turns"], "hours": 2,
+      "summary": "Gin rummy is a two-player rummy with deadwood counting and knocking. It is the fastest way to learn real strategy.",
+      "steps": ["Deal 10 cards each, turn up one card for the discard pile and let the non-dealer take it or pass first.", "Value cards: aces 1, face cards 10, other cards at face value; unmatched cards are deadwood.", "Knock when your deadwood totals 10 or less, laying down your melds and unmatched cards.", "Go gin by having no deadwood, which earns a 25 point bonus."],
+      "drills": ["Count the deadwood of 20 sample hands, choosing the best way to arrange the melds.", "Play 5 games to 100 points against a friend or app, noting how you knocked."],
+      "mastery": "You play a game of gin rummy to 100 with correct deadwood counts and no errors in knocking.",
+      "mistakes": ["Counting a card in two melds at once.", "Knocking with 11 or more deadwood.", "Forgetting to count the face cards as 10."]
+    },
+    {
+      "id": "discard-and-draw", "name": "Discard & Draw Choices", "tier": 1, "requires": ["gin-rummy-basics"], "hours": 2,
+      "summary": "Each turn's draw and discard decide the game. Learn which cards to keep, which to throw and when to take from the pile.",
+      "steps": ["Take the discard only when it completes a meld or builds a strong one; otherwise draw unseen cards from the stock.", "Discard high-value unmatched cards first, such as kings, queens and jacks, to lower deadwood.", "Avoid discarding cards your opponent has been collecting, noticed by what they picked from the pile.", "Keep two-card combinations like 6-7 of a suit or a pair, which could become a meld."],
+      "drills": ["Play 10 hands, listing each time you took the discard and whether it helped.", "Review 20 discards after a game and mark each as safe, risky or helpful to the opponent."],
+      "mastery": "You finish 10 hands without discarding a card your opponent had just shown they needed.",
+      "mistakes": ["Holding on to high unmatched cards too long.", "Picking up the discard that does not fit any meld.", "Discarding a card of a suit your opponent was clearly collecting."]
+    },
+    {
+      "id": "reading-opponent", "name": "Reading the Opponent", "tier": 2, "requires": ["discard-and-draw"], "hours": 5,
+      "summary": "Every discard and pickup reveals something about your opponent's hand. Reading it lets you play safe and block key cards.",
+      "steps": ["Note each card your opponent picks up from the discard pile, which tells you what they are building.", "Note each card they discard, since they likely have no use for that rank or neighbouring cards.", "Keep a tally of which cards in a suit have been discarded, so you know how many remain in the stock.", "Discard cards that are 'safe', matching ones your opponent has already thrown."],
+      "drills": ["Play 10 games and write down your opponent's likely melds after each of their first 5 turns.", "Practise guessing 3 cards in the opponent's hand at the midpoint of 10 games."],
+      "mastery": "In 10 games, you correctly guess at least 2 of the opponent's cards by mid-hand in 7 of them.",
+      "mistakes": ["Forgetting which cards have been picked up.", "Giving the opponent the card they need.", "Tracking too many details and getting confused."]
+    },
+    {
+      "id": "knocking-strategy", "name": "Knocking & Undercuts", "tier": 2, "requires": ["gin-rummy-basics"], "hours": 5,
+      "summary": "Knowing when to knock, and when to wait for gin, separates average players from strong ones.",
+      "steps": ["Knock early when your deadwood is low (under 5) and the opponent seems far from melding.", "Wait for gin when you are one card away and the stock is large.", "Learn the undercut: if the defender has equal or lower deadwood, they score the difference plus a 25 point bonus.", "Check the opponent's discards to estimate their deadwood before deciding."],
+      "drills": ["Play 10 games and write the deadwood count at the moment of each knock, and the opponent's final count.", "Study 10 positions where you can knock with 8 deadwood and decide each."],
+      "mastery": "You are undercut in no more than 1 of 10 games and win a majority of your knocks.",
+      "mistakes": ["Knocking at 10 deadwood against a strong-looking opponent.", "Ignoring the undercut risk.", "Passing on a safe knock because gin looked close."]
+    },
+    {
+      "id": "canasta-basics", "name": "Canasta Basics", "tier": 2, "requires": ["melds-and-turns"], "hours": 6,
+      "summary": "Canasta uses two decks, wild cards and partnership play. The aim is to build canastas, melds of seven cards, for big bonuses.",
+      "steps": ["Use two decks with jokers, four players in partnerships, and deal 11 cards each.", "Treat jokers and twos as wild, and threes as special: red threes score bonus points, black threes block the pile.", "Make melds of three or more of one rank; a canasta is seven cards, natural (500 points) or mixed (300 points).", "Take the discard pile only when you can use the top card to meld, which also takes the whole pile."],
+      "drills": ["Play 3 games of canasta with 4 players, scoring each hand on a sheet.", "Practise meld counts: determine the 50, 90 or 120 point opening minimums in 10 scenarios."],
+      "mastery": "You score and play a full hand of canasta with no mistakes in wild cards, pile taking or opening meld values.",
+      "mistakes": ["Putting too many wild cards in one meld, since each meld may contain no more than three wild cards.", "Freezing the pile by accident.", "Discarding a red three, which is not allowed."]
+    },
+    {
+      "id": "pile-and-freeze", "name": "Pile Control & Freezing", "tier": 3, "requires": ["canasta-basics", "reading-opponent"], "hours": 8,
+      "summary": "In canasta, the discard pile is the prize. Learn to freeze it and to take it at the right moment.",
+      "steps": ["Understand that the pile is frozen to a side until it has made its initial meld, and when a wild card is on top.", "Take a pile of 8 or more cards when you can, since it feeds you cards for the next several turns.", "Freeze the pile by discarding a wild card when you suspect the opponents are about to take it.", "Count points on the pile and weigh them against the risk of giving the opponent a pickup."],
+      "drills": ["Play 5 hands tracking each pile pickup and what it gave your side.", "Practise 10 pile scenarios on paper and decide whether to take or freeze."],
+      "mastery": "Your side takes the pile at least 3 times per game and wins 3 of 5 games.",
+      "mistakes": ["Discarding a card the opponent can use to take a big pile.", "Taking a small pile that breaks your hand.", "Not tracking which cards are frozen."]
+    },
+    {
+      "id": "card-counting-memory", "name": "Card Memory & Probability", "tier": 3, "requires": ["reading-opponent"], "hours": 10,
+      "summary": "Strong rummy players track unseen cards and compute the odds of completing a meld.",
+      "steps": ["Keep a mental list of discarded cards by suit, noting how many of each rank are still live.", "Compute outs: a run needing a 5 of hearts with one copy already discarded has 51 unseen cards and 1 live copy.", "For a set, count how many of the 4 cards are still unseen.", "Decide whether to hold a draw or break it, using the number of outs and turns left."],
+      "drills": ["After each of 20 hands, list the 10 most important cards you tracked and check against the discard pile.", "Compute outs for 20 sample hands, writing the percentage per draw."],
+      "mastery": "You name every live copy of the cards you need in 10 hands, matching a review of the discards.",
+      "mistakes": ["Counting a card as live when it was already discarded.", "Holding on to a one-out draw too long.", "Focusing on your hand and forgetting to track the pile."]
+    },
+    {
+      "id": "defensive-play", "name": "Defensive Play & Hand Management", "tier": 3, "requires": ["knocking-strategy", "card-counting-memory"], "hours": 8,
+      "summary": "Defence means limiting your opponent's gains and your own losses, such as dumping high deadwood and shutting off melds.",
+      "steps": ["Dump high deadwood early when the opponent has started picking up from the pile.", "Hold a card the opponent needs, when possible, rather than discarding it.", "Break up a weak meld draw when the opponent is about to knock.", "Adapt your risk to the score: play safe when ahead and take chances when behind."],
+      "drills": ["Play 10 games with the goal of keeping your average deadwood at the end of the hand under 15.", "Review 10 lost hands and find the turn where defence should have started."],
+      "mastery": "You reduce your average points lost in a lost hand to under 25 over 10 games.",
+      "mistakes": ["Holding a high card for a meld that never comes.", "Giving the opponent the last card they need.", "Never changing plan when the opponent is clearly close to going out."]
+    },
+    {
+      "id": "variants-and-scoring", "name": "Variants: Oklahoma, Straight & Rummy 500", "tier": 3, "requires": ["gin-rummy-basics"], "hours": 6,
+      "summary": "Rummy has many cousins. Knowing their differences lets you sit down at any table and adapt quickly.",
+      "steps": ["Learn Rummy 500, where you can take multiple cards from the discard pile and score by melded cards.", "Learn Oklahoma gin, where the first upcard sets the knock limit.", "Learn Straight gin and Hollywood scoring across three games at once.", "Learn Indian Rummy or 13-card Rummy with its two required runs, one of which must be pure."],
+      "drills": ["Play one full game of each variant, noting the main strategy change.", "Make a one-page cheat sheet of the rules."],
+      "mastery": "You can explain and play four rummy variants correctly at the table.",
+      "mistakes": ["Applying the gin knock rule to a game where it does not apply.", "Miscounting the 500-point scoring.", "Forgetting the pure run requirement in Indian Rummy."]
+    },
+    {
+      "id": "advanced-gin-strategy", "name": "Advanced Gin Strategy", "tier": 4, "requires": ["defensive-play", "variants-and-scoring"], "hours": 20,
+      "summary": "Top gin players use probability, structured discards and match tactics to win consistently.",
+      "steps": ["Build hands with multi-way draws such as 5-6-7 of a suit with a 7 elsewhere, giving more outs.", "Take the discard when it creates more than one possible meld, even at the cost of a small deadwood increase.", "Use the 'big gin' and 'line bonus' rules when scoring a match.", "Keep a running record of the score and adjust your knock threshold by the match situation."],
+      "drills": ["Play 50 hands with a log of each knock and result, and review your knock accuracy.", "Study 20 expert hand examples and test your choices against theirs."],
+      "mastery": "You win 60 percent of 50 games against an intermediate opponent.",
+      "mistakes": ["Over-valuing a two-way draw with few live outs.", "Not adjusting for the match score.", "Forgetting the line bonus and box scoring."]
+    },
+    {
+      "id": "canasta-partnership", "name": "Canasta Partnership Strategy", "tier": 4, "requires": ["pile-and-freeze", "card-counting-memory"], "hours": 20,
+      "summary": "Winning canasta is a partnership game: coordinated melding, discarding and going out at the right time.",
+      "steps": ["Agree with your partner on signals for what to meld, and avoid discarding what your partner needs.", "Keep a safe discard supply, such as the black threes, for the moment the opponent threatens the pile.", "Go out when your side leads, but hold back when the partner needs a few more turns for a canasta bonus.", "Review hands with your partner and note missed opportunities."],
+      "drills": ["Play 10 games with a regular partner and track pile pickups, canasta counts and the final margin.", "Rehearse 10 endgames where the choice is to go out or build one more canasta."],
+      "mastery": "You and your partner win 7 of 10 games against an intermediate pair.",
+      "mistakes": ["Going out early when the partner has a big hand.", "Using all the safe discards too soon.", "Not tracking the opponent's meld totals."]
+    },
+    {
+      "id": "tournament-rummy", "name": "Tournament Play", "tier": 5, "requires": ["advanced-gin-strategy", "canasta-partnership"], "hours": 30,
+      "summary": "Play in organised gin rummy and canasta events and clubs, where rules are strict and the opposition is skilled.",
+      "steps": ["Join a gin rummy club or a canasta club, or enter an online tournament with ranked play.", "Learn the tournament rules for dealing, penalties and revealing cards.", "Plan your sessions: pace yourself with a short break between every few rounds.", "Review your tournament games, especially losses, with an experienced player."],
+      "drills": ["Play 3 tournaments and record your win rate in each.", "Practise 30 hands under a time limit of 90 seconds per turn."],
+      "mastery": "You reach the final or top 25 percent of an organised tournament at least twice.",
+      "mistakes": ["Playing quickly and missing a meld on the table.", "Arguing about rulings instead of calling the director.", "Skipping the post-game review."]
+    },
+    {
+      "id": "teaching-rummy", "name": "Teaching & Hosting Games", "tier": 5, "requires": ["tournament-rummy"], "hours": 20,
+      "summary": "Teach newcomers, host regular game nights and share your strategy so the games keep thriving.",
+      "steps": ["Teach 3 beginners using basic rummy first, then gin, then canasta over 6 weeks.", "Host a monthly game night with a score sheet and a simple prize.", "Write a one-page strategy guide covering discards, knocking and pile control.", "Pair beginners with stronger players and coach them after each game."],
+      "drills": ["Run 3 game nights and record how many first-timers return.", "Teach one beginner to play gin rummy in under 60 minutes."],
+      "mastery": "A beginner you taught plays a full game of gin rummy alone and wins at least one game against you with a handicap.",
+      "mistakes": ["Teaching canasta before the learner understands melds.", "Making beginners play against expert strategy.", "Skipping a rules summary on the table."]
+    }
+  ]
+}

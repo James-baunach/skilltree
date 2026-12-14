@@ -1,0 +1,125 @@
+{
+  "hobby": "hydroponics",
+  "nodes": [
+    {
+      "id": "how-hydroponics-works", "name": "How Hydroponics Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Plants need water, nutrients, oxygen at the roots and light, not soil. Understanding that list tells you what every system must supply.",
+      "steps": ["Read about the main system types: deep water culture, Kratky, nutrient film technique, ebb and flow, drip and wicking.", "List what soil normally does for a plant: anchors it, holds water, holds nutrients, and lets roots breathe.", "Pick one beginner-friendly crop such as leaf lettuce, basil or pak choi to plan around.", "Decide where the system will sit, near a power outlet, on a waterproof floor, away from direct heat."],
+      "drills": ["Sketch a labelled diagram of a deep water culture bucket showing water, air stone, net pot and light.", "Write down which of the four plant needs each part of two different system types provides."],
+      "mastery": "You can explain, without notes, how a plant in a net pot gets water, nutrients, oxygen and light in a system of your choice.",
+      "mistakes": ["Buying a large system before growing anything in a simple one.", "Assuming roots can sit in stagnant water with no oxygen.", "Choosing fruiting crops like tomatoes as a first project."]
+    },
+    {
+      "id": "kratky-jar-lettuce", "name": "Kratky Jar Lettuce", "tier": 1, "requires": ["how-hydroponics-works"], "hours": 4,
+      "summary": "The Kratky method uses a still reservoir with no pump or power. It is the cheapest way to see a plant grow hydroponically from seed to harvest.",
+      "steps": ["Use an opaque container such as a painted jar or bucket with a lid, and cut a hole to fit a 2 inch net pot.", "Germinate lettuce seeds in a rockwool cube or similar plug until the first roots show.", "Mix hydroponic nutrient to the label's seedling strength and fill the reservoir so water just touches the net pot base.", "As the plant drinks, leave the falling water gap alone: the upper roots take oxygen from that air space."],
+      "drills": ["Grow one jar of leaf lettuce and photograph it every three days for four weeks.", "Run two jars, one clear and one opaque, and note algae growth after two weeks."],
+      "mastery": "You can grow a lettuce head from seed to a harvest of at least six usable leaves in a still reservoir with no algae slime.",
+      "mistakes": ["Using a clear container so light causes algae in the water.", "Topping up the reservoir to the lid, which drowns the upper roots.", "Starting nutrients at full strength on tiny seedlings."]
+    },
+    {
+      "id": "light-basics", "name": "Light for Indoor Plants", "tier": 1, "requires": ["how-hydroponics-works"], "hours": 3,
+      "summary": "Indoors, light is the biggest limiter of growth. Learning intensity, spectrum and daily duration lets you choose and place a grow light sensibly.",
+      "steps": ["Learn that full-spectrum white LED lights suit leafy crops, and that PPFD (light reaching the leaf) matters more than watts.", "Place the light at the maker's recommended height, usually 12 to 24 inches above the canopy for lettuce.", "Put the light on a mains timer set for 14 to 16 hours on for leafy greens.", "Keep wiring and plugs well above any water and use a drip loop on every cable."],
+      "drills": ["Raise and lower a light over a lettuce seedling tray by 4 inches and compare stretch after one week.", "Set a timer for 16 hours on and 8 hours off and check it works for seven days in a row."],
+      "mastery": "You can set up a grow light and timer so seedlings stay compact, with stems under 2 inches and no leaf bleaching, over a full week.",
+      "mistakes": ["Hanging the light too far away so seedlings stretch toward it.", "Leaving lights on 24 hours a day with no dark period.", "Running cables or power strips where water can reach them."]
+    },
+    {
+      "id": "seed-starting", "name": "Starting Seeds in Plugs", "tier": 1, "requires": ["kratky-jar-lettuce"], "hours": 3,
+      "summary": "Healthy transplants decide how well the whole system does. Rockwool, coco and peat plugs give seeds steady moisture and air.",
+      "steps": ["Soak rockwool cubes in pH 5.5 water for several minutes, then shake out the excess so the cube is damp, not dripping.", "Drop one or two seeds per cube, lightly cover, and put a humidity dome over the tray.", "Keep the tray at 20 to 24 C and remove the dome as soon as sprouts emerge.", "Transplant when roots show through the cube sides and the first true leaves open, usually after 10 to 14 days."],
+      "drills": ["Start 12 lettuce cubes and record how many germinate within seven days.", "Compare germination of seeds in rockwool against coco plugs, six of each."],
+      "mastery": "You can germinate at least 10 of 12 seeds and move sturdy seedlings with intact roots into a system.",
+      "mistakes": ["Leaving cubes soaking wet, so seeds rot.", "Keeping the humidity dome on after sprouting, causing mould and weak stems.", "Touching or tearing fragile roots during transplanting."]
+    },
+    {
+      "id": "deep-water-culture", "name": "Deep Water Culture Build", "tier": 2, "requires": ["seed-starting", "light-basics"], "hours": 6,
+      "summary": "A bucket or tote with an air pump and air stone keeps roots in oxygenated nutrient water. It is fast growing and teaches reservoir management.",
+      "steps": ["Drill net pot holes in an opaque lid and fit a 4 to 8 watt air pump with an air stone on the bottom.", "Place a check valve in the airline above the water level so the reservoir cannot siphon back into the pump.", "Fill so water just touches the cube base, add nutrients, then check pH and EC.", "Cover any light leaks with foil tape and check roots weekly for white colour and no slime."],
+      "drills": ["Build a 5 gallon DWC bucket and grow two lettuces for 28 days.", "Log reservoir water level and temperature daily for two weeks and keep it below 22 C."],
+      "mastery": "You can run a DWC reservoir for four weeks with white healthy roots, stable pH, and a harvestable plant at the end.",
+      "mistakes": ["Skipping the check valve so the reservoir siphons into the pump.", "Letting water climb above 24 C, which invites root rot.", "Using a clear tote that lets light in and grows algae."]
+    },
+    {
+      "id": "ph-and-ec", "name": "Measuring pH and EC", "tier": 2, "requires": ["kratky-jar-lettuce"], "hours": 4,
+      "summary": "pH decides whether nutrients can be absorbed, and EC tells you how concentrated they are. These two numbers are the dashboard of hydroponics.",
+      "steps": ["Calibrate a digital pH pen with pH 4.0 and 7.0 buffer solutions before each month of use.", "Aim for pH 5.6 to 6.2 for most leafy crops and adjust with small drops of pH up or pH down.", "Measure EC or TDS with a calibrated meter and target roughly 1.2 to 1.8 mS/cm for lettuce.", "Stir the reservoir, wait a few minutes, and re-measure before adding more adjuster."],
+      "drills": ["Take a pH and EC reading at the same time each day for ten days and plot the drift.", "Practise moving a 2 gallon reservoir from pH 7.5 to pH 6.0 using a drop at a time."],
+      "mastery": "You can bring a fresh reservoir to pH 5.8 plus or minus 0.2 and EC within 0.2 of target in under 15 minutes.",
+      "mistakes": ["Adding large amounts of pH down at once and overshooting.", "Leaving a pH probe dry instead of in storage solution.", "Reading EC straight after adding nutrient before it has mixed."]
+    },
+    {
+      "id": "nutrient-mixing", "name": "Nutrient Mixing and Schedules", "tier": 2, "requires": ["ph-and-ec"], "hours": 5,
+      "summary": "Hydroponic nutrients come as two or three part concentrates that must be mixed in a set order. Getting the order and strength right prevents lockout.",
+      "steps": ["Fill the reservoir with clean water first, then add each part separately, stirring between them.", "Never mix concentrated parts together undiluted because calcium and sulphates can precipitate.", "Start at about half the labelled strength for seedlings and raise to full strength as leaves mature.", "Change the reservoir fully every one to two weeks and top up with plain water between changes."],
+      "drills": ["Mix a 5 gallon batch at half, three quarter and full strength, recording EC for each.", "Change out a reservoir fully every 10 days for a month and compare plant colour."],
+      "mastery": "You can mix a fresh reservoir correctly, hit a target EC and pH, and explain why each concentrate goes in a set order.",
+      "mistakes": ["Pouring concentrates together, causing cloudy sediment.", "Topping up with nutrient solution when plants mostly drank water, so EC creeps upward.", "Never changing the reservoir and letting salts build up."]
+    },
+    {
+      "id": "nft-and-ebb-flow", "name": "Flow Systems: NFT and Ebb and Flow", "tier": 2, "requires": ["deep-water-culture"], "hours": 8,
+      "summary": "Pumped systems like NFT channels or ebb and flow tables grow many plants in less space. They add timers and plumbing, and they fail fast if a pump stops.",
+      "steps": ["For NFT, set channels at a 1 to 3 percent slope and run a thin film of water across the roots.", "For ebb and flow, flood a media-filled tray on a timer then let it drain fully back to the reservoir.", "Use a leak-proof return and a drain with overflow so a stuck pump cannot flood the room.", "Set up the system on a drip tray and test it with plain water for 24 hours before planting."],
+      "drills": ["Run a six-plant NFT channel and measure flow at about one litre per minute per channel.", "Time flood and drain cycles on an ebb and flow table and tune them until the media is damp, never swampy."],
+      "mastery": "You can run a pumped system for three weeks with no leaks, steady flow and every plant at similar size.",
+      "mistakes": ["Letting NFT roots dry out because the slope or flow is too weak.", "Overfilling channels with a flow so heavy that the roots drown.", "Skipping an overflow drain on the ebb and flow tray."]
+    },
+    {
+      "id": "root-health-sanitation", "name": "Root Health and Sanitation", "tier": 3, "requires": ["nutrient-mixing", "deep-water-culture"], "hours": 6,
+      "summary": "Pythium root rot and algae are the common killers of hydroponic crops. Clean habits and cool water prevent most of them.",
+      "steps": ["Recognise healthy roots as white and crisp, and rot as brown, slimy and smelling sour.", "Keep reservoir temperature at 18 to 21 C with a chiller, shaded tote or insulation.", "Scrub reservoirs, tubes and pots between crops with a diluted hydrogen peroxide or a food-safe sanitiser, then rinse.", "Wear gloves and eye protection when handling concentrated hydrogen peroxide and never mix cleaners together."],
+      "drills": ["Do a full teardown and sanitise of one system between two crop cycles and record the steps.", "Inspect roots weekly across a four-week crop and note colour and smell in a log."],
+      "mastery": "You can run two back to back crops in one system with no root rot or visible algae.",
+      "mistakes": ["Reusing dirty tubing and net pots with no scrubbing.", "Letting reservoir water warm up in a hot grow room.", "Mixing bleach with acid-based pH down in a closed space."]
+    },
+    {
+      "id": "diagnosing-deficiencies", "name": "Reading Plant Symptoms", "tier": 3, "requires": ["nutrient-mixing"], "hours": 6,
+      "summary": "Leaf colour and shape tell you what a plant is missing or struggling with. A good diagnostic habit saves crops.",
+      "steps": ["Learn the signature of nitrogen deficiency, yellowing from older lower leaves, and calcium issues, tip burn on new growth.", "Check pH and EC first, because most deficiencies are lockout from wrong pH, not missing nutrient.", "Change one variable at a time and wait three to five days to judge the result.", "Keep a photo diary beside your log so you can compare early signs against later changes."],
+      "drills": ["Study a deficiency chart, then match five photos of leaves to likely causes before checking answers.", "Deliberately grow one lettuce at EC 0.6 and another at 2.4 and record the symptoms."],
+      "mastery": "You can diagnose and correct a leaf problem on a live plant, with the plant recovering new growth within a week.",
+      "mistakes": ["Adding more nutrient to a plant that is actually locked out by pH.", "Changing pH, EC and light all at once so cause is unclear.", "Mistaking tip burn from poor airflow and calcium for overfeeding."]
+    },
+    {
+      "id": "environment-control", "name": "Climate and Airflow", "tier": 3, "requires": ["light-basics", "root-health-sanitation"], "hours": 8,
+      "summary": "Air temperature, humidity and airflow shape yield and disease. A small tent or room with fans and a thermostat gives repeatable results.",
+      "steps": ["Aim for 20 to 24 C air temperature and 50 to 70 percent relative humidity for leafy crops.", "Run an oscillating fan to move air through the canopy and an inline fan if the tent heats up.", "Place a thermometer and hygrometer at canopy height, not on the floor.", "Use a timer or smart plug for fans and lights, and keep power gear off wet surfaces."],
+      "drills": ["Log temperature and humidity every hour for 48 hours and find the daily peak.", "Adjust fan speed and lights-on schedule until night and day temperature differ by no more than 5 C."],
+      "mastery": "You can hold a grow space inside target temperature and humidity ranges for two weeks without manual changes.",
+      "mistakes": ["Putting the hygrometer where it reads cooler than the canopy.", "Leaving stagnant air that encourages mould and powdery mildew.", "Overlooking heat from lights in small enclosed tents."]
+    },
+    {
+      "id": "fruiting-crops", "name": "Tomatoes, Peppers and Other Fruiting Crops", "tier": 4, "requires": ["environment-control", "diagnosing-deficiencies", "nft-and-ebb-flow"], "hours": 20,
+      "summary": "Fruiting crops need stronger light, support, pollination and a different feed for flowering. They are the proving ground for a hydroponic grower.",
+      "steps": ["Use a larger media bed or Dutch bucket system with drip feed, and give vines a trellis or string support from week two.", "Switch from a vegetative to a bloom formula once the first flower trusses appear, raising potassium.", "Pollinate by gently shaking trusses or using a small fan, since there are no wind or insects indoors.", "Prune suckers on indeterminate tomatoes to one or two main stems and track EC rising to 2.5 to 3.5 mS/cm."],
+      "drills": ["Grow one cherry tomato plant to a first ripe harvest and record weight per week.", "Compare two plants at different EC values over six weeks and note yield and fruit quality."],
+      "mastery": "You can bring a tomato or pepper plant to harvest indoors with at least 1 kilogram of fruit from a single plant.",
+      "mistakes": ["Starving fruiting plants with a lettuce-strength nutrient mix.", "Skipping hand pollination so flowers drop with no fruit.", "Under-building the support so heavy vines collapse."]
+    },
+    {
+      "id": "automation-and-monitoring", "name": "Automation and Sensor Monitoring", "tier": 4, "requires": ["environment-control", "nutrient-mixing"], "hours": 15,
+      "summary": "Sensors and microcontrollers can log pH, EC, temperature and water level, and trigger dosing or alarms. Automation catches failures while you are away.",
+      "steps": ["Add a float switch or ultrasonic sensor for reservoir level and a temperature probe in the nutrient tank.", "Connect probes to an Arduino or similar board, using isolated pH and EC circuits so probes do not interfere.", "Log data to a file or dashboard and set alerts for pH outside 5.4 to 6.6 or low water.", "Use relay boards rated for the load and keep mains wiring in enclosed boxes, with a residual current device on the circuit."],
+      "drills": ["Log pH, EC and temperature every 10 minutes for a week and chart the drift.", "Build a low-water cutoff that stops the pump when the float switch drops, and test it ten times."],
+      "mastery": "You can run an automated system that logs data and shuts off a pump safely when the reservoir runs low, with tests proving it.",
+      "mistakes": ["Wiring mains power near water without a residual current device.", "Trusting uncalibrated probes that drift.", "Letting automation hide a failing pump until the whole crop wilts."]
+    },
+    {
+      "id": "system-design-and-scale", "name": "Designing a System for a Space", "tier": 4, "requires": ["nft-and-ebb-flow", "environment-control", "root-health-sanitation"], "hours": 20,
+      "summary": "You can plan a system to fit a given room, crop plan and budget. This means working out plant counts, pump sizes, reservoir volume and weekly workload.",
+      "steps": ["Choose a crop schedule, for example a lettuce harvest every week, and work back to the plant count per week.", "Size the reservoir at roughly 1 to 2 litres per lettuce plant and the pump to the head height of the plumbing.", "Stagger plantings in three or four stages so there is always one tray at each of seed, vegetative and harvest.", "Estimate power use in kilowatt hours and the cost per kilogram of produce before building."],
+      "drills": ["Draw a plan and parts list for a 24-plant NFT rack in a 2 by 1.5 metre space.", "Calculate lighting energy cost per kilogram for your own setup over one crop cycle."],
+      "mastery": "You can produce a design with parts list, flow rates and cost estimate, and then build it so the output matches within 20 percent.",
+      "mistakes": ["Undersizing the pump so top channels get no flow.", "Planting everything at once so the harvest comes in one overwhelming week.", "Ignoring running costs when comparing with shop prices."]
+    },
+    {
+      "id": "commercial-grade-production", "name": "Production Cropping and Teaching", "tier": 5, "requires": ["fruiting-crops", "automation-and-monitoring", "system-design-and-scale"], "hours": 40,
+      "summary": "At this level you run a repeatable production cycle, keep records, and can teach others. You might supply a local market, a restaurant or a school garden.",
+      "steps": ["Keep batch records for every crop, covering seed lot, nutrient recipe, pH and EC, harvest weight and losses.", "Follow food safety practice for leafy greens: clean water, clean hands, sanitised tools and cold storage after harvest.", "Check local rules on selling produce, cottage food or market regulations before your first sale.", "Run a workshop or write a build guide so a newcomer can reproduce a working system from your notes."],
+      "drills": ["Run a 12-week production cycle with weekly harvests and record yield per square metre.", "Teach one person to build and plant a Kratky or DWC system in a single two-hour session."],
+      "mastery": "You can deliver a steady weekly harvest for 12 weeks with records, under 10 percent crop loss, and a student who then grows a crop of their own.",
+      "mistakes": ["Selling produce without checking food safety and licensing rules.", "Keeping no records so problems cannot be traced.", "Scaling up before the small system runs cleanly."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "riddles",
+  "nodes": [
+    {
+      "id": "riddle-types", "name": "Kinds of Riddles and Puzzles", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Riddles come in several families: wordplay, logic, lateral thinking and trick questions. Naming the type tells you which kind of thinking to try first.",
+      "steps": ["Read ten classic riddles and sort them into wordplay, logic, lateral and trick groups.", "Notice that wordplay riddles often hinge on double meanings, such as a word that is both noun and verb.", "Notice that lateral puzzles give a strange scenario and expect yes or no questions to unlock it.", "Keep a notebook with a page for each family and add one new example per day for a week."],
+      "drills": ["Sort 20 riddles into four families without looking at the answers, then check how many you placed correctly.", "Write the answer to a riddle on the back of a card, and test two friends over a week."],
+      "mastery": "You can classify any ten new riddles into the correct family and say why in a single sentence each.",
+      "mistakes": ["Assuming every riddle needs a clever twist when some are plain logic.", "Looking up answers within a minute before thinking the problem through.", "Treating a trick question as a calculation puzzle."]
+    },
+    {
+      "id": "wordplay-riddles", "name": "Wordplay and Double Meanings", "tier": 1, "requires": ["riddle-types"], "hours": 2,
+      "summary": "Many riddles depend on a word that has two meanings or sounds like another word. Training your ear for these shifts is the quickest way to solve more.",
+      "steps": ["Underline each noun and verb in the riddle and write down at least two meanings for the most unusual one.", "Try homophones: say suspicious words aloud and listen for a different spelling or meaning.", "Check whether a body part, an object and a place share the same name, such as 'bank' or 'bat'.", "Reread the riddle with the second meaning in mind and see whether it now makes sense."],
+      "drills": ["Make a list of 30 words with two or more meanings and write both meanings next to each.", "Solve five wordplay riddles in a row without hints, and for each one name the word that carried the double meaning."],
+      "mastery": "You can solve at least seven of ten classic wordplay riddles within two minutes each, without hints.",
+      "mistakes": ["Sticking to the first meaning of a word because it feels obvious.", "Ignoring puns because they seem too silly to be the answer.", "Overthinking and searching for a complicated solution to a simple pun."]
+    },
+    {
+      "id": "logic-riddles", "name": "Logic and Deduction Riddles", "tier": 1, "requires": ["riddle-types"], "hours": 3,
+      "summary": "Logic riddles give you a few rules and ask you to work out the only possible answer. They reward careful reading and writing things down.",
+      "steps": ["Read the problem twice and list every fact given, using short notes or a small table.", "Work out which facts rule things out, such as 'the baker does not live in the red house'.", "Use elimination: cross off possibilities until only one fits every clue.", "Test your answer by reading each clue again and checking it is satisfied."],
+      "drills": ["Solve five knights and knaves puzzles, where knights always tell the truth and knaves always lie, using a truth table.", "Work out a three-house, three-person elimination puzzle on paper in under ten minutes."],
+      "mastery": "You can solve a five-clue elimination riddle on paper in under ten minutes and show your reasoning step by step.",
+      "mistakes": ["Keeping everything in your head and losing track of the clues.", "Assuming a fact that the puzzle never states.", "Stopping at the first answer without checking it against every clue."]
+    },
+    {
+      "id": "yes-no-questioning", "name": "Asking Good Yes or No Questions", "tier": 2, "requires": ["wordplay-riddles", "logic-riddles"], "hours": 5,
+      "summary": "Lateral thinking puzzles are solved by asking questions that can be answered yes, no or irrelevant. The best questions cut the space of possibilities roughly in half.",
+      "steps": ["Start with broad questions: is it a person, an object, an event, or something that happened in the past?", "Narrow with questions about place, time, cause and whether anyone was harmed.", "When you get a yes, follow that thread with two or three more questions before returning to a new one.", "Keep a short list of confirmed facts and ruled-out ideas to avoid repeating questions."],
+      "drills": ["Play five lateral thinking puzzles with a friend as host, and count how many questions each took to solve.", "Solve one puzzle using fewer than 20 questions, and then repeat with a new puzzle and aim for 15."],
+      "mastery": "You can solve a classic lateral thinking puzzle in under 20 yes or no questions, with every question having a purpose.",
+      "mistakes": ["Asking very specific guesses too early, which wastes questions.", "Forgetting earlier answers and asking the same thing again.", "Pushing the host for hints instead of changing your line of questions."]
+    },
+    {
+      "id": "assumption-breaking", "name": "Spotting Hidden Assumptions", "tier": 2, "requires": ["yes-no-questioning"], "hours": 6,
+      "summary": "Most lateral puzzles work because you assume something the puzzle never said. Finding and testing your own assumptions is the key lateral skill.",
+      "steps": ["After reading a puzzle, write down three things you took for granted, such as the setting, the people or the time.", "Ask one question that tests each assumption, for example 'Is the man alive?' or 'Is this indoors?'.", "Consider unusual explanations that are still physically possible, such as a drawing, a game or a medical condition.", "When stuck, rephrase the puzzle in your own words and see which word you assumed."],
+      "drills": ["Take ten riddles and, for each, write three assumptions you made and which one turned out wrong.", "Play three lateral puzzles aloud with a friend and call out 'assumption check' each time you pause."],
+      "mastery": "You can list at least three hidden assumptions in a new puzzle within one minute and name which one is most likely wrong.",
+      "mistakes": ["Assuming a person in the puzzle is an adult human.", "Treating the puzzle as real life when it is a game with a deliberate gap.", "Rejecting an odd explanation because it sounds unlikely."]
+    },
+    {
+      "id": "pattern-and-sequence", "name": "Pattern and Sequence Riddles", "tier": 2, "requires": ["logic-riddles"], "hours": 5,
+      "summary": "Some riddles ask what comes next in a list of letters, numbers or shapes. A few reliable checks will crack most of them.",
+      "steps": ["Write out the sequence and look at the differences between neighbouring terms.", "Check common rules: adding, multiplying, squares, primes and alternating patterns.", "For letters, try the alphabet position, the number of letters in each word, or first letters of a list.", "State your rule in one sentence and test it against every term before answering."],
+      "drills": ["Solve 15 number sequences from a puzzle book, noting which rule type each one used.", "Create three letter sequences of your own, with a clear hidden rule, and test them on a friend."],
+      "mastery": "You can solve at least eight out of ten mixed number and letter sequences within one minute each.",
+      "mistakes": ["Fixing on one rule and forcing it even when it fails.", "Missing the interleaved two-sequence pattern, where odd and even places differ.", "Giving an answer without checking it against all terms."]
+    },
+    {
+      "id": "classic-riddle-library", "name": "Building a Riddle Repertoire", "tier": 2, "requires": ["wordplay-riddles", "pattern-and-sequence"], "hours": 6,
+      "summary": "Experienced solvers know a large stock of classic riddles, which helps them recognise patterns in new ones. A repertoire also makes you a good host.",
+      "steps": ["Collect 30 classic riddles from books and trusted sites, including the Sphinx riddle and the Hobbit riddle game.", "Write each one on a card with the answer, family and a one-line hint on the back.", "Review ten cards a day, hiding the answer and trying to recall it from memory.", "Note the trick behind each answer so that you can spot similar tricks later."],
+      "drills": ["Memorise ten riddles in a week and recite them word for word to a friend.", "Shuffle your 30 cards and sort them into families in under three minutes."],
+      "mastery": "You can recite 20 classic riddles with their answers from memory and explain the trick in each.",
+      "mistakes": ["Memorising answers without understanding the trick.", "Telling riddles in a rush so the wording loses its effect.", "Collecting riddles but never testing them on an audience."]
+    },
+    {
+      "id": "lateral-puzzle-solving", "name": "Solving Hard Lateral Puzzles", "tier": 3, "requires": ["assumption-breaking", "classic-riddle-library"], "hours": 12,
+      "summary": "Harder puzzles stack several twists. You will need a systematic approach, patience and the courage to ask odd questions.",
+      "steps": ["Divide the puzzle into who, where, when, why and what, and ask one question for each category.", "Keep a visible list on paper of confirmed facts and open questions, and review it every five questions.", "When you hit a dead end, try the opposite of your current idea and ask a question to test it.", "Share the solving with a group so different views produce different questions."],
+      "drills": ["Solve five hard lateral puzzles, each rated difficult by its source, with a time limit of 45 minutes per puzzle.", "Run a group solve with three friends where each person asks questions in turn."],
+      "mastery": "You can solve a hard multi-twist lateral puzzle without hints in under 40 minutes, alone or in a group.",
+      "mistakes": ["Pursuing a single theory for half an hour without testing alternatives.", "Taking over the group and dismissing odd questions from others.", "Looking at the answer early when one more question would solve it."]
+    },
+    {
+      "id": "cipher-and-codes", "name": "Ciphers and Hidden Messages", "tier": 3, "requires": ["pattern-and-sequence"], "hours": 10,
+      "summary": "Many riddles hide a message in plain sight: first letters, a shifted alphabet or a coded string. Knowing the common ciphers turns a stuck puzzle into a quick decode.",
+      "steps": ["Check for acrostics first: read the first letter of each line, then the last letter, then every second word.", "Try a Caesar shift by testing a few offsets, and look for common short words such as 'the' and 'and'.", "Count letter frequencies in a longer text, since E, T and A are usually the most common in English.", "Test Morse, A1Z26 numbers and semaphore if the clue gives dots, dashes or numbers up to 26."],
+      "drills": ["Decode ten short Caesar-shifted messages by hand, aiming for under three minutes each.", "Hide a five-word message in an acrostic riddle and see whether two friends find it within ten minutes."],
+      "mastery": "You can identify and decode an acrostic, a Caesar shift and a Morse message within five minutes each, without a tool.",
+      "mistakes": ["Trying a complex cipher before checking for a simple acrostic.", "Giving up on a Caesar shift after testing only two offsets.", "Ignoring punctuation and spacing, which often hint at the method."]
+    },
+    {
+      "id": "riddle-writing", "name": "Writing Your Own Riddles", "tier": 3, "requires": ["classic-riddle-library", "assumption-breaking"], "hours": 12,
+      "summary": "Writing a riddle teaches you how misdirection works. A good one is fair: the clues are all there, and the answer feels obvious in hindsight.",
+      "steps": ["Pick an answer first, such as 'a candle' or 'a shadow', then list five true facts about it.", "Describe the object using verbs and images that suggest something else, without naming it.", "Check fairness: each line must be true of the answer, and none should mislead beyond a fair doubt.", "Test the riddle on three people and revise the line that causes the most confusion."],
+      "drills": ["Write five original riddles of four to eight lines each, then test each on at least two people.", "Rewrite one riddle in prose and in rhyme, and ask which version people solved faster."],
+      "mastery": "You can write an original riddle that at least half of a test group solves and the rest say is fair once they hear the answer.",
+      "mistakes": ["Writing a line that is false for the answer just to make it rhyme.", "Making the riddle too vague, so many answers fit.", "Using obscure words that nobody can look up in their head."]
+    },
+    {
+      "id": "lateral-puzzle-design", "name": "Designing Lateral Thinking Scenarios", "tier": 3, "requires": ["riddle-writing", "lateral-puzzle-solving"], "hours": 14,
+      "summary": "A lateral puzzle needs a short, odd story and a satisfying, logical solution. Design work trains you to hold the whole solution in your head while answering questions.",
+      "steps": ["Start from a surprising, logical solution, then write a one or two line scenario that hides it.", "List the likely questions players will ask and decide the answer for each in advance.", "Check that the solution is possible and doesn't require special knowledge nobody has.", "Run it with a group, watching which question paths they follow and adjusting the scenario to be fair."],
+      "drills": ["Write three lateral puzzles with full answer sheets listing 20 likely questions and answers each.", "Host each puzzle for at least two groups and note the average number of questions needed."],
+      "mastery": "You can write and host a lateral puzzle that groups solve in 20 to 40 questions, and which players describe as clever and fair.",
+      "mistakes": ["Writing a puzzle whose solution depends on a lucky guess.", "Giving inconsistent answers to similar questions while hosting.", "Making the puzzle so dark or gory that players dislike it."]
+    },
+    {
+      "id": "hosting-riddle-night", "name": "Hosting a Riddle Night", "tier": 4, "requires": ["lateral-puzzle-design"], "hours": 15,
+      "summary": "Hosting means running a group through a series of puzzles with pace, hints and humour. It is a performance skill as much as a puzzle skill.",
+      "steps": ["Choose eight to ten puzzles in a range of difficulties, ordered from easy to hard with one wild card.", "Prepare a hint ladder for each: a nudge, a bigger hint and the answer.", "Keep time by giving each puzzle a limit, and move on when the group is stuck for too long.", "Keep scores on a visible board, and give small prizes for the most creative question and the best guess."],
+      "drills": ["Host a 90-minute night for six people and collect feedback on pace and fairness.", "Run a live round of ten rapid riddles with a 60-second timer on each."],
+      "mastery": "You can host a 90-minute puzzle night for a group of at least six, with a clear pace, hints on demand and everyone joining in.",
+      "mistakes": ["Giving hints too quickly, removing the satisfaction of solving.", "Letting one strong solver dominate the room.", "Running over time with too many puzzles."]
+    },
+    {
+      "id": "competitive-puzzle-hunts", "name": "Puzzle Hunts and Quiz Leagues", "tier": 4, "requires": ["lateral-puzzle-solving", "hosting-riddle-night"], "hours": 20,
+      "summary": "Puzzle hunts and quiz leagues mix riddles, ciphers and meta-puzzles under time pressure. They need teamwork, tracking and breadth of knowledge.",
+      "steps": ["Join a local or online puzzle hunt with a team of three to five, and assign roles such as scribe, searcher and checker.", "Learn common cipher types, such as Caesar shifts, Morse code, semaphore and A1Z26.", "Keep a shared spreadsheet or whiteboard with every puzzle's status, partial answers and ideas.", "After the hunt, review the answers you missed and add the new technique to your toolbox."],
+      "drills": ["Take part in two puzzle hunts or online contests, and finish at least one complete round.", "Practise 20 cipher types from a reference, decoding each short message in under five minutes."],
+      "mastery": "You can finish in the top half of a team puzzle hunt, and decode at least five common cipher types without reference.",
+      "mistakes": ["Letting every teammate work on the same puzzle at once.", "Failing to share partial progress, which makes meta-puzzles harder.", "Ignoring the format hints, such as a number of letters that matches the answer."]
+    },
+    {
+      "id": "puzzle-mentoring", "name": "Curating and Teaching Puzzle Thinking", "tier": 5, "requires": ["competitive-puzzle-hunts", "lateral-puzzle-design"], "hours": 30,
+      "summary": "At master level you publish your own collections, run workshops and help other people learn how to think sideways. Your puzzles stand up to scrutiny from strong solvers.",
+      "steps": ["Compile a collection of at least 30 original riddles and lateral puzzles, with answers, hints and difficulty ratings.", "Run a workshop for beginners, such as at a school, library or club, teaching the three main types.", "Peer review: swap puzzles with another writer and give written feedback on fairness and clarity.", "Publish your collection online or in print and track which puzzles solvers rate highest and lowest."],
+      "drills": ["Run three workshops of 45 minutes each with different age groups and adjust each time based on feedback.", "Revise your ten weakest puzzles after reviewer feedback and re-test them."],
+      "mastery": "You can publish a collection of 30 original, fair puzzles and teach a workshop where most beginners solve a lateral puzzle by the end.",
+      "mistakes": ["Publishing puzzles that were never tested on strangers.", "Teaching by giving answers rather than by modelling questions.", "Copying classic puzzles without credit instead of writing your own."]
+    }
+  ]
+}
