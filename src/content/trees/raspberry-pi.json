@@ -1,0 +1,149 @@
+{
+  "hobby": "raspberry-pi",
+  "nodes": [
+    {
+      "id": "first-boot", "name": "Imaging & First Boot", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Flash Raspberry Pi OS to an SD card and boot your Pi for the first time, headless or with a monitor.",
+      "steps": ["Download Raspberry Pi Imager and choose Raspberry Pi OS for your model.", "In the advanced settings, set hostname, username, password, Wi-Fi and enable SSH before writing.", "Insert the card, connect a proper power supply of 5 V and at least 3 A for newer models, and boot.", "Find the Pi on your network and connect with SSH or a monitor and keyboard."],
+      "drills": ["Image a card, boot it and reach the desktop or SSH prompt within 20 minutes.", "Repeat the process on a second card without notes."],
+      "mastery": "You can flash and boot a fresh Pi headless and log in via SSH on the first try.",
+      "mistakes": ["Using a weak phone charger that causes undervoltage.", "Forgetting to set SSH and Wi-Fi before writing.", "Pulling power instead of shutting down."]
+    },
+    {
+      "id": "linux-basics-pi", "name": "Linux Command Line Basics", "tier": 1, "requires": ["first-boot"], "hours": 5,
+      "summary": "Learn the shell commands you will use daily to manage files, packages and processes on the Pi.",
+      "steps": ["Navigate with pwd, ls, cd, cp, mv and rm, and use tab completion.", "Update the system with sudo apt update and sudo apt full-upgrade.", "Edit files with nano and learn how permissions and sudo work.", "Check system state with htop, df -h, free -m and vcgencmd measure_temp."],
+      "drills": ["Create a folder structure, move files between folders and delete them with 20 commands without a mouse.", "Install and remove 3 packages with apt."],
+      "mastery": "You can update the system, install a package and edit a config file entirely from the terminal.",
+      "mistakes": ["Running rm -rf with a wrong path.", "Using sudo for everything.", "Skipping updates for months."]
+    },
+    {
+      "id": "safe-shutdown-care", "name": "Power, Cooling & SD Card Care", "tier": 1, "requires": ["first-boot"], "hours": 2,
+      "summary": "Keep your Pi and its storage healthy so projects do not mysteriously corrupt or throttle.",
+      "steps": ["Shut down with sudo shutdown -h now and wait for the green light to stop before unplugging.", "Watch for the lightning bolt or undervoltage warning and replace the supply or cable if it appears.", "Add a heatsink or case fan and check temperature stays under 70 C under load.", "Use a quality A1 or A2 rated SD card and keep a backup image."],
+      "drills": ["Run a stress test for 10 minutes and record the peak temperature with and without a heatsink.", "Make a full backup image of your SD card and verify it by mounting it."],
+      "mastery": "You have a tested SD card backup and a Pi that runs a 10 minute stress test with no throttling or undervoltage warnings.",
+      "mistakes": ["Pulling power while writing to the card.", "Ignoring the undervoltage warning.", "Having no backup of a working setup."]
+    },
+    {
+      "id": "networking-ssh", "name": "Networking, SSH & File Transfer", "tier": 1, "requires": ["linux-basics-pi"], "hours": 4,
+      "summary": "Reach your Pi from other computers: set a static address, use SSH keys, and copy files securely.",
+      "steps": ["Find the IP address with hostname -I and reserve it in your router or set a static address.", "Create an SSH key pair on your computer and copy it to the Pi with ssh-copy-id.", "Disable password login once key login works and you have tested a second session.", "Copy files with scp or rsync, and mount the Pi's folders with SFTP."],
+      "drills": ["Transfer a 100 MB file with scp and then repeat with rsync, noting resume behaviour.", "Log in via key only from two different computers."],
+      "mastery": "You can log in over SSH with a key only, from a fresh computer, and sync a folder with rsync.",
+      "mistakes": ["Disabling password login before checking the key works.", "Exposing SSH to the internet with default credentials.", "Leaving the default pi password unchanged."]
+    },
+    {
+      "id": "gpio-python", "name": "GPIO & Python Basics", "tier": 2, "requires": ["linux-basics-pi", "safe-shutdown-care"], "hours": 8,
+      "summary": "Control real hardware from Python, starting with LEDs and buttons on the GPIO header.",
+      "steps": ["Look at the pinout with the pinout command and note 3.3 V logic and the 16 mA per pin limit.", "Blink an LED through a 330 ohm resistor using the gpiozero library.", "Read a button and run a function when pressed, using gpiozero's Button.", "Write and run a script, then use a virtual environment for extra packages."],
+      "drills": ["Build a 3 LED traffic light controlled by a button.", "Count button presses and log each with a timestamp to a text file."],
+      "mastery": "You can wire LEDs and a button and control them from a Python script you wrote, without copying code.",
+      "mistakes": ["Connecting 5 V signals directly to a GPIO pin.", "Wiring LEDs without resistors.", "Shorting adjacent header pins while powered."]
+    },
+    {
+      "id": "retro-gaming-media", "name": "Retro Console & Media Centre", "tier": 2, "requires": ["first-boot", "networking-ssh"], "hours": 8,
+      "summary": "Turn a Pi into a retro games machine with RetroPie or Batocera, or a media centre with Kodi or Jellyfin.",
+      "steps": ["Flash RetroPie or Batocera to a fresh card and configure a USB or Bluetooth controller.", "Add games you legally own or homebrew titles through network share or USB.", "Set up Kodi or a Jellyfin client for local video and music.", "Tune video output and audio, and set up scraping for box art."],
+      "drills": ["Map a controller and play 3 systems with sound and stable frame rate.", "Add 20 titles and scrape metadata for all of them."],
+      "mastery": "You have a living-room-ready Pi that boots into its front end within 30 seconds and runs smoothly with a controller.",
+      "mistakes": ["Downloading ROMs you do not own.", "Underpowering a Pi driving USB hard drives.", "Overclocking without cooling."]
+    },
+    {
+      "id": "services-web", "name": "Running Services & Web Servers", "tier": 2, "requires": ["networking-ssh", "linux-basics-pi"], "hours": 8,
+      "summary": "Run programs that start automatically, and host a small web page on the Pi.",
+      "steps": ["Write a systemd service file so a script starts on boot and restarts on failure.", "Install nginx or use Flask to serve a simple web page on the local network.", "Read logs with journalctl -u servicename to debug failures.", "Schedule recurring jobs with cron, such as a daily backup."],
+      "drills": ["Make a service that logs the CPU temperature every minute and survives a reboot.", "Serve a page that shows current temperature and uptime."],
+      "mastery": "You can deploy a script as a systemd service that survives reboots and recovers automatically from a crash.",
+      "mistakes": ["Editing service files and forgetting systemctl daemon-reload.", "Putting a service on the internet without a firewall.", "Writing logs without rotation and filling the card."]
+    },
+    {
+      "id": "sensors-camera", "name": "Sensors & Camera", "tier": 3, "requires": ["gpio-python", "services-web"], "hours": 14,
+      "summary": "Collect environmental data and images using I2C and SPI sensors and the Pi camera.",
+      "steps": ["Enable I2C and read a BME280 temperature, humidity and pressure sensor with a Python library.", "Check the bus with i2cdetect -y 1 and fix wiring when the address does not appear.", "Capture photos and video with the picamera2 library and rpicam-still.", "Build a time-lapse that saves one frame every 5 minutes."],
+      "drills": ["Log sensor readings every minute for 24 hours and plot them with matplotlib.", "Produce a 1 minute time-lapse video from a day of frames."],
+      "mastery": "You can run a sensor and camera logger for 48 hours with no gaps in the data.",
+      "mistakes": ["Wiring I2C sensors with the wrong voltage.", "Filling the card with uncompressed images.", "Not checking the camera ribbon cable orientation."]
+    },
+    {
+      "id": "home-server", "name": "Home Server: Ad Blocking, NAS & VPN", "tier": 3, "requires": ["services-web", "networking-ssh"], "hours": 16,
+      "summary": "Make the Pi a useful always-on server for your home network.",
+      "steps": ["Install Pi-hole or AdGuard Home and point your router's DNS at the Pi.", "Share a USB drive over Samba and test access from other devices.", "Set up WireGuard so you can reach your home network securely from outside.", "Use a UPS or good power supply and automate nightly backups."],
+      "drills": ["Check that Pi-hole blocks ads on 3 devices and review the query log for a week.", "Connect to your home VPN from a phone on mobile data and open a share."],
+      "mastery": "You run a home server for 30 days with no unplanned downtime and a tested restore from backup.",
+      "mistakes": ["Opening router ports without understanding them.", "Using a USB drive without its own power.", "Skipping backups of the Pi-hole configuration."]
+    },
+    {
+      "id": "docker-containers", "name": "Docker & Containers", "tier": 3, "requires": ["services-web", "home-server"], "hours": 12,
+      "summary": "Run applications in containers so installs are clean, repeatable and easy to roll back.",
+      "steps": ["Install Docker with the official script and add your user to the docker group.", "Run a container, map ports and volumes and read its logs.", "Write a docker-compose.yml that starts several services together.", "Update an image, recreate the container and keep data in a volume so nothing is lost."],
+      "drills": ["Deploy 3 apps such as Home Assistant, Grafana and a database with compose.", "Break and restore a container without losing its data."],
+      "mastery": "You can rebuild your whole service stack on a fresh card from a compose file and backed-up volumes in under 30 minutes.",
+      "mistakes": ["Storing data inside the container only.", "Running containers as root with all privileges.", "Pulling unofficial images without checking them."]
+    },
+    {
+      "id": "home-automation", "name": "Home Automation & MQTT", "tier": 3, "requires": ["docker-containers", "sensors-camera"], "hours": 16,
+      "summary": "Link sensors, switches and dashboards with Home Assistant and MQTT.",
+      "steps": ["Run Home Assistant in a container and add your first integration.", "Set up a Mosquitto broker and publish sensor data from your Pi.", "Build an automation, such as turning on a light when it is dark and someone arrives.", "Create a dashboard with temperature graphs and controls."],
+      "drills": ["Create 5 automations and test each against a real trigger.", "Monitor a sensor and send a phone notification when it crosses a limit."],
+      "mastery": "You have 5 automations running reliably for a month with sensors reporting to a dashboard.",
+      "mistakes": ["Controlling mains devices with unsafe DIY wiring.", "Making automations that loop on each other.", "Using cloud-only devices that stop working offline."]
+    },
+    {
+      "id": "python-projects", "name": "Larger Python Projects", "tier": 4, "requires": ["sensors-camera", "services-web"], "hours": 25,
+      "summary": "Write structured Python programs with modules, logging, configuration and tests, not just short scripts.",
+      "steps": ["Split code into modules with clear functions and a main entry point.", "Use the logging module with rotating files rather than print.", "Read settings from a config file or environment variables, never hard-coded passwords.", "Write tests with pytest for logic functions and run them on the Pi."],
+      "drills": ["Refactor an earlier sensor logger into 3 modules with tests covering the main functions.", "Add error handling so a disconnected sensor logs a warning and retries."],
+      "mastery": "You can deliver a 300 line Python project with tests, logging and config, which another person can install from a README.",
+      "mistakes": ["Leaving secrets in source code.", "No handling for hardware that fails.", "Writing one huge script with no structure."]
+    },
+    {
+      "id": "robotics-vision", "name": "Robotics & Computer Vision", "tier": 4, "requires": ["python-projects", "sensors-camera"], "hours": 30,
+      "summary": "Give a robot eyes and a brain: motor control, camera input and simple vision with OpenCV.",
+      "steps": ["Build a wheeled chassis with a motor driver board and a separate battery for the motors.", "Use OpenCV to detect a coloured object and compute its position in the frame.", "Write a loop that steers the robot toward the object and stops at a set distance.", "Add an ultrasonic sensor as a safety stop that overrides vision."],
+      "drills": ["Track a red ball across the frame at 15 frames per second or better.", "Run the robot course 10 times and count obstacle collisions."],
+      "mastery": "You can make a robot follow a coloured target for 60 seconds, and stop reliably for obstacles in 9 of 10 trials.",
+      "mistakes": ["Powering motors from the Pi's own supply.", "Processing full resolution frames and getting a slow loop.", "No emergency stop in code."]
+    },
+    {
+      "id": "ml-edge", "name": "Machine Learning at the Edge", "tier": 4, "requires": ["python-projects", "docker-containers"], "hours": 25,
+      "summary": "Run lightweight models on the Pi for image classification, object detection or sound recognition.",
+      "steps": ["Install TensorFlow Lite or ONNX Runtime and run a pre-trained image classifier.", "Measure inference time and frames per second and compare model sizes.", "Train a small custom model on your own images with Teachable Machine or Edge Impulse and deploy it.", "Reduce model cost with quantisation and smaller input size."],
+      "drills": ["Classify 100 test images and compute accuracy for two different models.", "Build a bird or pet detector that saves images when it sees a target."],
+      "mastery": "You can deploy a custom model that runs above 5 frames per second with a measured accuracy of at least 85 percent on your own test set.",
+      "mistakes": ["Testing only on the training images.", "Choosing a huge model the Pi cannot run.", "Recording people without telling them."]
+    },
+    {
+      "id": "cluster-networking", "name": "Clusters & Network Services", "tier": 4, "requires": ["docker-containers", "home-server"], "hours": 25,
+      "summary": "Link several Pis into a small cluster with orchestration, shared storage and monitoring.",
+      "steps": ["Set up 3 Pis with static addresses and key-only SSH.", "Install K3s or Docker Swarm and join the nodes.", "Deploy a service with 3 replicas and take a node offline to watch it recover.", "Monitor with Prometheus and Grafana and alert on high temperature."],
+      "drills": ["Deploy a web app across 3 nodes and kill one node while sending requests.", "Chart CPU, memory and temperature for all nodes for 24 hours."],
+      "mastery": "You can take down any one node of your cluster with the service staying up and recovering with no manual steps.",
+      "mistakes": ["Using slow SD cards for cluster storage.", "Overloading one supply with several Pis.", "Running with default credentials on every node."]
+    },
+    {
+      "id": "kiosk-dashboard", "name": "Touchscreen Kiosk Dashboard", "tier": 3, "requires": ["services-web", "gpio-python"], "hours": 10,
+      "summary": "Turn a Pi and a small display into a wall dashboard or kiosk that shows live data and boots straight into it.",
+      "steps": ["Connect a DSI or HDMI touchscreen and set the correct resolution and rotation in the display settings.", "Build a simple page with live values from your sensors, served from a local Flask app.", "Launch Chromium in kiosk mode at boot with autostart, and hide the mouse cursor.", "Disable screen blanking, or dim it on a schedule, to protect the display and save power."],
+      "drills": ["Show 4 live values on a 7 inch screen with automatic refresh every 10 seconds.", "Reboot 10 times and confirm the kiosk starts correctly each time."],
+      "mastery": "You have a kiosk that boots unattended into a live dashboard within 45 seconds and runs for a week without intervention.",
+      "mistakes": ["Leaving screen blanking on so the display goes dark.", "Using a page that needs the internet to load.", "Pushing a thin display cable and breaking the connector."]
+    },
+    {
+      "id": "hardened-deployment", "name": "Hardening & Fleet Reliability", "tier": 5, "requires": ["cluster-networking", "python-projects"], "hours": 35,
+      "summary": "Make Pis dependable for unattended use: read-only filesystems, remote updates, monitoring and automatic recovery.",
+      "steps": ["Switch to a read-only root filesystem or use an overlay to protect the SD card from corruption.", "Boot from SSD or network for better endurance, and set a hardware watchdog.", "Use Ansible to configure several Pis identically and push updates.", "Set up a firewall, unattended security updates and alerts when a device stops reporting."],
+      "drills": ["Pull power 20 times during operation on a hardened image and confirm clean recovery each time.", "Deploy a change to 3 Pis with Ansible in one command."],
+      "mastery": "You can deploy a Pi that survives 20 sudden power losses and reports automatically when it goes offline.",
+      "mistakes": ["Read-only setups with no place for logs.", "Updating all devices at once without a test.", "Forgetting a way to access devices remotely when networks fail."]
+    },
+    {
+      "id": "original-product-teaching", "name": "Original Project & Teaching", "tier": 5, "requires": ["robotics-vision", "ml-edge", "hardened-deployment"], "hours": 60,
+      "summary": "Build, document and share a complete original Pi project, and help other people learn from it.",
+      "steps": ["Define a problem, such as a weather station, a pet feeder or a classroom robot, and write measurable goals.", "Build it in stages, test each goal and keep a log of what failed.", "Publish code, wiring diagrams and a full build guide with a parts list.", "Present at a Raspberry Jam or makerspace and update the guide from questions you get."],
+      "drills": ["Have another person build your project from the guide alone and note every question they ask.", "Run the finished system for 30 days and report its uptime."],
+      "mastery": "You have a published project that another person has built from your guide, with a 30 day uptime record.",
+      "mistakes": ["Publishing code but no wiring diagram.", "Leaving out the safety notes for mains or battery parts.", "Not testing the guide on someone fresh."]
+    }
+  ]
+}

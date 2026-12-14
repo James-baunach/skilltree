@@ -1,0 +1,149 @@
+{
+  "hobby": "pixel-art",
+  "nodes": [
+    {
+      "id": "editor-setup", "name": "Editor Setup & Canvas Basics", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a pixel editor correctly from the start, so your work stays crisp and does not blur when you resize or export.",
+      "steps": ["Pick a free editor such as Aseprite's trial, LibreSprite, Pixelorama or Piskel, and learn its pencil, eraser, fill and eyedropper tools.", "Create a 32 by 32 pixel canvas and turn off anti-aliasing and any smoothing or soft brush.", "Turn on the pixel grid and zoom to 800 percent or more so each pixel is easy to see.", "Export as PNG and scale up by whole-number multiples only, with nearest-neighbour scaling."],
+      "drills": ["Draw a smiley, a heart and a star on a 16 by 16 canvas and export each at 8 times size.", "Export one sprite at 3 times and 4 times and check that no pixel looks blurred."],
+      "mastery": "You can open a blank canvas, draw a 16 by 16 icon with hard edges and export it at an integer scale with no blur.",
+      "mistakes": ["Leaving anti-aliasing on.", "Scaling by 150 percent or other non-integer amounts.", "Working at normal zoom.", "Using JPEG, which adds artefacts."]
+    },
+    {
+      "id": "clean-lines", "name": "Clean Lines & Pixel-Perfect Curves", "tier": 1, "requires": ["editor-setup"], "hours": 4,
+      "summary": "Lines in pixel art follow rules: consistent steps and no stray pixels. Clean lines are the biggest visible difference between amateur and tidy work.",
+      "steps": ["Draw straight lines at 45 degrees and in 2:1 or 3:1 slopes, where each step has an equal length.", "Draw curves using lengths that change gradually, such as 1, 2, 3, 3, 2, 1, and avoid sudden jumps.", "Remove 'jaggies' and doubles: pixels that touch in an L-shape, creating a corner that looks too thick.", "Use the pixel-perfect option of your editor, then check each curve by eye at 100 percent zoom."],
+      "drills": ["Draw a circle at 16, 24 and 32 pixels wide with smooth, even arcs.", "Trace a hand-drawn cat in 48 pixels and remove every doubled pixel."],
+      "mastery": "You can draw a smooth 32-pixel circle and a 2:1 diagonal line with no jaggies or doubled pixels.",
+      "mistakes": ["Letting the line jump by uneven step lengths.", "Leaving L-shaped corner pixels.", "Drawing lines with a freehand stroke and not cleaning up.", "Making curves too flat at the extremes."]
+    },
+    {
+      "id": "limited-palette", "name": "Limited Palettes & Colour Ramps", "tier": 1, "requires": ["editor-setup"], "hours": 4,
+      "summary": "Pixel art uses few colours on purpose. A small, well-chosen palette gives you cohesion and forces better decisions.",
+      "steps": ["Start with an existing palette of 8 to 16 colours, such as a well-known free palette from Lospec, before making your own.", "Build a colour ramp of 4 to 5 shades for each hue, from dark to light.", "Shift hue as you shift brightness: shadows lean cooler and more saturated, highlights lean warmer.", "Keep the ramps separate and swap whole palettes to see how the mood changes."],
+      "drills": ["Make a 5-step ramp for green, red and blue with hue shifting, and shade a sphere with each.", "Recolour one 32 by 32 sprite with three different palettes of 8 colours each."],
+      "mastery": "You can make a 16-colour palette with hue-shifted ramps and use it to shade a sphere and a simple object coherently.",
+      "mistakes": ["Using pure black and pure white.", "Picking brighter or darker shades by only changing brightness.", "Adding a new colour for every small change.", "Palettes with no neutral colours."]
+    },
+    {
+      "id": "shapes-forms", "name": "Simple Shapes & Readable Silhouettes", "tier": 1, "requires": ["clean-lines"], "hours": 4,
+      "summary": "At small sizes the silhouette carries the meaning. A readable silhouette tells you what the thing is before any colour or detail.",
+      "steps": ["Fill your sprite with a single flat colour and check that you can still tell what it is.", "Build objects out of basic shapes, such as circles, rectangles and triangles, and then refine edges.", "Exaggerate key features, like a large head or a long sword, since small canvases cannot show subtle detail.", "Test at actual game size, such as 16 or 32 pixels, rather than zoomed in."],
+      "drills": ["Draw 10 different items, such as a sword, potion, key and mushroom, as black silhouettes in 16 by 16.", "Ask a friend to name each silhouette without hints, and redraw any that fail."],
+      "mastery": "At least 8 out of 10 of your silhouettes are correctly named by a friend who has not seen them before.",
+      "mistakes": ["Adding detail before the silhouette works.", "Making everything the same width.", "Judging the sprite only at high zoom.", "Drawing too many small details that blur at actual size."]
+    },
+    {
+      "id": "shading-light", "name": "Shading & Light Direction", "tier": 2, "requires": ["limited-palette", "shapes-forms"], "hours": 8,
+      "summary": "Pick one light source and shade consistently. This gives sprites volume with only three or four colours.",
+      "steps": ["Choose a light direction, usually the top left, and keep it the same across every sprite in a set.", "Shade a sphere with a base tone, a shadow tone, a highlight and a thin bounce light at the edge.", "Use flat cel shading with hard-edged colour blocks, and avoid blending or gradients that muddy the look.", "Add a form shadow on the side away from the light and a cast shadow on the ground beneath."],
+      "drills": ["Shade a sphere, a cube and a cylinder with the same light from the top left.", "Take five of your flat sprites and add a base, shadow and highlight to each."],
+      "mastery": "You can shade a cube, a sphere and a cylinder with consistent top-left light using a 4-colour ramp.",
+      "mistakes": ["Changing the light direction between objects.", "Shading with pillow outlines that follow the edge.", "Using too many mid-tones.", "Lighting every part evenly."]
+    },
+    {
+      "id": "dithering-texture", "name": "Dithering & Texture", "tier": 2, "requires": ["limited-palette", "shading-light"], "hours": 8,
+      "summary": "Dithering uses patterns of two colours to suggest a smooth blend. Used with restraint, it makes texture and gradients with a tiny palette.",
+      "steps": ["Learn the checkerboard pattern and ordered dithering, which uses a repeating pattern, and bayer-style grids for even gradients.", "Make a gradient between two colours in three steps: solid, a 50 percent dither, then solid.", "Draw textures such as brick, grass, wood and stone using clusters and a few accent pixels.", "Avoid dithering across small areas where it will look like noise at actual size."],
+      "drills": ["Draw a sky gradient of 5 bands using dither transitions on a 64 by 64 canvas.", "Make four 32 by 32 seamless textures: stone, wood, grass and water."],
+      "mastery": "You can make a 4-band dithered gradient and a seamless 32 by 32 stone tile that tiles without visible seams.",
+      "mistakes": ["Dithering everything.", "Random noise instead of ordered patterns.", "Tiles with a visible seam at the edges.", "Using dither on tiny sprites where it becomes noise."]
+    },
+    {
+      "id": "outlines-anti-alias", "name": "Outlines, Selective Outlining & Manual Anti-Aliasing", "tier": 2, "requires": ["clean-lines", "shading-light"], "hours": 6,
+      "summary": "Outline style changes how a sprite sits on a background. Manual anti-aliasing smooths curves with intermediate colours, only where it helps.",
+      "steps": ["Compare a black outline, a coloured outline and selective outlining, where the outline is lighter on the lit side.", "Draw a sprite with a one-pixel dark outline, then replace it with an outline in a darker shade of the neighbouring fill.", "Add anti-aliasing pixels of an in-between colour at the single-pixel step in a curve or diagonal.", "Check the sprite against light, dark and busy backgrounds."],
+      "drills": ["Draw one sprite with three outline styles and place each on three backgrounds.", "Manually anti-alias a 32-pixel circle with 8 to 12 pixels and compare it to the unaltered version."],
+      "mastery": "You can render one sprite in three outline styles and justify the best choice for each of three different backgrounds.",
+      "mistakes": ["Pure black outlines on every sprite.", "Anti-aliasing against a changing background.", "Smoothing so much that the pixel look is lost.", "Anti-aliasing the outer edge of a sprite that will be placed on varied backgrounds."]
+    },
+    {
+      "id": "tilesets-environments", "name": "Tiles & Environments", "tier": 2, "requires": ["dithering-texture"], "hours": 10, "partyTrick": 10,
+      "summary": "Tilesets build whole game worlds from small repeating squares. Tile design is about edges, variety and clean joins.",
+      "steps": ["Draw a 16 by 16 grass tile and test that it repeats without a visible seam when placed in a grid.", "Make edge and corner tiles so ground meets water, stone or walls in a neat transition.", "Add three or four variants of the same tile to break up repetition.", "Assemble a small room using your tiles in a tile map editor such as Tiled."],
+      "drills": ["Make a 12-tile set for a forest path, with corners and variants, and assemble a 20 by 15 tile scene.", "Test the scene in black and white to check that the value separation is clear."],
+      "mastery": "You can build a tileset of at least 16 tiles that join seamlessly and assemble a 20 by 15 scene that reads clearly.",
+      "mistakes": ["Tiles with visible repeats from a single noticeable feature.", "No transition tiles.", "Detail so high-contrast that the floor competes with the characters.", "Not testing the tiles in a map."]
+    },
+    {
+      "id": "character-sprites", "name": "Character Sprites & Proportions", "tier": 3, "requires": ["shading-light", "outlines-anti-alias"], "hours": 12,
+      "summary": "Characters need strong shapes, readable faces and clear proportions at tiny sizes. Choosing a head-to-body ratio sets your style.",
+      "steps": ["Pick a proportion style: a chibi with a large head at 2 to 3 heads tall, or a more realistic 4 to 6 heads tall.", "Block out the pose with simple shapes before adding any detail, and keep a consistent canvas size such as 32 by 48.", "Design faces with the fewest pixels, such as a two-pixel eye, to convey expression.", "Design three characters that share the same palette and style, and place them side by side to check for unity."],
+      "drills": ["Design a hero, a villain and a shopkeeper at 32 by 32 with matching proportions and a shared palette.", "Draw one character in front, side and back views and check that they match."],
+      "mastery": "You can produce three distinct characters in a consistent style that are each identifiable from the silhouette alone.",
+      "mistakes": ["Too much detail on a small face.", "Different proportions between characters in the same game.", "Drawing the back view from memory with no reference to the front.", "Palettes that differ for every character."]
+    },
+    {
+      "id": "walk-cycle", "name": "Animation: Walk Cycles & Frames", "tier": 3, "requires": ["character-sprites"], "hours": 14, "partyTrick": 15,
+      "summary": "Animating pixel sprites means choosing key poses and keeping each frame consistent. A good four to eight frame walk cycle is the classic test.",
+      "steps": ["Learn the key poses of a walk: contact, down, passing and up, and draw them first on a 6- or 8-frame loop.", "Use onion skinning to see the previous and next frames, and move the body, head and arms in small steps.", "Set frame timing in your editor, such as 100 to 150 milliseconds per frame, and test the loop at game speed.", "Make the loop seamless, so frame 8 flows into frame 1, and bob the body up and down by a pixel."],
+      "drills": ["Make a 6-frame walk cycle for a 32 by 32 character and export it as a GIF.", "Make an idle breathing animation of 4 frames using a one-pixel movement."],
+      "mastery": "You can make a seamless 6-frame walk cycle that reads clearly at 100 percent size and loops without a visible jump.",
+      "mistakes": ["Moving too many pixels per frame.", "Forgetting the body bob.", "Redrawing every frame from scratch so the design drifts.", "Testing only at slow speed."]
+    },
+    {
+      "id": "animation-effects", "name": "Effects, Attacks & Squash and Stretch", "tier": 3, "requires": ["walk-cycle"], "hours": 12,
+      "summary": "Impact, speed and magic come from anticipation, smears and effect animations. Strong effects make simple sprites feel alive.",
+      "steps": ["Animate a sword swing with an anticipation pose, a fast smear frame and a recovery, in 5 to 7 frames.", "Draw an explosion with a bright flash on the first frame, a growing fireball and then smoke fading out.", "Apply squash and stretch to a bouncing ball in 8 frames, and keep the volume feeling constant.", "Use palette swapping and a white hit-flash frame to show damage."],
+      "drills": ["Animate a 7-frame sword attack with a smear and export it as a sprite sheet.", "Create a 10-frame explosion and a 6-frame coin spin."],
+      "mastery": "You can animate an attack with anticipation, a smear frame and recovery that feels punchy when played at full speed.",
+      "mistakes": ["Equal timing on every frame, which makes it feel floaty.", "No anticipation before an attack.", "Smoke with a hard edge and a single colour.", "Effects that hide the character."]
+    },
+    {
+      "id": "scenes-perspective", "name": "Scenes, Depth & Isometric Basics", "tier": 3, "requires": ["tilesets-environments", "shading-light"], "hours": 12,
+      "summary": "Scenes need depth: foreground, middle ground and background with different values. Isometric pixel art adds a 2:1 grid for 3D-looking objects.",
+      "steps": ["Plan a scene in layers and make the background lower in contrast and more muted than the foreground.", "Use atmospheric perspective: distant objects have lighter values and cooler hues.", "Draw an isometric cube with 2:1 pixel lines, then build a room from stacked cubes.", "Add parallax layers of different widths so they can move at different speeds in a game."],
+      "drills": ["Make a 320 by 180 landscape with three depth layers and a limited palette of 16 colours.", "Draw an isometric room of 10 objects on a 2:1 grid."],
+      "mastery": "You can make a 320 by 180 scene with three clearly separated depth layers and an isometric object set that lines up on a 2:1 grid.",
+      "mistakes": ["Background with the same contrast as the foreground.", "Isometric lines that are not exactly 2:1.", "Too many palettes in one scene.", "No light source in the scene."]
+    },
+    {
+      "id": "game-integration", "name": "Sprite Sheets & Game Engine Integration", "tier": 4, "requires": ["walk-cycle", "tilesets-environments"], "hours": 14,
+      "summary": "Art only matters when it works in a game. You need clean sprite sheets, consistent pivots and tile settings that stay crisp in an engine.",
+      "steps": ["Export animations as sprite sheets with fixed frame sizes and a data file for the tag names and timings.", "Import into an engine such as Godot, Unity or GameMaker with filtering set to nearest and pixel snapping on.", "Set a native resolution like 320 by 180 and scale in whole numbers to the window.", "Set a consistent pivot point at the character's feet so animations do not jitter in place."],
+      "drills": ["Import a four-animation character into an engine and make it walk and idle on a tile map.", "Fix a deliberately broken import with blurred sprites and a shaking pivot."],
+      "mastery": "You can take a character from your editor to a playable scene with crisp scaling, correct timing and no jitter in under an hour.",
+      "mistakes": ["Leaving texture filtering on linear.", "Trimming each frame so the character drifts.", "Non-integer window scaling.", "Frame sizes that change between animations."]
+    },
+    {
+      "id": "style-cohesion", "name": "Art Direction & Style Consistency", "tier": 4, "requires": ["scenes-perspective", "character-sprites"], "hours": 14,
+      "summary": "A whole game or series needs one look. Setting rules for outlines, palette, resolution and shading keeps assets from many days of work in harmony.",
+      "steps": ["Write a one-page style guide with the palette, outline rule, light direction, sprite sizes and pixel density.", "Collect a reference board and name three works whose look you are aiming for.", "Review all your assets side by side at actual size, and fix any that break the rules.", "Create a template file with the palette loaded, grid sizes set and layers named, for every new asset."],
+      "drills": ["Make a style guide and then draw 6 assets for a made-up game that follow it.", "Place assets from three different sessions side by side and fix any that look out of place."],
+      "mastery": "You have a style guide and a set of at least 12 assets that a stranger cannot tell were drawn in different sessions.",
+      "mistakes": ["Mixing pixel densities, like a 32-pixel hero beside 64-pixel scenery pixels.", "Changing the palette mid-project.", "Starting without any references.", "Not saving a template."]
+    },
+    {
+      "id": "advanced-technique", "name": "Advanced Rendering: Lighting, Materials & Colour Theory", "tier": 4, "requires": ["dithering-texture", "scenes-perspective"], "hours": 14,
+      "summary": "Go beyond flat shading: rim light, reflected light, material rendering for metal, glass and fabric, and strong colour mood.",
+      "steps": ["Render materials: metal with hard contrast and sharp highlights, cloth with soft folds, glass with a bright edge.", "Add coloured light such as a warm lamp against a cool night, using ramps that shift hue toward the light colour.", "Use a rim light on the edge opposite the main light for separation from the background.", "Limit yourself to 12 colours for a full scene, and use value structure with a greyscale check."],
+      "drills": ["Render the same sphere in metal, wood, glass and cloth in 32 by 32 each.", "Paint a night scene lit by a lantern with 12 colours."],
+      "mastery": "You can render at least four different materials convincingly and a colour-lit scene that still reads in greyscale.",
+      "mistakes": ["Same highlight for every material.", "Coloured light done with an overlay instead of ramps.", "Poor value structure hidden by bright colours.", "Over-rendering small sprites."]
+    },
+    {
+      "id": "original-project", "name": "Complete an Original Pixel Art Project", "tier": 4, "requires": ["game-integration", "style-cohesion"], "hours": 40,
+      "summary": "Finish something. A complete asset pack, a game jam entry or an animated scene proves the skill and teaches planning and scope.",
+      "steps": ["Scope a project you can finish in 2 to 4 weeks, such as a 20-sprite pack, a one-room game or a looping animated scene.", "List all assets, order them by priority and make the core ones first.", "Draw to your style guide and review progress at actual size every few days.", "Publish the result on a platform such as itch.io with screenshots, a GIF and a clear licence."],
+      "drills": ["Enter a 48-hour game jam as the artist or finish a small 20-sprite pack on a deadline.", "Post a work-in-progress each week for three weeks and respond to feedback."],
+      "mastery": "You have published a finished pixel art project with at least 20 assets or a game-jam entry, with a clear licence and screenshots.",
+      "mistakes": ["Scoping a huge project.", "Polishing one asset for weeks.", "Publishing with no licence.", "Not asking for feedback until it is finished."]
+    },
+    {
+      "id": "large-scale-animation", "name": "Large-Scale Pixel Animation & Cutscenes", "tier": 5, "requires": ["original-project", "animation-effects", "advanced-technique"], "hours": 60,
+      "summary": "Make cinematic pixel animation: large detailed sprites, camera moves, layered backgrounds and timing that carries emotion.",
+      "steps": ["Storyboard a 20 to 30 second scene with shot lengths and camera moves, such as a slow pan or a parallax push.", "Draw character animations on 2s or 3s with hold frames, and use smears and anticipation to keep them lively.", "Layer backgrounds, foreground effects and light in separate tracks, and render a final export at an integer scale.", "Add sound and music, and test the finished loop in a video player at full screen."],
+      "drills": ["Make a 10-second animated loop at 640 by 360 with at least three parallax layers.", "Animate a 30-frame character emotion shot, such as a reaction to a surprise."],
+      "mastery": "You have finished a 20-second pixel animation with a camera move, layered parallax and character acting that you can show publicly.",
+      "mistakes": ["Animating every frame on 1s.", "Camera moves with non-integer scrolling that shimmer.", "Layers with different pixel sizes.", "Skipping the storyboard."]
+    },
+    {
+      "id": "teach-sell-pixel", "name": "Commissions, Teaching & Community", "tier": 5, "requires": ["original-project", "style-cohesion"], "hours": 30,
+      "summary": "Turn your skill into income or influence: sell assets, take commissions, write tutorials and share what you know.",
+      "steps": ["Build a portfolio of 6 to 10 best pieces and a clear price list for sprites, tiles and animations.", "Take commissions with a short contract that states the number of revisions, the usage licence and the delivery format.", "Release an asset pack with a clear licence on a marketplace, and listing the file formats it includes.", "Write or record a tutorial on a technique, such as dithering or walk cycles, and answer questions from learners."],
+      "drills": ["Quote and deliver one small commission with a written agreement.", "Publish a tutorial with a downloadable palette and a practice file."],
+      "mastery": "You have completed at least three commissions or released a paid asset pack, and published a tutorial that others have used.",
+      "mistakes": ["Underpricing by the pixel rather than by the hours.", "No licence terms.", "Taking unlimited revisions.", "Copying fan art without permission and selling it."]
+    }
+  ]
+}

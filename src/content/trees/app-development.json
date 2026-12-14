@@ -1,0 +1,165 @@
+{
+  "hobby": "app-development",
+  "nodes": [
+    {
+      "id": "app-idea-scope", "name": "Idea and Scope", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Most first apps fail because they are too big. Choosing one small problem and a tiny feature set gives you something you can actually finish.",
+      "steps": ["Write one sentence describing who the app is for and the single problem it solves for them.", "List every feature you can think of, then cross out everything except the three that make the app useful.", "Look at five similar apps in the store and note what they do well and what reviewers complain about.", "Choose a platform, iOS, Android or cross-platform, based on your own phone and the audience you want."],
+      "drills": ["Write a one page spec for a habit tracker or a unit converter, with three features only.", "Sketch the main screen on paper in under 10 minutes and ask a friend what they think it does."],
+      "mastery": "You can show a one page spec with a single audience, three core features and a stated reason for the chosen platform.",
+      "mistakes": ["Planning a social network as a first project.", "Adding features before the core one works.", "Skipping research on existing apps."]
+    },
+    {
+      "id": "dev-environment-setup", "name": "Development Environment", "tier": 1, "requires": ["app-idea-scope"], "hours": 6,
+      "summary": "A working toolchain lets you run code on a simulator and a real phone. Setup is often the hardest hour, so do it carefully once.",
+      "steps": ["Install Xcode on a Mac for iOS, or Android Studio on Windows, Mac or Linux for Android, or Flutter or React Native for both.", "Create a Hello World project and run it on the emulator, then on a real device through USB or wireless debugging.", "Put the project under Git version control and push it to GitHub, with a sensible .gitignore.", "Learn how to read build errors, and search the exact message with the framework name."],
+      "drills": ["Create and run three fresh projects on a simulator and a real phone, changing the title text each time.", "Make five Git commits with clear messages, then revert one of them."],
+      "mastery": "You can create a new project, run it on a physical phone and commit it to a Git remote in under 15 minutes.",
+      "mistakes": ["Following three different setup guides at once.", "Committing secrets or build folders to Git.", "Testing only in the simulator."]
+    },
+    {
+      "id": "language-fundamentals", "name": "Language Fundamentals", "tier": 1, "requires": ["dev-environment-setup"], "hours": 25,
+      "summary": "You need fluent basics in one language such as Swift, Kotlin, Dart or TypeScript. Variables, functions, collections and types are the vocabulary of every app.",
+      "steps": ["Work through an official tutorial, such as Swift Tour, Kotlin Koans, Dart codelabs or the React Native docs.", "Practise variables, conditions, loops, functions, arrays and dictionaries on small text-based exercises.", "Learn optionals or null safety, which prevent the most common crash in your language.", "Read error messages carefully and fix one bug at a time using the debugger and print statements."],
+      "drills": ["Solve 20 small coding exercises on a site such as Exercism, one per sitting.", "Write a command line todo list that stores items in an array and prints them."],
+      "mastery": "You can write a 100 line program with functions, collections and null handling that runs without crashing.",
+      "mistakes": ["Copying code without understanding it.", "Ignoring null safety warnings.", "Switching languages every week."]
+    },
+    {
+      "id": "ui-basics", "name": "Building Screens", "tier": 1, "requires": ["language-fundamentals"], "hours": 15,
+      "summary": "Screens are built from views, layouts and controls. Learning a declarative framework such as SwiftUI, Jetpack Compose or Flutter gives you fast results.",
+      "steps": ["Build a screen with text, an image, a button and a text field, using stacks or rows and columns for layout.", "Make a list screen that shows 20 items from an array and a detail screen reached by tapping one.", "Respond to a button tap by changing state, and see the interface update automatically.", "Test the layout on a small phone, a large phone and in landscape."],
+      "drills": ["Rebuild the layout of a simple app screen from a screenshot, within 90 minutes.", "Build a counter app with increment, decrement and reset buttons that updates on every tap."],
+      "mastery": "You can build a two screen app with a list, a detail view and a working button, which renders correctly on two device sizes.",
+      "mistakes": ["Hard-coding sizes that break on small phones.", "Putting all views in one giant file.", "Ignoring landscape and text size changes."]
+    },
+    {
+      "id": "design-guidelines", "name": "Platform Design Guidelines", "tier": 1, "requires": ["app-idea-scope"], "hours": 6,
+      "summary": "Apple's Human Interface Guidelines and Google's Material Design capture what users expect. Following them makes an app feel familiar.",
+      "steps": ["Read the first sections on layout, navigation and typography of the guidelines for your platform.", "Use standard components such as tab bars, navigation stacks and sheets rather than inventing your own.", "Make tap targets at least 44 by 44 points on iOS or 48 by 48 dp on Android.", "Check contrast and use system fonts so Dynamic Type and dark mode work."],
+      "drills": ["Audit three popular apps and list which standard patterns they use for navigation.", "Check your own screens at the largest text size and in dark mode and fix the problems."],
+      "mastery": "You can show a screen that uses standard navigation, 44 point targets and works in dark mode and at large text sizes.",
+      "mistakes": ["Hiding key actions behind unfamiliar gestures.", "Using tiny text and low contrast.", "Ignoring dark mode."]
+    },
+    {
+      "id": "state-and-data-flow", "name": "State and Data Flow", "tier": 2, "requires": ["ui-basics"], "hours": 15,
+      "summary": "State is the data that changes in your app and drives what is on screen. A clear data flow stops bugs where the screen and the data disagree.",
+      "steps": ["Identify the single source of truth for each piece of data, and pass it down to child views.", "Use your framework's tools, such as State and Observable in SwiftUI, ViewModel in Android or Riverpod in Flutter.", "Separate the model, the view and the logic that connects them, using MVVM or a similar pattern.", "Write down what happens on each user action, from tap to state change to redraw."],
+      "drills": ["Refactor a one file app into a model, a view model and views, with no behaviour change.", "Build a shopping list where adding, checking and deleting items update two screens at once."],
+      "mastery": "You can build a multi-screen app where changes on one screen update another without duplicate copies of the data.",
+      "mistakes": ["Keeping the same data in two places.", "Placing network calls directly inside views.", "Mutating state from background threads."]
+    },
+    {
+      "id": "navigation-and-forms", "name": "Navigation and Forms", "tier": 2, "requires": ["state-and-data-flow", "design-guidelines"], "hours": 12,
+      "summary": "Real apps have tabs, stacks, modals and forms. Handling input and validation cleanly is a large part of everyday app work.",
+      "steps": ["Build a tab bar with three sections, each with its own navigation stack and a detail screen.", "Make a form with text fields, pickers, toggles and a date picker, with the keyboard type set correctly.", "Validate input as the user types and show a clear, specific error beside each field.", "Handle the keyboard so that fields are not covered, and dismiss it on tap outside."],
+      "drills": ["Build a sign-up form with five fields and inline validation that shows errors in under 300 milliseconds.", "Add deep links from a notification-like button to a specific detail screen."],
+      "mastery": "You can build a tabbed app with a validated form, keyboard handling and back navigation that works every time.",
+      "mistakes": ["Showing generic errors such as 'invalid input'.", "Letting the keyboard cover the submit button.", "Breaking the back gesture with custom navigation."]
+    },
+    {
+      "id": "local-storage", "name": "Local Storage and Persistence", "tier": 2, "requires": ["state-and-data-flow"], "hours": 12,
+      "summary": "Apps must remember data between launches. Choosing between simple settings, files and a database depends on how much structure the data has.",
+      "steps": ["Store simple settings with UserDefaults, SharedPreferences or DataStore, and never store passwords there.", "Use SwiftData, Core Data, Room or SQLite for structured lists, with a model for each entity.", "Learn migrations, so that adding a field in version 2 does not delete the user's version 1 data.", "Store secrets such as tokens in the Keychain or Android Keystore instead of plain files."],
+      "drills": ["Add persistence to a todo app and verify items remain after killing and relaunching the app 5 times.", "Add a new field to your data model and write a migration that keeps old data."],
+      "mastery": "You can build an app that keeps 500 records across launches and survives a model update without data loss.",
+      "mistakes": ["Saving tokens in plain preferences.", "Changing the data model without a migration.", "Loading every record into memory at once."]
+    },
+    {
+      "id": "networking-apis", "name": "Networking and APIs", "tier": 2, "requires": ["state-and-data-flow", "language-fundamentals"], "hours": 15,
+      "summary": "Most apps talk to a server. Learning HTTP, JSON and async code lets you fetch, show and send live data.",
+      "steps": ["Call a public REST API, such as a weather or a movie database API, and decode the JSON into your own model types.", "Use async and await, or coroutines, so the interface never freezes while waiting for a response.", "Show loading, success and error states on every screen that depends on the network.", "Keep API keys out of the source code, and read about rate limits and caching headers."],
+      "drills": ["Build a screen that loads 20 items from an API and shows a spinner, a list and a retry button on failure.", "Test the app in airplane mode and with a slow connection, and fix every blank screen."],
+      "mastery": "You can build a networked screen that handles loading, empty, error and offline states, without blocking the main thread.",
+      "mistakes": ["Blocking the main thread on a request.", "Committing API keys to a public repository.", "Assuming the network always works."]
+    },
+    {
+      "id": "debugging-testing", "name": "Debugging and Testing", "tier": 2, "requires": ["navigation-and-forms", "local-storage"], "hours": 12,
+      "summary": "Good developers find bugs fast. Breakpoints, logs, unit tests and UI tests catch problems before users do.",
+      "steps": ["Use breakpoints, the variables view and step-through to follow a bug, instead of adding random print statements.", "Write unit tests for logic such as price calculations, validation and parsing, with clear names for each case.", "Write a UI test that taps through one critical flow, such as sign-up or checkout.", "Use the memory and performance profiler to spot leaks and slow screens."],
+      "drills": ["Write 15 unit tests for your view model and measure the percentage covered.", "Find and fix three deliberate bugs that a friend introduces into your project."],
+      "mastery": "You can write unit tests for core logic that all pass, and track down a seeded bug with a debugger in under 15 minutes.",
+      "mistakes": ["Testing only the happy path.", "Fixing symptoms without finding the cause.", "Leaving failing tests ignored."]
+    },
+    {
+      "id": "architecture-patterns", "name": "Architecture and Clean Code", "tier": 3, "requires": ["networking-apis", "debugging-testing"], "hours": 20,
+      "summary": "As apps grow, structure decides whether they stay maintainable. Layers, dependency injection and small units make change cheap.",
+      "steps": ["Split the app into UI, domain and data layers, with repositories that hide where data comes from.", "Use dependency injection so a view model can receive a fake repository in tests.", "Keep functions short, name things clearly and remove duplicated code in a regular refactor session.", "Read about Clean Architecture or MVI and apply one idea at a time to an existing app."],
+      "drills": ["Refactor a 1000 line project into three layers and keep all tests green.", "Replace a real network client with a fake one and test a view model without internet."],
+      "mastery": "You can show a project with separate layers, injected dependencies and unit tests that run without a network or device.",
+      "mistakes": ["Over-engineering a tiny app with five layers.", "Letting views call the database directly.", "Refactoring without tests as a safety net."]
+    },
+    {
+      "id": "backend-and-auth", "name": "Backend, Accounts and Sync", "tier": 3, "requires": ["networking-apis", "local-storage"], "hours": 20,
+      "summary": "User accounts and synced data need a backend. Services such as Firebase, Supabase or CloudKit let you add them without running servers.",
+      "steps": ["Choose a backend service, then set up authentication with email, Sign in with Apple or Google, using their official SDKs.", "Store user data in a cloud database with security rules, so each user can only read and write their own records.", "Sync local and remote data, and decide how to handle conflicts when two devices edit the same item.", "Never trust the client alone, and validate important actions on the server side."],
+      "drills": ["Add sign-in to a todo app, and sync items across two phones within 5 seconds.", "Write security rules, then try to read another user's data and confirm it is refused."],
+      "mastery": "You can build an app with sign in and cloud sync, where security rules block access to another user's data in a test.",
+      "mistakes": ["Leaving database rules open to everyone.", "Storing passwords yourself instead of using a trusted auth service.", "Ignoring sync conflicts."]
+    },
+    {
+      "id": "performance-accessibility", "name": "Performance and Accessibility", "tier": 3, "requires": ["architecture-patterns"], "hours": 15,
+      "summary": "A fast, usable app respects every user, including those who use screen readers or older phones. These qualities often decide store ratings.",
+      "steps": ["Profile launch time and scrolling, aiming for a cold start under 2 seconds and smooth 60 frames per second lists.", "Load images lazily and at the display size, and cache results where it makes sense.", "Add accessibility labels and test the app with VoiceOver or TalkBack, with every control reachable and described.", "Support Dynamic Type, reduced motion and sufficient contrast of at least 4.5 to 1 for text."],
+      "drills": ["Use the profiler to find the slowest screen and cut its load time by a third.", "Navigate your whole app with VoiceOver or TalkBack with the screen off."],
+      "mastery": "You can complete every main flow with a screen reader and show a cold start under 2 seconds on an older phone.",
+      "mistakes": ["Loading full-size images into small thumbnails.", "Leaving unlabeled icon buttons.", "Testing performance only on the newest phone."]
+    },
+    {
+      "id": "privacy-security", "name": "Privacy and Security", "tier": 3, "requires": ["backend-and-auth"], "hours": 12,
+      "summary": "App stores and laws require you to respect user data. Collecting less, protecting what you keep and explaining it plainly builds trust.",
+      "steps": ["List every piece of data you collect and why, and drop anything you do not need.", "Request permissions such as location or camera only when needed, with a clear reason string.", "Use HTTPS only, secure token storage and certificate checks, and review your dependencies for known issues.", "Write a privacy policy that matches reality, and fill in the store's privacy labels or Data Safety form honestly."],
+      "drills": ["Draw a data map of what your app stores and sends, then remove one unnecessary item.", "Test what happens if the user denies each permission, and ensure the app still works."],
+      "mastery": "You can show a data map, a matching privacy policy and an app that works gracefully when each permission is denied.",
+      "mistakes": ["Asking for all permissions at first launch.", "Copying a privacy policy that does not match the app.", "Logging personal data in plain text."]
+    },
+    {
+      "id": "release-pipeline", "name": "Release and Store Submission", "tier": 4, "requires": ["performance-accessibility", "privacy-security"], "hours": 20,
+      "summary": "Shipping means signing, beta testing and passing store review. Knowing the process avoids long delays and rejections.",
+      "steps": ["Enrol in the Apple Developer Program or Google Play Console and set up signing certificates or keystores, backed up safely.", "Distribute builds to testers with TestFlight or Play internal testing, and collect crash reports.", "Prepare store listing assets, including screenshots, a short description, keywords, an icon and a privacy policy URL.", "Read the review guidelines, submit, and respond to any rejection with a precise fix."],
+      "drills": ["Ship three beta builds to five testers and fix the top crash from their reports.", "Check your submission against the store guidelines line by line before you press submit."],
+      "mastery": "You can take an app from a release build to a live store listing, passing review with no more than one rejection.",
+      "mistakes": ["Losing the signing key with no backup.", "Submitting with placeholder text or broken links.", "Ignoring beta crash reports."]
+    },
+    {
+      "id": "ci-cd-automation", "name": "Automation and CI/CD", "tier": 4, "requires": ["release-pipeline", "architecture-patterns"], "hours": 15,
+      "summary": "Automating builds, tests and releases removes human error. A pipeline lets you ship small updates often and safely.",
+      "steps": ["Set up a CI service such as GitHub Actions, Bitrise or Codemagic to build and run tests on every pull request.", "Automate version numbers and build numbers so each release is unique and traceable.", "Add a lint step and a code review rule, and block merges that fail tests.", "Automate uploads to TestFlight or Play internal testing from a tagged commit."],
+      "drills": ["Build a pipeline that runs all tests in under 10 minutes on every push.", "Release a patch version from a tag with a single command or button."],
+      "mastery": "You can show a pipeline that builds, tests and uploads a beta build from a Git tag with no manual steps.",
+      "mistakes": ["Committing signing keys into the repository.", "Letting the test suite grow so slow nobody runs it.", "Skipping code review on solo projects."]
+    },
+    {
+      "id": "analytics-and-iteration", "name": "Analytics and Iteration", "tier": 4, "requires": ["release-pipeline"], "hours": 15,
+      "summary": "After launch, data and feedback guide what to build next. Responsible analytics and fast iteration keep an app improving.",
+      "steps": ["Add crash reporting such as Crashlytics or Sentry and watch the crash-free rate, aiming for above 99 percent.", "Track a small set of events for the key flow, such as sign-up, first action and return after 7 days, and respect consent.", "Read store reviews weekly and tag them as bug, feature request or praise.", "Run one small experiment, such as a new onboarding screen, and compare retention before and after."],
+      "drills": ["Define three metrics for your app and check them weekly for a month.", "Reply to ten store reviews with specific, polite answers."],
+      "mastery": "You can show a month of crash and retention data and one change you made that improved a metric.",
+      "mistakes": ["Tracking everything and learning nothing.", "Ignoring consent rules for analytics.", "Changing three things at once and not knowing what worked."]
+    },
+    {
+      "id": "monetisation-models", "name": "Monetisation and App Business", "tier": 4, "requires": ["analytics-and-iteration", "privacy-security"], "hours": 15,
+      "summary": "Paid apps, subscriptions, ads and in-app purchases each suit different products. The right model respects users and covers costs.",
+      "steps": ["Compare one time purchase, subscription, freemium and ad-supported models for your kind of app.", "Implement purchases with StoreKit or Google Play Billing, or a service such as RevenueCat, and test with sandbox accounts.", "Offer a clear restore purchases option, and show price and renewal terms before payment.", "Track revenue, refunds and store fees, and learn your tax duties, such as store commission and local VAT or sales tax."],
+      "drills": ["Make a sandbox purchase flow and test buy, cancel, restore and refund cases.", "Build a simple model with price, cost and fee to see how many users you need to break even."],
+      "mastery": "You can show a working in-app purchase flow tested in a sandbox with restore support, plus a break-even calculation.",
+      "mistakes": ["Hiding subscription terms.", "Forgetting a restore purchases button.", "Setting prices without counting store fees."]
+    },
+    {
+      "id": "published-app-success", "name": "Ship and Maintain a Real App", "tier": 5, "requires": ["ci-cd-automation", "monetisation-models", "analytics-and-iteration"], "hours": 60,
+      "summary": "A published, maintained app used by real people is the mark of a developer. It requires updates, support and responding to platform changes.",
+      "steps": ["Release the app publicly and reach at least 100 real users beyond friends and family, through a launch post and communities.", "Respond to support emails and reviews within 48 hours, and keep a public changelog.", "Update for each new OS release in beta, and fix deprecations before the autumn release.", "Hold a monthly maintenance session for dependencies, security updates and crash fixes."],
+      "drills": ["Ship one update every month for six months with a changelog.", "Test your app on the new OS beta each summer and fix the top three issues."],
+      "mastery": "You can show a live app with at least 100 users, a crash-free rate above 99 percent and six months of updates.",
+      "mistakes": ["Abandoning the app after launch.", "Ignoring OS beta season.", "Taking support emails personally and replying late."]
+    },
+    {
+      "id": "teach-open-source-app", "name": "Open Source and Teaching", "tier": 5, "requires": ["architecture-patterns", "ci-cd-automation", "performance-accessibility"], "hours": 30,
+      "summary": "Contributing to open source and teaching show deep understanding. Explaining your decisions to others exposes gaps and builds a reputation.",
+      "steps": ["Pick an open source library you use and fix a documented bug, following the contribution guide and tests.", "Open source a small part of your own app, with a licence, a README, tests and a clear build guide.", "Write a technical article or give a talk about a problem you solved, with code and measurements.", "Mentor a beginner through their first app by reviewing their pull requests for a month."],
+      "drills": ["Submit one pull request to an open source project and respond to every review comment.", "Give a 15 minute talk at a meetup or record it, and gather feedback from five viewers."],
+      "mastery": "You can show a merged open source contribution and a published talk or article, plus a mentee who has shipped their first app.",
+      "mistakes": ["Opening a pull request without reading the contribution guide.", "Open sourcing code with no licence.", "Teaching tools without teaching the reasons for them."]
+    }
+  ]
+}

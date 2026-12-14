@@ -1,0 +1,149 @@
+{
+  "hobby": "arduino",
+  "nodes": [
+    {
+      "id": "ide-blink", "name": "IDE Setup & Blink", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Install the Arduino IDE, connect a board and upload your first program, the classic Blink sketch.",
+      "steps": ["Install the Arduino IDE, plug in your board by USB and select the correct board and port under Tools.", "Open File > Examples > Basics > Blink and click Upload.", "Change the delay values and re-upload to see the LED timing change.", "Read the Serial Monitor output of a simple Serial.println sketch to confirm communication."],
+      "drills": ["Make the LED blink in an SOS pattern: 3 short, 3 long, 3 short.", "Upload 5 different example sketches and note what each one does."],
+      "mastery": "You can upload a modified sketch from scratch and explain what setup() and loop() each do.",
+      "mistakes": ["Selecting the wrong board or port and getting upload errors.", "Using a charge-only USB cable.", "Forgetting a semicolon at the end of a line."]
+    },
+    {
+      "id": "board-basics", "name": "Board Anatomy & Power", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Know what the pins, power rails and limits on your board are so you do not damage it.",
+      "steps": ["Identify digital pins, analog inputs A0 to A5, 5V, 3.3V, GND and VIN on an Uno.", "Learn the maximum of 20 mA recommended per pin and 40 mA absolute per pin.", "Understand USB power versus an external supply of 7 to 12 V on the barrel jack.", "Find the PWM pins marked with a tilde on your board."],
+      "drills": ["Label a printed pinout diagram from memory.", "Calculate the current when an LED with a 220 ohm resistor runs on 5 V."],
+      "mastery": "You can state each pin type and the current limits without looking, and identify which pins support PWM.",
+      "mistakes": ["Drawing too much current from a single pin.", "Applying more than 5 V to an Uno input pin.", "Powering motors from the 5V pin."]
+    },
+    {
+      "id": "digital-io", "name": "Digital Input & Output", "tier": 1, "requires": ["ide-blink", "board-basics"], "hours": 3,
+      "summary": "Read buttons and switch LEDs on and off using pinMode, digitalRead and digitalWrite.",
+      "steps": ["Wire a push button with a 10k pull-down resistor, or use INPUT_PULLUP with no external resistor.", "Read the button with digitalRead and print its state to the Serial Monitor.", "Make the button toggle an LED on each press, not just while held.", "Use constants and descriptive names for pins instead of bare numbers."],
+      "drills": ["Build a 3 LED chaser that advances one step per button press.", "Write a program that counts presses and prints the total."],
+      "mastery": "You can build a button-toggled LED that never misses or double counts a press in 50 presses.",
+      "mistakes": ["Leaving a button input floating.", "Detecting held state instead of press edges.", "Forgetting pinMode."]
+    },
+    {
+      "id": "analog-pwm", "name": "Analog Input & PWM", "tier": 1, "requires": ["digital-io"], "hours": 3,
+      "summary": "Read varying voltages with analogRead and fade LEDs with analogWrite, bridging the digital and analog worlds.",
+      "steps": ["Wire a potentiometer to A0 and read values from 0 to 1023.", "Use map() to scale the reading to 0 to 255 and control LED brightness with analogWrite.", "Understand that PWM switches a pin quickly and the duty cycle sets average power.", "Read a photoresistor in a voltage divider and print the light level."],
+      "drills": ["Fade an LED up and down smoothly in a loop over 2 seconds.", "Build a night light that brightens as the room gets darker."],
+      "mastery": "You can control an LED's brightness from a potentiometer smoothly across the full range, with no flicker.",
+      "mistakes": ["Expecting analogWrite to give a true analog voltage.", "Using analogWrite on a non-PWM pin.", "Skipping the divider resistor on a photoresistor."]
+    },
+    {
+      "id": "serial-debugging", "name": "Serial Output & Debugging", "tier": 1, "requires": ["ide-blink"], "hours": 2,
+      "summary": "Use the Serial Monitor and Plotter to see what your program is doing and track down bugs.",
+      "steps": ["Start Serial with Serial.begin(9600) and match the baud rate in the monitor.", "Print labelled variable values at key points in your code.", "Use the Serial Plotter to graph a sensor over time.", "Remove or disable debug prints when finishing so they do not slow the code."],
+      "drills": ["Print and graph a potentiometer reading for 1 minute.", "Introduce 3 bugs in a working sketch and find each using only printed values."],
+      "mastery": "You can locate a deliberately planted logic bug in a 40 line sketch in under 10 minutes using prints alone.",
+      "mistakes": ["Mismatched baud rates showing garbage characters.", "Printing inside a tight loop so the monitor floods.", "Debugging by random changes."]
+    },
+    {
+      "id": "control-flow-functions", "name": "Control Flow, Arrays & Functions", "tier": 2, "requires": ["digital-io", "serial-debugging"], "hours": 8,
+      "summary": "Structure larger programs with if statements, loops, arrays and your own functions.",
+      "steps": ["Use if, else and switch to respond to different sensor ranges.", "Store LED pins in an array and loop through them with a for loop.", "Write functions with parameters and return values, such as readTemperature().", "Understand variable scope and data types: int, long, float, byte and boolean."],
+      "drills": ["Make a 6 LED bar graph that shows a potentiometer's level using an array and a loop.", "Refactor a 60 line sketch into 4 named functions."],
+      "mastery": "You can build a sketch of 100 lines or more that uses arrays and at least 3 functions, with clear names and no repeated blocks.",
+      "mistakes": ["Overflowing an int with big numbers.", "Copying the same code block many times instead of a function.", "Using = instead of == in a comparison."]
+    },
+    {
+      "id": "non-blocking-timing", "name": "Timing with millis()", "tier": 2, "requires": ["control-flow-functions"], "hours": 6,
+      "summary": "Replace delay() with millis() so your board can blink, read and respond at once.",
+      "steps": ["Store the last event time in an unsigned long and compare it against millis().", "Blink an LED every 500 ms while reading a button without any delay() calls.", "Run three independent timers: a fast blink, a slow blink and a sensor read every second.", "Understand that millis() overflows after about 49 days and unsigned subtraction handles it."],
+      "drills": ["Run 3 LEDs at 200, 500 and 1000 ms with no delay() while a button stays responsive.", "Add button debouncing with a 30 ms millis() check."],
+      "mastery": "You can run four timed tasks at once with the button responding in under 20 ms.",
+      "mistakes": ["Using int for time and overflowing at 32 seconds.", "Resetting the timer with a wrong comparison.", "Leaving long delay() calls in the loop."]
+    },
+    {
+      "id": "sensors-actuators", "name": "Common Sensors & Actuators", "tier": 2, "requires": ["analog-pwm", "control-flow-functions"], "hours": 10,
+      "summary": "Connect real-world parts: temperature, distance, servos, buzzers and relays.",
+      "steps": ["Read a TMP36 or DHT11 and convert the output to degrees Celsius.", "Measure distance with an HC-SR04 ultrasonic sensor using pulseIn.", "Sweep a servo with the Servo library, powering it from an external supply if it jitters.", "Switch a higher power load with a relay or transistor module and a flyback diode."],
+      "drills": ["Build a parking sensor that beeps faster as an object gets closer.", "Make a servo point to an angle set by a potentiometer."],
+      "mastery": "You can wire and read 4 different sensor types and produce accurate calibrated output for each.",
+      "mistakes": ["Powering servos from the board 5V pin.", "Skipping flyback diodes on inductive loads.", "Trusting an uncalibrated sensor reading."]
+    },
+    {
+      "id": "libraries", "name": "Libraries & Displays", "tier": 2, "requires": ["sensors-actuators"], "hours": 8,
+      "summary": "Use community libraries to drive LCD, OLED and LED strip displays instead of writing everything yourself.",
+      "steps": ["Install libraries through the Library Manager and read the included examples.", "Drive a 16x2 I2C LCD and print live sensor values.", "Use an SSD1306 OLED with the Adafruit GFX library to draw text and shapes.", "Control a WS2812 LED strip with FastLED or NeoPixel, limiting brightness to keep current in check."],
+      "drills": ["Make a display that shows temperature, humidity and uptime, updating once per second.", "Animate a 30 LED strip with a moving rainbow at limited brightness."],
+      "mastery": "You can make a three-value live dashboard on an OLED that updates with no flicker.",
+      "mistakes": ["Running a long LED strip from USB power alone.", "Mixing up I2C addresses.", "Redrawing the whole display every loop."]
+    },
+    {
+      "id": "communication-protocols", "name": "I2C, SPI & Serial Protocols", "tier": 3, "requires": ["libraries", "non-blocking-timing"], "hours": 14,
+      "summary": "Talk to chips and other boards using the main wired protocols, and read their datasheets.",
+      "steps": ["Scan the I2C bus with a scanner sketch and identify each device address.", "Read and write raw registers on an I2C sensor using the Wire library.", "Use SPI to talk to an SD card module and log data to a CSV file.", "Send data between two boards over serial and design a simple message format with a checksum."],
+      "drills": ["Log temperature to an SD card every 10 seconds for an hour and open it in a spreadsheet.", "Build a two-board system where one sends commands and the other replies."],
+      "mastery": "You can interface a new I2C or SPI chip using only its datasheet and get valid readings.",
+      "mistakes": ["Forgetting I2C pull-up resistors on bare chips.", "Mixing 3.3 V and 5 V devices on one bus.", "Not checking return values for failed reads."]
+    },
+    {
+      "id": "interrupts-power", "name": "Interrupts & Low Power", "tier": 3, "requires": ["non-blocking-timing", "communication-protocols"], "hours": 12,
+      "summary": "React to events instantly with interrupts and make projects last on batteries.",
+      "steps": ["Attach an interrupt to pin 2 or 3 with attachInterrupt and keep the handler very short.", "Declare shared variables volatile and copy them safely in the main loop.", "Use the sleep modes in the LowPower library to drop idle current to the microamp range.", "Measure real current draw with a multimeter in series and estimate battery life."],
+      "drills": ["Count pulses from a flow or wheel sensor with an interrupt and display the rate.", "Run a logger from 2 AA batteries and calculate expected runtime from measured current."],
+      "mastery": "You can build a battery logger with measured average current under 1 mA and a documented battery life estimate.",
+      "mistakes": ["Calling delay or Serial inside an interrupt handler.", "Forgetting volatile on shared variables.", "Leaving power LEDs on in a low power design."]
+    },
+    {
+      "id": "state-machines", "name": "State Machines & Clean Code", "tier": 3, "requires": ["non-blocking-timing", "control-flow-functions"], "hours": 12,
+      "summary": "Organise complex behaviour into clear states and transitions so large projects stay readable.",
+      "steps": ["Define the states with an enum, such as IDLE, RUNNING, ALARM.", "Write a switch statement that handles each state and sets the next state.", "Separate hardware reading, decision logic and output into separate functions.", "Split code into header and source files, or tabs in the IDE, by responsibility."],
+      "drills": ["Build a traffic light with pedestrian button as a state machine.", "Design a washing machine style programme with 5 states and a diagram on paper first."],
+      "mastery": "You can draw a state diagram for a project and implement it so each transition is testable.",
+      "mistakes": ["Using nested if statements that grow unreadable.", "Placing everything in loop().", "Skipping the diagram and coding blind."]
+    },
+    {
+      "id": "wireless-iot", "name": "Wireless & IoT", "tier": 4, "requires": ["communication-protocols", "state-machines"], "hours": 25,
+      "summary": "Connect projects to the network and other devices with Wi-Fi, Bluetooth Low Energy and radio modules, using ESP32 or similar boards.",
+      "steps": ["Get an ESP32 or ESP8266 running in the Arduino IDE and connect it to your Wi-Fi.", "Publish sensor values over MQTT to a broker such as Mosquitto and view them in a dashboard.", "Serve a small web page from the board with a control button.", "Secure the setup: change default credentials, avoid committing Wi-Fi passwords, and use TLS where possible."],
+      "drills": ["Publish temperature to MQTT every 30 seconds and graph a day of data.", "Control an LED from your phone over Bluetooth Low Energy or a local web page."],
+      "mastery": "You can run a networked sensor for 7 days that reconnects automatically after a Wi-Fi drop.",
+      "mistakes": ["Hard-coding passwords in code you share.", "No reconnect logic.", "Exposing a control page to the internet without authentication."]
+    },
+    {
+      "id": "motors-control", "name": "Motors & Closed-Loop Control", "tier": 4, "requires": ["interrupts-power", "state-machines"], "hours": 25,
+      "summary": "Drive DC, stepper and servo motors with proper drivers and use feedback to hold speed or position.",
+      "steps": ["Use an H-bridge driver such as an L298N, TB6612 or DRV8833 to control a DC motor's speed and direction.", "Run a stepper motor with an A4988 driver, set current limit with its potentiometer and use AccelStepper.", "Read a rotary encoder with interrupts to measure speed or position.", "Implement a PID loop to hold a motor at a target speed and tune Kp, Ki and Kd one at a time."],
+      "drills": ["Hold a motor at 100 RPM within 5 percent under changing load.", "Move a stepper to 5 marked positions with an accuracy of 1 step."],
+      "mastery": "You can tune a PID loop so a motor reaches a setpoint with under 10 percent overshoot and settles within 2 seconds.",
+      "mistakes": ["Driving motors with no common ground to the driver.", "Setting the stepper current too high and overheating the driver.", "Changing all PID gains at once."]
+    },
+    {
+      "id": "custom-pcb-shield", "name": "Bare Chips & Custom Boards", "tier": 4, "requires": ["interrupts-power", "communication-protocols"], "hours": 25,
+      "summary": "Move from development boards to your own design using an ATmega328P or similar chip, with a custom board you can reuse.",
+      "steps": ["Build an ATmega328P on a breadboard with a 16 MHz crystal, two 22 pF capacitors and a reset pull-up.", "Burn the bootloader using another Arduino as an ISP programmer.", "Design a small board in KiCad with decoupling, a regulator and a programming header.", "Order a few boards and assemble them, testing power rails before inserting the chip."],
+      "drills": ["Run Blink on a bare chip on a breadboard and measure its idle current.", "Assemble one custom board and test every pin and peripheral."],
+      "mastery": "You can build a working standalone board from a bare chip with documented schematic and test results.",
+      "mistakes": ["Omitting decoupling capacitors, causing random resets.", "Wrong fuse settings that stop the chip clocking.", "Powering up a new board without checking for shorts."]
+    },
+    {
+      "id": "unit-testing-robust", "name": "Reliability & Testing", "tier": 4, "requires": ["state-machines", "wireless-iot"], "hours": 20,
+      "summary": "Make projects that run for months: watchdogs, error handling, input validation and tests.",
+      "steps": ["Enable the watchdog timer so a hung program resets itself.", "Validate every sensor reading against plausible limits and handle failures.", "Write test sketches or use AUnit to check logic functions off the hardware.", "Store settings in EEPROM with a checksum and handle corrupted data."],
+      "drills": ["Run a project for 7 days and log every reset reason.", "Inject faults such as a disconnected sensor and confirm the system degrades safely."],
+      "mastery": "You can run a project unattended for 30 days with logged recovery from at least one injected fault.",
+      "mistakes": ["Assuming sensors never fail.", "Writing EEPROM in a fast loop and wearing it out.", "Having no way to see why a device reset."]
+    },
+    {
+      "id": "advanced-project", "name": "Original Multi-Part System", "tier": 5, "requires": ["wireless-iot", "motors-control", "unit-testing-robust"], "hours": 60,
+      "summary": "Design and finish an original system that combines sensors, control, networking and a custom interface.",
+      "steps": ["Write a requirements list with measurable targets, such as accuracy, battery life and response time.", "Build in stages: test each module alone, then integrate and re-test.", "Add a logging and update path so you can diagnose and improve the system after deployment.", "Run it in real conditions for at least a month and document failures and fixes."],
+      "drills": ["Test every requirement and record pass or fail with measured values.", "Present the system to someone new and have them operate it without your help."],
+      "mastery": "You have a deployed original system that meets its written requirements over a 30 day trial.",
+      "mistakes": ["Integrating everything before testing the parts.", "No documentation of wiring or pin choices.", "Adding features before the core works."]
+    },
+    {
+      "id": "open-source-teaching", "name": "Open Source Library & Teaching", "tier": 5, "requires": ["custom-pcb-shield", "unit-testing-robust"], "hours": 40,
+      "summary": "Share your knowledge by publishing a library or tutorial and helping other makers.",
+      "steps": ["Package reusable code as an Arduino library with library.properties, examples and a clear README.", "Publish it on GitHub, tag releases and submit it to the Arduino Library Manager.", "Answer questions on the Arduino forum or Stack Exchange and review other people's pull requests.", "Run a beginner workshop and refine your materials from feedback."],
+      "drills": ["Write 3 working example sketches for your library and test each on two boards.", "Help 10 learners on a forum with a clear, reproducible explanation."],
+      "mastery": "You have a published library used by others, with documented examples and at least one outside contribution.",
+      "mistakes": ["Releasing without examples.", "Breaking existing users with unannounced changes.", "Replying to beginners with solutions but no explanation."]
+    }
+  ]
+}
