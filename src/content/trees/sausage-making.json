@@ -1,0 +1,117 @@
+{
+  "hobby": "sausage-making",
+  "nodes": [
+    {
+      "id": "sausage-anatomy-ratios", "name": "Meat, Fat & Salt Ratios", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A good fresh sausage is about 70 to 80 percent lean meat, 20 to 30 percent fat and 1.5 to 2 percent salt by weight. Learning these numbers gives you control over juiciness and bind.",
+      "steps": ["Choose pork shoulder, which is naturally about 70/30 lean to fat, as your first meat.", "Weigh the meat and calculate salt at 1.75 percent of the total weight.", "Add seasoning at about 1 to 2 percent of meat weight to begin with, then adjust.", "Keep all your figures in grams in a notebook for repeat batches.", "Avoid lean-only meat such as chicken breast without added fat."],
+      "drills": ["Calculate the salt, pepper and sage weights for 1 kg, 2 kg and 5 kg of pork shoulder.", "Fry a test patty of your mix and adjust salt by 0.25 percent if needed."],
+      "mastery": "You can calculate ingredient weights for any batch size from percentages and produce a test patty that tastes balanced on the first fry.",
+      "mistakes": ["Using meat that is too lean, leading to dry sausage.", "Measuring salt by teaspoon instead of weight.", "Over-seasoning before testing a fried sample."]
+    },
+    {
+      "id": "keeping-everything-cold", "name": "Cold Chain & Sanitation", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Cold meat and fat grind cleanly, while warm fat smears and spoils. Hygiene and temperature control matter more than any recipe.",
+      "steps": ["Cube meat and fat and chill them in the freezer for 30 minutes until stiff but not frozen.", "Chill the grinder head, auger, plate and bowl before starting.", "Keep meat below 4 C in the fridge until it is ground, and below 10 C during mixing.", "Wash all equipment in hot soapy water and sanitise before and after use.", "Wash hands often and keep raw sausage away from ready-to-eat food."],
+      "drills": ["Probe the temperature of ground meat at the plate and aim for below 4 C.", "Run a full chilled grinding session and time how long meat sits out, aiming for under 15 minutes."],
+      "mastery": "You can grind a full batch with the meat never above 4 C at the grinder outlet, and sanitise all equipment afterwards.",
+      "mistakes": ["Grinding at room temperature, smearing the fat.", "Skipping sanitising of the grinder after the previous use.", "Leaving the mix on the counter while you tidy."]
+    },
+    {
+      "id": "grinding-technique", "name": "Grinding Technique", "tier": 1, "requires": ["sausage-anatomy-ratios", "keeping-everything-cold"], "hours": 3,
+      "summary": "Grinding sets the texture of the sausage. Sharp blades and a cold, loosely packed feed produce clean particles that show distinct fat and meat.",
+      "steps": ["Assemble the grinder with the knife blade flat to the plate and tighten the ring snug, not hard.", "Use a coarse 8 mm plate for rustic sausages and a 4.5 mm plate for finer bratwurst-style.", "Feed cubes steadily and let the auger pull them, never forcing with excessive pressure.", "Grind once for coarse sausages and twice for smooth ones, chilling between passes.", "Check for smearing, where fat looks pasty on the plate, and stop if it appears."],
+      "drills": ["Grind 1 kg of pork twice, once with 8 mm and once with 4.5 mm, then compare the cooked textures.", "Spot-check the plate every 500 g and clean any build-up."],
+      "mastery": "You can grind 2 kg of shoulder in under 10 minutes with clearly distinct fat and lean particles and no smearing on the plate.",
+      "mistakes": ["Using a dull blade that mashes the meat.", "Overtightening the ring.", "Stuffing the hopper and forcing meat through."]
+    },
+    {
+      "id": "mixing-and-primary-bind", "name": "Mixing & Primary Bind", "tier": 1, "requires": ["grinding-technique"], "hours": 2,
+      "summary": "Mixing salted meat develops sticky proteins that hold the sausage together. A properly bound mix feels tacky and clings to your hand.",
+      "steps": ["Add salt, spices and a splash of ice-cold water or wine, about 5 percent of meat weight.", "Mix with a paddle on low or by hand with gloved fingers for 60 to 90 seconds.", "Stop when the mix turns sticky and stretches in strands when pulled from the bowl.", "Fry a test patty to check seasoning before stuffing.", "Chill the mix for at least 30 minutes before stuffing."],
+      "drills": ["Do a bind test by throwing a small ball of mix onto your upturned palm and checking that it sticks.", "Fry 3 test patties from one batch, adjusting salt and herbs between them."],
+      "mastery": "You can mix a batch until a ball of it sticks to an upside-down palm for 5 seconds, and nail seasoning after one test patty.",
+      "mistakes": ["Under-mixing, which gives a crumbly texture.", "Over-mixing warm meat until it turns to paste.", "Skipping the test patty and seasoning blind."]
+    },
+    {
+      "id": "casing-prep-stuffing", "name": "Casings & Stuffing", "tier": 2, "requires": ["mixing-and-primary-bind"], "hours": 4,
+      "summary": "Natural hog casings are the classic choice for fresh sausage. Stuffing evenly without air pockets is the main skill.",
+      "steps": ["Rinse salted hog casings under cool water and soak them in fresh water for 30 minutes.", "Flush water through each length to check for holes and trim any damaged parts.", "Slide the casing over the stuffer tube, leaving a 10 cm tail, and tie a knot at the end.", "Crank the stuffer at a steady pace while guiding the casing, filling firmly but not tight.", "Prick any visible air bubbles with a clean sterile pin."],
+      "drills": ["Stuff 3 metres of hog casing with a single continuous fill.", "Check the weight and diameter at 5 points along the length, aiming for even thickness."],
+      "mastery": "You can stuff 2 kg of sausage into hog casing in a single coil with no bursts and no more than 3 air pockets.",
+      "mistakes": ["Overstuffing so the casing bursts when twisted.", "Stuffing too loosely, leaving a floppy sausage.", "Not trimming the casing tail, trapping air."]
+    },
+    {
+      "id": "linking-and-twisting", "name": "Linking & Twisting", "tier": 2, "requires": ["casing-prep-stuffing"], "hours": 3,
+      "summary": "Neat links are the visible sign of craft. Pinching and twisting at even intervals makes uniform sausages that cook evenly.",
+      "steps": ["Pinch the coil at your desired length, about 12 cm, and twist forward several turns.", "Move along and pinch the next link, twisting in the opposite direction so links do not unwind.", "Alternate direction for every link to lock them in place.", "Tie off the ends with twine, then rest the links in the fridge overnight to set.", "Cut individual links with scissors between the twists."],
+      "drills": ["Link a 2 kg batch into 12 cm sausages and measure them for consistency.", "Practise twisting on a water-filled casing before using real meat."],
+      "mastery": "You can link a batch into sausages that all measure 12 cm within 1 cm and stay twisted without unravelling when cooked.",
+      "mistakes": ["Twisting every link in the same direction, so they unwind.", "Making links of different lengths.", "Twisting too hard and bursting the casing."]
+    },
+    {
+      "id": "classic-fresh-recipes", "name": "Classic Fresh Recipes", "tier": 2, "requires": ["mixing-and-primary-bind"], "hours": 6,
+      "summary": "A few classic recipes teach you how different spices, fat levels and textures behave. Each one has a traditional flavour profile worth learning.",
+      "steps": ["Make a sweet Italian sausage with fennel seed, garlic, paprika and white wine.", "Prepare a bratwurst with marjoram, nutmeg, white pepper and a little milk powder, ground twice for smoothness.", "Make merguez with harissa, cumin, coriander and lamb, using sheep or hog casing.", "Build a breakfast sausage with sage, thyme and black pepper, left unstuffed as patties.", "Record each recipe's weights as percentages."],
+      "drills": ["Make 4 small 500 g batches, one of each style, and taste them side by side.", "Scale your favourite recipe up to 3 kg and compare the flavour."],
+      "mastery": "You can make four classic styles from scratch and write each as a percentage-based recipe you can reproduce.",
+      "mistakes": ["Adding too much seasoning at once.", "Using lean lamb without added fat for merguez.", "Skipping the second grind that smooth bratwurst needs."]
+    },
+    {
+      "id": "cooking-fresh-sausage", "name": "Cooking Fresh Sausage Properly", "tier": 2, "requires": ["linking-and-twisting"], "hours": 3,
+      "summary": "Fresh sausage cooks best gently, to a safe 71 C internal temperature. Poor cooking splits casings and dries the interior.",
+      "steps": ["Pat links dry and prick them only if you must, since pricking lets juices escape.", "Cook in a pan at medium-low heat with a little water for 5 minutes, then brown with oil.", "Poach in 75 C water for 10 minutes before finishing on a grill to keep them juicy.", "Check the centre with a probe thermometer, aiming for 71 C for pork.", "Rest the links for 3 minutes before serving."],
+      "drills": ["Cook 3 links three different ways: pan, grill, poach-and-sear, and compare juiciness.", "Check every sausage with a probe and log the final temperature."],
+      "mastery": "You can cook a sausage to 71 C without splitting the casing and with visible juice remaining.",
+      "mistakes": ["Cooking on high heat so the casing splits.", "Judging doneness only by colour.", "Piercing links repeatedly and losing juices."]
+    },
+    {
+      "id": "emulsified-sausage", "name": "Emulsified Sausages: Frankfurter & Mortadella", "tier": 3, "requires": ["classic-fresh-recipes", "cooking-fresh-sausage"], "hours": 8,
+      "summary": "Emulsified sausages are blended into a smooth paste that traps fat. They need precise temperature control to stop the emulsion breaking.",
+      "steps": ["Chill meat and fat to 0 C and keep ice nearby throughout.", "Chop in a food processor with salt, Cure #1 at the supplier's dose, and ice water to keep the batter below 12 C.", "Add the fat slowly while the processor runs until the batter turns glossy and smooth.", "Stuff into 32 mm casings and poach at 75 C until the core reaches 68 C.", "Chill in an ice bath immediately to set the casings."],
+      "drills": ["Make a 1 kg frankfurter batch and measure the batter temperature every 30 seconds.", "Cut a cooked sausage and check for fat pockets that signal a broken emulsion."],
+      "mastery": "You can make frankfurters with a batter held below 12 C and a smooth, glossy slice with no fat pockets.",
+      "mistakes": ["Letting the batter warm up so fat separates.", "Adding fat all at once.", "Skipping curing salt and getting grey, unsafe product."]
+    },
+    {
+      "id": "smoking-and-hot-smoke", "name": "Smoking Sausages", "tier": 3, "requires": ["cooking-fresh-sausage"], "hours": 8,
+      "summary": "Hot smoking cooks and flavours sausages like kielbasa. Controlling temperature and smoke density gives a mahogany skin without drying.",
+      "steps": ["Cure the sausage mix with Cure #1 and rest links overnight uncovered in the fridge to form a pellicle.", "Preheat the smoker to 60 C and hang links without touching.", "Raise the temperature in stages to 80 C over 2 to 3 hours with light smoke from fruitwood or oak.", "Cook until the internal temperature reaches 71 C.", "Chill in cold water for 5 minutes to stop the cooking and tighten the skin."],
+      "drills": ["Smoke a batch of kielbasa and record the temperature every 30 minutes.", "Compare apple and oak smoke on two identical batches."],
+      "mastery": "You can smoke a batch of links to 71 C with an even colour, taut skin and no fat out or wrinkling.",
+      "mistakes": ["Starting too hot so fat renders out early.", "Smoking links that were wet, giving a blotchy colour.", "Using too much smoke, which turns the flavour bitter."]
+    },
+    {
+      "id": "fermented-and-dry-links", "name": "Dry & Fermented Sausage Intro", "tier": 3, "requires": ["emulsified-sausage", "smoking-and-hot-smoke"], "hours": 10,
+      "summary": "A short step into dry sausage such as snack sticks gives you a taste of fermentation. Salami proper is a different craft that needs extra safety knowledge.",
+      "steps": ["Mix beef and pork with 2.5 percent salt, 0.25 percent Cure #1 and a high-temperature starter culture.", "Stuff into 19 mm collagen casings and rest at room temperature for 12 hours.", "Smoke and cook at 60 to 80 C until the core hits 65 C.", "Dry in the fridge or a chamber for 3 days, weighing until 20 to 25 percent loss.", "Test pH where possible and follow a trusted recipe exactly."],
+      "drills": ["Make a 1 kg batch of snack sticks, weighing them daily.", "Compare a fermented batch and an unfermented batch for tang and texture."],
+      "mastery": "You can make snack sticks following a verified recipe, reaching a 65 C core temperature and 20 percent weight loss with no spoilage.",
+      "mistakes": ["Skipping the curing salt for a dried product.", "Ignoring weight-loss targets.", "Making up recipes before you understand the safety margins."]
+    },
+    {
+      "id": "recipe-development-and-binders", "name": "Recipe Development & Binders", "tier": 4, "requires": ["classic-fresh-recipes", "emulsified-sausage"], "hours": 10,
+      "summary": "Original sausages combine regional flavours, fat balance and sometimes binders like milk powder or rusk. Systematic testing makes each new recipe repeatable.",
+      "steps": ["Pick a flavour concept and build it from percentages: meat, fat, salt, liquid, aromatics.", "Change one variable per batch, such as fat from 20 to 25 percent or salt from 1.6 to 1.9 percent.", "Test binders like non-fat milk powder at 2 percent or rusk at 5 percent for moisture hold.", "Cook every batch the same way and take notes on texture, juiciness and bite.", "Run a blind tasting with at least 4 people and keep the winner."],
+      "drills": ["Create three versions of one recipe, each with a different fat percentage, and score them.", "Write the final recipe on one page with weights, process and temperatures."],
+      "mastery": "You can design an original sausage recipe, test three variations and produce a documented final version that two other cooks can reproduce.",
+      "mistakes": ["Changing several variables at once.", "Skipping notes so you forget what worked.", "Adding binders to hide poor technique."]
+    },
+    {
+      "id": "regional-specialties", "name": "Regional Specialties & Hard Cases", "tier": 4, "requires": ["fermented-and-dry-links", "recipe-development-and-binders"], "hours": 12,
+      "summary": "Blood sausage, boudin, chorizo and Cumberland coil each demand distinct skills. Tackling them proves versatility with textures, fillers and sourcing.",
+      "steps": ["Make a Cumberland coil with coarse grind, rusk and a pepper-forward mix, filled in one long spiral.", "Prepare fresh chorizo with smoked paprika, garlic and vinegar, and cure for 24 hours before cooking.", "Cook a boudin blanc with pork, onion and cream, gently poaching in 75 C water.", "Try blood sausage only with fresh blood from a licensed source and strict hygiene.", "Compare the traditional casings and cooking method for each."],
+      "drills": ["Make a Cumberland coil of 1 metre without a break.", "Poach and finish a boudin blanc without splitting any casing."],
+      "mastery": "You can make four regional sausages from different traditions with correct texture, flavour and cooking method for each.",
+      "mistakes": ["Using blood from an unlicensed or unknown source.", "Boiling instead of poaching boudin.", "Ignoring traditional fat and filler proportions."]
+    },
+    {
+      "id": "sharing-and-festival-batches", "name": "Teaching & Large Batch Production", "tier": 5, "requires": ["regional-specialties", "recipe-development-and-binders"], "hours": 15,
+      "summary": "A master can scale to 20 kg runs for a community event or class. Efficient workflow, strict cold chain and clear teaching keep a big batch both safe and good.",
+      "steps": ["Plan a 20 kg production run with roles for grinding, mixing, stuffing and linking, and a timeline.", "Work in 5 kg lots so meat is always cold, and keep a chilled holding tray for finished links.", "Label every package with name, date and ingredients, including allergens.", "Check local rules for selling or giving away food at events, which often require a registered kitchen.", "Teach one volunteer each station and give feedback."],
+      "drills": ["Run a 10 kg session with two helpers and time each stage.", "Hold the temperature log for a whole production run, noting every reading."],
+      "mastery": "You can run a 10 to 20 kg sausage session with helpers, finish within 4 hours, keep meat below 4 C at the grinder, and label every pack correctly.",
+      "mistakes": ["Grinding all 20 kg at once and warming it up.", "Forgetting allergen labelling.", "Ignoring local permits for community events.", "Not briefing helpers on hygiene."]
+    }
+  ]
+}

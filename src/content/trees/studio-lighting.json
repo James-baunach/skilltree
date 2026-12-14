@@ -1,0 +1,118 @@
+{
+  "hobby": "studio-lighting",
+  "nodes": [
+    {
+      "id": "light-quality-direction", "name": "Quality and Direction of Light", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn how light size, distance and angle decide whether shadows look hard or soft and whether form looks flat or dimensional.",
+      "steps": ["Photograph an egg or a white ball with one lamp from the side, then front, then above, and compare the shadows.", "Move the lamp from 3 m to 0.5 m from the subject and watch the shadow edge soften as the source becomes relatively larger.", "Add a bed sheet in front of the lamp to see how diffusion changes highlights.", "Describe each image in words: hard or soft, high or low contrast, short or broad."],
+      "drills": ["Shoot a ball with a lamp at 5 angles around it, naming the effect of each.", "Take the same portrait of a friend with the lamp at 3 distances and compare the shadow edges."],
+      "mastery": "You can predict whether a shadow will be hard or soft from the size and distance of the source before you press the shutter.",
+      "mistakes": ["Thinking more power means softer light.", "Placing the light too far and getting harsh, small-source shadows.", "Changing several variables at once so you cannot learn from the result."]
+    },
+    {
+      "id": "exposure-triangle-studio", "name": "Manual Exposure in the Studio", "tier": 1, "requires": ["light-quality-direction"], "hours": 3,
+      "summary": "Strobe exposure is controlled by aperture and flash power, while shutter speed mainly controls ambient light.",
+      "steps": ["Set the camera to manual at 1/125 s, ISO 100, f/8 and adjust strobe power until the histogram sits properly.", "Know your sync speed, usually 1/200 s or 1/250 s, and never exceed it with standard flash.", "Change aperture one stop and see that subject brightness changes while the ambient background hardly moves.", "Change shutter speed and see that only the ambient glow changes, not the flash exposure."],
+      "drills": ["Shoot 12 frames, varying only aperture, then 12 varying only shutter speed, and write what changed.", "Take 10 test shots of a grey card and set exposure so its histogram peak sits at the middle."],
+      "mastery": "You can reach a correct exposure on a subject within three test frames and explain which control changed what.",
+      "mistakes": ["Raising shutter speed above sync and getting black bands.", "Trying to fix flash brightness by changing shutter speed.", "Leaving ISO high and adding noise that clean light would not need."]
+    },
+    {
+      "id": "gear-and-modifiers", "name": "Strobes, Continuous Lights and Modifiers", "tier": 1, "requires": ["light-quality-direction"], "hours": 4,
+      "summary": "Know your tools: strobes versus LEDs, and how softboxes, umbrellas, grids and reflectors reshape the same light.",
+      "steps": ["Compare a bare bulb, shoot-through umbrella, softbox and beauty dish on the same subject.", "Add an egg crate grid or honeycomb to a softbox to control spill and keep the background dark.", "Use a stand with sandbags on every light, and tape or tether cables across the floor.", "Learn modeling lights so you can see the light pattern before you fire the strobe."],
+      "drills": ["Photograph one face with four modifiers and arrange the results side by side with notes.", "Time how long it takes you to set a light on a stand with a softbox and sandbag, aiming for under 3 minutes."],
+      "mastery": "You can name the look of five modifiers and choose one correctly for a requested soft, hard or controlled result.",
+      "mistakes": ["Leaving stands without sandbags and risking a toppled light.", "Running cables across walkways and tripping someone.", "Buying many cheap modifiers rather than learning one well."]
+    },
+    {
+      "id": "single-light-portrait", "name": "Single-light Portrait Patterns", "tier": 1, "requires": ["exposure-triangle-studio", "gear-and-modifiers"], "hours": 5,
+      "summary": "Master the classic patterns that need only one light: Rembrandt, loop, butterfly and split.",
+      "steps": ["Place the key light 45 degrees to one side and slightly above to make a small triangle of light on the shadow cheek, which is Rembrandt.", "Move it to the front and high for butterfly with a shadow below the nose.", "Move it to 90 degrees for split lighting, with half the face in shadow.", "Add a white reflector to lift shadows and compare the ratio."],
+      "drills": ["Shoot a model in all four patterns in a 30 minute session and label each.", "Repeat Rembrandt with the light at 3 different heights and choose the most flattering."],
+      "mastery": "You produce each of four patterns on request, in under 5 minutes each, with correct catchlights and shadow shapes.",
+      "mistakes": ["Placing the light too low and giving a horror movie look.", "Ignoring the catchlights in the eyes.", "Not turning the subject's head to match the light direction."]
+    },
+    {
+      "id": "reflectors-and-flags", "name": "Reflectors, Flags and Subtractive Light", "tier": 2, "requires": ["single-light-portrait"], "hours": 4,
+      "summary": "Shaping light is as much about taking light away with black flags as adding it with reflectors and extra heads.",
+      "steps": ["Use a black V-flat or foam board beside the subject to deepen shadows and add contrast without moving the key.", "Bounce the key into a white or silver reflector below the chin to lift eye sockets for a clamshell look.", "Place a flag between a light and the lens edge to stop flare that lowers contrast.", "Compare gold, silver and white reflectors and note how each changes colour and punch."],
+      "drills": ["Shoot one portrait with white, silver and black cards at the shadow side and compare the three.", "Build a clamshell with one light and a reflector, and shoot 20 frames with eyes open and sharp."],
+      "mastery": "You can add or remove shadow depth on a portrait using only cards, with a visible and repeatable change of about one stop.",
+      "mistakes": ["Using silver reflectors so close the skin looks shiny.", "Forgetting a flag and getting washed-out flare.", "Holding reflectors by hand instead of on a stand."]
+    },
+    {
+      "id": "fill-and-ratios", "name": "Fill Light and Lighting Ratios", "tier": 2, "requires": ["single-light-portrait"], "hours": 6,
+      "summary": "Control mood by deciding how bright the shadows are compared with the highlights, expressed as a ratio.",
+      "steps": ["Add a second light or white reflector at the camera side to lift the shadow side of the face.", "Meter the key and fill separately with a flash meter or test shots, and express the difference in stops.", "A 2:1 ratio is one stop and gentle, 4:1 is two stops and moody, and 8:1 is three stops and dramatic.", "Pick a ratio to suit the subject: high key for beauty, low for character."],
+      "drills": ["Shoot the same pose at 2:1, 4:1 and 8:1 and compare mood.", "Practise setting a 4:1 ratio in under 2 minutes using only a meter."],
+      "mastery": "You can set a requested ratio within half a stop, checked by meter, in under 3 minutes.",
+      "mistakes": ["Setting fill too strong and flattening the face.", "Guessing ratios without metering.", "Letting the reflector shift between frames."]
+    },
+    {
+      "id": "rim-hair-background", "name": "Rim, Hair Light and Background Separation", "tier": 2, "requires": ["fill-and-ratios"], "hours": 6,
+      "summary": "Separate the subject from the background with edge light and control the background tone independently of the subject.",
+      "steps": ["Place a small strip box behind and to one side of the subject, aimed at the camera edge, for a rim of light on hair and shoulder.", "Add a hair light with a snoot or grid from above and behind, at low power.", "Light a white or grey background with its own strobe, set one to two stops brighter or darker than the subject.", "Flag the rim light with black card to prevent flare in the lens."],
+      "drills": ["Shoot the same portrait with a grey background at 3 different light levels and compare.", "Make a high-key white background with two strobes and check the subject has no halo."],
+      "mastery": "You can place a rim and a background light so that the subject separates clearly, with no flare or edge glow, in five consecutive frames.",
+      "mistakes": ["Letting rim light spill into the lens and lowering contrast.", "Over-lighting the background so it wraps onto the subject.", "Placing the hair light too close and burning the highlights."]
+    },
+    {
+      "id": "light-metering", "name": "Flash Metering and Consistency", "tier": 2, "requires": ["exposure-triangle-studio", "fill-and-ratios"], "hours": 4,
+      "summary": "Use a handheld flash meter to set exact output on each light so setups can be repeated across a whole shoot.",
+      "steps": ["Set the meter to flash, enter ISO and shutter speed, and point the dome at the camera from the subject's nose.", "Fire each light alone and read the f-stop, then adjust power until key reads f/8 and fill reads f/5.6.", "Log the power settings in a notebook or phone for repeat setups.", "Check sync cable or trigger reliability before the shoot."],
+      "drills": ["Meter three lights and write the f-stops, then reproduce the same exposure next day from your notes.", "Compare meter reading with a histogram on 10 test frames."],
+      "mastery": "You can rebuild a setup from your written notes and match the previous session's exposure within one third of a stop.",
+      "mistakes": ["Pointing the meter dome at the light instead of the camera.", "Forgetting that moving a light changes the reading.", "Trusting the camera screen brightness instead of the histogram."]
+    },
+    {
+      "id": "product-and-reflective", "name": "Product and Reflective Surface Lighting", "tier": 3, "requires": ["rim-hair-background", "light-metering"], "hours": 10,
+      "summary": "Glass, metal and gloss need large, carefully placed sources so reflections become clean gradients rather than distractions.",
+      "steps": ["Photograph glass with a large softbox behind it for a bright field, and use black cards at the edges for defined outlines.", "For metal, use a big diffuse source close to the object and flag unwanted reflections.", "Shoot a tabletop with a white sweep, and light it from above with a large softbox.", "Take clean-up exposures and combine them in editing for tricky highlights."],
+      "drills": ["Shoot a wine glass, a spoon and a matte box in a one-hour session and compare each reflection.", "Create a bright-field and a dark-field version of the same glass."],
+      "mastery": "You can deliver a clean image of a glass bottle with defined edges, visible content and no stray reflections of you or the room.",
+      "mistakes": ["Lighting shiny objects with small bare strobes.", "Letting your own reflection appear in the object.", "Skipping dust removal and fingerprints before shooting."]
+    },
+    {
+      "id": "colour-gels-creative", "name": "Colour Gels and Creative Lighting", "tier": 3, "requires": ["rim-hair-background", "light-metering"], "hours": 8,
+      "summary": "Use coloured gels and practical lights to add mood, using colour theory such as complementary pairs.",
+      "steps": ["Attach CTO or CTB correction gels to match ambient colour temperature when mixing flash with tungsten lights.", "Use saturated gels on rim and background lights for stylised looks, keeping the key light neutral.", "Set a custom white balance from a grey card so skin stays accurate.", "Practise teal and orange or magenta and green pairings on the rim and fill."],
+      "drills": ["Shoot a portrait with 6 background gel colours and rate the mood of each.", "Match ambient tungsten and flash using a CTO gel and a grey card, then verify white balance."],
+      "mastery": "You deliver a gelled portrait where skin tone remains natural while the background and rim show strong, controlled colour.",
+      "mistakes": ["Gelling the key light and ruining skin tones.", "Using too high a power and washing out the colour.", "Forgetting to reset white balance when changing gels."]
+    },
+    {
+      "id": "multi-light-portrait", "name": "Multi-light Portrait Setups", "tier": 3, "requires": ["rim-hair-background", "fill-and-ratios"], "hours": 10,
+      "summary": "Combine key, fill, rim, hair and background lights into a balanced three or four light portrait, and understand why each is there.",
+      "steps": ["Start with key only, then add one light at a time and check what each contributes in the image.", "Use flags and V-flats to subtract light and keep contrast where you want it.", "Match modifier size and power to the subject, such as a large octabox for glamour and a grid for drama.", "Work from an overhead diagram and reproduce it on set within 15 minutes."],
+      "drills": ["Draw three lighting diagrams, build each in the studio and shoot 10 frames of each.", "Rebuild a setup from a magazine cover image by inspecting catchlights and shadows."],
+      "mastery": "You can reverse-engineer a four light portrait from catchlights and shadows and reproduce it within one stop of exposure.",
+      "mistakes": ["Adding lights without a purpose for each.", "Letting several catchlights compete in the eyes.", "Using too many lights when a reflector would do."]
+    },
+    {
+      "id": "high-speed-sync-ambient", "name": "Flash with Ambient: HSS and Location Work", "tier": 4, "requires": ["multi-light-portrait", "product-and-reflective"], "hours": 12,
+      "summary": "Balance strobes against daylight, using high-speed sync and ND filters to shoot wide apertures in bright sun.",
+      "steps": ["Underexpose the ambient background by one to two stops using shutter speed, then add flash to the subject.", "Use high-speed sync above sync speed with the loss of power in mind, or use an ND filter instead.", "Place the key as a large modifier on a boom with a sandbag and assistant to hold it in wind.", "Match flash colour to daylight using CTO gels in warm light."],
+      "drills": ["Shoot 20 frames outdoors at f/2 with ND filter and strobe, and compare to HSS.", "Create a golden hour portrait with ambient dropped two stops and a gelled key."],
+      "mastery": "You can deliver a balanced outdoor portrait at f/2 in full sun, with a controlled sky and natural-looking fill, from a 30 minute session.",
+      "mistakes": ["Using HSS at full power and exhausting battery fast.", "Failing to secure a boom in wind.", "Letting ambient overwhelm the flash and flattening the subject."]
+    },
+    {
+      "id": "commercial-workflow", "name": "Commercial Workflow and Directing Subjects", "tier": 4, "requires": ["multi-light-portrait", "colour-gels-creative"], "hours": 12,
+      "summary": "Run a professional shoot: brief, mood board, tethered shooting, client review and clean delivery.",
+      "steps": ["Build a brief and mood board with lighting references, then draw a diagram for each setup.", "Shoot tethered into Capture One or Lightroom, with a grey card in the first frame for colour.", "Direct the subject with clear, kind instructions on pose, chin and eyeline.", "Back up files to two drives before leaving the studio and deliver a retouched, colour-managed set."],
+      "drills": ["Run a mock client shoot with a friend acting as the client and a 2 hour limit.", "Deliver 10 selected images with consistent colour within 48 hours of the shoot."],
+      "mastery": "You complete a paid or mock commercial shoot on time, with the client approving at least 8 of 10 final images.",
+      "mistakes": ["Skipping the brief and guessing the client's taste.", "Not backing up files in two places.", "Giving vague direction that leaves the subject stiff."]
+    },
+    {
+      "id": "lighting-mastery-teaching", "name": "Original Lighting Style and Teaching", "tier": 5, "requires": ["high-speed-sync-ambient", "commercial-workflow"], "hours": 30,
+      "summary": "Develop a recognisable lighting signature, build a cohesive body of work and teach others to see and shape light.",
+      "steps": ["Study masters such as Rembrandt paintings and Irving Penn, and recreate three of their setups to learn the choices.", "Create a series of 15 images with one distinctive, repeatable lighting approach across subjects.", "Run a half day workshop with step by step builds from one light to four lights.", "Review students' work with a clear checklist covering catchlights, ratios, shadows and background separation."],
+      "drills": ["Recreate 3 famous portraits and write a lighting diagram for each.", "Teach 3 beginners to build a Rembrandt setup in 20 minutes and note where they struggle."],
+      "mastery": "You show a 15 image series with a clear lighting signature and teach a group to reach correct single and two-light portraits by the end of the session.",
+      "mistakes": ["Copying other styles without understanding the light.", "Overloading beginners with gear instead of principles.", "Letting a style harden into a formula that stops growth."],
+      "resources": [{ "title": "Light: Science and Magic", "kind": "book", "by": "Fil Hunter, Steven Biver and Paul Fuqua" }]
+    }
+  ]
+}

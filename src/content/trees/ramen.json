@@ -1,0 +1,117 @@
+{
+  "hobby": "ramen",
+  "nodes": [
+    {
+      "id": "ramen-anatomy", "name": "Anatomy of a Bowl", "tier": 1, "requires": [], "hours": 1,
+      "summary": "A ramen bowl is five parts working together: broth, tare, aroma oil, noodles and toppings. Knowing each role lets you fix any bowl.",
+      "steps": ["Learn the roles: the broth gives body, the tare (seasoning concentrate) gives salt and flavour, and the oil carries aroma and richness.", "Study the four classic styles: shio (salt), shoyu (soy), miso and tonkotsu (pork bone), and what makes each distinct.", "Taste three shop or good instant bowls, tasting broth alone before the noodles and noting salt, fat and aroma.", "Draw up a plan for your first bowl, listing the exact broth, tare, oil, noodle and toppings you will make."],
+      "drills": ["Taste 3 bowls and write 3 lines on each describing the broth body, salt level and oil.", "Sketch the layers of one bowl in order, from tare at the bottom to garnish on top."],
+      "mastery": "You can describe how tare, broth and oil combine in a bowl and name which of the three is off when a bowl tastes flat, thin or greasy.",
+      "mistakes": ["Salting the broth itself instead of seasoning through the tare.", "Thinking the noodles are the whole dish.", "Copying a shop's recipe without understanding each layer."]
+    },
+    {
+      "id": "chicken-broth-basics", "name": "Clear Chicken Broth", "tier": 1, "requires": ["ramen-anatomy"], "hours": 3,
+      "summary": "A clean chicken broth is the friendliest first ramen broth, and it teaches skimming, gentle simmering and extraction.",
+      "steps": ["Rinse 1 kg of chicken wings or carcasses, then blanch them in boiling water for 5 minutes and rinse again to remove scum.", "Cover with 2.5 litres of cold water with kombu, ginger, scallion tops and a halved onion.", "Hold at a bare simmer around 90 C for 2 to 3 hours, skimming foam in the first 30 minutes.", "Strain through a fine strainer, cool quickly in an ice bath and chill so you can lift off the fat."],
+      "drills": ["Make one batch and record its clarity, flavour and yield in a notebook.", "Repeat with a 1 hour and a 3 hour simmer and compare the flavour in blind tasting."],
+      "mastery": "You can produce 2 litres of clear, savoury, golden chicken broth that is not cloudy and has a clean aroma.",
+      "mistakes": ["Boiling hard, which clouds the broth and turns it greasy.", "Skipping the blanch and having a grey, scummy stock.", "Leaving broth to cool slowly at room temperature, which risks bacterial growth."]
+    },
+    {
+      "id": "shoyu-tare", "name": "Shoyu Tare", "tier": 1, "requires": ["ramen-anatomy"], "hours": 1.5,
+      "summary": "Tare is the concentrated seasoning in the bottom of the bowl. A simple soy tare makes any broth taste like ramen.",
+      "steps": ["Combine 200 ml soy sauce, 50 ml mirin, 50 ml sake, a strip of kombu and a few dried shiitake in a small pan.", "Warm gently, never boiling, for 10 minutes so the alcohol cooks off and the kombu infuses.", "Strain, cool and store in a clean jar in the fridge, where it keeps for several weeks.", "Season each bowl with 30 to 40 ml of tare, tasting the diluted broth before adding more."],
+      "drills": ["Taste your broth with 20, 30 and 40 ml of tare per bowl and write down the best amount.", "Make a second tare using a different soy and compare in two identical bowls."],
+      "mastery": "You can season a 350 ml serving of broth with tare to a clean, balanced salt level that a friend rates as right without extra salt at the table.",
+      "mistakes": ["Boiling the tare so it turns harsh and bitter.", "Pouring tare in at the end instead of the bottom of the bowl.", "Over-seasoning because the tare tastes mild when tasted alone."]
+    },
+    {
+      "id": "noodle-cooking-and-assembly", "name": "Cooking Noodles and Assembling a Bowl", "tier": 1, "requires": ["chicken-broth-basics", "shoyu-tare"], "hours": 2, "partyTrick": 20,
+      "summary": "Bought fresh noodles are a fine start, and getting the cooking and assembly right is what makes a bowl taste good while hot.",
+      "steps": ["Warm the bowls in hot water so the broth does not cool instantly, then pour in the tare and a spoon of aroma oil.", "Cook fresh noodles in a large pot of unsalted boiling water for the time on the pack, usually 1 to 2 minutes, and drain well.", "Ladle in 350 to 400 ml of piping hot broth, then add the noodles and fold them gently into place with chopsticks.", "Arrange toppings quickly, because noodles will keep cooking in the broth, and serve at once."],
+      "drills": ["Assemble 4 bowls in 5 minutes, timing each stage.", "Cook noodles 30 seconds shorter and longer and taste the texture difference."],
+      "mastery": "You can assemble a hot, well seasoned bowl of ramen in under 3 minutes with noodles still springy when you finish eating.",
+      "mistakes": ["Overcooking the noodles so they go soft in the bowl.", "Using lukewarm broth, so everything cools in a minute.", "Cooking noodles in the broth, which clouds it with starch."]
+    },
+    {
+      "id": "ajitama-and-chashu", "name": "Ajitama Eggs and Chashu Pork", "tier": 2, "requires": ["noodle-cooking-and-assembly"], "hours": 6, "partyTrick": 30,
+      "summary": "Marinated soft eggs and braised pork belly are the signature toppings of a proper ramen bowl.",
+      "steps": ["Boil eggs from the fridge for exactly 6 minutes 30 seconds, then shock them in ice water and peel carefully.", "Marinate the peeled eggs for 6 to 24 hours in a mix of soy, mirin and a splash of water, covered so they are fully submerged.", "Roll a piece of pork belly tightly, tie with string, sear all sides, then braise it in soy, sake, ginger and scallion for 2 hours at a bare simmer.", "Cool the pork in its braising liquid, chill, and slice thin, then sear the slices or blowtorch them just before serving."],
+      "drills": ["Make 6 eggs and open one at each minute mark from 6 to 7 to find your ideal yolk.", "Slice a chilled chashu roll into 3 mm slices, 10 times, aiming for even thickness."],
+      "mastery": "You can make eggs with a jammy, glossy orange yolk and pork that slices cleanly and melts in the mouth, in 10 out of 10 attempts.",
+      "mistakes": ["Starting eggs in cold water so the timing is unreliable.", "Marinating eggs for days so they turn salty and rubbery.", "Slicing the pork warm so it falls apart."]
+    },
+    {
+      "id": "aroma-oils", "name": "Aroma Oils and Fat Layers", "tier": 2, "requires": ["chicken-broth-basics"], "hours": 3,
+      "summary": "A spoonful of aromatic oil on the broth carries smell and holds heat, and it changes the character of the bowl.",
+      "steps": ["Make a scallion and ginger oil by gently heating neutral oil and the green tops until fragrant but not browned.", "Render chicken skin slowly to produce schmaltz, and strain the clear golden fat for a rich chicken oil.", "Make a garlic oil by cooking sliced garlic in oil on very low heat until pale gold, stopping before it turns bitter.", "Keep the oils in the fridge in clean jars for up to 2 weeks, and spoon 1 to 2 teaspoons into each bowl."],
+      "drills": ["Make 3 different oils and taste a spoon of broth topped with each.", "Time the garlic oil so it stays pale gold, repeating until you can do it without burning."],
+      "mastery": "You can make three distinct aroma oils and choose the one that best suits a given broth, explaining why.",
+      "mistakes": ["Cooking garlic on high heat until it goes bitter and brown.", "Storing garlic in oil at room temperature, which is a botulism risk.", "Adding so much oil that the bowl tastes greasy."]
+    },
+    {
+      "id": "fresh-noodle-making", "name": "Making Ramen Noodles", "tier": 2, "requires": ["noodle-cooking-and-assembly"], "hours": 6,
+      "summary": "Ramen noodles get their yellow colour and chew from alkaline salts, which react with the flour and form a springy dough.",
+      "steps": ["Dissolve 4 g of baked baking soda, or kansui, in 100 ml of water and add it to 300 g of bread flour in a bowl.", "Knead the very stiff dough for 10 minutes until it looks smooth, then rest it wrapped in plastic for 30 to 60 minutes.", "Roll the dough thin with a pasta machine, folding and rolling through the widest setting a few times, then cut with the fine cutter.", "Dust with starch, cook for 90 seconds in boiling water and taste for springiness."],
+      "drills": ["Make three batches with 3, 4 and 5 g of baked baking soda and compare texture.", "Cut noodles to 1.5 mm and 2.5 mm widths, cooking both to compare."],
+      "mastery": "You can make noodles that cook in under 2 minutes, stay springy for 5 minutes in hot broth and have a yellow colour from kansui.",
+      "mistakes": ["Using too much water so the dough is sticky and weak.", "Handling raw baking soda without care, since concentrated alkali can irritate skin and eyes.", "Skipping the rest so the dough fights the roller."]
+    },
+    {
+      "id": "tonkotsu-broth", "name": "Tonkotsu Pork Bone Broth", "tier": 3, "requires": ["chicken-broth-basics", "aroma-oils"], "hours": 14, "partyTrick": 60,
+      "summary": "A creamy, milky pork bone broth is the hardest classic broth, an emulsion of fat, collagen and marrow made by hard boiling.",
+      "steps": ["Soak 2 to 3 kg of pork trotters and neck bones in cold water for 2 hours, blanching them hard for 10 minutes and scrubbing off the scum and blood.", "Refill a large stockpot with fresh water and bring to a rolling boil, never a simmer, keeping the bones covered by topping up with boiling water.", "Boil for 8 to 12 hours, stirring often to prevent sticking and watch the stove continuously.", "Add aromatics like onion, garlic and ginger in the last 2 hours, then strain through a fine sieve."],
+      "drills": ["Cook one batch for 6 hours and another for 10, comparing opacity and mouthfeel.", "Strain and bottle a batch in 500 ml portions, labelling and freezing for later."],
+      "mastery": "You can make a tonkotsu that is opaque and creamy, coats a spoon without separating, and smells clean without any porky funk.",
+      "mistakes": ["Skipping the bone blanch and cleaning, giving a muddy, off flavour.", "Leaving a boiling pot unattended for hours, which is a fire and scalding risk.", "Letting the water drop below the bones so it will not emulsify."]
+    },
+    {
+      "id": "miso-and-spicy-tare", "name": "Miso and Spicy Variations", "tier": 3, "requires": ["shoyu-tare", "aroma-oils"], "hours": 5,
+      "summary": "Miso tare and chilli toppings widen your range to Sapporo-style and spicy bowls, showing how tare changes broth character.",
+      "steps": ["Mix 100 g of red or blended miso with sake, mirin, grated garlic and sesame paste into a tare.", "Stir-fry the miso paste with ground pork and vegetables in a wok, then add broth, so the miso deepens in the fry.", "Prepare a chilli paste with chilli flakes, garlic, sesame oil and a little miso and use it as a topping.", "Add butter and corn for a Hokkaido style bowl and note how it changes the mouthfeel."],
+      "drills": ["Make 3 miso tares using white, red and mixed miso and taste them side by side.", "Make a spicy topping at mild, medium and hot, serving all three to a friend."],
+      "mastery": "You can produce shio, shoyu and miso bowls from the same chicken or pork broth, and a taster can name each type blind.",
+      "mistakes": ["Boiling miso for a long time and losing its aroma.", "Making miso tare too salty because miso is already salty.", "Overloading chilli so the broth taste disappears."]
+    },
+    {
+      "id": "dashi-and-seafood-broths", "name": "Dashi, Niboshi and Seafood Broths", "tier": 3, "requires": ["chicken-broth-basics", "shoyu-tare"], "hours": 5,
+      "summary": "Many modern bowls use a double soup, combining animal broth with a seafood dashi for layered umami.",
+      "steps": ["Make a kombu and katsuobushi dashi by steeping kombu at 60 C for 30 minutes, then briefly infusing bonito flakes off the heat.", "Make a niboshi (dried sardine) broth by soaking cleaned dried sardines overnight, then heating gently to a bare simmer.", "Combine chicken or pork broth with the dashi in a ratio of about 2 to 1 and taste for balance.", "Adjust your tare to compensate, because seafood broth lifts salt perception and umami."],
+      "drills": ["Make 3 double soups with ratios of 1:1, 2:1 and 3:1 and note which tastes best.", "Make niboshi broth with the sardine heads and guts removed and with them left in, tasting the bitterness."],
+      "mastery": "You can build a double soup, balanced between animal and seafood notes, that tastes layered without any fishy bitterness.",
+      "mistakes": ["Boiling kombu, which makes it slimy and bitter.", "Leaving the sardine guts in so the broth is bitter.", "Letting seafood overpower the pork or chicken base."]
+    },
+    {
+      "id": "regional-styles-study", "name": "Regional Styles: Hakata, Kitakata, Tokyo", "tier": 4, "requires": ["tonkotsu-broth", "miso-and-spicy-tare", "fresh-noodle-making"], "hours": 14,
+      "summary": "Each region pairs a broth with a matching noodle and toppings. Reproducing them teaches you how every part is tuned to the others.",
+      "steps": ["Study Hakata, with milky tonkotsu, thin straight low-hydration noodles, pickled ginger and the kaedama noodle refill custom.", "Study Kitakata, with a clear pork and niboshi shoyu soup and wide, curly, high-hydration noodles.", "Study Tokyo shoyu, a clear chicken and dashi soup with wavy medium-thin noodles and menma and naruto.", "Cook one full bowl of each style, adjusting noodle thickness, water content and tare to match the broth."],
+      "drills": ["Cook all three styles over three weekends and score each against a written description of the style.", "Make a thin low-hydration noodle and a thick curly one and compare their grip on broth."],
+      "mastery": "You can serve three regional bowls, each with its own matched noodle, so a ramen enthusiast can identify the region from taste alone.",
+      "mistakes": ["Using the same noodle for every broth.", "Making each regional bowl too rich for the style.", "Treating regional styles as rigid rules rather than a starting point."]
+    },
+    {
+      "id": "balancing-and-troubleshooting", "name": "Balancing and Troubleshooting a Bowl", "tier": 4, "requires": ["dashi-and-seafood-broths", "tonkotsu-broth"], "hours": 8,
+      "summary": "Experts diagnose faults quickly and fix them: too salty, flat, greasy, bitter, or weak against the noodles.",
+      "steps": ["Taste broth, tare and oil separately, then together, always at serving temperature of about 75 C.", "Fix flat broth with more tare or a pinch of glutamate-rich ingredients like dried shiitake, kombu or kelp.", "Fix greasy bowls by skimming fat or reducing oil, and weak broths by reducing or adding more bones.", "Keep a tasting log of every bowl, with salinity percentage if you have a refractometer, aiming for 0.8 to 1.2 percent in the finished soup."],
+      "drills": ["Deliberately ruin a bowl five ways, such as too salty and too oily, then repair each in under 5 minutes.", "Blind taste 3 versions of one bowl with different tare amounts and pick the best."],
+      "mastery": "You can diagnose and fix any flawed bowl in under 5 minutes, naming the cause and the correction.",
+      "mistakes": ["Adding salt when the problem is acid or fat.", "Tasting only when the broth is lukewarm.", "Changing several variables at once so you can't learn from the result."]
+    },
+    {
+      "id": "batch-production-and-pop-up", "name": "Batch Production and Pop-up Service", "tier": 4, "requires": ["regional-styles-study", "ajitama-and-chashu"], "hours": 10,
+      "summary": "Serving 20 or more bowls requires scaling and consistency, plus careful hygiene when cooking pork, eggs and long-held stocks for guests.",
+      "steps": ["Scale the broth, tare and oil by weight, and write a full production schedule for the 2 days before service.", "Cool stocks fast in an ice bath, store below 5 C and reheat to over 75 C before service, logging temperatures.", "Set up a plating line with bowls, tare, oil, noodles and toppings in order, with one person on noodles.", "Run a small friends and family pop-up for 20 guests and review timing, cost per bowl and wasted ingredients."],
+      "drills": ["Serve 20 bowls in under 40 minutes with a helper.", "Calculate your cost per bowl and adjust portions to reach a target margin."],
+      "mastery": "You can serve 20 consistent, hot bowls in a single session, with logged food safety temperatures and every bowl tasting the same.",
+      "mistakes": ["Cooling large pots of stock slowly on the counter.", "Underestimating prep time and running out of noodles.", "Not tasting every batch of broth before service."]
+    },
+    {
+      "id": "original-bowl-development", "name": "Developing an Original Bowl", "tier": 5, "requires": ["balancing-and-troubleshooting", "batch-production-and-pop-up"], "hours": 20, "partyTrick": 90,
+      "summary": "A master designs a signature bowl with a coherent idea, from broth through noodle, and tests it until it is repeatable.",
+      "steps": ["Choose a concept, such as a local ingredient, a seasonal bowl or a fusion, and define the flavour target in a sentence.", "Build the bowl component by component, changing one variable per test and recording each version in a log.", "Taste with at least 5 outside tasters and score broth, noodle, topping and balance on a 1 to 5 scale.", "Finalise a spec sheet with weights, temperatures and timings, so a stranger could reproduce the bowl."],
+      "drills": ["Run 10 recipe iterations in 10 weeks, changing only one component each time.", "Hand your spec to a friend and see if they can reproduce the bowl to a similar standard."],
+      "mastery": "You can present an original, repeatable bowl with a written spec, that 5 independent tasters rate at 4 or above.",
+      "mistakes": ["Changing many things at once and never knowing what worked.", "Making a bowl so complex that it cannot be repeated.", "Ignoring taster feedback that all point the same way."]
+    }
+  ]
+}

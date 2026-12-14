@@ -1,0 +1,117 @@
+{
+  "hobby": "coffee-roasting",
+  "nodes": [
+    {
+      "id": "green-coffee-basics", "name": "Understanding Green Coffee", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Roasting starts with the bean. Origin, variety, processing and density change how a coffee takes heat.",
+      "steps": ["Read the bag label for origin, altitude, variety and process such as washed, natural or honey.", "Learn that denser, high-altitude beans tolerate more heat and take longer to roast.", "Buy 3 small 500 g bags from different regions, such as Ethiopia, Colombia and Brazil.", "Store green beans in a cool, dry, dark place in breathable bags, away from strong smells.", "Use green beans within about 12 months of harvest."],
+      "drills": ["Weigh 100 beans of each coffee and compare the density by weight.", "Make a one-page table of your three coffees with origin, altitude and process."],
+      "mastery": "You can describe how the origin, altitude and process of three coffees will change their roast behaviour and flavour.",
+      "mistakes": ["Buying a huge bag before knowing what you like.", "Storing green beans in a hot or humid place.", "Ignoring the difference between processing methods."]
+    },
+    {
+      "id": "roast-setup-and-safety", "name": "Roast Setup & Fire Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Roasting produces smoke, chaff and high heat. A safe, ventilated setup prevents fires and keeps the roast consistent.",
+      "steps": ["Roast outdoors or under a strong extractor hood, since smoke can set off alarms and irritate the lungs.", "Keep a fire extinguisher or a lid or damp towel within reach, and never leave the roaster unattended.", "Collect chaff in a tray or filter, because it is flammable and builds up fast.", "Place the roaster on a heatproof surface at least 30 cm from walls and curtains.", "Use oven gloves, since cooling trays and drums get very hot."],
+      "drills": ["Run your roaster empty for 5 minutes to check heat, smoke and ventilation.", "Clean out chaff after every roast and record how much builds up in a week."],
+      "mastery": "You can run a full roast with ventilation in place, a safety plan ready and the chaff cleared before the next batch.",
+      "mistakes": ["Roasting indoors with no ventilation.", "Letting chaff accumulate near the heat source.", "Walking away during the roast.", "Using a damaged extension lead on a high-wattage roaster."]
+    },
+    {
+      "id": "first-roast-popper", "name": "Your First Roast", "tier": 1, "requires": ["green-coffee-basics", "roast-setup-and-safety"], "hours": 4,
+      "summary": "A hot-air popper or small home roaster teaches the basic stages of colour change, sound and smell. A first roast is about noticing, not perfection.",
+      "steps": ["Weigh out the batch size your roaster recommends, such as 80 to 120 g for a popper.", "Start the roaster and watch the beans turn from green to yellow, then tan, then light brown.", "Listen for the first crack, a loud popping sound at about 196 C, then stop or continue depending on your target.", "Cool the beans quickly by shaking them between two metal colanders in front of a fan.", "Rest the beans in an open container for 12 hours before sealing."],
+      "drills": ["Roast 3 batches of the same bean, writing down the time to first crack each time.", "Weigh the beans before and after each roast to record the weight loss, aiming for 12 to 15 percent."],
+      "mastery": "You can roast a batch to just after first crack, cool it within 4 minutes and record weight loss of 12 to 15 percent.",
+      "mistakes": ["Overloading the roaster so beans do not move.", "Cooling too slowly, which keeps roasting the beans.", "Sealing beans tightly right after roasting so gas builds up."]
+    },
+    {
+      "id": "roast-stages-and-senses", "name": "Stages, Colour, Smell & Sound", "tier": 1, "requires": ["first-roast-popper"], "hours": 4,
+      "summary": "Every roast passes through drying, browning, first crack and development. Learning to read each stage with your eyes, nose and ears is the foundation of control.",
+      "steps": ["Note the drying phase at 3 to 5 minutes, when beans turn yellow and smell like hay or bread.", "Identify the Maillard browning phase, when the aroma shifts to toast and caramel and beans turn light brown.", "Mark first crack at about 196 C as the start of development, and second crack near 224 C as dark roast territory.", "Compare a light, medium and dark roast side by side with the colour chart.", "Write a one-line sensory note for each stage."],
+      "drills": ["Roast 3 batches of the same coffee, one stopped at first crack, one 1 minute after and one at second crack, and compare.", "Record the colour with a reference chart or a phone colour app."],
+      "mastery": "You can name the roast stage from smell and sound alone with your eyes closed, and hit a target colour within one shade on a reference chart.",
+      "mistakes": ["Confusing the steam of drying with smoke.", "Mistaking the end of first crack for second crack.", "Judging colour in dim or yellow light."]
+    },
+    {
+      "id": "logging-roast-profiles", "name": "Logging & Roast Profiles", "tier": 2, "requires": ["roast-stages-and-senses"], "hours": 5,
+      "summary": "A log with temperature and time turns roasting into a repeatable craft. A profile shows the shape of the roast and its rate of rise.",
+      "steps": ["Add a probe thermometer to read bean temperature and note it every 30 or 60 seconds.", "Record key events: turning point, yellowing, first crack start, first crack end and drop.", "Plot temperature against time in a spreadsheet or in free software such as Artisan.", "Calculate rate of rise, in degrees per minute, and aim for a steady decline.", "Note the batch weight, ambient temperature and fan or heat settings."],
+      "drills": ["Log three roasts of the same bean and overlay the curves.", "Try to repeat a roast and land within 10 seconds of the original first crack time."],
+      "mastery": "You can reproduce a roast so that first crack and drop time fall within 15 seconds of an earlier batch.",
+      "mistakes": ["Logging only at the end from memory.", "Ignoring the effect of room temperature.", "Changing heat and airflow at the same time."]
+    },
+    {
+      "id": "heat-and-airflow-control", "name": "Heat & Airflow Control", "tier": 2, "requires": ["logging-roast-profiles"], "hours": 6,
+      "summary": "Heat drives the roast and airflow carries away smoke and moderates bean temperature. Balancing the two gives sweet, even development.",
+      "steps": ["Start with a charge temperature suited to your roaster and batch size, such as 200 C for a 100 g drum roast.", "Reduce heat or raise airflow as first crack approaches so the rate of rise slows gently.", "Avoid the dreaded crash, where the rate of rise drops and the roast stalls, producing a baked flavour.", "Avoid a flick, where the rate of rise spikes after first crack and burns the beans.", "Make one adjustment at a time and note its effect."],
+      "drills": ["Roast the same bean with 3 different airflow settings and compare the cup.", "Practise a steady declining rate of rise from 15 C per minute to 8 C per minute."],
+      "mastery": "You can roast a batch with a smoothly declining rate of rise and no crash or flick before first crack.",
+      "mistakes": ["Turning heat down too late and racing into first crack.", "Using too much airflow early and stalling.", "Making several adjustments at once."]
+    },
+    {
+      "id": "development-time-ratio", "name": "Development Time & Ratio", "tier": 2, "requires": ["heat-and-airflow-control"], "hours": 6,
+      "summary": "Development time is the span from first crack to drop. A ratio of 15 to 25 percent of total roast time is the usual window for sweetness without bitterness.",
+      "steps": ["Measure from first crack start to drop and divide by total roast time.", "Roast three batches of the same coffee at 12, 18 and 24 percent development and taste each.", "Under-developed roasts taste grassy, sour and sharp, while over-developed ones taste flat or ashy.", "Adjust the ratio by changing when you reduce heat or when you drop.", "Note which ratio best suits each origin."],
+      "drills": ["Cup three development ratios of one coffee side by side and note the sweetness and acidity.", "Hit a target of 18 percent within 2 percent on three consecutive roasts."],
+      "mastery": "You can hit a target development ratio within 2 percent on three consecutive roasts and describe how each ratio tastes.",
+      "mistakes": ["Dropping the beans just after first crack and calling them done.", "Stretching development with low heat so the roast tastes baked.", "Judging flavour before the beans have rested."]
+    },
+    {
+      "id": "cooling-resting-storage", "name": "Cooling, Degassing & Storage", "tier": 2, "requires": ["first-roast-popper"], "hours": 3,
+      "summary": "After roasting, beans release carbon dioxide and slowly stale. Rapid cooling and proper storage protect flavour.",
+      "steps": ["Cool beans to room temperature within 3 to 4 minutes using a cooling tray and fan.", "Rest light roasts for 5 to 10 days and darker roasts for 2 to 5 days before brewing.", "Store in airtight bags with one-way valves or jars, away from heat, light and moisture.", "Use whole beans within 4 weeks of roasting for the best flavour.", "Grind only just before brewing."],
+      "drills": ["Brew the same roast on day 1, 4, 7 and 14 and note when it tastes best.", "Time your cooling and aim for under 4 minutes."],
+      "mastery": "You can identify the peak flavour window of your own roast by brewing it on four different days and recording your notes.",
+      "mistakes": ["Brewing too soon, when gas makes the cup sour and uneven.", "Keeping beans in the freezer door where they get damp.", "Leaving beans in the cooling tray for an hour."]
+    },
+    {
+      "id": "cupping-and-evaluation", "name": "Cupping & Roast Evaluation", "tier": 3, "requires": ["development-time-ratio", "cooling-resting-storage"], "hours": 8,
+      "summary": "Cupping is the standard way to judge a coffee and a roast. A consistent method shows what each change really did.",
+      "steps": ["Grind 8.25 g of coffee per 150 ml of water at a medium-coarse setting, ground just before cupping.", "Smell the dry grounds, then pour water at 93 C and smell the wet crust after 3 to 4 minutes.", "Break the crust, skim the surface and slurp the coffee from a spoon after it cools to about 70 C.", "Score fragrance, acidity, body, sweetness, aftertaste and balance on a 10-point scale.", "Cup at least 3 samples side by side, tasting them blind."],
+      "drills": ["Cup three roast levels of one coffee blind and rank them by sweetness.", "Keep a cupping journal with scores for 10 different cups."],
+      "mastery": "You can pick the roast you prefer in a blind triangulation of 3 cups, correctly identifying the odd one out in 4 of 5 trials.",
+      "mistakes": ["Cupping with a different water or grind each time.", "Judging coffee too hot, when taste is dulled.", "Talking about the coffee before writing your own scores."]
+    },
+    {
+      "id": "larger-roaster-and-batch", "name": "Scaling Up Batch Size & Equipment", "tier": 3, "requires": ["development-time-ratio"], "hours": 10,
+      "summary": "Moving from 100 g to 500 g or 1 kg batches changes thermal mass, airflow and timing. Understanding the new roaster is a fresh learning curve.",
+      "steps": ["Learn your machine's recommended capacity and keep batches between 60 and 100 percent of it.", "Re-profile your favourite roasts at the new size, since a bigger batch holds more heat.", "Adjust the charge temperature and heat settings for the larger thermal mass.", "Clean the chaff collector and exhaust after every few batches to prevent fires.", "Keep a log comparing old and new profiles."],
+      "drills": ["Roast 3 batches at 300 g and match the flavour of your 100 g roast.", "Adjust the charge temperature by 5 C and compare the turning point."],
+      "mastery": "You can reproduce the flavour of a favourite roast at a new batch size, confirmed in a blind cupping with 3 tasters.",
+      "mistakes": ["Using small-batch settings on a bigger load.", "Overfilling past capacity.", "Letting chaff build up in a more powerful machine."]
+    },
+    {
+      "id": "origin-specific-roasting", "name": "Roasting by Origin & Process", "tier": 3, "requires": ["cupping-and-evaluation", "heat-and-airflow-control"], "hours": 10,
+      "summary": "A dense washed Kenyan, a soft natural Brazilian and a wet-hulled Sumatran each want different profiles. Matching roast to bean brings out the best of each.",
+      "steps": ["Roast dense, high-altitude washed coffees with a higher charge and steady development to preserve acidity.", "Handle natural-process coffees with lower heat in the drying phase since the sugars scorch easily.", "Treat low-density coffees gently with lower charge and shorter development.", "Compare three roast profiles on the same bean and pick the one that suits its character.", "Write a roast recipe card for each origin."],
+      "drills": ["Roast a natural and a washed coffee with matching profiles and compare how they differ.", "Create a recipe card for 5 coffees with charge temp, first crack time and drop time."],
+      "mastery": "You can design and document distinct roast profiles for five coffees of different processing and density, each cupping 82 or higher by your own scoring.",
+      "mistakes": ["Applying one profile to every coffee.", "Scorching sugar-rich naturals.", "Ignoring density when choosing the charge."]
+    },
+    {
+      "id": "blending-and-espresso-roast", "name": "Blending & Espresso Roasting", "tier": 4, "requires": ["origin-specific-roasting"], "hours": 12,
+      "summary": "Espresso demands sweetness, body and balance under pressure. Blending lets you combine origins and roast levels to build a complete cup.",
+      "steps": ["Choose a base coffee for body and sweetness, such as Brazil, and a supporting coffee for acidity or fruit.", "Decide between pre-roast blending of green beans or post-roast blending of separately roasted coffees.", "Roast slightly lighter than a traditional dark espresso, to just into the development window.", "Dial in an espresso, aiming for 18 g in and 36 g out in 27 to 32 seconds.", "Adjust blend ratios in steps of 10 percent and taste each."],
+      "drills": ["Make three blends at 60/40, 70/30 and 80/20 and pull shots of each.", "Dial in each blend on the same grinder and record the extraction time and yield."],
+      "mastery": "You can build and reproduce a blend that pulls a balanced shot at 18 g in, 36 g out in 27 to 32 seconds on three different days.",
+      "mistakes": ["Blending coffees with very different densities and roasting them together.", "Roasting espresso too dark to hide flaws.", "Changing grind and blend together."]
+    },
+    {
+      "id": "quality-control-and-sourcing", "name": "Sourcing & Quality Control", "tier": 4, "requires": ["cupping-and-evaluation", "larger-roaster-and-batch"], "hours": 12,
+      "summary": "Professional roasters buy samples, cup them and track consistency batch to batch. A simple QC routine keeps your coffee reliable.",
+      "steps": ["Order sample lots from importers or reputable online green coffee merchants and roast them at a fixed sample profile.", "Cup samples blind and score them using the SCA protocol, buying only coffees over 84 points.", "Measure bean colour with a colorimeter or the Agtron scale to check consistency.", "Weigh every batch before and after to track weight loss within 1 percent.", "Keep a QC sheet for every roast."],
+      "drills": ["Cup 6 samples blind and rank them, then compare your ranking with a friend's.", "Track Agtron or colour readings for 10 consecutive batches of the same recipe."],
+      "mastery": "You can roast 10 consecutive batches of one recipe with colour readings within 3 points and weight loss within 1 percent each time.",
+      "mistakes": ["Buying on price alone without cupping.", "Using a different sample roast each time.", "Not tracking batch data."]
+    },
+    {
+      "id": "certification-and-teaching", "name": "Certification, Teaching & Selling", "tier": 5, "requires": ["blending-and-espresso-roast", "quality-control-and-sourcing"], "hours": 20,
+      "summary": "A master roaster calibrates their palate, shares knowledge and handles legal basics. Formal training and clear communication close the loop.",
+      "steps": ["Take a recognised course such as the SCA Coffee Skills Program in Roasting or Sensory, and sit the exam.", "Run a home roasting workshop for 4 to 6 beginners, from stages to cupping.", "Check local regulations for selling roasted coffee, including food business registration, labelling and insurance.", "Create clear bag labels with origin, roast date, weight and allergen information.", "Gather customer feedback and adjust your roast recipes."],
+      "drills": ["Teach a friend to roast their first batch, explaining each stage out loud.", "Write a one-page guide to your house espresso roast with its profile, resting time and brewing recipe."],
+      "mastery": "You can run a workshop for 4 to 6 beginners where everyone roasts and cups a batch, and you hold or are enrolled in a recognised roasting qualification.",
+      "mistakes": ["Selling coffee before checking licensing and labelling rules.", "Teaching without a safety briefing on heat and smoke.", "Skipping feedback from customers."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "astrophotography",
+  "nodes": [
+    {
+      "id": "night-sky-orientation", "name": "Night Sky Orientation and Planning", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Learn where things are in the sky and when, so you can plan shoots around the moon, season and weather.",
+      "steps": ["Install a planetarium app such as Stellarium and learn to find the Milky Way core, planets and constellations for your date.", "Check moon phase and rise times, and plan for a new moon window for deep sky and Milky Way work.", "Use a light pollution map to find a Bortle 4 or darker site within driving distance.", "Check cloud cover, seeing and transparency forecasts the day before and the night of the shoot."],
+      "drills": ["Plan three shoot nights across a month with moon phase, cloud forecast and target visibility.", "Identify 10 constellations and 3 bright planets outdoors using only your phone app for confirmation."],
+      "mastery": "You pick a target, date and dark site for a clear new-moon night and explain why in under 5 minutes.",
+      "mistakes": ["Shooting near the full moon and washing out stars.", "Ignoring cloud and seeing forecasts and driving for nothing.", "Choosing a site with a bright city glow toward the target."]
+    },
+    {
+      "id": "camera-night-settings", "name": "Camera Setup for Night", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Configure your camera for dark-sky work: raw, manual focus, manual exposure and no stabilisation on a tripod.",
+      "steps": ["Shoot in raw with manual mode, set white balance to around 3800 to 4200 Kelvin, and turn off long exposure noise reduction.", "Use a wide, fast lens such as 14 to 24 mm at f/1.8 to f/2.8 and mount the camera on a sturdy tripod.", "Turn off image stabilisation and use a 2 second timer or remote release to avoid shake.", "Set the rear screen brightness low and use a red head torch to protect your night vision."],
+      "drills": ["Take 20 test shots of a bright star field at different ISOs from 1600 to 6400 and compare noise.", "Practice changing all main settings in the dark by feel, 10 times in a row."],
+      "mastery": "You can configure your camera for a night shoot in under 2 minutes in total darkness.",
+      "mistakes": ["Leaving image stabilisation on while on a tripod.", "Using auto white balance, which varies frame to frame.", "Using a white torch and ruining everyone's night vision."]
+    },
+    {
+      "id": "focus-on-stars", "name": "Focusing on Stars", "tier": 1, "requires": ["camera-night-settings"], "hours": 4,
+      "summary": "Achieve crisp pinpoint stars by focusing manually using live view on a bright star or distant light.",
+      "steps": ["Switch to manual focus and open live view, then magnify to 10x on a bright star or planet.", "Turn the focus ring until the star is the smallest possible point, then stop and avoid touching it.", "Take a 10 second test shot at high ISO and zoom in on the rear screen to confirm sharpness.", "Use gaffer tape to hold the focus ring in place and recheck after temperature changes."],
+      "drills": ["Focus on a bright star 10 times in different spots and check the shots at 100 percent.", "Shoot a test frame every 30 minutes on a night session to check for focus drift."],
+      "mastery": "You get pinpoint stars across at least 9 of 10 test frames, with no focus drift across a 2 hour session.",
+      "mistakes": ["Setting the lens to the infinity mark, which often is not true focus.", "Bumping the focus ring while changing settings.", "Not rechecking focus as the temperature drops."]
+    },
+    {
+      "id": "exposure-rules", "name": "Exposure Rules: 500 and NPF", "tier": 1, "requires": ["camera-night-settings"], "hours": 4,
+      "summary": "Choose a shutter time that keeps stars as points on a fixed tripod, using the 500 rule or the more accurate NPF rule.",
+      "steps": ["Learn the 500 rule: divide 500 by your focal length for a rough maximum exposure in seconds, such as 20 s at 24 mm.", "Use an NPF calculator or phone app for high-resolution sensors where the 500 rule gives trails.", "Pick ISO between 1600 and 6400 and aperture wide open, then check the histogram sits left of centre without clipping.", "Zoom in to 100 percent to check for star trailing and shorten the exposure if needed."],
+      "drills": ["Shoot the same sky at 10, 15, 20 and 30 seconds and find where stars first trail on your sensor.", "Take 30 shots at different ISOs and note the lowest ISO that gives a usable histogram."],
+      "mastery": "You choose an exposure that gives round stars and a well-exposed sky in your first 3 test frames of a session.",
+      "mistakes": ["Trusting the 500 rule on a high-resolution camera, producing trails.", "Underexposing and then lifting noise heavily in editing.", "Using a narrow aperture and losing light."]
+    },
+    {
+      "id": "milky-way-landscape", "name": "Milky Way Landscapes", "tier": 2, "requires": ["focus-on-stars", "exposure-rules", "night-sky-orientation"], "hours": 15,
+      "summary": "Combine the Milky Way with an interesting foreground in a single exposure or a blended pair.",
+      "steps": ["Scout foregrounds in daylight and plan the composition using a planetarium app for the Milky Way's angle.", "Shoot the sky at the NPF exposure, then take a longer foreground exposure or use a small amount of light painting.", "Keep light painting dim and brief, and avoid disturbing other photographers or wildlife.", "Blend sky and foreground in editing with a mask for a natural result."],
+      "drills": ["Plan and shoot 3 Milky Way compositions at 3 different foregrounds.", "Create a blend of a sharp foreground and a sharp sky from two exposures, matching white balance."],
+      "mastery": "You deliver a Milky Way landscape with sharp stars, clean noise and a well-lit foreground that you planned in advance.",
+      "mistakes": ["Choosing a foreground at night without scouting it in daylight.", "Using bright torch light on the foreground that overpowers the sky.", "Walking into unfamiliar terrain in the dark without a light or a partner."]
+    },
+    {
+      "id": "star-trails", "name": "Star Trails and Time-Lapse", "tier": 2, "requires": ["exposure-rules"], "hours": 12,
+      "summary": "Record the Earth's rotation as circular trails or a smooth time-lapse using sequences of exposures.",
+      "steps": ["Take 100 to 300 exposures of 30 seconds with a 1 second gap using an intervalometer, with the camera pointed at Polaris or the celestial equator.", "Use a fresh battery or external power, as cold drains batteries quickly.", "Stack frames with free software such as StarStax or Sequator using the lighten mode.", "For time-lapse, use shorter intervals and assemble frames into video in an editor at 24 or 30 fps."],
+      "drills": ["Shoot a 90 minute star trail sequence and stack it.", "Create a 10 second time-lapse from 250 frames and check for flicker and drift."],
+      "mastery": "You produce a clean star trail composite of at least 90 minutes with no gaps and a time-lapse of 10 seconds.",
+      "mistakes": ["Running out of battery halfway through the sequence.", "Leaving long exposure noise reduction on, causing gaps in the trails.", "Dew forming on the lens without a heater strap."]
+    },
+    {
+      "id": "moon-planets-wide", "name": "Moon and Planets with Telephoto", "tier": 2, "requires": ["focus-on-stars"], "hours": 10,
+      "summary": "Capture the moon, bright planets and conjunctions using longer lenses and quick exposures.",
+      "steps": ["Use a 200 to 600 mm lens, ISO 100 to 400, f/8 and about 1/125 for a full moon, adjusting by the histogram.", "Capture a crescent moon with earthshine using higher ISO and longer exposure, bracketed.", "Photograph planets and conjunctions at 200 mm plus and stack frames for extra detail.", "Never aim a camera at the sun without a certified solar filter, as it can damage eyes and sensors."],
+      "drills": ["Shoot the moon at 5 phases across a month and compare detail along the terminator.", "Photograph a planet conjunction with a wide and a long lens."],
+      "mastery": "You deliver a sharp, well-exposed moon image showing crater detail and a separate image of a bright planet.",
+      "mistakes": ["Overexposing the moon into a white blob.", "Using a long exposure on the moon and blurring from its motion.", "Pointing a lens at the sun without a proper filter."]
+    },
+    {
+      "id": "field-safety-and-dew", "name": "Field Safety, Dew and Cold Management", "tier": 2, "requires": ["night-sky-orientation", "camera-night-settings"], "hours": 6,
+      "summary": "Stay safe and keep gear working during long nights in remote, cold and damp places.",
+      "steps": ["Tell someone your location and return time, go with a partner when possible and carry a charged phone, whistle and first aid kit.", "Dress in layers with insulated boots and a hat, since you stand still for hours and cold arrives fast.", "Use dew heater straps on lenses and a dew shield, and keep spare lens cloths and silica gel in the bag.", "Carry spare batteries inside a warm pocket, and warm gear slowly in a sealed bag before bringing it indoors."],
+      "drills": ["Pack a night kit checklist and test it on a 2 hour session at your local dark site.", "Time how long it takes dew to form on an unprotected lens versus one with a heater strap."],
+      "mastery": "You complete a 3 hour night session with no dew on the optics, no cold injury and a person who knows where you are.",
+      "mistakes": ["Going alone to a remote site without telling anyone.", "Wearing too little because the evening felt mild.", "Wiping dew off a lens with a cloth and smearing it."]
+    },
+    {
+      "id": "blue-hour-and-twilight", "name": "Twilight, Auroras and Meteor Showers", "tier": 3, "requires": ["milky-way-landscape", "field-safety-and-dew"], "hours": 14,
+      "summary": "Capture events that need timing and luck: aurora, meteor showers, eclipses and twilight planet alignments.",
+      "steps": ["Follow aurora forecasts and a Kp index app, and head north with clear skies, aiming at a low northern horizon.", "For meteor showers, use a wide lens pointed 45 to 60 degrees from the radiant, running an intervalometer for hours.", "Use shorter exposures of 2 to 8 seconds for bright aurora to keep structure, and raise ISO as needed.", "Photograph lunar eclipses with a telephoto, and never view or shoot a solar eclipse without certified filters."],
+      "drills": ["Run an intervalometer for 2 hours on a meteor shower peak and review for streaks.", "Shoot a bright light source at 3 exposure times and find the best to keep detail."],
+      "mastery": "You capture at least one meteor or aurora frame with sharp foreground and stars from a planned event.",
+      "mistakes": ["Using 20 second exposures on a bright aurora and losing detail.", "Pointing straight at the radiant, so meteors look short.", "Looking at the sun without proper solar filters."]
+    },
+    {
+      "id": "star-tracker", "name": "Using a Star Tracker", "tier": 3, "requires": ["milky-way-landscape", "star-trails"], "hours": 20,
+      "summary": "Use a tracking mount to follow the stars and get long exposures with sharp stars and less noise.",
+      "steps": ["Set up a star tracker on a sturdy tripod, level it and align its axis to the celestial pole using the polar scope.", "Balance the camera and lens and set the tracking rate to sidereal.", "Take test exposures of 30, 60, 120 and 180 seconds at ISO 800 to 1600 and check for trailing at 100 percent.", "For landscape shots, shoot one tracked sky exposure and one untracked foreground exposure."],
+      "drills": ["Do 5 polar alignments and measure the longest exposure without trails each time.", "Shoot 20 tracked frames of the Milky Way at 120 seconds and stack them."],
+      "mastery": "You polar align in under 10 minutes and get round stars in 2 minute exposures at 85 mm in 9 of 10 frames.",
+      "mistakes": ["Poor polar alignment causing field rotation.", "Overloading the tracker beyond its payload.", "Not balancing the camera, causing tracking errors."]
+    },
+    {
+      "id": "stacking-processing", "name": "Stacking and Calibration Frames", "tier": 3, "requires": ["star-trails"], "hours": 20,
+      "summary": "Combine many exposures with dark, flat and bias frames to reduce noise and reveal faint detail.",
+      "steps": ["Shoot 20 to 100 light frames of the target, plus 20 dark frames at the same settings and temperature.", "Capture 20 flat frames with an even light source such as a tablet with a diffuser or a white t-shirt over the lens.", "Use Siril or DeepSkyStacker to calibrate and align the frames, then stack with sigma clipping.", "Stretch the stacked image in a processing program, applying gradient removal and gentle noise reduction."],
+      "drills": ["Stack 30 frames of one target with and without calibration and compare noise and vignetting.", "Create a master dark library for 3 ISO and exposure combinations."],
+      "mastery": "You deliver a calibrated stack with even background, no hot pixels and visible faint detail from at least 30 frames.",
+      "mistakes": ["Taking darks at a different temperature from lights.", "Skipping flats and leaving vignetting and dust spots.", "Over-stretching and creating a noisy, posterised result."]
+    },
+    {
+      "id": "deep-sky-telescope", "name": "Deep Sky with a Telescope or Telephoto", "tier": 4, "requires": ["star-tracker", "stacking-processing"], "hours": 40,
+      "summary": "Image nebulae, galaxies and clusters with a small refractor or telephoto lens on an equatorial mount.",
+      "steps": ["Set up a small apochromatic refractor or 200 to 400 mm lens on a guided equatorial mount with a guide camera and software such as PHD2.", "Polar align with a plate-solving tool, and calibrate guiding for 1 to 2 arcsecond RMS error.", "Capture 3 to 5 minute subframes, with 4 to 10 hours of total integration on a target such as the Orion Nebula or Andromeda.", "Use a light pollution filter or dual-band filter as needed with a cooled or modified camera for hydrogen-alpha detail."],
+      "drills": ["Run guiding for 2 hours and record RMS error with a target of 1 arcsecond.", "Collect 4 hours of integration on Andromeda over 2 nights and combine the sessions."],
+      "mastery": "You produce a deep sky image with at least 4 hours of integration, round stars and visible faint structure.",
+      "mistakes": ["Skipping guiding and getting trailed stars at long focal lengths.", "Letting dew form on the optics without a heater.", "Moving cables and causing the mount to drift or snag."]
+    },
+    {
+      "id": "planetary-imaging", "name": "Planetary and Lunar High Resolution", "tier": 4, "requires": ["moon-planets-wide", "stacking-processing"], "hours": 35,
+      "summary": "Use video capture and lucky imaging to reveal Jupiter's bands, Saturn's rings and lunar detail.",
+      "steps": ["Use a telescope of 8 inches or more with a Barlow and a planetary camera, and wait for good seeing.", "Record 2 to 3 minute videos at high frame rate, keeping Jupiter videos short because it rotates fast.", "Stack the best 10 to 20 percent of frames using AutoStakkert and sharpen with wavelets in RegiStax.", "Use an atmospheric dispersion corrector at low altitudes and derotate Jupiter or Saturn images in WinJUPOS."],
+      "drills": ["Capture 10 videos of Jupiter on different nights and compare detail with seeing conditions.", "Process 3 stacks with different percentages of frames and choose the best."],
+      "mastery": "You produce a planetary image showing at least Jupiter's belts and a moon shadow or Saturn's Cassini division, with natural colour.",
+      "mistakes": ["Recording over 3 minutes on Jupiter and smearing features.", "Over-sharpening and adding ringing artefacts.", "Shooting at low altitude without correcting for dispersion."]
+    },
+    {
+      "id": "advanced-processing-publication", "name": "Advanced Processing and Sharing", "tier": 5, "requires": ["deep-sky-telescope", "planetary-imaging"], "hours": 60,
+      "summary": "Produce competition-level images with narrowband palettes and deconvolution, and contribute to the community.",
+      "steps": ["Learn PixInsight workflows including background extraction, deconvolution, star removal and colour calibration.", "Image with narrowband filters (Ha, OIII, SII) and map them to a palette such as the Hubble palette.", "Submit images to Astronomy Picture of the Day, an astronomy club contest or the Insight Astronomy Photographer of the Year.", "Mentor beginners through a local club, share data and processing notes, and document your methods."],
+      "drills": ["Process one dataset in 3 palettes and ask 3 experienced imagers for feedback.", "Run a club session on stacking and calibration for at least 5 beginners."],
+      "mastery": "You produce narrowband deep sky images of competition standard and have been shortlisted or published, or have taught a club workshop.",
+      "mistakes": ["Over-processing with saturated, unnatural colours.", "Using false detail from over-aggressive deconvolution.", "Not documenting your methods so work cannot be repeated."]
+    }
+  ]
+}

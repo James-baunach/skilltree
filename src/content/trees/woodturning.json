@@ -1,0 +1,117 @@
+{
+  "hobby": "woodturning",
+  "nodes": [
+    {
+      "id": "lathe-safety", "name": "Lathe Safety and Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up your lathe, speed and protective gear so every session starts safe, because a flying blank can seriously injure you.",
+      "steps": ["Wear a full face shield, a dust mask, and no gloves or loose sleeves, and tie back long hair.", "Check each blank for cracks, bark inclusions and rot, then rotate by hand to make sure it clears the tool rest.", "Set the lowest speed for large or unbalanced blanks, such as 500 rpm for a 250 mm bowl, and stand out of the line of the spin.", "Learn where the power switch is and keep the area behind the lathe clear."],
+      "drills": ["Do a ten point pre-start checklist before every session for two weeks.", "Practise stopping the lathe quickly without looking down."],
+      "mastery": "You can run a complete pre-turning safety check in two minutes and state the speed range for three blank sizes.",
+      "mistakes": ["Starting at full speed with an unbalanced blank.", "Wearing gloves or a loose cuff near the work.", "Standing directly in line with the spinning wood."]
+    },
+    {
+      "id": "tools-and-sharpening", "name": "Gouges and Sharpening", "tier": 1, "requires": ["lathe-safety"], "hours": 4,
+      "summary": "Know the main turning tools and keep them sharp on a bench grinder with a jig, because sharp tools cut cleanly and safely.",
+      "steps": ["Identify the roughing gouge, spindle gouge, bowl gouge, skew chisel, parting tool and scraper, and what each does.", "Sharpen on a slow-speed grinder with a jig, such as a 40 degree bevel for a bowl gouge.", "Use the grinder with a tool rest and eye protection, and let the steel cool in water.", "Hone lightly between grindings to restore the edge."],
+      "drills": ["Sharpen a bowl gouge five times and repeat the same angle each time.", "Test the edge on end grain for a clean, shiny cut."],
+      "mastery": "You can sharpen a bowl gouge to the same bevel angle every time within five minutes.",
+      "mistakes": ["Overheating the steel and blueing the edge.", "Changing the bevel each time.", "Working with dull tools and forcing the cut."]
+    },
+    {
+      "id": "spindle-roughing", "name": "Roughing a Cylinder", "tier": 1, "requires": ["lathe-safety", "tools-and-sharpening"], "hours": 4,
+      "summary": "Turn a square spindle blank into a round cylinder with a roughing gouge, your first controlled cuts.",
+      "steps": ["Mount a 50 mm square blank between a drive centre and tailstock and set the rest 3 mm from the wood.", "Hold the roughing gouge with the flute facing the direction of travel, bevel rubbing, and cut from the middle toward each end.", "Move the tool smoothly along the rest and check the shape with callipers.", "Stop the lathe to check the surface with your fingers behind the work, never moving."],
+      "drills": ["Rough 5 blanks to 40 mm diameter within 1 mm.", "Practise 20 smooth passes without catches."],
+      "mastery": "You can turn a 250 mm cylinder with a uniform 40 mm diameter within 1 mm along its length.",
+      "mistakes": ["Starting the cut at the end and causing a catch.", "Holding the tool with the flute pointing the wrong way.", "Setting the rest too far from the wood."]
+    },
+    {
+      "id": "spindle-details", "name": "Beads, Coves and Spindle Details", "tier": 2, "requires": ["spindle-roughing"], "hours": 8,
+      "summary": "Cut the basic profile shapes with a spindle gouge, skew and parting tool, the vocabulary of legs, handles and balusters.",
+      "steps": ["Mark positions with a pencil, then cut shallow V grooves with a skew's long point or a parting tool to set the diameters.", "Roll a bead by rotating the spindle gouge from flute-up to flute-sideways as it advances over the top.", "Cut a cove by sweeping the gouge in from both sides without pushing into the centre.", "Sand through 120, 180 and 240 grit at low speed."],
+      "drills": ["Turn a practice stick with five beads and five coves of matching sizes.", "Duplicate one spindle three times and compare them."],
+      "mastery": "You can turn three matching spindles with beads, coves and fillets whose diameters match within 0.5 mm.",
+      "mistakes": ["Pushing into a cove's centre and causing a dig.", "Dull skew tips.", "Beads with flat tops."]
+    },
+    {
+      "id": "pens-and-small-projects", "name": "Pens and Small Projects", "tier": 2, "requires": ["spindle-roughing"], "hours": 8,
+      "summary": "Turn pens, tool handles and stoppers to build confidence with finished, useful projects.",
+      "steps": ["Drill the blank, glue in the brass tubes with CA glue and square the ends with a barrel trimmer.", "Mount the blanks on a mandrel and turn them down until flush with the bushings.", "Sand to 600 grit and apply a friction polish or a CA finish for a hard shine.", "Press the parts together with a pen press, and wear a dust mask for resin and exotic woods."],
+      "drills": ["Make three pens in different woods in one weekend.", "Turn a handle for a chisel to a comfortable 28 mm diameter."],
+      "mastery": "You can turn and assemble a pen with no gap at the joints and an even, glossy finish.",
+      "mistakes": ["Turning past the bushing and ruining the fit.", "Rushing the glue cure.", "Breathing exotic wood dust without a mask."]
+    },
+    {
+      "id": "sanding-and-dust", "name": "Sanding and Dust Control", "tier": 2, "requires": ["spindle-roughing"], "hours": 4,
+      "summary": "Sand turned work through the grits without rounding details, while controlling fine dust that harms your lungs over time.",
+      "steps": ["Fit dust extraction near the work and wear a powered air respirator or a P100 mask during sanding.", "Sand with the lathe at low speed, moving the paper constantly and folding it so your fingers stay cool.", "Work through 120, 180, 240 and 320 grit, wiping dust off between grades to see remaining scratches.", "Sand with the grain at the end, with the lathe off, to remove circular scratches."],
+      "drills": ["Sand one spindle through four grits and inspect it under a raking lamp.", "Compare a piece sanded with and without wiping between grits."],
+      "mastery": "You can sand a spindle through four grits to a finish with no visible scratches under raking light and with every bead still crisp.",
+      "mistakes": ["Skipping grits and leaving deep scratches.", "Holding the paper still against one spot and burning it.", "Sanding without any dust protection."]
+    },
+    {
+      "id": "faceplate-and-chucks", "name": "Faceplate Work and Chucks", "tier": 2, "requires": ["spindle-details"], "hours": 6,
+      "summary": "Hold wood for bowls and platters safely using faceplates, scroll chucks and tenons.",
+      "steps": ["Mount a disc on a faceplate with screws of the right length, so they do not go through the finished piece.", "Cut a 10 mm tenon or recess for a scroll chuck, with a dovetail profile to match the jaws.", "Tighten the chuck and check it by hand before spinning, then bring up the speed slowly.", "Always keep the tailstock supporting the blank while roughing."],
+      "drills": ["Mount and remount a 200 mm blank five times, checking for run-out.", "Cut a tenon that fits your jaws within 0.5 mm."],
+      "mastery": "You can mount a 250 mm blank on a chuck with a secure dovetail tenon and it runs true with no wobble.",
+      "mistakes": ["Using screws too long for the piece.", "A tenon that does not match the jaws.", "Skipping the tailstock during early roughing."]
+    },
+    {
+      "id": "simple-bowl", "name": "A First Bowl", "tier": 3, "requires": ["faceplate-and-chucks", "tools-and-sharpening"], "hours": 12,
+      "summary": "Turn the outside and inside of a small bowl with a bowl gouge, riding the bevel with a smooth pull cut.",
+      "steps": ["Rough the outside into a curved shape with the bowl gouge's flute at 45 degrees, working from the rim to the base.", "Cut a tenon at the foot, reverse the bowl in the chuck, and hollow the inside from the rim to the centre in stages.", "Check the wall thickness at 8 to 10 mm with callipers and keep it consistent.", "Finish the outside with a shear scrape and sand with the lathe running slowly."],
+      "drills": ["Turn five bowls of 150 mm diameter, one a day, comparing wall thickness.", "Practise the pull cut on a scrap blank for 30 minutes."],
+      "mastery": "You can turn a 200 mm bowl with a smooth curve, even 8 mm walls and a clean tool-ready surface that needs only light sanding.",
+      "mistakes": ["Pushing the tool instead of riding the bevel.", "Walls that are thick in the base and thin at the rim.", "Cutting uphill into the grain and tearing."]
+    },
+    {
+      "id": "green-wood-turning", "name": "Turning Green and Drying Wood", "tier": 3, "requires": ["simple-bowl"], "hours": 10,
+      "summary": "Work freshly cut wood into thin walled forms, and control drying so the pieces do not split.",
+      "steps": ["Cut a log into a blank with the pith to one side, seal the ends with wax and keep it from drying.", "Turn the bowl to about 10 percent of its diameter in wall thickness, then bag it in paper shavings to dry slowly.", "Let it dry for weeks, weighing it until the weight stops changing, then re-turn it to the final shape.", "Wear a mask and wash up after turning wet wood, because mould spores can irritate the lungs."],
+      "drills": ["Rough turn three green bowls and track each one's weight over four weeks.", "Compare a wax-sealed and an unsealed blank."],
+      "mastery": "You can rough-turn, dry and finish a bowl from a green log with no cracks, within 10 percent of the intended size.",
+      "mistakes": ["Leaving walls too thick so they crack on drying.", "Drying in direct sun or by a heater.", "Including the pith in the bowl, which will split."]
+    },
+    {
+      "id": "skew-chisel-mastery", "name": "Skew Chisel Planing and Peeling", "tier": 3, "requires": ["spindle-details"], "hours": 8,
+      "summary": "Use the skew chisel for a planing cut that leaves a glassy surface and for crisp V cuts, the most feared and most rewarding spindle tool.",
+      "steps": ["Set the rest slightly above centre and lay the long edge of the skew on it with the lower third of the edge on the wood.", "Plane a cylinder by sliding the tool along the rest with the bevel rubbing and taking a fine shaving.", "Cut a crisp V by pushing the long point in with a slight twist, then widen it from each side.", "Keep the upper point of the edge clear of the wood, because it catches and digs a spiral groove."],
+      "drills": ["Plane a 300 mm cylinder with the skew until it needs no sanding.", "Cut ten V grooves at marked spacings, each 2 mm deep."],
+      "mastery": "You can plane a 300 mm spindle with a skew to a surface that needs no more than light 240 grit sanding, with no catches.",
+      "mistakes": ["Letting the top point touch the wood and catching.", "Pushing with the tool handle too low.", "Using a dull skew that tears the grain."]
+    },
+    {
+      "id": "platters-and-natural-edge", "name": "Platters and Natural Edge Bowls", "tier": 3, "requires": ["simple-bowl"], "hours": 10,
+      "summary": "Turn wide shallow platters and bowls that keep the bark edge, which tests tool control and design sense.",
+      "steps": ["Mount a 300 mm platter blank on a faceplate and true the face with a light shear cut, using a lower speed.", "Cut a foot and recess so the piece can sit on a chuck, then undercut the rim for a floating look.", "For a natural edge, keep the bark on the rim and cut with the grain so that it does not tear off.", "Check for stress cracks and bark that is loose before turning at speed."],
+      "drills": ["Turn two 250 mm platters with a flat true face and a clean foot.", "Make one natural edge bowl where the bark stays attached."],
+      "mastery": "You can turn a 300 mm platter that sits flat, with a slim rim and a foot, and a natural edge bowl with intact bark.",
+      "mistakes": ["Running a large platter at high speed.", "Cutting against the bark and stripping it.", "A foot so small the platter wobbles."]
+    },
+    {
+      "id": "hollow-forms", "name": "Hollow Forms and Boxes", "tier": 4, "requires": ["simple-bowl", "green-wood-turning"], "hours": 20,
+      "summary": "Turn vases, hollow forms and lidded boxes through a small opening, where you work almost blind.",
+      "steps": ["Rough the exterior shape first and drill a depth hole through the centre to mark the finished wall thickness.", "Use hollowing tools with a laser guide or a captured system to remove the inside through a 40 mm opening.", "Measure the wall with outside callipers and cut a fitted lid with a friction or threaded join.", "Wear a face shield and keep the speed low, as thin forms can shatter with a dig."],
+      "drills": ["Turn a lidded box with a friction fit that holds in the lid with a gentle twist.", "Hollow three vases to 5 mm wall thickness."],
+      "mastery": "You can turn a hollow form 150 mm tall with a 40 mm opening and an even 4 mm wall, with a lidded box that closes with a friction fit.",
+      "mistakes": ["Cutting walls too thin in one place.", "Ignoring the vibration warning.", "Making the lid before the box, so it never fits."]
+    },
+    {
+      "id": "surface-decoration", "name": "Finishing and Surface Decoration", "tier": 4, "requires": ["simple-bowl"], "hours": 15,
+      "summary": "Add texture, colour, burning and carving, and a durable food-safe or art finish to lift a piece from good to distinctive.",
+      "steps": ["Sand to 400 grit, wipe dust with a tack cloth and apply Danish oil or a food-safe salad bowl finish.", "Texture the surface with a Sorby spiralling tool or add pyrography designs with a temperature controlled pen.", "Colour with dyes or ebonise with steel wool and vinegar, then seal it.", "Ventilate the room when using finishes and dispose of oily rags safely."],
+      "drills": ["Finish three bowls with oil, wax and lacquer and compare them.", "Practise a bead and ring pattern on a flat platter."],
+      "mastery": "You can apply a clean finish and one decorative technique to a bowl so the result looks planned, with no sanding marks in raking light.",
+      "mistakes": ["Skipping fine grits so scratches show under finish.", "Putting an unsafe finish on a food bowl.", "Over-decorating a form that needs to be plain."]
+    },
+    {
+      "id": "demonstration-and-craft-show", "name": "Teaching and Selling Your Work", "tier": 5, "requires": ["hollow-forms", "surface-decoration"], "hours": 40,
+      "summary": "Join a turners' club, demonstrate, teach and sell your work, and refine your designs through feedback from other turners.",
+      "steps": ["Join a woodturning association such as the American Association of Woodturners or a local club and attend its meetings.", "Prepare a 30 minute demonstration of one technique with a finished sample and talk through each cut.", "Enter a juried exhibition or sell at a craft fair, pricing at material cost plus hourly time.", "Keep a log of designs that sell and refine them."],
+      "drills": ["Demonstrate one technique at a club meeting and ask for notes.", "Turn a set of six matching items to a deadline."],
+      "mastery": "You can run a 30 minute live demonstration, teach a beginner to turn a bowl safely, and sell or exhibit your pieces.",
+      "mistakes": ["Teaching without stressing safety first.", "Underpricing hours of work.", "Showing only your best piece and not a consistent range."]
+    }
+  ]
+}
