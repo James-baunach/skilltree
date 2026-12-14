@@ -1,0 +1,149 @@
+{
+  "hobby": "fermentation",
+  "nodes": [
+    {
+      "id": "ferment-science-basics", "name": "How Fermentation Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understanding what the microbes are doing lets you control the result and recognise when something has gone wrong.",
+      "steps": ["Learn that lactic acid bacteria turn sugars into lactic acid, which lowers pH and protects food from spoilage.", "Understand that salt, low oxygen and a pH below 4.6 hold back harmful microbes while friendly ones thrive.", "Know the difference between lacto-fermentation, yeast fermentation and mould-based fermentation such as koji.", "Note that temperature changes speed: 18 to 22 C is gentle and flavourful, and above 27 C is fast and often too sour."],
+      "drills": ["Write a one-page chart of three ferments with their microbe, salt level and temperature.", "Test the pH of a day 1, day 3 and day 7 ferment with pH strips to see the acid rise."],
+      "mastery": "You can explain in your own words why a salted, submerged cabbage turns sour rather than rotten.",
+      "mistakes": ["Treating fermentation like rotting, then fearing everything.", "Not knowing which cloudiness and bubbles are normal.", "Ignoring temperature and getting inconsistent results."]
+    },
+    {
+      "id": "kit-and-hygiene", "name": "Equipment and Clean Technique", "tier": 1, "requires": ["ferment-science-basics"], "hours": 2,
+      "summary": "A small, clean kit and good habits prevent most failures and keep your ferments safe.",
+      "steps": ["Wash jars, lids and weights in hot soapy water and rinse well; you do not need to fully sterilise for vegetable ferments.", "Choose wide-mouth mason jars, glass or ceramic weights, and airlock lids or a loose lid to release gas.", "Use a kitchen scale that measures to 1 gram, because salt is measured by weight.", "Use non-iodised salt such as sea salt or pickling salt, and unchlorinated water or let tap water stand for 24 hours."],
+      "drills": ["Set up three jars with weights and lids and check that each vegetable stays under the brine.", "Weigh out 20 g of salt for 1 kg of cabbage three times to practise accuracy."],
+      "mastery": "You can set up a jar ferment with a weight and airlock and keep every piece submerged for a full week.",
+      "mistakes": ["Using iodised table salt, which may cloud the brine.", "Screwing lids tight so jars build up pressure.", "Washing hands only lightly before handling."]
+    },
+    {
+      "id": "sauerkraut", "name": "Sauerkraut", "tier": 1, "requires": ["kit-and-hygiene"], "hours": 3, "partyTrick": 15,
+      "summary": "Sauerkraut is the classic first ferment: just cabbage and salt, with a result you can taste every few days.",
+      "steps": ["Shred 1 kg cabbage finely and weigh it, then mix in 2 percent salt by weight, which is 20 g.", "Massage for 5 to 10 minutes until the cabbage releases its own brine and becomes wet and limp.", "Pack it tightly into a jar, press out air pockets, and weigh it down so brine covers it by 2 cm.", "Ferment at 18 to 22 C for 1 to 3 weeks, tasting from day 5, then move it to the fridge."],
+      "drills": ["Make one 1 kg jar and taste it on day 5, 8 and 12, writing down how the sourness changes.", "Make a second batch at 1.5 percent and 3 percent salt and compare against your 2 percent jar."],
+      "mastery": "You can make a jar of crunchy, sour kraut that stays submerged and tastes clean, with no mould.",
+      "mistakes": ["Not enough salt, which gives a soft, slimy result.", "Letting cabbage float above the brine.", "Opening and stirring the jar every day, which lets in more air."]
+    },
+    {
+      "id": "brine-pickles", "name": "Brine Pickles and Vegetable Ferments", "tier": 1, "requires": ["sauerkraut"], "hours": 3,
+      "summary": "A salt brine rather than dry salt works for whole or chunky vegetables such as cucumbers, carrots and green beans.",
+      "steps": ["Dissolve 30 to 50 g of salt in 1 litre of water for a 3 to 5 percent brine, and let it cool.", "Pack clean cucumbers or carrots with garlic, dill and peppercorns, and pour the brine over to cover.", "Add a tannin source such as a grape, oak or horseradish leaf to help keep the vegetables crisp.", "Ferment for 3 to 7 days at room temperature and refrigerate once they taste sour enough."],
+      "drills": ["Make a jar of cucumber pickles with and without a grape leaf and compare crispness after 7 days.", "Make a carrot and ginger ferment and taste daily for 5 days."],
+      "mastery": "You can produce crisp, sour pickles that stay firm after two weeks in the fridge.",
+      "mistakes": ["Using cucumbers with the blossom end left on, which softens them.", "Too weak a brine.", "Fermenting too warm so pickles go soft."]
+    },
+    {
+      "id": "spoilage-safety", "name": "Safety: Good Signs and Bad Signs", "tier": 1, "requires": ["sauerkraut"], "hours": 2,
+      "summary": "Knowing what is normal and what is spoilage lets you ferment with confidence and discard the right jars.",
+      "steps": ["Know normal signs: cloudy brine, bubbles, sour smell, white sediment and a thin white film of kahm yeast.", "Know bad signs: fuzzy mould in black, blue, green or pink, slimy texture, and a rotten or putrid smell.", "Skim kahm yeast, which is harmless, and discard the whole jar if there is true fuzzy mould above or below the surface.", "Use tested salt ratios and keep everything submerged; when in doubt, throw it out."],
+      "drills": ["Compare photos of kahm yeast and mould from a reliable fermenting book and describe the difference.", "Smell and taste-check every jar on a set day and keep a log of what is normal for each."],
+      "mastery": "You can tell kahm yeast from mould on sight and state the rule for what to discard.",
+      "mistakes": ["Scraping off mould and eating the rest.", "Panicking over harmless bubbles and cloudy brine.", "Reducing the salt below recommended levels."]
+    },
+    {
+      "id": "kimchi", "name": "Kimchi", "tier": 2, "requires": ["sauerkraut", "spoilage-safety"], "hours": 5,
+      "summary": "Kimchi layers cabbage, salt, chilli, garlic, ginger and fish sauce into a complex, spicy ferment with deep umami.",
+      "steps": ["Salt napa cabbage quarters with 5 percent brine or dry salt for 2 hours, then rinse and drain well.", "Mix a paste of gochugaru, garlic, ginger, fish sauce or kelp, and a rice flour porridge, then add radish and spring onion.", "Rub paste between every leaf using gloves, pack it into a jar, and press down so no air remains.", "Leave 1 to 2 days at room temperature, then refrigerate, and taste at week 1, 2 and 4."],
+      "drills": ["Make a 1 kg batch of napa kimchi and taste it every 3 days for two weeks.", "Make a smaller vegan batch with kelp and miso in place of fish sauce and compare flavour."],
+      "mastery": "You can make a batch of kimchi with a balanced, spicy-sour flavour and reliably good texture.",
+      "mistakes": ["Not rinsing the salted cabbage, making it too salty.", "Handling the chilli paste without gloves.", "Overfilling the jar so it overflows as gas builds."]
+    },
+    {
+      "id": "hot-sauce-ferment", "name": "Fermented Hot Sauce", "tier": 2, "requires": ["brine-pickles"], "hours": 4,
+      "summary": "Fermenting chillies for a few weeks builds depth and tang that you cannot get from simply blending them with vinegar.",
+      "steps": ["Chop chillies, garlic and onion, weigh them, and add 3 percent salt by weight, then pack with some water to form brine.", "Ferment under the brine for 1 to 3 weeks at room temperature until it tastes sour and fruity.", "Blend with a bit of the brine and strain if you want a smooth sauce, adjusting thickness with brine.", "Add a splash of vinegar to bring the pH below 4 and refrigerate, and wear gloves and eye protection when blending."],
+      "drills": ["Make two bottles using different chillies and compare heat and flavour.", "Measure the pH of the final sauce with a pH meter aiming for below 4.0."],
+      "mastery": "You can make a balanced fermented hot sauce with a measured pH below 4.0 and a smooth, pourable texture.",
+      "mistakes": ["Blending hot chillies and breathing in the fumes.", "Making the sauce too thick to pour.", "Adding too much vinegar and losing ferment flavour."]
+    },
+    {
+      "id": "kombucha-kefir", "name": "Kombucha, Kefir and Ginger Bug", "tier": 2, "requires": ["kit-and-hygiene", "spoilage-safety"], "hours": 6,
+      "summary": "Living cultures such as a SCOBY, kefir grains and ginger bug turn sweet liquids into fizzy, tangy drinks.",
+      "steps": ["Brew sweet tea at roughly 70 g of sugar per litre, cool it to room temperature, and add a SCOBY with some starter tea.", "Ferment kombucha for 7 to 14 days at 22 to 26 C, covered with a cloth, and taste regularly.", "Ferment milk kefir for 24 hours with grains, strain, and start the next batch right away.", "Bottle kombucha with fruit for a second ferment of 2 to 3 days, and burp bottles to avoid dangerous overpressure."],
+      "drills": ["Brew a 1 litre kombucha batch and taste every day from day 6 until it is balanced.", "Make a second ferment in a thick swing-top bottle and refrigerate it after 2 days, releasing pressure daily."],
+      "mastery": "You can run a continuous kombucha batch and bottle it fizzy without any bottle failures.",
+      "mistakes": ["Using thin bottles that can burst.", "Letting the second ferment go too long.", "Using metal utensils or a reactive vessel."]
+    },
+    {
+      "id": "sourdough-yeasts", "name": "Wild Yeast and Sourdough Starter", "tier": 3, "requires": ["kombucha-kefir"], "hours": 8,
+      "summary": "A sourdough starter is a stable mix of wild yeast and bacteria that you feed, and it drives bread, pancakes and more.",
+      "steps": ["Mix equal weights of whole rye or wheat flour and water in a jar and leave at 24 C, feeding daily after day 2.", "Discard most of the starter at each feed, keeping 20 g and adding 50 g flour and 50 g water.", "Look for doubling in 4 to 8 hours, with a pleasant tangy smell, which usually takes 7 to 14 days.", "Store it in the fridge and feed it weekly, or dry some as a backup in case it dies."],
+      "drills": ["Make a starter and keep a feeding log noting the peak time for 14 days.", "Bake one loaf and one batch of pancakes from your starter to test its strength."],
+      "mastery": "You can maintain a starter that reliably doubles within 6 hours of feeding and use it to bake a loaf.",
+      "mistakes": ["Giving up on day 3 when activity slows, which is normal.", "Using chlorinated water that slows the culture.", "Feeding too rarely, so it becomes acidic and weak."]
+    },
+    {
+      "id": "koji-miso", "name": "Koji, Miso and Shio Koji", "tier": 3, "requires": ["kimchi", "spoilage-safety"], "hours": 10,
+      "summary": "Koji, the mould Aspergillus oryzae grown on rice, produces enzymes that turn grains and beans into savoury miso, soy sauce and sake.",
+      "steps": ["Steam rice, cool to 35 C, and inoculate with koji spores, then incubate at 30 to 35 C for 40 to 48 hours with high humidity.", "Check the rice for a white, fluffy, sweet-smelling mould, and stir or break it up to release heat at 18 and 30 hours.", "Mix cooked soybeans, koji and salt, pack tightly into a crock, and cover with a layer of salt to exclude air.", "Age miso for 3 to 12 months in a cool place, tasting at intervals, and make quick shio koji in a week with koji, salt and water."],
+      "drills": ["Make a 500 g batch of shio koji at 13 percent salt and use it to marinate chicken or vegetables.", "Make a small batch of miso and write down the salt percentage, koji ratio and age date."],
+      "mastery": "You can grow a healthy batch of koji rice and use it to start a miso that smells sweet and savoury.",
+      "mistakes": ["Letting koji overheat above 40 C.", "Mistaking yellow-green contamination for good koji.", "Skimping on the salt cover on miso."]
+    },
+    {
+      "id": "tempeh-natto-dairy", "name": "Tempeh, Yoghurt and Cheese Cultures", "tier": 3, "requires": ["kombucha-kefir", "koji-miso"], "hours": 8,
+      "summary": "Different cultures need different temperatures and times, and success comes from holding them steady.",
+      "steps": ["Make tempeh by hulling and boiling soybeans with vinegar, drying them, adding Rhizopus starter, and incubating at 30 C for 24 to 36 hours.", "Make yoghurt by heating milk to 82 C, cooling to 43 C, adding a starter, and holding it for 6 to 10 hours.", "Make a simple fresh cheese by adding acid or rennet to warmed milk and draining the curds.", "Use a temperature-controlled box, such as a cooler with a heating pad or a sous vide unit, to hold stable temperature."],
+      "drills": ["Make a batch of yoghurt and compare 6 hour and 10 hour incubations for tartness.", "Incubate tempeh and check at 24 hours for a firm white mycelium cake that holds together."],
+      "mastery": "You can run a stable 43 C yoghurt incubation and make a firm, sliceable tempeh.",
+      "mistakes": ["Holding temperatures too high and killing the culture.", "Not drying soybeans before inoculating.", "Skipping the milk heating step."]
+    },
+    {
+      "id": "brewing-wine-mead", "name": "Mead, Cider and Fruit Wines", "tier": 4, "requires": ["sourdough-yeasts", "tempeh-natto-dairy"], "hours": 12,
+      "summary": "Alcoholic fermentation with cultivated yeast opens a world of mead, cider and country wines, with measurable control.",
+      "steps": ["Sanitise everything with a no-rinse sanitiser, because alcoholic ferments are vulnerable to spoilage organisms.", "Measure sugar with a hydrometer to find your original gravity, and use it to calculate the final alcohol content.", "Pitch a suitable yeast with nutrient, ferment at 18 to 22 C under an airlock, then rack off the sediment.", "Age for months, then bottle once the gravity is stable for 3 days in a row, to avoid bottle bombs."],
+      "drills": ["Make a 1 gallon batch of mead, taking gravity readings at the start, at 1 week and at the end.", "Make a cider from pressed apples and compare dry and sweet finishes by stopping at different gravities."],
+      "mastery": "You can make a stable, clear mead or cider with a documented gravity log and safe bottling.",
+      "mistakes": ["Bottling before fermentation is finished.", "Skipping sanitation.", "Not recording gravity so you cannot tell what happened."]
+    },
+    {
+      "id": "vinegar-garum", "name": "Vinegars, Garum and Long Ferments", "tier": 4, "requires": ["koji-miso", "hot-sauce-ferment"], "hours": 10,
+      "summary": "Long, slow ferments such as vinegar, fish sauce and fermented black garlic build the most intense flavours in a cook's pantry.",
+      "steps": ["Make vinegar by exposing alcohol to oxygen with acetic acid bacteria, using a mother and a wide vessel covered with cloth.", "Make a koji-based garum by mixing proteins, koji and 20 percent salt and aging it for several months at warm temperatures.", "Test the acidity of vinegar with titration strips, aiming for 4 to 6 percent acetic acid, before bottling.", "Strain, bottle and label every long ferment with the date, ingredients and salt level."],
+      "drills": ["Start a 1 litre cider vinegar and taste at 4, 8 and 12 weeks.", "Make a small garum from mushrooms or fish scraps and keep it at 35 C for 8 weeks, shaking weekly."],
+      "mastery": "You can produce a vinegar with a measured acidity of at least 4 percent and a safe, savoury fermented sauce.",
+      "mistakes": ["Sealing a vinegar jar airtight so the bacteria cannot breathe.", "Using too little salt in garum.", "Not labelling and forgetting what is in a jar."]
+    },
+    {
+      "id": "troubleshoot-advanced", "name": "Diagnosis and Troubleshooting", "tier": 4, "requires": ["koji-miso", "kombucha-kefir"], "hours": 8,
+      "summary": "Experienced fermenters read symptoms, such as slime, softness or off flavours, and trace them back to cause and fix them.",
+      "steps": ["Diagnose soft vegetables as too warm, too little salt or contaminated, and test the effect by changing one variable.", "Identify off flavours: yeasty, vinegary, nail polish or sulphur, and relate each to a microbe or temperature.", "Keep a detailed log of salt percentage, temperature, date and taste for every batch.", "Use pH meter readings to verify safe acidity below 4.6 for vegetable ferments and below 4.0 for sauces."],
+      "drills": ["Deliberately make three ferments with 1, 2 and 4 percent salt and describe each result at day 7.", "Use a pH meter to log acidity daily for a week on one ferment and graph the curve."],
+      "mastery": "You can name the likely cause for five different failed ferments, and your log shows how you fixed them.",
+      "mistakes": ["Changing several variables at once.", "Failing to log, so patterns never emerge.", "Trusting smell alone when pH data is available."]
+    },
+    {
+      "id": "fermentation-teaching", "name": "Teaching Fermentation Workshops", "tier": 5, "requires": ["troubleshoot-advanced", "tempeh-natto-dairy"], "hours": 10,
+      "summary": "Teaching a workshop shows you can explain the science, demonstrate technique and keep others safe.",
+      "steps": ["Plan a 2-hour workshop in which each person makes and takes home one jar of kraut or kimchi.", "Prepare a handout with salt percentages, temperatures, safety signs and a troubleshooting table.", "Demonstrate the weighing, massaging and packing steps first, then guide each person through their own jar.", "Follow up with attendees a week later to answer questions and learn what went wrong."],
+      "drills": ["Run a workshop for 6 people and have each weigh their own salt to the gram.", "Create a one-page safe-practices sheet and test it on a beginner who has never fermented."],
+      "mastery": "You can run a workshop where 6 beginners each leave with a correctly salted, submerged jar.",
+      "mistakes": ["Skipping the safety talk.", "Using volume measures for salt.", "Overloading beginners with too many ferments at once."]
+    },
+    {
+      "id": "fermentation-signature", "name": "Building a Signature Fermented Pantry", "tier": 5, "requires": ["vinegar-garum", "brewing-wine-mead", "troubleshoot-advanced"], "hours": 15,
+      "summary": "A master maintains a rotating pantry of ferments and uses them to create original dishes, drinks and products.",
+      "steps": ["Keep at least 8 ferments running on a calendar: kraut, kimchi, hot sauce, miso, vinegar, kombucha, kefir and a drink.", "Create original recipes that combine ferments, for example a miso and kimchi sauce or a koji-cured fish.", "Document every batch with photos, salt and times so you can reproduce your best results.", "Share products at a market or supper, following local food rules on labelling and sale of fermented foods."],
+      "drills": ["Cook a 3-course menu where every course uses at least one of your own ferments.", "Reproduce your best kimchi from your notes and compare it against the original in a blind tasting with 3 friends."],
+      "mastery": "You can serve a full meal built on your own ferments, produced from documented, repeatable batches.",
+      "mistakes": ["Running too many ferments at once to track properly.", "Selling products without checking local regulations.", "Not documenting, so a great batch cannot be repeated."]
+    },
+    {
+      "id": "salt-brine-math", "name": "Salt Percentages and Brine Maths", "tier": 2, "requires": ["kit-and-hygiene", "sauerkraut"], "hours": 2,
+      "summary": "Weighing salt as a percentage of the food, or of the water, is what makes ferments safe and repeatable instead of guesswork.",
+      "steps": ["Weigh vegetables and add 2 percent salt by weight for dry-salted ferments such as kraut, so 20 g for each 1 kg.", "For brines, weigh the water and add 3.5 to 5 percent salt by weight of the water, and stir until fully dissolved.", "Include the weight of any water in the total when calculating a brine for packed whole vegetables, and write the numbers down.", "Adjust within the range: lower salt for fast, mild ferments, and higher salt for warm kitchens and long storage."],
+      "drills": ["Calculate and weigh the salt for 5 different quantities of cabbage, from 300 g to 2 kg, and check each with a spreadsheet.", "Make three 500 g jars at 1.5, 2 and 3 percent salt, and compare softness and sourness at day 7."],
+      "mastery": "You can work out the correct salt weight for any amount of vegetables or brine in under a minute without a recipe.",
+      "mistakes": ["Measuring salt by teaspoons, since grain size changes the weight.", "Forgetting to weigh the vegetables before salting.", "Using too little salt in a warm kitchen."]
+    },
+    {
+      "id": "kvass-water-kefir", "name": "Kvass, Water Kefir and Fizzy Drinks", "tier": 3, "requires": ["kombucha-kefir", "salt-brine-math"], "hours": 5,
+      "summary": "Quick, lightly fizzy ferments such as beet kvass, water kefir and ginger beer give you refreshing drinks without brewing equipment.",
+      "steps": ["Make beet kvass by covering chopped beets with a 2 percent salt brine and fermenting for 3 to 5 days at room temperature.", "Brew water kefir by feeding grains with sugar water, dried fruit and a slice of lemon for 48 hours, then strain.", "Bottle ginger beer using a ginger bug, sugar and lemon in thick, pressure-rated bottles for 2 to 3 days.", "Chill bottles before opening, open them slowly over a sink, and burp daily during the second ferment."],
+      "drills": ["Make a 1 litre batch of beet kvass and taste it daily from day 3, refrigerating it at your best point.", "Bottle two ginger beers, one for 2 days and one for 4, and measure the fizz and sweetness."],
+      "mastery": "You can make a fizzy ginger beer or water kefir that is carbonated, balanced and bottled without any bursting.",
+      "mistakes": ["Using decorative bottles that cannot take pressure.", "Leaving the second ferment unattended for days.", "Using chlorinated water that harms the grains."]
+    }
+  ]
+}

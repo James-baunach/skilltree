@@ -1,0 +1,157 @@
+{
+  "hobby": "homebrewing",
+  "nodes": [
+    {
+      "id": "beer-basics", "name": "How Beer Is Made", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understand the four ingredients and the broad process so every later step makes sense.",
+      "steps": ["Learn the chain: malt is mashed to release sugars, the wort is boiled with hops, cooled, then yeast ferments it into beer.", "Learn what each ingredient does: malt gives sugar and body, hops add bitterness and aroma, yeast makes alcohol and flavour, and water carries it all.", "Check your local home-brewing laws, including volume limits, and note that distilling is illegal in many countries.", "Taste a few commercial beers and write down which you would like to brew first."],
+      "drills": ["Draw the full brew day process from memory on one page with temperatures and times.", "Explain to a friend in two minutes what each ingredient contributes."],
+      "mastery": "You can describe the full brewing process from grain to glass and name the job of each ingredient without notes.",
+      "mistakes": ["Assuming beer is just fermented malt juice with no boil step.", "Ignoring local laws on production volume.", "Starting with a complicated recipe before understanding the basics."]
+    },
+    {
+      "id": "sanitation", "name": "Cleaning & Sanitising", "tier": 1, "requires": ["beer-basics"], "hours": 2,
+      "summary": "Sanitation is the single biggest factor in avoiding infected, off-tasting beer.",
+      "steps": ["Clean first with an oxygen-based cleaner such as PBW or OxiClean Free to remove residue, because sanitiser cannot work on dirt.", "Sanitise everything that touches cooled wort using a no-rinse acid sanitiser such as Star San, mixed to the label ratio.", "Contact time is about 60 seconds, and foam is fine and safe to leave in place.", "Avoid scratching plastic fermenters with scrubbers, since scratches harbour bacteria."],
+      "drills": ["Clean and sanitise a fermenter, airlock, spoon and thermometer in under ten minutes.", "Mix a 5 litre spray bottle of sanitiser and use it to sanitise at least five items."],
+      "mastery": "You can sanitise a full set of equipment so that nothing touches cooled wort unsanitised during a batch.",
+      "mistakes": ["Using household bleach and leaving chlorophenol flavours.", "Rinsing sanitiser off with tap water and reintroducing microbes.", "Skipping the cleaning step before sanitising."]
+    },
+    {
+      "id": "equipment-kit", "name": "Equipment & Starter Kit", "tier": 1, "requires": ["beer-basics"], "hours": 2,
+      "summary": "Assemble a basic kit that lets you brew 19 litre (5 gallon) batches reliably.",
+      "steps": ["Get a 25 litre kettle, a 23 litre fermenter with lid and airlock, an auto-siphon, tubing and a bottle capper.", "Add a floating thermometer, a hydrometer and test jar, and a long stainless spoon.", "Buy 40 to 50 brown 500 ml bottles with crown caps, or a keg setup later.", "Pick a beginner extract kit with fresh ingredients and a recipe sheet."],
+      "drills": ["Lay out the kit and check you have every item before brew day, ticking off a written list.", "Fill the fermenter with water and test it for leaks and stable airlock fit."],
+      "mastery": "You can set out a complete kit for a brew with nothing missing and the fermenter confirmed leak-free.",
+      "mistakes": ["Buying a kettle too small, so the wort boils over.", "Using scratched or old plastic buckets.", "Forgetting the bottle capper or a hydrometer."]
+    },
+    {
+      "id": "extract-brew", "name": "Your First Extract Brew", "tier": 1, "requires": ["sanitation", "equipment-kit"], "hours": 5,
+      "summary": "Brew a beer from malt extract and hops, the easiest route to a good first batch.",
+      "steps": ["Heat 11 litres of water to 70 C, steep specialty grains in a bag for 20 minutes, then remove and let them drain without squeezing.", "Remove from heat, stir in the malt extract fully and return to a boil, watching it closely for boil-overs.", "Add hops at the times in the recipe, for example 60 minutes for bittering and 5 for aroma.", "Chill to 20 C in an ice bath, transfer to a sanitised fermenter, top up to 19 litres and pitch yeast."],
+      "drills": ["Brew one extract batch end to end and log every time, volume and temperature in a notebook.", "Practise chilling a pot of water in an ice bath to 20 C and time how long it takes."],
+      "mastery": "You can brew an extract batch in about four hours with no boil-over, correct volume and pitching temperature.",
+      "mistakes": ["Adding the extract while the burner is on, scorching the bottom.", "Pitching yeast into hot wort and killing it.", "Leaving a boiling kettle unattended and getting a boil-over."]
+    },
+    {
+      "id": "fermentation-bottling", "name": "Fermentation, Bottling & Conditioning", "tier": 1, "requires": ["extract-brew"], "hours": 4,
+      "summary": "Let the yeast do its job, then package and carbonate the beer safely.",
+      "steps": ["Ferment at 18 to 20 C for ales and watch the airlock, then give it 10 to 14 days before testing the gravity.", "Take hydrometer readings two days apart, and bottle only when the final gravity is stable.", "Dissolve priming sugar, about 5 g per litre, in boiled water and mix gently into the beer before filling.", "Bottle, cap and condition at room temperature for two weeks, then chill and taste."],
+      "drills": ["Take a hydrometer reading on day 7, day 10 and day 12 and record whether gravity has stabilised.", "Fill and cap 20 bottles without foaming or leaving more than 2 cm of headspace."],
+      "mastery": "You can bottle a batch at stable final gravity and get evenly carbonated, clear beer with no gushers.",
+      "mistakes": ["Bottling before fermentation has finished, which can cause exploding bottles.", "Adding too much priming sugar.", "Aerating beer during transfer, which leads to stale, cardboard flavours."]
+    },
+    {
+      "id": "yeast-handling", "name": "Yeast & Fermentation Control", "tier": 2, "requires": ["fermentation-bottling"], "hours": 6,
+      "summary": "Healthy yeast at the right temperature is the secret to clean beer.",
+      "steps": ["Learn the main strains: American ale such as US-05, English ale, Belgian, and lager yeasts, and what each tastes like.", "Check pitch rate, about 1 million cells per millilitre per degree Plato, and make a starter for strong beers.", "Control fermentation temperature with a swamp cooler, a fridge and thermostat or a heat belt.", "Rehydrate dry yeast or oxygenate wort for liquid yeast to start fermentation quickly."],
+      "drills": ["Ferment the same recipe at 18 C and 24 C and compare esters in a side-by-side tasting.", "Make a 2 litre yeast starter and watch for signs of active fermentation within 24 hours."],
+      "mastery": "You can hold a fermentation within 1 C of target and finish a beer with a clean, intended yeast profile.",
+      "mistakes": ["Letting fermentation temperature spike in summer and making fusel flavours.", "Under-pitching strong beers and getting a stuck fermentation.", "Using expired yeast without checking its viability."]
+    },
+    {
+      "id": "hops-science", "name": "Hops: Bittering, Flavour & Aroma", "tier": 2, "requires": ["extract-brew"], "hours": 5,
+      "summary": "Hop timing and variety shape bitterness and aroma, and IBU calculations let you design a recipe on purpose.",
+      "steps": ["Understand that alpha acids isomerise during the boil, so a 60 minute addition adds bitterness and a 5 minute addition adds flavour.", "Learn what whirlpool and dry-hop additions do: aroma with little extra bitterness.", "Taste single-hop beers with Cascade, Saaz, East Kent Goldings and Citra to learn their characters.", "Use brewing software to calculate IBUs from alpha acid, weight, time and volume."],
+      "drills": ["Rub and smell five whole hop samples and write three descriptors for each.", "Calculate IBUs for a pale ale in brewing software at three different 60 minute hop weights."],
+      "mastery": "You can build a hop schedule to hit a target of 35 IBU with a defined flavour and aroma addition.",
+      "mistakes": ["Boiling aroma hops for 60 minutes so the aroma disappears.", "Using pellet weights from a recipe without checking the alpha acid percentage.", "Dry hopping too long and getting grassy flavours."]
+    },
+    {
+      "id": "malt-and-recipes", "name": "Malts, Grain Bills & Recipe Design", "tier": 2, "requires": ["extract-brew"], "hours": 5,
+      "summary": "Base and specialty malts determine colour, body and flavour, and recipe design means choosing them deliberately.",
+      "steps": ["Learn base malts such as pale ale, pilsner and Maris Otter, and specialty malts such as crystal, chocolate and roasted barley.", "Keep specialty malts to about 5 to 15 percent of the grain bill so they add flavour without overwhelming.", "Calculate original gravity, final gravity, ABV, colour in SRM and IBU in free brewing software.", "Study the style guidelines from BJCP to match recipes to style targets."],
+      "drills": ["Design a brown ale recipe on paper and check its numbers fall inside the BJCP range.", "Taste crystal 40, crystal 120 and chocolate malt samples chewed raw and note flavours."],
+      "mastery": "You can write an original recipe that lands within style range for OG, IBU and colour and brew it successfully.",
+      "mistakes": ["Using too much crystal malt and making cloying, sweet beer.", "Writing a recipe with no regard for style gravity ranges.", "Not recording the actual brewhouse efficiency."]
+    },
+    {
+      "id": "water-chemistry-basics", "name": "Water Basics", "tier": 2, "requires": ["fermentation-bottling"], "hours": 4,
+      "summary": "Beer is about 90 percent water, and chlorine and mineral content affect both flavour and mash performance.",
+      "steps": ["Get your local water report or a test, and note calcium, sulphate, chloride, bicarbonate and chlorine or chloramine.", "Remove chlorine and chloramine with one crushed Campden tablet per 20 litres, which prevents chlorophenol flavours.", "Use filtered or bottled water if your tap water is very hard or has strong flavour.", "Learn that sulphate accentuates hop bitterness and chloride supports malt fullness."],
+      "drills": ["Treat 20 litres of tap water with a Campden tablet and compare the taste to untreated water.", "Brew a small batch with filtered water and compare it with a tap-water batch."],
+      "mastery": "You can treat your water to remove chlorine and explain which minerals suit pale ales and which suit stouts.",
+      "mistakes": ["Brewing with chloramine in the water and getting medicinal flavours.", "Adding mineral salts with no idea of the starting water.", "Using distilled water without adding any minerals."]
+    },
+    {
+      "id": "all-grain-mash", "name": "All-Grain Mashing", "tier": 3, "requires": ["malt-and-recipes", "water-chemistry-basics", "hops-science"], "hours": 10,
+      "summary": "Mash milled grain yourself to convert starch to fermentable sugar and gain full control over the beer.",
+      "steps": ["Heat strike water to about 73 C so that grain added reaches a mash temperature of 66 to 68 C, using a calculator for exact numbers.", "Stir thoroughly, hold temperature for 60 minutes in an insulated mash tun or a bag in a kettle (BIAB).", "Sparge or lift the bag and rinse the grain with 76 C water, collecting wort until you hit the pre-boil volume.", "Check pH, which should be 5.2 to 5.6 at room temperature, and measure pre-boil gravity."],
+      "drills": ["Do a mash temperature test with plain water and a thermometer to learn how fast your tun loses heat.", "Brew a simple pale ale all-grain and compare efficiency to your target."],
+      "mastery": "You can hit a mash temperature within 1 C and reach brewhouse efficiency within 5 points of target.",
+      "mistakes": ["Mashing too hot and getting a sweet, under-attenuated beer.", "Sparging with water above 77 C and extracting harsh tannins.", "Crushing the grain too finely and getting a stuck sparge."]
+    },
+    {
+      "id": "troubleshooting-off-flavours", "name": "Off-Flavours & Troubleshooting", "tier": 3, "requires": ["yeast-handling", "all-grain-mash"], "hours": 8,
+      "summary": "Name the fault, find the cause, and fix it for the next batch.",
+      "steps": ["Learn the common faults: diacetyl as butterscotch, acetaldehyde as green apple, DMS as cooked corn, oxidation as cardboard, and infection as sour or phenolic.", "Trace each to its cause, for example diacetyl to short fermentation or early cold crash.", "Use an off-flavour spiking kit or a local homebrew club session to train your nose.", "Keep a brew log so each fault can be matched with the process notes."],
+      "drills": ["Smell and taste off-flavour spiked samples and identify at least four of six faults blind.", "Review three of your old batches and write one process fix for each fault found."],
+      "mastery": "You can correctly name the cause of four out of five common off-flavours in a blind sampling.",
+      "mistakes": ["Blaming the recipe when the real problem is fermentation temperature.", "Throwing out an infected batch without recording what went wrong.", "Skipping a diacetyl rest and bottling too early."]
+    },
+    {
+      "id": "kegging-carbonation", "name": "Kegging & Force Carbonation", "tier": 3, "requires": ["fermentation-bottling", "yeast-handling"], "hours": 6,
+      "summary": "Kegs save hours of bottling and allow exact control of carbonation and serving.",
+      "steps": ["Set up a Cornelius keg, CO2 tank, regulator, gas and liquid lines and a faucet or picnic tap.", "Purge the keg of oxygen with CO2 before and after filling, to protect the beer from stale flavours.", "Set the regulator to 10 to 12 psi at 3 C for most ales and give it about a week, or use a carbonation chart.", "Check all joints for leaks with a spray of sanitiser or soapy water."],
+      "drills": ["Pressure-test a keg and every connection, and then check there is no pressure loss after 24 hours.", "Carbonate two kegs to two different volumes of CO2 and taste the difference."],
+      "mastery": "You can fill, purge and carbonate a keg to the desired volumes of CO2 and serve with no leaks or foamy pours.",
+      "mistakes": ["Over-pressurising a keg and ignoring the relief valve.", "Skipping purging and oxidising the beer.", "Storing a CO2 tank unsecured, where it could fall."]
+    },
+    {
+      "id": "lager-brewing", "name": "Lager Brewing & Temperature Control", "tier": 3, "requires": ["yeast-handling", "all-grain-mash"], "hours": 12,
+      "summary": "Lagers are unforgiving of mistakes, and making a clean one proves your process is solid.",
+      "steps": ["Build a fermentation chamber from a fridge or freezer and an external temperature controller.", "Pitch twice as much yeast as for an ale, about 1.5 million cells per millilitre per degree Plato, at 10 C.", "Ferment at 10 to 12 C, raise to 18 C for a 2 day diacetyl rest near the end, and then lower slowly.", "Lager at 1 to 2 C for 4 to 8 weeks before serving."],
+      "drills": ["Calibrate a fridge controller with a thermometer in a bottle of water, aiming for a stable 10 C.", "Brew a Helles or Pilsner and write tasting notes at 2, 4 and 6 weeks of lagering."],
+      "mastery": "You can brew a clean lager with no detectable diacetyl or sulphur after lagering and a clear, bright finish.",
+      "mistakes": ["Pitching too little yeast and stressing the fermentation.", "Skipping the diacetyl rest.", "Dropping temperature too fast and shocking the yeast."]
+    },
+    {
+      "id": "advanced-water-ph", "name": "Water Chemistry & Mash pH Control", "tier": 4, "requires": ["all-grain-mash", "troubleshooting-off-flavours"], "hours": 10,
+      "summary": "Adjust minerals and acid to build water profiles targeted to each style and to hit ideal mash pH.",
+      "steps": ["Use a water calculator such as Bru'n Water or Brewfather to enter your source water and target profile.", "Add gypsum, calcium chloride and sometimes baking soda or lactic acid by weight to hit target sulphate to chloride ratios.", "Measure mash pH with a calibrated meter after 15 minutes of mashing and aim for 5.2 to 5.4.", "Brew the same recipe with two profiles, and taste them side by side."],
+      "drills": ["Build three profiles: soft for pilsner, balanced for pale ale, and chloride-rich for hazy IPA.", "Measure and log mash pH for five brews and see how well the calculator predicted it."],
+      "mastery": "You can predict mash pH within 0.1 of the measured value and can taste the effect of a changed mineral profile.",
+      "mistakes": ["Adding mineral salts blindly without a calculator.", "Using an uncalibrated pH meter.", "Overdoing sulphate and getting harsh, chalky bitterness."]
+    },
+    {
+      "id": "advanced-styles", "name": "Hazy IPAs, Sours & Complex Styles", "tier": 4, "requires": ["lager-brewing", "advanced-water-ph", "kegging-carbonation"], "hours": 14,
+      "summary": "Advanced styles demand specific methods: oxygen-free hop handling, kettle souring, mixed cultures and barrel ageing.",
+      "steps": ["For hazy IPAs, use a high-protein grist, big whirlpool and dry-hop additions, and closed transfers to avoid oxygen.", "For kettle sours, hold wort at 38 C with Lactobacillus for 24 to 48 hours until pH reaches about 3.4, then boil to kill the bacteria.", "For mixed-culture beers, dedicate separate plastic gear, because Brettanomyces and Lactobacillus can infect other batches.", "Taste and log each beer at several ages, and adjust recipes in small steps."],
+      "drills": ["Brew a hazy IPA and measure dissolved oxygen exposure by keeping the dry-hop transfer closed.", "Kettle-sour a small batch and track pH every 12 hours until it reaches target."],
+      "mastery": "You can brew two advanced styles that taste true to type, with documented process steps and a clean sour or hop profile.",
+      "mistakes": ["Using shared equipment for sour and clean beers.", "Letting oxygen into a hazy IPA, turning it brown and dull.", "Skipping the boil after kettle souring."]
+    },
+    {
+      "id": "recipe-refinement", "name": "Process Control & Recipe Refinement", "tier": 4, "requires": ["advanced-water-ph", "troubleshooting-off-flavours"], "hours": 12,
+      "summary": "Master brewers repeat a beer exactly; use records and measurement to get the same result every time.",
+      "steps": ["Log gravity at every stage, volumes, temperatures, pH and yeast pitch, and note actual versus planned numbers.", "Adjust grist, mash or hop additions one variable at a time to improve a recipe over successive batches.", "Taste a retained bottle of each batch over several months to learn how the beer ages.", "Brew the same recipe three times to prove repeatability within 2 gravity points."],
+      "drills": ["Brew your best recipe three times and compare OG, FG and tasting notes across all three.", "Write a process sheet detailed enough for another brewer to follow."],
+      "mastery": "You can brew the same beer three times with OG and FG matching within 2 points and tasters finding them the same.",
+      "mistakes": ["Changing multiple variables at once.", "Failing to record actual numbers.", "Trusting memory over measurement."]
+    },
+    {
+      "id": "bjcp-judging", "name": "BJCP Judging & Competitions", "tier": 4, "requires": ["troubleshooting-off-flavours", "malt-and-recipes"], "hours": 15,
+      "summary": "The Beer Judge Certification Program trains you to assess beer to a recognised standard and gives structured feedback.",
+      "steps": ["Study the BJCP Style Guidelines and learn the aroma, appearance, flavour, mouthfeel and overall impression of each style.", "Take the free BJCP Beer Exam sample or an online Tasting Exam and practise written scoresheets.", "Enter your beers in local competitions and read the judges' feedback carefully.", "Steward at a competition to see how flights are organised and judged."],
+      "drills": ["Score six commercial examples on BJCP scoresheets and compare to published descriptions.", "Enter two beers in a local competition and write a fix list from the feedback."],
+      "mastery": "You can complete a BJCP-format scoresheet with notes that a certified judge would call accurate and constructive.",
+      "mistakes": ["Scoring on personal preference rather than style guidelines.", "Skipping the written comments.", "Entering beers poorly bottled or with the wrong style category."]
+    },
+    {
+      "id": "brewing-mastery", "name": "Medal-Level Brewing", "tier": 5, "requires": ["advanced-styles", "recipe-refinement", "bjcp-judging"], "hours": 40,
+      "summary": "Master brewers produce consistent, award-winning beers across a range of styles and understand every variable.",
+      "steps": ["Pick four styles and brew each repeatedly, refining until blind tasters score them 40 plus on the BJCP scale.", "Compete in national-level competitions such as the National Homebrew Competition and track medals and feedback.", "Run a full cycle from original recipe to finished keg with documented gravity, pH, water and yeast data.", "Reflect on each result, and set precise improvement goals for the next batch."],
+      "drills": ["Enter six beers across three competitions in a year and record results.", "Hold a blind panel with three experienced brewers on your best beer and take notes."],
+      "mastery": "You can win a medal or score 38 plus on a BJCP scoresheet at a sanctioned competition with a beer of your own design.",
+      "mistakes": ["Entering beers that are not ready or fully carbonated.", "Chasing medals in styles you do not enjoy.", "Ignoring the judges' repeated feedback."]
+    },
+    {
+      "id": "teaching-and-clubs", "name": "Teaching & Leading a Brew Club", "tier": 5, "requires": ["brewing-mastery"], "hours": 20,
+      "summary": "Teaching new brewers, running group brews and organising club events deepen your knowledge and grow the community.",
+      "steps": ["Run a beginner brew day: demonstrate cleaning and sanitising, an extract brew, and bottling for a group of four to six.", "Host a club tasting where each member brings a beer and gets structured BJCP feedback.", "Plan a club group buy for grain and hops, and set up a shared recipe library.", "Mentor a new brewer through three batches and use their questions to improve your teaching."],
+      "drills": ["Teach a first-time brewer one complete extract batch and note their mistakes.", "Organise a blind tasting of eight club beers with scoring sheets and feedback."],
+      "mastery": "You can lead a beginner through a successful first batch and run a well-organised club tasting event.",
+      "mistakes": ["Overloading beginners with water chemistry on day one.", "Giving feedback that is blunt and not actionable.", "Neglecting sanitation reminders during group brews."]
+    }
+  ]
+}

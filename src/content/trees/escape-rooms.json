@@ -1,0 +1,173 @@
+{
+  "hobby": "escape-rooms",
+  "nodes": [
+    {
+      "id": "room-rules-safety", "name": "Rules and Safety Briefing", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Every room has house rules about what you may touch, move or force. Knowing them keeps you safe and stops you wasting time on things that are not puzzles.",
+      "steps": ["Listen to the whole briefing and ask what is off limits, such as fixtures, ceiling panels or items marked with tape.", "Learn how to signal the game master and how to leave the room at once in an emergency.", "Never force a lock, climb on furniture or pry at anything; every real solution opens without strength.", "Check pockets and bags are stowed so you do not lose or confuse personal items with props."],
+      "drills": ["Before your next game, repeat back the three most important rules to a friend in under 30 seconds.", "On entry, spend 20 seconds locating the exit, any hint device and any marked no-touch items."],
+      "mastery": "You can state the room's off-limits items, hint method and emergency exit procedure without prompting, before the timer starts.",
+      "mistakes": ["Skipping the briefing because you are eager to start.", "Forcing a stuck lock instead of asking for a hint.", "Moving or standing on furniture that was not meant to be used."]
+    },
+    {
+      "id": "systematic-search", "name": "Systematic Searching", "tier": 1, "requires": ["room-rules-safety"], "hours": 2,
+      "summary": "Most lost minutes come from missed items, not hard puzzles. A methodical sweep finds every clue, key and hidden compartment once instead of five times.",
+      "steps": ["Divide the room into zones, such as floor level, waist level and above eye height, and sweep each in turn.", "Open every container, lift every cushion and look under, behind and inside objects, then put them back as found.", "Note anything odd: numbers, symbols, colours, mismatched items or text that seems out of place.", "Say aloud what you find so the whole team knows the item exists."],
+      "drills": ["Search your own living room in 3 minutes and list every number, symbol and letter visible.", "Time a friend hiding 5 small objects in one room, then find all of them in under 4 minutes."],
+      "mastery": "You can sweep a furnished room in 5 minutes and report every writing, number and symbol, with no repeat searches of the same spot.",
+      "mistakes": ["Searching the same obvious spots again and again.", "Pocketing items and forgetting to tell the team.", "Leaving drawers open and cluttering the room so finds get lost."]
+    },
+    {
+      "id": "calling-out-finds", "name": "Calling Out and Sorting Finds", "tier": 1, "requires": ["systematic-search"], "hours": 2,
+      "summary": "A shared pile of found items is the team's memory. Keeping it organised lets everyone see which clues might connect.",
+      "steps": ["Pick one table or corner as the clue station and put every found item there, grouped by type.", "Announce each find with a short label, such as 'blue key' or 'four-digit lock'.", "Keep locks and unmatched keys together so likely pairings are obvious.", "Move solved items to a separate spot so they do not distract."],
+      "drills": ["In a 10-minute game, count how many finds you call out and aim for every one to be announced.", "Play a card sorting game with a friend, grouping 20 mixed items by colour, number or symbol in 2 minutes."],
+      "mastery": "You can keep a clue station where every unsolved item is grouped and visible, and a teammate can find any item within 10 seconds.",
+      "mistakes": ["Hoarding items in your pocket or hands.", "Mixing solved and unsolved items together.", "Shouting finds so vaguely nobody knows what you mean."]
+    },
+    {
+      "id": "reading-the-room", "name": "Reading the Room Design", "tier": 1, "requires": ["systematic-search"], "hours": 2,
+      "summary": "Rooms are designed by people with habits. Learning how puzzles are laid out tells you where to look and what is probably a red herring.",
+      "steps": ["Notice the theme and story, since props that fit the story usually carry puzzles and props that do not are often decoration.", "Look for locks, since every lock implies a clue elsewhere and tells you what kind of code you need.", "Count locks by type, such as four-digit, directional, letter and key, so you know how many solves remain.", "Observe the room's flow, as most rooms guide you through one area before opening the next."],
+      "drills": ["On entering, list all visible locks by type within 60 seconds.", "After a game, write down which props turned out to be decoration and which carried clues."],
+      "mastery": "You can look at a room for 60 seconds and correctly list its locks by type and predict the number of puzzles that gate the next area.",
+      "mistakes": ["Treating every prop as a clue and drowning in red herrings.", "Ignoring locks until you have a code for them.", "Fixating on one area when the room design points elsewhere."]
+    },
+    {
+      "id": "team-communication", "name": "Team Communication Basics", "tier": 1, "requires": ["calling-out-finds"], "hours": 2,
+      "summary": "Escape rooms are team sports. Clear talking stops people duplicating work and lets the person who sees the answer get heard.",
+      "steps": ["Say what you are working on, such as 'I have the bookshelf puzzle', so others do not join in needlessly.", "Ask for fresh eyes when stuck for more than three minutes and pass the puzzle along.", "Give brief updates when you solve something so the team knows what is opened.", "Listen to quiet members, who often spot the answer others overlook."],
+      "drills": ["Play one game where each person announces their current task every time they switch, and count the announcements.", "Practise handing a stuck puzzle to a teammate with a one-sentence summary of what you tried."],
+      "mastery": "You can run a 60-minute game in which no two people work on the same puzzle for more than a minute without knowing it.",
+      "mistakes": ["Working silently so no one knows what you have solved.", "Hogging one puzzle for twenty minutes.", "Talking over quieter teammates."]
+    },
+    {
+      "id": "number-and-code-locks", "name": "Locks and Codes", "tier": 2, "requires": ["reading-the-room"], "hours": 3,
+      "summary": "Padlocks, directional locks and key locks each imply a type of answer. Matching clues to the lock they feed is the heart of the game.",
+      "steps": ["Learn the lock types: four-digit and three-digit combinations, letter locks, directional dials and keyed padlocks.", "Match each lock to its answer format, so a five-letter clue feeds a five-letter lock.", "Try codes with trailing zeros, repeated digits and reversed order before concluding you are wrong.", "Check whether a directional lock wants arrow input, such as up, down, left, right, rather than numbers."],
+      "drills": ["Set up three locks at home with different codes and have a friend hide clue cards for each; solve in 10 minutes.", "Given 10 clue sets on paper, name the lock type each fits in 2 minutes."],
+      "mastery": "You can look at any clue and name the lock type it should feed in under 10 seconds, and rarely try a mismatched format.",
+      "mistakes": ["Trying a code on the wrong lock repeatedly.", "Assuming a four-digit lock only takes numbers when it may take letters.", "Spinning dials randomly and wasting time."]
+    },
+    {
+      "id": "cipher-basics", "name": "Cipher Basics", "tier": 2, "requires": ["number-and-code-locks"], "hours": 4,
+      "summary": "Many rooms hide messages in simple ciphers. A handful of standard ones cover most cases and are quick to recognise.",
+      "steps": ["Learn the Caesar shift, A1Z26 number-to-letter, Morse code, Pigpen and Atbash ciphers.", "Keep a cheat sheet in your head of Morse for the common letters, and A=1 through Z=26.", "Spot patterns: letters grouped in fives hint at a shift, dots and dashes hint at Morse.", "When you get a nonsense result, try a different shift or reverse the direction before changing cipher."],
+      "drills": ["Decode 10 short Caesar messages by hand in 15 minutes, trying shifts systematically.", "Learn Morse for all letters over a week with 10 minutes a day and decode a 20-letter message."],
+      "mastery": "You can recognise the common ciphers on sight and decode a 15-letter message in any of them in under 3 minutes without a reference.",
+      "mistakes": ["Guessing at random shifts instead of working through them in order.", "Forgetting that Atbash reverses the alphabet.", "Giving up when the first cipher does not work rather than testing the next."]
+    },
+    {
+      "id": "pattern-and-logic", "name": "Pattern and Logic Puzzles", "tier": 2, "requires": ["reading-the-room"], "hours": 4,
+      "summary": "Sequences, grid logic, matching and ordering puzzles appear in nearly every room. They reward patience and a sheet of paper.",
+      "steps": ["Write down the data from the puzzle on paper so you can cross things out and see relationships.", "For sequences, check differences, repeats and positions, including whether colours map to numbers.", "For grid logic, use elimination: mark what is impossible first, then what must be true.", "Check your answer against every clue before entering it."],
+      "drills": ["Complete five logic grid puzzles from a puzzle book, each in under 10 minutes.", "Make a 5-item sequence puzzle for a friend using colours, shapes or numbers and time their solve."],
+      "mastery": "You can solve a medium logic grid or colour sequence puzzle in under 8 minutes by writing out data and elimination, with no guesses.",
+      "mistakes": ["Solving in your head without writing anything down.", "Entering an answer without checking it against all clues.", "Missing that one clue only applies in a specific order."]
+    },
+    {
+      "id": "physical-and-mechanical", "name": "Physical and Mechanical Puzzles", "tier": 2, "requires": ["number-and-code-locks"], "hours": 3,
+      "summary": "Mazes, magnets, light beams and hidden compartments are the hands-on side of the game. They reward gentle, careful manipulation.",
+      "steps": ["Handle props gently and watch for ones that slide, rotate, lift or unscrew; stop if you need force.", "Try magnets, UV torches and mirrors on items, since many rooms use them as reveal tools.", "Look for matching shapes or notches that suggest an item slots into another.", "If a mechanism does not move, ask whether a missing piece or step is blocking it."],
+      "drills": ["Solve three mechanical puzzle boxes or burr puzzles at home over two weeks without forcing any piece.", "In a game, test every UV torch or magnet on at least five surfaces."],
+      "mastery": "You can open a mechanical puzzle box by logical exploration rather than force, and explain which steps in the sequence unlocked it.",
+      "mistakes": ["Forcing moving parts and breaking props.", "Ignoring tools like UV lights because the room looks normal.", "Not trying a prop in different orientations."]
+    },
+    {
+      "id": "hint-and-time-management", "name": "Hints and Time Management", "tier": 2, "requires": ["team-communication", "pattern-and-logic"], "hours": 3,
+      "summary": "Time is the real puzzle. Knowing when to ask for a hint and where to spend minutes can be the difference between escaping and falling short.",
+      "steps": ["Set a stuck rule, such as asking for a hint after five minutes on one puzzle with no progress.", "Check the clock at set points, like every 15 minutes, and compare progress with the time left.", "Request hints early for puzzles you cannot parse and save solve time for ones you understand.", "Park a puzzle when you hit a wall and move to another, remembering what you tried."],
+      "drills": ["Play a game while noting the time each puzzle takes, then review which ones cost the most.", "Practise deciding on a hint in under 30 seconds in a game after the stuck rule triggers."],
+      "mastery": "You can complete a 60-minute room with a team using no more than two hints and finishing with at least five minutes spare.",
+      "mistakes": ["Refusing hints out of pride and running out of time.", "Spending 15 minutes on a puzzle you could have parked.", "Never checking the clock until the final ten minutes."]
+    },
+    {
+      "id": "meta-puzzles-chains", "name": "Meta Puzzles and Clue Chains", "tier": 3, "requires": ["cipher-basics", "pattern-and-logic"], "hours": 5,
+      "summary": "Stronger rooms chain answers into new puzzles. Seeing the chain lets you predict what an answer will be used for before you have it.",
+      "steps": ["Map the chain on paper: which clue feeds which lock, which item opens which box, and what remains.", "Look for a final meta puzzle, where answers from several earlier puzzles combine into one code.", "Collect partial answers even before you know their use, since they may be needed later.", "Reconstruct what you do not have by looking at the shape of the final puzzle, such as blank slots."],
+      "drills": ["After a game, draw the full puzzle chain from memory and compare it with the game master's.", "Take a puzzle hunt meta with 5 answers and find the pattern that links them within 20 minutes."],
+      "mastery": "You can draw the dependency chain of a room while playing and predict at least one puzzle's purpose before solving it.",
+      "mistakes": ["Throwing away partial answers that feed the final puzzle.", "Not mapping which puzzles are still open.", "Assuming each puzzle is independent when the room is linear."]
+    },
+    {
+      "id": "red-herrings-misdirection", "name": "Spotting Red Herrings", "tier": 3, "requires": ["reading-the-room", "meta-puzzles-chains"], "hours": 3,
+      "summary": "Some props and clues are decoys or leftovers. Learning to tell them apart saves wasted minutes and sharpens judgement.",
+      "steps": ["Ask whether an item has been used by the puzzle chain; unused items are suspects but not always decoys.", "Check if numbers or text have a match elsewhere, since a lone clue with no partner is often decoration.", "Park suspected red herrings after a short check and revisit them only if you are truly stuck.", "Learn designer habits, such as the same item used in two puzzles or a prop that is redundant."],
+      "drills": ["After each game, list five props you spent time on that were red herrings and why you misjudged them.", "Given a photo of a room, rate 10 objects as likely clue or likely decoration and compare with the answer."],
+      "mastery": "You can correctly judge at least four of five objects in a room as clue or decoration, and leave decoys after under a minute.",
+      "mistakes": ["Burning ten minutes on a prop that is pure set dressing.", "Dismissing a lone clue that is actually the key to a later step.", "Assuming nothing is decoration at all."]
+    },
+    {
+      "id": "advanced-ciphers-lateral", "name": "Advanced Ciphers and Lateral Thinking", "tier": 3, "requires": ["cipher-basics", "meta-puzzles-chains"], "hours": 6,
+      "summary": "Harder rooms use keyword ciphers, book codes, braille and extraction tricks. They reward lateral thinking and breadth of knowledge.",
+      "steps": ["Learn Vigenere, book codes, semaphore, braille, NATO alphabet and binary or hex conversions.", "Practise extraction: taking the first, last or nth letter, or letters in highlighted positions.", "Ask what other layers a clue has, such as the order, the colours or the position on the page.", "Search for the key phrase or word that unlocks a keyword cipher in a nearby clue."],
+      "drills": ["Decode five Vigenere messages with a given key in 20 minutes by hand.", "Solve three extraction puzzles from a puzzle hunt archive, noting the trick used each time."],
+      "mastery": "You can solve a puzzle needing two stacked steps, such as extraction followed by a cipher, in under 10 minutes without a hint.",
+      "mistakes": ["Stopping at the first layer of a clue.", "Not looking for the keyword that a cipher needs.", "Confusing semaphore with flag signals of a different system."]
+    },
+    {
+      "id": "team-roles-leadership", "name": "Team Roles and Leadership", "tier": 3, "requires": ["hint-and-time-management", "red-herrings-misdirection"], "hours": 4,
+      "summary": "High-performing teams give people roles that match their strengths. A light touch of leadership keeps everyone busy and heard.",
+      "steps": ["Assign roles at the start, such as a searcher, a codebreaker, a logic solver and a clock watcher.", "Rotate roles when someone is stuck so energy does not stall.", "As a leader, check in with quiet members and reconcile competing ideas quickly.", "Call a regroup every 15 minutes to share found items and update the chain map."],
+      "drills": ["Lead a team of four through a 45-minute game, giving each member a named role and swapping once.", "After a game, hold a 5-minute debrief covering what worked, what slowed you and one change."],
+      "mastery": "You can lead a mixed team of beginners to a successful escape, with every member solving or finding at least one clue.",
+      "mistakes": ["Taking over every puzzle yourself.", "Failing to rotate people when a role is not working.", "Skipping the regroup and discovering duplicated work late."]
+    },
+    {
+      "id": "speed-escapes", "name": "Speed Escaping", "tier": 4, "requires": ["team-roles-leadership", "advanced-ciphers-lateral"], "hours": 10,
+      "summary": "Fast teams solve rooms in half the time. Speed comes from parallel solving, minimal chatter and a deep bank of familiar puzzle types.",
+      "steps": ["Split the team early and let each person take a lock chain, reconvening only on shared puzzles.", "Use short fixed phrases for common calls, such as 'code needed' or 'item to station'.", "Pre-plan hint use, asking for hints at the first sign of a stall rather than after long debates.", "Review recordings or notes of previous runs to cut repeated delays, like slow searches or double work."],
+      "drills": ["Escape a 60-minute room in under 40 minutes with a team of four, and record a split time for each puzzle.", "Play the same room twice a month apart and aim to cut your time by 25 percent on a known layout."],
+      "mastery": "You can lead a team to escape an unfamiliar 60-minute room in under 35 minutes with at most one hint.",
+      "mistakes": ["Over-splitting the team so nobody knows the overall state.", "Chasing speed and missing finds that cost a hint later.", "Letting the fastest player do all the solving and leaving others idle."]
+    },
+    {
+      "id": "room-variety-hard", "name": "Hard Rooms and Variety", "tier": 4, "requires": ["advanced-ciphers-lateral", "team-roles-leadership"], "hours": 12,
+      "summary": "Expert players seek out difficult rooms and different formats: horror, outdoor, digital, puzzle boxes and games with low escape rates.",
+      "steps": ["Pick rooms by escape rate, with 20 to 30 percent considered hard, and book at least four different themes.", "Try other formats, such as outdoor city games, digital rooms and tabletop escape boxes.", "Adapt your strategy for dark, tight or story-heavy rooms, including different search methods for low light.", "Record each game in a log: theme, time, hints, difficulty, best puzzle and what you would do differently."],
+      "drills": ["Play five hard rooms, with an escape rate under 30 percent, across at least three companies in one year and log each.", "Complete two non-room formats, such as a tabletop box and an outdoor trail, and compare their puzzle styles."],
+      "mastery": "You can escape a room with a posted escape rate below 25 percent in time using no more than two hints.",
+      "mistakes": ["Only playing rooms from one company and learning one designer's style.", "Booking hard rooms before you have the fundamentals.", "Not logging games and repeating the same errors."]
+    },
+    {
+      "id": "puzzle-hunt-participation", "name": "Puzzle Hunts and Events", "tier": 4, "requires": ["advanced-ciphers-lateral", "speed-escapes"], "hours": 15,
+      "summary": "Puzzle hunts take the same skills into long form, with metas, extraction and teamwork over hours or days. They are the natural next step.",
+      "steps": ["Join a beginner-friendly hunt or a local city event with a small team of four to six.", "Use shared spreadsheets or documents to track puzzles, partial answers and who is working on each.", "Learn standard hunt conventions, such as flavour text hinting at the cipher and answers being words or phrases.", "Take part in a debrief and read solutions afterward to study new techniques."],
+      "drills": ["Finish one full puzzle hunt, tracking each puzzle in a shared spreadsheet from start to finish.", "Read solutions of five solved puzzles and note one new technique per puzzle."],
+      "mastery": "You can complete a mid-level puzzle hunt with your team, solving at least half of the puzzles and cracking one meta.",
+      "mistakes": ["Working without a shared tracker and duplicating effort.", "Ignoring flavour text that points to the solving method.", "Skipping the solutions afterward and missing new techniques."]
+    },
+    {
+      "id": "game-master-hosting", "name": "Hosting a Home Escape Game", "tier": 4, "requires": ["meta-puzzles-chains", "team-roles-leadership"], "hours": 12,
+      "summary": "Running a game for friends teaches what makes puzzles fair. You learn to hide clues, pace a story and give hints without spoiling.",
+      "steps": ["Pick a story and a tight 30 to 45 minute puzzle chain with five to seven puzzles and a clear final goal.", "Build puzzles that each have one unambiguous answer, using locks, ciphers and hidden items.", "Playtest with someone who has not seen it, watching where they get stuck and adjusting.", "Prepare a three-tier hint ladder: a nudge, a stronger pointer and the answer, delivered as needed."],
+      "drills": ["Build and run a 5-puzzle home game for four friends and collect written feedback on pacing.", "Write three hint tiers for each of your puzzles and test them on a playtester."],
+      "mastery": "You can host a home game where a fresh group of players escapes with 5 to 10 minutes spare and rates the puzzles as fair.",
+      "mistakes": ["Making puzzles with more than one valid answer.", "Skipping the playtest and shipping broken clues.", "Giving the answer when a nudge would have done."]
+    },
+    {
+      "id": "puzzle-design-craft", "name": "Puzzle Design Craft", "tier": 5, "requires": ["game-master-hosting", "puzzle-hunt-participation"], "hours": 25,
+      "summary": "Designing original puzzles is the highest craft, because a good puzzle gives a clean aha, fair clues and one answer. It is what separates players from designers.",
+      "steps": ["Start from the aha moment, then work backward to build clues that lead to it without giving it away.", "Test every puzzle with at least three fresh solvers and record where each one stalls and how long it takes.", "Remove ambiguity: ensure each clue has exactly one reading and the answer self-confirms, such as forming a real word.", "Layer puzzles into a flow with variety of types, so no two adjacent puzzles use the same skill."],
+      "drills": ["Design and fully test five original puzzles, each solved by three testers within 5 to 15 minutes.", "Take one puzzle and rewrite it three times to reduce ambiguity, comparing tester results each version."],
+      "mastery": "You can design a puzzle that unseen testers solve in the intended time range and describe as fair, with the answer self-confirming.",
+      "mistakes": ["Designing a puzzle only the author can solve.", "Leaving the answer unconfirmed so solvers doubt it.", "Using the same puzzle type back to back."]
+    },
+    {
+      "id": "build-and-run-a-room", "name": "Building and Running a Full Room", "tier": 5, "requires": ["puzzle-design-craft", "room-variety-hard"], "hours": 40,
+      "summary": "Building a complete room combines story, puzzles, set and safety. It can be a pop-up, a community event or a business, and it demands real planning.",
+      "steps": ["Write a story, a puzzle chain map and a full list of props, locks and resets for a 45 to 60 minute game.", "Build the set with safe, sturdy materials, clear exits, fire-safe lighting and wiring that meets local rules.", "Run at least ten test groups, timing each puzzle and aiming for about 20 to 40 percent escape rate if hard.", "Set up a reset checklist, hint system and game master script so each session runs the same."],
+      "drills": ["Run ten test groups through your room, logging escape time, hints used and puzzles that failed.", "Write a 30-item reset checklist and time a full reset, aiming under 15 minutes."],
+      "mastery": "You can run a room for 50 or more paying or public groups with consistent reset, safe operation and average ratings above 4 out of 5.",
+      "mistakes": ["Ignoring fire exits, wiring and capacity rules when building the set.", "Skipping playtests and launching with broken puzzles.", "Having no reset checklist, so props go missing between games."]
+    },
+    {
+      "id": "teaching-and-community", "name": "Coaching Teams and Community", "tier": 4, "requires": ["team-roles-leadership", "hint-and-time-management"], "hours": 8,
+      "summary": "Teaching new players, writing reviews and joining the community sharpens your own skill and grows the hobby around you.",
+      "steps": ["Take a first-timer team through a room as a coach, giving advice before and a debrief after.", "Write honest reviews that describe puzzle quality, story, hints and fairness without spoilers.", "Join a local or online community to swap room recommendations and puzzle ideas.", "Offer to playtest a new room for a local venue or a designer friend and give structured feedback."],
+      "drills": ["Coach one beginner team through a full game and collect their feedback on what helped.", "Write three spoiler-free room reviews of at least 150 words, each covering puzzles, story and hints."],
+      "mastery": "You can coach a group of first-timers to escape and they can name at least three habits you taught them.",
+      "mistakes": ["Giving away answers when coaching rather than teaching technique.", "Posting spoilers in reviews.", "Giving vague feedback that designers cannot act on."]
+    }
+  ]
+}

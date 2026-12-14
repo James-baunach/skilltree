@@ -1,0 +1,149 @@
+{
+  "hobby": "french-cooking",
+  "nodes": [
+    {
+      "id": "mise-en-place", "name": "Mise en Place and Kitchen Order", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Mise en place, everything in its place, is the French kitchen's first rule. Organised prep is what makes fast, calm cooking possible.",
+      "steps": ["Read a recipe through twice, then list every ingredient and tool and set them out in small bowls before you light a flame.", "Keep a damp cloth under your board and a bowl for scraps so your workspace stays clean as you cut.", "Taste and season as you go, wiping and resetting your station between each stage of the recipe."],
+      "drills": ["Prep a full omelette meal, with eggs, herbs and butter laid out, and time it from first cut to plate.", "Cook the same dish twice, once with prep done and once without, and compare how rushed you felt."],
+      "mastery": "You prep every ingredient for a three-part dish before heating a pan and finish with a clear station.",
+      "mistakes": ["Starting to cook before reading the full recipe.", "Leaving scraps and wet cloths in the way.", "Prepping everything, then forgetting to taste at each stage."]
+    },
+    {
+      "id": "stocks-fonds", "name": "Stocks (Fonds)", "tier": 1, "requires": ["mise-en-place"], "hours": 4,
+      "summary": "Stock is the base of French sauces and soups. A clear, well-flavoured fond separates ordinary cooking from classical cooking.",
+      "steps": ["Cover chicken bones with cold water, bring just to a simmer, and skim the foam for the first 20 minutes.", "Add a mirepoix of onion, carrot and celery, a bouquet garni and a few peppercorns, and hold at a bare simmer for 4 hours.", "Strain through a fine sieve, cool it fast in an ice bath, then chill and lift off the fat before storing."],
+      "drills": ["Make a white chicken stock and a brown stock from roasted bones and compare colour and richness.", "Reduce one cup of stock by half and taste how salt and gelatin concentrate."],
+      "mastery": "You make a clear, gelled chicken stock that sets lightly in the fridge and has no cloudy or greasy taste.",
+      "mistakes": ["Boiling hard, which clouds the stock.", "Salting the stock before reducing it.", "Cooling slowly on the counter and risking spoilage."]
+    },
+    {
+      "id": "omelette-eggs", "name": "French Omelette and Eggs", "tier": 1, "requires": ["mise-en-place"], "hours": 3, "partyTrick": 5,
+      "summary": "A classic French omelette is pale, soft and rolled, with no browning. It trains heat control and quick hands.",
+      "steps": ["Whisk three eggs with a pinch of salt until no streaks remain, then heat butter in a nonstick pan over medium heat.", "Stir with a fork while shaking the pan until the eggs form small curds, then stop and let the base set for a moment.", "Tilt the pan, fold the omelette into a thirds roll and tip it onto the plate seam down, with a baveuse centre."],
+      "drills": ["Make 10 omelettes in one session, aiming each at 60 seconds or less.", "Make an omelette with herbs (fines herbes) and one with gruyere and compare the finish."],
+      "mastery": "You make a smooth, pale yellow omelette with a soft centre in under 90 seconds without any browning.",
+      "mistakes": ["Using high heat, which browns and toughens the egg.", "Overfilling the omelette so it tears when folded.", "Letting the eggs set without stirring first."]
+    },
+    {
+      "id": "vinaigrette-salad", "name": "Vinaigrette and Bistro Salads", "tier": 1, "requires": ["mise-en-place"], "hours": 2,
+      "summary": "A true vinaigrette is an emulsion of oil, acid and mustard. It is the fastest way to learn seasoning and balance.",
+      "steps": ["Whisk a spoonful of Dijon mustard with red wine vinegar and salt, then drizzle in oil slowly to emulsify, at 3 parts oil to 1 part acid.", "Wash and thoroughly dry frisee or butter lettuce so the dressing clings instead of pooling.", "Dress the salad in a large bowl just before serving, tossing gently with your hands and tasting a leaf."],
+      "drills": ["Make three vinaigrettes with sherry, red wine and lemon and note how each changes the same leaf.", "Make a frisee aux lardons with a poached egg and time the poaching at 3 minutes."],
+      "mastery": "You emulsify a stable vinaigrette by hand and dress a salad so each leaf is coated but not wet.",
+      "mistakes": ["Pouring oil in too fast, so it splits.", "Dressing leaves too early so they wilt.", "Leaving the greens wet so the dressing slides off."]
+    },
+    {
+      "id": "pan-sauteing", "name": "Searing, Sauteing and Pan Sauces", "tier": 1, "requires": ["stocks-fonds"], "hours": 5,
+      "summary": "A seared protein and a pan sauce built on its fond form the backbone of bistro cooking: golden crust, then a sauce in minutes.",
+      "steps": ["Pat a chicken breast dry, salt it, and sear in hot oil skin side down without moving it until golden, about 5 minutes.", "Pour off excess fat, add chopped shallot, deglaze with white wine, scraping up the browned bits, and reduce by half.", "Add stock, reduce again, then swirl in cold butter off the heat to finish the sauce until glossy."],
+      "drills": ["Make a pan sauce five times with different deglazing liquids: wine, cider, brandy, vinegar and stock.", "Sear four chicken breasts in one session and take each to 74 C internal with a probe."],
+      "mastery": "You sear meat with an even crust and produce a glossy pan sauce in under 10 minutes, with no greasy film.",
+      "mistakes": ["Crowding the pan, so meat steams.", "Adding butter while the sauce is still boiling, so it splits.", "Moving the meat before it releases naturally."]
+    },
+    {
+      "id": "mother-sauces", "name": "Mother Sauces: Bechamel and Veloute", "tier": 2, "requires": ["stocks-fonds", "pan-sauteing"], "hours": 6,
+      "summary": "Bechamel and veloute start with a roux. Mastering them opens the door to gratins, soups and hundreds of derived sauces.",
+      "steps": ["Melt butter, whisk in an equal weight of flour, and cook the roux for 2 minutes without colour, stirring constantly.", "Add warm milk gradually, whisking out lumps, and simmer 15 minutes with a clove-studded onion for bechamel.", "For veloute, use warm white stock, simmer 20 minutes, skim and strain until it coats a spoon smoothly."],
+      "drills": ["Make bechamel with 3 different thicknesses by changing flour to milk ratio, and test each on a spoon.", "Turn one bechamel into a mornay with gruyere, and one into a soubise with onion."],
+      "mastery": "You make a lump-free bechamel and veloute that coat the back of a spoon and show no raw flour taste.",
+      "mistakes": ["Adding cold liquid to a hot roux, so it clumps.", "Not cooking the flour long enough.", "Letting the sauce catch on the pan corners and scorch."]
+    },
+    {
+      "id": "hollandaise-emulsions", "name": "Hollandaise and Warm Emulsions", "tier": 2, "requires": ["omelette-eggs", "mother-sauces"], "hours": 5,
+      "summary": "Hollandaise and bearnaise are delicate warm emulsions. They teach temperature control and how to rescue a broken sauce.",
+      "steps": ["Whisk egg yolks with a splash of water over a bain-marie until thick and ribbon-like, never letting the bowl get too hot to touch.", "Remove from the heat and whisk in warm clarified butter in a thin stream until glossy and thick.", "Season with lemon, salt and cayenne, and keep warm at about 60 C, covered, for no more than an hour."],
+      "drills": ["Make hollandaise three times, and deliberately break one by overheating, then fix it with a teaspoon of warm water.", "Turn a hollandaise into bearnaise by adding a reduction of tarragon, shallot and vinegar."],
+      "mastery": "You whisk a stable hollandaise in 10 minutes, and rescue a split one without starting over.",
+      "mistakes": ["Overheating the yolks into scrambled egg.", "Adding butter too fast, so it splits.", "Holding the sauce warm too long and risking food safety."]
+    },
+    {
+      "id": "knife-cuts-mirepoix", "name": "Classical Knife Cuts", "tier": 2, "requires": ["mise-en-place"], "hours": 6,
+      "summary": "French kitchens cut vegetables to precise shapes so they cook evenly. Julienne, brunoise and tourne show your control.",
+      "steps": ["Square the sides of a carrot to a block, then slice into planks and then matchsticks 3 mm wide for julienne.", "Cut julienne crosswise into 3 mm cubes for brunoise, and cut a larger 6 mm dice for macedoine.", "Practise tourne, shaping a potato into a seven-sided barrel 5 cm long, using a small paring knife."],
+      "drills": ["Julienne two carrots in under 3 minutes, keeping sticks within 1 mm of each other.", "Tourne 10 potatoes in one session and keep the best three."],
+      "mastery": "You brunoise a shallot and julienne a carrot in uniform cuts, and tourne seven potatoes in 15 minutes.",
+      "mistakes": ["Skipping the squared block, so cuts vary.", "Using a dull knife that slips.", "Tucking fingers out of the claw grip when cutting fast."]
+    },
+    {
+      "id": "braising-ragout", "name": "Braising: Coq au Vin and Boeuf Bourguignon", "tier": 2, "requires": ["pan-sauteing", "knife-cuts-mirepoix"], "hours": 8, "partyTrick": 45,
+      "summary": "A braise turns tough cuts into silky meat in wine and stock. It is the heart of rustic French cooking.",
+      "steps": ["Brown floured beef chuck in batches, then sweat mirepoix and tomato paste in the same pot until the paste darkens.", "Deglaze with red wine, reduce by half, add stock and a bouquet garni, and cover.", "Cook at 150 C for 2.5 to 3 hours until a fork slides in, then finish with glazed pearl onions and sauteed mushrooms."],
+      "drills": ["Braise short ribs with the lid on and another with it off and compare the sauce concentration.", "Test the meat every 30 minutes after hour two and note when it turns tender."],
+      "mastery": "You braise beef until fork tender in a glossy, reduced sauce, with vegetables that keep their shape.",
+      "mistakes": ["Skipping the browning, so the sauce is pale.", "Boiling rather than gently braising.", "Cooking the garnish with the meat until it turns to mush."]
+    },
+    {
+      "id": "roast-chicken-trussing", "name": "Roasting and Trussing a Chicken", "tier": 3, "requires": ["braising-ragout"], "hours": 6,
+      "summary": "Poulet roti is the classic chef's test. Truss, season, roast evenly and make a jus, all with minimal ingredients.",
+      "steps": ["Dry the bird overnight in the fridge uncovered, salt it generously, and truss with butcher's twine so the legs and wings sit tight.", "Roast at 220 C for 15 minutes, then lower to 190 C until the thigh reaches 74 C, basting once or twice.", "Rest 15 minutes, carve into eight pieces, and make a jus from the pan with stock and a splash of wine."],
+      "drills": ["Roast three chickens, one dry-brined, one wet-brined and one unsalted, and compare crispness and juiciness.", "Truss a chicken in under 2 minutes with one length of twine."],
+      "mastery": "You roast a chicken with crisp skin, juicy meat and a clear jus, and truss and carve it neatly.",
+      "mistakes": ["Skipping the rest, which loses juices.", "Overcooking the breast while waiting for the thigh.", "Carving without separating the legs first."]
+    },
+    {
+      "id": "fish-poaching-meuniere", "name": "Fish: Meuniere and Poaching", "tier": 3, "requires": ["hollandaise-emulsions", "pan-sauteing"], "hours": 6,
+      "summary": "Delicate fish needs gentle heat. Sole meuniere and a poached fillet in beurre blanc test timing to the minute.",
+      "steps": ["Dust a dry fillet in flour, pan-fry in clarified butter 2 to 3 minutes a side, then add butter, lemon and parsley.", "For beurre blanc, reduce shallot and white wine vinegar, then whisk in cold butter cubes a few at a time on very low heat.", "Poach a fillet in barely trembling court bouillon for 6 to 8 minutes until it just turns opaque."],
+      "drills": ["Cook 6 fillets to time, checking with a thin knife that the centre is just translucent.", "Make beurre blanc three times and hold it for 20 minutes at 55 C."],
+      "mastery": "You pan-fry a fillet with a golden crust and make a beurre blanc that stays emulsified until served.",
+      "mistakes": ["Letting the butter sauce boil and separate.", "Overcooking fish until dry.", "Crowding the pan so the fish steams."]
+    },
+    {
+      "id": "souffle-choux", "name": "Souffle and Pate a Choux", "tier": 3, "requires": ["mother-sauces", "hollandaise-emulsions"], "hours": 8, "partyTrick": 40,
+      "summary": "Souffle and choux show how egg and steam create lift. Both punish rushed technique and reward patience.",
+      "steps": ["For cheese souffle, whisk egg whites to stiff glossy peaks and fold one-third into a warm bechamel base, then the rest gently.", "Butter and coat the ramekin, fill to the rim, run a thumb around the edge and bake at 200 C without opening the door.", "For choux, cook flour into boiling water and butter, beat in eggs one at a time and bake at 200 C until golden and hollow."],
+      "drills": ["Bake six souffles and note the rise height of each as you vary how gently you fold.", "Pipe 20 gougeres and 12 eclairs and compare the shapes after baking."],
+      "mastery": "You bake a souffle that rises at least 3 cm over the rim and choux that are crisp, hollow and evenly sized.",
+      "mistakes": ["Opening the oven early so the souffle collapses.", "Under-whisking or over-whisking the egg whites.", "Adding the eggs to choux while the dough is still hot."]
+    },
+    {
+      "id": "gratin-potato-classics", "name": "Potato Classics and Gratins", "tier": 3, "requires": ["mother-sauces", "knife-cuts-mirepoix"], "hours": 5,
+      "summary": "Gratin dauphinois, pommes puree and pommes Anna turn potatoes into refined sides with cream, butter and careful technique.",
+      "steps": ["Slice potatoes 2 mm thick on a mandoline, layer with cream, garlic and nutmeg, and bake at 160 C for 75 minutes.", "For pommes puree, steam potatoes, rice them while hot and fold in warm butter, then milk, until silky.", "For pommes Anna, layer slices in clarified butter in an ovenproof pan and press, then bake and invert onto a plate."],
+      "drills": ["Make gratin using 2 mm and 5 mm slices and compare their texture.", "Pass pomme puree through a drum sieve and compare it with the mashed version."],
+      "mastery": "You bake a gratin that is creamy and sliceable and make a puree with no lumps or gumminess.",
+      "mistakes": ["Washing sliced potatoes and losing starch.", "Over-working puree in a blender, which turns it to glue.", "Using a dull mandoline blade that slips."]
+    },
+    {
+      "id": "pastry-tarts-creme", "name": "Pastry Cream, Tarts and Pate Brisee", "tier": 4, "requires": ["souffle-choux", "gratin-potato-classics"], "hours": 10,
+      "summary": "French dessert essentials: a buttery shortcrust, set custards and a glossy pastry cream make tarts, millefeuille and many classics possible.",
+      "steps": ["Make pate brisee by rubbing cold butter into flour, adding ice water, resting 1 hour, then rolling and blind baking with weights.", "Cook creme patissiere by tempering yolks with hot milk, then boiling 1 minute while whisking to cook the starch.", "Fill the cooled shell with cream and fruit and glaze with warmed apricot jam for a shine."],
+      "drills": ["Blind bake six shells at 190 C and measure shrinkage and browning to adjust your rest time.", "Make pastry cream three times and strain it, aiming for no lumps."],
+      "mastery": "You bake a tart shell that is crisp, even and unshrunk, with a smooth pastry cream filling.",
+      "mistakes": ["Overworking the dough so it shrinks.", "Skipping the 1 minute boil of the cream, so it stays thin.", "Filling a warm shell and making it soggy."]
+    },
+    {
+      "id": "demi-glace-reductions", "name": "Demi-Glace and Advanced Sauces", "tier": 4, "requires": ["braising-ragout", "fish-poaching-meuniere"], "hours": 12,
+      "summary": "Espagnole and demi-glace, built from roasted veal stock, are the apex of French saucemaking and require time and patience.",
+      "steps": ["Roast veal bones and tomato paste until deep brown, then simmer with mirepoix in cold water for 8 to 12 hours.", "Make an espagnole with brown roux and the stock, simmer and skim for hours, then strain through a chinois.", "Combine equal parts espagnole and brown stock and reduce by half to demi-glace, finishing with a splash of Madeira."],
+      "drills": ["Reduce one litre of demi-glace to 250 ml and note texture at each stage.", "Make a bordelaise, a sauce poivrade and a sauce Robert from the same base."],
+      "mastery": "You make a glossy demi-glace with rich flavour that coats a spoon and derive three sauces from it.",
+      "mistakes": ["Letting the stock boil and cloud.", "Burning the bones until the stock is bitter.", "Salting before reducing."]
+    },
+    {
+      "id": "plating-bistro-menu", "name": "Plating and Composing a Menu", "tier": 4, "requires": ["demi-glace-reductions", "pastry-tarts-creme"], "hours": 10,
+      "summary": "Composing a French menu with seasonal logic, timing and clean plating is what ties individual dishes into a dinner.",
+      "steps": ["Plan an entree, plat and dessert that vary in richness: a light starter, a reduced sauce main and a tart.", "Write a timeline of what is made ahead, what is finished a la minute and what is held warm.", "Plate on warm dishes, with the main element off-centre, sauce around not over, and wipe every rim before serving."],
+      "drills": ["Plate the same dish three times, changing only layout, and photograph each for comparison.", "Cook a three-course dinner for six with a written timeline and review it afterwards."],
+      "mastery": "You serve a three-course French dinner for six on time, with hot food on warm plates and clean plating.",
+      "mistakes": ["Sauce on the rim and unwiped plates.", "Cooking every course a la minute with no prep ahead.", "Serving three rich courses with no contrast."]
+    },
+    {
+      "id": "whole-animal-butchery", "name": "Butchery: Breaking Down Poultry and Rabbit", "tier": 5, "requires": ["roast-chicken-trussing", "demi-glace-reductions"], "hours": 12,
+      "summary": "Breaking down whole birds and rabbits, boning and stuffing them as a ballotine, shows professional command of the craft.",
+      "steps": ["Remove the legs and wings from a chicken, then take the breasts off the bone as supremes, keeping the cuts clean.", "Bone a whole chicken from the back, leaving the skin intact, and stuff it as a ballotine tied with twine.", "Roast or poach the ballotine, rest it, and slice cleanly with the farce visible in each slice."],
+      "drills": ["Break down 6 chickens in a row and time each, aiming for under 5 minutes per bird.", "Bone one chicken completely, keeping the skin whole, and record the time and any tears."],
+      "mastery": "You break down a chicken into eight pieces in under 5 minutes and bone out a whole bird with the skin intact.",
+      "mistakes": ["Using a dull boning knife, which tears the skin.", "Cutting toward your hand instead of away.", "Wasting bones that should make the next stock."]
+    },
+    {
+      "id": "teach-french-technique", "name": "Cooking a Classical Dinner and Teaching It", "tier": 5, "requires": ["plating-bistro-menu", "whole-animal-butchery"], "hours": 20, "partyTrick": 90,
+      "summary": "Culminating French cooking means cooking a full classical dinner from scratch and explaining each technique to others.",
+      "steps": ["Select a five-course menu, such as a veloute, a fish with beurre blanc, a braise, salad and a souffle, and write every recipe in grams.", "Make stocks and sauces two days ahead, then cook the final elements a la minute on the day with a printed timeline.", "Run a small class for four people, demonstrating one sauce and one knife cut and then guiding their attempts."],
+      "drills": ["Cook the whole menu for 8 people twice, trimming your timeline by 30 minutes the second time.", "Record a 10-minute demonstration of a mother sauce and ask a beginner to follow it."],
+      "mastery": "You cook a five-course classical French dinner for eight, and teach a beginner to make a stable emulsion.",
+      "mistakes": ["Making too many new dishes at once.", "Skipping tasting as courses come out.", "Demonstrating without explaining why each step is done."]
+    }
+  ]
+}

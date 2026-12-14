@@ -1,0 +1,149 @@
+{
+  "hobby": "crosswords",
+  "nodes": [
+    {
+      "id": "clue-anatomy", "name": "Anatomy of a Cryptic Clue", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Every cryptic clue has a definition at one end and wordplay at the other; learning to split them is the foundation of everything.",
+      "steps": ["Take a solved puzzle and draw a line in each clue between the definition and the wordplay, at the start or the end.", "Note that the definition is always a plain synonym for the whole answer, found at the very start or very end.", "Check that the wordplay, read separately, builds the answer letter by letter, and that both halves agree.", "Read the surface sense of the clue, which is deliberately misleading, and learn to ignore it while parsing."],
+      "drills": ["Split 20 clues from a solved puzzle into definition and wordplay, then check the answers.", "Solve 5 easy clues from a beginner puzzle, writing out the parse for each."],
+      "mastery": "Given 10 solved clues, you correctly mark the definition and the wordplay in at least 9 of them without hints.",
+      "mistakes": ["Reading the surface sentence literally and looking for meaning.", "Forgetting that the definition is at the start or the end only.", "Accepting an answer that fits the definition but not the wordplay."]
+    },
+    {
+      "id": "indicator-words", "name": "Indicator Words", "tier": 1, "requires": ["clue-anatomy"], "hours": 3,
+      "summary": "Learn the signal words that tell you which trick is in play, such as 'mixed', 'in', 'heard' or 'about'.",
+      "steps": ["Make a list of common anagram indicators, such as 'broken', 'wild', 'confused', 'novel' and 'dancing'.", "Add indicators for hidden words ('in', 'some', 'part of'), reversals ('back', 'up', 'returned') and homophones ('heard', 'said').", "Check each new puzzle's clues and underline the indicator before you try to solve the clue.", "Keep a running notebook of new indicators you meet, grouped by device."],
+      "drills": ["Underline the indicator in 30 solved clues and name the device it points to.", "Write 10 new indicators for each of four devices from memory, then check against a reference."],
+      "mastery": "You identify the correct device from the indicator alone in at least 25 of 30 clues, without reading the rest of the clue.",
+      "mistakes": ["Treating an indicator as part of the answer.", "Assuming every action word is an anagram indicator.", "Ignoring the position of the indicator relative to the fodder."]
+    },
+    {
+      "id": "anagrams", "name": "Anagrams", "tier": 1, "requires": ["indicator-words"], "hours": 4,
+      "summary": "Rearrange the letters of the fodder, the words next to the indicator, to form the answer; the most common cryptic device.",
+      "steps": ["Spot the indicator, then find the letters beside it: the fodder, which must be exactly the length of the answer or part of it.", "Write the fodder in a circle or in a scattered order on paper to break up the visual pattern of the word.", "Try common endings and beginnings such as -ING, -ED and RE-, and look for likely vowel and consonant pairs.", "Check the result against the definition, and confirm every letter is used once only."],
+      "drills": ["Solve 20 anagram clues over four sessions, timing each and aiming to get faster.", "Scramble 15 words by hand and unscramble them after an hour."],
+      "mastery": "You solve 8 of 10 pure anagram clues in under 2 minutes each, with a correct parse.",
+      "mistakes": ["Missing a letter or using one twice.", "Trying to solve the anagram before spotting the indicator.", "Staring at the letters in a line instead of rearranging them."]
+    },
+    {
+      "id": "hidden-words", "name": "Hidden Words", "tier": 1, "requires": ["indicator-words"], "hours": 2,
+      "summary": "The answer is hidden in a run of letters inside the clue, usually across two or more words.",
+      "steps": ["Look for hidden indicators such as 'in', 'some', 'part of', 'within' and 'a bit of' next to a phrase.", "Write out the letters of the phrase without spaces, and scan for a word that fits the definition and length.", "Check that the hidden word crosses a word boundary, which setters like, and is not just a whole word.", "Try reverse hiddens, which use a reversal indicator such as 'back' or 'returning'."],
+      "drills": ["Find the hidden answer in 20 clues, writing the strings without spaces.", "Make up 5 hidden-word clues of your own, then have a friend solve them."],
+      "mastery": "You spot the hidden word in at least 9 of 10 hidden-word clues in under 90 seconds each.",
+      "mistakes": ["Ignoring the spaces and missing that a word is in the middle of the phrase.", "Forgetting that hiddens can be reversed.", "Searching for hiddens without an indicator."]
+    },
+    {
+      "id": "double-definitions", "name": "Double Definitions and Charades", "tier": 1, "requires": ["clue-anatomy"], "hours": 3,
+      "summary": "Two meanings of the same word, or smaller words joined end to end, which build many simple clues.",
+      "steps": ["For a double definition, find two distinct meanings that both lead to the same word, such as 'bank' as shore and as lender.", "For a charade, break the answer into parts, such as 'car' plus 'pet', and find clues for each part.", "Learn common short words that setters use, like 'a' for 'one', 'I' for 'one', 'no' for 'number'.", "Join the parts in the order given and check the total letter count."],
+      "drills": ["Solve 15 double definition clues from a beginner puzzle book.", "Write 8 charade clues from words you choose, with a surface sense."],
+      "mastery": "You solve 12 of 15 double definition and charade clues correctly with a full parse.",
+      "mistakes": ["Searching for a hidden mechanism in a plain double definition.", "Putting charade parts in the wrong order.", "Using a synonym that does not exactly match."]
+    },
+    {
+      "id": "abbreviations-wordlist", "name": "Standard Abbreviations and Cryptic Vocabulary", "tier": 2, "requires": ["double-definitions", "anagrams"], "hours": 6,
+      "summary": "Master the shorthand setters use: N for north, 'sailor' as AB or TAR, 'quiet' as P, and many more.",
+      "steps": ["Learn compass points, Roman numerals, chemical symbols, musical terms and common abbreviations.", "Memorise common 'crosswordese' like ER for 'queen', 'ten' as X and 'worker' as ANT or BEE.", "Build a personal glossary in a notebook with each new substitution you meet in a puzzle.", "Quiz yourself daily on 10 entries from the glossary until recall is instant."],
+      "drills": ["Review 50 standard abbreviations each day for a week using flashcards.", "Find 10 abbreviation clues in a puzzle and name the substitution used in each."],
+      "mastery": "You recall at least 80 of 100 standard cryptic abbreviations without a reference in a timed quiz.",
+      "mistakes": ["Guessing a substitution that is not a standard one.", "Forgetting the abbreviation list and getting stuck on small words.", "Not keeping a record of new vocabulary."]
+    },
+    {
+      "id": "containers-insertions", "name": "Containers and Insertions", "tier": 2, "requires": ["abbreviations-wordlist"], "hours": 6,
+      "summary": "One word is placed inside another to form the answer, signalled by words like 'holding', 'in' and 'outside'.",
+      "steps": ["Learn container indicators: 'holds', 'about', 'around', 'grabs', 'inside', 'in' and 'without'.", "Identify the two parts, then insert the inner word into the outer word at a plausible position.", "Learn the difference between 'A in B' and 'A outside B', where the order of words changes the result.", "Check the answer by removing the inner letters and verifying that the outer word still reads correctly."],
+      "drills": ["Solve 20 container clues and write the insertion pattern for each.", "Construct 8 container clues of your own with a chosen inner and outer word."],
+      "mastery": "You solve 8 of 10 container and insertion clues, with full parsing, in under 3 minutes each.",
+      "mistakes": ["Putting the inner word in the wrong place.", "Mistaking 'in' for 'inside' when it means the opposite.", "Forgetting to split the outer word where needed."]
+    },
+    {
+      "id": "reversals-deletions", "name": "Reversals and Deletions", "tier": 2, "requires": ["abbreviations-wordlist"], "hours": 5,
+      "summary": "Reverse a word or remove letters from it, using indicators such as 'back', 'topless', 'endless' or 'heartless'.",
+      "steps": ["Learn reversal indicators: 'back', 'up' in a down clue, 'returned', 'going west' in an across clue.", "Learn deletion indicators: 'headless', 'curtailed', 'cut' and 'losing heart', which each remove a specific letter.", "Apply each to a simple word, writing the result letter by letter on paper to see the effect.", "Practise on clues where the reversal or deletion is only one part of a longer clue."],
+      "drills": ["Reverse 20 common words and write down their reverse forms.", "Solve 10 clues that use a deletion, naming which letter was removed in each."],
+      "mastery": "You correctly apply reversals and deletions in 9 of 10 clues, naming the indicator and the letters affected.",
+      "mistakes": ["Applying 'up' to an across clue where it has no meaning.", "Deleting the wrong letter, such as the last instead of the first.", "Forgetting that 'heart' means the middle letter."]
+    },
+    {
+      "id": "homophones-spoonerisms", "name": "Homophones and Spoonerisms", "tier": 2, "requires": ["abbreviations-wordlist"], "hours": 4,
+      "summary": "Sound-based clues where the answer sounds like another word, or swaps the starts of two words.",
+      "steps": ["Learn homophone indicators: 'heard', 'we hear', 'reportedly', 'on the radio', 'aloud' and 'in audition'.", "Say the candidate answer aloud and see whether it matches the sound of the other word in the clue.", "Learn about spoonerisms, in which the first sounds of two words swap, like 'a well-boiled icicle'.", "Remember that regional accents can matter, so the sound must work for a standard setter's accent."],
+      "drills": ["Solve 10 homophone clues and write the pair of words in each.", "Make 5 spoonerisms from common word pairs and attempt to disguise them as clues."],
+      "mastery": "You solve 8 of 10 homophone clues correctly, naming both the answer and the word it sounds like.",
+      "mistakes": ["Giving a spelling-based answer when the clue is about sound.", "Forgetting that a homophone clue has two words that sound identical.", "Ignoring the indicator and reading the clue as a plain definition."]
+    },
+    {
+      "id": "all-in-one-cryptic", "name": "&lit and Cryptic Definitions", "tier": 3, "requires": ["containers-insertions", "reversals-deletions"], "hours": 8,
+      "summary": "Spot the rarer clue types: cryptic definitions, &lit clues where the whole clue is both definition and wordplay.",
+      "steps": ["Learn that a cryptic definition has no wordplay, just a cunning description, often ending in a question mark.", "Learn that an &lit clue is the whole clue read twice: once as a definition and once as wordplay.", "Use the surface sense: if it reads suspiciously smoothly, it may be cryptic or &lit.", "Read published examples with their explanations, and learn from at least 20 of them."],
+      "drills": ["Collect 15 &lit and cryptic definition clues from published puzzles and note why they work.", "Solve 10 cryptic definition clues in a week, writing your reasoning for each."],
+      "mastery": "You identify the clue type correctly in at least 8 of 10 mixed clues, including at least two &lit examples, and explain why.",
+      "mistakes": ["Looking for wordplay in a clue that has none.", "Giving up on an &lit clue because it has no split.", "Confusing a double definition with a cryptic definition."]
+    },
+    {
+      "id": "solving-strategy", "name": "Solving Strategy and Crossing Letters", "tier": 3, "requires": ["containers-insertions", "homophones-spoonerisms"], "hours": 10,
+      "summary": "Use the grid, checking letters and a systematic scan to finish a full puzzle efficiently.",
+      "steps": ["Start with the short, easy clues such as anagrams and hidden words to build a skeleton of crossing letters.", "Use the crossing letters from solved answers to confirm or reject candidate words in harder clues.", "Do a quick pass of every clue before settling in, and return to unsolved ones after the first round.", "Time yourself on each puzzle, and record the clues that cost you the most time."],
+      "drills": ["Complete 10 full puzzles from a daily paper, tracking your time on each.", "Cover half the clues in a puzzle and solve the rest by the crossing letters alone."],
+      "mastery": "You finish a standard daily cryptic in under 30 minutes on at least 5 days out of 7, with no more than two clues unparsed.",
+      "mistakes": ["Working in order and getting stuck on one clue.", "Writing in an answer without checking the parse.", "Ignoring crossing letters that suggest your answer is wrong."]
+    },
+    {
+      "id": "setters-styles", "name": "Setters and Publications", "tier": 3, "requires": ["all-in-one-cryptic"], "hours": 10,
+      "summary": "Different newspapers and setters have different styles, conventions and difficulty levels, and knowing them helps you solve.",
+      "steps": ["Try puzzles from at least four sources, such as the Guardian, the Times, the Telegraph and the Financial Times.", "Read the setter's name and follow their puzzles, learning their favourite devices and vocabulary.", "Read blog write-ups of solutions, which explain every parse, and compare them with your own.", "Note differences in tone: some are gentle, some are cryptic and some like themes or a Nina."],
+      "drills": ["Solve one puzzle from each of four different papers across a fortnight and compare difficulty.", "Read three blog explanations and note one new trick from each."],
+      "mastery": "You identify the likely paper or setter from five clues in at least 3 of 5 blind trials, and solve at least one puzzle from each source.",
+      "mistakes": ["Giving up on a hard paper after only one attempt.", "Not reading the explanations after each puzzle.", "Sticking only to the easiest source."]
+    },
+    {
+      "id": "themes-ninas", "name": "Themes, Ninas and Variety Puzzles", "tier": 4, "requires": ["setters-styles", "solving-strategy"], "hours": 12,
+      "summary": "Spot hidden themes and Ninas in a grid, and meet variety cryptics with unusual rules such as Listener-style puzzles.",
+      "steps": ["Look for a linking theme once several answers are in, such as a set of birds, composers or poets.", "Check the outer rows and columns of the grid for a hidden Nina, a message of the setter.", "Try a themed puzzle, a Listener or an Azed, which uses extra rules that you read on the preamble.", "Use themes to guess unchecked entries, but always confirm with the parse."],
+      "drills": ["Solve 3 themed puzzles and write down the theme and how it helped.", "Try 2 Listener-style puzzles over a month, recording how long each took."],
+      "mastery": "You complete a themed variety puzzle with a preamble and identify its theme or Nina without hints.",
+      "mistakes": ["Forcing an answer to fit a theme when the parse disagrees.", "Skipping the preamble in a variety puzzle.", "Giving up when the first clue is unusual."]
+    },
+    {
+      "id": "speed-solving", "name": "Speed Solving", "tier": 4, "requires": ["solving-strategy", "all-in-one-cryptic"], "hours": 15,
+      "summary": "Develop the pattern recognition to solve most clues on first read, as in a timed competition.",
+      "steps": ["Read every clue twice, with each reading focused on either the definition or the wordplay.", "Learn the lengths and patterns of common answer types, so that crossing letters trigger recognition.", "Take timed puzzles of increasing difficulty, aiming to cut your time by 10 percent each month.", "Review slow clues to learn the pattern that you missed, and add it to your notebook."],
+      "drills": ["Do a timed daily cryptic every day for 30 days and chart the times.", "Redo 10 old clues that took you more than 5 minutes and aim for under 1 minute each."],
+      "mastery": "You finish a standard daily cryptic in under 12 minutes with no errors across 10 consecutive puzzles.",
+      "mistakes": ["Rushing and writing in answers without checking.", "Ignoring slow clues instead of learning from them.", "Skipping the parse when time is short."]
+    },
+    {
+      "id": "clue-writing", "name": "Writing Your Own Clues", "tier": 4, "requires": ["all-in-one-cryptic", "setters-styles"], "hours": 15,
+      "summary": "Writing clues forces a deeper understanding of the devices and develops a good surface sense.",
+      "steps": ["Pick an answer and a device, then draft the wordplay with fodder and indicator in a natural sentence.", "Polish the surface so it reads as a sensible phrase unrelated to the answer.", "Check each clue against the common rules of fair play: a clear definition, a valid indicator and no extra words.", "Share clues with a friend or an online group and revise them after their feedback."],
+      "drills": ["Write 20 clues, 4 each of anagram, hidden, container, charade and double definition.", "Rewrite 10 of your clues to improve the surface sense and get feedback from two solvers."],
+      "mastery": "A solver unfamiliar with your clues solves at least 8 of 10 without hints and says the clues feel fair.",
+      "mistakes": ["Using an indicator that does not match the device.", "Making the surface so odd it gives the trick away.", "Including extra words that do no work."]
+    },
+    {
+      "id": "grid-compiling", "name": "Compiling a Full Puzzle", "tier": 4, "requires": ["clue-writing"], "hours": 20,
+      "summary": "Fill a symmetric grid, write all the clues and test the puzzle with solvers.",
+      "steps": ["Choose a standard 15 by 15 grid and fill it with a mix of common words and some longer entries, using software such as Crossword Compiler.", "Write clues of varied types, with a balance of easy entries and hard ones, and avoid repeating devices.", "Test-solve the puzzle yourself on a fresh day, then pass it to at least two testers and gather feedback.", "Fix ambiguities, unclear definitions and any unchecked or obscure entries before sharing."],
+      "drills": ["Fill three blank grids using only words you know, and check for symmetry.", "Test-solve your own puzzle a week later and record the clues that confuse you."],
+      "mastery": "You complete and publish a full 15 by 15 puzzle that at least three testers finish and rate as fair.",
+      "mistakes": ["Filling the grid with obscure words to get a fit.", "Not testing the puzzle on someone else.", "Using too many of one type of clue."]
+    },
+    {
+      "id": "competition-solver", "name": "Competition Solving", "tier": 5, "requires": ["speed-solving", "themes-ninas"], "hours": 30,
+      "summary": "Solve under pressure in live events, such as the Times Crossword Championship, to a very high speed and accuracy.",
+      "steps": ["Enter a qualifying puzzle for a national event and practise on past championship papers under timed conditions.", "Train with the same pen or pencil, at a table, with a clock, and learn to keep calm while others finish.", "Develop a routine for the first 3 minutes of each puzzle: read all clues, fill all the quick ones, then go deeper.", "Review each round afterward, noting the clues that slowed you, and track errors across events."],
+      "drills": ["Complete 20 past championship puzzles, each timed, and aim for the cutoff time.", "Play 5 mock rounds with friends, each solving the same puzzle in the same room."],
+      "mastery": "You complete a championship-level puzzle in under 20 minutes with no errors, and qualify for the final of a national solving competition.",
+      "mistakes": ["Going too fast and leaving an error that costs you the round.", "Not practising in conditions like the event.", "Losing focus after a hard clue."]
+    },
+    {
+      "id": "setter-teacher", "name": "Published Setter and Teacher", "tier": 5, "requires": ["grid-compiling", "speed-solving"], "hours": 40,
+      "summary": "Publish puzzles, teach others to solve and contribute to the cryptic community as a respected setter or blogger.",
+      "steps": ["Submit puzzles to a magazine, website or society, such as a crossword club, and accept edits gracefully.", "Run a beginner class or online guide that teaches the devices in order, with practice clues for each.", "Write blog explanations or tutorials for solutions, giving full parsings for newcomers.", "Join a setters' group and swap feedback regularly, aiming for ever fairer and more original clues."],
+      "drills": ["Write and submit 5 puzzles over 6 months, noting editors' feedback on each.", "Teach a 6-session beginner course to a group, collecting comments after each session."],
+      "mastery": "You have at least one puzzle published in a recognised outlet, and at least five learners you taught can solve a cryptic unaided.",
+      "mistakes": ["Defending an unfair clue instead of accepting editor's changes.", "Assuming learners know the jargon.", "Writing clues that show off rather than entertain."]
+    }
+  ]
+}

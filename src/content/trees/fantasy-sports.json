@@ -1,0 +1,149 @@
+{
+  "hobby": "fantasy-sports",
+  "nodes": [
+    {
+      "id": "how-fantasy-works", "name": "How Fantasy Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Fantasy sports turn real player stats into points for your team. Understanding the basic structure lets you join a league with confidence.",
+      "steps": ["Learn that you draft real players, set a lineup, and score points from their real performances each week.", "Read your league's scoring settings, such as points per reception, touchdown, goal or home run.", "Learn roster slots like starters, bench and injured reserve, and what positions you must fill.", "Join a free beginner league on a major platform such as ESPN, Yahoo or Sleeper."],
+      "drills": ["Read your league's rules and write down the five scoring rules that matter most.", "Set a lineup for one week and check afterward how each starter scored."],
+      "mastery": "You can explain your league's scoring, roster and waiver rules to a new player without looking them up.",
+      "mistakes": ["Joining a league without reading the scoring settings.", "Leaving injured or bye-week players in your lineup.", "Assuming rules are the same across leagues."]
+    },
+    {
+      "id": "league-formats", "name": "League Formats", "tier": 1, "requires": ["how-fantasy-works"], "hours": 2,
+      "summary": "Head-to-head, rotisserie, points and dynasty leagues reward different strategies. Picking the right format makes the hobby more enjoyable.",
+      "steps": ["Learn head-to-head, where you face one opponent each week, versus total points over the season.", "Understand rotisserie, which ranks you in statistical categories, common in baseball and basketball.", "Understand keeper and dynasty leagues, where you retain players across seasons.", "Choose a format that fits the time you want to commit and the friends you play with."],
+      "drills": ["List the pros and cons of three formats and pick one you would like to play.", "Compare a points league and a category league on one sport and note how strategy differs."],
+      "mastery": "You can name four formats and say which draft and waiver strategies each one rewards.",
+      "mistakes": ["Joining a dynasty league without time for year-round management.", "Playing rotisserie without understanding categories.", "Mixing up PPR and standard scoring."]
+    },
+    {
+      "id": "player-positions-roles", "name": "Positions and Player Roles", "tier": 1, "requires": ["how-fantasy-works"], "hours": 4,
+      "summary": "A player's role matters more than their name. Knowing how roles generate stats helps you judge value for your chosen sport.",
+      "steps": ["Learn the positions and their typical scoring, such as running backs on volume, quarterbacks on passing, or centres in basketball.", "Learn how roles change stats, for example a closer in baseball or a power-play forward in hockey.", "Check depth charts to see who starts and who is a backup.", "Watch games or highlights to see how a player is actually used."],
+      "drills": ["Pick 10 players and write one line on each describing their role and how they score.", "Compare the depth charts of three teams and name each starting lineup from them."],
+      "mastery": "You can describe the role and scoring pathway for any starting player at your key positions.",
+      "mistakes": ["Drafting by reputation instead of current role.", "Ignoring depth charts and backups.", "Overlooking how an injury changes someone else's role."]
+    },
+    {
+      "id": "stats-literacy", "name": "Reading Stats", "tier": 1, "requires": ["player-positions-roles"], "hours": 4,
+      "summary": "Stats tell you what a player did, but some tell you what is likely next. Learning which numbers to trust separates good managers from guessers.",
+      "steps": ["Learn the main counting stats for your sport, such as yards, targets, rebounds, shots and strikeouts.", "Learn rate and usage stats, such as target share, snap percentage, minutes, plate appearances and expected stats.", "Learn to read sample size: a few games are noisy, a whole season is more reliable.", "Use free tools such as Pro Football Reference, Baseball Savant, Basketball Reference or FBref."],
+      "drills": ["Look up 10 players and record one usage stat and one results stat for each.", "Find a player whose results are much better than their usage suggests and explain why that may not last."],
+      "mastery": "You can find the key usage and results stats for a player in two minutes and explain what they imply.",
+      "mistakes": ["Overreacting to one great or poor game.", "Using only totals and ignoring usage and rates.", "Quoting stats without sample size."]
+    },
+    {
+      "id": "draft-basics", "name": "Draft Basics", "tier": 2, "requires": ["league-formats", "stats-literacy"], "hours": 6,
+      "summary": "The draft sets your team's foundation. A basic plan, ranked list and position awareness help you avoid common beginner errors.",
+      "steps": ["Use a ranking list or average draft position, known as ADP, from a reputable site to understand player value.", "Know your draft format, snake or auction, and how pick position changes your plan.", "Fill key positions early where there are few high scorers and wait on those with deep supply.", "Do a mock draft or two to practise timing and choices."],
+      "drills": ["Do three mock drafts from different draft positions and compare the teams you built.", "Make a tiered list of the top 100 players grouped by value so you can spot tier drop-offs."],
+      "mastery": "You can complete a mock draft with a balanced, injury-aware roster and explain each of your first five picks.",
+      "mistakes": ["Drafting a kicker or defence too early.", "Reaching far above ADP for a favourite player.", "Ignoring the bye weeks and ending up thin one week."]
+    },
+    {
+      "id": "lineup-setting", "name": "Setting Weekly Lineups", "tier": 2, "requires": ["draft-basics"], "hours": 6,
+      "summary": "Most points are lost by poor weekly decisions, not drafts. Good lineup habits protect against injuries, byes and bad matchups.",
+      "steps": ["Check injury reports and news before lineups lock, and have a backup for any uncertain player.", "Consider matchups, such as defence rank against the position, weather and game script.", "Prefer volume and role over reputation when two players are close.", "Set your lineup early in the week and re-check close to kickoff or first pitch for late news."],
+      "drills": ["For four weeks, record every lineup decision and whether the player you benched outscored the starter.", "Set a rule for when to start a player in a bad matchup and test it for a month."],
+      "mastery": "You can set an optimal lineup each week, with injuries and matchups checked, for an entire season without leaving anyone inactive.",
+      "mistakes": ["Starting players on bye weeks or injured lists.", "Overthinking and benching a star for a marginal matchup.", "Forgetting to check late scratches."]
+    },
+    {
+      "id": "waiver-wire", "name": "Waiver Wire and Free Agents", "tier": 2, "requires": ["lineup-setting"], "hours": 6,
+      "summary": "The waiver wire is where leagues are won. Spotting breakout players before the rest of your league is a core edge.",
+      "steps": ["Learn your league's waiver system: priority order, FAAB budget or first come, first served.", "Check the wire after each game for players with rising snaps, targets or opportunity due to injury.", "Pick up a handcuff or backup for key starters when the cost is low.", "Plan your budget so you keep some in reserve for mid-season emergencies."],
+      "drills": ["Each week, list the five best available players and rate their chance of a lasting role.", "Track a weekly FAAB bid for a month and compare it with the winning bid."],
+      "mastery": "You can identify and win at least three useful waiver pickups in a season, with a sensible bid for each.",
+      "mistakes": ["Chasing last week's points rather than next week's role.", "Spending the entire FAAB budget early.", "Dropping a good player for a one-week streamer."]
+    },
+    {
+      "id": "injuries-and-news", "name": "Injuries and News", "tier": 2, "requires": ["lineup-setting"], "hours": 4,
+      "summary": "Information is a big advantage. Following reliable news lets you react to injuries and role changes faster than other managers.",
+      "steps": ["Follow trusted beat reporters and official team accounts, and set alerts for your own players.", "Learn injury designations such as questionable, doubtful and out, and typical return timelines.", "Check news close to lineup lock, since late changes happen often.", "Treat rumours and unverified claims cautiously, and wait for confirmation on big moves."],
+      "drills": ["Set up alerts for your roster and log how many news items affect a lineup decision in a week.", "Look up recovery timelines for three common injuries and write each one down."],
+      "mastery": "You can react to a late injury with a replacement lineup within 10 minutes using a pre-made list of backups.",
+      "mistakes": ["Trusting unverified social media rumours.", "Holding an injured star too long without a plan.", "Ignoring news after setting the lineup on Tuesday."]
+    },
+    {
+      "id": "trading-fundamentals", "name": "Trading Fundamentals", "tier": 3, "requires": ["waiver-wire", "injuries-and-news"], "hours": 10,
+      "summary": "Trades are the main way to fix a roster, and they are negotiations. Fair, targeted offers get accepted more often.",
+      "steps": ["Identify your team's needs and surplus, and look for managers with the reverse need.", "Use trade value charts and rankings as a starting point, then adjust for league scoring and your needs.", "Make clear offers with a short, friendly message that explains why it helps both teams.", "Sell players on hot streaks and buy those whose usage is strong but results are low."],
+      "drills": ["Propose three well-reasoned trades in a month, each one aimed at a manager's specific need.", "Value a past trade with a trade calculator and compare it with how the players actually performed."],
+      "mastery": "You can complete a trade that improves your starting lineup and that the other manager agrees is fair.",
+      "mistakes": ["Sending lopsided offers that insult the other manager.", "Trading for names without checking role.", "Trading away depth right before bye weeks."]
+    },
+    {
+      "id": "advanced-draft-strategy", "name": "Advanced Draft Strategy", "tier": 3, "requires": ["draft-basics", "trading-fundamentals"], "hours": 12,
+      "summary": "Experienced drafters use value, positional scarcity and strategy types, such as zero running back or stars and scrubs, to build an edge.",
+      "steps": ["Calculate value over replacement, or VORP, to see which positions give the biggest advantage.", "Learn named strategies, like robust RB, zero RB and late-round quarterback, and when each works.", "In auctions, set a budget per position and nominate players you do not want to bid up.", "Adjust your plan live based on what other managers draft and which tiers are running out."],
+      "drills": ["Do five mock drafts using a different strategy each time, and compare projected points.", "Build a VORP table for your league's scoring and rank the top 50 players by it."],
+      "mastery": "You can adjust your draft plan in real time and finish with a roster projected in the top three of the league.",
+      "mistakes": ["Sticking to a strategy even when the draft goes against it.", "Ignoring league scoring when using rankings.", "Spending your auction budget on a few stars and leaving none for depth."]
+    },
+    {
+      "id": "projections-and-models", "name": "Projections and Spreadsheets", "tier": 3, "requires": ["stats-literacy", "draft-basics"], "hours": 12,
+      "summary": "Building your own simple projections forces you to understand why players score. A spreadsheet is a cheap and powerful tool for it.",
+      "steps": ["Import last season's stats into a spreadsheet and convert them into your league's points.", "Adjust each player's volume and efficiency for expected changes in role, team and age.", "Calculate rankings by position and compare them with consensus ADP to find gaps.", "Keep notes on your assumptions and compare them with reality at the end of the season."],
+      "drills": ["Build a projection sheet for 50 players and compare your ranks with consensus, flagging the 10 biggest gaps.", "At the end of a season, calculate your projection error and note the biggest misses."],
+      "mastery": "You can build a projection sheet for your league's scoring and use it to find at least five undervalued players.",
+      "mistakes": ["Projecting last year's results unchanged.", "Overfitting to a small sample of games.", "Never checking how accurate your projections were."]
+    },
+    {
+      "id": "streaming-and-matchups", "name": "Streaming and Matchup Exploitation", "tier": 3, "requires": ["waiver-wire", "lineup-setting"], "hours": 8,
+      "summary": "Streaming means rotating cheap players at thin positions, such as defences, kickers or pitchers, to pick the best weekly matchup instead of holding one name.",
+      "steps": ["Rank your upcoming opponents by how many points they allow to a given position over the last four to six weeks.", "Pick up streamers a day or two before lineups lock, once injury news is clearer, and drop the previous one.", "In baseball, check probable pitchers, park factors and two-start weeks before choosing a pitcher to stream.", "Keep a short list of next week's targets so you can move before other managers do."],
+      "drills": ["Stream a defence or pitcher for six weeks and compare its average points with a held player.", "Build a weekly table of the 10 weakest opposing defences against your key positions."],
+      "mastery": "You can stream a thin position for a full month and average more points than the typical held player at that spot.",
+      "mistakes": ["Streaming too early in the week and missing late news.", "Dropping a useful depth piece to make room for a streamer.", "Streaming against strong matchups just because a name is popular."]
+    },
+    {
+      "id": "schedule-and-playoffs", "name": "Schedules and Playoff Planning", "tier": 3, "requires": ["lineup-setting", "trading-fundamentals"], "hours": 6,
+      "summary": "Fantasy playoffs reward planning. Looking at schedules, byes and matchups lets you build a roster peaking at the right time.",
+      "steps": ["Check your league's playoff weeks and the real-world schedules of your key players in those weeks.", "Note players with easy matchups and rest-risk, such as stars in teams already clinched.", "Trade for playoff-schedule favourites by midseason and avoid players on bye in the final weeks.", "Make sure you have healthy depth heading into the playoffs and keep a streaming plan for fringe positions."],
+      "drills": ["Map the playoff schedule for your top 10 players and rate each one's ease.", "Make a mid-season list of three trades or pickups aimed at the playoff weeks."],
+      "mastery": "You can build a roster with strong playoff schedules, and reach the league playoffs with healthy depth.",
+      "mistakes": ["Planning only for the current week.", "Ignoring players that may be rested late in the season.", "Failing to qualify for the playoffs because of a late-season slump in depth."]
+    },
+    {
+      "id": "league-commissioning", "name": "Running a League", "tier": 4, "requires": ["trading-fundamentals", "schedule-and-playoffs"], "hours": 10,
+      "summary": "Commissioners shape the experience. A clear constitution, fair rules and active communication keep a league fun for years.",
+      "steps": ["Write a simple league constitution covering scoring, trades, waivers, playoffs and dues.", "Set clear rules for trade review and collusion, and apply them consistently to every member.", "Pick a platform and set the draft date at least four weeks ahead, with a fallback for no-shows.", "Collect and pay out dues through a trusted method and document who owes what."],
+      "drills": ["Draft a one-page league constitution and have two members review it before the season.", "Run a full season, sending a weekly recap message with standings and highlights."],
+      "mastery": "You can run a 10 or 12 team league for a full season with no rule disputes left unresolved and all managers returning.",
+      "mistakes": ["Changing rules mid-season for one person.", "Failing to define how trade disputes are decided.", "Mishandling league money and records."]
+    },
+    {
+      "id": "dynasty-and-keepers", "name": "Dynasty and Keeper Strategy", "tier": 4, "requires": ["advanced-draft-strategy", "projections-and-models"], "hours": 20,
+      "summary": "In long-term leagues you manage assets across years. Age curves, rookie drafts and trade timing matter more than weekly lineups.",
+      "steps": ["Learn age curves for each position, such as running backs declining sharply after about 27 in football.", "Study the rookie draft: scouting reports, draft capital and landing spots drive rookie value.", "Treat draft picks as currency, and trade older productive players for younger ones before values fall.", "Decide each year whether you are contending or rebuilding, and act on it consistently."],
+      "drills": ["Rank your roster by expected value in three years, and flag anyone likely to drop in value this season.", "Do three mock rookie drafts and compare your picks with the consensus later."],
+      "mastery": "You can maintain a dynasty roster that stays competitive over three seasons, with a clear plan for contending or rebuilding.",
+      "mistakes": ["Holding aging stars until their value collapses.", "Overpaying for rookies based on hype.", "Switching between contending and rebuilding every month."]
+    },
+    {
+      "id": "daily-and-betting-awareness", "name": "Daily Fantasy and Responsible Play", "tier": 4, "requires": ["projections-and-models", "schedule-and-playoffs"], "hours": 12,
+      "summary": "Daily fantasy and betting add real-money risk. Understanding the maths, legal rules and your own limits protects you.",
+      "steps": ["Check the legality of daily fantasy and sports betting where you live, and use only regulated platforms.", "Learn salary-cap lineup building, ownership percentage and the difference between cash games and tournaments.", "Set a strict budget you can afford to lose, and never chase losses.", "Track every entry and result so you can see your true return over time."],
+      "drills": ["Track 20 entries in a free or low-stakes contest and calculate your return on investment.", "Write down a monthly spending limit and a stop rule, and follow it for three months."],
+      "mastery": "You can build a salary-cap lineup quickly and keep a record showing you stay within a predefined budget.",
+      "mistakes": ["Chasing losses with larger entries.", "Playing on unregulated sites.", "Not tracking results and believing you are winning."]
+    },
+    {
+      "id": "expert-analysis-and-content", "name": "Expert Analysis and Content", "tier": 5, "requires": ["dynasty-and-keepers", "projections-and-models"], "hours": 40,
+      "summary": "Top players build repeatable models, test them and share their analysis. Writing and teaching sharpen your edge and help your league grow.",
+      "steps": ["Build a model that projects player value using public data and test it against past seasons.", "Write weekly or monthly analysis pieces or podcasts that explain your picks and reasoning.", "Track your public predictions and publish your accuracy, including misses.", "Mentor newer managers and review their teams with specific suggestions."],
+      "drills": ["Publish 10 weekly analysis posts and grade each prediction at the end of the season.", "Back-test your model on two past seasons and report where it beat consensus."],
+      "mastery": "You can show a multi-season record of published predictions that beat consensus rankings by a measurable margin.",
+      "mistakes": ["Only publishing predictions that turned out right.", "Overfitting your model to past seasons.", "Giving confident advice without evidence."]
+    },
+    {
+      "id": "championship-consistency", "name": "Championship Consistency", "tier": 5, "requires": ["league-commissioning", "advanced-draft-strategy", "dynasty-and-keepers"], "hours": 50,
+      "summary": "Winning once is luck; winning repeatedly is process. Master managers show steady playoff appearances across leagues and years.",
+      "steps": ["Keep a season log of every draft, trade and lineup decision, then review it for patterns in your errors.", "Play in multiple leagues and formats to reduce luck and test your methods.", "Use a pre-set decision process for drafts, waivers and trades, rather than reacting to emotion.", "Review each season after the final to update your ranks, models and strategy."],
+      "drills": ["Review a full season log and identify your three costliest decisions and the fixes.", "Enter three leagues in different formats and compare your results at season end."],
+      "mastery": "You can make the playoffs in at least 70 percent of your leagues over three seasons across different formats.",
+      "mistakes": ["Letting emotion override your process after a bad week.", "Not reviewing past seasons for patterns.", "Putting everything on one league and one format."]
+    }
+  ]
+}

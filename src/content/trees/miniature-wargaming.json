@@ -1,0 +1,149 @@
+{
+  "hobby": "miniature-wargaming",
+  "nodes": [
+    {
+      "id": "choose-system", "name": "Choosing a Game System", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Pick a wargame that suits your taste, budget and local players, such as Warhammer 40,000, Age of Sigmar, Bolt Action or Kings of War.",
+      "steps": ["Visit a local store or club and watch a game or two, noting scale, setting and how long a turn takes.", "Compare starter boxes by price, number of models and how well the rules are supported by organised play.", "Download the free core rules where available and read the first chapter before buying anything.", "Choose the system that has active players within travel distance, because a game needs an opponent."],
+      "drills": ["Watch two full games and note how long each takes and the number of models on the table.", "Write a budget for a 500-point starting force in two different systems and compare the costs."],
+      "mastery": "You can name the scale, average game length and starting army cost of your chosen system, and you have a confirmed local opponent.",
+      "mistakes": ["Buying a big army before playing a single game.", "Picking a game nobody near you plays.", "Choosing a faction only because it looks cool, without reading how it plays."]
+    },
+    {
+      "id": "core-rules-turn", "name": "Core Rules and Turn Sequence", "tier": 1, "requires": ["choose-system"], "hours": 4,
+      "summary": "Learn how a turn is structured in your game, from movement to shooting, charging and melee, and how dice resolve each action.",
+      "steps": ["Read the core rules once through, then play a small learning game with a handful of models per side.", "Learn the sequence of the turn and the dice mechanic: roll to hit, to wound, then the opponent's saves.", "Measure carefully with a tape measure or ruler, and agree with your opponent how to resolve disputed distances.", "Keep a quick-reference sheet beside you during play for the phases you forget."],
+      "drills": ["Play 3 learning games with 5 to 10 models per side, stopping to look up each unclear rule.", "Roll 60 dice and compare the number of hits with the expected odds for your game's target numbers."],
+      "mastery": "You run an entire game's turn sequence with no more than two rulebook lookups, including movement, shooting and a close combat.",
+      "mistakes": ["Measuring after deciding to move, which is not allowed.", "Forgetting to apply modifiers to hit and wound rolls.", "Rushing through the sequence and skipping a phase."]
+    },
+    {
+      "id": "assemble-basecoat", "name": "Assembling and Basecoating Models", "tier": 1, "requires": ["choose-system"], "hours": 6,
+      "summary": "Build your plastic or metal models cleanly and apply a quick base coat so they are ready for the table.",
+      "steps": ["Remove parts from the sprue with clippers, and trim mould lines with a hobby knife, cutting away from your fingers.", "Dry-fit each part before gluing, and use plastic cement in a ventilated room, keeping it away from skin and eyes.", "Prime the models with spray or brush-on primer in a light, even coat, outdoors or with ventilation.", "Apply a basecoat of two or three main colours and a wash, to reach a simple 'three-colour' table-ready standard."],
+      "drills": ["Assemble and prime a 10-model squad in a single session, checking for gaps and mould lines.", "Paint 5 models to a three-colour standard in under 20 minutes each."],
+      "mastery": "You build and paint a 10-model unit to a consistent three-colour standard that an opponent can easily tell apart from other units.",
+      "mistakes": ["Using too much glue so it melts the detail.", "Priming in cold or damp weather and getting a rough finish.", "Cutting towards your fingers with a knife."]
+    },
+    {
+      "id": "measuring-movement", "name": "Measurement and Movement", "tier": 1, "requires": ["core-rules-turn"], "hours": 3,
+      "summary": "Move units precisely, keep unit coherency and judge distances to avoid costly mis-moves.",
+      "steps": ["Learn your game's movement values and how to measure from the base edge, not the model's body.", "Practise moving to keep unit coherency, with models within the stated distance of one another.", "Learn to pre-measure where the rules allow it, and to count off charge, shooting and threat ranges before committing.", "Use a movement tray or ruler to keep ranks tidy and avoid arguments over positions."],
+      "drills": ["Move a 10-model unit across a table 5 times, checking coherency after each move.", "Estimate 20 distances by eye, then measure and record how many were within half an inch."],
+      "mastery": "You estimate distances up to 12 inches to within one inch at least 8 times out of 10, and keep every unit in coherency for a full game.",
+      "mistakes": ["Measuring from the wrong part of the base.", "Letting units stray outside coherency without noticing.", "Moving first and measuring later."]
+    },
+    {
+      "id": "basic-terrain-lines", "name": "Terrain and Line of Sight", "tier": 1, "requires": ["core-rules-turn"], "hours": 3,
+      "summary": "Understand how scenery blocks shooting, gives cover and slows movement, and how to set up a fair table.",
+      "steps": ["Learn your game's terrain categories and what each does to line of sight, cover saves and movement.", "Set up a table with about 25 percent scenery, mixing blocking and open ground so neither player has a free lane.", "Get down to model's eye level to check line of sight, and agree before the game on how terrain is treated.", "Practise using cover on your own turns, ending moves behind terrain to reduce incoming fire."],
+      "drills": ["Set up 3 different table layouts and play a short skirmish on each, noting which favours shooting.", "Check line of sight for 15 model pairs at eye level and compare with what the rules say."],
+      "mastery": "You build a balanced 4-by-4 foot table in under 10 minutes and settle every line-of-sight question in a game without dispute.",
+      "mistakes": ["Setting up with too little terrain, so shooting armies dominate.", "Not agreeing on terrain rules before the game starts.", "Judging line of sight from above instead of model's eye view."]
+    },
+    {
+      "id": "army-list-building", "name": "Army List Building", "tier": 2, "requires": ["core-rules-turn", "assemble-basecoat"], "hours": 6,
+      "summary": "Construct a legal army to a points limit, balancing damage, durability, mobility and objective-taking.",
+      "steps": ["Learn the points system and force organisation rules, and use an official app or spreadsheet to keep totals correct.", "Choose a theme and a core of units that work well together, such as one strong shooting unit and a durable screening unit.", "Include a mix of roles: units that kill, units that hold objectives, and units that deal with threats like tanks.", "Play-test the list at least 3 times before changing anything, noting which units earned their points."],
+      "drills": ["Write 3 different 1,000 point lists from the same faction and compare their roles on paper.", "Play 5 games with one list and record, for each unit, whether it earned its points."],
+      "mastery": "You produce a legal list with clear roles for each unit, and after 5 games can explain, with evidence, what to change and why.",
+      "mistakes": ["Taking only the strongest-looking units and no objective holders.", "Miscounting points and playing an illegal list.", "Changing the list after every defeat."]
+    },
+    {
+      "id": "objective-play", "name": "Objectives and Mission Play", "tier": 2, "requires": ["army-list-building", "measuring-movement"], "hours": 6,
+      "summary": "Win games by scoring on the mission, not by killing everything, and plan your moves around the objectives.",
+      "steps": ["Read the mission rules before building a plan, and note when and how points are scored each round.", "Identify objectives that are easy to hold and ones you must contest, then assign units to each.", "Keep scoring units safe, and use fast units to snatch objectives late in the game.", "At the end of each game, tally points scored from kills versus objectives to see which won you the game."],
+      "drills": ["Play 3 mission-based games where you ignore kills and aim only at holding more objectives.", "For 5 missions, write a one-paragraph plan on which units go where before deployment."],
+      "mastery": "You win at least 3 of 5 games against an equal opponent while destroying fewer of their points than they destroy of yours.",
+      "mistakes": ["Chasing kills while the opponent scores the mission.", "Leaving objectives unguarded in the last turn.", "Putting scoring units in the front line where they die early."]
+    },
+    {
+      "id": "deployment-screening", "name": "Deployment and Screening", "tier": 2, "requires": ["army-list-building", "basic-terrain-lines"], "hours": 6,
+      "summary": "Set up units so they are protected from early fire, ready to advance and hard to outflank.",
+      "steps": ["Study the deployment zones and the common deployment types in your game, such as long edge or diagonal.", "Place durable or cheap units forward as a screen to block enemy charges and protect fragile units behind them.", "Hold key units in reserve or out of sight where the rules allow, to deny the opponent targets.", "Review each game's first turn and ask whether any unit was exposed because of where you placed it."],
+      "drills": ["Practise 6 deployments on different maps, taking a photo of each and noting the weaknesses.", "Play 3 games in which you set up fully behind terrain, and compare losses with a normal setup."],
+      "mastery": "You deploy in under 5 minutes, and across 5 games lose fewer than two units on the opponent's first turn.",
+      "mistakes": ["Setting up in the open with no cover.", "Clumping everything on one flank.", "Letting the opponent see your whole army before they deploy."]
+    },
+    {
+      "id": "painting-tabletop", "name": "Tabletop Painting Standard", "tier": 2, "requires": ["assemble-basecoat"], "hours": 12,
+      "summary": "Paint models to a clean, consistent standard using drybrushing, washes, highlights and neat bases.",
+      "steps": ["Learn to thin paints with water and apply two thin coats rather than one thick one.", "Use a wash such as a dark brown or black to bring out recesses, then drybrush raised areas with a lighter colour.", "Add edge highlights on key areas like armour and faces, and paint the base rim neatly.", "Texture the base with sand or paste and flock it, so all models share a consistent look."],
+      "drills": ["Paint 10 models from the same unit following the same recipe, checking they look alike.", "Practise edge highlights on 5 spare models, each time using a smaller brush stroke."],
+      "mastery": "You paint a 20-model army unit to a consistent tabletop standard, with neat bases, in a single week of evening sessions.",
+      "mistakes": ["Using paint straight from the pot so detail is clogged.", "Drybrushing with too wet a brush.", "Forgetting the bases, which makes the army look unfinished."]
+    },
+    {
+      "id": "shooting-melee-tactics", "name": "Shooting and Melee Tactics", "tier": 3, "requires": ["objective-play", "deployment-screening"], "hours": 8,
+      "summary": "Use focused fire, charge timing and trading logic to win combats and wipe out key threats.",
+      "steps": ["Focus fire on one unit at a time rather than spreading shots, so you remove it from play before it acts.", "Plan charges so your unit arrives with its full attacks and the enemy has few chances to strike first.", "Work out the expected damage for each option before you commit, using dice averages.", "Learn the effects of cover, range and special rules that change the odds, and apply them each time."],
+      "drills": ["Calculate average hits, wounds and saves for 10 matchups and see how well the average predicts real dice.", "Play 3 games in which you must kill the most dangerous enemy unit every turn."],
+      "mastery": "You correctly choose the target that reduces your opponent's threat the most in at least 8 of 10 mid-game positions, as confirmed by a stronger player.",
+      "mistakes": ["Spreading damage so no unit is ever killed.", "Charging into combat without calculating the result.", "Wasting your strongest attacks on weak targets."]
+    },
+    {
+      "id": "probability-dice", "name": "Probability and Dice Management", "tier": 3, "requires": ["core-rules-turn", "army-list-building"], "hours": 6,
+      "summary": "Understand the odds behind your rolls so you can plan around variance and decide when to take a risk.",
+      "steps": ["Learn the chance of rolling each target number on a six-sided die, from 2+ at about 83 percent to 6+ at about 17 percent.", "Multiply chances in sequence for hits, wounds and saves to find the expected damage of an attack.", "Plan for bad luck by keeping reserves and backup plans, and avoid actions that fail if one key roll goes wrong.", "Keep a dice log for a month to see whether your dice behave as the maths predicts."],
+      "drills": ["Calculate the expected number of unsaved wounds for 5 of your own units' attacks against a typical target.", "Roll 100 dice and chart how many hit each number, comparing to the expected one-sixth each."],
+      "mastery": "You work out the expected outcome of any attack in your game in under 30 seconds and use it to choose between at least two options in play.",
+      "mistakes": ["Assuming a roll is 'due' after a long losing streak.", "Basing the entire plan on one lucky roll.", "Ignoring the effect of re-rolls and modifiers on the odds."]
+    },
+    {
+      "id": "reading-opponent-wargame", "name": "Reading and Countering Opponents", "tier": 3, "requires": ["shooting-melee-tactics"], "hours": 8,
+      "summary": "Anticipate the enemy's plan from their list and deployment, then position to counter it before it begins.",
+      "steps": ["Look at the opponent's list and models before the game, and note their longest range threat and fastest unit.", "Predict the likely target of each of their units on turn one, and set up outside their range if you can.", "Bait aggressive units into a charge or shot that leaves them exposed to your counter-attack.", "Identify the opponent's key piece, such as a general or heavy hitter, and plan how to neutralise it."],
+      "drills": ["Before 5 games, write down the enemy's three biggest threats and your plan against each.", "Play 3 games in which you stay outside the enemy's threat range for the whole first turn."],
+      "mastery": "You correctly predict your opponent's first-turn target and threat range in at least 7 of 10 games and avoid losing more than one unit before your own first turn.",
+      "mistakes": ["Charging at the enemy's strongest unit when it can strike first.", "Ignoring the opponent's fast units that can reach your flank.", "Playing the same way against every list."]
+    },
+    {
+      "id": "terrain-building", "name": "Building Terrain", "tier": 3, "requires": ["basic-terrain-lines", "painting-tabletop"], "hours": 12,
+      "summary": "Make your own buildings, hills and woods so tables look great and play fairly.",
+      "steps": ["Plan terrain pieces to your game's rules: footprint, height and whether models can be placed inside.", "Build from foam board, cork and cardboard, cutting with a sharp knife on a mat and keeping fingers behind the blade.", "Seal with PVA glue or paint, then basecoat, drybrush and add details such as doors, windows and foliage.", "Test each piece in a game and fix anything that blocks movement or hides models unfairly."],
+      "drills": ["Build 3 pieces of different sizes in one weekend, aiming at a 6 by 4 inch footprint each.", "Paint the pieces to match and test them in two games."],
+      "mastery": "You build and paint a set of 6 coherent terrain pieces that suit your rules and players ask to use in games.",
+      "mistakes": ["Making terrain too tall so it blocks every line of sight.", "Using hot glue or a hot-wire cutter without ventilation or care.", "Forgetting to leave room for bases inside buildings."]
+    },
+    {
+      "id": "advanced-painting", "name": "Advanced Painting Techniques", "tier": 4, "requires": ["painting-tabletop", "terrain-building"], "hours": 25,
+      "summary": "Develop layering, blending, glazing and object-source lighting, to paint display-quality models.",
+      "steps": ["Learn wet blending on large surfaces, and glazing with thin transparent paint to smooth transitions.", "Practise object-source lighting and zenithal priming to establish light and shadow before you add colour.", "Use a good size 0 or 1 sable brush, and clean it carefully to keep a fine point.", "Paint one 'showcase' model, such as a hero or leader, to the highest standard you can, taking photos at each stage."],
+      "drills": ["Paint a gradient on a spare armour panel using 4 layered tones, repeating until smooth.", "Complete one showcase model over 8 hours spread across at least 4 sessions."],
+      "mastery": "You paint a model with smooth blends and well-controlled highlights, and a friendly judge at a local painting contest rates it among the top three.",
+      "mistakes": ["Rushing blends so the paint dries with ugly lines.", "Using brushes that have lost their point.", "Adding highlights everywhere, so no area stands out."]
+    },
+    {
+      "id": "campaign-narrative", "name": "Campaigns and Narrative Games", "tier": 4, "requires": ["reading-opponent-wargame", "terrain-building"], "hours": 15,
+      "summary": "Run a linked series of battles with a story, evolving forces and shared stakes among a group of players.",
+      "steps": ["Pick a campaign structure such as a map campaign, a ladder or a narrative arc, and agree rules with players.", "Write simple scenarios with asymmetrical objectives that give both sides a fair route to victory.", "Track results, experience and territory on a shared board, sheet or app after each game.", "Collect feedback after each round, and balance the campaign so that early winners do not snowball."],
+      "drills": ["Write and playtest 3 scenarios with a friend, then tweak each according to their results.", "Run a mini campaign of 4 games with 3 players and record how the story evolved."],
+      "mastery": "You run an 8-game campaign with at least 4 players to completion, and all players say they would join another one.",
+      "mistakes": ["Making campaign rules so complex that players give up.", "Letting a winning player snowball with no catch-up.", "Not recording results as the campaign proceeds."]
+    },
+    {
+      "id": "tournament-wargame", "name": "Tournament Play", "tier": 4, "requires": ["probability-dice", "reading-opponent-wargame", "painting-tabletop"], "hours": 20,
+      "summary": "Compete in organised events with painting, sportsmanship and game scores, usually across three to five rounds in a weekend.",
+      "steps": ["Read the event pack carefully for list rules, painting requirements, missions and the schedule.", "Write a list tuned to the event's missions and practise it for at least 10 games before the day.", "Bring dice, a tape measure, clear army lists, objective markers and a tidy, clearly labelled army.", "Between rounds, take notes on your opponent's decisions and your errors, and eat and drink to stay sharp."],
+      "drills": ["Play 10 timed practice games with your tournament list and track your round times.", "Run a mock 3-round event with friends over a weekend, including a pairing system."],
+      "mastery": "You complete a multi-round event with a fully painted army and a record of at least 50 percent wins, with a good sportsmanship score from opponents.",
+      "mistakes": ["Playing an untested list for the first time at the event.", "Playing too slowly and failing to finish games.", "Failing to read the mission pack and missing scoring chances."]
+    },
+    {
+      "id": "master-general", "name": "Master General", "tier": 5, "requires": ["tournament-wargame", "shooting-melee-tactics", "advanced-painting"], "hours": 40,
+      "summary": "Consistently win at a high level through list design, adaptive tactics and an immaculate painted army.",
+      "steps": ["Analyse results from major events to understand the rules environment, and refine your list to meet it.", "Review each of your games in notes or with a friend, finding the turning point and what a better player would have done.", "Practise against the best local opponents and accept loss as a way to learn, tracking your results in a spreadsheet.", "Compete at a major or national event, and plan the weekend around rest, nutrition and matchups."],
+      "drills": ["Play 30 recorded games over three months against strong opponents and review the 10 closest games.", "Prepare a one-page matchup guide for each of the top 6 armies."],
+      "mastery": "You place in the top quarter of a field of 40 or more at a major event, with an army that also scores well in the painting category.",
+      "mistakes": ["Overfitting your list to one opponent's style.", "Burning out by playing too many games in a short window.", "Neglecting painting once you start winning."]
+    },
+    {
+      "id": "community-organiser", "name": "Club Founder and Mentor", "tier": 5, "requires": ["campaign-narrative", "tournament-wargame"], "hours": 30,
+      "summary": "Grow the hobby locally by running a club, hosting tournaments and mentoring new players through their first armies.",
+      "steps": ["Find a regular venue such as a games shop or community hall, and secure insurance and rules about children and safety.", "Run a beginner night with loan armies, simple scenarios and a fair-play charter that everyone reads.", "Organise a yearly tournament or campaign weekend, and recruit helpers for scoring, terrain and refereeing.", "Mentor new players on assembly, painting and list building, and review their games with kind, specific feedback."],
+      "drills": ["Run 6 weekly club nights and record numbers, new faces and feedback.", "Teach 3 beginners a full game in a single evening using loan armies."],
+      "mastery": "You sustain a club for a full year with at least 10 regular members, and run one event with at least 16 participants.",
+      "mistakes": ["Forgetting about insurance and venue rules.", "Doing everything yourself and burning out.", "Letting competitive play crowd out beginners."]
+    }
+  ]
+}
