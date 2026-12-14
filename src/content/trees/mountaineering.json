@@ -1,0 +1,117 @@
+{
+  "hobby": "mountaineering",
+  "nodes": [
+    {
+      "id": "mountain-fitness-and-hiking", "name": "Mountain Fitness and Long Days", "tier": 1, "requires": [], "hours": 30,
+      "summary": "Mountaineering is long days under load at altitude. A strong aerobic base and sturdy legs make every other skill safer, because tired climbers make mistakes.",
+      "steps": ["Build a base of hiking with a 8 to 12 kg pack, increasing to 6 to 8 hour days on trails with at least 800 metres of climbing.", "Add two weekly sessions of stair or hill training and one of leg strength with squats, lunges and step-ups.", "Practise eating and drinking on the move, around 200 to 300 kcal and 500 ml of water an hour on long days.", "Wear in your boots on long walks and treat hot spots with tape before they become blisters."],
+      "drills": ["Hike 3 long days of 6 hours with 1000 metres of gain, each with a loaded pack.", "Do 40 minutes of step-ups with a 10 kg pack twice a week for 6 weeks."],
+      "mastery": "You hike 1200 metres of ascent with a 10 kg pack in under 4 hours and finish feeling able to keep going.",
+      "mistakes": ["Skipping fitness and relying on adrenaline.", "Wearing new boots on a big trip.", "Under-eating and bonking at the first altitude.", "Training only on flat ground."]
+    },
+    {
+      "id": "mountain-clothing-and-layering", "name": "Clothing, Layering and Shelter", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Mountain weather turns fast, and a cold, wet climber is a slow, stupid one. The right layers and emergency shelter are a core safety system.",
+      "steps": ["Build a layering system of a wicking base, insulating mid layer, windproof and waterproof shell, plus warm hat, gloves and spare mitts.", "Avoid cotton, which holds water and chills you, and carry a puffy jacket to put on at every stop.", "Learn to pitch your tent or bivvy in wind, using guy lines and a sheltered site, then practise it in poor weather.", "Carry an emergency bivvy bag or shelter and know how to use it with a partner."],
+      "drills": ["Pitch your tent in 10 minutes in a strong breeze, 5 times over 3 outings.", "Test your full layering system on a cold windy day, noting which items you overheated or chilled in."],
+      "mastery": "You dress for a cold, wet day with no cotton, adjust layers before you sweat or shiver, and pitch a shelter in wind within 10 minutes.",
+      "mistakes": ["Wearing too much on the uphill and soaking your base layer.", "Packing a puffy deep in the bag.", "Forgetting spare gloves.", "Using a tent site exposed to rockfall or avalanche."]
+    },
+    {
+      "id": "navigation-map-compass-gps", "name": "Mountain Navigation", "tier": 1, "requires": ["mountain-fitness-and-hiking"], "hours": 15,
+      "summary": "In cloud or whiteout you cannot rely on a view. Map, compass and a GPS app work together so you can find the route and the way home.",
+      "steps": ["Learn to read contour lines, spot ridges, gullies and cols, and estimate slope angle and distance from a map.", "Take and follow a bearing with a compass, and set the declination so you do not drift off course.", "Use a GPS device or phone app as a backup, with offline maps and a spare battery, not as your only tool.", "Practise navigating in poor visibility with a partner, using timing and pacing to measure distance."],
+      "drills": ["Navigate 5 legs of 500 metres in fog or by closing your eyes to a view, using only bearing and pacing.", "Draw 3 route cards for planned outings, listing bearings, distances and escape lines."],
+      "mastery": "You navigate a 6 km route in poor visibility to within 50 metres of your target, using a map and compass only.",
+      "mistakes": ["Trusting a phone with a flat battery.", "Forgetting to adjust for declination.", "Following footprints that lead the wrong way.", "Not noting an escape route in advance."]
+    },
+    {
+      "id": "weather-and-avalanche-awareness", "name": "Weather and Avalanche Awareness", "tier": 2, "requires": ["mountain-clothing-and-layering", "navigation-map-compass-gps"], "hours": 25,
+      "summary": "Mountains kill through weather and snow. Reading forecasts, spotting terrain traps and making conservative decisions matters more than any technical skill.",
+      "steps": ["Read mountain weather forecasts for wind, freezing level, precipitation and visibility, and compare at least two sources.", "Take an avalanche awareness course and learn the bulletin danger scale, slope angle thresholds and terrain traps.", "Learn to use a transceiver, probe and shovel in a companion rescue, and practise until the process is quick.", "Decide on a turnaround time and weather limits before leaving, and stick to them."],
+      "drills": ["Run 10 companion-rescue searches with a buried transceiver, aiming for under 5 minutes to find and 10 to dig out.", "Compare 8 forecasts to what you actually saw on outings, writing down the differences."],
+      "mastery": "You complete a companion rescue with transceiver, probe and shovel in under 10 minutes, and can explain the day's avalanche bulletin and why you chose your route.",
+      "mistakes": ["Ignoring the avalanche bulletin when the day looks fine.", "Carrying a transceiver but never practising.", "Climbing under cornices or onto convex slopes.", "Letting group pressure override your plan."]
+    },
+    {
+      "id": "scrambling-and-rock-movement", "name": "Scrambling and Rock Movement", "tier": 2, "requires": ["mountain-fitness-and-hiking"], "hours": 20,
+      "summary": "Many mountain routes include steep rock and loose ground. Moving carefully with three points of contact keeps you safe where a fall would be serious.",
+      "steps": ["Keep three points of contact, test holds before weighting them, and avoid pulling out on loose blocks.", "Wear a helmet in rocky or gully terrain, and move one at a time under a loose slope so you are not hit by rockfall.", "Practise downclimbing, which is often harder than the ascent, by facing the rock when it steepens.", "Learn when a scramble needs a rope, and move from scramble grades to easy rock climbing under instruction."],
+      "drills": ["Do 6 easy scrambles of 300 metres and downclimb each one, testing every hold.", "Practise 20 downclimbs of 4 metres at the base of a crag, facing in."],
+      "mastery": "You scramble a grade 2 route and downclimb without using loose holds, falling or dislodging a stone onto a partner.",
+      "mistakes": ["Pulling on a hold that looks solid but is loose.", "Climbing up something you cannot climb down.", "Scrambling without a helmet below others.", "Moving in a bunched group beneath a gully."]
+    },
+    {
+      "id": "knots-and-harness-basics", "name": "Knots, Harness and Rope Basics", "tier": 2, "requires": ["scrambling-and-rock-movement"], "hours": 12,
+      "summary": "Rope work is the language of mountaineering. A few knots, correct harness use and simple belays let you protect yourself and a partner.",
+      "steps": ["Learn the figure eight follow-through, clove hitch, prusik, alpine butterfly, and overhand stopper knots.", "Fit your harness correctly, double back the buckle and check your partner's before each pitch.", "Use a belay device with a safe technique, and learn the hip belay and Munter hitch as backups.", "Learn to build a simple anchor from slings and a rock horn or tree, and check it with a body weight test."],
+      "drills": ["Tie each knot 10 times under 15 seconds, then do it with gloves on.", "Run 15 partner checks of harness, knot and anchor before each practice move."],
+      "mastery": "You tie a figure eight, clove hitch and prusik correctly with gloves on, within 20 seconds each, and check your partner's setup without being prompted.",
+      "mistakes": ["Leaving a harness buckle unthreaded.", "Using a knot you cannot check in a glance.", "Tying a prusik with the wrong cord size.", "Forgetting a stopper knot in the rope end."]
+    },
+    {
+      "id": "snow-travel-and-ice-axe", "name": "Snow Travel and Ice Axe Arrest", "tier": 2, "requires": ["weather-and-avalanche-awareness", "knots-and-harness-basics"], "hours": 25,
+      "summary": "Snow slopes are the highways of mountaineering. The ice axe is your walking stick, your anchor and your brake if you slip, and must be used with practice.",
+      "steps": ["Learn the self-belay and cane positions of the ice axe on gentle snow, and kick steps with the side of your boot.", "Practise self-arrest on a safe slope with a clear run-out, sliding head-first, feet-first and on your back, until the arrest is instinctive.", "Use the rest step and pressure breathing on steep ascents to save energy.", "Learn to cut a platform and step in a descent, and walk with crampons on firm snow with a flat-foot technique."],
+      "drills": ["Do 20 self-arrests on a safe slope from each of 4 starting positions, with a helmet.", "Climb 300 metres of snow with the rest step, counting breaths per step."],
+      "mastery": "You arrest a slide from head-first on your back within 5 metres, 8 times in a row, on a slope with a safe run-out.",
+      "mistakes": ["Holding the axe wrongly so the pick points into your body.", "Practising self-arrest only once.", "Leaving crampons on in soft snow where they ball up.", "Wearing a wrist leash in a way that tangles during a fall."]
+    },
+    {
+      "id": "crampons-and-front-pointing", "name": "Crampon Technique and Steeper Snow", "tier": 3, "requires": ["snow-travel-and-ice-axe"], "hours": 25,
+      "summary": "Crampons give you grip on hard snow and ice, but they snag and trip you if used badly. Steeper ground asks for new techniques with feet and axe.",
+      "steps": ["Fit your crampons to your boots at home, checking the heel and toe bails, and tuck straps away so you do not trip.", "Learn flat-footing, duck-walking and front-pointing, and use the piolet canne or piolet ancre on steeper snow.", "Keep your feet apart to avoid snagging your trousers and gaiters, which can send you down.", "Practise on slopes of 30 to 50 degrees with a top rope in a safe area before leaving it."],
+      "drills": ["Climb a 40 degree slope 8 times in crampons, using the flat-foot technique.", "Practise 10 front-point ascents on a 50 degree slope on top rope."],
+      "mastery": "You climb and descend a 45 degree hard snow slope of 100 metres in crampons with no snags and with the axe in the right hand position.",
+      "mistakes": ["Letting crampon points catch on trousers or gaiters.", "Putting crampons on badly fitted boots.", "Walking with a wide stance that tires you.", "Using crampons on rock longer than needed, which dulls them."]
+    },
+    {
+      "id": "glacier-travel-and-crevasse-rescue", "name": "Glacier Travel and Crevasse Rescue", "tier": 3, "requires": ["crampons-and-front-pointing", "knots-and-harness-basics"], "hours": 35,
+      "summary": "Glaciers hide crevasses under snow bridges. Rope teams, correct spacing and rehearsed rescue systems mean a fall into one is survivable.",
+      "steps": ["Rope up as a team of 3 or 4 with about 10 metres between climbers, with rope coils or knots to help hold a fall.", "Learn to read glacier terrain: sagging snow, depressions and bergschrunds, and choose routes in the morning when bridges are frozen.", "Practise crevasse rescue: arrest the fall, build an anchor, and set up a 3 to 1 pulley haul or a drop-loop system.", "Rehearse the complete rescue under a stopwatch on a safe, dry run on a snow slope or a glacier with an instructor."],
+      "drills": ["Complete 6 crevasse-rescue hauls in training, aiming for under 30 minutes each.", "Practise 10 walks as a rope team, keeping the rope taut and the spacing even."],
+      "mastery": "As part of a rope team you arrest a simulated crevasse fall and build a haul system that lifts a climber out in under 30 minutes.",
+      "mistakes": ["Walking with a slack rope that lets a fall build speed.", "Travelling on glaciers in warm afternoon sun.", "Not carrying prusiks and pulleys for rescue.", "Travelling unroped because the glacier looks flat."]
+    },
+    {
+      "id": "alpine-rock-and-mixed-climbing", "name": "Alpine Rock and Mixed Ground", "tier": 3, "requires": ["scrambling-and-rock-movement", "knots-and-harness-basics"], "hours": 30,
+      "summary": "Many summits need roped rock climbing in boots and cold hands. You must climb easy to moderate grades confidently with protection in alpine conditions.",
+      "steps": ["Learn to lead and follow pitches on easy to moderate alpine rock, placing nuts and cams for protection.", "Practise climbing in boots and gloves, and keep the pack light enough that it does not pull you backward.", "Use running belays and short roping to move together on easy ground, keeping loops between you.", "Learn to abseil safely with an autoblock backup, and build a descent anchor from slings and a rock horn."],
+      "drills": ["Climb 8 pitches of grade 3 or 4 rock in boots, with a rack of 8 to 10 pieces.", "Abseil 10 times with an autoblock backup, setting up each anchor yourself."],
+      "mastery": "You lead a moderate alpine rock pitch in boots, build a sound belay, and abseil from it, with an instructor judging the gear and anchors as sound.",
+      "mistakes": ["Climbing in a heavy pack that throws you off.", "Abseiling off a single piece of old tat.", "Ignoring loose rock above the route.", "Moving together with no gear between climbers on hard ground."]
+    },
+    {
+      "id": "expedition-planning-and-altitude", "name": "Altitude and Expedition Planning", "tier": 4, "requires": ["glacier-travel-and-crevasse-rescue", "alpine-rock-and-mixed-climbing"], "hours": 60,
+      "summary": "Above about 2500 metres altitude affects everyone. Slow acclimatisation, honest symptom checks and a solid plan decide whether a high peak is climbed or a rescue is needed.",
+      "steps": ["Learn the signs of acute mountain sickness, HAPE and HACE, and the rule of descending when symptoms get worse.", "Plan an acclimatisation schedule of climbing high and sleeping low, adding no more than 300 to 500 metres of sleeping height per day above 3000 metres.", "Organise logistics: permits, route, food, fuel, camps, communications and a clear turnaround time.", "Take a wilderness first aid course, and carry a satellite messenger and basic medical kit."],
+      "drills": ["Plan a full itinerary for a 4000 metre peak, with a day-by-day sleeping altitude table.", "Spend 3 nights between 2500 and 3500 metres, recording heart rate, sleep and symptoms each morning."],
+      "mastery": "You plan and carry out an ascent of a 4000 metre peak with no altitude illness, a documented acclimatisation plan and a turnaround time you obeyed.",
+      "mistakes": ["Ascending too fast for the schedule.", "Hiding symptoms to avoid slowing the team.", "Using a diuretic or sleeping pills without advice.", "Skipping permits and rescue insurance."]
+    },
+    {
+      "id": "technical-alpine-routes", "name": "Technical Alpine Routes", "tier": 4, "requires": ["alpine-rock-and-mixed-climbing", "glacier-travel-and-crevasse-rescue"], "hours": 60,
+      "summary": "Classic alpine routes combine snow, ice, rock and exposure in a single day. Moving fast and efficiently with a partner is the heart of the craft.",
+      "steps": ["Choose a route of PD to AD grade, check the conditions report and hut or bivouac options, and plan a pre-dawn start.", "Move together on easy ground with coils and running belays, and pitch only the hard sections to save time.", "Climb water ice up to grade 3 using two tools and front points, with ice screws placed for protection.", "Descend by planned abseils or walk-offs, and keep checking the weather and conditions as the day warms."],
+      "drills": ["Climb 5 alpine routes of grade PD, and log time per section against your plan.", "Place 20 ice screws on a practice ice wall, timing the sequence and testing each."],
+      "mastery": "You complete a grade AD alpine route with a partner in a day, with efficient movement, sound protection and a safe return before dark.",
+      "mistakes": ["Starting too late and meeting rockfall and soft snow.", "Running with too little protection on steep ice.", "Taking an unplanned descent line.", "Ignoring a partner's signs of fatigue."]
+    },
+    {
+      "id": "leading-and-decision-making", "name": "Leadership and Group Decisions", "tier": 4, "requires": ["expedition-planning-and-altitude"], "hours": 40,
+      "summary": "Most accidents involve poor decisions rather than poor technique. Leading a team means managing risk, communicating well and calling a retreat.",
+      "steps": ["Use a decision framework such as setting a turnaround time, checking conditions and rating group fitness before and during the climb.", "Hold a short briefing before each outing covering route, hazards, gear, roles, emergency plan and communication.", "Learn about heuristic traps such as summit fever, group momentum and familiarity, and practise saying no.", "Review each trip in a debrief and record what went well and what was risky."],
+      "drills": ["Run 5 pre-trip briefings, each using a standard checklist and timed to 10 minutes.", "Write 5 short post-trip reviews noting one risk you tolerated and what you would change."],
+      "mastery": "You lead a team to turn around at a pre-set time within 10 minutes of the limit, despite being near the summit, and the team agrees afterward it was right.",
+      "mistakes": ["Pressing on because of the money or travel spent.", "Letting the most confident voice decide.", "Skipping the debrief when the day went well.", "Not stating the turnaround time aloud."]
+    },
+    {
+      "id": "high-altitude-and-guided-qualifications", "name": "Big Peaks and Qualifications", "tier": 5, "requires": ["technical-alpine-routes", "leading-and-decision-making"], "hours": 120,
+      "summary": "At the top, you climb big mountains over 6000 metres or hard alpine faces, travel self-sufficiently, and may earn leadership or guiding credentials.",
+      "steps": ["Prepare for a peak over 6000 metres with a staged plan of acclimatisation rotations, camp sites and rest days.", "Climb a hard alpine face or ridge, such as a TD route, with your own protection, and without a guide.", "Work toward a recognised award such as a mountain leader, alpine instructor or IFMGA guide pathway through your national body.", "Share what you know by mentoring novices on training climbs and writing accurate trip reports for others."],
+      "drills": ["Climb 3 peaks over 5000 metres over two seasons, with a full acclimatisation log.", "Lead 5 alpine days with new climbers, running the briefing, rope work and decisions as the team leader."],
+      "mastery": "You independently lead a climb of a peak over 6000 metres or an alpine route of TD grade, and make the turnaround decision when it matters.",
+      "mistakes": ["Joining a big expedition with no experience of lower peaks.", "Relying on fixed ropes and oxygen as a substitute for skill.", "Leaving rubbish at high camps.", "Chasing summit lists instead of skill growth."]
+    }
+  ]
+}

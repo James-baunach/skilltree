@@ -1,0 +1,117 @@
+{
+  "hobby": "paragliding",
+  "nodes": [
+    {
+      "id": "school-and-weather-basics", "name": "School Choice and Weather Basics", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Pick a certified school and learn the basic weather rules that decide whether a flying day is safe.",
+      "steps": ["Choose a school with qualified instructors recognised by your national body, such as the BHPA, USHPA or the DHV, and book a taster day.", "Learn to read wind speed and direction from a windsock, ribbons and a handheld anemometer.", "Understand that wind above about 20 km/h at launch is too strong for a beginner, and that gusty or rotor conditions are unsafe.", "Study how thermals, lee-side rotor and valley winds change through the day."],
+      "drills": ["Check three forecast sources before each day for 10 days and note how they compared with real conditions.", "Practise estimating wind speed by observing flags and trees, then check against an anemometer 10 times."],
+      "mastery": "You can explain whether a given forecast is safe for a beginner and name three signs of dangerous conditions.",
+      "mistakes": ["Flying at a site simply because friends are flying.", "Trusting one forecast without checking the actual wind.", "Ignoring signs of rotor behind a ridge."]
+    },
+    {
+      "id": "kit-and-preflight", "name": "Wing, Harness and Pre-flight Check", "tier": 1, "requires": ["school-and-weather-basics"], "hours": 4,
+      "summary": "Learn the parts of the wing and harness, and how to carry out a full pre-flight check each time you fly.",
+      "steps": ["Identify the leading edge, A, B, C risers, brake lines, cells and the reserve parachute.", "Spread the wing out in a horseshoe shape and check for tangles, damage and knotted lines.", "Put on and adjust the harness, closing the leg straps and chest strap, and checking the carabiners.", "Run through a checklist: helmet, reserve pin, leg straps, chest strap, lines clear, wind direction."],
+      "drills": ["Perform a full pre-flight check on a laid-out wing 15 times until it takes under 3 minutes.", "Practise putting on the harness and closing all buckles 10 times with eyes closed on the last 3."],
+      "mastery": "You complete a full pre-flight check and a partner finds no missed item in 5 consecutive tries.",
+      "mistakes": ["Forgetting to close the leg straps.", "Launching with a line caught under the wing.", "Skipping the checklist because you checked the same wing yesterday."]
+    },
+    {
+      "id": "ground-handling", "name": "Ground Handling and Kiting", "tier": 1, "requires": ["kit-and-preflight"], "hours": 10, "partyTrick": 10,
+      "summary": "Control the wing on the ground with the risers and brakes, the most important foundation skill for launching.",
+      "steps": ["Inflate the wing in light wind using the A risers and feel the pressure rise as it comes overhead.", "Check the canopy and keep it overhead by moving your body and using the brakes, not your weight.", "Practise reverse launch by turning to face the wing and then turning forward to run.", "Kite the wing in a steady position, turning with weight shift and brake input."],
+      "drills": ["Do 30 forward inflations in light wind, and bring the wing overhead on each.", "Practise 20 reverse launches in a 10 to 15 km/h wind, holding the wing overhead for 5 seconds each time."],
+      "mastery": "You can do 10 consecutive controlled reverse launches, holding the wing steady overhead for at least 10 seconds each.",
+      "mistakes": ["Pulling the A risers too hard and over-inflating.", "Letting the wing overshoot because you did not move under it.", "Practising in strong or gusty wind."]
+    },
+    {
+      "id": "first-hops", "name": "Training Hill Hops", "tier": 1, "requires": ["ground-handling"], "hours": 8,
+      "summary": "Make short low flights on a training slope to learn to run, launch and land safely with an instructor on the radio.",
+      "steps": ["Launch from a gentle slope into the wind with the wing inflated and overhead before you start running.", "Run in a straight line, leaning forward, until the wing lifts you off the ground.", "Fly a short, straight flight at 1 to 3 metres height and prepare to land.", "Flare with a smooth, symmetrical brake input and land on your feet facing the wind."],
+      "drills": ["Do 20 training-hill hops, aiming for a straight line and a standing landing on 15 of them.", "Practise 10 flares at around 2 metres, applying brakes smoothly at the end of the flight."],
+      "mastery": "You launch cleanly and land standing up on 10 consecutive training-hill flights following instructor radio calls.",
+      "mistakes": ["Stopping running as soon as the wing lifts.", "Flaring early or pulling one brake only.", "Looking at the wing instead of the horizon."]
+    },
+    {
+      "id": "high-flights-turns", "name": "Altitude Flights and Controlled Turns", "tier": 2, "requires": ["first-hops"], "hours": 12,
+      "summary": "Fly from a higher launch, making smooth turns and approaches under instruction on the radio.",
+      "steps": ["Launch from a small hill with an instructor and fly a gentle S-turn using weight shift and a little inside brake.", "Learn to keep the wing level and avoid braking too hard, which can cause a stall or spin.", "Plan your landing approach with a downwind, base and final leg at a set height.", "Flare in the last 1 to 2 metres and land on your feet in the target area."],
+      "drills": ["Fly 15 flights with S-turns and land within 20 metres of a marker on at least 10 of them.", "Practise 5 landing approaches with a 'figure of eight' pattern at 100 metres of height."],
+      "mastery": "You fly 10 flights in a row with controlled turns and a standing landing within 20 metres of the target.",
+      "mistakes": ["Turning with too much brake and nearly stalling.", "Making a low turn near the landing area.", "Flying through other pilots' landing space."]
+    },
+    {
+      "id": "p1-certificate", "name": "Beginner Certificate (P1 / EN-A)", "tier": 2, "requires": ["high-flights-turns"], "hours": 15,
+      "summary": "Complete the beginner certificate requirements, including solo flights, landings and a written exam.",
+      "steps": ["Complete the minimum flights your national body specifies, usually 20 to 30 solo flights on a training hill.", "Pass the written test on air law, meteorology and equipment.", "Demonstrate a launch, turns, a controlled approach and a standing landing to your instructor.", "Fly only on EN-A rated wings and at sites approved by your school."],
+      "drills": ["Log 25 solo flights with a note on launch, flight and landing quality for each.", "Take 3 practice written exams and review each wrong answer."],
+      "mastery": "You hold your beginner certificate and fly EN-A wings with confident launches and landings on 20 solo flights.",
+      "mistakes": ["Rushing through the logbook with poor quality flights.", "Skipping meteorology study.", "Buying a higher rated wing before gaining experience."]
+    },
+    {
+      "id": "active-flying", "name": "Active Flying and Collapse Recovery", "tier": 2, "requires": ["p1-certificate"], "hours": 10,
+      "summary": "Keep the wing pressurised and overhead through turbulence with small input, and recover from collapses.",
+      "steps": ["Feel the pressure in the brakes and respond to a collapsing side by weight shifting to the open side and applying a little brake.", "Practise a pitch control by braking and releasing in time with the wing's dive and surge.", "Take a safety course over water (SIV) or a similar guided training with an instructor.", "Learn to ride out a frontal tuck, asymmetric collapse and a stall under instruction."],
+      "drills": ["Practise 30 minutes of active flying in light thermals on a ridge, keeping the wing overhead.", "Do 5 controlled asymmetric collapses on an SIV course and recover each within 3 seconds."],
+      "mastery": "You recover from an asymmetric collapse with less than 90 degrees of heading change on 5 SIV attempts.",
+      "mistakes": ["Over-braking after a collapse.", "Reacting too late and letting the wing fall behind.", "Doing SIV without a rescue boat and instructor."]
+    },
+    {
+      "id": "ridge-soaring", "name": "Ridge Soaring and Right-of-Way", "tier": 2, "requires": ["p1-certificate"], "hours": 12,
+      "summary": "Stay aloft on ridge lift, using the right-of-way rules to share the sky with other pilots safely.",
+      "steps": ["Fly along the ridge keeping the hill on your right when you are heading in the opposing direction of another pilot, following local rules.", "Use the figure-eight pattern, turning away from the hill, never into it.", "Keep a safe distance from the terrain of at least a wingspan and stay below the ridge top until you are experienced.", "Learn the right-of-way rules: lower pilot has priority, the pilot with the hill on their right has priority, and overtake on the outside."],
+      "drills": ["Ridge soar for 1 hour on a day of steady 20 km/h wind with a mentor on the radio.", "Do 10 passes along a 500 metre ridge with the hill on your right and the left in turn."],
+      "mastery": "You ridge soar for 45 minutes in smooth wind without touching down, following all right-of-way rules.",
+      "mistakes": ["Turning towards the hill at low altitude.", "Soaring in a crowded ridge without observing right-of-way.", "Staying aloft when the wind is too strong for your wing's speed."]
+    },
+    {
+      "id": "thermalling", "name": "Thermalling and Cross-Country Basics", "tier": 3, "requires": ["active-flying", "ridge-soaring"], "hours": 25,
+      "summary": "Find and climb in thermals, centring in the lift and using a vario to gain altitude.",
+      "steps": ["Learn to read thermal signs such as cumulus clouds, circling birds and dust, and tune your vario to beep on lift.", "Enter a thermal with a 360 degree turn and use the beeps to move the circle towards the strongest lift.", "Keep a consistent bank of about 20 to 30 degrees and avoid over-banking.", "Plan your glide to the next thermal or landing field using your glide ratio."],
+      "drills": ["Climb 500 metres in a thermal on 5 separate flights, logging your climb rates.", "Fly 10 flights of 1 hour or more at a site with thermals, recording the longest climb."],
+      "mastery": "You climb at least 800 metres in a single thermal and make a 10 km cross-country flight with a safe landing.",
+      "mistakes": ["Circling through the edge of a thermal without centring.", "Thermalling too close to the terrain.", "Ignoring a rapidly developing storm cloud."]
+    },
+    {
+      "id": "p2-xc-rules", "name": "Intermediate Licence and Airspace", "tier": 3, "requires": ["thermalling"], "hours": 15,
+      "summary": "Earn the intermediate licence (P2 / EN-B) and learn air law, airspace restrictions and flight planning for cross-country flights.",
+      "steps": ["Complete the logged hours and flights required for the intermediate licence, plus your SIV course.", "Study airspace charts and learn the limits of controlled airspace, restricted zones and notices to airmen.", "Plan routes with a map, noting landing fields and hazards such as power lines.", "Carry a GPS, a phone, a rescue contact and a reserve parachute repacked within the last 12 months."],
+      "drills": ["Plan 5 cross-country routes on a map and check each against airspace charts.", "Practise 10 spot landings in unfamiliar fields from a height of 300 metres."],
+      "mastery": "You hold the intermediate licence and have flown a 20 km cross-country flight with a pre-plotted route and a legal, safe landing.",
+      "mistakes": ["Entering controlled airspace without clearance.", "Landing next to power lines.", "Ignoring an outdated reserve repack date."]
+    },
+    {
+      "id": "big-ears-and-descents", "name": "Rapid Descents: Big Ears, B-Line and Spiral", "tier": 3, "requires": ["active-flying"], "hours": 8,
+      "summary": "Use rapid descent techniques to lose altitude quickly when you need to escape cloud suck or unwanted lift.",
+      "steps": ["Learn big ears by pulling the outer A-lines down and flying with the speed bar to maintain forward speed.", "Learn the B-line stall only on an SIV course, where an instructor with a boat can supervise.", "Learn a spiral dive with gentle entry, careful exit and a g-force limit you can tolerate.", "Practise each descent at over 1,500 metres above the ground and recover by 1,000 metres."],
+      "drills": ["Practise big ears on 10 flights, descending at least 200 metres each time.", "Do 3 supervised spiral entries on an SIV course, recovering within one full rotation."],
+      "mastery": "You can lose 300 metres of altitude with big ears and recover to normal flight without a collapse.",
+      "mistakes": ["Entering a spiral too aggressively.", "Using rapid descents too low to recover.", "Practising B-line stalls without supervision."]
+    },
+    {
+      "id": "xc-flying", "name": "Cross-Country Flying and Tasks", "tier": 4, "requires": ["p2-xc-rules", "big-ears-and-descents"], "hours": 60,
+      "summary": "Fly long cross-country flights of 50 km or more, linking thermals along a route and managing risk.",
+      "steps": ["Plan a flight with forecast thermal strength, cloud base and wind, and set a turnaround decision time.", "Use glide planning with a safety margin of 100 metres over every ridge or ground obstacle.", "Link thermals along a route using clouds and terrain as markers, keeping landing options ahead at all times.", "Upload your track and review it afterwards to find decisions that cost altitude or time."],
+      "drills": ["Fly 5 cross-country flights of at least 30 km, noting the key decision points and results.", "Practise 10 low saves, scratching in weak lift, with a landing field always in range."],
+      "mastery": "You complete a 50 km cross-country flight with a recorded GPS track and a planned landing, without outside rescue.",
+      "mistakes": ["Pushing on without a landing option.", "Flying into the lee of a ridge to chase a thermal.", "Not carrying enough water and warm clothing."]
+    },
+    {
+      "id": "competition-and-teaching", "name": "Competition, Instructing and Safety Leadership", "tier": 4, "requires": ["xc-flying"], "hours": 80,
+      "summary": "Take part in competitions or train as an instructor to pass on the skills safely to new pilots.",
+      "steps": ["Enter a regional cross-country competition and learn race tactics such as waypoint cylinders, start gates and team flying.", "Train for an instructor rating through your national body, including a theory exam and teaching practice.", "Develop lesson plans for ground handling, hill flights and weather briefings.", "Review accident reports from your national body and share lessons at club talks."],
+      "drills": ["Complete 5 competition tasks and compare your times and routes with the top pilots.", "Teach 10 ground-handling sessions with a mentor giving feedback after each one."],
+      "mastery": "You finish a regional competition in the top half of the field or hold an instructor rating and have taught 10 students through certificate.",
+      "mistakes": ["Flying aggressively in competition and ignoring conditions.", "Teaching students in wind beyond their limit.", "Skipping the instructor's risk assessment."]
+    },
+    {
+      "id": "advanced-wings-and-records", "name": "Advanced Wings, Hike-and-Fly and Distance Records", "tier": 5, "requires": ["competition-and-teaching"], "hours": 150,
+      "summary": "Fly high performance wings and tackle large distance, hike-and-fly or vol-biv expeditions with careful risk management.",
+      "steps": ["Move up wing classes (EN-C or higher) only after hundreds of hours on lower wings and accurate SIV experience.", "Plan multi-day hike-and-fly or vol-biv trips with route planning, emergency gear and weather windows.", "Aim for a 100 km or longer flight on a good day and log it with a validated GPS track.", "Share and review your flights with a mentor to find where risk was higher than it needed to be."],
+      "drills": ["Fly 3 flights of over 75 km in a season with a post-flight review each time.", "Do 2 SIV courses on your new wing before flying it in thermals."],
+      "mastery": "You complete a 100 km flight or a multi-day vol-biv trip with a validated track and no incident, and mentor at least 2 pilots.",
+      "mistakes": ["Jumping to a high performance wing too early.", "Flying in strong conditions for a record attempt.", "Taking a vol-biv trip without emergency gear."]
+    }
+  ]
+}

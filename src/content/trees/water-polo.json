@@ -1,0 +1,117 @@
+{
+  "hobby": "water-polo",
+  "nodes": [
+    {
+      "id": "water-safety-swimming", "name": "Water Safety and Swim Fitness", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Before anything else, you need to be a confident swimmer who can tread water for several minutes and swim 400 metres without stopping.",
+      "steps": ["Swim 200 metres of front crawl without stopping and learn to breathe to both sides.", "Practise treading water with your hands out of the water for 1 minute, then 3 minutes.", "Always train with a lifeguard or coach on deck, never alone in the pool."],
+      "drills": ["Swim 8 x 50 metres front crawl with 20 seconds rest, keeping a steady stroke count.", "Tread water for 3 minutes with both hands up, then repeat twice with 1 minute rest."],
+      "mastery": "You swim 400 metres front crawl non-stop and tread water for 3 minutes with both hands clear of the water.",
+      "mistakes": ["Training alone without a lifeguard.", "Sprinting every length and burning out early.", "Holding your breath rather than breathing out under water."]
+    },
+    {
+      "id": "eggbeater-kick", "name": "Eggbeater Kick", "tier": 1, "requires": ["water-safety-swimming"], "hours": 10, "partyTrick": 10,
+      "summary": "The eggbeater is the alternating circular kick that lifts you high out of the water while leaving both hands free.",
+      "steps": ["Sit back against the pool wall with your thighs parallel to the surface, and rotate your lower legs in alternating circles.", "Move to deep water and use your hands to scull until you stay up on your own.", "Keep your back straight, your head up and your knees wide to rise higher."],
+      "drills": ["Eggbeater for 5 sets of 1 minute, with 30 seconds rest and a ball held above the water.", "Lift both hands out of the water to the shoulders and hold for 30 seconds, 6 times."],
+      "mastery": "You hold your body up to the chest, hands out, in deep water for 2 minutes without sinking.",
+      "mistakes": ["Using a breaststroke kick that pushes you forward.", "Leaning back and lowering your hips.", "Gripping with your knees too close."]
+    },
+    {
+      "id": "head-up-freestyle", "name": "Head-Up Freestyle", "tier": 1, "requires": ["water-safety-swimming"], "hours": 6,
+      "summary": "Swim front crawl with your head above water so that you can watch the ball and the other players while moving quickly.",
+      "steps": ["Swim with a high head position and a quick, short stroke, looking forward at a spot just above the surface.", "Keep your elbows high and enter the water in front of your shoulders with a fast turnover.", "Add the ball: dribble it ahead of you by pushing it with the front of your head and hands."],
+      "drills": ["Swim 8 x 25 metres head up with 15 seconds rest, aiming to finish each in under 20 seconds.", "Dribble the ball 25 metres with the head-up stroke, 6 times with no lost control."],
+      "mastery": "You swim 25 metres head-up in under 18 seconds, with the ball dribbled ahead of you under control.",
+      "mistakes": ["Lowering your head so you lose sight of play.", "Using slow wide strokes.", "Slapping the ball away instead of pushing it."]
+    },
+    {
+      "id": "treading-passing", "name": "Catching and Passing", "tier": 1, "requires": ["eggbeater-kick"], "hours": 8,
+      "summary": "Pass and catch quickly with one hand while eggbeating, so the ball keeps moving at the same speed as the game.",
+      "steps": ["Eggbeater high, hold the ball in one hand and sweep your arm back behind your ear.", "Release the ball with a flick of the wrist, aiming for your partner's catching hand.", "Catch with an open hand, fingers spread, and bring the ball straight to your throwing hand."],
+      "drills": ["Make 50 passes with a partner at 4 metres, counting only clean one-handed catches.", "Switch to your weaker hand for 30 more passes."],
+      "mastery": "You complete 40 one-handed passes in a row at 5 metres with a partner while treading water.",
+      "mistakes": ["Dropping your legs when you throw.", "Catching with two hands, which is illegal outside of the goalkeeper's area.", "Aiming at the body and not the hand."]
+    },
+    {
+      "id": "rules-and-fouls", "name": "Rules, Fouls and Positions", "tier": 2, "requires": ["treading-passing"], "hours": 5,
+      "summary": "Understand ordinary fouls, exclusions and penalty throws, plus the roles of the centre, wings, drivers and goalkeeper.",
+      "steps": ["Learn the 30 second shot clock, the 20 second exclusion for major fouls, and the penalty throw from 5 metres.", "Study the six outfield positions and the goalkeeper's role, and watch a full match noting each foul called.", "Learn the referee's hand signals for the most common calls."],
+      "drills": ["Watch 3 full matches, noting every foul and the signal used.", "Name every foul and its penalty to a partner, 20 questions, without errors."],
+      "mastery": "You can explain every common foul, exclusion and penalty throw to a newcomer without hesitation.",
+      "mistakes": ["Holding the ball underwater when tackled.", "Touching the ball with two hands.", "Splashing the face of an opponent."]
+    },
+    {
+      "id": "shooting-technique", "name": "Shooting Technique", "tier": 2, "requires": ["treading-passing", "head-up-freestyle"], "hours": 12,
+      "summary": "Generate power from the hips and a whip of the arm, so the ball leaves quickly toward the corners of the goal.",
+      "steps": ["Lift out of the water using the eggbeater, rotating your hips and drawing the ball behind your head.", "Whip the throwing arm forward with a wrist snap, aiming for the far top corner of the goal.", "Practise the skip shot, bouncing the ball off the water in front of the goalkeeper."],
+      "drills": ["Take 40 shots from 5 metres at the goal, tracking each corner hit.", "Take 20 shots after a swim from halfway, to practise shooting while tired."],
+      "mastery": "You score 12 of 20 shots from 5 metres against a goalkeeper into the top corners.",
+      "mistakes": ["Throwing only with the arm.", "Aiming at the keeper's hands.", "Looking at the ball instead of the corner."]
+    },
+    {
+      "id": "ball-handling-pressure", "name": "Ball Handling Under Pressure", "tier": 2, "requires": ["treading-passing"], "hours": 10,
+      "summary": "Protect the ball with your body while a defender hangs on your back, and release it before a foul is called.",
+      "steps": ["Hold the ball on the side away from the defender and keep your body between them and the ball.", "Fake a pass to create room, then release a fast pass to an open teammate.", "Use a back hand pass or a quick sweep pass when the defender tightens."],
+      "drills": ["Hold the ball for 20 seconds against a pressuring defender, 6 times each hand.", "Play 3-on-3 keep-away in a small area for 5 minute rounds."],
+      "mastery": "You keep the ball for 20 seconds against an active defender in 4 of 5 attempts.",
+      "mistakes": ["Holding the ball in front of your body.", "Panic passing when defended.", "Pushing off a defender."]
+    },
+    {
+      "id": "defence-positioning", "name": "Defence and Positioning", "tier": 3, "requires": ["rules-and-fouls", "ball-handling-pressure"], "hours": 12,
+      "summary": "Defence is about legal body position, so you can shut down a pass or shot without being excluded.",
+      "steps": ["Stay between your attacker and the goal, with your hands up and visible to the referee.", "Swim a half arm's length from the attacker, anticipating their move.", "Learn to drop back into a zone when your team is outnumbered, covering the shooter and the centre."],
+      "drills": ["Defend a driver 10 times from the halfway line to the goal, avoiding any foul.", "Practise a 6-on-5 extra-man defence for 5 minutes."],
+      "mastery": "You play a full match with at most one exclusion foul and at least 2 steals or blocks.",
+      "mistakes": ["Holding or pulling the attacker back.", "Dropping your hands under water.", "Leaving your player to chase the ball."]
+    },
+    {
+      "id": "centre-forward-play", "name": "Centre Forward Play", "tier": 3, "requires": ["shooting-technique", "ball-handling-pressure"], "hours": 14,
+      "summary": "The centre forward holds position in front of the goal, takes passes under pressure and draws fouls or scores.",
+      "steps": ["Take a position in front of the goal with your back to the defender, ready to receive a pass.", "Use your legs and eggbeater to hold your ground and turn quickly toward the goal with the ball.", "Draw an exclusion by turning into a defender, then shoot or pass to the open wing."],
+      "drills": ["Receive 30 passes from the wings against a defender and shoot or pass within 3 seconds.", "Practise 15 turns and shots from the 2 metre line."],
+      "mastery": "You win 4 of 10 exclusions or goals from the 2 metre position against a full defender in practice.",
+      "mistakes": ["Facing the goal and giving up the position.", "Not fighting for the ball with your legs.", "Taking too long to turn and shoot."]
+    },
+    {
+      "id": "goalkeeping", "name": "Goalkeeping", "tier": 3, "requires": ["eggbeater-kick", "rules-and-fouls"], "hours": 14,
+      "summary": "The goalkeeper reads shooters, rises out of the water to block, and starts the counter attack with a long pass.",
+      "steps": ["Eggbeater at the centre of the goal with your hands high and arms spread to cover the corners.", "Watch the shooter's hip and elbow, then jump toward the ball with a quick explosive kick.", "After a save, pass quickly to a teammate to start the counter."],
+      "drills": ["Block 40 shots from 5 metres, tracking saves.", "Work 20 long outlet passes to a partner at the halfway line."],
+      "mastery": "You save at least 50 percent of shots from 5 metres over a set of 30 attempts.",
+      "mistakes": ["Dropping the hands before the shot.", "Staying in the middle of the goal.", "Tiring because of poor leg technique."]
+    },
+    {
+      "id": "extra-man-offence", "name": "Extra-Man Offence and Counterattack", "tier": 4, "requires": ["defence-positioning", "centre-forward-play"], "hours": 20,
+      "summary": "Make the most of a 6-on-5 advantage and the fast break after a turnover, where most goals are scored.",
+      "steps": ["Set up an arc around the goal with the centre forward in front and quick passes to move the defence.", "Look for the open shooter on the far side after three fast passes.", "On a turnover, sprint to the opposite end and shoot before the defence sets."],
+      "drills": ["Run 20 six-on-five sets, tracking goals per set.", "Run 15 fast breaks from the halfway line, with a goal within 8 seconds of the turnover."],
+      "mastery": "Your team scores on at least 50 percent of 6-on-5 sets over a full match.",
+      "mistakes": ["Passing too slowly around the arc.", "Shooting without a good angle.", "Not sprinting back after a turnover."]
+    },
+    {
+      "id": "tactical-leadership", "name": "Tactical Leadership and Match Analysis", "tier": 4, "requires": ["extra-man-offence", "goalkeeping"], "hours": 20,
+      "summary": "Lead the team in the water, call out defences and study video to find patterns in opponents.",
+      "steps": ["Learn to call out the opponent's defence and switch tactics at timeouts.", "Review match video, tagging each goal and each exclusion to find repeated mistakes.", "Run a team meeting before each game to plan roles and key matchups."],
+      "drills": ["Analyse 3 match videos with a notebook listing patterns.", "Lead 4 practice sessions and a timeout plan."],
+      "mastery": "You prepare a one-page opposition plan that your coach adopts for at least one league match.",
+      "mistakes": ["Giving instructions in the heat of play without a plan.", "Ignoring the goalkeeper's advice.", "Only watching the ball in video review."]
+    },
+    {
+      "id": "club-leadership", "name": "Competitive League and Coaching Qualification", "tier": 4, "requires": ["tactical-leadership"], "hours": 25,
+      "summary": "Compete in an organised league and complete a coaching or referee certification from your national body.",
+      "steps": ["Join a club in a regional league and play a full season, keeping a log of minutes and goals.", "Complete your national coaching or referee certification and observe several sessions.", "Mentor a junior player or a new team member."],
+      "drills": ["Play one full league season of 10 or more matches.", "Run 6 junior coaching sessions with a written plan."],
+      "mastery": "You hold a coaching or referee certificate and have played a full competitive league season.",
+      "mistakes": ["Only focusing on scoring goals.", "Skipping dryland strength work.", "Ignoring referee feedback."]
+    },
+    {
+      "id": "elite-competition", "name": "Elite Tournament Play", "tier": 5, "requires": ["club-leadership", "tactical-leadership"], "hours": 80,
+      "summary": "Compete at national or international level, where fitness, tactics and discipline are tested at the highest tempo.",
+      "steps": ["Train twice a day with a periodised plan of swimming, strength and tactical sessions.", "Compete in national championships, selecting your best position and working on its specific skills.", "Manage recovery, nutrition and sleep, with a sports physio for shoulder health."],
+      "drills": ["Run a 12-week pre-season of 6 water sessions and 3 gym sessions weekly.", "Play 20 or more competitive matches a year with a stats log."],
+      "mastery": "You are selected for a regional or national squad and play in a national championship.",
+      "mistakes": ["Ignoring shoulder injury warning signs.", "Skipping rest days.", "Neglecting swim fitness while focusing on ball skills."]
+    }
+  ]
+}
