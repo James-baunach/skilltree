@@ -1,0 +1,117 @@
+{
+  "hobby": "home-automation",
+  "nodes": [
+    {
+      "id": "protocols-overview", "name": "Protocols & Planning", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand Wi-Fi, Zigbee, Z-Wave, Thread and Matter so you buy devices that work together and do not rely on a cloud.",
+      "steps": ["Learn the difference between Wi-Fi, Zigbee, Z-Wave and Thread, including range, power use and whether they need a hub.", "Read about Matter and which of your current devices support it.", "List the five things you actually want automated, for example lights, heating or door alerts, before buying anything.", "Prefer devices that can work locally with no account, and check the project's compatibility lists first."],
+      "drills": ["Draw a floor plan marking where each planned sensor, switch and hub would go.", "Compare 3 candidate devices in a table covering protocol, local control and price."],
+      "mastery": "You can explain why you chose each protocol for your plan and name which devices will keep working if the internet fails.",
+      "mistakes": ["Buying cheap devices tied to a single manufacturer's cloud app.", "Mixing too many protocols without a plan.", "Automating everything before you have solved one real annoyance."]
+    },
+    {
+      "id": "hub-setup", "name": "Set Up a Local Hub", "tier": 1, "requires": ["protocols-overview"], "hours": 5, "partyTrick": 20,
+      "summary": "Install Home Assistant, or a similar local controller, on a small dedicated machine that becomes the brain of the house.",
+      "steps": ["Flash Home Assistant OS to a Raspberry Pi or mini PC, or run it in a container, and connect it by Ethernet.", "Complete onboarding, set your home location and create a normal user account with a strong password.", "Add your first integration, such as a smart plug or a media player found on your network.", "Take a full backup from the settings page and copy it to another device."],
+      "drills": ["Add 3 integrations and see their entities in the dashboard within 1 hour.", "Restore your backup onto a spare install to confirm it works."],
+      "mastery": "You have a hub running on dedicated hardware, controlled from your phone on your Wi-Fi, with a backup you have tested.",
+      "mistakes": ["Running the hub from an unreliable SD card with no backups.", "Exposing the hub to the internet by port forwarding.", "Using the default or a shared password."]
+    },
+    {
+      "id": "devices-entities", "name": "Devices, Entities & Dashboards", "tier": 1, "requires": ["hub-setup"], "hours": 4,
+      "summary": "Learn how devices expose entities and states, and build a readable dashboard for the household.",
+      "steps": ["Open the Developer Tools states page and look at how a light, a sensor and a switch each expose their state.", "Give entities clear names and group them by areas such as living room and kitchen.", "Build a dashboard with cards for lights, temperature and a door sensor.", "Create user accounts for family members and test the dashboard from their phones."],
+      "drills": ["Rename and tidy 15 entities so every name is unambiguous.", "Rebuild your dashboard so a guest can find any light in under 10 seconds."],
+      "mastery": "Anyone in the household can turn on any light from the dashboard in under 10 seconds without asking you.",
+      "mistakes": ["Leaving default names like switch_1 that nobody can decode later.", "Cramming everything onto one cluttered screen.", "Skipping area assignments."]
+    },
+    {
+      "id": "zigbee-sensors", "name": "Zigbee & Sensors", "tier": 2, "requires": ["devices-entities"], "hours": 8,
+      "summary": "Add a Zigbee coordinator and low-power sensors for motion, doors, temperature and leaks, with no cloud involved.",
+      "steps": ["Plug in a Zigbee USB coordinator on a short extension lead, away from USB 3 ports and Wi-Fi interference.", "Pair devices with ZHA or Zigbee2MQTT, placing mains-powered devices first to build a strong mesh.", "Install door contact, motion, temperature and water-leak sensors, and check their battery reporting.", "Name each device by room and position, and note its model in a spreadsheet."],
+      "drills": ["Pair 8 devices and check that every one reports correctly after a hub restart.", "Map your mesh and fix any device with a weak link by adding a router device."],
+      "mastery": "You run 10 or more Zigbee devices that stay connected for a month, with no sensor dropping off the network.",
+      "mistakes": ["Placing the coordinator right beside a USB 3 drive, which jams the signal.", "Pairing battery devices far from any router, giving a fragile mesh.", "Ignoring low battery warnings until sensors die."]
+    },
+    {
+      "id": "basic-automations", "name": "Triggers, Conditions & Actions", "tier": 2, "requires": ["devices-entities"], "hours": 8, "partyTrick": 10,
+      "summary": "Write your first automations using the trigger, condition, action pattern, for example lights that follow motion after sunset.",
+      "steps": ["Build a motion light that turns on only after sunset and turns off after 5 minutes without motion.", "Add a condition so it does not fire when a bedroom door is closed or someone has set night mode.", "Use notifications to your phone for a leak sensor or a door left open for over 10 minutes.", "Read the automation trace to see why it fired or did not."],
+      "drills": ["Create 5 automations and trace each of them at least once.", "Spend a week noting every time an automation annoys someone, then fix each one."],
+      "mastery": "You run 5 automations for two weeks that nobody in the house wants to switch off.",
+      "mistakes": ["Automations that fight each other by controlling the same light.", "Using motion with no timeout, so lights stay on all night.", "Never checking the trace when something misbehaves."]
+    },
+    {
+      "id": "energy-climate", "name": "Heating, Energy & Smart Plugs", "tier": 2, "requires": ["zigbee-sensors"], "hours": 8,
+      "summary": "Cut energy waste with smart thermostats, schedules, energy-monitoring plugs and room temperature sensors.",
+      "steps": ["Add temperature sensors in main rooms and chart them for a week to understand how your home heats and cools.", "Use a smart thermostat or smart radiator valves with schedules and an away mode.", "Install energy-monitoring plugs on the fridge, desk and entertainment centre and read their daily use.", "Create an alert for any device drawing power while the house is empty."],
+      "drills": ["Find the 3 biggest standby loads in your home and reduce at least one.", "Compare a week of energy use before and after adding your heating schedule."],
+      "mastery": "You can show data proving your heating schedule or standby cuts lowered use by a measurable amount over 2 weeks.",
+      "mistakes": ["Putting a thermostat sensor in direct sunlight or next to a radiator.", "Using a smart plug for a device that draws more than its rating.", "Ignoring comfort, so family override your schedule."]
+    },
+    {
+      "id": "lighting-scenes", "name": "Smart Lighting & Scenes", "tier": 2, "requires": ["devices-entities"], "hours": 6, "partyTrick": 15,
+      "summary": "Set up dimmable, colour-temperature lighting that follows the time of day and recalls scenes with one tap.",
+      "steps": ["Choose between smart bulbs and smart switches, noting that bulbs break when someone flicks the wall switch.", "Create scenes for morning, evening and movie time with chosen brightness and warmth for each light.", "Use adaptive lighting so colour temperature drifts from cool in the day to warm at night.", "Fit a wireless dimmer or button next to doors so lights never depend on a phone."],
+      "drills": ["Build 4 scenes and run each of them from both the dashboard and a physical button.", "Test the lighting at 3 times of day and tune brightness until no one complains."],
+      "mastery": "Every room's lights work from a physical switch and a scene, and a guest can use them without any app.",
+      "mistakes": ["Using smart bulbs on circuits that are regularly cut at the wall switch.", "Setting night brightness too high, so lights wake sleepers.", "Putting dimmable bulbs on a non-dimmable switch."]
+    },
+    {
+      "id": "doors-locks-cameras", "name": "Locks, Doors & Cameras", "tier": 3, "requires": ["basic-automations", "zigbee-sensors"], "hours": 10,
+      "summary": "Add entry sensors, a smart lock and local cameras while keeping physical security and privacy intact.",
+      "steps": ["Fit door and window contact sensors and build an alert when something opens while the house is empty.", "Choose a smart lock that keeps a physical key and works offline, and test the manual override.", "Add cameras that record locally over RTSP and avoid ones that insist on a cloud account.", "Place cameras only where they cover your own property, and tell household members and guests about them."],
+      "drills": ["Run a door-open alert test from 3 different doors and record the delay before your phone buzzes.", "Time how fast you can get in with the key when the lock's batteries are removed."],
+      "mastery": "You can enter by physical key when the hub and battery are dead, and your alerts fire within 5 seconds of a door opening.",
+      "mistakes": ["Making a lock open automatically on a phone presence guess.", "Pointing cameras at neighbours' windows or shared spaces.", "Forgetting to replace lock batteries when the low warning appears."]
+    },
+    {
+      "id": "mqtt-esphome", "name": "MQTT & ESPHome DIY Devices", "tier": 3, "requires": ["basic-automations", "zigbee-sensors"], "hours": 15,
+      "summary": "Build your own sensors and switches on cheap ESP32 boards and connect them through MQTT or ESPHome.",
+      "steps": ["Install an MQTT broker such as Mosquitto and watch messages in MQTT Explorer.", "Flash an ESP32 with ESPHome using a YAML file to expose a temperature sensor such as a DHT22 or BME280.", "Add a relay or an LED strip as an output, keeping all low-voltage hobby wiring away from mains.", "Set up a local OTA update path and keep your YAML in version control."],
+      "drills": ["Build 3 ESPHome devices, such as a room sensor, a door sensor and a switch, over 3 weekends.", "Read raw MQTT topics for a device and publish a test command from the command line."],
+      "mastery": "You have 3 self-built devices running reliably for a month, each configured from version-controlled YAML.",
+      "mistakes": ["Wiring mains voltage on a hobby board without proper training and enclosure.", "Powering relays straight from a GPIO pin.", "Leaving the MQTT broker open without a username and password."]
+    },
+    {
+      "id": "advanced-automation", "name": "Templates, Scripts & Presence", "tier": 3, "requires": ["basic-automations", "energy-climate"], "hours": 14,
+      "summary": "Write smarter logic with Jinja templates, scripts, scenes, helpers and reliable presence detection.",
+      "steps": ["Use input helpers, such as booleans and numbers, to let family members tweak behaviour from the dashboard.", "Write Jinja templates for conditions like 'anyone home and after dark'.", "Combine phone tracking, router presence and Bluetooth into one reliable home or away status.", "Group repeated actions into scripts and scenes, such as 'movie night' or 'leaving the house'."],
+      "drills": ["Replace three duplicate automations with one script called from multiple places.", "Test presence logic by leaving and returning 10 times and recording false triggers."],
+      "mastery": "Your home or away detection is correct in 19 of 20 tests, and it drives at least three useful automations.",
+      "mistakes": ["Trusting one presence source, such as a phone with a flaky app.", "Writing long templates that are hard to read or debug.", "Copy-pasting automations instead of making a reusable script."]
+    },
+    {
+      "id": "voice-local", "name": "Local Voice & Notifications", "tier": 3, "requires": ["advanced-automation"], "hours": 10, "partyTrick": 25,
+      "summary": "Talk to your house without sending recordings to a cloud, using local speech-to-text and text-to-speech.",
+      "steps": ["Set up the Assist voice pipeline with local Whisper for speech-to-text and Piper for text-to-speech.", "Add a satellite device, such as an ESP32 voice kit, in a room and test its wake word.", "Create custom sentences for your own scenes, such as 'goodnight' to lock the door and dim the lights.", "Send actionable phone notifications, such as unlock buttons, behind confirmation."],
+      "drills": ["Say 20 commands in a row and record the recognition rate.", "Tune your wake word and microphone placement until at least 18 of 20 commands succeed."],
+      "mastery": "A guest can control the lights and scenes by voice with at least 90 percent accuracy, with no cloud service involved.",
+      "mistakes": ["Letting voice unlock external doors without an extra check.", "Placing the microphone beside a speaker or fan.", "Writing commands so similar the system confuses them."]
+    },
+    {
+      "id": "security-resilience", "name": "Security, Backups & Resilience", "tier": 4, "requires": ["mqtt-esphome", "advanced-automation"], "hours": 12,
+      "summary": "Make the system dependable and safe: network isolation, automated backups, remote access and graceful failure.",
+      "steps": ["Put smart devices on a separate IoT VLAN or guest network, allowing only the hub to talk to them.", "Set up remote access with a VPN or an encrypted tunnel, and enable two-factor authentication on the hub.", "Schedule nightly backups with a copy to another machine, and test a full restore to a spare device.", "Make critical items, such as door locks and heating, fail safely and work manually if the hub is down."],
+      "drills": ["Unplug the hub for an hour and write down everything that stops working, then fix the worst three.", "Run a restore test from last night's backup within a quarter."],
+      "mastery": "With the hub off, every light switch, lock and heater still works manually, and a full restore to new hardware succeeds in under 1 hour.",
+      "mistakes": ["Making a safety function, such as a smoke alert, depend on the hub alone.", "Exposing the interface directly to the internet.", "Never testing a restore."]
+    },
+    {
+      "id": "custom-integrations", "name": "Custom Integrations & Add-ons", "tier": 4, "requires": ["mqtt-esphome", "advanced-automation"], "hours": 25,
+      "summary": "Extend the platform with Python, APIs, Node-RED flows or your own integration when no ready-made one exists.",
+      "steps": ["Learn Home Assistant's REST and WebSocket APIs and call them from a short Python script.", "Build a Node-RED flow for complex logic, such as a heating schedule that reads weather and occupancy.", "Create a custom component or blueprint to wrap a device that lacks an integration.", "Share a blueprint or integration publicly, with a README, tests and a clear version tag."],
+      "drills": ["Write a script that reads 5 entities and posts a daily summary to your phone.", "Turn one of your automations into a reusable blueprint with inputs for another household."],
+      "mastery": "You have published a blueprint or integration that at least one other person has installed and used successfully.",
+      "mistakes": ["Breaking your system by editing core files instead of using custom folders.", "Polling an API far more often than needed.", "Skipping version tags, which makes updates hard to follow."]
+    },
+    {
+      "id": "whole-home-design", "name": "Whole-Home Design & Teaching", "tier": 5, "requires": ["security-resilience", "custom-integrations", "voice-local"], "hours": 30, "partyTrick": 30,
+      "summary": "Design a complete, reliable, family-proof smart home and help others build theirs, with documentation and measurable results.",
+      "steps": ["Document the whole system with a device list, network diagram, automation catalogue and recovery steps.", "Review each automation for value, and remove those that do not save time, energy or effort.", "Help a friend or neighbour plan and install a local-first setup from scratch, advising on gear and safety.", "Track reliability for 90 days, such as uptime, failed automations and false alerts, and publish or present your findings."],
+      "drills": ["Ask each family member to rate every automation as helpful, neutral or annoying, then act on the results.", "Hand your documentation to someone else and check that they can restore the system in under 2 hours."],
+      "mastery": "Your home runs at least 95 percent of automations correctly over 90 days, and someone you coached has a working local setup of their own.",
+      "mistakes": ["Building complexity only you can maintain.", "Advising mains wiring changes without confirming local rules and qualifications.", "Ignoring the household's preferences in favour of what is technically cool."]
+    }
+  ]
+}

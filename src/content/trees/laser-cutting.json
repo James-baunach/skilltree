@@ -1,0 +1,117 @@
+{
+  "hobby": "laser-cutting",
+  "nodes": [
+    {
+      "id": "laser-safety", "name": "Laser Safety and Fume Extraction", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A laser cutter is a fire and fume hazard as much as a light hazard. Safe habits come before your first cut.",
+      "steps": ["Confirm that the exhaust fan is running and vented outdoors or through a proper filter before every job.", "Keep the lid closed during cutting and never override the interlocks or disable the safety switches.", "Know where the fire extinguisher and water spray bottle are, and stay within sight of the machine for the entire job.", "Memorise the materials never to cut: PVC, vinyl, leatherette with chlorine, polycarbonate and anything with unknown composition."],
+      "drills": ["Read your machine's manual and write down its safety list in your own words, then check it with whoever runs the space.", "Practise your emergency stop and lid-open procedure 3 times with the machine off."],
+      "mastery": "You can state the five prohibited material types and run a full pre-job safety checklist from memory.",
+      "mistakes": ["Walking away from a running job.", "Cutting a material without confirming it is laser-safe.", "Running the machine with the exhaust off."]
+    },
+    {
+      "id": "machine-anatomy", "name": "Machine Anatomy and Settings", "tier": 1, "requires": ["laser-safety"], "hours": 3,
+      "summary": "Understand what the laser, mirrors, lens, bed and air assist do, and how power, speed and frequency decide what your beam does.",
+      "steps": ["Learn the parts: tube or diode source, mirrors, focus lens, air assist nozzle, honeycomb bed and exhaust.", "Understand power as a percentage of beam strength and speed as how fast the head moves, so slower or stronger cuts deeper.", "Learn the difference between a CO2 tube machine for wood and acrylic and a diode laser for light engraving.", "Check that the lens and mirrors are clean using lens tissue and appropriate cleaner when the machine is off and cold."],
+      "drills": ["Label a diagram of your machine from memory, then check it against the real one.", "Clean the lens and bed on a shared machine following its maintenance sheet."],
+      "mastery": "You can explain what happens to a cut when you raise power, raise speed or reduce focus accuracy, using your machine's real behaviour.",
+      "mistakes": ["Wiping lenses with paper towel and scratching coatings.", "Assuming more power is always better.", "Ignoring the focus height."]
+    },
+    {
+      "id": "vector-basics", "name": "Vector Design Basics", "tier": 1, "requires": ["laser-safety"], "hours": 4,
+      "summary": "Laser cutters follow vector paths. Learning to draw and clean up paths in Inkscape, Illustrator or similar is the foundation of every project.",
+      "steps": ["Draw simple shapes, join nodes and use the boolean tools to union, subtract and intersect paths.", "Use stroke colour to separate cut lines, score lines and engrave fills, following your machine's colour conventions.", "Set stroke widths to hairline, usually 0.01 mm or 0.1 pt, so the software reads them as cut lines.", "Convert text to outlines and remove duplicate or overlapping lines before exporting."],
+      "drills": ["Design a 100 mm coaster with a cut outline, scored ring and engraved centre in 30 minutes.", "Find and remove duplicate paths in a messy file until the cut count falls to one line per edge."],
+      "mastery": "You prepare a clean file with separate cut, score and engrave layers and no duplicate paths, on your first attempt.",
+      "mistakes": ["Leaving double lines that cut twice and char the edge.", "Forgetting to outline text.", "Mixing up stroke widths and having cut lines treated as engraving."]
+    },
+    {
+      "id": "first-cut", "name": "Your First Cut and Test Grid", "tier": 1, "requires": ["machine-anatomy", "vector-basics"], "hours": 3,
+      "summary": "Run a test grid on scrap to find the right power and speed for the material, rather than copying settings blindly.",
+      "steps": ["Place 3 mm plywood or cardboard flat on the bed, set the focus using the gauge and home the head.", "Create a grid of small squares with different speeds and powers, and cut or engrave them on scrap.", "Choose the lowest power that cuts through cleanly and note it in a settings log.", "Check the cut-through by lifting a piece, rather than moving the sheet before finishing."],
+      "drills": ["Cut a 5 by 5 test grid on 3 mm ply and mark the best cell.", "Repeat the grid on a second material, such as cast acrylic, and log both."],
+      "mastery": "You choose settings from your own test grid that cut 3 mm plywood in one pass with a clean edge and little scorching.",
+      "mistakes": ["Moving the sheet before the job finishes so the cut fails.", "Copying online settings that do not suit your machine.", "Skipping focus."]
+    },
+    {
+      "id": "materials-knowledge", "name": "Materials and Their Behaviour", "tier": 1, "requires": ["first-cut"], "hours": 4,
+      "summary": "Wood, acrylic, card, leather and fabric each behave differently under the beam. Knowing what they do helps you choose, and avoid hazards.",
+      "steps": ["Learn the difference between cast and extruded acrylic and why cast engraves frosted while extruded melts more.", "Compare plywood types: birch ply cuts cleanly, while cheap ply with hidden glue pockets may fail to cut.", "Use vegetable-tanned leather, which is safe to cut, and avoid chrome-tanned leather without checking.", "Use masking tape or transfer tape to reduce smoke stains on surfaces."],
+      "drills": ["Cut the same simple shape in five materials and record the settings and the edge quality.", "Compare cast and extruded acrylic edges under a magnifier."],
+      "mastery": "You produce a settings chart for five materials, each verified by a real cut that goes through in one pass.",
+      "mistakes": ["Using an unknown plastic sheet.", "Cutting MDF without enough ventilation.", "Ignoring warping when thin ply sits on the bed."]
+    },
+    {
+      "id": "kerf-and-fit", "name": "Kerf, Tolerances and Press Fits", "tier": 2, "requires": ["first-cut", "materials-knowledge"], "hours": 6,
+      "summary": "The beam removes a sliver of material, called kerf. Measuring it lets slots, tabs and joints fit exactly instead of rattling or refusing to go in.",
+      "steps": ["Cut ten 10 mm squares and measure the total width to calculate the kerf per cut in your material.", "Offset your slot widths by the kerf so tabs fit snugly, and test with a small sample joint.", "Design finger joints and T-slots for a small box and cut a test version in cardboard first.", "Record your kerf per material in your settings log."],
+      "drills": ["Measure kerf in three materials using ten-square stacks and a calliper.", "Cut a 5 piece finger joint sample and adjust until it needs only light hand pressure to assemble."],
+      "mastery": "You cut a finger-jointed box that fits together with a snug press fit, with no gaps larger than 0.2 mm.",
+      "mistakes": ["Ignoring kerf and ending up with loose joints.", "Using one kerf value for every material.", "Skipping the cardboard test cut."]
+    },
+    {
+      "id": "engraving-techniques", "name": "Engraving and Raster Work", "tier": 2, "requires": ["first-cut", "vector-basics"], "hours": 6,
+      "summary": "Engraving adds depth, shading and detail. Raster images, vector fills and scoring give you different looks for signs, tags and artwork.",
+      "steps": ["Choose between vector engrave, raster fill and image engrave, and understand how DPI and line interval affect the result.", "Convert a photograph to high contrast greyscale, then apply dithering such as Jarvis or Stucki for wood.", "Use lower power and higher speed for fine detail, and try 254 or 300 DPI as starting points.", "Test engraving direction and passes on scrap, and sand lightly to remove soot."],
+      "drills": ["Engrave the same image on 3 different woods at 3 different DPI values.", "Engrave a 3 mm deep relief block on scrap using multiple passes."],
+      "mastery": "You engrave a photograph on wood with visible tonal range and no banding, at a resolution you picked on purpose.",
+      "mistakes": ["Using full power for engraving so the surface chars.", "Using a low-contrast image.", "Forgetting to flip or recentre the image before the job."]
+    },
+    {
+      "id": "workflow-and-nesting", "name": "Workflow, Nesting and Production Order", "tier": 2, "requires": ["kerf-and-fit"], "hours": 5,
+      "summary": "A good workflow wastes less material and time: order cuts correctly, nest parts tightly and prevent shifted sheets.",
+      "steps": ["Order operations so the machine engraves first, scores next and cuts the outer outline last.", "Nest parts tightly on a sheet, leaving a few millimetres between them to minimise waste.", "Use tabs or small bridges on delicate pieces and pins or magnets to hold sheets flat.", "Add registration marks and a jig to repeat work on the same location."],
+      "drills": ["Nest 20 parts on one sheet and cut it, calculating the material you used as a percentage.", "Make a corner jig and place 10 coasters for engraving, checking the alignment error."],
+      "mastery": "You run a batch of 10 identical items with less than 0.5 mm placement difference and with at least 80 percent material use.",
+      "mistakes": ["Cutting the outline first so the piece shifts.", "Packing parts so tightly that heat chars neighbouring edges.", "Not securing warped sheets."]
+    },
+    {
+      "id": "box-and-joinery-design", "name": "Parametric Boxes and Living Hinges", "tier": 3, "requires": ["kerf-and-fit", "workflow-and-nesting"], "hours": 10,
+      "summary": "Boxes, flexible living hinges and interlocking assemblies show how thin flat parts become sturdy 3D objects.",
+      "steps": ["Use a box generator, such as MakerCase, then modify its output in your vector editor.", "Design a living hinge with parallel slits spaced 1 to 2 mm apart and test the bend radius in thin ply.", "Add lids, dividers and captive nuts using slot-and-tab joints that hold bolts.", "Glue with thin wood glue, clamp evenly and wipe off excess before it sets."],
+      "drills": ["Make three boxes in different sizes, each with a different joint type.", "Cut five living hinge samples with varied slit spacing and bend each 50 times."],
+      "mastery": "You build a lidded box with a living hinge that opens and closes 100 times without cracking.",
+      "mistakes": ["Cutting a hinge along the grain so it snaps.", "Using too much glue that squeezes into joints.", "Making slots too tight so the wood splits."]
+    },
+    {
+      "id": "acrylic-and-finishing", "name": "Acrylic Work and Finishing", "tier": 3, "requires": ["materials-knowledge", "engraving-techniques"], "hours": 10,
+      "summary": "Acrylic yields signs, lamps and displays with flame-polished edges, solvent-welded joints and edge-lit engravings.",
+      "steps": ["Cut cast acrylic with the protective film still on the top and use air assist to avoid flare-ups.", "Join pieces using acrylic solvent cement applied with a needle bottle, with good ventilation and gloves.", "Make an edge-lit sign by engraving the clear acrylic and mounting it over LED strip lighting.", "Polish edges lightly with fine sandpaper or a quick pass of a flame polisher in a ventilated space."],
+      "drills": ["Make three edge-lit signs with different engraving densities and compare the glow.", "Solvent-weld a small display stand and test it by applying 1 kg of weight."],
+      "mastery": "You produce a clear, edge-lit acrylic sign with no stress cracks and glue marks that cannot be seen from a metre away.",
+      "mistakes": ["Letting solvent flow onto the face of the sheet.", "Cutting extruded acrylic that melts and welds back together.", "Peeling the film off before engraving."]
+    },
+    {
+      "id": "advanced-materials", "name": "Leather, Fabric and Specialty Materials", "tier": 3, "requires": ["materials-knowledge", "workflow-and-nesting"], "hours": 8,
+      "summary": "Leather, felt, cork, slate and anodised aluminium open new products, though each brings its own safety and setting concerns.",
+      "steps": ["Cut vegetable-tanned leather with low power, multiple passes and air assist, and wipe the char off with a damp cloth.", "Cut felt and canvas with a light pass that seals the edges.", "Engrave slate, tile and glass at low power, with a test to check the effect, and wear a dust mask when sweeping dust.", "Use marking sprays or ceramic coating on metals only if the machine and manufacturer support it."],
+      "drills": ["Cut and engrave 6 leather keyrings and compare the edge colour at different speeds.", "Make a set of 4 felt coasters with sealed edges."],
+      "mastery": "You deliver a batch of 6 leather or felt pieces with consistent edges and engraving depth and no charring through.",
+      "mistakes": ["Using chrome-tanned leather without confirming it is safe.", "Running one deep pass instead of several lighter ones.", "Forgetting to ventilate after cutting leather."]
+    },
+    {
+      "id": "maintenance-and-calibration", "name": "Maintenance, Alignment and Calibration", "tier": 4, "requires": ["box-and-joinery-design", "acrylic-and-finishing"], "hours": 14,
+      "summary": "A well maintained, aligned machine cuts cleanly at lower power and lasts longer. Advanced users diagnose their own problems.",
+      "steps": ["Align mirrors with tape test shots at three distances, following the manufacturer's procedure, and wear laser safety glasses rated for your wavelength.", "Check tube water flow and coolant temperature for CO2 machines, keeping coolant under 25 degrees C, and clean the water tank monthly.", "Check belt tension, clean rails and lubricate sparingly as the manual states.", "Keep a maintenance log with hours run and any change in cut quality."],
+      "drills": ["Run a full alignment test on a tube machine in all four corners and record the beam position.", "Measure power output over time with a power metre and log the drop in one month."],
+      "mastery": "You align the optics so the beam hits the same spot at all test distances within 1 mm, then verify through a cut test across the full bed.",
+      "mistakes": ["Adjusting mirrors without eye protection.", "Letting coolant overheat or run dry.", "Tweaking settings to compensate for a misaligned beam."]
+    },
+    {
+      "id": "commercial-production", "name": "Design for Production and Selling", "tier": 4, "requires": ["box-and-joinery-design", "advanced-materials"], "hours": 20,
+      "summary": "Turning laser work into products means consistent quality, costing, packaging and understanding the regulations for selling items.",
+      "steps": ["Calculate costs per item: material, machine time, finishing and packaging, then price with a margin.", "Build jigs and a repeatable process so every product matches your sample.", "Create a production checklist and quality tests, such as fit and finish checks on every tenth item.", "Check regulations for items such as toys, children's products and licensed designs before selling."],
+      "drills": ["Produce a run of 25 identical items and record the time and scrap rate for each stage.", "Price three products with a full cost spreadsheet and test two of them with real buyers."],
+      "mastery": "You produce a batch of 25 items with a reject rate under 5 percent and a costing sheet showing profit per item.",
+      "mistakes": ["Pricing without counting your time and machine wear.", "Selling copied licensed designs.", "Skipping tests on children's items."]
+    },
+    {
+      "id": "original-design-portfolio", "name": "Original Design Portfolio", "tier": 5, "requires": ["commercial-production", "maintenance-and-calibration"], "hours": 40,
+      "summary": "A master creates original, well-engineered pieces that combine materials, mechanisms and finishing to a standard others notice.",
+      "steps": ["Design a complex assembly such as a mechanical puzzle, a lamp or a gear-driven automaton from scratch.", "Prototype in cardboard, then ply, then the final material, recording each revision.", "Combine laser work with other techniques such as staining, inlay, electronics or CNC parts.", "Photograph and publish your work, exhibit at a market or maker fair, and share open files where you can."],
+      "drills": ["Design and build a 20 part mechanism with at least 3 revisions documented.", "Show 5 finished pieces at a local maker event and record the feedback."],
+      "mastery": "You complete and exhibit a piece with at least 20 parts that you designed yourself, and teach another person to reproduce it from your files.",
+      "mistakes": ["Skipping cardboard prototypes and wasting expensive material.", "Overcomplicating a design so it cannot be assembled.", "Not documenting revisions."]
+    }
+  ]
+}

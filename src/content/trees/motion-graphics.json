@@ -1,0 +1,133 @@
+{
+  "hobby": "motion-graphics",
+  "nodes": [
+    {
+      "id": "workspace-and-comp", "name": "Workspace and Compositions", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Learn the layout of a motion tool such as After Effects, Blender or DaVinci Resolve Fusion: compositions, layers, timeline and preview.",
+      "steps": ["Create a 1920 by 1080 composition at 30 fps, 10 seconds long, and name it clearly.", "Import a logo, a font and an audio clip and drag them into the layer stack.", "Learn the shortcuts for position (P), scale (S), rotation (R) and opacity (T) to open properties.", "Preview with RAM preview, set the work area to the section you care about and export a short H.264 test."],
+      "drills": ["Set up 5 compositions from scratch at different sizes (1080p, vertical 1080 by 1920 and square) in 15 minutes.", "Export a 5 second clip, open it in a player and check size and frame rate."],
+      "mastery": "You can build a composition at any common social format, import assets and export a playable file in under five minutes.",
+      "mistakes": ["Working at the wrong frame rate and getting stutter on export.", "Leaving comps at default names such as Comp 1.", "Importing a low resolution logo and scaling it up until it blurs."]
+    },
+    {
+      "id": "keyframe-basics", "name": "Keyframes and Easing", "tier": 1, "requires": ["workspace-and-comp"], "hours": 8,
+      "summary": "Animate position, scale, rotation and opacity over time, and make it feel natural with easing instead of linear movement.",
+      "steps": ["Keyframe a square moving from left to right over 1 second, and play it to see the linear motion.", "Select the keyframes and apply Easy Ease (F9) so it slows in and out.", "Open the graph editor and drag the speed handles to make a fast start and a long settle.", "Animate opacity from 0 to 100 percent over 10 frames to fade an element in."],
+      "drills": ["Animate a logo that slides in, overshoots by 5 percent and settles, in 12 frames, 10 times with different curves.", "Make 6 versions of a ball moving across the screen with different easing and rank them."],
+      "mastery": "You can animate an element in with an ease and overshoot that looks smooth and professional at 30 fps.",
+      "mistakes": ["Leaving all motion linear, which looks robotic.", "Animating over too many frames so the movement drags.", "Using the same easing for every object so the scene feels flat."]
+    },
+    {
+      "id": "shape-layers", "name": "Shape Layers and Vector Art", "tier": 1, "requires": ["workspace-and-comp"], "hours": 8,
+      "summary": "Build and animate simple graphics inside the software using shape layers, fills, strokes and paths.",
+      "steps": ["Draw a circle, rectangle and star with shape tools and change fills and strokes in the layer properties.", "Add a Trim Paths modifier to a stroke and animate it from 0 to 100 percent to draw a line on.", "Use the Repeater to make a row of 8 circles from one shape.", "Import an Illustrator or SVG file and convert it to shapes so you can animate the parts."],
+      "drills": ["Animate a loading spinner, a check mark and a pulse ring in 30 minutes, each looping for 2 seconds.", "Rebuild a simple icon of 5 shapes and animate each with a 3 frame offset."],
+      "mastery": "You can draw and animate a 5 shape icon with trim paths and a repeater, looping seamlessly.",
+      "mistakes": ["Creating shapes as separate layers when one layer would work.", "Forgetting to set the anchor point so the shape rotates around the wrong place.", "Converting vectors to raster, which loses sharpness at scale."]
+    },
+    {
+      "id": "text-animation", "name": "Kinetic Text Basics", "tier": 1, "requires": ["keyframe-basics"], "hours": 8, "partyTrick": 20,
+      "summary": "Animate type to hit the beat of a message, using text animators, per-character offsets and masks.",
+      "steps": ["Type a short headline and add a Text Animator for position and opacity, then adjust the range selector.", "Animate the range selector start from 0 to 100 percent so letters appear one by one.", "Use a mask or a track matte so words slide out from behind a line.", "Match the text timing to a song or voiceover by placing markers on the beats."],
+      "drills": ["Animate a 5 word quote with three different reveals in 20 minutes each.", "Cut a 10 second kinetic type clip to a voiceover with every word landing within 3 frames of the audio."],
+      "mastery": "You can animate a 10 second kinetic type piece where each word lands on the spoken beat and is easy to read.",
+      "mistakes": ["Animating so fast that people cannot read the text.", "Using too many fonts in one shot.", "Letting text drift off the safe margins."]
+    },
+    {
+      "id": "design-principles", "name": "Design and Typography for Motion", "tier": 2, "requires": ["shape-layers", "text-animation"], "hours": 14,
+      "summary": "Good motion starts with good design: hierarchy, colour, contrast and typography determine whether a frame works before anything moves.",
+      "steps": ["Pick a colour palette of 3 to 5 colours with a high contrast pair for text and background and test it in greyscale.", "Choose one display font and one body font, and set sizes so the smallest text is at least 40 px on 1080p.", "Build a style frame of the opening and closing frames before animating.", "Apply the rule of thirds and a clear focal point to each frame."],
+      "drills": ["Design 3 style frames for the same title using different palettes and ask 5 people which reads best.", "Redesign a bad slide into a motion-ready frame in 20 minutes."],
+      "mastery": "You can produce a style frame set for a 30 second piece that others approve before you animate a single keyframe.",
+      "mistakes": ["Animating before the design is settled, so changes cost hours.", "Low contrast text over busy video.", "Mixing too many typefaces or colours."]
+    },
+    {
+      "id": "parenting-and-nulls", "name": "Parenting, Nulls and Expressions", "tier": 2, "requires": ["keyframe-basics", "shape-layers"], "hours": 14,
+      "summary": "Link layers together so one control moves many items, and use simple expressions to automate repetitive motion.",
+      "steps": ["Create a null object and parent three shapes to it, then animate the null to move them as a group.", "Add the wiggle expression wiggle(2,20) to a position to make a hand-held shake.", "Link a slider control to an effect value using the pick whip so you have one dial for a whole scene.", "Use loopOut(\"cycle\") on a short animation to make it repeat forever."],
+      "drills": ["Rig a character face made of shapes so one null moves the eyes and another controls the blink.", "Build a rotating wheel with a loopOut expression that runs for 10 seconds from 2 seconds of keyframes."],
+      "mastery": "You can build a scene with a single null and slider controlling at least 5 layers, using at least two expressions.",
+      "mistakes": ["Parenting to the wrong layer and moving everything by accident.", "Copying expressions without understanding what they do.", "Not naming the nulls, so the project becomes unreadable."]
+    },
+    {
+      "id": "masks-mattes", "name": "Masks, Mattes and Transitions", "tier": 2, "requires": ["parenting-and-nulls"], "hours": 14,
+      "summary": "Reveal and hide parts of a layer using masks and track mattes, which is the base of most slick transitions.",
+      "steps": ["Draw a mask on a video layer and feather the edge by 20 pixels.", "Use an alpha matte so a shape layer reveals an image as it grows.", "Make a wipe transition by animating a mask path across two clips in 12 frames.", "Add motion blur to the layers and set the shutter angle to 180 degrees."],
+      "drills": ["Create 5 different transitions between two clips, each less than 20 frames.", "Roto a simple object over 48 frames with a path mask and check for jitter at edges."],
+      "mastery": "You can make a clean 12 frame transition with a matte and motion blur with no visible edge jitter.",
+      "mistakes": ["Hard mask edges that look cut out.", "Animating mask points too far apart, so edges wobble.", "Forgetting motion blur, which makes fast moves strobe."]
+    },
+    {
+      "id": "timing-and-rhythm", "name": "Timing, Rhythm and Sound", "tier": 2, "requires": ["keyframe-basics"], "hours": 12,
+      "summary": "Motion and sound belong together. Learn to cut animations to music, to build rhythm and to leave space to breathe.",
+      "steps": ["Place markers on the beats of a 120 bpm song, which fall every 15 frames at 30 fps.", "Animate hits on beat markers and secondary motion a couple of frames after.", "Add simple sound effects, such as whooshes and clicks, to each major movement at low volume.", "Vary the pacing so a fast section is followed by a held pause."],
+      "drills": ["Animate a 15 second logo sting synced to a track, with 8 hits landing on the beat.", "Re-time a finished animation to be 20 percent faster and compare the feel."],
+      "mastery": "You deliver a 15 second sequence in which every major movement lands within 2 frames of the music beat.",
+      "mistakes": ["Animating everything at the same speed.", "Loud effects that overpower the music.", "Cutting off the last note with no tail."]
+    },
+    {
+      "id": "3d-layers-camera", "name": "3D Layers and Camera", "tier": 3, "requires": ["masks-mattes", "design-principles"], "hours": 20,
+      "summary": "Add depth with 3D layers, cameras, lights and parallax, or by bringing in objects from a 3D package.",
+      "steps": ["Turn on the 3D switch for several layers and space them along the z axis by 200 pixels each.", "Add a camera with a 50 mm lens and animate a slow push in to create parallax.", "Turn on depth of field and set the focus distance to the main layer.", "Add a light and a shadow so the layers look grounded in the same space."],
+      "drills": ["Make a 10 second parallax title scene with 6 layers and a gentle camera move.", "Animate a camera orbit around a 3D text object in 20 minutes."],
+      "mastery": "You can build a 10 second 3D scene with a moving camera and depth of field, rendering with no flat looking layers.",
+      "mistakes": ["Spacing layers evenly so the depth looks fake.", "Camera moves that are too fast and cause nausea.", "Using pure black shadows."]
+    },
+    {
+      "id": "explainer-workflow", "name": "Storyboards and Explainer Workflow", "tier": 3, "requires": ["timing-and-rhythm", "design-principles"], "hours": 24,
+      "summary": "Plan a whole piece: script, storyboard, animatic, then animation. It is how you finish 60 second videos for clients.",
+      "steps": ["Write a 120 word script and read it aloud, timing it to about 60 seconds.", "Draw a storyboard of 8 to 12 frames with notes for motion and transitions.", "Build an animatic by placing storyboard frames over the voiceover, adjusting each to its spoken length.", "Animate scene by scene in order of importance and review each one against the animatic."],
+      "drills": ["Produce a 30 second explainer on a topic you know in a weekend, delivering the animatic by the first evening.", "Review your piece with 3 people and note where they lost the thread."],
+      "mastery": "You deliver a 30 to 60 second explainer from script to finished video, in the agreed time, that a viewer can summarise in one sentence.",
+      "mistakes": ["Starting to animate with no animatic.", "Writing a script too long for the video length.", "Trying to animate every detail instead of the key idea."]
+    },
+    {
+      "id": "character-and-cel", "name": "Character and Rig Animation", "tier": 3, "requires": ["parenting-and-nulls", "timing-and-rhythm"], "hours": 28,
+      "summary": "Animate simple characters using puppet tools, rigs, or frame-by-frame, so a mascot can walk, wave and talk in your piece.",
+      "steps": ["Split an illustrated character into limbs, head and body on separate layers with anchor points on the joints.", "Rig the arms with an IK plugin or parenting chains so the hand moves the elbow.", "Animate a walk cycle of 12 frames with a bounce on the passing pose.", "Add lip sync with 4 to 6 mouth shapes switched on key sounds."],
+      "drills": ["Make a 3 second wave and head turn animation for a rigged mascot in 90 minutes.", "Animate a 12 frame looped walk of a rigged character that holds up at full speed."],
+      "mastery": "You can rig a character from flat artwork and animate a 5 second action with believable weight and loop.",
+      "mistakes": ["Anchor points left at the centre of the layer so limbs swing wrong.", "Rigs with too many controls that you never use.", "Animating mouths on every syllable."]
+    },
+    {
+      "id": "tools-and-plugins", "name": "Plugins, Scripts and Efficient Workflow", "tier": 4, "requires": ["3d-layers-camera", "parenting-and-nulls"], "hours": 24,
+      "summary": "Speed up and extend your work with templates, scripts and plugins, and keep projects tidy for teams and revisions.",
+      "steps": ["Build a template for lower thirds with editable text and colour controls exposed in the Essential Graphics panel.", "Install a trusted animation preset tool or script and learn five time-saving features.", "Organise projects into folders for footage, audio, comps and renders with a consistent naming rule.", "Learn to use a render queue or Media Encoder to render in the background while you keep working."],
+      "drills": ["Create a lower third template that a colleague can edit without opening the comp, within one hour.", "Cut your setup time for a new project from 20 minutes to under 5 with a template."],
+      "mastery": "You hand a project template to someone else, and they produce a correct version of a graphic in under 5 minutes without your help.",
+      "mistakes": ["Installing many plugins that slow the project down.", "Handing over a project with missing fonts and footage.", "Rendering straight from the timeline and stopping work."]
+    },
+    {
+      "id": "simulation-vfx-integration", "name": "Particles, Effects and Compositing", "tier": 4, "requires": ["3d-layers-camera"], "hours": 28,
+      "summary": "Add polish with particles, glows, tracking and colour grading so graphics sit in footage and feel physically real.",
+      "steps": ["Track a point in footage with the 2D tracker and attach a graphic that follows it for 100 frames.", "Add a particle system for sparks or dust and tune the birth rate and life so it feels natural.", "Use glow, grain and chromatic aberration subtly, then apply a colour correction to match the graphic to the footage.", "Render with the correct colour space and check the result on both a monitor and a phone."],
+      "drills": ["Track a title onto a moving shot and match the blur and grain in 60 minutes.", "Build a 5 second particle burst that looks different from the default preset."],
+      "mastery": "You can add a tracked graphic to a handheld shot so the viewer cannot see where the footage ends and the graphic starts.",
+      "mistakes": ["Overusing glow until the image blooms.", "Tracking on a low contrast point so the graphic drifts.", "Not matching grain and blur between layers."]
+    },
+    {
+      "id": "brand-identity-system", "name": "Motion Brand Systems", "tier": 4, "requires": ["tools-and-plugins", "explainer-workflow"], "hours": 36,
+      "summary": "Design a set of motion rules for a brand, such as logo sting, transitions, lower thirds and social templates, that stay consistent.",
+      "steps": ["Define motion principles for a brand, such as quick, bouncy and warm, with easing curves and durations written down.", "Animate a logo sting of 3 to 5 seconds and a version in each of the 3 social formats.", "Build a kit of 6 transitions and 4 lower thirds that follow the same rules.", "Write a short guide for the brand so another animator can extend it."],
+      "drills": ["Create a 5 element motion kit for a fictional brand in a week.", "Show the kit to three designers and ask which element feels off brand."],
+      "mastery": "You deliver a motion identity kit that a different animator uses to produce new on-brand pieces without your input.",
+      "mistakes": ["Making each element in a different style.", "Logo stings that run longer than 5 seconds.", "No guide, so rules are lost."]
+    },
+    {
+      "id": "broadcast-grade-piece", "name": "Broadcast Quality Piece", "tier": 5, "requires": ["simulation-vfx-integration", "brand-identity-system"], "hours": 120, "partyTrick": 30,
+      "summary": "Produce a complete piece to broadcast or festival standards, with design, animation, sound, delivery specs and a paying or public audience.",
+      "steps": ["Pitch a concept, write a brief and agree on delivery specs such as 1080p25, ProRes 422 and loudness at minus 23 LUFS.", "Design, animate and composite a 60 to 90 second piece with consistent style and strong timing.", "Work with a sound designer or finish the audio yourself and check levels and dynamic range.", "Deliver the master file and a captioned online version and gather client or audience feedback."],
+      "drills": ["Run a technical check of your final file against the delivery spec, looking at safe areas, colour and audio levels.", "Show the piece to a group of 10 people and note where attention drops."],
+      "mastery": "You deliver a 60 to 90 second motion piece that meets a broadcast or festival spec, and it is published or paid for.",
+      "mistakes": ["Missing delivery specs until the last day.", "Text outside the title safe area.", "Audio that clips or is too quiet for the platform."]
+    },
+    {
+      "id": "teach-and-direct", "name": "Art Direction and Teaching", "tier": 5, "requires": ["brand-identity-system", "simulation-vfx-integration"], "hours": 80,
+      "summary": "Lead a project as an art director or teach others, shaping the style of a team's work and reviewing it constructively.",
+      "steps": ["Write a creative brief and a mood board for a project of 3 or more people.", "Review a junior's work with notes about timing, hierarchy and consistency, and not about personal taste.", "Run a workshop or record a tutorial series of 3 lessons on a topic such as easing or kinetic type.", "Track what the learners produce, and revise your lessons after each round."],
+      "drills": ["Give a 20 minute critique to 3 people and check that each can say what to change.", "Teach a 45 minute class and ask learners to complete a simple animation by the end."],
+      "mastery": "You lead a motion project with at least 2 other people, or teach a class where learners finish a piece of their own.",
+      "mistakes": ["Giving notes that are vague, such as make it pop.", "Fixing the juniors' work rather than explaining the problem.", "Forcing your style on every project."]
+    }
+  ]
+}

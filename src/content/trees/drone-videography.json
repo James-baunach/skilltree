@@ -1,0 +1,117 @@
+{
+  "hobby": "drone-videography",
+  "nodes": [
+    {
+      "id": "rules-and-registration", "name": "Rules, Registration and Airspace", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn the legal limits before you take off: registration, height ceilings, no-fly zones and who you must keep clear of.",
+      "steps": ["Find your national aviation authority's drone rules and register yourself or your drone if required, labelling it with your ID.", "Check airspace on an official map or app such as the one your authority recommends, noting airports, parks and restricted zones.", "Learn the basics: stay within visual line of sight, below the legal height, away from people, roads and crowds.", "Read the local rules on privacy, filming people and flying over private property."],
+      "drills": ["Pick three potential flying locations and check airspace, height limits and permissions for each, writing the result down.", "Take your authority's online test or quiz if one exists, scoring at least 90 percent."],
+      "mastery": "You can explain your local height limit, distance rules, registration status and the airspace class of your nearest flying site without notes.",
+      "mistakes": ["Assuming a park is open to drones without checking the rules.", "Flying near an airport or helipad without authorisation.", "Forgetting to label the drone with a registration number."]
+    },
+    {
+      "id": "preflight-and-batteries", "name": "Pre-flight Checks and Battery Care", "tier": 1, "requires": ["rules-and-registration"], "hours": 3,
+      "summary": "Build a repeatable pre-flight routine and handle lithium batteries safely so each flight begins with a safe aircraft.",
+      "steps": ["Inspect propellers for chips and cracks, check they are tightened and fitted in the right direction, and replace damaged ones.", "Update firmware and the controller app at home, never in the field, and calibrate the compass if prompted.", "Check weather: wind below the drone's rating, no rain, and check gust forecasts, since wind is stronger at height.", "Charge batteries on a non-flammable surface, store at 40 to 60 percent charge and never fly a swollen cell."],
+      "drills": ["Run a written pre-flight checklist for five flights in a row, ticking every item.", "Practise a battery swap in under 60 seconds."],
+      "mastery": "You complete a 12 point pre-flight checklist from memory and spot a deliberately chipped propeller placed by a friend.",
+      "mistakes": ["Starting a firmware update in the field with a half-full battery.", "Flying with a damaged propeller because it looks fine.", "Leaving a fully charged battery in a hot car."]
+    },
+    {
+      "id": "basic-flight-control", "name": "Basic Flight Control", "tier": 1, "requires": ["preflight-and-batteries"], "hours": 6,
+      "summary": "Get comfortable with the sticks: take off, hover, move in each direction and land smoothly in an open space.",
+      "steps": ["Practise in an open field in beginner or tripod mode, with a low speed limit and obstacle avoidance on.", "Hover at 2 metres, then fly a square and a figure of eight while keeping the nose facing forward.", "Fly with the drone facing you, where left and right are reversed, until it feels natural.", "Land by descending slowly over a marked spot, and practice using return to home, which you set to a safe height."],
+      "drills": ["Fly ten figure eights in each direction, with the drone facing away and toward you.", "Land on a 1 metre square marker five times in a row."],
+      "mastery": "You hover within a 1 metre area for 60 seconds and land on a marked spot five times in a row.",
+      "mistakes": ["Pushing sticks fully and making jerky motions.", "Setting the return-to-home height lower than the trees nearby.", "Looking only at the screen and losing sight of the aircraft."]
+    },
+    {
+      "id": "camera-settings", "name": "Camera Settings for Aerial Video", "tier": 1, "requires": ["basic-flight-control"], "hours": 5,
+      "summary": "Set resolution, frame rate, shutter and colour profile so your footage looks cinematic and holds up in editing.",
+      "steps": ["Shoot at 24 or 25 fps for a film look, or 50 or 60 fps if you want slow motion later.", "Set the shutter to double the frame rate, for example 1/50 at 25 fps, and use ND filters to hold it in bright light.", "Use a flat or log colour profile if you plan to colour grade, otherwise a standard profile.", "Lock exposure and white balance manually, then record a short test and check the histogram."],
+      "drills": ["Shoot the same scene with three ND filter strengths and compare motion blur.", "Record a 10 second clip at 24 fps and at 60 fps, and compare them."],
+      "mastery": "You shoot a clip with a correct 180 degree shutter, locked exposure and no flicker or blown highlights on the histogram.",
+      "mistakes": ["Using auto exposure so brightness shifts during a pan.", "Shooting without ND filters so motion looks harsh and staccato.", "Shooting a log profile and never grading it."]
+    },
+    {
+      "id": "smooth-camera-moves", "name": "Smooth Camera Moves", "tier": 2, "requires": ["camera-settings"], "hours": 12,
+      "summary": "Fly the core cinematic moves: push in, pull back, tracking, pedestal and a gentle reveal, with gimbal and stick control working together.",
+      "steps": ["Lower the gimbal pitch speed and stick expo in the settings to soften every input.", "Fly a straight push in at a constant speed while keeping the subject framed at the same position.", "Practise a pedestal up with a slight tilt down, which is a classic reveal of a landscape.", "Fly a lateral tracking shot parallel to a subject, keeping the distance constant."],
+      "drills": ["Record five takes of each of four moves and choose the smoothest from each.", "Fly a 30 second straight line push in with no speed change."],
+      "mastery": "You deliver four different camera moves, each in a single take with no visible speed or tilt jerks.",
+      "mistakes": ["Starting and stopping the move abruptly.", "Changing gimbal angle and drone speed at the same time.", "Recording one take and accepting it."]
+    },
+    {
+      "id": "orbits-and-reveals", "name": "Orbits, Reveals and Top-Down Shots", "tier": 2, "requires": ["smooth-camera-moves"], "hours": 12, "partyTrick": 5,
+      "summary": "Fly the signature aerial shots: orbits around a subject, reveals past foreground objects and straight-down top views.",
+      "steps": ["Fly an orbit manually by combining yaw and sideways roll, or use a point of interest or orbit mode, with a clear radius.", "Fly a reveal by starting behind an obstacle such as a ridge, tree or building and rising to show the scene.", "Shoot top-down by tilting the gimbal to minus 90 degrees and rotating slowly over patterns such as roads or waves.", "Check the map and surroundings for obstacles before each orbit and keep it above the tallest object."],
+      "drills": ["Fly three orbits at different radii, 15, 30 and 50 metres, and compare them.", "Create three reveals using different foreground elements."],
+      "mastery": "You fly a full 360 degree orbit with constant radius and a subject centred in frame, in one smooth take, with a clear obstacle check beforehand.",
+      "mistakes": ["Orbiting too close and crossing the drone into a tree or pole.", "Rotating too fast so the horizon becomes a blur.", "Flying a reveal without checking what is behind the camera."]
+    },
+    {
+      "id": "composition-aerial", "name": "Aerial Composition and Scouting", "tier": 2, "requires": ["camera-settings"], "hours": 10,
+      "summary": "Find and frame compelling views with foreground, leading lines, layers and good light, using scouting before you fly.",
+      "steps": ["Study the location on a map and satellite view, noting angles, obstacles, landing spots and the sun's direction.", "Fly during golden hour, the first and last hour of sunlight, for soft light and long shadows.", "Compose with leading lines, symmetry, rule of thirds and layers of foreground, middle ground and background.", "Shoot at least three heights of the same view, such as 10, 40 and 100 metres, and compare them."],
+      "drills": ["Scout one location in advance with an app and check its sun position, then film it at two times of day.", "Compose five frames of the same subject with different leading lines."],
+      "mastery": "You plan and film a location with a written shot list and deliver five distinct, well composed shots that a viewer picks as the best from your set of ten.",
+      "mistakes": ["Flying at midday with flat harsh light.", "Staying at one height for every shot.", "Arriving without a plan and wasting the batteries."]
+    },
+    {
+      "id": "editing-and-grading", "name": "Editing and Colour Grading Aerial Footage", "tier": 3, "requires": ["orbits-and-reveals", "composition-aerial"], "hours": 20,
+      "summary": "Cut shots into a story with rhythm, music and a consistent colour grade, so aerial footage supports the narrative.",
+      "steps": ["Import and organise clips by location, then pick the best 10 to 15 percent for your edit.", "Edit to music, cutting on beats, and vary shot size and movement so the same type is not repeated more than twice.", "Grade with primary corrections first, then add a look, matching shots with the scopes.", "Stabilise slightly, reduce noise on high ISO clips and export at the platform's recommended bitrate."],
+      "drills": ["Cut a 60 second location film using only 12 clips and a single track of music.", "Grade the same clip three ways, warm, neutral and teal and orange, and choose one."],
+      "mastery": "You deliver a 90 second aerial film with matching shots, a consistent grade and cuts on the music beat, which a stranger rates as professional.",
+      "mistakes": ["Using every clip, so the film feels long and repetitive.", "Over-grading until skin and sky look unnatural.", "Using music you do not have the licence for."]
+    },
+    {
+      "id": "advanced-flight-modes", "name": "Advanced Flight Modes and Manual Control", "tier": 3, "requires": ["orbits-and-reveals"], "hours": 20,
+      "summary": "Move beyond intelligent modes into fully manual, sport and tracking flight, with a deep understanding of the drone's limits.",
+      "steps": ["Learn manual or sport mode with obstacle avoidance off only in an open area, and a safe return height set.", "Use subject tracking features carefully, knowing their limits around obstacles, tree lines and fast turns.", "Plan complex shots such as a drive-by tracking a car on a private road, with a spotter present.", "Practise handling wind by flying into the wind first so the return trip is easier on the battery."],
+      "drills": ["Fly a 5 minute manual flight in an open field with obstacle avoidance off, with a spotter.", "Track a cyclist along an open route five times, noting when tracking loses lock."],
+      "mastery": "You complete a planned tracking shot in manual mode with a spotter, a rehearsed route and a safe landing at 30 percent battery.",
+      "mistakes": ["Trusting tracking modes near trees and wires.", "Flying away from home with the wind behind you and returning against it on a low battery.", "Switching off obstacle sensors without clear space."]
+    },
+    {
+      "id": "emergency-procedures", "name": "Emergency Procedures and Failsafes", "tier": 2, "requires": ["basic-flight-control"], "hours": 6,
+      "summary": "Know exactly what to do when a signal drops, a battery runs low, a GPS lock is lost or a bird attacks, before it happens.",
+      "steps": ["Set failsafe behaviour to return to home and confirm the home point is recorded before every takeoff.", "Rehearse switching to manual control when GPS is lost, flying in attitude mode in an open field.", "Learn to read warnings for low battery, weak signal and compass error, and act at the first alert.", "Land immediately and safely if a person or animal enters the area, rather than trying to fly away."],
+      "drills": ["Simulate a signal loss by testing return to home from 50 metres in an open field, three times.", "Practise an emergency landing from 30 metres to a marked spot with a stopwatch, aiming for under 20 seconds."],
+      "mastery": "You perform three emergency landings from altitude in open ground, each within 3 metres of the target and in under 20 seconds.",
+      "mistakes": ["Ignoring a low battery warning to finish a shot.", "Letting return to home fly through trees because the height was too low.", "Panicking and pushing every stick at once."]
+    },
+    {
+      "id": "weather-and-wind", "name": "Weather, Wind and Environment Reading", "tier": 3, "requires": ["emergency-procedures", "composition-aerial"], "hours": 10,
+      "summary": "Read forecasts, clouds, thermals and terrain so you know when to fly, when to wait and when to pack up.",
+      "steps": ["Check hourly wind, gust, visibility, temperature and rain forecasts, and compare wind at ground with at 100 metres.", "Learn how cold reduces battery capacity, keeping packs warm and landing earlier below 10 degrees Celsius.", "Predict turbulence behind hills, buildings and tree lines, and keep the drone on the upwind side.", "Note signs of changing weather such as cloud build up, wind shifts and falling temperature, and land early."],
+      "drills": ["Log forecast against actual wind for five flights and note the difference.", "Fly the same route in calm and breezy conditions and compare battery use."],
+      "mastery": "You make correct go or no-go decisions on ten flights using forecast data, with a written reason for each.",
+      "mistakes": ["Trusting ground wind and ignoring stronger wind at height.", "Flying with cold batteries and losing power suddenly.", "Continuing a flight as rain begins."]
+    },
+    {
+      "id": "professional-licence", "name": "Professional Licensing and Insurance", "tier": 4, "requires": ["advanced-flight-modes", "editing-and-grading"], "hours": 30,
+      "summary": "Qualify to fly commercially by passing your authority's licence or certificate, buying insurance and learning risk assessment.",
+      "steps": ["Identify the commercial licence in your country, for example the Part 107 certificate in the US or an A2 or operational authorisation in the EU or UK.", "Study the syllabus on airspace, weather, loading, emergency procedures and regulations, and sit the exam.", "Buy liability insurance covering commercial drone work and keep the policy with your documents.", "Write a risk assessment and flight plan template that covers site hazards, people, weather and emergency actions."],
+      "drills": ["Take three full-length practice exams and score at least 90 percent on each.", "Write a site risk assessment for two real locations."],
+      "mastery": "You hold the appropriate commercial licence or certificate for your country, valid insurance and a written risk assessment template.",
+      "mistakes": ["Taking paid work without the correct licence.", "Using a consumer insurance policy that excludes commercial use.", "Copying a risk assessment without checking the actual site."]
+    },
+    {
+      "id": "specialist-shots", "name": "Specialist Aerial Techniques", "tier": 4, "requires": ["advanced-flight-modes", "editing-and-grading"], "hours": 30,
+      "summary": "Master advanced techniques such as hyperlapse, panoramas, 3D mapping, low-light and cinematic one-take sequences.",
+      "steps": ["Shoot a drone hyperlapse by flying a slow path at a set interval, then stabilise and speed up in editing.", "Capture a spherical or wide panorama by shooting overlapping frames in a rotating pattern and stitching them.", "Plan a one-take sequence that combines an orbit, a reveal and a push in without cuts, rehearsing the route.", "Shoot in low light only within legal limits, with a good sensor and a slower pace and wide aperture."],
+      "drills": ["Complete a hyperlapse of 10 seconds using at least 150 frames from one flight.", "Rehearse a one-take sequence ten times before filming the final."],
+      "mastery": "You produce a finished piece containing a hyperlapse, a stitched panorama and a rehearsed one-take sequence, each at professional quality.",
+      "mistakes": ["Shooting a hyperlapse in changing wind and getting an unstable result.", "Skipping rehearsal on a complex one-take.", "Flying at night without the right authorisation and lights."]
+    },
+    {
+      "id": "client-work-and-portfolio", "name": "Client Work, Portfolio and Mentoring", "tier": 5, "requires": ["professional-licence", "specialist-shots"], "hours": 60,
+      "summary": "Win and deliver paid aerial projects with a strong portfolio, clear contracts and the skill to teach other pilots.",
+      "steps": ["Build a portfolio reel of 90 seconds with your best work in real estate, events, landscapes or mapping, matched to your target client.", "Quote jobs with a clear scope, days, edits, usage rights and weather policy, and use a written contract.", "Deliver a full project, from site visit and risk assessment to flight, edit and final delivery, within the agreed deadline.", "Teach a beginner pilot basic flight control, checklists and rules in a supervised session, and give written feedback."],
+      "drills": ["Pitch three potential clients with a tailored reel and a one-page quote.", "Run two supervised training sessions for a beginner and track their progress."],
+      "mastery": "You complete at least three paid projects with contracts, valid licence and insurance, and have a portfolio reel that wins repeat work.",
+      "mistakes": ["Quoting without including weather delays or editing time.", "Working without a written contract or usage terms.", "Teaching others without supervising flight safety."]
+    }
+  ]
+}

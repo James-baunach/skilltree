@@ -1,0 +1,117 @@
+{
+  "hobby": "generative-art",
+  "nodes": [
+    {
+      "id": "sketch-setup-and-canvas", "name": "Sketch Setup and Canvas", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up p5.js or Processing, understand the setup and draw loop, and draw your first shapes on a canvas.",
+      "steps": ["Open the p5.js web editor or install Processing, then create a canvas with createCanvas(800, 800).", "Use setup() for one-time work and draw() for the loop, and print frameCount to see it run.", "Draw an ellipse, rect and line, and set fill, stroke and strokeWeight for each.", "Save a still image with saveCanvas and a name that includes the date."],
+      "drills": ["Draw 10 different compositions of 5 shapes each, in 30 minutes, changing only coordinates and colors.", "Make a circle follow the mouse and leave a trail by not clearing the background."],
+      "mastery": "You can create a sketch from scratch in under 5 minutes that draws a moving shape, responds to the mouse and exports a PNG.",
+      "mistakes": ["Putting createCanvas inside draw, which resets it every frame.", "Forgetting that the y axis points down from the top left.", "Mixing up fill and stroke so shapes vanish."]
+    },
+    {
+      "id": "variables-loops-and-grids", "name": "Variables, Loops and Grids", "tier": 1, "requires": ["sketch-setup-and-canvas"], "hours": 6,
+      "summary": "Use variables and for loops to repeat shapes in rows, columns and grids, the basis of nearly all generative patterns.",
+      "steps": ["Declare variables for size, spacing and color and use them to draw a row of 20 circles with a for loop.", "Nest two loops to make a 20 by 20 grid, and use the loop indices to change color and size per cell.", "Map the index to a value using map(i, 0, n, a, b) to create smooth gradients.", "Add an if statement so only cells meeting a condition, such as even sum, are drawn."],
+      "drills": ["Create 5 different grid patterns with loops, such as dots, lines, diagonals and checkerboard, in 45 minutes.", "Change a single variable in a grid sketch 10 times and save each result to see how parameters shape the output."],
+      "mastery": "You can write a nested loop that produces a 30 by 30 grid with color and size varying by position, without copying code from a tutorial.",
+      "mistakes": ["Hard-coding every position instead of using the loop index.", "Creating infinite loops that freeze the browser.", "Forgetting to use translate or margins so shapes hit the edge."]
+    },
+    {
+      "id": "randomness-and-seeds", "name": "Randomness and Seeds", "tier": 1, "requires": ["variables-loops-and-grids"], "hours": 5,
+      "summary": "Use random numbers deliberately and control them with seeds so you can reproduce your favorite outputs.",
+      "steps": ["Use random(min, max) to vary position, size and hue across 200 shapes.", "Call randomSeed(n) in setup so that the same seed gives the same image every run.", "Make a loop that renders 12 seeds in a contact sheet and note which look best.", "Compare random with randomGaussian to see how a bell curve clusters values near the middle."],
+      "drills": ["Generate 50 seeds of one sketch and select the top 5 in a single 30 minute review.", "Draw 500 dots using uniform and Gaussian distributions side by side and compare them."],
+      "mastery": "You can produce the identical image from a stored seed number on demand, and you can explain when a Gaussian beats uniform random for a given look.",
+      "mistakes": ["Using fully random values so every output looks like noise.", "Not saving the seed, so a great result is lost.", "Calling random for values that should be constant per object."]
+    },
+    {
+      "id": "color-and-palettes-in-code", "name": "Color and Palettes in Code", "tier": 1, "requires": ["variables-loops-and-grids"], "hours": 6,
+      "summary": "Control color through HSB and curated palettes so your generative work looks designed, not like a rainbow of random values.",
+      "steps": ["Switch to colorMode(HSB, 360, 100, 100) and vary hue within a 40 degree range for analogous palettes.", "Store 5 hex colors in an array and pick one with floor(random(palette.length)).", "Use lerpColor to blend between two colors across a gradient of 50 steps.", "Test your palette in grayscale to make sure the values have enough contrast."],
+      "drills": ["Render one sketch in 8 different 5-color palettes and rank them in 20 minutes.", "Build a sketch that picks a palette from a list based on the seed."],
+      "mastery": "You can switch any sketch between 5 curated palettes with a single variable, and the result keeps a clear light-dark structure when viewed in grayscale.",
+      "mistakes": ["Using RGB random for color and getting muddy results.", "Picking palettes with no dark or light anchor.", "Applying a different palette to each shape so nothing is cohesive."]
+    },
+    {
+      "id": "functions-arrays-and-objects", "name": "Functions, Arrays and Objects", "tier": 2, "requires": ["randomness-and-seeds", "color-and-palettes-in-code"], "hours": 12,
+      "summary": "Organize your sketches with functions and classes so you can create hundreds of independent shapes that each hold their own state.",
+      "steps": ["Write a function drawFlower(x, y, size) and call it 30 times with different arguments.", "Create a Particle class with position, velocity and draw() and update() methods.", "Store 300 particles in an array and update and draw each one every frame.", "Remove particles that leave the canvas and add new ones to keep the count steady."],
+      "drills": ["Build a sketch with 3 classes, such as Dot, Line and Ring, interacting on one canvas in 90 minutes.", "Refactor a long draw() into 5 small functions and check that the output stays identical."],
+      "mastery": "You can build a class-based sketch with 300 or more objects that runs at 60 frames per second and removes and respawns them without errors.",
+      "mistakes": ["Writing a 200 line draw function with everything in it.", "Creating new objects every frame and leaking memory.", "Mutating shared arrays while looping over them."]
+    },
+    {
+      "id": "noise-and-flow-fields", "name": "Noise and Flow Fields", "tier": 2, "requires": ["functions-arrays-and-objects"], "hours": 15,
+      "summary": "Use Perlin noise for smooth organic variation and drive thousands of particles along a vector field to create flowing line art.",
+      "steps": ["Compare random and noise by plotting 200 values of each as a line and see the difference.", "Sample noise(x * 0.005, y * 0.005) to get an angle from 0 to TWO_PI at each point on the canvas.", "Move 2000 particles along these angles, drawing a thin semi-transparent line each step.", "Animate the field by adding a third noise dimension tied to frameCount."],
+      "drills": ["Make 6 flow field images with different noise scales, from 0.001 to 0.02, and compare their character.", "Render a flow field with 5000 particles and a limited palette in 2 hours and export it at 3000 pixels."],
+      "mastery": "You can create a flow field with 2000 or more particles, controlled noise scale and a palette, that exports as a clean high-resolution image without visible seams.",
+      "mistakes": ["Using noise scale too large so the field becomes chaotic.", "Drawing opaque lines and losing the layered effect.", "Forgetting to wrap or respawn particles that exit the canvas."]
+    },
+    {
+      "id": "trigonometry-and-polar-patterns", "name": "Trigonometry and Polar Patterns", "tier": 2, "requires": ["functions-arrays-and-objects"], "hours": 14,
+      "summary": "Use sine, cosine and polar coordinates to draw spirals, rosettes, radial symmetry and wave interference patterns.",
+      "steps": ["Convert angle and radius to x and y using x = r * cos(a) and y = r * sin(a), and draw 100 points in a circle.", "Grow the radius with the angle to make an Archimedean spiral, then try phyllotaxis with the golden angle of 137.5 degrees.", "Add radial symmetry by rotating and mirroring one shape 8 or 12 times around the center.", "Layer two sine waves with different frequencies and plot the sum to see interference."],
+      "drills": ["Draw 5 spirals and 5 rose curves with different parameters in 60 minutes.", "Create a radial pattern with 12-fold symmetry and animate it with a slowly changing angle."],
+      "mastery": "You can draw a phyllotaxis pattern with 1000 points and a 12-fold radial design from memory, and explain how each parameter changes the shape.",
+      "mistakes": ["Mixing degrees and radians.", "Rotating around the origin instead of translating to the center first.", "Using too few points so spirals look jagged."]
+    },
+    {
+      "id": "interaction-and-animation-loops", "name": "Interaction and Animation Loops", "tier": 2, "requires": ["functions-arrays-and-objects"], "hours": 12,
+      "summary": "Add mouse, keyboard and time-based control, and build seamless looping animations you can export as GIF or video.",
+      "steps": ["Use mouseX, mouseY and mouseIsPressed to control size, color and spawning of objects.", "Create a looping animation by driving everything from t = (frameCount % 120) / 120 and sin(TWO_PI * t).", "Use easing functions such as smoothstep to avoid mechanical motion.", "Record 120 frames with saveFrames or capture, and assemble them into a loop with ffmpeg."],
+      "drills": ["Make a 4 second seamless loop at 30 fps and confirm that the first and last frames match.", "Build an interactive sketch with 3 keyboard controls for palette, count and speed."],
+      "mastery": "You can export a seamless 4 second loop where frame 0 and frame 120 are identical, and your viewers cannot see the jump point.",
+      "mistakes": ["Using frameCount directly without a loop period.", "Using linear motion so everything feels robotic.", "Recording at a different frame rate from the playback."]
+    },
+    {
+      "id": "recursion-and-fractals", "name": "Recursion and Fractals", "tier": 3, "requires": ["trigonometry-and-polar-patterns", "noise-and-flow-fields"], "hours": 25,
+      "summary": "Use recursive functions to build trees, Koch curves and L-systems, and control branching with depth and randomness.",
+      "steps": ["Write a recursive branch(len, depth) function that draws a line, then calls itself twice with a shorter length and a rotated angle.", "Stop recursion at depth 0 and add a random angle variation so no two trees match.", "Implement an L-system with an axiom, rules and a turtle interpreter for forward, turn and push or pop.", "Check the number of calls before running: depth 12 with 2 branches means 4096 calls."],
+      "drills": ["Make a tree, a Koch snowflake and a Sierpinski triangle in 3 hours, each with an adjustable depth.", "Create 3 L-system plants with different rules and compare them side by side."],
+      "mastery": "You can write a recursive tree and an L-system interpreter from scratch, and generate a 3000 pixel print with no stack overflow or noticeable slowdown.",
+      "mistakes": ["Forgetting a base case so the sketch crashes.", "Choosing a depth that makes the sketch exponentially slow.", "Making fractals perfectly symmetric so they look mechanical."]
+    },
+    {
+      "id": "simulation-and-emergent-systems", "name": "Simulation and Emergent Systems", "tier": 3, "requires": ["noise-and-flow-fields", "interaction-and-animation-loops"], "hours": 30,
+      "summary": "Create art from simple rules that interact: flocking boids, reaction diffusion, cellular automata and physics.",
+      "steps": ["Implement boids with separation, alignment and cohesion, and tune the three weights for 150 agents.", "Write a cellular automaton, such as Conway's Life or a 1D rule 30, on a grid with two buffers.", "Implement Gray-Scott reaction diffusion on a 200 by 200 grid and map concentration to color.", "Draw trails by fading the background with low alpha instead of clearing it."],
+      "drills": ["Tune a boids sketch to produce 3 distinct behaviors, such as schooling, swirling and scattering.", "Run a reaction diffusion with 5 different feed and kill rates and save the patterns."],
+      "mastery": "You can build a boids system and a reaction diffusion sim from scratch that run at 30 frames per second or better and produce visually distinct results from different parameters.",
+      "mistakes": ["Updating the grid in place so the rules corrupt each other.", "Setting forces too high so agents explode off the canvas.", "Using O(n squared) neighbor checks for thousands of agents."]
+    },
+    {
+      "id": "shaders-and-gpu-drawing", "name": "Shaders and GPU Drawing", "tier": 3, "requires": ["noise-and-flow-fields", "trigonometry-and-polar-patterns"], "hours": 30,
+      "summary": "Write fragment shaders in GLSL to draw per pixel patterns at high speed, with domain warping and signed distance shapes.",
+      "steps": ["Load a fragment shader in p5.js or a viewer such as Shadertoy, and output a color from uv coordinates.", "Draw circles and boxes with signed distance functions, and combine them using min, max and smoothstep.", "Add noise and domain warping by feeding noise output back into the uv coordinates.", "Pass uniforms such as time, resolution and mouse into the shader and animate."],
+      "drills": ["Write 5 short fragment shaders, each under 30 lines, producing a different pattern.", "Port one of your CPU particle sketches into a shader and compare the frame rate."],
+      "mastery": "You can write a 60-line fragment shader from scratch with an SDF shape, domain warping and a time uniform, and render it at 60 frames per second at 1920 by 1080.",
+      "mistakes": ["Using if branches heavily in shaders.", "Forgetting to normalize uv coordinates by aspect ratio.", "Declaring precision wrongly and getting banding on mobile."]
+    },
+    {
+      "id": "composition-and-curation", "name": "Composition and Curation", "tier": 4, "requires": ["recursion-and-fractals", "simulation-and-emergent-systems"], "hours": 50,
+      "summary": "Move from tech demos to finished art by designing composition, constraints and a curated output set from a single algorithm.",
+      "steps": ["Define a feature set, such as 5 palettes, 3 densities and 2 layouts, and the probability of each.", "Generate 500 outputs and cull to the best 20, writing why each remaining piece works.", "Apply composition rules: margin, focal area, negative space, and hierarchy between large and small marks.", "Print one at A3 size to check line weight, color shift and resolution."],
+      "drills": ["Run one algorithm for 200 seeds, curate to 12 and arrange them as a series in a grid.", "Write a one page statement about the idea behind your series."],
+      "mastery": "You can present a series of 12 outputs from one algorithm with a clear concept, and each piece is distinct yet recognizably part of the same set, tested by showing it to 3 viewers.",
+      "mistakes": ["Showing the first 12 results without culling.", "Letting parameters vary so much that the series loses identity.", "Never testing a physical print."]
+    },
+    {
+      "id": "plotters-and-physical-output", "name": "Plotters and Physical Output", "tier": 4, "requires": ["composition-and-curation"], "hours": 45,
+      "summary": "Export vector art as SVG and send it to a pen plotter, laser cutter or print service, planning for line order, paper and hardware limits.",
+      "steps": ["Export clean SVG using p5.js-svg or a library like vpype, with strokes only and no fills for pen work.", "Optimize the path order and merge lines using vpype to cut plot time by 30 percent or more.", "Choose the paper, pen and speed, then test a 10 by 10 centimeter swatch before the full plot.", "Handle hardware safely: keep fingers clear of moving carriages, and ventilate when plotting with solvent-based markers."],
+      "drills": ["Plot a design with 3 pen colors, using separate SVG layers for each pen, over 2 sessions.", "Optimize one SVG and record plot time before and after optimization."],
+      "mastery": "You can take an algorithm from code to a finished plotted or printed piece at A3 or larger, with optimized paths and registration on multi-pen layers within 1 millimeter.",
+      "mistakes": ["Plotting a file with thousands of tiny overlapping lines.", "Skipping a test swatch and wasting good paper.", "Forgetting to convert strokes and units correctly."]
+    },
+    {
+      "id": "releasing-and-sharing-work", "name": "Releasing and Sharing Work", "tier": 5, "requires": ["plotters-and-physical-output", "shaders-and-gpu-drawing"], "hours": 80,
+      "summary": "Publish your work as a generative collection, an installation or open-source tools, with documentation, licensing and a public audience.",
+      "steps": ["Package a project with a deterministic seed, a hash-based feature system and a readable README with parameters.", "Choose licensing, such as MIT for code and CC BY for images, and state how others may use the output.", "Submit to a generative art show, a festival or an online gallery, and note the feedback.", "Run a workshop for 5 or more beginners, teaching one sketch from a blank page in 90 minutes."],
+      "drills": ["Publish one open-source sketch with a README and 10 example outputs.", "Prepare and deliver a 45 minute talk about how your series was made."],
+      "mastery": "You can release a polished collection of 20 or more outputs from a deterministic algorithm, with documentation and a license, and have it accepted to an exhibition or show, or taught to a live audience.",
+      "mistakes": ["Releasing code with no license so nobody can use it.", "Leaving outputs non-deterministic so nobody can reproduce them.", "Overselling a technical demo as a finished artwork."]
+    }
+  ]
+}

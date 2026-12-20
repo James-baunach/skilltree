@@ -1,0 +1,125 @@
+{
+  "hobby": "bot-building",
+  "nodes": [
+    {
+      "id": "scripting-basics", "name": "Scripting Basics", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Automation starts with a scripting language. Python is the usual choice because it reads clearly and has a library for almost everything.",
+      "steps": ["Install Python 3 and a code editor, then run a hello world script from the terminal.", "Learn variables, lists, dictionaries, loops, conditions and functions through a short course or book.", "Read and write text files and handle simple errors with try and except.", "Use a virtual environment so each project keeps its own packages."],
+      "drills": ["Write a script that renames 50 files in a folder using a pattern and run it on a copy first.", "Write a script that reads a CSV and prints the total of one column."],
+      "mastery": "You can write a 50-line script that reads a file, processes it and writes a result with error handling.",
+      "mistakes": ["Running a file-changing script on your only copy of the data.", "Installing packages globally and breaking other projects.", "Copy-pasting code without reading it."]
+    },
+    {
+      "id": "automation-ideas", "name": "Finding Tasks to Automate", "tier": 1, "requires": ["scripting-basics"], "hours": 3,
+      "summary": "Not every chore is worth a bot. A quick estimate of time saved tells you which jobs repay the effort.",
+      "steps": ["Track your repetitive tasks for a week and note how often and how long each one takes.", "Estimate hours saved per month against hours to build and keep the bot working.", "Prefer tasks with clear rules and stable inputs, such as renaming, reporting and reminders.", "Write a one-line spec of inputs, outputs and what counts as success before coding."],
+      "drills": ["List 10 chores and rate each by frequency, duration and stability, then pick the top 3.", "Write specs for 2 of them in a single sentence each."],
+      "mastery": "You can show a ranked list of tasks with time-saved estimates and a written spec for the top one.",
+      "mistakes": ["Automating a task you do once a year.", "Starting with a messy process that has no clear rules.", "Skipping the spec and building features you never use."]
+    },
+    {
+      "id": "files-and-system-tasks", "name": "Files and System Tasks", "tier": 1, "requires": ["scripting-basics"], "hours": 6,
+      "summary": "Moving, sorting and backing up files is the classic first automation. It teaches paths, libraries and safe handling of real data.",
+      "steps": ["Use pathlib and shutil to list, copy, move and rename files across folders.", "Filter by extension, date or size and sort downloads into folders automatically.", "Run a dry-run mode that prints what would happen before making changes.", "Log each action to a file so you can undo mistakes."],
+      "drills": ["Build a downloads sorter that handles 5 file types and logs every move.", "Write a backup script that copies a folder to a second drive and keeps the last 7 dated copies."],
+      "mastery": "Your script organises a messy folder of 200 files correctly, with a dry-run mode and a log.",
+      "mistakes": ["Overwriting files with the same name.", "Deleting instead of moving when testing.", "Using hard-coded paths that fail on another computer."]
+    },
+    {
+      "id": "http-and-apis", "name": "Calling Web APIs", "tier": 2, "requires": ["files-and-system-tasks"], "hours": 8,
+      "summary": "Most useful bots talk to a web service: weather, calendars, chat and payment tools. Understanding HTTP, JSON and authentication opens them all.",
+      "steps": ["Use the requests library to send GET and POST calls and read JSON responses.", "Learn status codes, headers, query parameters and pagination from an API's documentation.", "Authenticate with API keys or OAuth tokens kept in environment variables.", "Respect rate limits with sleeps and retries using exponential backoff."],
+      "drills": ["Build a command-line weather tool that fetches and prints a 3-day forecast.", "Call a paginated API and collect all 200 results into a CSV."],
+      "mastery": "You can read an unfamiliar API's documentation and make an authenticated, paginated call in under 30 minutes.",
+      "mistakes": ["Hard-coding API keys in the script.", "Ignoring rate limits and getting blocked.", "Not checking the status code before parsing the response."]
+    },
+    {
+      "id": "scheduling-jobs", "name": "Scheduling and Running Unattended", "tier": 2, "requires": ["files-and-system-tasks"], "hours": 5,
+      "summary": "A bot is only useful if it runs when you are not there. Schedulers and small servers keep scripts alive and reliable.",
+      "steps": ["Use cron on Linux and macOS or Task Scheduler on Windows to run a script at a set time.", "Write logs with the logging module and rotate them so they do not fill the disk.", "Send yourself a message by email or push notification when a job fails.", "Move long-running bots to a small cloud VM, Raspberry Pi or a service such as GitHub Actions."],
+      "drills": ["Schedule a script to run every morning for 7 days and check the logs.", "Make a job fail on purpose and confirm your alert reaches your phone."],
+      "mastery": "A scheduled script runs for 14 days unattended and alerts you promptly when it fails.",
+      "mistakes": ["Assuming cron has the same environment and path as your shell.", "No logs, so you cannot tell why it stopped.", "Running a bot on a laptop that sleeps."]
+    },
+    {
+      "id": "chat-bots", "name": "Chat Bots", "tier": 2, "requires": ["http-and-apis"], "hours": 10,
+      "summary": "Bots for Discord, Slack or Telegram respond to commands and events. They teach event-driven design and handling many users at once.",
+      "steps": ["Register a bot application on a platform such as Discord, Slack or Telegram and get a token.", "Use the official or well-supported library, such as discord.py, to respond to a command.", "Add slash commands, argument parsing and permission checks for admin-only actions.", "Store data in SQLite and handle errors so one bad message does not crash the bot."],
+      "drills": ["Build a bot with 5 commands including a reminder and a poll.", "Test it with 3 friends and fix every crash reported."],
+      "mastery": "Your chat bot runs for a week in a real server with at least 5 users and handles bad input without crashing.",
+      "mistakes": ["Giving the bot administrator permissions it does not need.", "Leaking the bot token in a public repository.", "Blocking the event loop with slow calls."]
+    },
+    {
+      "id": "web-scraping", "name": "Web Scraping", "tier": 2, "requires": ["http-and-apis"], "hours": 8,
+      "summary": "When there is no API, scraping lets a bot read pages. It requires care about site rules, legality and fragile page layouts.",
+      "steps": ["Read the site's robots.txt and terms of service and prefer an official API when one exists.", "Fetch pages with requests and parse HTML with BeautifulSoup using CSS selectors.", "Add delays between requests and a clear user agent to avoid straining the server.", "Handle changes by writing tests against saved HTML samples."],
+      "drills": ["Scrape a permitted public page for 50 items into a CSV and log the time and count.", "Break your selectors by editing a saved page and make the scraper report the failure clearly."],
+      "mastery": "Your scraper collects structured data from a site that allows it, politely, and flags when the layout changes.",
+      "mistakes": ["Scraping sites that forbid it or personal data without a lawful basis.", "Hitting a server with rapid requests.", "Depending on fragile selectors with no tests."]
+    },
+    {
+      "id": "browser-automation", "name": "Browser and GUI Automation", "tier": 3, "requires": ["web-scraping", "scheduling-jobs"], "hours": 10,
+      "summary": "For dynamic sites and tasks without APIs, tools like Playwright and Selenium drive a real browser. This is powerful and brittle.",
+      "steps": ["Install Playwright and write a script that logs in, clicks and fills a form on a test site.", "Use explicit waits for elements instead of fixed sleeps.", "Handle cookies and sessions safely, and never store passwords in plain text.", "Run it headless on a schedule and capture screenshots on failure."],
+      "drills": ["Automate a 6-step workflow on a practice site and run it 20 times with no failures.", "Add screenshot-on-error and make a failure on purpose to test it."],
+      "mastery": "A browser bot completes a multi-step workflow 20 times in a row, and saves a screenshot when anything fails.",
+      "mistakes": ["Using fixed sleeps that make the bot slow and flaky.", "Automating a site's login in violation of its terms.", "Storing credentials in the script."]
+    },
+    {
+      "id": "data-storage-and-state", "name": "Data Storage and State", "tier": 3, "requires": ["chat-bots", "web-scraping"], "hours": 8,
+      "summary": "Bots need memory: what they have seen, sent or processed. A small database keeps state reliable between runs.",
+      "steps": ["Use SQLite with the sqlite3 module to create tables and run parameterised queries.", "Track processed items by unique ID so the bot never sends duplicates.", "Add simple migrations when you change the schema and back up the database file.", "Move to PostgreSQL or a hosted store when several processes need to share data."],
+      "drills": ["Add a seen-items table to a scraper so a repeat run sends only new results.", "Write a script to export one table to CSV and restore from a backup."],
+      "mastery": "Your bot restarts mid-job and resumes without duplicating or losing items, verified in 5 test restarts.",
+      "mistakes": ["Building SQL with string concatenation, which invites injection.", "Keeping state only in memory.", "Never backing up the database."]
+    },
+    {
+      "id": "testing-and-reliability", "name": "Testing and Reliability", "tier": 3, "requires": ["scheduling-jobs", "data-storage-and-state"], "hours": 8,
+      "summary": "Bots fail quietly at 3 a.m. Tests, retries and monitoring turn a fragile script into something you can trust.",
+      "steps": ["Write unit tests with pytest for parsing and decision functions, mocking network calls.", "Add retries with backoff and timeouts to every network request.", "Use structured logs and a health check or heartbeat that reports if the bot goes quiet.", "Keep secrets in a secure store or environment and rotate tokens on a schedule."],
+      "drills": ["Write 15 tests for a bot, including bad input and network errors.", "Kill the network mid-run and confirm it recovers and logs the incident."],
+      "mastery": "Your bot survives a simulated outage, restarts cleanly and a heartbeat alerts you within 10 minutes of silence.",
+      "mistakes": ["Calling live services in unit tests.", "Retrying forever with no backoff and hammering a service.", "Logging secrets into your log files."]
+    },
+    {
+      "id": "ai-and-llm-bots", "name": "AI-Powered Bots", "tier": 4, "requires": ["chat-bots", "testing-and-reliability"], "hours": 20,
+      "summary": "Language models let a bot summarise, classify and converse. They add real power but also costs, errors and safety questions to manage.",
+      "steps": ["Call a hosted language model API with a clear system prompt and structured JSON output.", "Add guardrails: input length limits, output validation and a human approval step for risky actions.", "Track token costs per run and cache repeated requests to control spending.", "Evaluate quality on a set of 30 test inputs and compare prompt versions."],
+      "drills": ["Build an email or message triage bot that labels 50 samples and measure its accuracy against your own labels.", "Add a monthly cost cap and test it by simulating heavy use."],
+      "mastery": "Your AI bot achieves a measured accuracy on 50 labelled examples, stays within a set budget and asks approval before sending anything.",
+      "mistakes": ["Letting a model take irreversible actions with no approval.", "Trusting output without validating it.", "Ignoring costs until the bill arrives."]
+    },
+    {
+      "id": "deployment-and-containers", "name": "Deploying and Operating Bots", "tier": 4, "requires": ["testing-and-reliability"], "hours": 15,
+      "summary": "Packaging a bot so it runs the same everywhere and restarts itself is the step from hobby script to dependable service.",
+      "steps": ["Write a Dockerfile and run the bot in a container with environment-based configuration.", "Deploy to a small VPS or a platform such as Fly.io or Railway with automatic restarts.", "Set up CI to run tests and deploy on a merge to main.", "Monitor CPU, memory and error counts with simple dashboards or uptime checks."],
+      "drills": ["Containerise an existing bot and run it on a server for 7 days with no manual restarts.", "Roll out a bad version on purpose and practise rolling back within 5 minutes."],
+      "mastery": "Your bot deploys automatically from git, restarts on failure and you can roll back a bad release in under 5 minutes.",
+      "mistakes": ["Baking secrets into the container image.", "Deploying straight to production with no rollback plan.", "Having no monitoring on a bot that runs unattended."]
+    },
+    {
+      "id": "ethics-and-terms", "name": "Ethics, Terms and Abuse Prevention", "tier": 4, "requires": ["web-scraping", "chat-bots"], "hours": 6,
+      "summary": "Bots can spam, scrape private data or break platform rules. Knowing the line protects your accounts, your users and your reputation.",
+      "steps": ["Read the developer terms of each platform you automate and keep a note of its key limits.", "Collect only the data you need and store personal data securely with a deletion path.", "Identify your bot as a bot and give users a way to opt out.", "Never automate fake engagement, evasion of bans or sale of access."],
+      "drills": ["Audit one of your bots against the platform's terms and fix any violations.", "Write a short privacy note describing what data your bot stores and for how long."],
+      "mastery": "You can show a written audit proving that each of your bots complies with platform terms and data protection basics.",
+      "mistakes": ["Scraping and storing personal data you do not need.", "Impersonating a human to deceive users.", "Ignoring a platform's takedown or rate limit notices."]
+    },
+    {
+      "id": "multi-bot-systems", "name": "Orchestrating Larger Systems", "tier": 5, "requires": ["ai-and-llm-bots", "deployment-and-containers"], "hours": 50,
+      "summary": "Advanced automation combines queues, workers and agents into pipelines that run whole processes. Design and observability matter more than any single script.",
+      "steps": ["Design a pipeline with a message queue such as Redis or RabbitMQ and several worker bots.", "Use idempotent tasks so retries cannot double-send or double-charge.", "Add tracing, metrics and alerting so you can follow a task through every stage.", "Write documentation and a runbook so someone else can operate the system."],
+      "drills": ["Build a 3-stage pipeline that processes 1,000 items and survives a worker crash with no loss.", "Hand your runbook to a friend and have them restart the system from it."],
+      "mastery": "You run a multi-stage automation system for 30 days, processing at least 10,000 tasks with documented recovery steps.",
+      "mistakes": ["Creating tasks that are not safe to retry.", "No tracing, so failures are impossible to locate.", "Writing no runbook for the person who inherits it."]
+    },
+    {
+      "id": "sharing-and-teaching", "name": "Open Sourcing and Teaching", "tier": 5, "requires": ["ethics-and-terms", "multi-bot-systems"], "hours": 30,
+      "summary": "Sharing a well-made bot or teaching others multiplies its value. A clean, documented project shows your skill and helps the community.",
+      "steps": ["Publish a bot or library with a README, licence, configuration guide and example setup.", "Write a tutorial or give a talk walking through its design and mistakes.", "Respond to issues and merge pull requests from users within a reasonable time.", "Mentor a beginner through building their first useful automation."],
+      "drills": ["Release a project with 3 documented example configs and 10 tests passing in CI.", "Teach a 90-minute workshop to 5 people and gather written feedback."],
+      "mastery": "You have published an automation project that other people use and have taught at least 3 people to build their own bot.",
+      "mistakes": ["Publishing with real tokens left in the history.", "No licence or setup guide, so nobody can use it.", "Leaving issues unanswered for months."]
+    }
+  ]
+}

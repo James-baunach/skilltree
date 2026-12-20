@@ -1,0 +1,125 @@
+{
+  "hobby": "home-lab",
+  "nodes": [
+    {
+      "id": "network-basics", "name": "Home Network Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand IP addresses, subnets, DHCP, DNS and your router's admin page, because every service you host depends on them.",
+      "steps": ["Log into your router and write down its LAN subnet, DHCP range and the devices currently holding leases.", "Learn what an IP address, subnet mask and default gateway are by reading your own machine's network settings.", "Reserve a fixed DHCP lease for one device so its address never changes after a reboot.", "Run ping, traceroute and nslookup from a laptop to see how names turn into addresses and hops."],
+      "drills": ["Sketch your home network on paper with every device, its IP and how it connects, in 20 minutes.", "Look up 10 domains with nslookup and note which DNS server answered each one."],
+      "mastery": "You can explain from memory how a phone on your Wi-Fi reaches a website, naming DHCP, DNS, gateway and NAT in order.",
+      "mistakes": ["Setting a static IP inside the DHCP range and causing address conflicts.", "Changing router settings without noting the old values first.", "Confusing the router's public address with your local one."]
+    },
+    {
+      "id": "linux-install", "name": "Install a Server OS", "tier": 1, "requires": ["network-basics"], "hours": 5, "partyTrick": 20,
+      "summary": "Put a headless Linux server such as Debian or Ubuntu Server on an old PC or mini machine and log in over SSH.",
+      "steps": ["Write the installer ISO to a USB stick with a tool like balenaEtcher, then boot the spare machine from it.", "Choose a minimal install, create a normal user and enable the SSH server during setup.", "Find the machine's IP on your router, then connect from your main computer with ssh user@address.", "Run apt update and apt upgrade, then reboot and confirm you can reconnect without a monitor."],
+      "drills": ["Reinstall the server from scratch twice, timing yourself until it takes under 25 minutes.", "SSH in and navigate with ls, cd, cat and nano for 15 minutes without touching a mouse."],
+      "mastery": "You can take a blank machine to a patched, SSH-reachable Debian or Ubuntu server in under 30 minutes with no monitor after install.",
+      "mistakes": ["Leaving the default hostname and user so everything looks the same later.", "Skipping updates after install.", "Installing a full desktop on a box meant to run headless."]
+    },
+    {
+      "id": "ssh-keys", "name": "SSH Keys & Basic Hardening", "tier": 1, "requires": ["linux-install"], "hours": 3,
+      "summary": "Replace password logins with key-based SSH and close off obvious holes before anything is exposed.",
+      "steps": ["Generate an ed25519 key pair on your laptop with ssh-keygen and protect the private key with a passphrase.", "Copy the public key to the server with ssh-copy-id and test a login before changing anything else.", "Set PasswordAuthentication no and PermitRootLogin no in sshd_config, then reload the SSH service.", "Turn on a firewall such as ufw, allowing only SSH, and check the rules with ufw status."],
+      "drills": ["Lock yourself out on purpose in a throwaway VM, then recover through the console to learn the safe order.", "Read the last 50 lines of the auth log and identify every login attempt."],
+      "mastery": "You can log in with a key only, show that password login is refused, and list exactly which ports the server accepts.",
+      "mistakes": ["Disabling password login before confirming the key works.", "Sharing one private key across every machine.", "Opening ports in the firewall just to make an error go away."]
+    },
+    {
+      "id": "docker-basics", "name": "Docker & Containers", "tier": 1, "requires": ["ssh-keys"], "hours": 6, "partyTrick": 15,
+      "summary": "Run services as containers so each app is isolated, upgradable and easy to remove without littering the host.",
+      "steps": ["Install Docker Engine from the official repository and add your user to the docker group.", "Run a first container such as nginx with a published port, then browse to it from another device.", "Learn images versus containers, volumes for persistent data, and how docker logs and docker exec help debugging.", "Stop and remove the container, then confirm the volume's data survived."],
+      "drills": ["Start, stop and delete 5 different containers from Docker Hub, noting what each one leaves behind.", "Mount a volume, write a file from inside a container, destroy the container and recover the file."],
+      "mastery": "You can launch a containerised web app with a persistent volume and a chosen port, then remove it cleanly in under 5 minutes.",
+      "mistakes": ["Storing important data inside the container instead of a volume.", "Using the latest tag everywhere and being surprised by breaking updates.", "Publishing every container port to the whole network."]
+    },
+    {
+      "id": "compose-stacks", "name": "Docker Compose Stacks", "tier": 2, "requires": ["docker-basics"], "hours": 8,
+      "summary": "Describe whole services in a compose file so apps, databases and settings are reproducible and live in version control.",
+      "steps": ["Write a compose.yaml for a service with its database, using named volumes and an env file for secrets.", "Pin image versions to specific tags and learn docker compose pull and up -d for controlled upgrades.", "Use healthchecks and depends_on so the app waits for its database to be ready.", "Keep your compose files in a git repository with the secrets excluded through a gitignore."],
+      "drills": ["Deploy a three-container stack such as a wiki, a database and a cache from your own compose file.", "Tear the stack down and rebuild it from the repo alone, checking the data survives."],
+      "mastery": "You can rebuild a multi-container service on a fresh host from a git repo and a backup in under 20 minutes.",
+      "mistakes": ["Committing passwords and API keys into the repository.", "Editing running containers by hand so the file no longer matches reality.", "Forgetting restart policies, so services stay down after a reboot."]
+    },
+    {
+      "id": "reverse-proxy", "name": "Reverse Proxy & Local DNS", "tier": 2, "requires": ["compose-stacks"], "hours": 8,
+      "summary": "Reach every service by a friendly name with HTTPS instead of remembering IPs and port numbers.",
+      "steps": ["Run a reverse proxy such as Caddy, Traefik or Nginx Proxy Manager in front of your containers.", "Set up local DNS with Pi-hole, AdGuard Home or your router so names like wiki.home resolve on your LAN.", "Obtain trusted TLS certificates with a DNS challenge on a domain you own, avoiding public port exposure.", "Route three services through the proxy and close their direct ports in the firewall."],
+      "drills": ["Add a fourth service behind the proxy and have it working over HTTPS in under 10 minutes.", "Break a certificate renewal on purpose, then read the proxy logs to find the cause."],
+      "mastery": "You can open five of your services by name over valid HTTPS from any device on your LAN, with no port numbers typed.",
+      "mistakes": ["Forwarding ports on the router to services that should stay internal.", "Using self-signed certificates and clicking through warnings forever.", "Forgetting that DNS records and the proxy config both need updating for a new service."]
+    },
+    {
+      "id": "storage-nas", "name": "Storage & File Shares", "tier": 2, "requires": ["ssh-keys"], "hours": 8,
+      "summary": "Build reliable storage with proper filesystems, redundancy and network shares for the whole household.",
+      "steps": ["Pick a filesystem such as ext4, ZFS or Btrfs and understand what checksums and snapshots give you.", "Mirror two disks or build a small RAID or ZFS pool, and check disk health with smartctl.", "Share folders over SMB for Windows and Mac clients, with separate users and permissions per person.", "Set up automatic snapshots and test restoring a deleted file from one."],
+      "drills": ["Pull one drive from a test mirror and confirm the pool stays online and rebuilds.", "Run a monthly SMART short test and a scrub, writing down the results."],
+      "mastery": "You can show a deleted file recovered from a snapshot and a degraded mirror rebuilt after replacing a drive.",
+      "mistakes": ["Treating RAID as a backup when it only protects against drive failure.", "Mixing worn drives into an array without checking SMART data.", "Giving every user full write access to every share."]
+    },
+    {
+      "id": "first-services", "name": "Self-Host Useful Apps", "tier": 2, "requires": ["compose-stacks"], "hours": 10, "partyTrick": 30,
+      "summary": "Replace cloud subscriptions with services you own, which is why most people start a home lab.",
+      "steps": ["Pick one app from each need: a password manager like Vaultwarden, a media server like Jellyfin and a photo app like Immich.", "Read each project's official documentation for the supported install, ports and the data directories to back up.", "Create separate accounts for family members and test them from a phone on your Wi-Fi.", "Record every service in a single notes file with its URL, version and data location."],
+      "drills": ["Move one real habit, such as saving passwords or playing music, onto your server for 14 days.", "Update each app one at a time and note how long each upgrade takes."],
+      "mastery": "You run at least three self-hosted services that family members use daily without asking you for help.",
+      "mistakes": ["Hosting a password vault without a tested backup.", "Installing a dozen apps before understanding the first three.", "Ignoring release notes before updating."]
+    },
+    {
+      "id": "backups-3-2-1", "name": "Backups That Restore", "tier": 3, "requires": ["storage-nas", "first-services"], "hours": 10,
+      "summary": "Follow the 3-2-1 rule with automatic, encrypted, versioned backups, and prove they restore before you ever need them.",
+      "steps": ["Back up with a deduplicating tool such as restic or BorgBackup, encrypting the repository with a strong passphrase.", "Keep one copy on a second local disk and one offsite, for example a cheap object-storage bucket or a friend's server.", "Schedule backups with systemd timers or cron and send a failure alert to your phone.", "Once a quarter, restore a full service to a spare machine from backup and write down every snag."],
+      "drills": ["Restore a single file, then a whole database dump, then a full container volume, timing each.", "Delete the live data of a test service and rebuild it from backup alone."],
+      "mastery": "You have a documented, scheduled, encrypted offsite backup and a restore test passed within the last 3 months.",
+      "mistakes": ["Never testing a restore, so the first attempt happens during a real disaster.", "Storing the backup passphrase only on the server being backed up.", "Backing up files but not the compose files and configs."]
+    },
+    {
+      "id": "monitoring-alerts", "name": "Monitoring & Alerting", "tier": 3, "requires": ["reverse-proxy", "first-services"], "hours": 8,
+      "summary": "See problems before your family does by graphing resources and alerting on the things that matter.",
+      "steps": ["Install Uptime Kuma to check each service's URL and notify you by push message when one is down.", "Set up Prometheus with node exporter and Grafana to chart CPU, memory, disk and temperature.", "Define alerts for disk over 85 percent, failed backups and expired certificates, avoiding noisy ones.", "Review logs centrally with something light such as Loki or journalctl filters, searching one incident."],
+      "drills": ["Pull the power on one service container and time how long until your phone is alerted.", "Trim your alerts for a week until fewer than 3 false alarms fire."],
+      "mastery": "You get a useful alert within 5 minutes of a real outage and can name the cause from your dashboards and logs.",
+      "mistakes": ["Alerting on everything until you ignore all notifications.", "Running monitoring only on the machine it is meant to watch.", "Leaving dashboards with no thresholds, so nothing tells you what is bad."]
+    },
+    {
+      "id": "vlan-segmentation", "name": "VLANs & Network Segmentation", "tier": 3, "requires": ["reverse-proxy"], "hours": 10,
+      "summary": "Separate servers, trusted devices, guests and smart-home gadgets so one compromise does not expose everything.",
+      "steps": ["Get a managed switch and a router or firewall such as OPNsense or pfSense that supports VLANs.", "Create VLANs for servers, trusted clients, IoT and guests, with tagged and untagged ports set deliberately.", "Write firewall rules that default to deny between VLANs, allowing only specific flows such as clients to the proxy.", "Test from each VLAN with ping and nmap on your own network to confirm what is and is not reachable."],
+      "drills": ["Put an IoT device on its own VLAN and prove it cannot reach your NAS but can still reach the internet.", "Document every inter-VLAN rule with a one-line reason."],
+      "mastery": "You can demonstrate, with scan results from your own network, that an IoT device cannot reach your server VLAN.",
+      "mistakes": ["Locking yourself out while changing the management VLAN.", "Allowing any-to-any rules just to fix one connection problem.", "Scanning networks you do not own or administer."]
+    },
+    {
+      "id": "remote-access", "name": "Secure Remote Access", "tier": 3, "requires": ["reverse-proxy", "ssh-keys"], "hours": 6, "partyTrick": 10,
+      "summary": "Reach your lab from anywhere without exposing it to the whole internet.",
+      "steps": ["Set up a WireGuard VPN or a mesh tool such as Tailscale so your phone and laptop join your home network.", "Understand why port forwarding a service directly is riskier than reaching it through a VPN.", "Enable two-factor authentication on every service that supports it and on the VPN where possible.", "If you must expose something, put it behind the proxy with rate limiting, fail2ban or CrowdSec and keep it patched."],
+      "drills": ["Connect from mobile data and open three internal services, then disconnect and confirm they are unreachable.", "Review your router's forwarded ports and remove every one you cannot justify."],
+      "mastery": "You can reach every internal service from outside the house over the VPN while no service is directly reachable from the internet.",
+      "mistakes": ["Exposing admin panels such as Portainer or the router to the internet.", "Using weak or reused passwords on any internet-facing service.", "Forgetting that a VPN endpoint needs patching too."]
+    },
+    {
+      "id": "infrastructure-as-code", "name": "Automation & Infrastructure as Code", "tier": 4, "requires": ["backups-3-2-1", "monitoring-alerts"], "hours": 20,
+      "summary": "Make the whole lab rebuildable from text files so a dead server is an afternoon of work, not a lost weekend.",
+      "steps": ["Write Ansible playbooks that configure a fresh server: users, SSH hardening, Docker, firewall and your compose stacks.", "Use Terraform or OpenTofu, or a Proxmox cloud-init template, to create virtual machines from code.", "Store everything in git with a CI job that lints the playbooks, and keep secrets in sops or Ansible Vault.", "Run an update playbook weekly in check mode first, then apply, and log the diff."],
+      "drills": ["Wipe a test VM and rebuild it fully with a single playbook command, timing the result.", "Make the playbooks idempotent, running them twice and confirming the second run changes nothing."],
+      "mastery": "You can rebuild your core services onto a bare machine from git and backups in under 60 minutes without manual steps.",
+      "mistakes": ["Fixing things by hand on the server and never updating the code.", "Writing playbooks that are not idempotent.", "Committing unencrypted secrets to a repository."]
+    },
+    {
+      "id": "virtualization-cluster", "name": "Virtualization & High Availability", "tier": 4, "requires": ["vlan-segmentation", "storage-nas"], "hours": 25,
+      "summary": "Run virtual machines and containers on a hypervisor, then go further with clustering, live migration and shared storage.",
+      "steps": ["Install Proxmox VE and create both VMs and LXC containers, learning when each makes sense.", "Add a second or third node and form a cluster, understanding why quorum needs an odd number of votes.", "Use shared or replicated storage such as Ceph or ZFS replication so guests can migrate between nodes.", "Test live migration and automatic failover by powering off a node during a planned window."],
+      "drills": ["Live migrate a running VM between nodes while pinging it, counting dropped packets.", "Simulate a node failure and time how long a protected guest takes to restart elsewhere."],
+      "mastery": "You can lose any one node of your cluster and have protected services back online within 5 minutes without your intervention.",
+      "mistakes": ["Building a two-node cluster without a quorum device.", "Overcommitting memory until the host starts swapping.", "Putting the only copy of backups on the same cluster."]
+    },
+    {
+      "id": "lab-architect", "name": "Documented, Teachable Lab", "tier": 5, "requires": ["infrastructure-as-code", "virtualization-cluster", "remote-access"], "hours": 30, "partyTrick": 30,
+      "summary": "Reach the point where your lab is secure, documented, observable and understood well enough to teach and hand over to others.",
+      "steps": ["Write a runbook covering architecture, network diagrams, recovery order, passwords location and every service's upgrade routine.", "Run a full disaster-recovery exercise, restoring the lab from offsite backup onto different hardware.", "Do a security review: scan your own perimeter, audit users and rotate secrets, then record the findings and fixes.", "Teach a friend or local group to build a basic self-hosted stack, or publish a write-up of your setup with sensitive details removed."],
+      "drills": ["Hand your runbook to a non-expert and see whether they can restart three services using only the document.", "Compare your measured uptime and restore times over 90 days and set targets for the next quarter."],
+      "mastery": "You pass a timed full disaster-recovery rebuild from offsite backup using only your documentation, and someone else can operate the lab from your runbook.",
+      "mistakes": ["Keeping all knowledge in your head so only you can fix anything.", "Letting the lab grow without ever retiring unused services.", "Publishing real IP addresses, hostnames or keys in a public write-up."]
+    }
+  ]
+}

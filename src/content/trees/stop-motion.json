@@ -1,0 +1,117 @@
+{
+  "hobby": "stop-motion",
+  "nodes": [
+    {
+      "id": "first-frames", "name": "Your First Frames", "tier": 1, "requires": [], "hours": 2, "partyTrick": 15,
+      "summary": "Shoot a few seconds of a simple object moving, to learn how still photos become motion.",
+      "steps": ["Install a stop-motion app and mount your phone on a tripod or a stack of books so it cannot shift.", "Set a coin or a clay ball on a plain surface and take a photo, then nudge it 5 mm and take another.", "Repeat for 30 frames and play them back at 10 frames per second.", "Turn on the onion skin overlay so you can see the previous frame while you move the object."],
+      "drills": ["Shoot a 3 second clip of a ball rolling across a table with 30 frames at 10 fps.", "Make a second clip with 15 frames and compare the smoothness."],
+      "mastery": "You can shoot a 3 second clip with a steady camera and an object that moves smoothly with no camera shake.",
+      "mistakes": ["Holding the phone by hand, which makes the picture jump.", "Moving the object by different distances each frame.", "Leaving the phone on auto focus so the picture pulses."]
+    },
+    {
+      "id": "camera-setup", "name": "Camera and Light Setup", "tier": 1, "requires": ["first-frames"], "hours": 3,
+      "summary": "Lock the exposure, focus and lighting so frames match, which prevents flicker, the most common beginner problem.",
+      "steps": ["Switch the camera to manual focus, manual white balance and a fixed exposure and ISO.", "Light the set with two desk lamps with the same bulbs, and block daylight with a curtain.", "Place a small piece of tape marking the tripod feet so you can reset it if it moves.", "Shoot a test of 10 frames with no change and check that brightness is constant."],
+      "drills": ["Shoot 20 frames of a still scene with a lamp on and check for flicker on playback.", "Compare a shot lit by daylight to one with lamps over a 30 minute period."],
+      "mastery": "You shoot 20 frames of a still scene that play back without any change in brightness, colour or focus.",
+      "mistakes": ["Shooting near a window so the light changes while you work.", "Leaving auto exposure on.", "Bumping the tripod mid-shot and not marking the position."]
+    },
+    {
+      "id": "basic-timing", "name": "Frame Rates and Timing", "tier": 1, "requires": ["camera-setup"], "hours": 4,
+      "summary": "Learn how many frames an action needs, on ones and twos, and how spacing creates speed.",
+      "steps": ["Shoot a move on ones (each pose gets 1 frame) at 12 fps and then on twos (each pose gets 2 frames) at 24 fps.", "Move an object 2 mm per frame at the start and 10 mm per frame in the middle to feel acceleration.", "Count out an action aloud to decide how many frames it needs, such as 12 frames for a half second wave.", "Review a clip in the app one frame at a time and fix any jumps."],
+      "drills": ["Animate a ball drop in 18 frames with increasing spacing and compare to a real fall.", "Do a 24 frame ease in and ease out slide of a toy car."],
+      "mastery": "You can animate an object that speeds up and slows down smoothly over 24 frames, with evenly increasing spacing.",
+      "mistakes": ["Moving the object the same distance every frame, so it looks robotic.", "Shooting too few frames so motion is jerky.", "Not counting the frames before starting."]
+    },
+    {
+      "id": "clay-and-lego-basics", "name": "Clay and LEGO Animation", "tier": 1, "requires": ["basic-timing"], "hours": 5, "partyTrick": 20,
+      "summary": "Animate easy materials: oil-based clay shapes that morph, and LEGO figures that hop and turn.",
+      "steps": ["Roll a ball of plasticine and animate it squashing into a flat disc and stretching into a snake.", "Make a LEGO minifigure walk by moving one leg forward 3 mm and swinging the other arm.", "Hold the base with a sticky putty or a poster tack so it does not slide.", "Animate a figure jumping with 2 frames of anticipation, 4 in the air and 2 on landing."],
+      "drills": ["Shoot a 5 second clip of clay changing from a ball to a face in 60 frames.", "Animate a LEGO figure walking 10 steps across a baseplate in 40 frames."],
+      "mastery": "You can animate a clay or LEGO figure through a 5 second action with controlled spacing and no accidental bumps.",
+      "mistakes": ["Over-squashing clay so volume seems to change.", "Letting the figure slide because it is not fixed.", "Touching the set and not resetting the object."]
+    },
+    {
+      "id": "set-building", "name": "Building Sets and Props", "tier": 2, "requires": ["clay-and-lego-basics"], "hours": 12,
+      "summary": "Build tiny sets from foam board, card and craft materials, with scale-appropriate props and solid fixing so nothing moves by accident.",
+      "steps": ["Choose a scale such as 1:12, where 1 inch equals 1 foot, and measure props to match.", "Cut foam core walls with a craft knife and a steel ruler, cutting away from your hand and on a cutting mat.", "Glue pieces with hot glue or tacky glue and paint with acrylic to avoid reflective gloss.", "Make props from card, wire and clay, and fix them to the floor with putty so you can move only what you mean to."],
+      "drills": ["Build a 30 cm by 30 cm room with a window and a door in 3 hours.", "Make 5 props, such as a table, a chair, a lamp, a book and a cup, to scale."],
+      "mastery": "You build a small set with a floor, 3 walls and 5 props that are all at consistent scale and stay put through a 100 frame shoot.",
+      "mistakes": ["Props at different scales so the world looks wrong.", "Using shiny paint that reflects the lamps.", "Cutting towards your hand with a craft knife."]
+    },
+    {
+      "id": "armatures-and-puppets", "name": "Puppets and Armatures", "tier": 2, "requires": ["clay-and-lego-basics"], "hours": 16,
+      "summary": "Build a posable character with a wire armature, so it keeps its pose between frames and can act.",
+      "steps": ["Twist 2 mm aluminium armature wire into a stick figure with arms, legs, spine and head, with loops at the joints.", "Bend the wire with pliers and cut with side cutters, wearing eye protection to avoid flying offcuts.", "Cover the wire with foam, then a layer of plasticine or polymer clay, and add simple clothing.", "Add a nail or a magnet in each foot so the puppet is held down to the set floor."],
+      "drills": ["Make a puppet that can hold 6 different poses without drooping.", "Test the armature by posing it 50 times and note where the joints loosen."],
+      "mastery": "You build a puppet that holds a pose for 10 minutes and can move through 100 frames of a walk without the joints failing.",
+      "mistakes": ["Wire so thin that the limbs droop.", "Skipping foot anchors so the puppet falls over.", "Not wearing eye protection when cutting wire."]
+    },
+    {
+      "id": "walk-and-weight", "name": "Walks, Weight and Arcs", "tier": 2, "requires": ["armatures-and-puppets", "basic-timing"], "hours": 14,
+      "summary": "Make puppets move with believable weight, using walk cycles, arcs and overlapping action.",
+      "steps": ["Plan a walk cycle of 12 frames on twos with contact poses at frames 1 and 7.", "Shift the body weight over the planted foot before you lift the other, and drop the hip slightly on each step.", "Move the head and arms a couple of frames behind the body for overlap.", "Film a person walking and play it back frame by frame as reference."],
+      "drills": ["Animate a puppet walking 6 steps, once at normal speed and once sneaking, in 2 sessions.", "Animate a hop with a squash on landing in 18 frames."],
+      "mastery": "You animate a 6 step walk where the puppet's weight is visible and the feet do not slide.",
+      "mistakes": ["Feet sliding on the floor because the foot moved in the planted frames.", "Moving only the legs and leaving the torso still.", "Skipping reference footage."]
+    },
+    {
+      "id": "lip-sync-and-acting", "name": "Lip Sync and Acting", "tier": 3, "requires": ["walk-and-weight"], "hours": 20,
+      "summary": "Give your characters a voice and feeling, with mouth shapes, eye lines and body language synchronised to a recorded line.",
+      "steps": ["Record a 5 second line of dialogue and break it into frames with free software such as Audacity.", "Make a set of replacement mouths or sculpt shapes for sounds such as A, O, M, E and F.", "Animate the head tilting a few frames before the line begins, to show thinking.", "Add blinks every 3 to 5 seconds and shifts of weight to keep the character alive."],
+      "drills": ["Animate a 5 second line of dialogue with 6 mouth shapes and 2 head movements.", "Show 4 emotions with the same puppet using only the brows and posture."],
+      "mastery": "You deliver a 5 second lip sync shot where the mouth shapes land within 1 frame of the audio and the character feels alive.",
+      "mistakes": ["Opening the mouth on every syllable.", "Never blinking so the character looks dead.", "Not testing the sync against the audio as you go."]
+    },
+    {
+      "id": "lighting-and-camera-moves", "name": "Lighting and Camera Moves", "tier": 3, "requires": ["set-building", "camera-setup"], "hours": 18,
+      "summary": "Light the set with mood and add small camera moves, using a slider or a motion control rig, for a more filmic look.",
+      "steps": ["Light with a key, fill and back light using small LED lamps, with diffusion paper to soften shadows.", "Use coloured gels for mood, such as warm amber for a lamp and blue for the window.", "Move the camera on a small slider by 2 mm each frame for a slow push in over 48 frames.", "Mark each camera position with tape and check for gaps or jitter on playback."],
+      "drills": ["Shoot the same shot lit as day, night and spooky and compare in the edit.", "Create a 4 second slider push in on a set with a smooth, jitter-free move."],
+      "mastery": "You shoot a 4 second shot with a motivated light source and a smooth camera move, with no visible flicker or jitter.",
+      "mistakes": ["Hot lamps too close to the puppet, melting clay or burning fingers.", "Camera move steps of uneven size.", "Lighting that is flat because there is only one lamp."]
+    },
+    {
+      "id": "editing-and-sound", "name": "Editing, Sound and Compositing", "tier": 3, "requires": ["lip-sync-and-acting"], "hours": 16,
+      "summary": "Assemble shots into a film, remove rigs, add sound and music and clean the image for a polished result.",
+      "steps": ["Export frames as an image sequence and import them into a video editor at the right frame rate.", "Cut shots together using action cuts and keep each shot between 2 and 6 seconds.", "Remove rigging wires and flicker by painting out frames or using a deflicker effect.", "Record foley such as footsteps and door sounds, and add a music bed at lower volume under dialogue."],
+      "drills": ["Edit a 30 second sequence from 5 shots and add at least 6 sound effects.", "Remove a support wire from a 20 frame jump using a clone tool."],
+      "mastery": "You deliver a 30 second edited sequence with sound effects, music and no visible rigs or flicker.",
+      "mistakes": ["Editing at the wrong frame rate so the timing changes.", "Using music that drowns the dialogue.", "Leaving the sound until the end and finding it flat."]
+    },
+    {
+      "id": "storyboard-and-script", "name": "Story, Storyboard and Animatic", "tier": 4, "requires": ["editing-and-sound", "lighting-and-camera-moves"], "hours": 20,
+      "summary": "Plan your film before you shoot, since every second of stop motion costs hours. A tight story saves weeks.",
+      "steps": ["Write a one-page story with a character who wants something, an obstacle and an ending, running no more than 2 minutes.", "Draw a storyboard of 20 to 30 panels with camera angle, action and notes about timing.", "Make an animatic by cutting the panels with temp audio, so you can judge pacing before animating.", "Compute the budget: at 24 fps on twos, one second needs 12 frames, and a 2 minute film needs about 1440 frames."],
+      "drills": ["Boards and animatic for a 60 second story completed in a weekend.", "Estimate the shoot time by animating one test second and multiplying."],
+      "mastery": "You deliver an animatic for a 1 to 2 minute film with a realistic shooting schedule, and a viewer can follow the story without narration.",
+      "mistakes": ["Planning a film far too long for your time.", "Skipping the animatic and cutting later.", "Forgetting that each shot needs set-up time as well as animation time."]
+    },
+    {
+      "id": "advanced-techniques", "name": "Replacement, Pixilation and Rigs", "tier": 4, "requires": ["walk-and-weight", "editing-and-sound"], "hours": 24,
+      "summary": "Extend your range with replacement animation, 3D printed faces, pixilation with live actors and rig removal techniques.",
+      "steps": ["Design a set of replacement faces in CAD and 3D print them, or sculpt 12 clay mouths and 6 eyebrows.", "Try pixilation by photographing a person making small moves each frame, moving in 5 cm steps.", "Use a rig arm with a clamp to make a puppet fly and plan to paint it out in editing.", "Use a green screen and keying to place a puppet over a separate background."],
+      "drills": ["Make a replacement face set and use it for a 10 second scene.", "Shoot a 15 second pixilation of yourself sliding across the floor on your back."],
+      "mastery": "You complete a 15 second shot using at least one advanced technique with no visible rig or flicker.",
+      "mistakes": ["Using resin prints with bare hands.", "Not planning the rig removal until after the shoot.", "Letting green screen spill light onto the puppet."]
+    },
+    {
+      "id": "short-film", "name": "Finish a Short Film", "tier": 5, "requires": ["storyboard-and-script", "advanced-techniques"], "hours": 150, "partyTrick": 30,
+      "summary": "Complete a 1 to 3 minute stop motion film with story, puppets, sets, sound and a title, and share it publicly.",
+      "steps": ["Lock the animatic, then build the sets and puppets, and run a one-second test shot for each scene.", "Shoot at a steady rate of 2 to 4 seconds of finished animation per day and log your progress.", "Edit, record sound, grade the colour and add titles, then do a test screening for 5 people.", "Submit to online festivals such as local animation showcases and post the making-of."],
+      "drills": ["Keep a daily shooting log for 30 days, with frame counts and notes.", "Do a test screening and write down where the audience laughed or got lost."],
+      "mastery": "You finish a 1 to 3 minute film with original story and sound, and submit it to at least two festivals or screenings.",
+      "mistakes": ["Starting the film before the sets are finished.", "Burning out by shooting for 12 hours at a time.", "Never finishing because you keep re-shooting shot one."]
+    },
+    {
+      "id": "teach-and-lead", "name": "Teaching and Leading a Crew", "tier": 5, "requires": ["short-film"], "hours": 60,
+      "summary": "Share your skills by running workshops, and lead a small crew on a collaborative film.",
+      "steps": ["Plan a 2 hour workshop where beginners make a 5 second clip with clay and a phone, with a clear checklist.", "Run the workshop with 6 learners and fix the problems you see, such as shaky tripods and flicker.", "Lead a film with 3 other people, assigning roles such as animator, set builder, sound and editor.", "Run a short daily meeting of 10 minutes to review the previous day's shots and plan the next."],
+      "drills": ["Teach a workshop and check that every learner leaves with a playable clip.", "Run a one-week collaborative shoot, tracking each person's frames per day."],
+      "mastery": "You run a workshop where every learner finishes a clip, or you lead a crew to complete a film of 30 seconds or more.",
+      "mistakes": ["Teaching too much theory and not enough shooting.", "Not agreeing on a shared look and scale for a crew.", "Fixing everyone's shots yourself instead of coaching."]
+    }
+  ]
+}

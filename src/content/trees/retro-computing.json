@@ -1,0 +1,125 @@
+{
+  "hobby": "retro-computing",
+  "nodes": [
+    {
+      "id": "pick-a-platform", "name": "Pick a Platform & Emulate It", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Choose one vintage machine family to focus on and try it safely in an emulator before spending money on hardware.",
+      "steps": ["Browse the Commodore 64, ZX Spectrum, Apple II, Amiga and classic Mac, then pick the one whose games or software you actually remember.", "Install a well-known emulator such as VICE for the C64 or Fuse for the Spectrum and load a free, legal homebrew game.", "Read the platform's user manual scans from the Internet Archive so you learn its real boot screen and commands.", "Note the machine's CPU, RAM and video chip in a short cheat sheet you keep beside you."],
+      "drills": ["Boot the emulator 5 times and load a different program each time using only the machine's own commands.", "Write a one-page fact sheet on your chosen platform's CPU, memory map and storage format."],
+      "mastery": "You can load, run and quit three different programs on your chosen emulated machine without looking up the commands.",
+      "mistakes": ["Buying hardware before testing the platform in an emulator.", "Downloading commercial ROMs of unclear legality instead of homebrew or freely licensed software.", "Trying to learn five platforms at once and mastering none."]
+    },
+    {
+      "id": "basic-programming", "name": "Type In Your First BASIC Program", "tier": 1, "requires": ["pick-a-platform"], "hours": 4, "partyTrick": 10,
+      "summary": "Retro machines boot straight into BASIC, so typing a short program is the fastest way to feel how these computers worked.",
+      "steps": ["Learn PRINT, INPUT, GOTO and IF THEN from the manual that came with your machine.", "Type in a short listing from an old magazine scan and run it exactly as printed.", "Change one number or string at a time and predict the result before you press RUN.", "Save the program to a virtual disk or tape image and load it back."],
+      "drills": ["Write a 10 line guessing game that picks a random number from 1 to 100.", "Type in three magazine listings and fix every typo until each one runs."],
+      "mastery": "You can write, save, reload and run a 20 line BASIC program with a loop and user input from memory.",
+      "mistakes": ["Skipping line numbers or leaving a space inside a keyword.", "Forgetting to save before running a program that can crash the machine.", "Copying listings without reading what each line does."]
+    },
+    {
+      "id": "hardware-tour", "name": "Know the Hardware", "tier": 1, "requires": ["pick-a-platform"], "hours": 3,
+      "summary": "Understand what the CPU, RAM, ROM, video chip and storage in a vintage computer actually do and how they connect.",
+      "steps": ["Find a block diagram of your platform and name each chip on it.", "Learn the difference between ROM, RAM and memory-mapped I/O using the memory map.", "Compare storage types: cassette tape, floppy disk, cartridge and early hard drives.", "Look at a real motherboard photo and match each chip to its job."],
+      "drills": ["Label a blank motherboard photo from memory in 10 minutes.", "Explain to a friend in 2 minutes why loading from tape took several minutes."],
+      "mastery": "You can name the CPU, video chip, sound chip and storage format of your platform and say what each one does.",
+      "mistakes": ["Confusing ROM with RAM when reading a memory map.", "Assuming all vintage machines use the same video connector or signal.", "Ignoring the difference between PAL and NTSC regions."]
+    },
+    {
+      "id": "safe-handling", "name": "Safe Handling & Power Basics", "tier": 1, "requires": ["hardware-tour"], "hours": 2,
+      "summary": "Old machines carry old power supplies, aged capacitors and static risk, so safe handling comes before powering anything on.",
+      "steps": ["Never plug in a machine you have just bought until you have inspected the power supply for cracks and swollen parts.", "Use an anti-static wrist strap and work on a wooden or mat surface, never carpet.", "Learn to spot dangerous mains-voltage parts such as old CRT monitors and power bricks, and stay out of them unless trained.", "Keep a labelled box for screws and a phone photo of every connector before you unplug it."],
+      "drills": ["Inspect three photographed power supplies online and list the warning signs on each.", "Take apart and rebuild one old keyboard, photographing every step."],
+      "mastery": "You can state the three checks you do before first power-up and explain why CRT monitors stay sealed.",
+      "mistakes": ["Powering up an old PSU without inspecting it first.", "Opening a CRT monitor, which can hold a lethal charge long after it is unplugged.", "Touching chips without grounding yourself."]
+    },
+    {
+      "id": "sourcing-and-cleaning", "name": "Sourcing & Cleaning Hardware", "tier": 2, "requires": ["safe-handling"], "hours": 6,
+      "summary": "Find a working or repairable machine at a fair price and clean it without destroying labels, plastics or contacts.",
+      "steps": ["Check completed listings and retro forums to learn a fair price for your target machine.", "Ask sellers for a video of the machine booting and for photos of the underside and ports.", "Clean cases with mild soap and a soft brush, and avoid solvents on printed labels.", "Treat yellowed plastic only after reading about retrobright risks, and test on a hidden spot first."],
+      "drills": ["Track prices for your target machine across 10 sold listings to find the median.", "Clean one keyboard fully, key by key, in a single session of about 90 minutes."],
+      "mastery": "You can buy, inspect and clean a vintage machine so it looks tidy and you can say what its condition grade is.",
+      "mistakes": ["Paying for rarity instead of working condition.", "Soaking circuit boards in water or strong solvents.", "Overdoing plastic whitening and leaving uneven patches."]
+    },
+    {
+      "id": "basic-soldering", "name": "Soldering & Desoldering", "tier": 2, "requires": ["safe-handling"], "hours": 8,
+      "summary": "Repairing a vintage board needs clean joints and the ability to remove parts without lifting pads.",
+      "steps": ["Set a temperature-controlled iron to about 350 degrees C and tin the tip before each joint.", "Practise through-hole joints on a scrap board until they look like small shiny cones.", "Use a solder pump or desoldering braid to remove old parts without overheating the pad.", "Always work with ventilation or a fume extractor and wash your hands afterwards."],
+      "drills": ["Make 40 clean through-hole joints on a practice board.", "Desolder and replace 10 resistors on a scrap board without lifting a pad."],
+      "mastery": "You can swap a through-hole component on a spare board and the joint is shiny, concave and electrically sound.",
+      "mistakes": ["Applying solder to the iron instead of the joint.", "Holding the iron on a pad too long and lifting the trace.", "Using lead-free solder at too low a temperature and making cold joints."]
+    },
+    {
+      "id": "multimeter-diagnosis", "name": "Multimeter & Visual Diagnosis", "tier": 2, "requires": ["basic-soldering"], "hours": 8,
+      "summary": "Find faults by looking for obvious damage and then measuring voltages and continuity in a methodical order.",
+      "steps": ["Learn to set a multimeter to DC volts, continuity and resistance, and probe a known good board first.", "Check each power rail against the machine's service manual values.", "Look for leaking capacitors, corroded battery areas and broken traces under magnification.", "Write down every reading in a repair log so you can compare after each fix."],
+      "drills": ["Measure and log all supply rails on a working board three times on different days.", "Trace one signal from the keyboard connector to its chip using continuity mode."],
+      "mastery": "You can check every power rail on your machine against the manual and say which one is wrong from the readings.",
+      "mistakes": ["Measuring resistance on a board that is powered on.", "Guessing at the fault instead of measuring rails first.", "Not writing readings down, then forgetting what changed."]
+    },
+    {
+      "id": "assembly-language", "name": "Learn the CPU in Assembly", "tier": 2, "requires": ["basic-programming", "hardware-tour"], "hours": 14,
+      "summary": "Writing assembly for the actual chip teaches you how every game and demo got its speed.",
+      "steps": ["Pick the right assembler for your CPU, such as ACME or Kick Assembler for the 6502 family.", "Learn registers, addressing modes, flags and branching using a free tutorial for your chip.", "Write a program that changes the border colour or puts a character on screen directly in video memory.", "Use the emulator's monitor to step through the code instruction by instruction."],
+      "drills": ["Write a loop that fills the whole screen with a character and colour in under 20 instructions.", "Single-step 50 instructions in the emulator monitor and predict each register value first."],
+      "mastery": "You can write and run an assembly routine that draws to the screen and returns cleanly to BASIC.",
+      "mistakes": ["Ignoring the processor status flags and branching on the wrong result.", "Overwriting memory the ROM needs.", "Not commenting the code, then losing the plot after a week."]
+    },
+    {
+      "id": "storage-and-transfer", "name": "Storage, Floppies & File Transfer", "tier": 2, "requires": ["sourcing-and-cleaning"], "hours": 6,
+      "summary": "Moving data between modern PCs and old machines needs the right media tools and care with magnetic disks.",
+      "steps": ["Learn your platform's disk format and the common modern replacements such as SD-card disk emulators.", "Use a tool like a Gotek or SD2IEC to run disk images from a card.", "Make a read-only backup image of every original disk before you try to load it.", "Keep original media away from magnets and heat."],
+      "drills": ["Make a verified image of 5 original disks and check each one by loading it in the emulator.", "Transfer a file from a PC to the real machine using a serial cable or disk emulator."],
+      "mastery": "You can move a file from a modern computer to your vintage machine and back, and have a backup of every original disk you own.",
+      "mistakes": ["Loading unbacked-up original disks repeatedly.", "Forgetting to match the disk format and density.", "Storing floppies next to speakers or magnets."]
+    },
+    {
+      "id": "capacitor-recap", "name": "Recapping & Component Replacement", "tier": 3, "requires": ["multimeter-diagnosis", "storage-and-transfer"], "hours": 14,
+      "summary": "Electrolytic capacitors in old boards leak and fail, and a careful recap is the most common restoration job.",
+      "steps": ["Identify every electrolytic capacitor, noting value, voltage rating and polarity before removing any.", "Order quality replacements with a matching or higher voltage rating and the same capacitance.", "Remove old parts without lifting pads, clean the area with isopropyl alcohol, and fit new parts with correct polarity.", "Power up with a current-limited supply and recheck every rail."],
+      "drills": ["Recap a spare or cheap board of at least 10 capacitors, photographing each position first.", "Compare supply ripple before and after the recap with a scope or the manual's test values."],
+      "mastery": "You can recap a complete board with correct values and polarity, and the machine boots and runs stable.",
+      "mistakes": ["Fitting a capacitor backwards.", "Using a voltage rating lower than the original.", "Leaving leaked electrolyte on the board, which keeps corroding traces."]
+    },
+    {
+      "id": "demo-and-game-coding", "name": "Write a Small Game or Demo", "tier": 3, "requires": ["assembly-language"], "hours": 25, "partyTrick": 30,
+      "summary": "Combine BASIC and assembly to build a playable game or scrolling demo that really runs on the real hardware.",
+      "steps": ["Plan a small scope such as a single-screen shooter or a scrolling text demo.", "Learn your platform's sprites, raster interrupts and sound chip registers.", "Build the game loop in assembly and test it frame by frame in the emulator.", "Run the finished build on real hardware and fix timing differences."],
+      "drills": ["Make a sprite move with joystick input at a steady 50 or 60 frames per second.", "Add one sound effect using direct sound chip registers."],
+      "mastery": "You can play a finished game you wrote on real hardware from a disk or tape, start to end, without a crash.",
+      "mistakes": ["Planning a game too large to finish.", "Testing only in the emulator and missing real hardware timing.", "Ignoring PAL versus NTSC speed differences."]
+    },
+    {
+      "id": "network-and-modern-hardware", "name": "Modern Add-ons & Networking", "tier": 3, "requires": ["storage-and-transfer", "capacitor-recap"], "hours": 12,
+      "summary": "Modern add-ons such as flash cartridges, WiFi modems and RGB video upgrades let a vintage computer live in a modern setup.",
+      "steps": ["Choose an upgrade that does not damage the original board, such as a cartridge-port flash device.", "Set up a WiFi or serial modem so the machine can reach a retro bulletin board.", "Add an upscaler or RGB cable so the picture is sharp on a modern TV.", "Document the setup so you can undo every modification."],
+      "drills": ["Connect to one retro bulletin board and download a file to the real machine.", "Compare composite, S-Video and RGB output on the same game and note the differences."],
+      "mastery": "You can run your machine with a modern display and storage setup that is fully reversible.",
+      "mistakes": ["Soldering permanent mods onto a rare board.", "Feeding a modern TV the wrong analogue signal.", "Skipping documentation and forgetting how to restore the original state."]
+    },
+    {
+      "id": "advanced-board-repair", "name": "Advanced Board Repair", "tier": 4, "requires": ["capacitor-recap", "multimeter-diagnosis"], "hours": 40,
+      "summary": "When a machine shows a black screen or garbled output, you diagnose individual chips, buses and clocks with a logic probe and oscilloscope.",
+      "steps": ["Learn the machine's schematics and how the clock, reset and bus lines are meant to behave.", "Use a logic probe or scope to check the CPU clock, reset pulse and address lines.", "Use a ROM and RAM tester or a diagnostic cartridge to isolate bad chips.", "Socket the suspect chip, replace it from a donor board, and confirm the fix over a full test run."],
+      "drills": ["Scope the clock and reset lines on a working machine and keep the traces as reference.", "Deliberately fault a spare board by lifting one pin on a RAM chip and then diagnose and fix it from symptoms alone."],
+      "mastery": "You can diagnose and repair a machine showing a dead-screen or crash fault in under a weekend using schematics and test gear.",
+      "mistakes": ["Replacing chips at random without checking the clock first.", "Pulling soldered chips without sockets, risking the board.", "Misreading a scope trace because of a poor probe ground."]
+    },
+    {
+      "id": "preservation-and-archiving", "name": "Preservation & Archiving", "tier": 4, "requires": ["storage-and-transfer", "demo-and-game-coding"], "hours": 30,
+      "summary": "Preserving software and hardware knowledge means imaging media correctly, documenting it and sharing it with the community legally.",
+      "steps": ["Learn flux-level imaging tools such as Greaseweazle for copy-protected disks.", "Keep checksums and metadata for every image, with notes on the source and condition.", "Contribute documentation, scans or fixes to community projects and archives.", "Respect copyright by sharing only material you have the right to share."],
+      "drills": ["Make a flux image of a damaged disk and compare it with a standard image.", "Write a one-page repair guide for a fault you fixed and post it to a community forum."],
+      "mastery": "You have contributed a verified disk image or repair guide that others in the retro community use.",
+      "mistakes": ["Using destructive tools on a rare original.", "Sharing commercial software without permission.", "Failing to record where an image came from."]
+    },
+    {
+      "id": "retro-community-leader", "name": "Teach, Show & Build the Community", "tier": 5, "requires": ["advanced-board-repair", "preservation-and-archiving"], "hours": 60, "partyTrick": 45,
+      "summary": "Mastery is passing the hobby on: presenting at shows, running repair clinics and building new hardware or software for old machines.",
+      "steps": ["Prepare a live demo of a restored machine and its software for a retro computing meet or show.", "Run a hands-on soldering or repair clinic for newcomers, using spare machines.", "Publish a documented original project, such as a new game, a hardware expansion or a repair series.", "Mentor a beginner through their first full restoration and review their results."],
+      "drills": ["Give a 20 minute talk or demo to a local club or online group.", "Document a full project in a write-up with photos, schematics and source code."],
+      "mastery": "You have presented at a retro event or run a clinic, and published an original project that others have used.",
+      "mistakes": ["Presenting a machine that has not been tested end to end.", "Teaching repairs without teaching the safety steps first.", "Keeping all your knowledge private instead of documenting it."]
+    }
+  ]
+}

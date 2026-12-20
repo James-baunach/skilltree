@@ -1,0 +1,125 @@
+{
+  "hobby": "game-modding",
+  "nodes": [
+    {
+      "id": "pick-moddable-game", "name": "Choosing a Moddable Game", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Some games welcome modders with official tools and active communities. Picking one with good support saves you weeks of frustration.",
+      "steps": ["List two or three games you love that have an official editor, Steam Workshop support or a large community on Nexus Mods.", "Read the game's modding wiki or pinned forum guide to see which tools the community actually uses.", "Check the end-user licence for rules on redistribution, paid mods and use of game assets.", "Pick one game and commit to it for your first ten hours so you do not spread yourself thin."],
+      "drills": ["Browse 10 popular mods for your chosen game and write down what each one changes and what tool likely built it.", "Find the three most-asked beginner questions on the game's modding forum and read their answers."],
+      "mastery": "You can name the official or community tools for your chosen game and explain which file types they edit.",
+      "mistakes": ["Choosing a game with no modding scene because it is your favourite.", "Ignoring the licence and redistributing copyrighted assets.", "Starting with a huge, heavily scripted game before learning the basics."]
+    },
+    {
+      "id": "install-and-manage-mods", "name": "Installing and Managing Mods", "tier": 1, "requires": ["pick-moddable-game"], "hours": 3,
+      "summary": "Before you build mods, learn to run them safely. A mod manager keeps your game folder clean and your saves recoverable.",
+      "steps": ["Install a mod manager such as Vortex or Mod Organizer 2, or the game's built-in Workshop subscription system.", "Back up your save files and a clean copy of the game's data folder before adding anything.", "Install three small mods, one at a time, launching the game after each to confirm it still works.", "Read each mod's page for requirements, load order notes and known conflicts."],
+      "drills": ["Install 5 mods, then disable them one by one to find which one changes a chosen feature.", "Deliberately break your setup with a conflicting pair, then recover from your backup in under 15 minutes."],
+      "mastery": "You can install, disable and fully remove a mod without leaving stray files, and restore a clean game from backup.",
+      "mistakes": ["Installing twenty mods at once so you cannot find the crash cause.", "Skipping backups before touching save games.", "Downloading mods from random re-upload sites that may carry malware."]
+    },
+    {
+      "id": "game-file-structure", "name": "Reading Game Files", "tier": 1, "requires": ["install-and-manage-mods"], "hours": 4,
+      "summary": "Games store data in archives, config files, tables and scripts. Knowing where things live is the map you use for every later mod.",
+      "steps": ["Open the game folder and identify the data, config and save directories and which files are archives.", "Use an unpacker or the game's own extractor to view assets, and open text formats like INI, XML or JSON in a code editor.", "Look up the game's file format documentation on the community wiki.", "Make a copy of one config file, change a value such as a damage number, and see it take effect in game."],
+      "drills": ["Change 5 simple values in config files, one at a time, and record the in-game effect of each.", "Extract one full archive and sort its contents into a folder map of textures, meshes, sounds and data."],
+      "mastery": "You can locate any named item's definition in the game files within 5 minutes and change one stat safely.",
+      "mistakes": ["Editing the original files instead of a copy or an override folder.", "Using a word processor that adds hidden formatting to config files.", "Changing several values at once, then not knowing which one caused a crash."]
+    },
+    {
+      "id": "official-editor-basics", "name": "Using the Official Editor", "tier": 1, "requires": ["game-file-structure"], "hours": 6,
+      "summary": "Tools like the Creation Kit, Hammer or a Workshop tool let you build content without code. Your first edits here teach the data model of the whole game.",
+      "steps": ["Install the editor and follow the official or community getting-started tutorial from start to finish.", "Open an existing item, such as a sword or a weapon, and duplicate it under a new ID rather than editing the original.", "Change its name, stats and model, save as a plugin or addon, and launch the game to test.", "Learn how the editor reports errors and how to read its log."],
+      "drills": ["Create 3 new items from scratch in the editor and spawn each one in game with the console.", "Rebuild a tiny existing mod from a tutorial without looking, then compare your version to the original."],
+      "mastery": "You can create a new item, load it through a separate plugin file and spawn it in game with no errors in the log.",
+      "mistakes": ["Overwriting vanilla records instead of making new ones, which breaks compatibility.", "Leaving the editor's default test cell edits in your release.", "Skipping the log, then guessing why a mod fails."]
+    },
+    {
+      "id": "mod-scoping", "name": "Scoping a Mod", "tier": 2, "requires": ["official-editor-basics"], "hours": 3,
+      "summary": "Most abandoned mods died of overreach. A one-sentence goal and a short feature list keep you shipping.",
+      "steps": ["Write one sentence describing what your mod changes and who will enjoy it.", "Search the existing mods list to check it has not already been done well and to find gaps.", "Split the idea into a minimum release and a later wishlist, and finish the minimum first.", "Estimate hours per feature and cut anything over 10 hours from version one."],
+      "drills": ["Scope three mod ideas on paper, each with a one-sentence goal and a 5-item feature list.", "Choose one and write a 10-step build plan with an hour estimate per step."],
+      "mastery": "You can describe a mod in one sentence and show a feature list you can realistically finish within 20 hours.",
+      "mistakes": ["Planning a total conversion as your first project.", "Adding features mid-build without removing any.", "Never checking whether the idea already exists."]
+    },
+    {
+      "id": "version-control-backups", "name": "Version Control for Mods", "tier": 2, "requires": ["official-editor-basics"], "hours": 4,
+      "summary": "Binary plugins and asset folders are fragile. Git and dated backups let you undo a bad day of work in seconds.",
+      "steps": ["Install Git and create a repository in your mod's source folder with a sensible .gitignore.", "Commit after each working feature with a message that says what changed.", "Learn to tag a commit for each release and to revert a single file.", "Keep large binary assets, such as textures, on a separate backup drive or with Git LFS."],
+      "drills": ["Make 10 small commits on a test mod, then revert to commit 3 and verify the mod still loads.", "Break something on purpose and restore it from history within 5 minutes."],
+      "mastery": "You can restore your mod to any earlier release tag and explain what changed between two versions.",
+      "mistakes": ["Committing the entire game directory.", "One giant commit with the message 'stuff'.", "Keeping the only copy of your work on the test install."]
+    },
+    {
+      "id": "texture-and-asset-swaps", "name": "Textures and Asset Swaps", "tier": 2, "requires": ["game-file-structure"], "hours": 6,
+      "summary": "Retextures and sound swaps are the gentlest way to make something visibly new. They teach you the formats and compression the game expects.",
+      "steps": ["Extract a texture and open it in GIMP, Krita or Photoshop with a DDS plugin.", "Edit the colour or pattern while keeping the original resolution and alpha channel.", "Export with the compression the game uses, such as BC1 or BC7, and generate mipmaps.", "Place it in the override path and test it in game under different lighting."],
+      "drills": ["Retexture 3 items, one clothing, one weapon and one environment piece, and screenshot each in game.", "Swap a sound effect with a 44.1 kHz file, matching length and loudness within a few decibels."],
+      "mastery": "You can replace a texture and a sound in game with no stretching, black surfaces or clipping.",
+      "mistakes": ["Exporting with the wrong compression so textures turn black or blocky.", "Forgetting mipmaps, which causes shimmering at a distance.", "Resizing to non-power-of-two dimensions the engine rejects."]
+    },
+    {
+      "id": "basic-scripting", "name": "Scripting the Game Logic", "tier": 2, "requires": ["official-editor-basics", "mod-scoping"], "hours": 8,
+      "summary": "Scripts add behaviour: a perk that triggers on a kill, a door that opens with a key. Start with the game's own scripting language and keep each script tiny.",
+      "steps": ["Learn the language the game uses, such as Papyrus, Lua, C# or a visual scripting graph, through the official reference.", "Attach a short script to an object that prints a message when it is activated.", "Add variables, conditions and events, such as OnActivate or OnHit.", "Use the log or debug output to trace a bug, then fix it."],
+      "drills": ["Write 5 small scripts: a counter, a timed spawn, a conditional door, a damage buff and a toggle.", "Intentionally introduce a bug into each, then find it using only the log."],
+      "mastery": "You can write and debug a script that responds to a game event and changes game state reliably across 20 test runs.",
+      "mistakes": ["Running heavy loops on every frame, which tanks performance.", "Copying scripts without understanding the events that trigger them.", "Not checking for null objects before using them."]
+    },
+    {
+      "id": "level-and-world-editing", "name": "Building Maps and Worlds", "tier": 3, "requires": ["basic-scripting", "texture-and-asset-swaps"], "hours": 12,
+      "summary": "Good spaces guide the player without telling them. Learn the editor's placement, lighting and navigation tools to build a place worth exploring.",
+      "steps": ["Block out the space with simple shapes and walk it in game to check the scale and pacing.", "Replace the blockout with proper meshes, snapping to grid, and place clutter to tell a story.", "Add lighting, baked or dynamic, and fix dark corners and shadow glitches.", "Generate navigation data so NPCs can path through the area, then test every route."],
+      "drills": ["Build a 3-room dungeon with one key, one locked door and one secret, and playtest it end to end.", "Have two friends play it silently while you note where they get lost, then revise twice."],
+      "mastery": "You can ship a compact map where a first-time tester finds the main goal in under 10 minutes without a guide.",
+      "mistakes": ["Detailing a room before testing its layout.", "Placing so many objects that the framerate drops.", "Forgetting navmesh, so followers get stuck on your doors."]
+    },
+    {
+      "id": "custom-models-pipeline", "name": "Custom Models and Rigging", "tier": 3, "requires": ["texture-and-asset-swaps"], "hours": 14,
+      "summary": "Making your own meshes means working in Blender, then exporting to the exact skeleton, scale and format the engine demands.",
+      "steps": ["Model a simple prop in Blender at the real in-game scale, using clean quad topology.", "UV unwrap it and bake normal and ambient occlusion maps from a higher-detail version.", "For armour or weapons, weight paint to the game's skeleton and test the poses.", "Export with the community plugin and settings for your game, then check collision and LOD."],
+      "drills": ["Make 3 props of rising complexity and import each one successfully into the game.", "Rig one armour piece and test it against 5 different animations for clipping."],
+      "mastery": "You can bring a custom, textured and correctly scaled model into the game with collision and no visible seams.",
+      "mistakes": ["Exporting at the wrong scale or with unapplied transforms.", "Using triangle counts far above the game's own assets.", "Skipping UV padding so texture seams appear."]
+    },
+    {
+      "id": "compat-and-load-order", "name": "Compatibility and Load Order", "tier": 3, "requires": ["version-control-backups", "basic-scripting"], "hours": 8,
+      "summary": "Your mod will run beside hundreds of others. Conflict resolution, patches and clean records decide whether people can use it.",
+      "steps": ["Use a tool such as xEdit or the mod manager's conflict view to find records two mods both change.", "Clean your plugin of accidental edits, and make a patch rather than overriding another author's work.", "Test your mod with the 20 most popular mods for the game and note conflicts.", "Document any requirements, patches and load order position on your mod page."],
+      "drills": ["Build a 30-mod list, deliberately create a conflict with your mod, and write a working compatibility patch.", "Run a clean-up pass on your plugin and compare record counts before and after."],
+      "mastery": "You can run your mod beside 50 popular mods with no crashes in a 2-hour play session and a documented patch list.",
+      "mistakes": ["Editing vanilla records globally, so you break other mods.", "Assuming a conflict is the other author's fault and not testing.", "Releasing with dirty edits that you never cleaned."]
+    },
+    {
+      "id": "release-and-community", "name": "Releasing and Supporting a Mod", "tier": 4, "requires": ["level-and-world-editing", "compat-and-load-order"], "hours": 10,
+      "summary": "A release is a product: clear page, screenshots, changelog and a bug tracker. How you support the mod decides whether anyone keeps using it.",
+      "steps": ["Write a mod page with a clear feature list, install steps, requirements, permissions and credits for any assets.", "Capture 5 or more clean screenshots and a short trailer showing the main features.", "Publish on Nexus Mods, Workshop or ModDB with a changelog and a version number scheme such as 1.0.0.", "Triage bug reports within a week, reproduce them, and release dated fixes."],
+      "drills": ["Do a closed beta with 5 testers and collect structured feedback before launch.", "Write a changelog and a FAQ answering the first 10 questions you expect."],
+      "mastery": "You have published a mod with at least 3 versions and responded to every bug report with a fix or a clear reply.",
+      "mistakes": ["Releasing with no screenshots or install instructions.", "Ignoring bug reports until commenters turn hostile.", "Using someone else's assets without permission or credit."]
+    },
+    {
+      "id": "script-extenders-and-native-tools", "name": "Script Extenders and Native Code", "tier": 4, "requires": ["basic-scripting", "compat-and-load-order"], "hours": 20,
+      "summary": "When the built-in scripting hits a wall, community frameworks and native plugins unlock new features. This is advanced and risky territory.",
+      "steps": ["Install the community extender for your game, such as SKSE, F4SE or a BepInEx or Harmony framework.", "Write a small plugin in C++ or C# that hooks one function and logs its arguments.", "Learn to use a debugger and read a crash log to find the faulting address.", "Version your plugin against game updates and publish source for transparency."],
+      "drills": ["Hook 3 different game events and log the data to a file, confirming values against in-game behaviour.", "Reproduce a crash on purpose and fix it using only the crash log and debugger."],
+      "mastery": "You can ship a native plugin that survives a game update with only a recompile and has no crashes across a 5-hour test.",
+      "mistakes": ["Hardcoding memory offsets that break each patch.", "Skipping crash logs and guessing the cause.", "Distributing binaries with no source or safety explanation."]
+    },
+    {
+      "id": "total-conversion-project", "name": "Leading a Large Mod Project", "tier": 5, "requires": ["release-and-community", "script-extenders-and-native-tools"], "hours": 120,
+      "summary": "Quest packs, total conversions and overhauls need a team, a schedule and a design bible. This is where modding becomes project management and game design at once.",
+      "steps": ["Write a design document covering story, systems, art style and a milestone plan with dates.", "Recruit and brief writers, artists and voice actors with clear asset specs and credit terms.", "Run weekly builds, a shared bug tracker and a playtest every milestone.", "Plan for the game's patch cycle, and set a clear feature freeze before release."],
+      "drills": ["Run a 4-week sprint with a 3-person team and deliver a playable vertical slice.", "Hold two outside playtests of 5 players each and revise from their recorded sessions."],
+      "mastery": "You have released a large mod with a team, a documented roadmap and at least 1,000 downloads or a community award.",
+      "mistakes": ["Starting without a design document or milestone plan.", "Letting the scope grow while the team shrinks.", "Skipping voice and writing rights, leading to a takedown later."]
+    },
+    {
+      "id": "mentoring-modders", "name": "Teaching and Open Tools", "tier": 5, "requires": ["release-and-community", "script-extenders-and-native-tools"], "hours": 40,
+      "summary": "The scene survives on tutorials, shared tools and documented formats. Contributing back is the mark of a master modder.",
+      "steps": ["Write a full beginner tutorial or video series covering one workflow from empty folder to working mod.", "Document a file format or API you reverse engineered, with example code and test files.", "Publish a reusable tool or open source resource under a clear licence.", "Answer questions on forums and review other people's mods constructively."],
+      "drills": ["Teach 3 newcomers to ship their first mod, noting where each of them gets stuck.", "Update your tutorials after each game patch for the next 3 months."],
+      "mastery": "You have published a tutorial or tool others rely on and helped at least 3 newcomers release their first mod.",
+      "mistakes": ["Writing tutorials that skip the setup steps you now take for granted.", "Publishing a tool with no licence or documentation.", "Letting guides rot after a game update."]
+    }
+  ]
+}

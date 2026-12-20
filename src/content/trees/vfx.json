@@ -1,0 +1,117 @@
+{
+  "hobby": "vfx",
+  "nodes": [
+    {
+      "id": "shoot-for-vfx", "name": "Shooting Plates for VFX", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Good effects start on set. Learn to shoot clean, locked-off plates with the metadata a compositor needs later.",
+      "steps": ["Shoot on a tripod with the camera locked off, using a fixed shutter of 1/48 or 1/50 and a constant frame rate.", "Photograph a grey ball and a colour chart at the start of each setup so lighting can be matched later.", "Record lens, focal length, camera height and distance to subject in a simple shot log.", "Shoot 10 seconds of clean plate with nobody in frame for every setup that will need cleanup."],
+      "drills": ["Shoot five locked-off plates with a clean pass each and a complete shot log.", "Film the same scene at 24 fps with a 1/48 shutter and again at 1/500, and compare motion blur."],
+      "mastery": "You deliver five plates, each with a clean pass, grey ball reference and a complete lens and height log.",
+      "mistakes": ["Leaving autofocus or auto exposure on so values drift mid shot.", "Skipping the clean plate and paying for it in rotoscoping later.", "Forgetting to record the lens, which makes camera solves much harder."]
+    },
+    {
+      "id": "nle-basics-compositing", "name": "Layers, Masks and Merge Basics", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Understand how compositing software stacks images using alpha channels, blend modes and the over operation.",
+      "steps": ["Install a compositor such as DaVinci Resolve Fusion, Nuke Non-Commercial or After Effects and build a simple node or layer stack.", "Place a cut-out subject over a background using an alpha channel and the Over operation.", "Learn premultiplied versus straight alpha and why a dark or bright fringe appears around edges.", "Animate position, scale and rotation with keyframes and preview with RAM cache at full resolution."],
+      "drills": ["Composite a PNG with transparency over three different backgrounds and fix any edge fringing.", "Rebuild a simple lower-third from five layers, naming every node or layer clearly."],
+      "mastery": "You can composite a cut-out onto a new background with no visible edge fringe, and explain premultiplication aloud.",
+      "mistakes": ["Colour correcting a premultiplied image without unpremultiplying first.", "Leaving layers and nodes unnamed so the project becomes unreadable.", "Working in a compressed preview resolution and missing edge problems."]
+    },
+    {
+      "id": "greenscreen-keying", "name": "Green Screen Keying", "tier": 1, "requires": ["nle-basics-compositing"], "hours": 8, "partyTrick": 20,
+      "summary": "Pull a clean matte from green or blue screen footage and place the subject convincingly in a new world.",
+      "steps": ["Shoot or download a green screen clip lit evenly, with the subject at least two metres from the screen.", "Apply a keyer such as Primatte, Keylight or Ultra Key and sample the screen colour.", "Tune the core and edge mattes separately, using a garbage matte to remove stands and lights.", "Despill the foreground so green no longer tints hair and skin, then add a light wrap from the background."],
+      "drills": ["Key three different green screen clips and save the best matte of each as an alpha view.", "Key one clip with hair detail and compare a single-pass key against a core plus edge two-pass key."],
+      "mastery": "You key a shot with wispy hair so that the alpha shows no holes and no green spill is visible at full resolution.",
+      "mistakes": ["Pushing the key so hard that edges turn to jagged cut-outs.", "Skipping despill and leaving green on skin tones.", "Using one setting for the whole shot when lighting changes across the frame."]
+    },
+    {
+      "id": "colour-matching", "name": "Colour and Light Matching", "tier": 1, "requires": ["nle-basics-compositing"], "hours": 6,
+      "summary": "Make an added element feel like it was in the original shot by matching black points, white points, contrast and colour cast.",
+      "steps": ["Pick a foreground element and background plate with clearly different lighting.", "Match black and white points first, using scopes such as the waveform and RGB parade.", "Match midtone colour balance with gain, gamma and lift controls, then match contrast and saturation.", "Add grain and slight blur matching the plate sharpness so the element does not look pasted on."],
+      "drills": ["Match five different stock cut-outs into one environment image, checking each on the parade scope.", "Flip your result back and forth against the original plate for ten seconds each to judge the difference."],
+      "mastery": "A viewer who has not seen the process cannot pick the added element out of the shot in a three-person blind test.",
+      "mistakes": ["Matching by eye on an uncalibrated monitor and never opening the scopes.", "Forgetting grain, so the element looks cleaner than the plate.", "Matching only highlights and leaving crushed or lifted blacks."]
+    },
+    {
+      "id": "rotoscoping", "name": "Rotoscoping and Cleanup", "tier": 2, "requires": ["greenscreen-keying"], "hours": 14,
+      "summary": "Isolate subjects by hand with animated shapes, and remove unwanted objects from a shot with paint and patching.",
+      "steps": ["Use bezier or B-spline shapes and key the outline on a few well chosen frames, then bisect the in-between frames.", "Split a person into several shapes, such as body, arm and hand, so each moves with simple motion.", "Add a soft edge only where motion blur or hair requires it, keeping hard edges elsewhere.", "Remove a wire, mark or sign by cloning from a clean frame using a patch tracked to the shot."],
+      "drills": ["Roto a walking person over 100 frames using no more than four shapes per limb.", "Remove a rig or microphone from a 5 second shot using a clean plate patch."],
+      "mastery": "You roto 100 frames of a moving person with a clean edge that holds when flicked to a contrasting background at full resolution.",
+      "mistakes": ["Keyframing every frame and getting edge jitter.", "Using one huge shape for a whole body so it is impossible to fix.", "Cloning in a repeated pattern that the eye catches immediately."]
+    },
+    {
+      "id": "2d-tracking", "name": "2D Tracking and Stabilising", "tier": 2, "requires": ["nle-basics-compositing"], "hours": 10,
+      "summary": "Follow points in the frame to lock a screen replacement, sign or stabilised shot to real motion.",
+      "steps": ["Choose a high contrast, well defined feature that remains visible and track it with a pattern and search box.", "Use a four-point corner pin track to replace a phone screen or billboard in a moving shot.", "Refine drifting tracks by adjusting pattern boxes and keyframing the offset where the track slips.", "Use the same data to stabilise a shaky shot, then reapply the shake to a layer sitting on top of it."],
+      "drills": ["Replace the screen of a handheld phone in a 10 second clip with a corner pin track.", "Stabilise a 15 second handheld clip and then reintroduce 50 percent of the original motion."],
+      "mastery": "You corner pin a graphic to a handheld surface for 10 seconds with no visible slide at full resolution.",
+      "mistakes": ["Tracking a feature that rotates or goes behind an object.", "Using a pattern box too small so it jumps to a similar feature.", "Accepting an auto track without scrubbing the result frame by frame."]
+    },
+    {
+      "id": "motion-blur-lens", "name": "Lens Effects and Integration Details", "tier": 2, "requires": ["colour-matching"], "hours": 8,
+      "summary": "Add the small optical details that sell an effect, such as motion blur, depth of field, grain, lens distortion and chromatic aberration.",
+      "steps": ["Undistort a lens-warped plate, apply your effect and then redistort to match the original lens.", "Add motion blur that matches the 180 degree shutter angle of the plate, with a vector or transform blur.", "Match depth of field with a defocus on elements that are in front of or behind the focal plane.", "Add subtle chromatic aberration, vignette and film grain at the very end of the comp."],
+      "drills": ["Take a flat CG element and integrate it into a plate using only lens effects, adjusting each for five minutes.", "Create a before-and-after breakdown with each lens effect toggled on one at a time."],
+      "mastery": "You can integrate a clean element so well that, side by side with the plate, only a close frame by frame check reveals it.",
+      "mistakes": ["Adding motion blur at the wrong shutter angle so the element swims.", "Stacking too much chromatic aberration so the whole shot looks cheap.", "Applying grain before compositing rather than over the final image."]
+    },
+    {
+      "id": "3d-basics-for-vfx", "name": "3D Basics and CG Rendering", "tier": 2, "requires": ["colour-matching"], "hours": 20,
+      "summary": "Model simple props, light them and render with passes so a compositor can control each part of the image.",
+      "steps": ["Learn Blender basics: model a simple prop, apply PBR materials and set up an HDRI light.", "Render with separate passes such as diffuse, specular, shadow, ambient occlusion and a cryptomatte for object IDs.", "Export in OpenEXR with a linear colour space so values above 1.0 are preserved.", "Rebuild the beauty in your compositor by adding passes together and verify it matches the single render."],
+      "drills": ["Render a simple object with five passes and rebuild the beauty to match a reference within 1 percent difference.", "Light the same object with three HDRIs and note how each changes the specular pass."],
+      "mastery": "You deliver a multi-pass EXR render and rebuild the beauty in the compositor with an identical result in the difference view.",
+      "mistakes": ["Rendering to 8-bit PNG and losing highlight data.", "Ignoring colour management so the render looks different in the compositor.", "Over-modelling detail that the lens will never show."]
+    },
+    {
+      "id": "camera-tracking-3d", "name": "3D Camera Tracking and Set Extensions", "tier": 3, "requires": ["2d-tracking", "3d-basics-for-vfx"], "hours": 24, "partyTrick": 30,
+      "summary": "Solve the real camera movement so 3D objects and projected matte paintings sit in a shot with correct parallax.",
+      "steps": ["Track 50 or more features across the shot in SynthEyes, PFTrack, Nuke or Blender, avoiding moving objects.", "Enter the sensor size and lens focal length, then solve and reject tracks with errors above 1 pixel.", "Set the ground plane, origin and scale using a known real-world distance from your shot log.", "Project a matte painting onto simple geometry for a set extension and check the parallax in motion."],
+      "drills": ["Solve three handheld shots and keep the solve error below 0.7 pixels on each.", "Place a CG cube on the floor of each shot and check it stays locked for the whole clip."],
+      "mastery": "You solve a handheld shot to under 1 pixel average error and add a CG object that holds with no slide through the full take.",
+      "mistakes": ["Leaving trackers on moving people or reflections.", "Guessing the focal length rather than reading it from the lens or the log.", "Setting the scale wrong so CG objects feel too heavy or float."]
+    },
+    {
+      "id": "particles-fx", "name": "Simulations: Fire, Smoke and Debris", "tier": 3, "requires": ["3d-basics-for-vfx", "colour-matching"], "hours": 28, "partyTrick": 40,
+      "summary": "Create believable fire, smoke, dust and destruction using fluid and particle simulations or real element footage.",
+      "steps": ["Use Houdini, Blender or EmberGen to simulate smoke and fire, tuning temperature, buoyancy and turbulence.", "Cache simulations to disk and render them with density and emission passes.", "Add a real stock element such as dust or sparks on top, because real elements carry natural randomness.", "Light the scene from the explosion, so nearby surfaces receive interactive light in the comp."],
+      "drills": ["Simulate a small explosion at three different resolutions and compare detail against render time.", "Add interactive flicker light and a smoke shadow to a plate from a single explosion."],
+      "mastery": "You deliver an explosion element with matching interactive light, shadow on the floor and dust that passes a stranger's quick viewing.",
+      "mistakes": ["Simulating at a scale too small so smoke moves like cartoon puffs.", "Forgetting interactive light so the fire does not touch the world.", "Running a full resolution sim before approving a low resolution test."]
+    },
+    {
+      "id": "deep-compositing-workflow", "name": "Professional Compositing Workflow", "tier": 3, "requires": ["rotoscoping", "motion-blur-lens", "camera-tracking-3d"], "hours": 24,
+      "summary": "Build clean, scalable node graphs that a team can read, with proper colour management and render passes combined predictably.",
+      "steps": ["Work in a scene-linear ACES or similar pipeline with a viewing transform on the monitor only.", "Organise the node graph with a clear main pipe, labelled backdrops and consistent naming for every group.", "Use cryptomattes and AOV passes to make fast adjustments without rerendering the CG.", "Version every comp and write a short slate to the output, with a shot name and frame range."],
+      "drills": ["Rebuild one of your earlier shots with a labelled node graph, then have a friend find the grade node within 30 seconds.", "Hand off a comp to a second person and see how long it takes them to make one requested change."],
+      "mastery": "Another artist can open your comp cold and make a requested change in under five minutes with no explanation from you.",
+      "mistakes": ["Grading in a display space instead of scene-linear.", "Building a tangled node graph with no backdrops or labels.", "Overwriting renders instead of versioning them."]
+    },
+    {
+      "id": "invisible-and-hero-fx", "name": "Invisible VFX and Hero Shots", "tier": 4, "requires": ["deep-compositing-workflow", "particles-fx"], "hours": 40, "partyTrick": 30,
+      "summary": "Produce complete shots at a professional standard, from seamless invisible fixes to a single hero effect with full integration.",
+      "steps": ["Plan a shot with a breakdown listing the plates, assets, tracks, passes and expected render times.", "Complete a full invisible fix such as replacing a sky, adding a crowd or removing a modern building from a period shot.", "Complete a full hero shot that combines a camera solve, a CG asset, a simulation and a graded final comp.", "Review each frame at 100 percent and at mobile size, and list three fixes before every delivery."],
+      "drills": ["Finish two shots, one invisible and one hero, each in under 20 working hours.", "Show the final result to three viewers who have not seen the plate and record their reaction."],
+      "mastery": "You deliver a finished 10 second hero shot and a finished invisible shot that stand up to full resolution scrutiny from other VFX artists.",
+      "mistakes": ["Polishing a hero element while the plate integration is still wrong.", "Skipping a breakdown and discovering the render time is far too high.", "Reviewing only on a large monitor and missing issues at small size."]
+    },
+    {
+      "id": "pipeline-and-teamwork", "name": "Pipeline, Delivery and Team Practice", "tier": 4, "requires": ["deep-compositing-workflow"], "hours": 30,
+      "summary": "Work the way a production does: file naming, review sessions, client notes, render management and delivery to specification.",
+      "steps": ["Adopt a shot and version naming convention such as show_seq_shot_task_v001 and use it for every file.", "Run a review session in a tool such as RV or frame.io and respond to each note in writing.", "Learn delivery specs: colour space, bit depth, frame handles and slate details, and check them before sending.", "Run renders on a farm or a spare machine, with logging and automatic retries for failed frames."],
+      "drills": ["Deliver three shots with correct specs, handles and slates to a friend acting as the supervisor.", "Take ten written review notes on a shot and resolve each of them in a single revision."],
+      "mastery": "You deliver a set of three shots that pass a supervisor's technical check with zero rejections for spec, naming or missing frames.",
+      "mistakes": ["Delivering without the requested handles at the head and tail.", "Overwriting versions and losing the approved look.", "Arguing against notes rather than testing whether the note is right."]
+    },
+    {
+      "id": "vfx-showreel", "name": "Showreel and Professional Practice", "tier": 5, "requires": ["invisible-and-hero-fx", "pipeline-and-teamwork"], "hours": 60,
+      "summary": "Assemble a showreel and breakdown that proves your skill, then teach, supervise or contribute to real productions.",
+      "steps": ["Pick your five strongest shots and cut a 60 to 90 second reel with the best shot first and last.", "Produce a breakdown of each shot showing plate, passes and final, with a clear statement of what you personally did.", "Contribute to a real production such as a short film, an indie game trailer or a festival entry, and credit yourself accurately.", "Mentor a newer artist by reviewing their shot with specific notes, and run a talk or tutorial on one technique."],
+      "drills": ["Cut three versions of your reel, then show them to five artists and choose the version with the strongest feedback.", "Run a 30 minute tutorial on keying or tracking for a group, and gather notes afterwards."],
+      "mastery": "You hold a showreel and breakdown that a professional VFX supervisor rates as hireable at junior level, or you have a credited VFX role in a released production.",
+      "mistakes": ["Padding the reel with weak shots instead of cutting to the best five.", "Claiming credit for work that came from a tutorial or an asset pack.", "Showing finished shots with no breakdown so nobody can see your contribution."]
+    }
+  ]
+}

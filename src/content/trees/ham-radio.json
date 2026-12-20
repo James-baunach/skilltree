@@ -1,0 +1,117 @@
+{
+  "hobby": "ham-radio",
+  "nodes": [
+    {
+      "id": "radio-basics", "name": "How Radio Works", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Frequency, wavelength, bands and propagation are the language of the hobby. Understanding them makes every later choice make sense.",
+      "steps": ["Learn frequency in hertz, wavelength in metres and the rule that wavelength equals 300 divided by frequency in MHz.", "Meet the main amateur bands: 160 m to 10 m for HF, 6 m and 2 m for VHF, and 70 cm for UHF.", "Understand modes: FM for local voice, SSB for long range voice, CW for Morse and digital modes.", "Learn how the ionosphere reflects HF signals and why range changes with day, night and season."],
+      "drills": ["Calculate the wavelength for 5 amateur band frequencies and write them out.", "Listen to a shortwave or online SDR receiver for 30 minutes and log the bands that are active."],
+      "mastery": "You can explain the difference between HF, VHF and UHF propagation and calculate a half wave dipole length for any given band.",
+      "mistakes": ["Confusing frequency and wavelength.", "Expecting VHF signals to travel around the world.", "Ignoring day and night changes on HF."]
+    },
+    {
+      "id": "licence-study", "name": "Studying for Your Licence", "tier": 1, "requires": ["radio-basics"], "hours": 20,
+      "summary": "A licence exam covers regulations, operating practice, basic electronics and safety. Passing it is your legal entry to transmitting.",
+      "steps": ["Find your national entry-level exam, such as the Foundation or Technician licence, and get its syllabus.", "Study with a current book or online question bank and take practice exams until you pass them consistently.", "Learn the rules on power limits, callsigns, band plans and prohibited content such as encrypted or commercial messages.", "Book the exam with a local club or official examiner and bring your identity documents."],
+      "drills": ["Take a practice exam each day for 10 days and track your score.", "Write a one-page summary of the key rules, then review it twice a week."],
+      "mastery": "You score above 85 percent on three full practice exams in a row and pass the real exam.",
+      "mistakes": ["Memorising answers without understanding the electronics.", "Transmitting before you have a licence.", "Using an outdated question bank."]
+    },
+    {
+      "id": "listening-and-receiving", "name": "Listening and Receiving", "tier": 1, "requires": ["radio-basics"], "hours": 6,
+      "summary": "Listening teaches you the bands, the language and the habits of operators before you key the microphone.",
+      "steps": ["Use a handheld receiver or a cheap software defined radio to scan the 2 m and 70 cm repeater bands.", "Learn the controls: squelch, volume, VFO, memory channels and tone settings.", "Listen to a local net and note how operators identify and take turns.", "Practise the phonetic alphabet by spelling a few callsigns out loud."],
+      "drills": ["Log 20 stations you hear with their callsign and frequency.", "Programme 10 local repeater channels into a radio, with the correct offset and CTCSS tone."],
+      "mastery": "You programme a handheld with 10 correct repeaters and identify 20 active stations from your listening log.",
+      "mistakes": ["Setting squelch so tight you miss weak signals.", "Ignoring the repeater offset and tone.", "Never listening before transmitting."]
+    },
+    {
+      "id": "first-transmissions", "name": "On-Air Etiquette and First Contacts", "tier": 1, "requires": ["licence-study", "listening-and-receiving"], "hours": 5,
+      "summary": "Making your first call is a milestone. Good habits start with identifying clearly and keeping messages short and polite.",
+      "steps": ["Identify with your callsign at the start and end of a transmission, and at least every 10 minutes, as rules require.", "Listen first, ask if the frequency is in use, then call CQ or make a short call on a repeater.", "Use the phonetic alphabet and speak slowly and clearly into the microphone a few centimetres away.", "Keep transmissions brief, stay within your licence's power and band privileges, and thank the other station."],
+      "drills": ["Make 5 contacts via a local repeater and log time, frequency, callsign and signal report.", "Join a weekly net as a listener first, then check in on the third week."],
+      "mastery": "You hold 5 logged contacts, each with correct callsign use and a signal report, without prompting.",
+      "mistakes": ["Forgetting to identify.", "Keying the microphone over another station.", "Talking too fast or too close to the microphone."]
+    },
+    {
+      "id": "antenna-basics", "name": "Antenna Fundamentals", "tier": 2, "requires": ["first-transmissions"], "hours": 8,
+      "summary": "The antenna matters more than the radio. A good one improves both what you hear and how far you are heard.",
+      "steps": ["Build a simple half wave dipole for a chosen band using the length formula 143 divided by frequency in MHz for the full length in metres.", "Learn what SWR measures and use an antenna analyser or SWR meter to check it, aiming for under 2 to 1.", "Mount the antenna as high and clear of metal as you safely can, with feedline and a choke balun.", "Stay away from power lines and use a spotter and proper ladder or mast safety when working at height."],
+      "drills": ["Build and tune a dipole for 2 m or 20 m and record its SWR at three frequencies.", "Compare reports from the same station using two different antenna heights."],
+      "mastery": "You build a dipole that gives an SWR under 1.5 to 1 across the working part of its band and gets reported on air.",
+      "mistakes": ["Raising an antenna near power lines.", "Ignoring SWR when transmitting at power.", "Using a coax that loses too much signal at high frequencies."]
+    },
+    {
+      "id": "operating-hf-voice", "name": "HF Voice and DX Basics", "tier": 2, "requires": ["antenna-basics"], "hours": 10,
+      "summary": "HF is where amateur radio becomes global. Long distance contacts need patience, the right band and good timing.",
+      "steps": ["Use band plans to find the voice segments and set the correct sideband: lower for bands below 10 MHz and upper above.", "Check propagation using sunspot and K-index reports, and choose a band such as 20 m for daytime DX.", "Listen to how DX stations work pile-ups and call only when the frequency is clear, giving your callsign once.", "Log each contact, and confirm with an online log or a QSL card."],
+      "drills": ["Make 10 contacts on HF phone with at least 3 different countries.", "Track conditions for a week and note when 20 m opens to Europe, Asia or the Americas."],
+      "mastery": "You log contacts with 10 countries on HF voice using a simple wire antenna and 100 W or less.",
+      "mistakes": ["Calling over a station already in contact.", "Using the wrong sideband.", "Transmitting outside your licence's HF band edges."]
+    },
+    {
+      "id": "logging-and-qsl", "name": "Logging and QSL Confirmations", "tier": 2, "requires": ["first-transmissions"], "hours": 4,
+      "summary": "Accurate logs prove your contacts, help with awards and keep you legal. Confirmations such as QSL cards and online logs are part of the culture.",
+      "steps": ["Record date, time in UTC, frequency, mode, callsign, report and location for every contact.", "Use logging software and upload to an online service such as Logbook of The World or QRZ to confirm contacts.", "Learn how to read a grid square locator and note it in your log.", "Send or answer QSL cards, directly or through a bureau, when asked."],
+      "drills": ["Log 30 contacts in software and upload them to an online service.", "Match 10 confirmations against your log and fix any wrong entries."],
+      "mastery": "You keep a complete, UTC-correct log of 30 contacts and get at least 10 confirmed online.",
+      "mistakes": ["Logging in local time instead of UTC.", "Skipping a contact in the log.", "Getting callsigns wrong because you did not ask for a repeat."]
+    },
+    {
+      "id": "morse-code-and-cw", "name": "Morse Code and CW Operating", "tier": 2, "requires": ["first-transmissions"], "hours": 25,
+      "summary": "CW is efficient, works with weak signals and simple gear, and many operators find it a pleasure once the code feels natural.",
+      "steps": ["Learn characters by sound using the Koch method at 20 words per minute character speed, adding a letter when you reach 90 percent accuracy.", "Practise daily in short sessions of 15 minutes rather than long ones.", "Learn standard abbreviations and the structure of a basic contact: CQ, RST report, name, location.", "Make your first contacts at slow speed and ask the other station to QRS, meaning send slower."],
+      "drills": ["Reach 10 words per minute copy with 90 percent accuracy over 5 minute tests.", "Make 5 CW contacts, including one with a signal report and name exchange."],
+      "mastery": "You copy plain text at 15 words per minute with 95 percent accuracy and complete a full CW contact.",
+      "mistakes": ["Counting dots and dashes instead of hearing whole characters.", "Practising for long sessions that cause fatigue.", "Jumping to a faster speed too early."]
+    },
+    {
+      "id": "digital-modes", "name": "Digital Modes and Computer Interfacing", "tier": 3, "requires": ["operating-hf-voice"], "hours": 12,
+      "summary": "FT8, PSK31 and others let a modest station work across the globe, with software decoding signals buried in noise.",
+      "steps": ["Connect your radio to a computer using a USB audio interface or the radio's built-in sound card.", "Install WSJT-X, set your callsign and grid square, and keep the computer's clock synced within one second.", "Set audio levels so the ALC stays at zero and transmit at low power, around 20 to 50 W.", "Make FT8 contacts on 20 m and 40 m, and confirm them through an online log."],
+      "drills": ["Make 20 FT8 contacts and map them on a world chart.", "Try PSK31 or JS8Call for a day and compare the experience."],
+      "mastery": "You work 20 FT8 stations on 3 bands, with clean audio settings and the clock synchronised throughout.",
+      "mistakes": ["Overdriving the audio so the signal splatters.", "Letting the computer clock drift.", "Running full power on a digital mode that needs only a little."]
+    },
+    {
+      "id": "emergency-communications", "name": "Emergency and Public Service Communications", "tier": 3, "requires": ["first-transmissions", "antenna-basics"], "hours": 12,
+      "summary": "Amateurs support communities when infrastructure fails. This takes discipline, message handling skills and reliable portable gear.",
+      "steps": ["Join a local emergency communications group and learn its net procedures and message forms.", "Build a go bag with a handheld, spare batteries, a portable antenna, a log book and a first-aid kit.", "Practise concise, accurate message passing with plain language and clear priority levels.", "Take part in at least one drill or public service event, such as a marathon, and follow the net control's instructions."],
+      "drills": ["Assemble and test a go bag, then operate from a park for 2 hours using only battery power.", "Pass 5 formal messages by voice, with a recipient confirming each one word for word."],
+      "mastery": "You operate for 4 hours from a field location on battery or solar power and pass messages accurately during a drill.",
+      "mistakes": ["Adding your own interpretation to a message.", "Packing too few batteries.", "Transmitting without waiting for net control."]
+    },
+    {
+      "id": "satellite-and-vhf-weak-signal", "name": "Satellites and VHF Weak Signal", "tier": 3, "requires": ["antenna-basics", "digital-modes"], "hours": 15,
+      "summary": "Working satellites and bouncing signals off the moon or meteors stretches your station and your understanding of radio.",
+      "steps": ["Track passes of FM amateur satellites with a free tracking app and plan to listen on a clear pass.", "Use a handheld Yagi, or a small portable beam, and correct for Doppler shift by retuning during the pass.", "Learn the difference between uplink and downlink frequencies and operate the radio in split mode.", "Try meteor scatter, tropospheric ducting or sporadic E propagation on 6 m and 2 m."],
+      "drills": ["Hear an amateur satellite on 3 separate passes and log the signal strength.", "Make a satellite contact with another operator and record the grid squares."],
+      "mastery": "You complete a satellite contact with a station at least 500 km away on a pass you planned yourself.",
+      "mistakes": ["Not accounting for Doppler shift.", "Transmitting on the wrong uplink frequency.", "Pointing the antenna at the wrong part of the sky."]
+    },
+    {
+      "id": "contesting", "name": "Contesting and Operating Awards", "tier": 4, "requires": ["operating-hf-voice", "digital-modes"], "hours": 25,
+      "summary": "Contests sharpen your skills with fast exchanges, rate management and strategy. Awards such as DXCC mark real achievement.",
+      "steps": ["Read the rules of a contest, such as a national field day or a CQ weekend, and prepare your logging software.", "Plan your band changes using propagation, and aim for steady contact rates of 60 or more per hour on busy bands.", "Practise the exchange until it is automatic and log with contest software that checks duplicates.", "Submit your log by the deadline and study the results to see where you lost points."],
+      "drills": ["Take part in a 6 hour contest and log at least 100 contacts.", "Compare your score and multipliers with the published results and note two improvements."],
+      "mastery": "You submit a valid contest log with at least 200 contacts, with fewer than 3 percent errors.",
+      "mistakes": ["Working duplicate stations and wasting time.", "Staying on one band after the rate drops.", "Skipping the log submission deadline."]
+    },
+    {
+      "id": "station-building-and-electronics", "name": "Building Gear and Station Engineering", "tier": 4, "requires": ["antenna-basics", "morse-code-and-cw"], "hours": 30,
+      "summary": "Building your own amplifiers, filters, antennas and QRP transceivers brings together electronics and radio at a deeper level.",
+      "steps": ["Build a QRP transceiver kit, learning each stage from the receiver to the transmitter.", "Design and test a low pass filter that reduces harmonics, then measure the results with a spectrum analyser or SDR.", "Set up a proper station ground, lightning protection and RF choking for the shack, following local codes.", "Document your station with a diagram and measured results, and keep records of every modification."],
+      "drills": ["Build one transmitter or receiver kit and test it on air with a low power contact.", "Measure harmonic output on a transmitter and confirm it meets your regulator's limits."],
+      "mastery": "You build a working transceiver or amplifier and prove with measurements that its output meets the legal spurious emission limits.",
+      "mistakes": ["Running an amplifier without a low pass filter.", "Ignoring lightning protection.", "Skipping measurements after building."]
+    },
+    {
+      "id": "advanced-licence-and-mentoring", "name": "Advanced Licence, Mentoring and Club Leadership", "tier": 5, "requires": ["contesting", "station-building-and-electronics", "emergency-communications"], "hours": 60,
+      "summary": "Mastery is not just personal skill. It is holding the top licence class, mentoring newcomers and helping your club thrive.",
+      "steps": ["Study for and pass your country's advanced licence exam to gain higher power and more band privileges.", "Become an examiner or mentor, preparing others for their exams with structured lessons and practice papers.", "Help run a club station, a repeater or a special event callsign, and manage its budget and logs.", "Contribute to the wider hobby by writing articles, giving talks or running a field day team."],
+      "drills": ["Teach a 6 week licence course with at least 8 attendees and track how many pass.", "Run a special event station for a weekend and log at least 300 contacts."],
+      "mastery": "You hold an advanced licence and have helped at least 5 people pass their first exam, or run a club event with a full public log.",
+      "mistakes": ["Teaching only theory without any on-air time.", "Neglecting club administration and records.", "Using advanced privileges without checking the current rules."]
+    }
+  ]
+}

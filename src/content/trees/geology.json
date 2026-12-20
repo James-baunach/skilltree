@@ -1,0 +1,117 @@
+{
+  "hobby": "geology",
+  "nodes": [
+    {
+      "id": "earth-basics", "name": "Earth Structure and Plate Tectonics", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Learn the layers of the Earth and how moving plates build mountains, open oceans and cause earthquakes.",
+      "steps": ["Learn the layers: crust, mantle, outer core and inner core, and how thick each is.", "Learn the three plate boundary types: divergent, convergent and transform, with a real example of each.", "Find your own region on a plate map and note which boundary shaped it, if any.", "Read about deep time and learn the main geological periods in order from Cambrian to Quaternary."],
+      "drills": ["Draw the three plate boundary types from memory and label what forms at each.", "Memorise the periods from Cambrian to Quaternary and recite them in order twice without a mistake."],
+      "mastery": "You can explain in two minutes how the plates around your region built its main landscape features.",
+      "mistakes": ["Thinking the mantle is a sea of liquid rock when it is mostly solid and flows slowly.", "Mixing up the order of geological periods.", "Treating the plate boundaries as lines when they are broad zones."]
+    },
+    {
+      "id": "rock-cycle", "name": "The Three Rock Families", "tier": 1, "requires": ["earth-basics"], "hours": 5,
+      "summary": "Understand igneous, sedimentary and metamorphic rocks and how each turns into the others through the rock cycle.",
+      "steps": ["Learn that igneous rocks cool from melt, either slowly underground as granite or quickly at the surface as basalt.", "Learn that sedimentary rocks form from grains laid down in layers and cemented, such as sandstone and limestone.", "Learn that metamorphic rocks are changed by heat and pressure, for example limestone into marble and shale into slate.", "Collect one example of each family and label it with where you found it."],
+      "drills": ["Sort 15 rock photos or samples into the three families and explain each choice in a sentence.", "Draw the rock cycle with at least six arrows and name each process."],
+      "mastery": "You can place unknown rock samples into the correct family at least 8 times out of 10 by looking at texture and layers.",
+      "mistakes": ["Assuming a hard rock must be igneous.", "Calling every layered rock sedimentary even when it is foliated metamorphic.", "Overlooking grain size, which tells you cooling speed."]
+    },
+    {
+      "id": "kit-and-safety", "name": "Field Kit and Safety", "tier": 1, "requires": ["rock-cycle"], "hours": 3,
+      "summary": "Assemble a proper kit and learn the safety habits that let you work on rock faces and in quarries.",
+      "steps": ["Carry a hand lens of 10x magnification, a small hammer, a chisel, a notebook, a compass clinometer and a marker pen.", "Wear safety glasses whenever you hammer rock, because splinters fly at speed, and wear gloves and a hard hat near faces.", "Never hammer under an overhang or climb a loose cliff face, and keep clear of the base of steep faces where rockfall happens.", "Get permission to enter quarries and private land, and check tide times for coastal outcrops."],
+      "drills": ["Pack and check your kit against a list before each of your first five trips.", "Practice taking a clean hand specimen by splitting a loose block safely with safety glasses on."],
+      "mastery": "You pack a full kit, name three hazards at any site, and always wear eye protection when hammering.",
+      "mistakes": ["Hammering without eye protection.", "Standing directly below another person who is working on a face.", "Taking samples from protected sites such as SSSIs and national parks without a permit."]
+    },
+    {
+      "id": "mineral-id", "name": "Identifying Minerals", "tier": 1, "requires": ["rock-cycle"], "hours": 8, "partyTrick": 5,
+      "summary": "Use simple tests to name common minerals such as quartz, feldspar, calcite and mica.",
+      "steps": ["Learn the Mohs hardness scale from talc at 1 to diamond at 10, and test with a fingernail, a copper coin and a steel nail.", "Test streak on an unglazed ceramic tile and look at lustre, cleavage and crystal habit through the hand lens.", "Use dilute acid or vinegar to test for fizzing in calcite, carefully and away from your eyes.", "Make a reference set of 12 common minerals and label each with its properties."],
+      "drills": ["Test and identify 12 minerals from your set using a written sheet of properties.", "Do a blind test of 10 minerals using only hardness, streak and lustre, and score yourself."],
+      "mastery": "You correctly name at least 9 of 10 common minerals using simple field tests.",
+      "mistakes": ["Judging a mineral by colour alone, which varies a lot.", "Scratching a good specimen when a corner would do.", "Using strong acid without gloves and eye protection."]
+    },
+    {
+      "id": "rock-id", "name": "Identifying Rocks in the Field", "tier": 2, "requires": ["mineral-id", "kit-and-safety"], "hours": 10,
+      "summary": "Name common rocks in the field by their minerals, texture and structures.",
+      "steps": ["Use grain size, mineral content and layering to separate granite, basalt, sandstone, limestone, shale, slate, schist and gneiss.", "Break a fresh surface, because weathered surfaces hide the true colour and texture.", "Photograph each outcrop with a scale such as a coin or hammer.", "Check your identification against a local geological map and memoir."],
+      "drills": ["Identify and record 30 outcrops or hand specimens in field notes, with a sketch of each.", "Test yourself on 20 unlabelled rocks and aim for at least 16 correct."],
+      "mastery": "You identify the common rocks of your region at an outcrop and your field notes agree with the map in at least 80 percent of cases.",
+      "mistakes": ["Describing weathered surfaces without breaking a fresh one.", "Mistaking a sandstone for a granite because of similar grain size.", "Taking photos without a scale."]
+    },
+    {
+      "id": "field-notebook", "name": "Field Notebook and Mapping Basics", "tier": 2, "requires": ["kit-and-safety"], "hours": 8,
+      "summary": "Keep clear field records and use a map and compass to locate yourself and your observations.",
+      "steps": ["Record the date, location with grid reference, weather and rock type at every stop.", "Sketch each outcrop with labelled layers, scale and north arrow.", "Use a compass to take a bearing and a clinometer to measure the dip and strike of layers.", "Plot your stops on a topographic map and mark them with a number linked to your notebook."],
+      "drills": ["Make complete notebook entries for 10 outcrops, each with a sketch, a dip and a strike measurement.", "Measure the same bedding plane three times and check that your readings agree within 5 degrees."],
+      "mastery": "A stranger could return to each of your last 10 stops using only your notebook and map.",
+      "mistakes": ["Writing down only the rock name, with no location.", "Taking compass readings next to a steel hammer or a car.", "Not recording the dip direction along with the dip angle."]
+    },
+    {
+      "id": "sedimentary-structures", "name": "Sedimentary Rocks and Structures", "tier": 2, "requires": ["rock-id"], "hours": 10,
+      "summary": "Read past environments from the layers, grains and structures preserved in sedimentary rock.",
+      "steps": ["Learn bedding, cross bedding, ripples, graded bedding and mud cracks and what each says about the flow or the climate.", "Learn the main environments: river, beach, desert, deep sea and reef, and the typical rock for each.", "Use the principle of superposition to say which layers are older, as long as they have not been overturned.", "Draw a vertical log of a section with each bed labelled by thickness and rock type."],
+      "drills": ["Draw logs for 5 sections, noting at least 6 beds in each.", "Match 10 photographs of structures to their environments without notes."],
+      "mastery": "You can interpret the ancient environment of a section from its beds and structures and give your evidence.",
+      "mistakes": ["Assuming layers are always flat and original.", "Reading the way up of beds incorrectly in folded areas.", "Mixing up cross bedding with tectonic folds."]
+    },
+    {
+      "id": "maps-and-sections", "name": "Geological Maps and Cross Sections", "tier": 2, "requires": ["field-notebook", "sedimentary-structures"], "hours": 12,
+      "summary": "Read published geological maps and draw cross sections of what lies under the surface.",
+      "steps": ["Learn the colours, the legend and the symbols for dip, strike, faults and unconformities on a map.", "Use the rule of Vs: layers dipping downstream form a V that points in the dip direction in a valley.", "Draw a cross section along a line on the map, copying the topography first and then the contacts.", "Walk the line in the field and check your section against what you see."],
+      "drills": ["Draw 5 cross sections from published maps and check each one against the map's own section.", "Predict what you will see at 5 field stops from the map and note how many matched."],
+      "mastery": "Your cross sections agree with field evidence at 8 of 10 locations.",
+      "mistakes": ["Drawing contacts as straight lines without checking the topography.", "Reading dip symbols in the wrong direction.", "Ignoring the vertical exaggeration of the section."]
+    },
+    {
+      "id": "structural-geology", "name": "Folds, Faults and Unconformities", "tier": 3, "requires": ["maps-and-sections"], "hours": 14,
+      "summary": "Recognise structures made by deformation and work out what happened and in which order.",
+      "steps": ["Learn the types of fold: anticline, syncline, plunging, overturned, and how to find the axis on a map.", "Learn normal, reverse and strike slip faults and the stress that makes each.", "Recognise an angular unconformity, where tilted older beds are cut off by flat younger beds.", "Use cross cutting relationships to unscrew a sequence of events in a quarry or cliff."],
+      "drills": ["Interpret 10 fold and fault photographs and name the stress direction for each.", "Write a sequence of events for 3 outcrops, from oldest to youngest, and defend it."],
+      "mastery": "You build a correct history of at least three different events from a complex outcrop with cross cutting features.",
+      "mistakes": ["Reading faults as simple cracks without checking offset.", "Confusing an anticline with a hill, as structure and topography differ.", "Missing an unconformity because the beds look conformable at a distance."]
+    },
+    {
+      "id": "igneous-metamorphic", "name": "Igneous and Metamorphic Geology", "tier": 3, "requires": ["rock-id", "structural-geology"], "hours": 14,
+      "summary": "Understand how magma and metamorphism create the rocks of mountain belts and volcanic areas.",
+      "steps": ["Learn the main igneous features: dykes, sills, batholiths, lava flows and volcanic ash beds.", "Learn the metamorphic grades from slate to phyllite, schist and gneiss, and the index minerals such as garnet and staurolite.", "Learn contact metamorphism near intrusions and regional metamorphism in mountain belts.", "Use a polarising microscope or thin section images to see mineral textures if you can reach a university or club."],
+      "drills": ["Identify the metamorphic grade of 10 rocks using their foliation and index minerals.", "Map a dyke or sill on a local outcrop and find its contact relationship to the host rock."],
+      "mastery": "You explain what each of 10 igneous and metamorphic samples says about its formation, and you are right at least 8 times.",
+      "mistakes": ["Calling a foliated rock igneous because it is crystalline.", "Overlooking baked margins that show an intrusion is younger.", "Confusing sill and lava flow without checking for baking above and below."]
+    },
+    {
+      "id": "fossils-and-stratigraphy", "name": "Fossils, Dating and Stratigraphy", "tier": 3, "requires": ["sedimentary-structures", "structural-geology"], "hours": 14, "partyTrick": 5,
+      "summary": "Use fossils and radiometric dates to place rocks in time and match layers between places.",
+      "steps": ["Learn the idea of index fossils such as ammonites and graptolites, and why they allow precise dating.", "Learn radiometric dating, such as uranium lead and potassium argon, and which materials suit each.", "Correlate two nearby sections by matching marker beds and fossils.", "Make a stratigraphic column for your region with the ages of each unit."],
+      "drills": ["Correlate 3 pairs of sections and justify each match in a short note.", "Build a column for your area with 8 or more units and the fossils in each."],
+      "mastery": "You can place an unfamiliar fossil or rock in the right period at least 8 times in 10, using your regional column.",
+      "mistakes": ["Matching beds by rock type alone when facies change sideways.", "Assuming radiometric dates apply to sedimentary rock directly.", "Using a long ranging fossil as an index fossil."]
+    },
+    {
+      "id": "landscape-interpretation", "name": "Reading Landscapes and Geomorphology", "tier": 4, "requires": ["igneous-metamorphic", "fossils-and-stratigraphy"], "hours": 25,
+      "summary": "Explain why a landscape looks as it does by tracing the rocks, the structure and the surface processes, including ice, rivers and the sea.",
+      "steps": ["Read glacial landforms such as cirques, U-shaped valleys, moraines, drumlins and erratics.", "Read river and coast landforms such as terraces, meanders, stacks, wave cut platforms and spits.", "Link landforms to rock type, so you can say why a ridge is hard sandstone and a valley soft shale.", "Write a 2000 word interpretation of one valley or stretch of coast with maps, sketches and photographs."],
+      "drills": ["Interpret 5 landscapes, each time naming rock, structure and process behind at least three features.", "Walk a stream or coast section and map where it erodes, carries and deposits sediment."],
+      "mastery": "You write a landscape interpretation that a professional geologist or a local society reviews and finds sound.",
+      "mistakes": ["Crediting every valley to a single process such as ice.", "Ignoring the rock beneath when explaining landforms.", "Standing on unstable cliffs or tidal flats to get a better view."]
+    },
+    {
+      "id": "advanced-fieldwork", "name": "Independent Mapping Project", "tier": 4, "requires": ["structural-geology", "landscape-interpretation"], "hours": 40,
+      "summary": "Map a small area on your own to professional standards and test your ideas with evidence.",
+      "steps": ["Choose a 2 to 4 square kilometre area with good exposure and gain permission from the landowners.", "Walk traverses, record outcrops, and plot contacts, dip and strike on a base map at 1 to 10000 scale.", "Draw the contacts, build a cross section and write a short geological history of the area.", "Compare your map with the official survey and explain each difference."],
+      "drills": ["Complete 8 mapping days with at least 30 recorded outcrops each.", "Re-measure 10 dip readings on a second visit and check that they agree within 5 degrees."],
+      "mastery": "Your finished map and section match the official survey on all major contacts and you can explain the differences.",
+      "mistakes": ["Interpolating contacts across ground with no outcrop and treating them as certain.", "Working alone on exposed ground without telling anyone your route.", "Letting a favoured idea steer your readings."]
+    },
+    {
+      "id": "geology-community", "name": "Join, Publish and Teach", "tier": 5, "requires": ["advanced-fieldwork"], "hours": 40,
+      "summary": "Contribute to the wider geology community by leading trips, publishing findings and mentoring others.",
+      "steps": ["Join a local geologists' association or the Geological Society and attend its field meetings.", "Lead a field trip of 10 or more people to a site you know well, with a safety briefing and a route plan.", "Write up your mapping project or a local discovery for a society journal or newsletter.", "Contribute specimens or data to a museum or a record centre, always with exact location and permission."],
+      "drills": ["Lead 3 public field trips, each with a written risk assessment, and gather feedback.", "Write and submit one article of at least 1500 words with figures to a society publication."],
+      "mastery": "You have published one article, led at least three safe trips and mentored a beginner who now makes their own field notes.",
+      "mistakes": ["Leading a group to a site without checking access, tides or rockfall risk.", "Collecting more than a site can bear, or from protected locations.", "Presenting a guess as a settled finding."]
+    }
+  ]
+}

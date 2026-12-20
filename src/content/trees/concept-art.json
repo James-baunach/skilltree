@@ -1,0 +1,125 @@
+{
+  "hobby": "concept-art",
+  "nodes": [
+    {
+      "id": "tablet-and-software-setup", "name": "Tablet and Software Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Get your tablet, pen pressure and painting software configured so lines and brushes behave predictably before you try to design anything.",
+      "steps": ["Install the tablet driver, map the active area to your monitor ratio, and set pen pressure so a light touch gives a thin, soft line.", "Create a 3000 by 2000 pixel canvas at 300 PPI in your painting app and save it as a layered file.", "Assign shortcuts for undo, brush size, eraser, flip canvas and color picker to keys you can reach with your free hand.", "Draw 20 straight lines and 20 circles with the whole arm, not the wrist, to learn the pen's feel and lag."],
+      "drills": ["Fill one page with 30 pressure-varied strokes from hairline to thick and back, in one session.", "Flip the canvas horizontally every 5 minutes during a 20 minute sketch and note what looks wrong."],
+      "mastery": "You can open a fresh canvas, switch tools by shortcut without looking at the keyboard, and draw 10 clean ellipses with one smooth stroke each.",
+      "mistakes": ["Leaving pressure curves at default so every stroke looks jittery.", "Working at tiny zoom and only drawing with the wrist.", "Starting on a low-resolution canvas that blurs when you scale up."]
+    },
+    {
+      "id": "perspective-and-form-basics", "name": "Perspective and Form Basics", "tier": 1, "requires": ["tablet-and-software-setup"], "hours": 15,
+      "summary": "Learn to build boxes, cylinders and spheres in one, two and three point perspective, because every vehicle, building and creature starts as simple volumes.",
+      "steps": ["Draw a horizon line and two vanishing points, then construct 20 boxes at different angles and distances, checking that parallel edges converge.", "Draw ellipses in perspective for cylinders: keep the minor axis lined up with the cylinder's central axis.", "Stack, subtract and intersect basic forms to build a simple house, a barrel and a crate.", "Overlay a perspective grid in your software and trace nothing, only use it as a check after you draw freehand."],
+      "drills": ["Fill 3 pages with 25 boxes each, rotated and overlapped, checking convergence with a ruler tool afterwards.", "Draw a cylinder at 10 different angles with its ellipse axis correctly aligned each time."],
+      "mastery": "You can sketch a simple street corner in two point perspective in 20 minutes and a ruler check shows all verticals parallel and edges meeting at your two vanishing points within a few pixels.",
+      "mistakes": ["Putting vanishing points too close together so everything looks distorted.", "Drawing ellipses with pointed ends instead of smooth rounded ones.", "Eyeballing every angle and never checking it against a grid."]
+    },
+    {
+      "id": "value-and-silhouette", "name": "Value and Silhouette", "tier": 1, "requires": ["tablet-and-software-setup"], "hours": 12,
+      "summary": "Design in black and white first, because strong shapes and a clear light-dark structure make a concept readable at thumbnail size.",
+      "steps": ["Fill a canvas with mid gray, then paint 3 value shapes (dark, mid, light) over a quick object sketch with a hard round brush.", "Block in 30 silhouettes of a single subject, such as a spaceship, in 3 minutes each, with no interior detail.", "Shrink each silhouette to about 100 pixels wide and pick the 5 that still read clearly.", "Limit yourself to 5 values and check them with a posterize or desaturate adjustment layer."],
+      "drills": ["Produce 24 silhouette thumbnails of one prompt such as 'a desert scavenger vehicle' in 60 minutes.", "Paint the same simple sphere scene in 3, 5 and then 7 values and compare how well each reads."],
+      "mastery": "You can show a friend a 100 pixel wide silhouette of your design and they correctly name what it is, in at least 4 out of 5 attempts.",
+      "mistakes": ["Painting in color before the values work.", "Making silhouettes that are all the same boring blob.", "Using too many mid-gray values so nothing separates."]
+    },
+    {
+      "id": "gesture-and-quick-sketching", "name": "Gesture and Quick Sketching", "tier": 1, "requires": ["perspective-and-form-basics"], "hours": 20,
+      "summary": "Train your eye and hand to capture pose, rhythm and proportion fast, so you can explore many ideas instead of polishing one.",
+      "steps": ["Do 30 second and 2 minute figure and animal gestures from photo references, focusing on one flowing line of action.", "Draw each subject as simple 3D forms: a block for the torso, spheres for joints, tubes for limbs.", "Sketch from life, a cafe or a park, for 20 minutes with a pen so you cannot erase.", "Review your sheet and circle the 3 gestures with the strongest flow."],
+      "drills": ["Complete 50 gestures at 1 minute each in a single sitting, three times in a week.", "Do 10 animals from reference at 5 minutes each, drawing only with forms and the line of action."],
+      "mastery": "You can draw a believable, dynamic human or animal pose in under 90 seconds and the line of action reads as clearly in the sketch as in the reference.",
+      "mistakes": ["Starting with outline details instead of the flowing line.", "Erasing and fixing a quick sketch instead of drawing a new one.", "Copying the photo's outline rather than the underlying rhythm."]
+    },
+    {
+      "id": "color-and-light-fundamentals", "name": "Color and Light Fundamentals", "tier": 2, "requires": ["value-and-silhouette"], "hours": 25,
+      "summary": "Understand hue, saturation and value, plus light temperature and shadow color, so your paintings feel lit and cohesive instead of random.",
+      "steps": ["Paint a sphere under a warm key light with a cool fill, and mark the core shadow, terminator, reflected light and cast shadow.", "Create a limited palette of 5 colors with one dominant hue and test it on a simple scene.", "Use a color layer set to overlay or soft light over a finished grayscale painting to add color.", "Copy 5 master studies of landscapes from Sargent or Bierstadt using only a color picker for the start, then paint on your own."],
+      "drills": ["Paint 12 apple spheres, each under a different light color and angle, 15 minutes per sphere.", "Do a color study of one reference in 3 different palettes: analogous, complementary and triadic."],
+      "mastery": "You can paint a sphere or simple object in a lit scene and correctly show key light, fill, core shadow and bounce, and a viewer can tell the light's direction and temperature at a glance.",
+      "mistakes": ["Using pure black for shadows instead of a darker, shifted color.", "Setting saturation to maximum everywhere so nothing stands out.", "Picking colors from the picker without understanding the light logic."]
+    },
+    {
+      "id": "environment-thumbnails", "name": "Environment Thumbnails", "tier": 2, "requires": ["perspective-and-form-basics", "value-and-silhouette"], "hours": 25,
+      "summary": "Design scenes through small, fast value thumbnails that test composition, depth layers and focal points before committing to a full painting.",
+      "steps": ["Draw 12 thumbnails about 4 by 3 centimeters on screen of one setting, such as an alien canyon, each in 3 values.", "Divide each into foreground, midground and background and give each layer a clear value separation.", "Use compositional tools: rule of thirds, leading lines, a strong silhouette and atmospheric perspective.", "Pick the best 2 thumbnails, enlarge one and write a 2 sentence design reason for your choice."],
+      "drills": ["Produce 20 thumbnails for a single brief in 90 minutes, and select a top 3.", "Redraw one thumbnail with the focal point moved to each of 3 other spots and judge which reads best."],
+      "mastery": "You can generate 10 distinct composition thumbnails for one brief in 45 minutes, and each has a clear focal point, a three-layer depth structure and a readable value map.",
+      "mistakes": ["Adding detail in thumbnails instead of testing big shapes.", "Placing everything in the middle of the frame.", "Producing thumbnails that are all variations of one idea."]
+    },
+    {
+      "id": "design-language-and-shape-theory", "name": "Design Language and Shape Theory", "tier": 2, "requires": ["gesture-and-quick-sketching", "value-and-silhouette"], "hours": 20,
+      "summary": "Use circles, squares and triangles, along with rhythm and contrast, to give objects and characters a clear personality and a consistent visual language.",
+      "steps": ["Design a single prop three times: once using only circles, once only squares, and once only triangles.", "Pick a mood, such as friendly, military or ancient, and write 5 adjectives that your shapes should express.", "Create a shape sheet for a faction: 3 vehicles, 3 weapons and 3 buildings sharing the same shape rules.", "Vary scale and proportion, with big, medium and small shapes, to avoid visual monotony."],
+      "drills": ["Do 15 prop designs from one adjective list in 90 minutes and test which feels most on-brief.", "Create 9 silhouettes of one faction and ask 2 friends to match them to descriptions."],
+      "mastery": "You can design a family of 6 related objects that a viewer, without labels, groups correctly into the same faction or culture.",
+      "mistakes": ["Mixing every shape language in one design with no clear dominant shape.", "Copying existing franchise designs too closely.", "Adding greebles in place of readable big shapes."]
+    },
+    {
+      "id": "reference-and-research-workflow", "name": "Reference and Research Workflow", "tier": 2, "requires": ["color-and-light-fundamentals"], "hours": 12,
+      "summary": "Collect and use reference ethically and effectively so your designs feel grounded in real materials, history and engineering.",
+      "steps": ["Build a mood board of 20 to 30 images in PureRef or a similar app for each project, sorted by shape, color, material and lighting.", "Study real-world sources, such as aircraft structure, castle architecture or animal anatomy, before inventing fantasy versions.", "Take your own photos of textures and lighting when possible, since they are free of copyright concerns.", "Note licenses and never trace or paint over another artist's work without permission."],
+      "drills": ["Assemble a 25 image board for 'a coastal fishing village on stilts' in 40 minutes, then draw 3 thumbnails from it.", "Photograph 30 surface textures around your home to build your own library."],
+      "mastery": "You can start a new brief by building a clean reference board in under 45 minutes, and a viewer can point to which real-world source inspired each major design choice.",
+      "mistakes": ["Copying one reference photo wholesale instead of combining several.", "Skipping research and designing from imagination alone.", "Using copyrighted images in a portfolio without credit or permission."]
+    },
+    {
+      "id": "prop-and-vehicle-design", "name": "Prop and Vehicle Design", "tier": 3, "requires": ["design-language-and-shape-theory", "reference-and-research-workflow"], "hours": 50,
+      "summary": "Design believable hard-surface objects with clear function, readable construction and orthographic views that a 3D modeler could build.",
+      "steps": ["Start from 20 silhouettes and pick one, then build it in perspective using boxes and cylinders with panel lines following the form.", "Think about function: where does the pilot sit, where do the engines go, how does it open? Annotate with notes.", "Produce a three-view orthographic sheet: front, side and top, aligned on shared guide lines.", "Render the final in color with material breakup: metal, rubber, glass and emissive parts."],
+      "drills": ["Design 3 different vehicles for one fiction, such as a desert hauler, a scout and a bulldozer, in 8 hours total.", "Take one prop and draw it from 6 angles, keeping every proportion consistent."],
+      "mastery": "You can deliver a finished prop or vehicle sheet with silhouette, three views, a hero render and callouts in about 10 hours, and a 3D artist could model it without asking you questions.",
+      "mistakes": ["Making parts that have no clear function or logic.", "Drawing three views that do not match each other.", "Adding detail evenly, with no hierarchy of large, medium and small."]
+    },
+    {
+      "id": "creature-and-character-concepts", "name": "Creature and Character Concepts", "tier": 3, "requires": ["design-language-and-shape-theory", "gesture-and-quick-sketching"], "hours": 50,
+      "summary": "Design creatures and characters grounded in anatomy, with believable skeletons, muscle and costume that still carry a strong, original silhouette.",
+      "steps": ["Study comparative anatomy: skeletons of a horse, a bird and a big cat, and note the joints and proportions you can mix.", "Generate 15 silhouette thumbnails for a creature brief, giving each a distinct ecology, such as a river predator or a canopy glider.", "Refine one into a turnaround of front, side and back with a consistent skeleton and muscle structure.", "Add costume, scars and color that tell the character's story without text."],
+      "drills": ["Draw 10 hybrid creatures from two real animals each, spending 30 minutes per sketch and noting which skeleton logic holds.", "Create a full character sheet with 3 expressions and 2 poses in one 6-hour session."],
+      "mastery": "You can present a creature or character with a turnaround, 3 poses and a hero painting, and an artist who sees the anatomy accepts that the joints could plausibly move.",
+      "mistakes": ["Slapping extra limbs on a human or dog body with no anatomical reason.", "Designing without thinking of how it moves or eats.", "Ignoring the silhouette and burying the design in surface detail."]
+    },
+    {
+      "id": "photobashing-and-speed-painting", "name": "Photobashing and Speed Painting", "tier": 3, "requires": ["environment-thumbnails", "color-and-light-fundamentals"], "hours": 45,
+      "summary": "Paint environments quickly in 1 to 3 hours by blocking in values, then using custom brushes and licensed photo textures with careful paint-over.",
+      "steps": ["Block in a thumbnail's values at 2000 pixels wide, using large soft and hard brushes only, within 20 minutes.", "Add licensed or self-taken textures on clipped layers, then color-match them with levels, hue and overlay painting.", "Paint over every photo element so edges, lighting and perspective match your design.", "Finish with atmospheric depth: haze in the distance, contrast and sharp detail near the focal point."],
+      "drills": ["Complete 5 speed paintings of 90 minutes each, from a different brief each time.", "Repeat one speed painting with only painted textures and compare it with the photobashed version."],
+      "mastery": "You can complete a polished 1 to 2 hour environment speed painting with clear focal point, consistent light and convincing depth, using only assets you have the right to use.",
+      "mistakes": ["Pasting photos without matching light direction or color.", "Detailing the whole canvas equally and losing the focal point.", "Using stock photos with restrictive licenses in client work."]
+    },
+    {
+      "id": "design-iteration-and-feedback", "name": "Design Iteration and Feedback", "tier": 4, "requires": ["prop-and-vehicle-design", "creature-and-character-concepts"], "hours": 60,
+      "summary": "Work like a professional by delivering rounds of options to an art director, taking critique without defensiveness and refining toward a brief.",
+      "steps": ["Take a written client brief, underline constraints such as era, budget and gameplay needs, and ask 3 clarifying questions before drawing.", "Deliver round one: 12 thumbnails, then round two: 3 refined sketches, then round three: 1 final in color.", "Receive critique, note each point in a change list, and respond with the specific edit instead of a defense.", "Time-box every stage, aiming for a complete delivery in one week for a single character or prop."],
+      "drills": ["Run a mock three-round project with a peer acting as art director, and complete it in 5 working days.", "Rework a past piece 3 times based on a critique and compare versions side by side."],
+      "mastery": "You can complete a three-round brief on a strict deadline, keeping a change log, and an art director rates the final as on-brief with no more than 1 major revision request.",
+      "mistakes": ["Starting to render before the idea is approved.", "Taking feedback as a personal attack.", "Missing deadlines by polishing early rounds too much."]
+    },
+    {
+      "id": "three-d-blockouts-for-concept", "name": "3D Blockouts for Concept", "tier": 4, "requires": ["prop-and-vehicle-design", "photobashing-and-speed-painting"], "hours": 55,
+      "summary": "Use Blender or a similar tool to build rough 3D blockouts that lock perspective, scale and lighting, then paint over renders to speed up complex scenes.",
+      "steps": ["Learn Blender's basics: navigation, extrude, bevel and boolean, then model a rough 3D version of your best vehicle in 2 hours.", "Set a camera at 35 to 50 millimeter focal length and test 6 lighting setups with a single sun and fill.", "Render a clean image and paint over it in your painting app, changing shapes and details by hand.", "Use blockouts to check scale: place a 1.8 meter human figure in every scene."],
+      "drills": ["Block out an entire environment in 3D in 3 hours and paint over it in 2 hours.", "Build one vehicle blockout and render it from 5 camera angles in 90 minutes."],
+      "mastery": "You can turn a design into a clean 3D blockout and a paint-over in under 6 hours, and the scale, perspective and lighting match across at least 3 different camera views.",
+      "mistakes": ["Over-modeling details in 3D instead of keeping it rough.", "Leaving the 3D render untouched and calling it paintwork.", "Skipping scale references so the object looks the wrong size."]
+    },
+    {
+      "id": "visual-development-and-worldbuilding", "name": "Visual Development and Worldbuilding", "tier": 4, "requires": ["design-iteration-and-feedback"], "hours": 80,
+      "summary": "Design a whole world with cohesive cultures, architecture, props and moods, supported by style guides and key art that make a team's work coherent.",
+      "steps": ["Write a one page world bible covering geography, technology level, history and 3 cultures, with visual notes for each.", "Produce a style guide: shape language, materials, a color script and lighting rules for each location.", "Design 1 hero environment, 3 characters, 3 props and 1 vehicle that clearly belong to the same world.", "Create a color script of 8 small frames showing the emotional arc of a story across the world."],
+      "drills": ["Make a 10 frame color script for a story outline in a single day, controlling value and hue changes.", "Create two cultures in the same world and show 5 props that mark the difference."],
+      "mastery": "You can present a world package, including bible, style guide, color script and 8 or more designs, and a stranger can tell which culture or location each new image belongs to.",
+      "mistakes": ["Designing assets that do not match each other.", "Writing lore that never appears visually.", "Overloading the world with every trope instead of a clear identity."]
+    },
+    {
+      "id": "professional-portfolio-and-pipeline", "name": "Professional Portfolio and Pipeline", "tier": 5, "requires": ["visual-development-and-worldbuilding", "three-d-blockouts-for-concept"], "hours": 120,
+      "summary": "Assemble a hire-ready portfolio, understand studio pipelines and file handoff, and begin mentoring and freelancing at a professional standard.",
+      "steps": ["Build a portfolio of 10 to 15 pieces that show range: environments, props, characters and one full world package, with process shots.", "Learn studio handoff: layered PSDs, orthographic sheets, naming conventions and notes for 3D and animation teams.", "Apply to 5 studios or contracts, tailor the portfolio to each, and track outcomes and feedback.", "Teach or mentor a beginner for 10 sessions, reviewing their thumbnails and giving specific critique."],
+      "drills": ["Do a 48 hour art test under studio conditions: a brief, 3 options, one finished piece.", "Update and cut your portfolio to 12 best pieces and have 3 professionals rank them."],
+      "mastery": "You can complete a paid or art-test brief to a professional standard in the time given, with organized layered files, and have at least one industry professional review your portfolio as hire-ready.",
+      "mistakes": ["Showing 40 mediocre pieces instead of 12 strong ones.", "Hiding your process and never showing thumbnails.", "Ignoring contracts, usage rights and invoicing on freelance work."]
+    }
+  ]
+}

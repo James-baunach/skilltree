@@ -1,0 +1,117 @@
+{
+  "hobby": "motorcycle-maintenance",
+  "nodes": [
+    {
+      "id": "workshop-setup", "name": "Workshop Setup and Safety", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Get a safe, organised space with the right stands, tools and manual, so every job starts with the bike stable and the risks under control.",
+      "steps": ["Buy the workshop manual for your exact model and year and read the torque table before anything else.", "Use a paddock stand or a lift so the bike cannot fall, and chock the front wheel on a rear-only stand.", "Keep a fire extinguisher, a drip tray, rags and nitrile gloves within reach, and ventilate the space when using solvents.", "Lay out a basic tool set: metric sockets, spanners, Allen keys, a torque wrench and a multimeter."],
+      "drills": ["Put the bike on a paddock stand and rock it hard by hand five times to prove it is stable.", "Look up and write down the torque for five common fasteners on your bike, such as axle, sump plug and spark plug."],
+      "mastery": "You can put the bike safely on a stand in under five minutes and find any torque setting in the manual in under a minute.",
+      "mistakes": ["Leaning the bike on a side stand while you work.", "Working without gloves around solvents and used oil.", "Using the wrong size socket and rounding bolts.", "Guessing torque rather than looking it up."]
+    },
+    {
+      "id": "pre-ride-checks", "name": "T-CLOCS Pre-Ride Checks", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the quick inspection used by riders and instructors: Tyres, Controls, Lights, Oil, Chassis and Stands, before every ride.",
+      "steps": ["Check tyre pressures cold, look for cuts and embedded objects and measure tread depth against the legal 1 mm minimum.", "Operate the brake and clutch levers, throttle and cables, then check they return freely.", "Test all lights and indicators, and look at the oil level in the sight glass or on the dipstick.", "Check chassis fasteners, sidestand and chain tension by eye."],
+      "drills": ["Run the full check on your bike every day for two weeks, aiming for under 4 minutes each time.", "Write down a baseline of tyre pressures and oil level so you can spot changes."],
+      "mastery": "You complete a full T-CLOCS check in under 4 minutes and identify a deliberately planted fault such as a loose bolt or a low tyre.",
+      "mistakes": ["Checking tyre pressure after a ride when the tyres are hot.", "Skipping the lights because they were working last week.", "Reading the oil level with the bike on its side stand.", "Ignoring a small oil spot under the engine."]
+    },
+    {
+      "id": "oil-and-filter", "name": "Oil and Filter Change", "tier": 1, "requires": ["workshop-setup"], "hours": 3,
+      "summary": "Change the engine oil and filter at the intervals in the manual, using the right grade and a clean, leak-free process.",
+      "steps": ["Warm the engine for a couple of minutes, then place the bike upright on a stand with a drain pan below.", "Remove the sump plug, let the oil drain fully, then replace the crush washer and tighten to the specified torque.", "Remove the old filter with a filter wrench, oil the new seal and spin the new filter on by hand until it seats.", "Refill with the grade in the manual, run the engine for a minute and recheck the level."],
+      "drills": ["Change the oil and filter on your own bike and record mileage, date and brand in a service log.", "Practise measuring the oil level through the sight glass three times with the bike upright."],
+      "mastery": "You complete an oil and filter change with no leaks after a test ride and correct level, and you log it.",
+      "mistakes": ["Over-tightening the sump plug and stripping the thread.", "Reusing the old crush washer.", "Overfilling and causing foaming.", "Pouring used oil down a drain instead of taking it to a recycling point."]
+    },
+    {
+      "id": "tyres-and-wheels", "name": "Tyres, Wheels and Punctures", "tier": 1, "requires": ["pre-ride-checks"], "hours": 4,
+      "summary": "Inspect tyres and wheels, repair a puncture on the road or at home, and learn when a tyre must be replaced.",
+      "steps": ["Learn to read the DOT date code and replace tyres older than around six years even if tread remains.", "Remove a wheel using the manual, supporting the bike on a paddock stand and noting the spacer order.", "Use a plug kit for an emergency repair in a tubeless tyre and a patch kit for tubes.", "Refit the wheel, torque the axle nut and check the brake works before riding."],
+      "drills": ["Remove and refit your rear wheel twice, timing yourself and noting the spacer order.", "Plug a spare tyre with a repair kit and seat it with a compressor."],
+      "mastery": "You can remove, inspect and refit a wheel with correct torque in under 30 minutes and perform a roadside puncture repair.",
+      "mistakes": ["Forgetting to put a spacer back in the right order.", "Riding at speed on a plugged tyre.", "Ignoring cracks in the sidewall.", "Failing to pump the brake before riding after refitting."]
+    },
+    {
+      "id": "chain-and-sprockets", "name": "Chain Cleaning, Lubrication and Adjustment", "tier": 2, "requires": ["tyres-and-wheels", "workshop-setup"], "hours": 4,
+      "summary": "Keep the final drive chain clean, lubricated and tensioned so it lasts longer and transmits power smoothly.",
+      "steps": ["Clean the chain with a soft brush and chain cleaner, avoiding harsh solvents on O-ring or X-ring chains.", "Lubricate the inside run of the chain after the ride, when it is warm, then wipe off the excess.", "Measure chain slack at the tightest point against the manual, usually 25 to 35 mm, and adjust the rear axle.", "Check sprocket teeth for hooking and the chain for stiff links."],
+      "drills": ["Clean and lube the chain every 500 miles for three cycles and record slack each time.", "Practise adjusting slack and alignment marks on a bike on a stand until you get it right twice."],
+      "mastery": "You adjust the chain to specification and alignment with no tight spots, confirmed by a second person measuring.",
+      "mistakes": ["Over-tightening the chain and wearing the gearbox bearings.", "Spraying lube onto the brake disc or tyre.", "Cleaning with petrol.", "Ignoring a chain that is rusted or stiff."]
+    },
+    {
+      "id": "brakes", "name": "Brake Pads, Fluid and Bleeding", "tier": 2, "requires": ["tyres-and-wheels", "pre-ride-checks"], "hours": 6,
+      "summary": "Inspect, replace and bleed brakes, the single most safety-critical job on a motorcycle.",
+      "steps": ["Check pad thickness through the caliper, and replace if worn to the wear lines or under 2 mm of material.", "Push the pistons back gently, fit the new pads with copper grease on the back plates only and torque the pins.", "Bleed the system with a clear hose and a jar, topping up the reservoir so it never runs dry.", "Test the lever feel with the bike on a stand, then do a low speed test before riding."],
+      "drills": ["Replace a set of pads on a caliper under supervision, then do a firm lever test five times.", "Bleed one brake line and see that the lever pressure is firm, with no sponginess."],
+      "mastery": "You replace pads and bleed a brake with firm lever feel and no leaks, confirmed by a test of ten hard stops from 30 mph on a quiet road.",
+      "mistakes": ["Getting oil or grease on the pad friction surface.", "Letting the reservoir run dry and pulling in air.", "Using the wrong fluid type, such as DOT 5 in a DOT 4 system.", "Skipping a test of the brake before riding."]
+    },
+    {
+      "id": "battery-and-charging", "name": "Battery, Charging and Basic Electrics", "tier": 2, "requires": ["workshop-setup"], "hours": 5,
+      "summary": "Test and care for the battery, use a multimeter and trace simple faults in the charging circuit.",
+      "steps": ["Measure battery voltage at rest, which should be about 12.6 V, and with the engine at 3,000 rpm, where it should read 13.5 to 14.5 V.", "Disconnect the negative terminal first and reconnect it last when removing a battery.", "Use a smart charger or tender in the winter, and keep terminals clean and tight.", "Check fuses with a multimeter and replace them with the same rating."],
+      "drills": ["Measure rest and running voltage at three engine speeds and log the readings.", "Check and clean battery terminals, then check continuity on three fuses."],
+      "mastery": "You can diagnose a flat battery versus a charging fault using a multimeter and record readings that match the manual.",
+      "mistakes": ["Fitting a higher-rated fuse.", "Shorting the terminals with a spanner.", "Charging a sealed battery with the wrong type of charger.", "Reversing the cable order when disconnecting."]
+    },
+    {
+      "id": "spark-plugs-air-filter", "name": "Spark Plugs and Air Filter", "tier": 2, "requires": ["oil-and-filter", "battery-and-charging"], "hours": 5,
+      "summary": "Replace plugs and filters to keep the engine firing cleanly and breathing freely.",
+      "steps": ["Remove the tank or panels as the manual says, taking photos of each connector.", "Use a plug socket with a rubber insert, pull out the plug and read its colour for mixture clues.", "Gap the new plug with a feeler gauge, thread it by hand and tighten to the specified torque.", "Replace a paper filter or clean and re-oil a foam filter, making sure the seal is complete."],
+      "drills": ["Replace all spark plugs on your bike, recording gap and torque on a sheet.", "Inspect and clean an air filter and compare airflow before and after."],
+      "mastery": "You replace plugs and air filter with correct gap and torque and the engine starts and idles smoothly the first time.",
+      "mistakes": ["Cross-threading a plug into the aluminium head.", "Over-oiling a foam filter so it blocks airflow.", "Forgetting to refit a breather hose.", "Dropping debris into the open intake."]
+    },
+    {
+      "id": "cables-and-controls", "name": "Cables, Levers and Controls", "tier": 3, "requires": ["chain-and-sprockets", "brakes"], "hours": 5,
+      "summary": "Lubricate, adjust and replace clutch, throttle and brake components so every control feels smooth and predictable.",
+      "steps": ["Adjust the clutch lever free play to about 2 to 3 mm at the lever end using the in-line adjuster.", "Check the throttle returns instantly and has 2 to 3 mm of free play at full lock either way.", "Lubricate cables with a pressure luber and replace any that are frayed.", "Grease pivot points and make sure that the side stand switch works."],
+      "drills": ["Adjust clutch and throttle free play three times on your bike, until you can do it in under 10 minutes.", "Lube each control cable and check the action with the bars at full lock."],
+      "mastery": "You can adjust or replace each cable so lever travel matches the manual, and the throttle snaps closed at every steering angle.",
+      "mistakes": ["Having no free play in the throttle so the engine revs on turning.", "Forgetting to refit the dust boot.", "Lubricating a clutch cable with the wrong spray.", "Ignoring a stuck sidestand switch."]
+    },
+    {
+      "id": "suspension-and-bearings", "name": "Fork Oil, Suspension and Bearings", "tier": 3, "requires": ["brakes", "tyres-and-wheels"], "hours": 10,
+      "summary": "Service forks, check headstock and wheel bearings and adjust sag so the chassis handles as designed.",
+      "steps": ["Measure rider sag with your gear on, aiming for about 30 percent of travel at the rear and 25 to 35 percent at the front.", "Drain and refill fork oil at the interval in the manual and replace the dust seals if worn.", "Check for play in the steering head by lifting the front wheel and rocking the forks.", "Grease or replace wheel bearings that feel rough or have side play."],
+      "drills": ["Measure and record sag with a friend three times and adjust preload to hit your target.", "Check steering head and wheel bearings for play on a stand and note findings."],
+      "mastery": "You service the fork oil and set sag to spec, and the bike tracks straight with no head shake on a test ride at 60 mph.",
+      "mistakes": ["Over-tightening the steering head bearings.", "Using the wrong fork oil weight.", "Ignoring fork seal leaks.", "Adjusting several settings at once and losing track."]
+    },
+    {
+      "id": "carb-and-fuel-system", "name": "Carburettors and Fuel Injection", "tier": 3, "requires": ["spark-plugs-air-filter", "cables-and-controls"], "hours": 12,
+      "summary": "Clean and balance carburettors or service an injected fuel system so the bike starts, idles and pulls cleanly.",
+      "steps": ["Remove the carburettors carefully, photographing each hose, and drain the float bowls into a container.", "Clean the jets, float needle and passages with carburettor cleaner and compressed air, never wire.", "Reassemble using new O-rings and set the float height to the specification in the manual.", "On injected bikes, replace the fuel filter, clean the throttle bodies and use a vacuum gauge to balance them."],
+      "drills": ["Strip, clean and refit a set of carburettors with a photo log, then synchronise with a vacuum gauge.", "Check fuel pressure at the rail on an injected bike and compare it to the specification."],
+      "mastery": "You strip, clean and refit carburettors or throttle bodies and the bike idles steadily and balances to within 2 cm Hg.",
+      "mistakes": ["Using a wire on jets and enlarging them.", "Working near sparks with fuel on the floor.", "Mixing up the order of small parts.", "Skipping carb synchronisation after reassembly."]
+    },
+    {
+      "id": "valve-clearances", "name": "Valve Clearance Check and Adjustment", "tier": 4, "requires": ["carb-and-fuel-system", "suspension-and-bearings"], "hours": 12,
+      "summary": "Open the top end and set valve clearances with feeler gauges and shims, keeping the engine quiet and efficient.",
+      "steps": ["Allow the engine to cool, remove the cover and rotate the crank to top dead centre on the compression stroke for each cylinder.", "Measure each valve with a feeler gauge and record the clearance, comparing to the manual.", "Calculate the shim needed using the manual's formula and replace as needed with the cam removed.", "Refit the cover with a new gasket and tighten bolts in sequence to torque."],
+      "drills": ["Check and record all clearances on a bike and calculate required shim changes on paper.", "Time yourself taking the cam cover off and refitting it, aiming under 90 minutes in total."],
+      "mastery": "You check and adjust all valve clearances to spec on a multi-cylinder engine, and the bike runs with a quieter top end.",
+      "mistakes": ["Measuring on a hot engine.", "Rotating the engine the wrong way on a chain driven cam.", "Dropping a shim into the engine.", "Not recording measurements before disassembly."]
+    },
+    {
+      "id": "diagnostics-and-troubleshooting", "name": "Systematic Diagnostics", "tier": 4, "requires": ["battery-and-charging", "carb-and-fuel-system"], "hours": 15,
+      "summary": "Find faults methodically by testing fuel, spark, compression and electrical supply, rather than replacing parts at random.",
+      "steps": ["Start with the basics: fuel, spark, air and compression, and check each in turn.", "Use a compression tester and a leak-down gauge to evaluate the top end.", "Read fault codes from the ECU with a diagnostic tool and compare to live data.", "Trace wiring faults with a multimeter and the manual's wiring diagram, working from the supply to the load."],
+      "drills": ["Run a compression test on every cylinder and record readings against the manual.", "Trace a deliberately disconnected sensor using only the wiring diagram and a meter."],
+      "mastery": "You can diagnose a non-start or poor running fault in under an hour using a logical sequence, and fix it without replacing unnecessary parts.",
+      "mistakes": ["Replacing parts without testing.", "Ignoring the basics such as the fuel tap and kill switch.", "Using a test light on sensitive ECU circuits.", "Forgetting to disconnect the battery before working on wiring."]
+    },
+    {
+      "id": "restoration-and-rebuild", "name": "Engine Rebuild and Restoration", "tier": 5, "requires": ["valve-clearances", "diagnostics-and-troubleshooting"], "hours": 120,
+      "summary": "Take a complete bike or engine apart, measure and rebuild it to specification, and finish a roadworthy machine that passes inspection.",
+      "steps": ["Strip the engine in order, labelling and bagging every part, and photograph each stage.", "Measure bores, pistons, crank and bearings with micrometers and a bore gauge, and send parts to a machinist where needed.", "Rebuild with new gaskets, seals and bearings, following the manual's torque sequence and using assembly lubricant.", "Test with a break-in procedure, then pass the MOT or roadworthiness test on the finished bike."],
+      "drills": ["Complete a full engine strip and a measure sheet, noting each part's wear limits.", "Do a 500 mile break-in with a service at 100 miles and record the findings."],
+      "mastery": "You complete a full engine or bike restoration that passes a roadworthiness inspection and runs reliably for at least 1,000 miles.",
+      "mistakes": ["Rushing reassembly and forgetting to torque in sequence.", "Reusing worn gaskets or old bearings.", "Starting a fresh engine without priming the oil system.", "Skipping measurement of bores and journals."]
+    }
+  ]
+}

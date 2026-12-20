@@ -1,0 +1,117 @@
+{
+  "hobby": "ctf",
+  "nodes": [
+    {
+      "id": "ctf-formats", "name": "How CTFs Work", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the two main formats, jeopardy and attack-defence, plus how flags, scoring and teams work before touching a challenge.",
+      "steps": ["Read the rules of a beginner-friendly event such as picoCTF and note the flag format, for example flag{...}.", "Learn the jeopardy categories: web, crypto, forensics, reverse engineering, pwn, OSINT and miscellaneous.", "Create an account on a practice platform and solve one easy warm-up challenge end to end.", "Join a team chat and read how experienced players describe their approach in write-ups of past events."],
+      "drills": ["Read 3 published write-ups of easy challenges and summarise each solution in two sentences.", "Solve 5 warm-up challenges, logging how long each took."],
+      "mastery": "You can explain the difference between jeopardy and attack-defence and submit a correct flag on a practice platform.",
+      "mistakes": ["Attacking any system that is not part of the event's stated scope.", "Skipping the rules and flag format, then losing points on submissions.", "Staring at one challenge for hours without moving on."]
+    },
+    {
+      "id": "linux-cli", "name": "Linux Command Line Toolkit", "tier": 1, "requires": ["ctf-formats"], "hours": 6, "partyTrick": 10,
+      "summary": "Most CTF work happens in a terminal, so fast fluency with core Unix tools pays off in every category.",
+      "steps": ["Install a Linux VM such as Kali or Parrot, or use WSL, and take a snapshot before experimenting.", "Practise grep, find, strings, file, xxd, cut, sort, uniq and pipes to slice data quickly.", "Learn to read file permissions, processes and network sockets with ls -l, ps and ss.", "Play the OverTheWire Bandit wargame through at least level 15, writing down each new command."],
+      "drills": ["Extract all unique IP addresses from a 10,000-line log using only pipes, in under 3 minutes.", "Complete 5 Bandit levels in one sitting without looking at hints."],
+      "mastery": "You can answer questions about an unfamiliar log or binary file using only standard command-line tools within 5 minutes.",
+      "mistakes": ["Running unknown tools or malware samples on your real machine instead of a VM.", "Copying commands without understanding the flags.", "Forgetting to snapshot the VM before risky experiments."]
+    },
+    {
+      "id": "encodings-basics", "name": "Encodings & Classic Ciphers", "tier": 1, "requires": ["ctf-formats"], "hours": 4,
+      "summary": "Recognise Base64, hex, URL encoding and old ciphers like Caesar and Vigenere, the bread and butter of early challenges.",
+      "steps": ["Learn to spot Base64 by its alphabet and equals-sign padding, and hex by pairs of digits.", "Use CyberChef to chain decode operations and see each stage of the transformation.", "Break a Caesar cipher by brute force, then a monoalphabetic substitution by frequency analysis.", "Decode a Vigenere cipher using the index of coincidence to find the key length first."],
+      "drills": ["Decode 10 nested encodings, such as hex inside Base64 inside ROT13, in under 15 minutes.", "Write a small script that brute-forces all 25 Caesar shifts and ranks them by English letter frequency."],
+      "mastery": "You can identify and peel apart three layers of encoding on sight and crack a Vigenere ciphertext of 200 letters.",
+      "mistakes": ["Calling encoding encryption, then hunting for a key that does not exist.", "Trying only one decoding order.", "Ignoring trailing whitespace or padding that hides the real pattern."]
+    },
+    {
+      "id": "python-scripting", "name": "Python for CTFs", "tier": 1, "requires": ["linux-cli"], "hours": 8,
+      "summary": "A few lines of Python turn tedious manual steps into automated solves, especially with sockets, bytes and requests.",
+      "steps": ["Learn bytes versus strings, struct.pack and unpack, and converting between hex, integers and raw bytes.", "Use the requests library to send GET and POST requests with custom headers and cookies.", "Connect to a remote service with pwntools remote() and send and receive data programmatically.", "Wrap your solves in a reusable script template that takes host and port as arguments."],
+      "drills": ["Automate a challenge that asks 50 maths questions over a socket and answers in under a second each.", "Write a 20-line brute-forcer for a 4-digit PIN web form on your own local test app."],
+      "mastery": "You can script a solver for an interactive socket challenge within 20 minutes of reading its description.",
+      "mistakes": ["Mixing up str and bytes in Python 3.", "Hand-typing 100 repetitive answers instead of scripting.", "Running brute-force scripts against targets without permission."]
+    },
+    {
+      "id": "web-basics", "name": "Web: Inspection & Injection", "tier": 2, "requires": ["python-scripting"], "hours": 14,
+      "summary": "Find and exploit common web flaws like SQL injection, XSS, path traversal and weak sessions in deliberately vulnerable apps.",
+      "steps": ["Use the browser developer tools to read source, cookies, headers and network requests for hidden hints.", "Set up Burp Suite Community and intercept, edit and replay requests to a local test app.", "Learn SQL injection with union-based and boolean payloads using PortSwigger Web Security Academy labs.", "Practise reflected and stored XSS, directory traversal and insecure direct object reference on lab apps."],
+      "drills": ["Complete 10 PortSwigger apprentice labs, writing down the vulnerable parameter for each.", "Solve 5 web challenges on a CTF practice site without reading the hints."],
+      "mastery": "You can find and exploit a SQL injection or path traversal in an unfamiliar practice app within 30 minutes.",
+      "mistakes": ["Testing real websites without authorisation.", "Running automated scanners when manual probing would reveal the bug.", "Forgetting to URL-encode payloads."]
+    },
+    {
+      "id": "crypto-rsa", "name": "Crypto: RSA & Modern Primitives", "tier": 2, "requires": ["encodings-basics", "python-scripting"], "hours": 14,
+      "summary": "Break textbook RSA misuse and common cipher-mode mistakes, which make up much of CTF cryptography.",
+      "steps": ["Learn RSA mechanics: n, e, d, phi, modular exponentiation and why factoring n reveals the private key.", "Attack small primes with factordb or Yafu, small e with cube roots, and shared moduli with extended gcd.", "Study XOR with a repeated key and many-time pads, recovering plaintext by crib dragging.", "Understand AES-ECB patterns and CBC bit flipping, then try them on practice challenges."],
+      "drills": ["Solve 6 RSA challenges using pycryptodome and gmpy2, categorising the weakness in each.", "Break a repeating-key XOR ciphertext of 300 bytes by finding key length with Hamming distance."],
+      "mastery": "You can identify which classic RSA or XOR weakness a challenge uses and have a working solve script in under 30 minutes.",
+      "mistakes": ["Trying to brute force a properly sized key.", "Forgetting to convert between integers and bytes correctly.", "Writing your own crypto instead of using vetted libraries."]
+    },
+    {
+      "id": "forensics-stego", "name": "Forensics & Steganography", "tier": 2, "requires": ["linux-cli", "encodings-basics"], "hours": 12,
+      "summary": "Dig hidden data out of files, images, disk images and packet captures.",
+      "steps": ["Inspect unknown files with file, exiftool, strings and binwalk, checking headers against known magic bytes.", "Open pcap files in Wireshark, filter by protocol and follow TCP streams to extract transferred files.", "Look for image steganography using zsteg, steghide, LSB analysis and by checking colour channels in Stegsolve.", "Mount a disk image read-only and recover deleted files with Autopsy or the Sleuth Kit."],
+      "drills": ["Analyse 5 packet captures and extract one hidden artefact from each.", "Repair a PNG with a corrupted header by comparing it to a valid one in a hex editor."],
+      "mastery": "You can take an unknown file or capture and locate the hidden flag using at least three different tools within 25 minutes.",
+      "mistakes": ["Working on the original evidence file instead of a copy.", "Trusting file extensions over magic bytes.", "Missing data appended after the end-of-file marker."]
+    },
+    {
+      "id": "osint-misc", "name": "OSINT & Miscellaneous", "tier": 2, "requires": ["ctf-formats"], "hours": 8, "partyTrick": 20,
+      "summary": "Use public information and lateral thinking to find answers, where image searches, maps and archives matter more than exploits.",
+      "steps": ["Learn reverse image search with several engines and read EXIF data for GPS and device clues.", "Use geolocation tricks such as street signs, shadows, vegetation and language to place a photo on a map.", "Search archive.org snapshots and public records, WHOIS data and certificate transparency logs.", "Read the challenge text closely for puns, since miscellaneous tasks often hide the trick in wording."],
+      "drills": ["Geolocate 5 street-level photos to within 1 kilometre using only public tools.", "Trace a fictional practice domain's history through WHOIS and archived pages."],
+      "mastery": "You can place an unlabelled photograph within a city and justify it with at least three visible clues.",
+      "mistakes": ["Looking up real private individuals, which crosses ethical and legal lines.", "Going down a rabbit hole before checking the challenge scope.", "Forgetting to check the image's metadata first."]
+    },
+    {
+      "id": "reverse-engineering", "name": "Reverse Engineering Binaries", "tier": 3, "requires": ["python-scripting", "linux-cli"], "hours": 25,
+      "summary": "Understand what compiled programs do without source code, using disassemblers and debuggers.",
+      "steps": ["Learn x86-64 basics: registers, the stack, calling conventions and common instructions such as mov, cmp and jmp.", "Open binaries in Ghidra and rename functions and variables as you work out what they do.", "Step through programs in GDB with pwndbg or gef, setting breakpoints and inspecting memory.", "Solve crackme-style challenges, then handle simple obfuscation like XOR strings and anti-debug checks."],
+      "drills": ["Solve 8 beginner crackmes and write one paragraph on how each check worked.", "Recover a hard-coded flag from a stripped binary using only static analysis in Ghidra."],
+      "mastery": "You can reverse a medium-difficulty flag-checker binary and write a keygen or solver for it in under 90 minutes.",
+      "mistakes": ["Running suspicious binaries outside an isolated VM.", "Reading assembly line by line instead of following the main logic.", "Not saving Ghidra renames and notes as you go."]
+    },
+    {
+      "id": "pwn-stack", "name": "Binary Exploitation: Stack", "tier": 3, "requires": ["reverse-engineering"], "hours": 25,
+      "summary": "Turn memory-safety bugs into code execution, starting with buffer overflows and return-oriented programming.",
+      "steps": ["Study how the stack frame, saved return address and canaries work, then trigger a classic overflow in a lab binary.", "Use pwntools cyclic patterns to find the offset, and overwrite the return address to call a win function.", "Learn ROP: collect gadgets with ROPgadget and chain them to call system with a controlled argument.", "Defeat ASLR and NX by leaking libc addresses, then calculate base addresses and offsets."],
+      "drills": ["Solve 6 pwn challenges of rising difficulty, starting with ret2win and ending with ret2libc.", "Write the same exploit twice, once with hand-computed offsets and once fully automated with pwntools."],
+      "mastery": "You can exploit a stack overflow with NX and ASLR enabled using a ret2libc chain, and your script works reliably 9 times out of 10.",
+      "mistakes": ["Forgetting stack alignment on x86-64, which crashes calls to system.", "Using hard-coded addresses that change with ASLR.", "Exploiting remote services that are not part of a contest."]
+    },
+    {
+      "id": "web-advanced", "name": "Advanced Web Exploitation", "tier": 3, "requires": ["web-basics"], "hours": 20,
+      "summary": "Chain deeper flaws such as SSRF, deserialisation, template injection and authentication bypasses into full compromises.",
+      "steps": ["Study server-side template injection for Jinja2 and Twig, and move from a probe like 7*7 to command execution.", "Practise SSRF to reach internal services and cloud metadata endpoints in a lab environment.", "Explore insecure deserialisation in Python pickle and PHP, plus JWT weaknesses like the none algorithm.", "Read other players' write-ups of hard web challenges and rebuild their exploit chains yourself."],
+      "drills": ["Solve 5 medium-or-harder web challenges, recording the full exploit chain for each.", "Rebuild one real published CVE in a Docker lab and write a short report."],
+      "mastery": "You can chain two or more vulnerabilities to reach remote code execution in a medium-rated web challenge without hints.",
+      "mistakes": ["Giving up on a chain after the first dead end instead of mapping the whole app.", "Testing payloads against live third-party sites.", "Ignoring the app's source when it is provided."]
+    },
+    {
+      "id": "team-play", "name": "Team Strategy & Live Competition", "tier": 4, "requires": ["web-advanced", "crypto-rsa", "forensics-stego"], "hours": 30, "partyTrick": 30,
+      "summary": "Compete well under time pressure by dividing categories, sharing notes and prioritising points.",
+      "steps": ["Join or form a team and agree roles by specialty, with a shared note document and a chat channel per challenge.", "Triage at the start of an event: sort challenges by points and solves, and grab the easy wins first.", "Keep a personal toolkit repository of scripts, wordlists and cheat sheets that you can access offline.", "Play at least 4 live events, and hold a short post-mortem after each to log what you missed."],
+      "drills": ["Run a 6-hour team practice session using an archived contest and compare your score to the original scoreboard.", "Write up your 3 best solves from each event in a public or team write-up repository."],
+      "mastery": "Your team finishes in the top 25 percent of a ranked CTF on CTFtime with at least 5 flags you personally solved.",
+      "mistakes": ["Duplicating work because nobody posts what they are attempting.", "Spending 3 hours on one hard challenge while easier points sit unclaimed.", "Forgetting to submit flags before the event closes."]
+    },
+    {
+      "id": "advanced-pwn", "name": "Heap, Kernel & Advanced Exploits", "tier": 4, "requires": ["pwn-stack", "reverse-engineering"], "hours": 40,
+      "summary": "Exploit allocator internals and other advanced primitives that separate strong teams from the pack.",
+      "steps": ["Learn how glibc malloc manages chunks, bins and tcache, then study use-after-free and double-free bugs.", "Reproduce classic heap techniques such as tcache poisoning and fastbin attacks on practice challenges from how2heap.", "Explore format string bugs for arbitrary read and write, including overwriting GOT entries.", "Try a beginner kernel or sandbox-escape challenge, and read how others solved it before writing your own exploit."],
+      "drills": ["Solve 4 heap challenges and diagram the heap state before and after each exploit step.", "Reproduce a published exploit for a real CVE in a patched-out lab VM, and explain each stage in writing."],
+      "mastery": "You can solve a heap-based pwn challenge with a current glibc version from scratch and explain which mitigations your exploit bypasses.",
+      "mistakes": ["Using techniques that were mitigated in the glibc version of the challenge.", "Skipping the diagrams, then losing track of chunk states.", "Practising on production software rather than your own lab."]
+    },
+    {
+      "id": "ctf-author", "name": "Author & Mentor", "tier": 5, "requires": ["team-play", "advanced-pwn"], "hours": 40, "partyTrick": 45,
+      "summary": "Reach mastery by building original challenges, publishing deep write-ups and teaching newcomers, as well as placing at major events.",
+      "steps": ["Design an original challenge in your strongest category, with a fixed solve path, hints and a Docker deployment.", "Playtest it with three people, adjust difficulty until about a third of testers solve it, and verify no unintended solutions exist.", "Qualify for and play a major finals or a ranked top-tier event, with a coordinated plan for all categories.", "Run a workshop or mentoring series for beginners, using your own challenges and write-ups as material."],
+      "drills": ["Publish one detailed write-up per month for 6 months, with scripts and the reasoning behind each decision.", "Have two outsiders find flaws in your challenge, then fix every one of them before release."],
+      "mastery": "You have authored a challenge used in a public event with a healthy solve rate, and your team has placed in the top 10 percent of a major ranked CTF.",
+      "mistakes": ["Releasing a challenge with an unintended shortcut that spoils the scoreboard.", "Making challenges that rely on guessing instead of skill.", "Exposing real credentials or infrastructure inside a challenge image."]
+    }
+  ]
+}

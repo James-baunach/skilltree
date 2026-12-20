@@ -1,0 +1,125 @@
+{
+  "hobby": "flight-sim",
+  "nodes": [
+    {
+      "id": "controls-setup", "name": "Controls and Settings", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up a joystick or yoke, rudder control and keybindings so the sim feels natural, and choose realistic settings that you can grow into.",
+      "steps": ["Connect your joystick or yoke and calibrate every axis in the sim and the operating system.", "Set dead zones small and sensitivity low so small inputs make small changes.", "Bind keys or buttons for flaps, gear, trim, brakes and views.", "Choose a small piston aircraft, such as a Cessna 172, as your first plane."],
+      "drills": ["Fly 10 minutes of straight and level flight without touching the keys, using only the stick.", "Test every bound button once in a parked aircraft and write a quick-reference list."],
+      "mastery": "Every axis calibrates to full range, and you can reach flaps, gear, trim and brakes without searching for them.",
+      "mistakes": ["Leaving the sensitivity high and overcontrolling the aircraft.", "Skipping calibration and finding the plane pulls to one side.", "Starting with a heavy airliner before learning the basics."]
+    },
+    {
+      "id": "flight-instruments", "name": "Reading the Instruments", "tier": 1, "requires": ["controls-setup"], "hours": 4,
+      "summary": "Learn the six basic flight instruments: airspeed, attitude, altimeter, turn coordinator, heading indicator and vertical speed. They tell you what the aircraft is doing.",
+      "steps": ["Identify each instrument on the panel and what it measures.", "Fly level at 2,000 feet and note how each instrument reads.", "Climb and descend gently, watching the altimeter and vertical speed together.", "Practise a scan pattern that moves your eyes across all six instruments in order."],
+      "drills": ["Fly a 10 minute straight and level leg at 2,000 feet within 100 feet of altitude.", "Do a full instrument scan every 10 seconds for 5 minutes using a timer."],
+      "mastery": "You can hold altitude within 100 feet and heading within 5 degrees for 5 minutes by instruments alone.",
+      "mistakes": ["Staring at one instrument and drifting on the others.", "Chasing the vertical speed needle.", "Mixing up heading and course."]
+    },
+    {
+      "id": "pattern-flying", "name": "Takeoff, Circuit and Landing", "tier": 1, "requires": ["flight-instruments"], "hours": 12,
+      "summary": "A rectangular circuit around the runway is the base of all flying. Learn to take off, fly the pattern and land safely in light winds.",
+      "steps": ["Line up on the runway, set takeoff flaps, apply full power and rotate at the correct speed, such as 55 knots in a Cessna 172.", "Climb to 1,000 feet above the ground and turn crosswind, downwind, base and final with gentle bank angles.", "Reduce power on downwind, extend flaps and trim for the correct approach speed.", "Flare gently just above the runway, reduce power to idle and let the main wheels touch first."],
+      "drills": ["Fly 15 circuits in a row and record the touchdown point and the speed for each.", "Do 10 go-arounds from short final to learn the full power, flaps up, climb routine."],
+      "mastery": "You complete 10 consecutive circuits with landings on the runway centreline within the first third and a gentle touchdown.",
+      "mistakes": ["Pulling back hard on the stick after takeoff.", "Landing too fast and floating down the runway.", "Not flaring and slamming the nosewheel down."]
+    },
+    {
+      "id": "checklists", "name": "Checklists and Procedures", "tier": 1, "requires": ["pattern-flying"], "hours": 4,
+      "summary": "Real pilots use checklists for every phase of flight. Following them in the sim builds habits and prevents errors.",
+      "steps": ["Find the official checklist for your aircraft, such as the Cessna 172 POH, and print or open it.", "Read each item aloud and touch the control or switch as you confirm it.", "Use flow patterns for before-start, before-takeoff, cruise and before-landing checks.", "Practise an engine failure and fire checklist from memory in a safe test flight."],
+      "drills": ["Fly a full flight using every checklist for each phase, from start-up to shutdown.", "Run the before-landing checklist on every approach for 10 flights."],
+      "mastery": "You complete a start-to-shutdown flight using the correct checklists with no missed items.",
+      "mistakes": ["Skipping the checklist when you feel rushed.", "Reading items without verifying the switch position.", "Using checklists for the wrong aircraft version."]
+    },
+    {
+      "id": "navigation-vfr", "name": "Visual Navigation and Maps", "tier": 2, "requires": ["checklists"], "hours": 15,
+      "summary": "Fly from A to B using landmarks, a chart and a clock. This builds situational awareness and a real feel for distance and time.",
+      "steps": ["Plan a route of 40 to 60 nautical miles using a VFR chart or an online planner such as SkyVector.", "Pick checkpoints such as rivers, roads and towns, and note the heading and time between each.", "Fly with the heading, a fixed speed and a stopwatch, correcting for wind drift.", "Use pilotage and dead reckoning, and confirm with GPS only afterwards."],
+      "drills": ["Fly three cross-country legs of 30 minutes, arriving within 2 minutes of the planned time.", "Mark the actual track against your plan and note the heading error."],
+      "mastery": "You fly a 60 nautical mile cross-country by chart and clock and arrive within 2 minutes and 3 nautical miles of the destination.",
+      "mistakes": ["Relying on GPS from the start.", "Ignoring wind and ending up off course.", "Choosing checkpoints that are hard to see from the air."]
+    },
+    {
+      "id": "radio-navigation", "name": "Radio Navigation: VOR and NDB", "tier": 2, "requires": ["navigation-vfr"], "hours": 12,
+      "summary": "Use VOR radials and NDB bearings to navigate without GPS. These skills still matter for instrument flying and for understanding airways.",
+      "steps": ["Tune a VOR, set the Omni Bearing Selector to a course and centre the needle with a TO or FROM flag.", "Intercept a radial at a 45 degree angle and track it with small heading changes.", "Use an NDB or ADF needle to home to a station and fly a bearing.", "Fly a route of 3 legs, using VORs only, and compare against the GPS."],
+      "drills": ["Intercept and track 5 different radials, holding the needle within one dot for 3 minutes each.", "Fly a 3 leg VOR route and arrive over the final station within 1 nautical mile."],
+      "mastery": "You can navigate a 60 nautical mile route using only VOR navigation and arrive within 1 nautical mile of your target.",
+      "mistakes": ["Flying toward the needle instead of making small changes.", "Confusing TO and FROM.", "Not cross-checking with other navigation."]
+    },
+    {
+      "id": "weather-and-wind", "name": "Weather, Wind and Crosswinds", "tier": 2, "requires": ["pattern-flying"], "hours": 12,
+      "summary": "Wind, cloud and visibility affect every flight. Learn to read METARs and TAFs and handle crosswind landings safely.",
+      "steps": ["Read a METAR and decode the wind, visibility, cloud base, temperature and pressure.", "Compare the wind direction with the runway heading to find the crosswind component.", "Fly a crosswind approach using the crab method, then use a wing-low slip to land.", "Learn VFR minima and decide when not to fly."],
+      "drills": ["Decode 10 real METARs and write down the crosswind for each runway.", "Land 10 times with a 10 knot crosswind and keep the aircraft on the centreline."],
+      "mastery": "You can land with a 10 to 15 knot crosswind on the centreline in 8 of 10 attempts, and you correctly decode METARs and TAFs.",
+      "mistakes": ["Landing with the nose straight into a crosswind and drifting off.", "Flying in weather below VFR minima.", "Misreading altimeter settings in the METAR."]
+    },
+    {
+      "id": "atc-communication", "name": "Air Traffic Control Communication", "tier": 3, "requires": ["radio-navigation", "weather-and-wind"], "hours": 25,
+      "summary": "Use standard phraseology to talk to ATC, either with the sim's built-in controller or online networks such as VATSIM and IVAO.",
+      "steps": ["Learn standard phrases for readbacks, requests and position reports, such as 'taxi to holding point runway 27'.", "Practise with the built-in ATC and read back every clearance accurately.", "Join an online network and read its code of conduct and training material.", "Fly a full flight with ATC from clearance delivery to landing and shutdown."],
+      "drills": ["Make 10 radio calls aloud per flight, with correct format and readbacks.", "Complete 3 full online flights and review your voice recordings."],
+      "mastery": "You fly a complete flight on an online network, using correct phraseology and readbacks throughout.",
+      "mistakes": ["Talking too fast or not listening for your callsign.", "Forgetting to read back the runway and altitude.", "Using slang rather than standard phrases."]
+    },
+    {
+      "id": "ifr-basics", "name": "Instrument Flying and ILS Approaches", "tier": 3, "requires": ["radio-navigation", "checklists"], "hours": 40,
+      "summary": "Fly in cloud by reference to instruments alone, using procedures, charts and the instrument landing system to descend to a runway.",
+      "steps": ["Practise basic instrument flight, including climbs, turns and descents with a hood or in cloud.", "Read a departure, an enroute chart and an approach plate with its minimums.", "Set up the ILS frequency and fly the localizer and glideslope, with small corrections.", "Decide at the decision altitude whether to land or execute a missed approach."],
+      "drills": ["Fly 10 ILS approaches and record how often you reach the decision altitude stable.", "Fly 5 missed approaches and complete the published procedure each time."],
+      "mastery": "You fly an ILS approach to minimums with the needles within one dot and land or go around correctly in 8 of 10 attempts.",
+      "mistakes": ["Chasing the needles with large corrections.", "Descending below minimums without visual contact.", "Missing the approach briefing before the final fix."]
+    },
+    {
+      "id": "airliner-systems", "name": "Airliner Systems and Automation", "tier": 3, "requires": ["ifr-basics"], "hours": 40,
+      "summary": "Learn a twin-engine jet airliner such as the A320 or 737: flight management computer, autopilot modes, pressurisation and fuel systems.",
+      "steps": ["Complete the tutorial flight of a study-level airliner and learn its cold and dark start.", "Programme the flight management computer with a route, performance data and a SID and STAR.", "Understand autopilot modes and what each annunciation on the display means.", "Manage fuel, bleed air and electrical systems through normal and abnormal cases."],
+      "drills": ["Fly a short 1 hour airliner route five times, using the FMC for every phase.", "Fly 3 flights with one system failure each and follow the checklist."],
+      "mastery": "You fly a full gate-to-gate airliner flight with FMC programming, correct autopilot use and a normal landing without help.",
+      "mistakes": ["Trusting automation without monitoring.", "Entering wrong performance numbers.", "Not knowing which autopilot mode is active."]
+    },
+    {
+      "id": "emergency-handling", "name": "Emergencies and Failures", "tier": 4, "requires": ["ifr-basics", "airliner-systems"], "hours": 30,
+      "summary": "Practise engine failures, fires, system faults and diversions, using failure options in the sim. The aim is calm, systematic handling.",
+      "steps": ["Learn the sequence of aviate, navigate, communicate, and apply it to every failure.", "Practise engine failure after takeoff and in cruise, including glide speed and forced landing selection.", "Fly an engine-out approach in a twin and memorise the key actions.", "Declare an emergency to ATC with the call, souls on board and fuel remaining."],
+      "drills": ["Do 10 engine failures at random points and land safely in at least 8.", "Practise 5 diversions with the fuel and weather in mind."],
+      "mastery": "You handle a random engine failure after takeoff and land safely in at least 8 of 10 attempts, following the correct procedure.",
+      "mistakes": ["Trying to return to the runway without enough height.", "Skipping the call to ATC.", "Fixating on the fault and letting the aircraft fly itself."]
+    },
+    {
+      "id": "advanced-ops", "name": "Advanced Operations and Mountain Flying", "tier": 4, "requires": ["ifr-basics", "weather-and-wind"], "hours": 40,
+      "summary": "Take on demanding flying: short strips, mountains, seaplanes, helicopters or night operations, each with its own technique.",
+      "steps": ["Choose a specialist area, such as short-field bush flying or mountain flying, and read its technique guide.", "Practise short takeoff and landing techniques with accurate speed control.", "In mountains, learn density altitude, ridge crossing at 45 degrees and escape routes.", "Plan flights with performance charts and add safety margins."],
+      "drills": ["Fly 10 short-field landings and stop within 300 metres.", "Cross a mountain pass on 5 flights using the 45 degree ridge technique."],
+      "mastery": "You plan and fly a challenging route using performance charts and land at a demanding airfield within your planned margins.",
+      "mistakes": ["Ignoring density altitude on hot days.", "Flying into a valley without an escape route.", "Planning with no fuel reserve."]
+    },
+    {
+      "id": "virtual-airline-teaching", "name": "Virtual Airline, Events and Teaching", "tier": 5, "requires": ["emergency-handling", "advanced-ops", "atc-communication"], "hours": 120,
+      "summary": "At the top, you fly regularly in a virtual airline, join large online events, act as a virtual controller or instructor, and help others learn.",
+      "steps": ["Join a virtual airline and fly scheduled routes using its procedures and logging tools.", "Take part in large events such as a Cross the Pond flight or a fly-in on VATSIM.", "Train as a virtual air traffic controller, passing the network's exams.", "Mentor newer pilots through their first flights and review their landings."],
+      "drills": ["Log 50 flights with a virtual airline and track the landing rates for each.", "Complete 20 hours of controller practice and take the network's rating exam."],
+      "mastery": "You hold a controller or instructor rating on a recognised online network, or lead a group event, and mentor others to a safe solo flight.",
+      "mistakes": ["Treating events as races rather than safe operations.", "Giving instructions without checking the student's level.", "Neglecting rest and logging too many hours at the screen."]
+    },
+    {
+      "id": "approach-and-landing", "name": "Stabilised Approaches and Landings", "tier": 2, "requires": ["pattern-flying", "checklists"], "hours": 12,
+      "summary": "A consistent approach to a smooth touchdown is the core skill of every pilot, virtual or real.",
+      "steps": ["Fly a stabilised approach at a fixed speed, for example 70 knots in a light aircraft, with the correct flap setting by 500 feet above ground.", "Aim for a constant glide path of about 3 degrees, using a PAPI light or the ILS glideslope as your guide.", "Flare gently by raising the nose in the last few feet and reduce power so the main wheels touch first.", "Go around immediately if you are not stable at 300 feet, adding full power and climbing straight ahead."],
+      "drills": ["Fly 20 circuits at one airport and log the touchdown vertical speed of each.", "Practise 5 go-arounds from 100 feet and 5 crosswind landings with 10 knot crosswinds."],
+      "mastery": "You land within the first third of the runway at under 200 feet per minute in 8 of 10 consecutive landings, including 3 with a crosswind.",
+      "mistakes": ["Chasing the glideslope with big power changes.", "Landing flat on the nosewheel instead of the main wheels.", "Pressing on with an unstable approach instead of going around."]
+    },
+    {
+      "id": "online-network-flying", "name": "Flying on VATSIM or IVAO", "tier": 3, "requires": ["atc-communication", "navigation-vfr"], "hours": 25,
+      "summary": "Online networks put you in a shared sky with human controllers, which makes the phraseology and procedures real.",
+      "steps": ["Register on VATSIM or IVAO, read the new member material and complete any required rating briefings.", "File a short flight plan between two towered airports and connect with correct callsign and aircraft type.", "Read back every clearance, including runway, altitude, heading and squawk code, exactly as given.", "Fly the full route, handing off between frequencies as directed, and write down any mistake you made on the radio."],
+      "drills": ["Complete 5 online flights of under an hour each, with at least 3 controller handoffs per flight.", "Practise 10 readbacks aloud using a written clearance script until you can do them without pausing."],
+      "mastery": "You complete a 90 minute online IFR flight with 4 controller handoffs and no corrections to your readbacks.",
+      "mistakes": ["Filing the wrong aircraft type or equipment code.", "Reading back only part of the clearance.", "Flying a procedure you have not briefed beforehand."]
+    }
+  ]
+}

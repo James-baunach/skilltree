@@ -1,0 +1,117 @@
+{
+  "hobby": "data-visualization",
+  "nodes": [
+    {
+      "id": "reading-charts", "name": "Reading Charts Critically", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn what makes a chart honest and clear by taking apart charts in the news and in reports.",
+      "steps": ["Collect ten charts from newspapers or reports and note for each the title, axes, units, source and scale.", "Check whether the y axis starts at zero for bars, and whether the scale changes midway.", "Look for hidden choices such as cherry-picked time ranges, dual axes and truncated data.", "Write one sentence stating the message each chart tells, then rate how clearly it does so."],
+      "drills": ["Critique five charts and write what you would change in each, in two sentences.", "Find one misleading chart and redraw it honestly in a spreadsheet."],
+      "mastery": "You can spot at least three common distortions in a published chart and redraw it with a clear message.",
+      "mistakes": ["Trusting a chart because it looks professional.", "Ignoring axis scales and units.", "Judging a chart by looks and not by what it says."]
+    },
+    {
+      "id": "data-types-and-cleaning", "name": "Data Types and Cleaning", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Understand categorical, ordinal, numeric and time data, and tidy messy tables before drawing anything.",
+      "steps": ["Learn the four data types: nominal, ordinal, interval and ratio, and which charts suit each.", "Open a messy CSV in a spreadsheet and fix duplicate rows, inconsistent spellings, blank cells and mixed date formats.", "Reshape data so each row is one observation and each column is one variable, the tidy format.", "Keep a record of every change in a notes sheet so the cleaning can be repeated."],
+      "drills": ["Clean a public dataset of at least 500 rows, document five changes and keep the raw copy untouched.", "Convert a wide table to long format with a pivot or unpivot, then chart it."],
+      "mastery": "You turn a messy 1,000 row file into a tidy table with a change log, and another person can reproduce your result.",
+      "mistakes": ["Overwriting the original file.", "Deleting outliers without checking if they are real.", "Mixing units, such as thousands and millions, in one column."]
+    },
+    {
+      "id": "choosing-chart-types", "name": "Choosing the Right Chart", "tier": 1, "requires": ["reading-charts", "data-types-and-cleaning"], "hours": 6,
+      "summary": "Match the question to a chart form: comparison, trend, distribution, relationship, composition or geography.",
+      "steps": ["Use bars for comparing categories, lines for change over time and scatter plots for relationships between two numbers.", "Use histograms or box plots for distributions, and use pie charts only for a few parts of a whole.", "Sort bars by value unless the categories have a natural order, and use horizontal bars for long labels.", "Try three different chart types for one dataset and pick the one that answers your question fastest."],
+      "drills": ["Build five charts from one dataset, each answering a different question, in a spreadsheet.", "Replace a pie chart with 12 slices by a sorted bar chart and compare readability with a friend."],
+      "mastery": "Given a dataset and a question, you choose a chart type in under a minute that a reader decodes correctly at least 90 percent of the time.",
+      "mistakes": ["Using 3D effects that distort values.", "Using a pie for many categories.", "Choosing the chart before knowing the question."]
+    },
+    {
+      "id": "visual-encoding-and-colour", "name": "Visual Encoding and Colour", "tier": 2, "requires": ["choosing-chart-types"], "hours": 8,
+      "summary": "Map data to position, length, colour and size in a way that people decode accurately, and use colour with purpose.",
+      "steps": ["Learn the perception ranking: position along a common scale is read most accurately, then length, angle, area and colour.", "Use sequential palettes for ordered values, diverging for data around a midpoint and categorical for groups, with no more than six hues.", "Test palettes with a colour blindness simulator and use tools like ColorBrewer for safe palettes.", "Use grey for context and a single accent to highlight the story, instead of colouring everything."],
+      "drills": ["Redraw a rainbow coloured heatmap with a sequential palette and compare readings with a colleague.", "Make a line chart with ten series, and fix it by highlighting one line and greying the rest."],
+      "mastery": "You build charts whose palette stays distinguishable for colour blind viewers and whose accent draws the eye to the key point.",
+      "mistakes": ["Using rainbow scales for ordered data.", "Using red and green as the only difference.", "Giving each category a loud colour so nothing stands out."]
+    },
+    {
+      "id": "spreadsheet-charting", "name": "Charting in Spreadsheets", "tier": 2, "requires": ["choosing-chart-types"], "hours": 8,
+      "summary": "Make clean charts in Excel or Google Sheets, using pivot tables, formatting and sensible defaults overridden.",
+      "steps": ["Build a pivot table to summarise raw data by category and period, then create a chart from it.", "Remove default clutter: gridlines, borders, legends where direct labels work and unneeded decimal places.", "Format axes with clear units, round tick marks and a descriptive title that states the finding.", "Export at high resolution and check it at slide and mobile sizes."],
+      "drills": ["Turn five default spreadsheet charts into clean, labelled versions in under 15 minutes each.", "Build a pivot table dashboard with three linked charts from a sales dataset."],
+      "mastery": "You make a publication-ready chart in a spreadsheet in under fifteen minutes, with a headline that states the finding.",
+      "mistakes": ["Leaving default colours and gridlines in.", "Using a vague title like Sales by Month.", "Copying a chart as a low resolution screenshot."]
+    },
+    {
+      "id": "small-multiples-and-comparison", "name": "Small Multiples and Comparison", "tier": 2, "requires": ["choosing-chart-types"], "hours": 6,
+      "summary": "Split busy charts into a grid of small, consistent panels so patterns across groups become easy to compare.",
+      "steps": ["Replace a spaghetti line chart of ten series with ten small panels sharing the same axes and scale.", "Keep the same y axis range in every panel unless you say otherwise, so heights compare honestly.", "Order the panels meaningfully, such as by size, region or change, and label each directly with its name.", "Add a faint reference line, such as the overall average, in every panel to anchor comparison."],
+      "drills": ["Turn one crowded multi-line chart into a six panel grid and ask two people which is easier to read.", "Make a slope chart comparing two years across fifteen categories and label the ends directly."],
+      "mastery": "You convert a cluttered chart of eight or more series into small multiples that a reader uses to find the highest and lowest group in under ten seconds.",
+      "mistakes": ["Letting each panel auto scale so the heights lie.", "Leaving panels in alphabetical order when size would tell the story.", "Repeating full axis labels on every panel."]
+    },
+    {
+      "id": "annotation-and-storytelling", "name": "Annotation and Storytelling", "tier": 2, "requires": ["visual-encoding-and-colour"], "hours": 8,
+      "summary": "Add titles, labels and notes that guide readers to the insight, turning a chart from a picture into an argument.",
+      "steps": ["Write an active title that states the finding, such as Sales doubled after June, with a lighter subtitle for the details.", "Label lines and bars directly and add annotations for key events, with short notes in the data area.", "Use focus, such as a bold line, a highlighted bar or a shaded period, to direct attention.", "State the source, date and any caveats in small text beneath the chart."],
+      "drills": ["Take three charts and rewrite titles, add annotations and compare before and after with five viewers.", "Create a three chart sequence that builds one argument, with each chart answering the question left by the previous one."],
+      "mastery": "A reader can state your chart's main finding after a five second look, and you can show it with a test of at least five people.",
+      "mistakes": ["Letting the chart speak for itself when it cannot.", "Overloading with notes until nothing stands out.", "Forgetting to cite the data source."]
+    },
+    {
+      "id": "code-based-charting", "name": "Charting with Code", "tier": 3, "requires": ["spreadsheet-charting", "annotation-and-storytelling"], "hours": 25,
+      "summary": "Use a programming library such as Python's matplotlib, seaborn or plotly, or R's ggplot2, for repeatable, powerful charts.",
+      "steps": ["Install Python with pandas and matplotlib, or R with ggplot2, and load a CSV into a dataframe.", "Learn the grammar of graphics idea: data, aesthetics, geometry, scale and theme, and build charts layer by layer.", "Write a reusable style function with your fonts, colours and sizes so every chart is consistent.", "Save charts as SVG or high resolution PNG from a script that regenerates them when the data changes."],
+      "drills": ["Reproduce three spreadsheet charts in code and compare time spent to update when new data arrives.", "Write a script that produces a six panel small multiples figure from one dataset."],
+      "mastery": "You regenerate a set of five consistently styled charts from a new dataset with a single command and no manual editing.",
+      "mistakes": ["Copying code without understanding the data structure.", "Accepting default styles instead of defining your own.", "Hardcoding values that should be read from the data."]
+    },
+    {
+      "id": "distributions-and-statistics", "name": "Distributions, Uncertainty and Statistics", "tier": 3, "requires": ["visual-encoding-and-colour", "data-types-and-cleaning"], "hours": 20,
+      "summary": "Show spread, uncertainty and relationships honestly, using box plots, violins, intervals and regression lines with care.",
+      "steps": ["Learn mean, median, standard deviation, quartiles and correlation, and when the mean misleads in skewed data.", "Draw histograms with sensible bin widths, then box plots and violin plots to compare groups.", "Add error bars or confidence bands and state clearly what they represent.", "Show a regression line only with the points, and remind readers that correlation does not mean causation."],
+      "drills": ["Compare three groups with box plots, density plots and a raw dot plot, and write which shows the data best.", "Plot a forecast with a 95 percent confidence band and explain the band in one sentence."],
+      "mastery": "You choose and annotate a distribution chart for a skewed dataset so a non-expert correctly describes the spread and the uncertainty.",
+      "mistakes": ["Showing only averages with no spread.", "Using a bin width that hides or invents features.", "Using error bars without saying what they are."]
+    },
+    {
+      "id": "maps-and-spatial-data", "name": "Maps and Spatial Data", "tier": 3, "requires": ["visual-encoding-and-colour", "code-based-charting"], "hours": 20,
+      "summary": "Make choropleth, symbol and point maps correctly, handling projections, normalisation and geographic data formats.",
+      "steps": ["Learn data formats such as GeoJSON and shapefiles, and load boundaries in QGIS, Python geopandas or R sf.", "Normalise counts to rates, such as per 100,000 people, before colouring regions in a choropleth.", "Choose a suitable projection, and keep area right when comparing regions.", "Use proportional symbols or a cartogram when area misleads, and add a clear legend with class breaks."],
+      "drills": ["Map a count and a rate for the same regions, and write how the picture differs.", "Create a point map of 500 locations using transparency or clustering to avoid overlap."],
+      "mastery": "You produce a normalised choropleth with a justified projection and classification, and a reviewer finds no misleading elements.",
+      "mistakes": ["Mapping raw counts that simply follow population.", "Using the default Web Mercator for world comparisons.", "Using too many classes or an unlabelled legend."]
+    },
+    {
+      "id": "interactive-web-visualisation", "name": "Interactive Web Visualisation", "tier": 4, "requires": ["code-based-charting", "annotation-and-storytelling"], "hours": 30,
+      "summary": "Build interactive charts for the web with tooltips, filters and transitions, using D3.js, Observable Plot, Vega-Lite or similar.",
+      "steps": ["Learn the basics of HTML, SVG and JavaScript, then bind data to elements with D3 or declare charts in Vega-Lite.", "Add tooltips, hover highlighting and filters that reveal detail on demand without hiding the headline.", "Make charts responsive, with viewBox scaling and layouts that change at narrow widths.", "Check keyboard access, text alternatives and performance with thousands of points."],
+      "drills": ["Build an interactive line chart with a tooltip and a dropdown filter, and publish it on a free host.", "Test it with three users on a phone and fix any problems they find."],
+      "mastery": "You publish a responsive, accessible interactive chart that loads in under three seconds and that users use without instructions.",
+      "mistakes": ["Hiding the main message behind hover only.", "Building for desktop and forgetting touch devices.", "Animating for effect rather than for understanding."]
+    },
+    {
+      "id": "dashboards-and-design-systems", "name": "Dashboards and Reporting Systems", "tier": 4, "requires": ["interactive-web-visualisation", "distributions-and-statistics"], "hours": 25,
+      "summary": "Design dashboards that let a team monitor and decide, with a clear layout, consistent style and trustworthy numbers.",
+      "steps": ["Interview the users to find the decisions they make, and list three to five key questions the dashboard must answer.", "Lay out with the most important metric top left, group related charts and keep the number of views small.", "Define metrics precisely, with sources, refresh times and definitions available to users.", "Test with real users, and track whether they use it and whether it changes their decisions."],
+      "drills": ["Design a one page dashboard in a tool such as Tableau, Power BI or Observable, for five questions from a mock team.", "Write a metric dictionary for ten measures with definition, source and refresh schedule."],
+      "mastery": "You deliver a dashboard used weekly by a real team, with documented metrics, and users report it saves them time.",
+      "mistakes": ["Crowding twenty charts onto one page.", "Showing numbers without definitions or dates.", "Building what looks good before asking what users decide."]
+    },
+    {
+      "id": "ethics-and-accessibility-of-data-viz", "name": "Ethics and Accessibility", "tier": 4, "requires": ["distributions-and-statistics", "annotation-and-storytelling"], "hours": 12,
+      "summary": "Visualise responsibly, protecting privacy, avoiding deception and making charts usable for people with different abilities.",
+      "steps": ["Check for privacy risks, such as small groups that identify individuals, and aggregate or suppress them.", "Provide text summaries, alt text and data tables beside charts for screen reader users.", "Review for bias in sampling, labels and framing, and show who is missing from the data.", "Use contrast, patterns or direct labels so that colour blind and low vision readers can read the chart."],
+      "drills": ["Audit one of your charts against a checklist of ten accessibility and ethics points and fix each failure.", "Write alt text of two sentences for five charts, and test them with a screen reader."],
+      "mastery": "You publish a chart with alt text, a data table, and a privacy check, and it passes a WCAG contrast review.",
+      "mistakes": ["Publishing small group figures that reveal individuals.", "Using only colour to separate series.", "Using framing that exaggerates a small change."]
+    },
+    {
+      "id": "published-data-story", "name": "Published Data Story", "tier": 5, "requires": ["dashboards-and-design-systems", "ethics-and-accessibility-of-data-viz", "maps-and-spatial-data"], "hours": 60,
+      "summary": "Research, analyse and publish an original, well sourced data story that is accurate, beautiful and useful to a public audience.",
+      "steps": ["Choose a question the public cares about, find reliable open data and write down your sources and limits.", "Clean and analyse the data in code, check numbers against independent sources and ask an expert to review the claims.", "Design a series of five or more charts or a scrolling piece with annotated, accessible, mobile ready visuals.", "Publish it with methods, code and data, submit it to a venue such as a local news outlet or a community contest, and respond to critique."],
+      "drills": ["Run a pre-publication review with three readers, including one subject expert and one non-specialist, and fix their concerns.", "Write a 300 word methods note covering data sources, cleaning, calculations and limits."],
+      "mastery": "You publish an original data story with open methods that is accepted by a news outlet, a competition or a recognised community, and holds up to expert checks.",
+      "mistakes": ["Starting with a pretty design and hunting for a story.", "Hiding uncertainty to make the story cleaner.", "Publishing without anyone double checking the numbers."]
+    }
+  ]
+}
