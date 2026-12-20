@@ -1,0 +1,117 @@
+{
+  "hobby": "aurora-hunting",
+  "nodes": [
+    {
+      "id": "what-causes-aurora", "name": "What Causes the Aurora", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn how charged particles from the sun meet Earth's magnetic field and light up the upper atmosphere, so forecasts make sense.",
+      "steps": ["Read how the solar wind carries charged particles toward Earth, where the magnetic field guides them to the polar regions.", "Learn that oxygen gives green and rare red light, while nitrogen gives blue and purple edges.", "Find the auroral oval on a map and see how it moves toward the equator in strong storms."],
+      "drills": ["Sketch the sun, the solar wind and the magnetic field lines in a notebook and label each part.", "Find your own latitude on an auroral oval map and write down how far south the oval must expand to reach you."],
+      "mastery": "You can explain in two minutes what makes the aurora and why it is green, and you know whether your latitude sits inside, on or far from the oval.",
+      "mistakes": ["Thinking the aurora is caused by sunlight reflecting off ice.", "Assuming it only occurs in winter, when it mostly depends on darkness.", "Believing it is dangerous to observers."]
+    },
+    {
+      "id": "kp-and-bz", "name": "Kp Index, Bz and Solar Wind", "tier": 1, "requires": ["what-causes-aurora"], "hours": 3,
+      "summary": "Learn the numbers that matter in a forecast: the Kp index, the Bz component of the magnetic field and solar wind speed.",
+      "steps": ["Open the NOAA Space Weather Prediction Center site and find the Kp index, a scale from 0 to 9 of geomagnetic activity.", "Learn that a southward, negative Bz lets solar wind energy into Earth's field, which is the key trigger.", "Compare solar wind speed and density: faster than 500 kilometres per second is promising.", "Check the 3 day forecast and the 30 minute ovation model for your latitude."],
+      "drills": ["Check the forecast each day for two weeks and note the Kp, Bz and speed readings.", "Keep a log comparing predicted Kp with the actual peak that night."],
+      "mastery": "You can look at a live dashboard and say whether tonight is likely to produce a display at your latitude, with the reasons.",
+      "mistakes": ["Fixating on Kp alone and ignoring Bz.", "Assuming a high Kp number guarantees a display at any latitude.", "Reading a forecast that is days old."]
+    },
+    {
+      "id": "dark-sky-and-weather", "name": "Dark Skies and Cloud Cover", "tier": 1, "requires": ["kp-and-bz"], "hours": 3,
+      "summary": "Find places with dark horizons and clear skies, since the best forecast is wasted under light pollution or cloud.",
+      "steps": ["Use a light pollution map to find sites near you with Bortle 4 or darker skies and a clear view to the north.", "Check cloud cover forecasts at low, medium and high levels, not just a single percentage.", "Visit your chosen site by day to check access, parking, hazards and the horizon."],
+      "drills": ["Scout three potential sites and rate each for horizon, access and light pollution.", "Compare two weather models for cloud cover on three evenings and see which was right."],
+      "mastery": "You pick a site and a night using both space and cloud forecasts, then reach it before dark with a backup site chosen.",
+      "mistakes": ["Choosing a site facing a bright town on the northern horizon.", "Checking only total cloud cover and ignoring thin high cirrus.", "Scouting at night for the first time with no daylight check."]
+    },
+    {
+      "id": "dress-and-stay-safe", "name": "Dressing and Staying Safe in the Cold", "tier": 1, "requires": ["dark-sky-and-weather"], "hours": 2,
+      "summary": "Spend hours standing still in freezing, remote places without getting cold, lost or caught in a vehicle hazard.",
+      "steps": ["Dress in three layers: a wicking base, an insulating mid layer and a windproof outer shell, with insulated boots and a warm hat.", "Pack hand warmers, a flask of hot drink and a spare battery, and keep your phone warm in an inside pocket.", "Tell someone your location and return time, carry a headlamp with a red mode and keep your fuel tank over half full.", "Park fully off the road with hazard lights off and watch for ice, wildlife and drivers."],
+      "drills": ["Spend 90 minutes outside on a cold night in your full kit and note any cold spots.", "Pack and check a full kit list the evening before three different trips."],
+      "mastery": "You spend three hours outside in sub-zero conditions comfortably, with a trip plan shared in advance.",
+      "mistakes": ["Wearing cotton that stays wet and cold.", "Letting your car battery or phone die in the cold.", "Parking on the road verge and blocking traffic."]
+    },
+    {
+      "id": "reading-the-sky", "name": "Recognising an Aurora by Eye", "tier": 2, "requires": ["dress-and-stay-safe"], "hours": 6,
+      "summary": "Tell the aurora from clouds, light pollution and the Milky Way, and recognise arcs, bands, rays and corona.",
+      "steps": ["Face magnetic north, or south in the southern hemisphere, and let your eyes adjust for 20 minutes without white light.", "Learn the forms: a faint grey arc, a green band, moving rays and the overhead corona.", "Compare a suspect glow with a camera shot, since cameras often see colour that eyes miss.", "Note how real aurora changes shape over minutes while light pollution stays still."],
+      "drills": ["Make five observations on separate nights and record the form, colour and brightness.", "Take a phone snapshot of each suspected glow to confirm it."],
+      "mastery": "You correctly identify an aurora versus a cloud or skyglow on three consecutive observations, confirmed by a long exposure.",
+      "mistakes": ["Checking your phone screen and losing dark adaptation.", "Mistaking a grey arc for cloud.", "Leaving after the first quiet 10 minutes."]
+    },
+    {
+      "id": "camera-basics-aurora", "name": "Camera Settings for the Aurora", "tier": 2, "requires": ["reading-the-sky"], "hours": 8,
+      "summary": "Set up a camera on manual mode to capture the aurora with sharp stars and good colour.",
+      "steps": ["Mount the camera on a sturdy tripod and switch to manual mode and manual focus set to infinity.", "Start with 15 seconds, f/2.8, ISO 3200, then reduce the time to 3 to 5 seconds when the aurora is bright and moving.", "Use a two second timer or remote release to avoid shake.", "Shoot RAW and set white balance to about 3500 to 4000 kelvin."],
+      "drills": ["Take 30 frames and compare how exposure length changes the sharpness of the rays.", "Fine tune focus on a bright star using live view magnification on three nights."],
+      "mastery": "You capture a sharp aurora frame with pin sharp stars and well exposed rays, with no blur from shake or exposure.",
+      "mistakes": ["Leaving the exposure at 30 seconds so moving rays blur.", "Using autofocus in the dark.", "Not checking focus after changing lenses."]
+    },
+    {
+      "id": "composition-and-foreground", "name": "Foreground and Composition", "tier": 2, "requires": ["camera-basics-aurora"], "hours": 6,
+      "summary": "Frame the aurora with strong foregrounds such as water, mountains or trees to make photographs that tell a story.",
+      "steps": ["Scout a foreground by day: still water for reflections, a lone tree or a mountain ridge.", "Place the horizon on the lower third and let the aurora fill the upper frame.", "Light the foreground gently with a dim headlamp for two seconds, or shoot a separate blue hour frame to blend.", "Try wide lenses of 14 to 24 millimetres to include the full arc."],
+      "drills": ["Shoot the same aurora with three foregrounds and compare.", "Take a panorama of five overlapping frames for a wide aurora arc."],
+      "mastery": "You produce a framed aurora image with a clear foreground, a level horizon and correctly exposed sky and ground.",
+      "mistakes": ["Tilting the horizon.", "Lighting the foreground too brightly and washing out stars.", "Cropping the aurora out of the frame."]
+    },
+    {
+      "id": "moon-and-seasons", "name": "Moon Phase, Season and Timing", "tier": 2, "requires": ["dark-sky-and-weather"], "hours": 4,
+      "summary": "Pick the best nights of the month and year, since moonlight, season and the hour of night change what you can see.",
+      "steps": ["Check the moon phase and aim for the week around the new moon, when faint arcs show best against a dark sky.", "Learn that the equinox months of March and September often bring more geomagnetic activity than midsummer or midwinter.", "Note that activity often peaks in the hours around local magnetic midnight, so plan to stay out from 9pm to 2am."],
+      "drills": ["Mark the new moon dates and equinoxes on a calendar for the next six months.", "Log the time of the best display on five nights and find your local peak hour."],
+      "mastery": "You choose an observing window using moon phase and season, and can explain your choice to a friend in one minute.",
+      "mistakes": ["Planning a trip around a full moon.", "Going to bed at 10pm and missing the peak hours.", "Ignoring midsummer, when the sky never gets dark enough at high latitudes."]
+    },
+    {
+      "id": "solar-cycle-and-storms", "name": "Solar Cycle, CMEs and Coronal Holes", "tier": 3, "requires": ["kp-and-bz", "reading-the-sky"], "hours": 8,
+      "summary": "Understand the sources of strong aurora, including coronal mass ejections and coronal holes, and plan around the solar cycle.",
+      "steps": ["Learn that coronal mass ejections arrive one to three days after eruption, while coronal holes give recurring 27 day streams.", "Follow sunspot and flare reports on the Space Weather Prediction Center site and SpaceWeatherLive.", "Understand the roughly 11 year solar cycle and why activity peaks bring more storms.", "Read CME arrival forecasts and watch the DSCOVR or ACE satellite data for the shock."],
+      "drills": ["Track one coronal hole across a full solar rotation and note the aurora following it.", "Log three CME forecasts and compare the predicted arrival time with the actual."],
+      "mastery": "You predict a CME arrival window and are ready at your site on the night it hits, within a window of six hours.",
+      "mistakes": ["Assuming a flare means an immediate aurora, when CMEs take days.", "Forgetting that CME impact depends on Bz after arrival.", "Overlooking the 27 day recurrence of a coronal hole."]
+    },
+    {
+      "id": "tracking-the-oval", "name": "Real-Time Monitoring and Alerts", "tier": 3, "requires": ["solar-cycle-and-storms"], "hours": 8,
+      "summary": "Use live data and alerts to decide in the moment when to go out, not just from the daily forecast.",
+      "steps": ["Set alerts on an aurora app or Telegram group for Kp thresholds and Bz flips at your latitude.", "Watch the real time solar wind and magnetometer data from a nearby station.", "Watch for a substorm: a rapid brightening and a surge in the local magnetometer trace.", "Decide to move to a better site if a cloud break appears in the satellite imagery."],
+      "drills": ["Follow live data through three evenings and note the lead time between a Bz flip and visible activity.", "Keep a chart of magnetometer readings against what you saw in the sky."],
+      "mastery": "You use live data to be at the right site before a substorm and capture it, on at least two occasions.",
+      "mistakes": ["Reacting to alerts with no plan for where to go.", "Ignoring the 15 to 60 minute delay between the solar wind and the sky response.", "Staring at data instead of at the sky."]
+    },
+    {
+      "id": "timelapse-aurora", "name": "Aurora Timelapse and Video", "tier": 3, "requires": ["composition-and-foreground", "tracking-the-oval"], "hours": 10, "partyTrick": 15,
+      "summary": "Show the aurora's dance by shooting sequences of stills and turning them into a smooth timelapse.",
+      "steps": ["Set an intervalometer for 5 to 8 second exposures with a one second gap, shooting at 24 or 30 frames per second playback.", "Use fresh, warm batteries and a large memory card, since cold drains power fast.", "Shoot at least 300 frames for a ten second clip, and keep the exposure fixed to avoid flicker.", "Assemble in free software such as LRTimelapse or DaVinci Resolve and set a gentle motion."],
+      "drills": ["Produce one 10 second timelapse clip from a night of shooting.", "Compare a clip at 3 second exposures with one at 8 second exposures."],
+      "mastery": "You produce a smooth ten second aurora timelapse with no flicker, no dropped frames and steady horizon.",
+      "mistakes": ["Letting batteries die midway in the cold.", "Using auto exposure that causes flicker.", "Moving the tripod during the sequence."]
+    },
+    {
+      "id": "plan-a-trip", "name": "Plan an Aurora Expedition", "tier": 4, "requires": ["tracking-the-oval", "dress-and-stay-safe"], "hours": 20,
+      "summary": "Plan a multi night trip to a prime location such as Tromso, Abisko, Iceland or Yellowknife, timed for season, moon and local weather.",
+      "steps": ["Choose a destination inside the auroral oval and a window around the equinoxes, when geomagnetic activity tends to rise.", "Pick dates near the new moon, since bright moonlight washes out faint displays.", "Book at least five nights to give a good chance of clear skies, and add a base with mobile weather forecasts.", "Plan driving safety on ice, an emergency kit and travel insurance covering remote areas.", "Prepare a backup plan: a second site with different weather."],
+      "drills": ["Build a one page itinerary with sunset times, moon phase and cloud forecasts for each night.", "Make a packing list and test the full kit on a cold night near home."],
+      "mastery": "You complete a five night trip with a documented plan, see the aurora on at least two nights and return safely with a backup plan used if needed.",
+      "mistakes": ["Booking only two nights and relying on luck.", "Travelling at full moon.", "Driving unfamiliar icy roads at night without winter tyres."]
+    },
+    {
+      "id": "advanced-processing", "name": "Advanced Aurora Processing", "tier": 4, "requires": ["composition-and-foreground", "timelapse-aurora"], "hours": 15,
+      "summary": "Process RAW aurora images with noise reduction, stacking and careful colour so the result looks like the sky you saw.",
+      "steps": ["Shoot RAW and apply lens correction, then set white balance and tone curves in Lightroom or Darktable.", "Reduce noise with a masking tool and avoid heavy smoothing on aurora rays.", "Blend a long exposure foreground with a short aurora exposure using layer masks.", "Avoid clipping the green channel and check histogram for details in the brightest rays."],
+      "drills": ["Process five RAW files with different edits and compare detail in the rays.", "Make one blended image and one single frame from the same night and compare."],
+      "mastery": "You produce a finished print quality aurora image with clean noise, natural colour and no clipped highlights, ready for a 40 centimetre print.",
+      "mistakes": ["Over saturating greens until they look neon.", "Smoothing noise so strongly the stars vanish.", "Blending frames with different perspective, causing misaligned stars."]
+    },
+    {
+      "id": "predict-and-guide", "name": "Forecast, Guide and Teach Others", "tier": 5, "requires": ["plan-a-trip", "advanced-processing"], "hours": 30, "partyTrick": 30,
+      "summary": "Combine forecasting, field craft and photography to guide others to the aurora, or share your results in talks and published work.",
+      "steps": ["Build a forecast routine that cross checks NOAA, solar wind and local cloud data, then record your hit rate over a season.", "Give a talk at a local astronomy club explaining aurora science, alerts and how to photograph it.", "Lead a small group on a night trip with a briefing on cold safety, driving and camera settings.", "Submit your best images to a photography contest or a citizen science project such as Aurorasaurus."],
+      "drills": ["Record a season of forecasts and calculate the percentage of nights your call matched the sky.", "Run two group nights with five people and gather feedback."],
+      "mastery": "You keep a season long forecast log with a hit rate above 70 percent, and you have guided a group safely to a successful display.",
+      "mistakes": ["Overpromising a display to guests.", "Taking a group to a remote site with no safety plan.", "Reporting a forecast without admitting its uncertainty."]
+    }
+  ]
+}

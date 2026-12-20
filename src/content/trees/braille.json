@@ -1,0 +1,103 @@
+{
+  "hobby": "braille",
+  "nodes": [
+    {
+      "id": "braille-cell", "name": "The Braille Cell", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Learn the six-dot cell, how dots are numbered, and how all braille characters are made from it.",
+      "steps": ["Picture the cell as two columns of three dots, numbered 1, 2, 3 down the left and 4, 5, 6 down the right.", "Make a cell with an egg carton cut into two columns of three cups and place small beads in it.", "Practise naming patterns by dot numbers, such as dots 1 and 2 for the letter b.", "Learn that there are 63 possible dot patterns, not counting the empty cell."],
+      "drills": ["Name the dots for 20 patterns shown on cards in under 2 minutes.", "Form 10 patterns in your egg carton cell from spoken dot numbers."],
+      "mastery": "You can say the dot numbers for any pattern shown to you and build 15 random patterns from dot numbers with no errors.",
+      "mistakes": ["Numbering dots across the rows instead of down the columns.", "Mixing up left and right columns.", "Confusing the cell on a page with a mirrored cell on the writing side."]
+    },
+    {
+      "id": "letters-a-j", "name": "Letters A to J", "tier": 1, "requires": ["braille-cell"], "hours": 2, "partyTrick": 5,
+      "summary": "Learn the first ten letters, which use only the top four dots and are the base for the whole alphabet.",
+      "steps": ["Learn a as dot 1, b as dots 1 and 2, c as dots 1 and 4, d as dots 1, 4 and 5, e as dots 1 and 5.", "Learn f as dots 1, 2 and 4, g as dots 1, 2, 4 and 5, h as dots 1, 2 and 5, i as dots 2 and 4, j as dots 2, 4 and 5.", "Make flashcards with the dots drawn on one side and the letter on the other.", "Spell your own name and three short words using these letters, where possible."],
+      "drills": ["Go through all 10 flashcards in random order three times, aiming for no hesitation.", "Write A to J from memory in dot numbers twice a day for 5 days."],
+      "mastery": "You identify the letters a to j shown as dot patterns with 100 percent accuracy across 30 random cards in under 90 seconds.",
+      "mistakes": ["Confusing d and f, since both use dot 4.", "Mixing up e and i.", "Practising only the picture and never the dot numbers."]
+    },
+    {
+      "id": "letters-k-z", "name": "Letters K to Z", "tier": 1, "requires": ["letters-a-j"], "hours": 3,
+      "summary": "Extend the alphabet using the pattern: add dot 3 to a to j for k to t, then dots 3 and 6 for most of u to z.",
+      "steps": ["Learn k to t as the letters a to j with dot 3 added.", "Learn u, v, x, y, z as a, b, c, d, e with dots 3 and 6 added.", "Note that w is the exception, written with dots 2, 4, 5 and 6.", "Write the whole alphabet in dot numbers, then in symbols on a grid."],
+      "drills": ["Recite the alphabet in dot numbers once a day for a week.", "Quiz yourself with 26 cards, shuffled, until you pass three runs without an error."],
+      "mastery": "You identify all 26 letters, shuffled, from dot patterns within 2 minutes and with no errors.",
+      "mistakes": ["Forgetting that w does not follow the u to z rule.", "Mixing up the patterns for k and a.", "Practising in alphabetical order only, which hides gaps."]
+    },
+    {
+      "id": "numbers-punctuation", "name": "Numbers and Basic Punctuation", "tier": 1, "requires": ["letters-k-z"], "hours": 3,
+      "summary": "Learn the number sign, how digits reuse the letters a to j, and the marks for full stops, commas and capitals.",
+      "steps": ["Learn that the number sign, dots 3, 4, 5 and 6, makes the following letters a to j mean 1 to 9 and 0.", "Learn the capital sign, dot 6, placed before a letter.", "Learn the comma as dot 2, the full stop as dots 2, 5 and 6, and the question mark as dots 2, 3 and 6.", "Write a date and a short phone number in braille using these signs."],
+      "drills": ["Write 10 numbers between 1 and 9999 in braille and check them against a key.", "Write five sentences with capitals and punctuation."],
+      "mastery": "You correctly braille a short sentence containing a number, a capital and three punctuation marks without referring to a chart.",
+      "mistakes": ["Reading a number as letters because the number sign was missed.", "Forgetting the capital sign.", "Confusing the comma with the letter b, which looks similar in dots."]
+    },
+    {
+      "id": "slate-and-stylus", "name": "Writing with Slate and Stylus", "tier": 2, "requires": ["numbers-punctuation"], "hours": 6,
+      "summary": "Learn to write braille by hand, right to left and mirror-imaged, since you press the dots into the back of the paper.",
+      "steps": ["Clip heavy paper into the slate and set the stylus in your palm with your finger on the shaft.", "Press each dot downward in the window of the slate, working from right to left.", "Write each letter as its mirror image, so dot 1 goes on the right side of the cell.", "Check by turning the paper over and reading with your fingers or eyes."],
+      "drills": ["Write the alphabet three times, mirrored, on one sheet each.", "Copy 10 short words and read them back."],
+      "mastery": "You write a six-line paragraph with no mirror-image errors, and a reader can decode it correctly from the reverse side.",
+      "mistakes": ["Writing left to right and mirror reversing nothing.", "Pressing too hard and tearing the paper.", "Letting the slate slip during writing."]
+    },
+    {
+      "id": "reading-by-touch", "name": "Reading by Touch", "tier": 2, "requires": ["letters-k-z"], "hours": 15, "partyTrick": 10,
+      "summary": "Move from reading with your eyes to reading with your fingertips, the skill that makes braille truly useful.",
+      "steps": ["Use a light touch with the pads of your index fingers, moving smoothly left to right.", "Start with large, well-embossed practice cards of single letters and common words.", "Use both hands, with the right finger reading and the left finger guiding to the next line.", "Close your eyes or use a blindfold for short sessions of 5 to 10 minutes."],
+      "drills": ["Do 10 minutes a day reading embossed practice sheets by touch for 30 days.", "Track words per minute weekly, starting with slow letter reading."],
+      "mastery": "You read a page of grade 1 braille by touch alone at 20 words per minute or more with no peeking.",
+      "mistakes": ["Pressing too hard, which dulls sensitivity.", "Going back over the same letters repeatedly.", "Peeking with your eyes, which stops tactile progress."]
+    },
+    {
+      "id": "grade-2-contractions", "name": "Grade 2 Contractions", "tier": 3, "requires": ["reading-by-touch", "slate-and-stylus"], "hours": 25,
+      "summary": "Learn contracted braille, where one cell stands for whole words and common letter groups, as used in most books.",
+      "steps": ["Learn the 23 alphabetic wordsigns, such as b for 'but' and c for 'can'.", "Learn the strong contractions for 'and', 'for', 'of', 'the' and 'with'.", "Learn the strong groupsigns such as 'ch', 'sh', 'th', 'ing' and 'er'.", "Learn the rules for when a contraction may not be used, such as crossing syllable boundaries."],
+      "drills": ["Learn 10 new contractions per week for 8 weeks using flashcards and short passages.", "Transcribe 10 sentences from print to grade 2 and check against a reference."],
+      "mastery": "You read a page of grade 2 braille and transcribe a 100-word print passage into grade 2 with at most 5 errors.",
+      "mistakes": ["Applying contractions across syllables where rules forbid it.", "Forgetting that wordsigns need spaces around them.", "Learning everything at once instead of in batches."],
+      "resources": [{ "title": "Braille Authority of North America", "kind": "site", "by": "Braille Authority of North America" }]
+    },
+    {
+      "id": "braille-writer", "name": "Using a Perkins Brailler", "tier": 3, "requires": ["grade-2-contractions"], "hours": 10,
+      "summary": "Master the mechanical brailler, which has one key for each dot, for fast and neat writing.",
+      "steps": ["Load the paper and set the margins using the knobs and the paper release.", "Place fingers on the six dot keys and press all keys needed for one cell at once.", "Use the space bar, line spacing key and backspace key correctly.", "Erase errors by filling the cell with all six dots, and keep spare paper for practice."],
+      "drills": ["Type a 30-word paragraph five times, aiming for a steady rhythm of one cell per second.", "Do 10 minutes of chords practising dot combinations without looking."],
+      "mastery": "You type a 100-word passage in grade 2 on a brailler in under 10 minutes with fewer than 4 errors.",
+      "mistakes": ["Pressing the keys one at a time instead of as a chord.", "Forgetting to set margins.", "Forcing jammed keys instead of clearing the mechanism."]
+    },
+    {
+      "id": "nemeth-math", "name": "Math and Science Notation", "tier": 3, "requires": ["grade-2-contractions"], "hours": 25,
+      "summary": "Learn Nemeth Code, the standard for maths and science in braille in the United States, or the local code in your country such as UEB maths.",
+      "steps": ["Learn the numeric indicator and the basic symbols for plus, minus, equals and fractions.", "Learn how to write a fraction with the fraction indicators and a mixed number.", "Practise exponents, subscripts, square roots and spatial layout.", "Check your work against a maths braille textbook or the code book from the national authority."],
+      "drills": ["Braille 20 simple equations and five fractions with exponents.", "Read a page of a braille algebra worksheet and solve three problems."],
+      "mastery": "You braille a page of algebra, including fractions and exponents, with no more than 3 symbol errors against an answer key.",
+      "mistakes": ["Using literary braille signs for maths symbols.", "Ignoring spacing rules around operators.", "Mixing codes without switching indicators."]
+    },
+    {
+      "id": "tactile-graphics", "name": "Tactile Graphics and Labelling", "tier": 4, "requires": ["braille-writer", "grade-2-contractions"], "hours": 20,
+      "summary": "Create raised-line diagrams and braille labels so that maps, charts and everyday items are accessible.",
+      "steps": ["Draw simple shapes using a swell paper machine or a tactile drawing board with a rubber mat.", "Keep lines at least 3 mm apart and use distinct textures for different regions.", "Add braille labels with a key and avoid cluttering the picture.", "Test every graphic with a braille reader and revise."],
+      "drills": ["Produce five tactile diagrams, such as a floor plan, a map, a bar chart, a cell diagram and a clock.", "Label 15 household items with dymo braille tape."],
+      "mastery": "A braille reader uses your tactile graphic to answer five questions correctly without help from a sighted person.",
+      "mistakes": ["Including too much detail in one graphic.", "Placing labels where they overlap lines.", "Never testing the graphic with an actual user."]
+    },
+    {
+      "id": "transcribing-certification", "name": "Transcribing and Certification", "tier": 4, "requires": ["nemeth-math", "braille-writer"], "hours": 60,
+      "summary": "Reach professional standard by completing a braille transcribing course and certification, so you can produce accurate books and materials.",
+      "steps": ["Take the Library of Congress course in literary braille transcribing or an equivalent in your country.", "Work through the lessons with a certified instructor reviewing every submission.", "Complete the final manuscript and pass the certification exam.", "Offer your services to a local school or volunteer service for the blind."],
+      "drills": ["Complete one lesson of the course every week for about 30 weeks.", "Proofread 20 pages of someone else's braille and mark errors."],
+      "mastery": "You earn a recognised literary braille transcriber certificate, or pass an equivalent exam with a score of 90 percent or higher.",
+      "mistakes": ["Skipping the formatting rules for headings and page numbers.", "Not proofreading with fresh eyes or another reader.", "Submitting work without checking contraction rules."],
+      "resources": [{ "title": "National Library Service for the Blind and Print Disabled", "kind": "site", "by": "Library of Congress" }]
+    },
+    {
+      "id": "braille-mentoring", "name": "Teach and Mentor Braille Learners", "tier": 5, "requires": ["transcribing-certification", "tactile-graphics"], "hours": 40,
+      "summary": "Share the skill by teaching others, supporting new braille readers or producing materials at scale for a school or community.",
+      "steps": ["Volunteer as a braille tutor with a local blind association or school resource service.", "Plan lessons that mix tactile skills, letter recognition and games.", "Adapt materials for adult learners who have lost sight later in life.", "Train other volunteers to proofread and transcribe accurately."],
+      "drills": ["Run a 10-week beginner course with weekly one-hour sessions and written feedback.", "Produce a classroom set of 10 labelled tactile items and test them with learners."],
+      "mastery": "A learner you mentor reads grade 1 braille by touch at 20 words per minute or more after your course.",
+      "mistakes": ["Teaching with sight-first methods only.", "Rushing contractions before a learner's touch is steady.", "Not consulting the learner about what they actually need."]
+    }
+  ]
+}

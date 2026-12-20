@@ -1,0 +1,101 @@
+{
+  "hobby": "metal-casting",
+  "nodes": [
+    {
+      "id": "safety-and-ppe", "name": "Safety, PPE and Workshop Layout", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Molten metal can kill or maim. Correct protective gear and a safe layout are the entry ticket to every pour.",
+      "steps": ["Wear a full face shield, leather boots, natural fibre clothing such as cotton or wool, long gloves and a leather apron.", "Never wear synthetic fabrics, open shoes or rolled-up sleeves, as molten drops stick and melt through them.", "Work outdoors or somewhere well ventilated, on dry sand or gravel, with no concrete under the pour area.", "Keep a clear escape route, a dry bucket of sand, a first-aid kit with burn care, and a second person nearby."],
+      "drills": ["Walk the pour path from furnace to mould with an empty crucible and clear every trip hazard.", "Dress in full PPE and check every gap at neck, wrist and ankle in a mirror."],
+      "mastery": "You can lay out a pour area and pass a written checklist covering PPE, ventilation, escape route and fire control.",
+      "mistakes": ["Working in synthetic clothing that melts onto skin.", "Pouring over concrete, which can spall and explode.", "Casting alone with nobody who can call for help."]
+    },
+    {
+      "id": "metals-and-moisture", "name": "Metals, Alloys and Keeping Everything Dry", "tier": 1, "requires": ["safety-and-ppe"], "hours": 3,
+      "summary": "Different metals melt at different temperatures and behave differently. Even a drop of water in molten metal can cause a violent steam explosion.",
+      "steps": ["Learn melting points: aluminium about 660 C, brass about 900 C, bronze about 950 C.", "Use only clean, dry scrap such as cast aluminium, and never sealed containers, aerosol cans or galvanised metal.", "Pre-heat every tool, ingot and scrap piece near the furnace so surface moisture is driven off.", "Keep all water, drink and damp rags well away from the pour area."],
+      "drills": ["Sort a pile of scrap into usable and unsafe categories, and justify each decision in writing.", "Pre-heat 5 tools and test each with a dry cloth for any condensation."],
+      "mastery": "You can sort scrap by alloy and safety, and explain why moisture in a crucible or mould is dangerous.",
+      "mistakes": ["Adding damp scrap to a molten bath.", "Melting galvanised zinc coatings and breathing the fumes.", "Using a sealed tube or can that traps air and bursts."]
+    },
+    {
+      "id": "patterns-and-green-sand", "name": "Patterns and Green Sand Moulding", "tier": 1, "requires": ["safety-and-ppe"], "hours": 6,
+      "summary": "Sand casting uses a pattern pressed into damp, bonded sand to leave a cavity. Learning to ram a mould well is the heart of the craft.",
+      "steps": ["Make a simple pattern from wood or 3D print with draft angles of 2 to 3 degrees so it releases cleanly.", "Place the pattern on a board inside the drag, dust with parting powder, and riddle sand over it.", "Ram the sand firmly in layers, and strike off the top level.", "Flip, add the cope, make sprue and riser holes, then split and remove the pattern carefully."],
+      "drills": ["Make 10 moulds from a single pattern and inspect each cavity for broken edges.", "Test sand moisture by squeezing a handful: it should break cleanly when bent."],
+      "mastery": "You can make a two-part green sand mould that holds a crisp cavity, with no broken edges, ten times in a row.",
+      "mistakes": ["Ramming too loosely so the mould collapses.", "Making a pattern with no draft that tears the cavity.", "Using sand that is too wet and causes gas defects."]
+    },
+    {
+      "id": "furnace-and-melting", "name": "Furnace Operation and Melting", "tier": 2, "requires": ["metals-and-moisture", "patterns-and-green-sand"], "hours": 8,
+      "summary": "Running a propane or electric furnace safely, controlling temperature and handling a crucible are core melting skills.",
+      "steps": ["Inspect the furnace lining and the crucible for cracks before every use, and discard any that are damaged.", "Light the furnace following the maker's instructions, with the lid closed and a clear space around it.", "Load clean, pre-heated metal in small amounts, and never overfill the crucible past about two thirds.", "Check temperature with a pyrometer or thermocouple, and bring aluminium to about 740 C for pouring."],
+      "drills": ["Do five dry heat-up cycles with an empty crucible, noting time to reach 700 C.", "Melt 1 kg of aluminium three times and record time and gas used for each."],
+      "mastery": "You can run a complete melt safely from light-up to pouring temperature and shut down, with no spills.",
+      "mistakes": ["Overfilling the crucible so metal spills.", "Using a cracked crucible.", "Leaving the furnace unattended while it is lit."]
+    },
+    {
+      "id": "skimming-and-pouring", "name": "Skimming, Degassing and Pouring", "tier": 2, "requires": ["furnace-and-melting"], "hours": 6,
+      "summary": "Clean metal and a steady pour avoid porosity and cold shuts. Skimming dross off the top makes cleaner castings.",
+      "steps": ["Skim dross from the surface with a pre-heated skimmer just before pouring, and drop it into a dry container.", "Lift the crucible with tongs or a shank, with a second person to spot you.", "Pour steadily into the sprue in one continuous stream, keeping the sprue filled.", "Let the casting cool fully before breaking out the mould, and stay clear of the pouring area until it does."],
+      "drills": ["Pour 5 simple aluminium ingots, timing each pour to be steady and unbroken.", "Fill a mould with a sprue filled to the top and note any shrinkage in the riser."],
+      "mastery": "You can pour a clean, steady stream into a two-part mould with a spotter and no spilled metal.",
+      "mistakes": ["Pouring in a stop-start way that leaves cold shuts.", "Pouring too hot and burning the sand.", "Breaking out the mould while the metal is still glowing."]
+    },
+    {
+      "id": "furnace-building", "name": "Building and Maintaining a Furnace", "tier": 2, "requires": ["safety-and-ppe", "metals-and-moisture"], "hours": 10,
+      "summary": "Many casters build their own furnace from a steel bin, refractory lining and a burner. Knowing how it works helps you run and repair it safely.",
+      "steps": ["Plan a lined steel container with a lid, a burner port and a vent, sized to fit your crucible with 2 cm to spare.", "Line it with castable refractory, curing it slowly with low heat so trapped moisture does not cause cracks.", "Fit a propane regulator, hose and shut-off valve, and test every joint with soapy water for leaks.", "Keep the gas cylinder well away from the furnace, and shut it off first in any emergency."],
+      "drills": ["Cure a new lining over three heat cycles, noting any cracks after each.", "Leak-test every gas fitting with soapy water and record the result."],
+      "mastery": "You can build or repair a refractory-lined furnace that holds temperature to 800 C and passes a gas leak test.",
+      "mistakes": ["Firing a wet lining quickly so it spalls.", "Skipping the leak test on gas fittings.", "Placing the gas cylinder close to the furnace heat."]
+    },
+    {
+      "id": "gating-and-risers", "name": "Gating, Sprues and Risers", "tier": 3, "requires": ["skimming-and-pouring"], "hours": 10,
+      "summary": "Metal shrinks as it cools. A good gating system feeds the casting, traps slag and lets air escape.",
+      "steps": ["Place the sprue so metal enters the mould smoothly, using a choke to slow the flow and trap dross.", "Add a riser over thick sections so it feeds shrinkage, and make it hold metal longer than the casting.", "Cut vents to let air out of high points, and use a well at the base of the sprue.", "Mark and review each casting to see where defects show up."],
+      "drills": ["Cast the same part with and without a riser and compare the shrink cavity.", "Cast a stepped bar with five thicknesses and see which steps shrink."],
+      "mastery": "You can design a gating system for a simple part that casts without shrinkage cavities or cold shuts.",
+      "mistakes": ["Making risers too small to feed the part.", "Connecting the gate to a thin section so it freezes early.", "Skipping vents and getting blowholes."]
+    },
+    {
+      "id": "defects-and-finishing", "name": "Diagnosing Defects and Finishing Castings", "tier": 3, "requires": ["skimming-and-pouring"], "hours": 8,
+      "summary": "Every casting teaches you something. Reading defects such as porosity, misruns and inclusions tells you what to adjust next.",
+      "steps": ["Learn the main defects: gas porosity, shrinkage, cold shuts, misruns, sand inclusions and burn-on.", "Cut the gates off with a hacksaw, then file and grind the part, with a respirator and eye protection.", "Clean the surface with a wire brush, and finish with sandpaper through to 400 grit.", "Record each cast in a log with temperature, sand condition and defects."],
+      "drills": ["Cast 5 parts in a row and write down every defect with a probable cause.", "Finish one casting to 400 grit and compare it with a rough as-cast piece."],
+      "mastery": "You can identify the cause of each defect in a casting and change one variable at a time to fix it.",
+      "mistakes": ["Changing five variables at once so nothing is learnt.", "Grinding metal dust without a respirator.", "Keeping no log of conditions."]
+    },
+    {
+      "id": "oil-bonded-and-green-sand-mixing", "name": "Mixing and Testing Your Own Sand", "tier": 3, "requires": ["patterns-and-green-sand"], "hours": 6,
+      "summary": "Commercial sand is consistent, but mixing your own from silica sand and bentonite saves money and teaches you what controls mould strength.",
+      "steps": ["Mix about 90 percent fine silica sand with 8 to 10 percent bentonite clay, and wear a dust mask throughout.", "Add water in small sprays and mull until the sand holds a squeezed shape and breaks cleanly.", "Test permeability by checking how well a rammed block lets air through when blown.", "Reclaim used sand, sieve out lumps, and re-temper it before the next session."],
+      "drills": ["Mix three batches with different clay contents and cast the same pattern in each.", "Sieve a used batch and record how much waste you remove."],
+      "mastery": "You can mix and temper a sand batch that gives a crisp mould and breaks cleanly, using a mask to control silica dust.",
+      "mistakes": ["Breathing silica dust with no mask.", "Adding too much water and causing steam defects.", "Reusing sand without sieving out burnt lumps."]
+    },
+    {
+      "id": "bronze-and-brass", "name": "Casting Brass and Bronze", "tier": 4, "requires": ["gating-and-risers", "defects-and-finishing"], "hours": 15,
+      "summary": "Copper alloys melt hotter and need better crucibles, more protection and careful de-oxidising. Fumes require serious ventilation.",
+      "steps": ["Use a furnace and graphite or silicon carbide crucible rated for over 1100 C.", "Melt copper first, then add tin or zinc, and add a deoxidiser such as phosphor copper.", "Work in strong ventilation or outdoors, as zinc fumes in brass cause metal fume fever.", "Pour at the correct temperature, using a bigger sprue and a slower pour for the denser metal."],
+      "drills": ["Cast a bronze bar and examine a cross-section for porosity.", "Compare brass pours at three temperatures and keep notes on surface quality."],
+      "mastery": "You can melt and pour a bronze casting that is clean, dense and free of gas porosity, with correct ventilation.",
+      "mistakes": ["Overheating brass so zinc burns off in fumes.", "Skipping deoxidiser and getting gassy castings.", "Working indoors with poor ventilation."]
+    },
+    {
+      "id": "lost-wax-casting", "name": "Lost-Wax and Cores", "tier": 4, "requires": ["gating-and-risers"], "hours": 20,
+      "summary": "Lost-wax and cored castings allow hollow, detailed work like jewellery and sculpture that sand moulds cannot make.",
+      "steps": ["Carve or inject a wax model, and attach wax sprues and a pouring cup.", "Invest the wax tree in plaster-based or ceramic shell investment, and vacuum or tap out the bubbles.", "Burn out the wax in a kiln on a set schedule, ramping slowly to 700 C or higher.", "Pour into the hot mould, then quench or cool it and break out the investment carefully."],
+      "drills": ["Cast a small ring or pendant in aluminium or bronze, and inspect the fine detail.", "Make a sand core for a hollow shape and cast it twice."],
+      "mastery": "You can cast a detailed wax model into metal with fine details intact and no investment inclusions.",
+      "mistakes": ["Rushing the burnout and cracking the mould.", "Pouring into a mould that still holds water.", "Leaving air bubbles in the investment."]
+    },
+    {
+      "id": "original-cast-works", "name": "Original Cast Works and Teaching", "tier": 5, "requires": ["bronze-and-brass", "lost-wax-casting"], "hours": 40,
+      "summary": "Master level means designing and casting original work, and sharing safe practice with others in a club or foundry.",
+      "steps": ["Design an original piece with casting in mind: even wall thickness, draft, and sensible parting lines.", "Make a multi-part mould or a wax model, and plan gating before any metal is melted.", "Cast, chase and patina the finished piece, and document each stage with photos.", "Teach or mentor a beginner through a first safe pour, with a written safety briefing."],
+      "drills": ["Cast an edition of 5 identical pieces and check weights for variation.", "Write and deliver a 20 minute safety briefing for a beginner pour."],
+      "mastery": "You can cast an original design in an edition of five with consistent quality, and lead a beginner through a safe pour.",
+      "mistakes": ["Designing a piece with sudden thick and thin sections.", "Skipping the safety briefing with beginners.", "Not recording what worked, so quality varies between casts."]
+    }
+  ]
+}

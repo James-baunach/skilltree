@@ -1,0 +1,165 @@
+{
+  "hobby": "tcg-play",
+  "nodes": [
+    {
+      "id": "game-rules-turn", "name": "Rules and Turn Structure", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn how a turn flows in your chosen game (Magic, Pokémon or Yu-Gi-Oh!) so you never skip a phase or break a rule.",
+      "steps": ["Pick one game and play a pre-built starter or precon deck so the rules are the only thing you are learning.", "Read the official quick-start rules, then play three slow games against a friend, naming each phase aloud as you go.", "Learn how the stack or chain works: who can respond, in what order, and what resolves first.", "Look up unclear interactions in the official comprehensive rules or the game's judge resources, never from memory."],
+      "drills": ["Play 3 full games narrating every phase out loud, pausing to check any rule you are unsure of.", "Write 10 'what happens if' questions from your games and look up the official answer to each."],
+      "mastery": "You play a full game against a beginner without missing a phase, mis-sequencing a response or needing to ask what comes next.",
+      "mistakes": ["Skipping phases or trigger windows because they feel unimportant.", "Trusting a friend's memory of a rule over the official text.", "Playing a complicated deck before learning the basic turn."]
+    },
+    {
+      "id": "card-types-zones", "name": "Card Types and Zones", "tier": 1, "requires": ["game-rules-turn"], "hours": 2,
+      "summary": "Understand creatures, spells, lands or energy, and the zones cards move between, such as hand, board, graveyard and exile.",
+      "steps": ["Sort a pile of cards by type and write one sentence on what each type does and when you can play it.", "Learn each zone in your game and which effects can reach into it, for example recursion from the graveyard.", "Read the keywords on your deck's cards and note which ones are evergreen, like flying or trample in Magic.", "Play a game while tracking every card that changes zones, so you notice triggers tied to entering or leaving play."],
+      "drills": ["Take 20 random cards and classify type, zone it can be played from and any keywords in under 10 minutes.", "Play 2 games using a counter or notepad to log each zone change."],
+      "mastery": "You can explain every card type and zone in your game to a new player, with an example card for each, in under 5 minutes.",
+      "mistakes": ["Confusing the graveyard with exile and so misjudging recursion.", "Forgetting that some cards work from hand or graveyard.", "Ignoring keywords and reading only the big text."]
+    },
+    {
+      "id": "resource-curve", "name": "Resources and the Mana Curve", "tier": 1, "requires": ["card-types-zones"], "hours": 3,
+      "summary": "Learn to spend every bit of mana, energy or tribute each turn, and why a deck needs a smooth cost curve.",
+      "steps": ["Plan your turn at the start: count available resources, then list the plays that use all of them efficiently.", "Chart your deck's cards by cost on paper and see where it is top-heavy or has too few early plays.", "Practise sequencing: lay down the resource that unlocks the right colours or types before casting spells.", "Play a game deliberately on-curve, with a two-drop on turn two and a three-drop on turn three, and note how it feels."],
+      "drills": ["Goldfish (play with no opponent) 10 hands, recording on which turn you first cast a spell each turn.", "Draw 5 random opening hands and decide, with a reason, to keep or mulligan each."],
+      "mastery": "In a goldfish test of 10 games, you spend at least 90 percent of your resources on each of the first four turns.",
+      "mistakes": ["Holding back cards you could play to be 'safe'.", "Running too many expensive cards and stumbling early.", "Playing the wrong land first and cutting off colours you need."]
+    },
+    {
+      "id": "basic-combat", "name": "Combat and Attack Math", "tier": 1, "requires": ["resource-curve"], "hours": 3,
+      "summary": "Work out when to attack, when to hold back and how trades, blocks and damage race decide close games.",
+      "steps": ["Before each attack, ask what your opponent's best block is and what you lose if they take it.", "Count how many turns it takes each side to kill the other, the 'clock', and note who is ahead in the race.", "Learn combat tricks and the timing of responding in the attack step, before and after blockers are declared.", "Review one lost game and list each attack that gave you a bad trade."],
+      "drills": ["Do 15 board-state puzzles from a game forum or book, naming the correct attack in each.", "In 3 games, say your opponent's clock and yours aloud at the start of each turn."],
+      "mastery": "You correctly state both players' clocks in 5 live game states and choose the attack that wins the race in at least 4 of them.",
+      "mistakes": ["Attacking into open mana without a plan for a trick.", "Trading your best card for their worst.", "Ignoring your own life total and racing blindly."]
+    },
+    {
+      "id": "etiquette-sleeves", "name": "Etiquette, Sleeves and Card Care", "tier": 1, "requires": ["game-rules-turn"], "hours": 2,
+      "summary": "Protect your cards and play like a good sport: shuffling, communication and tidy table habits that keep games friendly and fair.",
+      "steps": ["Put valuable cards in a sleeve under a matching outer sleeve, and store the deck in a box rather than a rubber band.", "Learn to shuffle thoroughly: riffle several times, mash, then offer the deck to be cut.", "Announce plays clearly and let your opponent respond before moving on to the next phase.", "Pay attention to hidden-information fairness, never looking at a card you should not and calling a judge for disputes."],
+      "drills": ["Shuffle a 60-card deck 5 times with riffle and mash and cut, then check randomisation by spreading it out.", "Play 3 games where you say 'any responses?' before each phase change."],
+      "mastery": "A stranger at a local game store would call you clean, clear and fair to play against after one match, with a tidy sleeved deck and no disputes.",
+      "mistakes": ["Shuffling so little that your lands stay clumped together.", "Moving quickly past a phase before your opponent can respond.", "Bending cards or using worn, marked sleeves."]
+    },
+    {
+      "id": "deck-archetypes", "name": "Deck Archetypes", "tier": 2, "requires": ["basic-combat", "etiquette-sleeves"], "hours": 6,
+      "summary": "Understand aggro, midrange, control and combo, the four basic strategies, and how each one tries to beat the others.",
+      "steps": ["Play one short game with a deck from each archetype, noting what you are trying to achieve at each stage.", "Learn the rock-paper-scissors shape: aggro beats combo, control beats aggro, combo beats control, roughly.", "Identify your own style: do you like racing, reacting, grinding or setting up a trick?", "Read a pro match report and label which role each player is taking and when it flips."],
+      "drills": ["Test 3 decks of different archetypes against each other, 4 games for each matchup, and log win rates.", "Pick 5 cards and label which archetype each belongs in and why."],
+      "mastery": "You describe the win condition, weakness and ideal opening of each of the four archetypes and identify an opposing deck's archetype by turn three in 8 of 10 games.",
+      "mistakes": ["Choosing a deck for its cards rather than its game plan.", "Playing control cards in an aggro deck.", "Assuming one archetype is simply 'the best'."]
+    },
+    {
+      "id": "deck-construction", "name": "Building a Legal Deck", "tier": 2, "requires": ["deck-archetypes"], "hours": 6,
+      "summary": "Construct a coherent deck that meets the format's rules, with the right card count, ratios and a plan.",
+      "steps": ["Check your format's rules: deck size, copy limits, banned cards and the sideboard or extra-deck allowance.", "Start with a game plan and a handful of key cards, then fill the rest with support that serves that plan.", "Choose a land or energy count with the standard ratio for your curve and test it over 20 hands.", "Cut cards that do nothing alone, and keep only effects that directly help your win condition."],
+      "drills": ["Build 3 draft versions of the same deck with different land counts and play 5 games with each.", "List every card in a deck and tag it as threat, answer, setup or resource, then check the balance."],
+      "mastery": "You build a legal 60-card (or format-equivalent) deck from scratch with a clear game plan and win at least 50 percent of 20 games against other casual decks.",
+      "mistakes": ["Including too many one-of 'cool' cards with no synergy.", "Forgetting the format's banned list.", "Skimping on resources to fit in more spells."]
+    },
+    {
+      "id": "card-advantage", "name": "Card Advantage and Tempo", "tier": 2, "requires": ["deck-archetypes"], "hours": 6,
+      "summary": "Learn the two currencies of the game: getting more cards than your opponent, and using resources faster than they do.",
+      "steps": ["Define card advantage: two-for-one trades, draw effects and recursion, and spot each in your own deck.", "Define tempo: how efficiently you use mana relative to your opponent, such as bouncing an expensive creature.", "Watch a match and count every 'card for card' exchange and each tempo swing as it happens.", "Learn when to give up one for the other, such as paying life or cards to keep a tempo lead."],
+      "drills": ["During 5 games, record on each turn who is ahead on cards and who is ahead on board.", "Review 3 turns from a pro match and write down the tempo or card advantage gained."],
+      "mastery": "You explain, for a given game position, who is ahead on tempo and who on cards, and justify a play that trades one for the other.",
+      "mistakes": ["Counting cards as equal when some are far stronger.", "Spending cards to gain minor tempo early on.", "Chasing card advantage while falling far behind on board."]
+    },
+    {
+      "id": "mulligans-openings", "name": "Mulligans and Opening Hands", "tier": 2, "requires": ["resource-curve", "deck-archetypes"], "hours": 4,
+      "summary": "Decide which opening hands to keep and which to send back, a decision that costs or wins more games than any other.",
+      "steps": ["Learn the standard keep rule for your game, for example two to four lands in a seven-card hand of Magic.", "Evaluate hands by the plan they support, not just by land count: do they have early plays and a way to win?", "Practise the mulligan rule and know how much each card lost reduces your win rate.", "Revisit your deck's worst opening hands and see whether to change the build to reduce them."],
+      "drills": ["Evaluate 50 random opening hands from your deck and write keep or mulligan with a reason for each.", "Play out 10 mulligans to six and record how often you still win."],
+      "mastery": "Over a 30-hand test, your keep or mulligan choices agree with an experienced player or reference guide at least 85 percent of the time.",
+      "mistakes": ["Keeping a hand with no early plays because it has good cards.", "Mulliganing a fine hand out of fear.", "Ignoring whether you are on the play or the draw."]
+    },
+    {
+      "id": "probability-odds", "name": "Probability and Draw Odds", "tier": 2, "requires": ["deck-construction"], "hours": 5,
+      "summary": "Use simple hypergeometric math and rules of thumb to know how likely you are to draw the cards you need.",
+      "steps": ["Learn the basics: in a 60-card deck, one copy appears in your first 10 cards about 17 percent of the time.", "Use a hypergeometric calculator to see how many copies of a key card give you 80 or 90 percent reliability.", "Apply it to deck building: choose a land count, copies of a combo piece and a number of removal spells by the numbers.", "Track your own games over a month to see whether results match expected odds."],
+      "drills": ["Use a calculator to find the odds of opening with at least 2 lands in 7 cards for 22, 24 and 26 lands.", "Record the draw of 30 games and compare your frequency of hitting land drops with the predicted value."],
+      "mastery": "You calculate, within a few percent, the odds of drawing one specific card by a given turn for your deck, and use that to justify a copy count.",
+      "mistakes": ["Believing that streaks mean the deck is 'due'.", "Running four copies of everything without checking the numbers.", "Ignoring that deck size changes every probability."]
+    },
+    {
+      "id": "reading-opponent", "name": "Reading and Bluffing the Opponent", "tier": 3, "requires": ["card-advantage", "mulligans-openings"], "hours": 8,
+      "summary": "Infer your opponent's hand and plan from what they play, and use your own behaviour to bluff or hide information.",
+      "steps": ["Note what your opponent keeps in hand and the mana they leave open on your turn, and ask what it could be.", "Build a mental list of the common cards in the format, so you can match plays to the likely deck.", "Practise a consistent tempo and the same body language whether you hold a trick or nothing.", "Use bluffs sparingly: leave mana up only when it makes sense, and know that good opponents will call you."],
+      "drills": ["Before each turn in 10 games, predict your opponent's hand in two cards, then check how often you were right.", "Play 5 games where you deliberately keep the same posture whether you have a trick or not."],
+      "mastery": "In 10 games against a known opponent, you correctly name the card they held up in at least 6 cases, and they fail to read yours.",
+      "mistakes": ["Going on a gut feeling without evidence.", "Bluffing every turn until it no longer works.", "Giving away information by hesitating before decisions."]
+    },
+    {
+      "id": "sideboarding", "name": "Sideboarding", "tier": 3, "requires": ["deck-construction", "card-advantage"], "hours": 8,
+      "summary": "Swap cards between games of a match so your deck is better aimed at the opponent's strategy.",
+      "steps": ["Build a sideboard of 15 cards (or format equivalent) with answers to each popular archetype you may face.", "After game one, write what the opponent's deck does and list which of your cards are weak against it.", "Swap in the same number of cards as you take out, keeping your curve and resource count stable.", "Avoid over-sideboarding: keep your core game plan unless the opponent's deck really demands a change."],
+      "drills": ["For your deck, write a sideboard plan for 5 top decks, listing 'in' and 'out' cards for each.", "Play 3 best-of-three matches and do the full plan between games, then log how the swaps changed results."],
+      "mastery": "For each of 5 matchups you can produce a sideboard plan with a reason for every swap, and win more games after boarding than before across 10 matches.",
+      "mistakes": ["Swapping so many cards that the deck loses its identity.", "Bringing in narrow cards that never come up.", "Forgetting to switch back when the opponent also adapts."]
+    },
+    {
+      "id": "metagame-analysis", "name": "Reading the Metagame", "tier": 3, "requires": ["sideboarding"], "hours": 8,
+      "summary": "Study which decks are winning and played, and pick or tune yours to beat the field rather than just play well.",
+      "steps": ["Collect results from recent tournaments, and find the top five decks and their share of the field.", "Work out which of those decks your list beats, loses to or splits with, and why.", "Choose a deck that beats the most-played ones, or tweak yours to patch its worst matchup.", "Update your analysis every few weeks as the field adapts to new sets or bans."],
+      "drills": ["Make a table of the top 8 decks with your win rate against each from at least 4 games per matchup.", "Track 3 weeks of tournament results and note which archetype rose or fell."],
+      "mastery": "Before a local event you predict the three most-played decks and your deck's matchup against each, and your prediction is right for at least two of them.",
+      "mistakes": ["Copying a winning list without knowing why it won.", "Trusting a single tournament result as representing the field.", "Choosing a deck purely because it is popular."]
+    },
+    {
+      "id": "tournament-play", "name": "Tournament Play", "tier": 3, "requires": ["reading-opponent", "etiquette-sleeves"], "hours": 10,
+      "summary": "Compete in sanctioned local events: registration, decklists, rounds, time limits and judge calls.",
+      "steps": ["Find a local store event or a regional qualifier and register early, reading its format and rules ahead.", "Fill in a decklist accurately and be ready to present your deck for inspection.", "Learn how the clock works and how to avoid slow play, and call a judge the moment a dispute arises.", "Review every match afterward and log the key mistakes and the cards that mattered."],
+      "drills": ["Play in 3 local tournaments, writing a short report on each round afterward.", "Practise 10 matches against a timer, finishing each best-of-three in under 50 minutes."],
+      "mastery": "You finish a local tournament of at least 16 players with a winning record, having made no illegal plays or unforced penalties.",
+      "mistakes": ["Arriving without a checked, correctly counted decklist.", "Taking too long and getting a slow play warning.", "Arguing with opponents rather than calling a judge."]
+    },
+    {
+      "id": "draft-limited", "name": "Draft and Limited Formats", "tier": 4, "requires": ["tournament-play", "probability-odds"], "hours": 15,
+      "summary": "Open packs, pick cards and build a deck on the spot, rewarding card evaluation and adaptability over memorised lists.",
+      "steps": ["Learn the pick-order logic: take removal and strong bombs early, and lean towards two colours by pick five or six.", "Read signals from the cards passed to you, such as one colour flowing, to see what is open.", "Build a 40-card deck with around 17 lands, 15 or 16 creatures and spells, and a good curve.", "Review each draft: write your picks, what you passed, and which cards over- or under-performed."],
+      "drills": ["Do 10 online drafts, recording first picks and final decks, then compare with a ratings site's pick order.", "Build 5 decks from the same pool in different colour pairs and decide which is best."],
+      "mastery": "In 10 drafts of a format you reach at least a 55 percent match win rate, with decks that had a clear plan and a smooth curve.",
+      "mistakes": ["Taking the most powerful card regardless of colour late in the draft.", "Playing too many colours.", "Not counting creatures, removal and your curve when building."]
+    },
+    {
+      "id": "deep-game-theory", "name": "Game Theory and Advanced Lines", "tier": 4, "requires": ["metagame-analysis", "reading-opponent"], "hours": 15,
+      "summary": "Think several turns ahead, sequence plays to preserve options and make decisions under imperfect information.",
+      "steps": ["Map the decision tree of a turn: list your plays and the opponent's likely replies for each, three layers deep.", "Practise sequencing so you reveal as little as possible before the opponent has to commit.", "Study 'play to your outs': assume the opponent has the card that beats you, and find lines that win anyway.", "Replay your lost games from a recording and find the turn where a different line would have won."],
+      "drills": ["Take 10 hard turns from game recordings and write the best line plus two alternatives, with reasons.", "Play 5 games where you must state, before each action, what you are trying to prevent."],
+      "mastery": "You review a close game and identify the real turning point, and a better line, which a strong player confirms in at least 8 of 10 cases.",
+      "mistakes": ["Playing the line that looks best without checking the opponent's replies.", "Revealing information by sequencing carelessly.", "Playing to beat the opponent's worst hand instead of their likely one."]
+    },
+    {
+      "id": "deck-innovation", "name": "Brewing and Original Decks", "tier": 4, "requires": ["metagame-analysis", "deck-construction"], "hours": 15,
+      "summary": "Design a new deck or a new tuning that exploits a gap in the metagame, then test it rigorously.",
+      "steps": ["Find a gap: a matchup that popular decks handle poorly, or a new card whose full power is still unexplored.", "Draft a list around the idea and run at least 40 test games against the top decks.", "Record every game and trim or add cards one at a time, keeping notes on each change and its effect.", "Take the final list to a tournament and gather feedback from the field on what worked."],
+      "drills": ["Test your brew against the top 5 decks for 10 games each and log results in a spreadsheet.", "Make 3 single-card swaps and test each for 15 games to measure its impact."],
+      "mastery": "Your original or tuned deck posts at least a 55 percent win rate across 50 recorded games against the current top decks, and holds up in a live event.",
+      "mistakes": ["Ignoring bad results because the deck feels clever.", "Changing many cards at once so you cannot tell what mattered.", "Testing only against weak decks."]
+    },
+    {
+      "id": "judging-teaching", "name": "Judging and Teaching", "tier": 4, "requires": ["tournament-play", "etiquette-sleeves"], "hours": 12,
+      "summary": "Help others learn the game and run fair events, by studying the official rules and training as a certified judge or mentor.",
+      "steps": ["Study the official tournament rules and infraction procedures, and the penalty guidelines for common errors.", "Sign up for a local judge programme or shadow a store organiser during one event.", "Teach three new players using a simple pre-made deck, explaining one idea per turn instead of the entire rulebook.", "Ask for feedback from learners and from the head judge, and fix the weak points in your explanations."],
+      "drills": ["Teach a complete beginner a full game in under 30 minutes and have them explain it back.", "Answer 20 rules questions from an official judge quiz and review each one you miss."],
+      "mastery": "You pass the official judge exam or its local equivalent, or you teach a new player to play a full game unaided in a single session.",
+      "mistakes": ["Overwhelming new players with every rule at once.", "Ruling from memory instead of from the rules text.", "Letting a friendly tone slide into favouritism."]
+    },
+    {
+      "id": "high-level-competition", "name": "High-Level Competition", "tier": 5, "requires": ["deep-game-theory", "draft-limited", "deck-innovation"], "hours": 40,
+      "summary": "Compete at regional, national or professional events with a rigorous preparation process and a refined, tested game.",
+      "steps": ["Qualify through the official circuit or rating system for a regional or national championship.", "Build a testing group of 3 to 5 players, split the matchups and share results in a spreadsheet for 6 weeks before the event.", "Prepare physically and mentally: sleep, food, a pre-event routine and a plan for losing rounds without tilting.", "After the event, review every match, publish or share what you learned and set a goal for the next season."],
+      "drills": ["Run 100 recorded testing games across the top matchups before a major event.", "Play 3 full mock tournaments of 8 rounds, timed, and review the toughest decisions."],
+      "mastery": "You record a top-32 or day-two finish at a large sanctioned event of 200 players or more, or hold a high published rating over a full season.",
+      "mistakes": ["Switching decks the night before an event.", "Neglecting rest and focus over testing hours.", "Blaming variance without reviewing play."]
+    },
+    {
+      "id": "community-leadership", "name": "Community and Content", "tier": 5, "requires": ["judging-teaching", "deck-innovation"], "hours": 30,
+      "summary": "Build a lasting playgroup, run events or share your deck tech with the wider game community.",
+      "steps": ["Organise a regular league or a draft night, with clear rules, a schedule and an inclusive welcome for new players.", "Document your best decks and the reasoning behind them in articles, videos or a public decklist database.", "Mentor two newer players through their first tournaments, and give them honest feedback after each round.", "Work with a local store to run an event that is accessible, safe and respects the game's code of conduct."],
+      "drills": ["Run 4 weekly game nights and record attendance and feedback after each one.", "Publish 3 deck write-ups with testing results and gather reader comments."],
+      "mastery": "You run a recurring event for at least 3 months with 12 or more regular players, with at least two people you mentored now playing in tournaments.",
+      "mistakes": ["Running events with no clear rules and letting disputes fester.", "Making the community unwelcoming to beginners.", "Publishing deck advice you have not tested."]
+    }
+  ]
+}

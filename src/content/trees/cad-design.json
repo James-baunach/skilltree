@@ -1,0 +1,125 @@
+{
+  "hobby": "cad-design",
+  "nodes": [
+    {
+      "id": "interface-and-navigation", "name": "Interface and Navigation", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Get comfortable with the workspace, the origin planes, the browser tree and the view controls of a parametric CAD program such as Fusion, FreeCAD or Onshape.",
+      "steps": ["Install a free-tier CAD tool and set the units to millimetres in the document settings before drawing anything.", "Find the three origin planes (front, top, right) and the model history tree, and learn what each one does.", "Practise orbit, pan, zoom and the standard view shortcuts until you can reach front, top and isometric views blind.", "Save a file, close it, reopen it, and export a copy in STEP format to see how data moves between programs."],
+      "drills": ["Open a blank file and rename the document, the first sketch and the first body in under two minutes, five times.", "Spend 15 minutes navigating a downloaded sample model, visiting all six standard views."],
+      "mastery": "You can start a new design, set units, and reach any standard view in under 30 seconds without looking at menus.",
+      "mistakes": ["Starting a model in inches when the part is metric.", "Ignoring the history tree, then losing track of what built what.", "Saving only the proprietary file and never exporting a neutral STEP backup."]
+    },
+    {
+      "id": "sketching-basics", "name": "2D Sketching", "tier": 1, "requires": ["interface-and-navigation"], "hours": 8,
+      "summary": "Every solid begins as a sketch. Draw lines, arcs, circles and rectangles on a plane and learn how the sketch relates to the origin.",
+      "steps": ["Draw a rectangle on the front plane with one corner at the origin, so the sketch has a fixed anchor.", "Add lines and arcs to make an L-shaped bracket outline with a rounded inner corner of 5 mm radius.", "Use trim, offset and mirror to build a symmetrical profile around a centreline.", "Watch the colour or status of the sketch: under defined, fully defined and over defined are different states."],
+      "drills": ["Sketch 10 simple profiles (washer, bracket, gear blank, slot, hexagon) in 45 minutes.", "Redraw a ruler-measured profile of a mug base from a real object using callipers."],
+      "mastery": "You can sketch a bracket profile that is fully anchored to the origin within five minutes, with no stray lines.",
+      "mistakes": ["Leaving sketches floating, not tied to the origin or any geometry.", "Drawing slightly open profiles that will not extrude.", "Typing numbers into the sketch before adding constraints."]
+    },
+    {
+      "id": "constraints-dimensions", "name": "Constraints and Dimensions", "tier": 1, "requires": ["sketching-basics"], "hours": 8,
+      "summary": "Constraints are rules such as parallel, tangent and equal that make a sketch behave predictably, and dimensions give the sizes.",
+      "steps": ["Apply horizontal, vertical, coincident and tangent constraints to a rough sketch and watch it snap into shape.", "Add dimensions so the sketch turns fully defined, starting with the largest overall size and then details.", "Use equal and symmetric constraints so a change to one slot changes its twin.", "Drag a fully defined sketch edge to confirm it will not move, then change a dimension and see the sketch update."],
+      "drills": ["Fully define 8 sketches in 60 minutes, each time using at most one more dimension than needed.", "Change the main dimension of a bracket sketch to three values and check that the geometry still holds."],
+      "mastery": "You can fully define a sketch with 6 or more features and edit any dimension without it breaking.",
+      "mistakes": ["Adding too many dimensions so the sketch conflicts.", "Fixing a point instead of constraining it to the origin.", "Using constraints that fight each other, such as parallel plus a slanted dimension."]
+    },
+    {
+      "id": "extrude-revolve", "name": "Extrude, Revolve and Cut", "tier": 1, "requires": ["constraints-dimensions"], "hours": 8, "partyTrick": 20,
+      "summary": "Turn flat sketches into solid bodies by pushing, spinning and cutting, which covers most simple parts.",
+      "steps": ["Extrude the bracket sketch by 10 mm to create your first solid, then try a symmetric extrude.", "Sketch a circle on the top face and use extrude cut to make a 6 mm hole through the part.", "Draw a half profile of a vase or knob and revolve it 360 degrees around a centre axis.", "Use the measure tool to check the final dimensions against your drawing."],
+      "drills": ["Model a bolt with a hex head, a cylindrical shank and a chamfer in 20 minutes.", "Model a coin-sized token with a revolved edge and an extruded letter, ready for printing."],
+      "mastery": "You can model a simple part such as a bolt, a knob or a washer from a dimensioned drawing in under 20 minutes.",
+      "mistakes": ["Extruding in the wrong direction and creating a body inside another.", "Cutting through a face without checking the depth.", "Revolving a sketch that crosses the axis."]
+    },
+    {
+      "id": "fillets-chamfers-shells", "name": "Fillets, Chamfers and Shells", "tier": 2, "requires": ["extrude-revolve"], "hours": 10,
+      "summary": "Dress a part with rounded edges, bevels and hollow walls, which improves strength and printability and makes it look professional.",
+      "steps": ["Apply a 2 mm fillet to the outside edges of your bracket and a 1 mm chamfer to the hole edges.", "Hollow a rectangular box using Shell with a 2 mm wall thickness and remove the top face.", "Place fillets after the main shape and before small features, and see how the order matters.", "Test the largest fillet radius the part will accept before the operation fails and note why."],
+      "drills": ["Model a pen holder with 2 mm walls and a 3 mm filleted base in 30 minutes.", "Apply fillets to 12 edges of a box in one operation and then undo and redo them in a different order."],
+      "mastery": "You can model a hollow enclosure with consistent wall thickness and filleted edges and no failed features.",
+      "mistakes": ["Filleting too early so later features fail.", "Shell thickness larger than the smallest feature.", "Chamfering an edge that is already filleted."]
+    },
+    {
+      "id": "patterns-mirrors", "name": "Patterns and Mirrors", "tier": 2, "requires": ["extrude-revolve"], "hours": 8,
+      "summary": "Repeat features in rectangular or circular arrays, and mirror them across planes, so you do not model the same hole twelve times.",
+      "steps": ["Model one hole, then use a rectangular pattern to repeat it 4 by 3 at 15 mm spacing.", "Create a circular pattern of 6 bolt holes around a central axis on a flange.", "Mirror half of a symmetrical part across the centre plane to complete it.", "Change the pattern count and spacing parameters and confirm the model updates."],
+      "drills": ["Model a pegboard panel with a 10 by 10 grid and one mirrored feature in 25 minutes.", "Design a flange with 8 holes, then change it to 5 holes by editing one number."],
+      "mastery": "You can build a flange or panel with a pattern and mirror, and change the count by editing a single parameter.",
+      "mistakes": ["Copying and pasting holes instead of patterning, which cannot be edited easily.", "Patterning across a body edge, so features miss the part.", "Mirroring the whole body instead of just the feature."]
+    },
+    {
+      "id": "sweep-loft", "name": "Sweeps and Lofts", "tier": 2, "requires": ["fillets-chamfers-shells"], "hours": 12,
+      "summary": "Create tubes, handles and organic transitions by sweeping a profile along a path or lofting between two shapes.",
+      "steps": ["Sketch a path as a spline on one plane and a circle at its end on another, then sweep to make a pipe.", "Loft between a square on one plane and a circle on a parallel plane 40 mm away.", "Add guide rails to control the shape of the loft and avoid twisting.", "Check wall thickness on the sweep and shell it to make a hollow pipe."],
+      "drills": ["Model a mug with a swept handle and a revolved body in 40 minutes.", "Loft a funnel from a 60 mm circle to a 15 mm circle and shell it to 1.5 mm walls."],
+      "mastery": "You can model a mug with a handle that blends cleanly into the body, with no self-intersection errors.",
+      "mistakes": ["Sweeping along a path with sharp corners that causes failure.", "Lofting profiles with different numbers of vertices so the surface twists.", "Forgetting that the path and profile must not be on the same plane."]
+    },
+    {
+      "id": "assemblies-joints", "name": "Assemblies and Joints", "tier": 3, "requires": ["patterns-mirrors", "sweep-loft"], "hours": 16,
+      "summary": "Real products are made of several parts. Learn to model each part separately, then join them with constraints or joints and test motion.",
+      "steps": ["Create two parts, a shaft and a bracket, as separate components in one assembly file.", "Use a rigid joint to fix the bracket, and a revolute joint to let the shaft rotate in its hole.", "Drive the joint with a motion study or slider and check that the parts move without overlapping.", "Run an interference check to catch parts that collide and fix the clearances."],
+      "drills": ["Assemble a 4 part hinge with 0.3 mm clearance and test its full 120 degree swing.", "Build a simple crank-and-slider mechanism and check that it does not lock."],
+      "mastery": "You can assemble a 5 part mechanism that moves through its full range with no interference.",
+      "mistakes": ["Modelling all parts in one body so nothing can move.", "Making holes and pins the same size, which leaves no clearance.", "Fixing every part so the joints cannot do anything."]
+    },
+    {
+      "id": "parametric-design", "name": "Parameters and Design Intent", "tier": 3, "requires": ["constraints-dimensions", "patterns-mirrors"], "hours": 14,
+      "summary": "Name your dimensions and link them with equations so a whole design can be resized by changing one number.",
+      "steps": ["Open the parameters table and create named variables such as wall, hole_d and length.", "Link sketch dimensions to parameters and add an equation such as hole_d = bolt_d + 0.4.", "Change a parameter and confirm the whole model rebuilds without errors.", "Order the feature tree so that later features do not depend on fragile faces or edges."],
+      "drills": ["Parameterise a box with lid so one change to inside width updates the box, lid and screw holes.", "Rebuild a part from scratch using only 4 named parameters in 45 minutes."],
+      "mastery": "You can resize a parametric design from 50 mm to 120 mm by editing parameters, with no rebuild errors.",
+      "mistakes": ["Hard-coding numbers instead of using parameters.", "Referencing a face that disappears when the model changes.", "Naming parameters vaguely, such as d1 and d2."]
+    },
+    {
+      "id": "design-for-manufacture", "name": "Design for Manufacture", "tier": 3, "requires": ["fillets-chamfers-shells", "parametric-design"], "hours": 18,
+      "summary": "A good model is made for the process: print, laser cut, mill or mould. Learn the tolerances and limits of each.",
+      "steps": ["For FDM 3D printing, keep walls at 1.2 mm or more, overhangs under 45 degrees and holes oversized by 0.2 to 0.4 mm.", "For laser cutting, design flat parts with finger joints sized to the material thickness, allowing for kerf of about 0.1 to 0.2 mm.", "For CNC milling, make inside corner radii larger than the cutter radius and avoid deep narrow pockets.", "Export a test print or cut of one part and measure it with callipers to calibrate your tolerances."],
+      "drills": ["Print a tolerance test with 5 holes from 0.1 to 0.5 mm clearance and record which fits.", "Design and cut a finger-jointed box and measure how tight the joints are in 30 minutes."],
+      "mastery": "You design a part that is produced first time and fits its mate within 0.2 mm without rework.",
+      "mistakes": ["Designing sharp inside corners for a milled part.", "Forgetting material kerf or printer shrinkage.", "Skipping a test fit and finding out after a 12 hour print."]
+    },
+    {
+      "id": "technical-drawings", "name": "Technical Drawings", "tier": 4, "requires": ["design-for-manufacture", "assemblies-joints"], "hours": 20,
+      "summary": "Create standard drawings with views, sections, dimensions and tolerances so another person or a machine shop can make your part.",
+      "steps": ["Generate front, top and right views of a part and add an isometric view at 1:2 scale.", "Add a section view through a hole to show internal features and hatch the cut faces.", "Dimension the drawing to a datum, add a tolerance such as 0.1 mm to critical fits and a title block.", "Export the drawing as a PDF and check the printed scale with a ruler."],
+      "drills": ["Create a full drawing for a bracket in 45 minutes and have someone else check that every dimension is defined once.", "Add geometric tolerances (flatness, position) to two features on one drawing."],
+      "mastery": "You produce a drawing of an assembled product that a workshop can quote and make from, with every critical dimension toleranced.",
+      "mistakes": ["Over-dimensioning so the same size appears twice.", "Dimensioning from the wrong datum, which stacks up tolerance.", "Printing at a scale that is not stated or checked."]
+    },
+    {
+      "id": "simulation-and-optimisation", "name": "Simulation and Optimisation", "tier": 4, "requires": ["design-for-manufacture"], "hours": 24,
+      "summary": "Test strength and weight on screen before making, using static stress simulation, generative design or topology optimisation.",
+      "steps": ["Apply a fixed constraint and a 100 N load to a bracket and run a static stress study.", "Read the von Mises stress plot and find the highest stress, then check the safety factor against the material yield strength.", "Refine the mesh near the hole and confirm the result changes by less than 5 percent.", "Remove unneeded material guided by the result, then rerun and compare the weight."],
+      "drills": ["Reduce a bracket's mass by 30 percent while keeping a safety factor of 2 or more, in three iterations.", "Compare a simulated deflection to a real test by hanging a known weight from a printed beam."],
+      "mastery": "You design a part, predict its failure load and a physical test confirms it within 25 percent.",
+      "mistakes": ["Trusting a coarse mesh without refining it.", "Applying loads at a sharp corner so the stress is unrealistic.", "Ignoring that printed parts are weaker across layers."]
+    },
+    {
+      "id": "scripting-and-automation", "name": "Scripting and Libraries", "tier": 4, "requires": ["parametric-design"], "hours": 20,
+      "summary": "Automate repeated work with scripts, configurations and a personal library of standard parts.",
+      "steps": ["Create a configuration or family table of a bolt with sizes M3, M4, M5 and M6 from one master model.", "Record a macro or write a short script in the program's API to generate a part from a list of numbers.", "Build a personal library of 20 parts, such as fasteners, brackets and enclosures, and label them clearly.", "Version your designs with a clear naming rule, such as part_v03, and keep a change log."],
+      "drills": ["Script a box generator that takes width, depth and height and outputs a model in under 10 seconds.", "Insert a library part into a new design and edit one parameter in under two minutes."],
+      "mastery": "You can generate a family of at least 4 sizes of a part from a single model or script with no manual remodelling.",
+      "mistakes": ["Scripting before the manual process is understood.", "Library parts without clear names, so nobody can find them.", "No versioning, so a good design is overwritten."]
+    },
+    {
+      "id": "certification-and-portfolio", "name": "Certification and Portfolio", "tier": 5, "requires": ["technical-drawings", "simulation-and-optimisation"], "hours": 60,
+      "summary": "Prove your skill with a recognised exam or a public portfolio, and show real products that were made and used.",
+      "steps": ["Choose a certification such as the Certified SOLIDWORKS Associate or an Autodesk certified user exam, and study the published exam outline.", "Time yourself on practice exams and work through the weakest topics, such as assemblies or drawings.", "Publish 5 projects with photos of the finished objects, the CAD model and a short write up of design decisions.", "Share your files on a community site under a clear licence and respond to questions."],
+      "drills": ["Take a full practice exam in the real time limit and aim for 80 percent or more.", "Document one project start to finish in 800 words with 6 images."],
+      "mastery": "You pass a recognised CAD certification, or publish a portfolio of 5 manufactured projects that others have downloaded and used.",
+      "mistakes": ["Studying only the interface and not the exam topics.", "Posting renders but not the real physical parts.", "No licence on shared files, which stops others reusing them."]
+    },
+    {
+      "id": "original-product", "name": "Original Product Design", "tier": 5, "requires": ["scripting-and-automation", "technical-drawings", "simulation-and-optimisation"], "hours": 120, "partyTrick": 30,
+      "summary": "Design a complete original product, from user need to prototype to small production run, applying everything you have learned.",
+      "steps": ["Define a need and write requirements: dimensions, load, cost per unit and the manufacturing method.", "Model three concept variants, test fit with printed prototypes and select one with real user feedback.", "Refine the design for manufacture, add a drawing and a bill of materials and tolerance every critical fit.", "Produce a batch of 10 units with a supplier, a laser cutting service or your own machines and record the defects."],
+      "drills": ["Run three prototype iterations in two weeks, each with a written list of what changed.", "Calculate the cost per unit at batch sizes of 1, 10 and 100 and see how it changes."],
+      "mastery": "You deliver a product of your own design, made in a batch of 10 or more, that meets its written requirements and is used by someone else.",
+      "mistakes": ["Skipping prototypes and going straight to a batch.", "No bill of materials, so reorders are guesswork.", "Designing for the CAD screen instead of the real material."]
+    }
+  ]
+}

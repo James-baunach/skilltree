@@ -1,0 +1,117 @@
+{
+  "hobby": "model-railways",
+  "nodes": [
+    {
+      "id": "scales-and-gauges", "name": "Scales, Gauges & Choosing a Standard", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand scale versus gauge and pick the size, such as OO, HO, N or O, that fits your space, budget and interests.",
+      "steps": ["Learn the common scales: N is 1:148 or 1:160, OO is 1:76, HO is 1:87 and O is 1:43 or 1:48.", "Measure the room or board you can give the layout and sketch how much track each scale fits in that space.", "Look at starter sets from two or three makers and compare coupling types, motor quality and spare parts availability.", "Visit a club or exhibition to see each scale running before you spend money on rolling stock."],
+      "drills": ["Draw a 1.8 by 1.2 metre baseboard to scale and fit an oval of track in OO, then in N, and note the difference.", "Make a list of five locomotives you like and check which scales and makers produce them."],
+      "mastery": "You can explain the difference between scale and gauge, and justify your chosen scale in terms of space, budget and available stock.",
+      "mistakes": ["Buying mixed scales that cannot run on the same track.", "Choosing a scale only for looks without measuring the room first.", "Buying a cheap set whose couplings and wheels do not match standard track."]
+    },
+    {
+      "id": "track-and-baseboard", "name": "Laying Track on a Baseboard", "tier": 1, "requires": ["scales-and-gauges"], "hours": 6,
+      "summary": "Build a flat, rigid baseboard and lay a simple oval of track that runs smoothly with no derailments.",
+      "steps": ["Build a baseboard from 9 millimetre plywood on a simple timber frame, checking that it is flat with a spirit level.", "Pin down underlay, such as cork or foam, then lay flexible or setrack pieces on top with a pencil mark for each line.", "Join rail ends with fishplates, and check every joint with a finger for a smooth, level transition.", "Test with a wagon and a locomotive at slow speed, and fix any bumps or rail kinks before you fix the track permanently."],
+      "drills": ["Lay a 1.2 by 0.9 metre oval and run a train for 30 minutes without a derailment.", "Check every rail joint with a straight edge and fix any step taller than 0.3 millimetres."],
+      "mastery": "You run a train for 20 laps around your oval with no derailments, stalls or visible joint bumps.",
+      "mistakes": ["Laying track on an uneven or flexing board.", "Making curves too tight for the longest stock you own.", "Leaving burrs or kinks at rail joints."]
+    },
+    {
+      "id": "wiring-and-control", "name": "Basic Wiring & Controllers", "tier": 1, "requires": ["track-and-baseboard"], "hours": 5,
+      "summary": "Connect a controller and power feeds so the whole track has reliable, safe current for DC or DCC running.",
+      "steps": ["Learn the basic idea: DC controls speed with voltage, while DCC sends digital signals to each decoder-fitted locomotive.", "Solder or clip power feeders to the rails every metre or so using 1 millimetre or thicker cable, connected to a bus wire.", "Use a transformer approved for the purpose, and never connect mains voltage to the track or leave a wire live.", "Test continuity with a cheap multimeter before you power on, and keep a spare fuse or circuit breaker on the supply."],
+      "drills": ["Wire a 1.2 metre oval with two feeders and measure voltage at the furthest rail with a multimeter.", "Deliberately short a section with a coin while the breaker is connected, to confirm the supply cuts out safely."],
+      "mastery": "You wire a layout so that trains run at even speed in all areas, and the supply trips safely if there is a short.",
+      "mistakes": ["Relying on rail joiners alone to carry current across the layout.", "Using thin wire which drops voltage over longer runs.", "Working on wiring with power on, or connecting mains directly to track."]
+    },
+    {
+      "id": "rolling-stock-care", "name": "Rolling Stock, Couplings & Maintenance", "tier": 1, "requires": ["track-and-baseboard"], "hours": 4,
+      "summary": "Keep locomotives and wagons clean, correctly weighted and reliably coupled so they run well for years.",
+      "steps": ["Clean wheel treads with a cotton bud and isopropyl alcohol so they pick up current and stay free of dirt.", "Oil a locomotive lightly with a plastic-safe oil on gears and axle bearings, using a drop on a pin tip only.", "Check wagon weights against the NMRA recommended practice, which is based on body length, so cars track well and do not derail in a train.", "Test couplings by pushing a train of five wagons around curves and fix any that unhook."],
+      "drills": ["Clean the wheels of 5 wagons and 1 locomotive and test with a back-to-gauge tool.", "Run a five-wagon train through the tightest curve ten times without an uncoupling."],
+      "mastery": "You service a locomotive and a rake of wagons so they run for an hour with no stalls and no uncouplings.",
+      "mistakes": ["Over-oiling so lubricant spreads onto the track and wheels.", "Using the wrong oil that attacks plastic gears.", "Ignoring wheels that are out of gauge."]
+    },
+    {
+      "id": "track-planning", "name": "Track Planning & Layout Design", "tier": 2, "requires": ["scales-and-gauges", "wiring-and-control"], "hours": 8,
+      "summary": "Design a layout with sidings, junctions and a purpose, which keeps operation interesting and avoids dead ends.",
+      "steps": ["Decide on era, region and theme, such as a branch line terminus or a busy through station, before drawing anything.", "Sketch the plan on graph paper using printed templates or software such as AnyRail or SCARM, checking radii and gradients.", "Keep gradients below about 2 percent and curves above the minimum radius for your longest locomotive.", "Include a fiddle yard or a hidden storage siding so trains can enter and leave the scene realistically."],
+      "drills": ["Design three different layouts for a 2.4 by 1.2 metre board and list the operating possibilities of each.", "Check a final plan by calculating the gradient of every incline over its full length."],
+      "mastery": "You produce a scale plan with radii, gradients and a feasible operating sequence that a fellow modeller can follow.",
+      "mistakes": ["Cramming too much track so the layout looks like a toy.", "Using gradients too steep for the locomotives to climb with a full load.", "Forgetting you must reach every point and every track for cleaning."]
+    },
+    {
+      "id": "points-and-switching", "name": "Points, Turnouts & Switch Control", "tier": 2, "requires": ["track-and-baseboard", "wiring-and-control"], "hours": 8,
+      "summary": "Install points and drive them with motors or switches so trains can move between tracks reliably.",
+      "steps": ["Lay turnouts on a flat piece of board and check the frog and switch blades for smooth movement before you pin them down.", "Fit point motors such as twin-coil or slow-motion types below the baseboard, with a throwbar linkage to the switch.", "Wire the points to a panel with a capacitor discharge unit for twin-coil motors to prevent burned coils.", "Check electrical frog polarity and use a frog switch or a relay on live-frog turnouts."],
+      "drills": ["Fit three turnouts and operate each 50 times, looking for any that stick or fail to hold.", "Run a locomotive through each point in both directions at slow speed."],
+      "mastery": "You operate every turnout 50 times in a row with no sticking, and locomotives pass through at slow speed without stalling.",
+      "mistakes": ["Holding a twin-coil switch down so the coil overheats and burns out.", "Ignoring frog polarity so locomotives stall on turnouts.", "Gluing ballast into the turnout blades and jamming them."]
+    },
+    {
+      "id": "scenery-basics", "name": "Scenery Base: Terrain & Ballast", "tier": 2, "requires": ["track-planning"], "hours": 10,
+      "summary": "Shape the landscape with foam or plaster, ballast the track, and blend the lines into believable ground.",
+      "steps": ["Build terrain contours with cardboard strips and plaster bandage, or carve insulation foam with a hot wire or knife in a ventilated area.", "Paint the base a mid-brown or earth colour so any gaps show a natural tone.", "Scatter ballast along the track, wet it with a drop of washing-up liquid in water and fix it with diluted PVA glue by pipette.", "Add ground cover with fine scatter or static grass, working from the track outwards in layers."],
+      "drills": ["Ballast a 1 metre length of track and clean the rails with a cloth before the glue sets.", "Create a 30 by 30 centimetre embankment with grass, bushes and a drainage ditch."],
+      "mastery": "You finish a scenic section where the ballast sits neatly between sleepers, the rails run clean, and the ground blends into the track bed.",
+      "mistakes": ["Letting glue flow into the turnouts and fixing the blades.", "Painting the foam in a single bright green.", "Heaping ballast over sleepers so it hides the track."]
+    },
+    {
+      "id": "kit-building", "name": "Building Structures & Kits", "tier": 2, "requires": ["scenery-basics"], "hours": 10,
+      "summary": "Assemble plastic, card or resin buildings, then paint and fit them so the layout has a sense of place.",
+      "steps": ["Wash parts in warm soapy water, trim them from the sprue with a sharp craft knife, and test-fit each wall before gluing.", "Join plastic with solvent cement and card or wood with PVA, clamping walls at right angles with a small square.", "Prime and paint in thin layers, with a mix of brick or stone colours rather than a single flat shade.", "Add glazing, interior details and a base that matches your scenery, then fix the building firmly."],
+      "drills": ["Assemble one small building kit with squared corners and no visible gaps in the joints.", "Paint a brick wall using three different shades and dry-brush mortar lines in a lighter colour."],
+      "mastery": "You build a kit with square walls, tight joints, convincing paint and a base that fits seamlessly into the scenery.",
+      "mistakes": ["Gluing before test-fitting, so walls do not align.", "Using too much solvent that melts details.", "Leaving buildings bright and untouched so they look like toys."]
+    },
+    {
+      "id": "weathering", "name": "Weathering Stock & Structures", "tier": 3, "requires": ["kit-building", "rolling-stock-care"], "hours": 12, "partyTrick": 10,
+      "summary": "Age locomotives, wagons and buildings with washes, powders and airbrushing so they look worked and not factory fresh.",
+      "steps": ["Research photographs of the real prototype in your chosen era to see where grime, rust and fading actually appear.", "Apply a thin dark wash over details to deepen recesses, and wipe the excess so the panel lines show.", "Use weathering powders or pigments for dust and rust, fixing them with a matt varnish applied by airbrush or spray can in good ventilation.", "Seal everything with a matt coat and keep paint and varnish well away from wheel treads and electrical contacts."],
+      "drills": ["Weather one wagon with rust streaks, roof grime and a lower dirt band, then compare it with a clean one.", "Practise airbrush dust on a spare card in light passes at 15 centimetres distance."],
+      "mastery": "You weather a locomotive and three wagons so they match prototype photographs and still run without any contact trouble.",
+      "mistakes": ["Applying heavy, uniform grime that looks like a coat of mud.", "Getting paint on wheel treads and spoiling electrical pick-up.", "Spraying varnish indoors without a mask or extraction."]
+    },
+    {
+      "id": "dcc-sound-and-decoders", "name": "DCC Decoders, Sound & Programming", "tier": 3, "requires": ["wiring-and-control", "points-and-switching"], "hours": 12,
+      "summary": "Fit decoders, program addresses and tune sound and lighting so each locomotive runs and behaves like the real thing.",
+      "steps": ["Choose a decoder that matches your locomotive socket type, such as 8-pin, 21-pin or Next18, or solder hard-wire models.", "Fit the decoder carefully, checking that no wire touches the metal chassis and that the motor leads are isolated.", "Program address, speed steps and momentum using CVs on a programming track and write down every setting.", "Tune sound volume, motor start voltage and top speed so your locomotive matches the pace of others in the same era."],
+      "drills": ["Fit and program one decoder, then run the locomotive up and down the track checking slow-speed performance.", "Set CV2, CV3 and CV4 for startup and acceleration on two locomotives so they match at the same speed step."],
+      "mastery": "You fit and program a decoder so the locomotive starts smoothly at speed step 1 and matches another loco across the full range.",
+      "mistakes": ["Connecting the decoder directly to a track supply and frying it.", "Letting bare wires touch the chassis and causing a short.", "Forgetting to record CV settings so nothing can be restored."]
+    },
+    {
+      "id": "signalling-and-automation", "name": "Signalling & Automation", "tier": 3, "requires": ["points-and-switching", "dcc-sound-and-decoders"], "hours": 14,
+      "summary": "Add working signals, block detection and automation so trains behave like a real railway under your control.",
+      "steps": ["Learn the signalling system of your prototype, such as British semaphore, colour-light or American block signalling.", "Divide the layout into electrical blocks and use occupancy detectors to sense a train on a section of track.", "Wire signals to change aspect from block detection through relays, a signal driver, or a small Arduino microcontroller.", "Test every aspect by running a train through at different speeds and confirm signals show danger behind it."],
+      "drills": ["Wire a two-aspect signal to a block detector and check it changes within 2 seconds of a train entering.", "Run a two-train sequence for an hour with no collisions using signals alone."],
+      "mastery": "You run two trains automatically for an hour on a single layout with correct signal aspects and no collisions.",
+      "mistakes": ["Wiring a signal to run on 12 volts without a resistor and burning the LED.", "Ignoring the real protocol so signals show contradictory aspects.", "Making blocks shorter than your longest train."]
+    },
+    {
+      "id": "operating-sessions", "name": "Operating Sessions & Timetables", "tier": 4, "requires": ["signalling-and-automation", "track-planning"], "hours": 20, "partyTrick": 60,
+      "summary": "Run your layout to a schedule with several operators, as many club layouts do, so the railway comes alive like a real service.",
+      "steps": ["Write a timetable of trains, with a station list and a fast clock ratio such as 4 to 1 to compress a day into 6 hours.", "Create waybills or car cards so wagons have destinations, loads and a reason to move around the layout.", "Brief operators on the rules, such as signal compliance, speed limits and shunting procedure, before each session.", "Debrief afterward and note delays, derailments or shortcomings in the track plan to improve the next session."],
+      "drills": ["Write a four-hour timetable with ten trains and run it with two friends.", "Create 20 waybills and run a full yard shunting session with each wagon delivered to its siding."],
+      "mastery": "You host a two-hour operating session with three operators where every train completes its timetabled journey with fewer than three delays.",
+      "mistakes": ["Setting a timetable that is too busy for the track layout.", "Having no clear rules so operators argue about the movements.", "Skipping the debrief where the best ideas for improvement come up."]
+    },
+    {
+      "id": "advanced-scenery", "name": "Advanced Scenery: Water, Trees & Structures", "tier": 4, "requires": ["weathering", "scenery-basics"], "hours": 25,
+      "summary": "Create convincing rivers, mature trees, retaining walls and urban detail that fool the eye at close range.",
+      "steps": ["Build water by painting the base in dark colours, then pour two-part epoxy or acrylic gel in shallow layers of 2 millimetres each.", "Make trees from wire armatures, plaster or caulk for trunks, and layered foliage mesh or lichen for canopy.", "Carve stone walls from plaster or foam and colour them with washes and dry-brushing in several grey and brown tones.", "Add details such as fences, figures, vehicles, road markings and signs at the correct scale, avoiding clutter."],
+      "drills": ["Pour and cure a 30 centimetre stretch of river in three layers with ripples on the surface.", "Build five trees of different species and place them in a group that looks natural."],
+      "mastery": "You complete a 60 by 60 centimetre scene that visitors photograph, with a river, trees and details that hold up at 30 centimetres.",
+      "mistakes": ["Pouring thick resin in one go so it clouds or overheats.", "Making all trees identical and evenly spaced.", "Using epoxy and varnish in a closed room without ventilation and gloves."]
+    },
+    {
+      "id": "exhibition-and-club", "name": "Exhibition Layouts & Club Work", "tier": 5, "requires": ["operating-sessions", "advanced-scenery"], "hours": 60,
+      "summary": "Build a modular or portable layout, join a club, and show at exhibitions so your railway is shared and tested in public.",
+      "steps": ["Join a local club or national society, such as a Model Railway Club or the NMRA, and learn module standards like FREMO or Free-mo.", "Build a layout in sections that fit in a car, with alignment dowels, standard track heights and quick wiring connectors.", "Plan the exhibition operation, with a cassette fiddle yard so trains can be exchanged quickly without handling by hand.", "Run the layout for a full day at a show, keeping a repair kit, spare locomotives and a clean cloth ready for faults.", "Gather visitor comments and judge feedback to improve reliability, then pursue awards at show competitions."],
+      "drills": ["Set up and take down a four-module layout in under 45 minutes with all electrical connections tested.", "Run an exhibition layout for six hours with fewer than three stoppages for faults."],
+      "mastery": "You exhibit a layout at a public show for a full day with reliable running, and the layout wins praise or a judged award.",
+      "mistakes": ["Building heavy modules that cannot be moved by two people.", "Using fragile scenery that breaks during transport.", "Bringing no spare stock or tools, so a single fault ends the show."]
+    }
+  ]
+}

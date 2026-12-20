@@ -1,0 +1,149 @@
+{
+  "hobby": "bullet-journaling",
+  "nodes": [
+    {
+      "id": "notebook-and-pens", "name": "Notebook and Pen Setup", "tier": 1, "requires": [], "hours": 1,
+      "summary": "A simple dotted notebook and one reliable pen are all you need. Start plain and add tools only when you feel a need.",
+      "steps": ["Choose a dotted notebook such as a Leuchtturm1917 or Archer and Olive A5, with at least 120 pages and numbered pages.", "Pick one black fineliner like a Sakura Micron 05 or a Pilot Drawing Pen, and test for bleed on the back of a page.", "Number pages if the notebook has none, and leave the first four to six pages blank for your index."],
+      "drills": ["Test 3 pens on one page, and write down which bleeds or ghosts through.", "Number the first 20 pages by hand in 5 minutes."],
+      "mastery": "You have a numbered notebook, one pen that does not bleed through and the first pages left open for an index.",
+      "mistakes": ["Buying an expensive set of supplies before finishing one month.", "Using a pen that bleeds through and ruins the other side.", "Forgetting to leave room for the index."]
+    },
+    {
+      "id": "key-and-bullets", "name": "The Key and Rapid Logging", "tier": 1, "requires": ["notebook-and-pens"], "hours": 1.5,
+      "summary": "Rapid logging is the heart of the system: short entries marked with a bullet that tells you what kind of item they are.",
+      "steps": ["Make a key on one page: a dot for tasks, a circle for events, a dash for notes, and an X for done, a chevron for migrated.", "Write every entry as one short phrase, not a full sentence, and place a bullet before it.", "Use the same symbols every day so you can scan a page at a glance."],
+      "drills": ["Log a full day in rapid form with at least 10 entries using each type of bullet.", "Rewrite 5 long sentences into short rapid entries of under 8 words each."],
+      "mastery": "You log a full day in 10 or more entries with correct bullets, and you can find any task on the page in under 5 seconds.",
+      "mistakes": ["Writing long paragraphs instead of short phrases.", "Inventing too many symbols at the start.", "Not marking tasks as done or migrated."]
+    },
+    {
+      "id": "index-and-numbering", "name": "Index and Page Numbers", "tier": 1, "requires": ["notebook-and-pens"], "hours": 1,
+      "summary": "The index lets you find anything later, because the notebook is filled in order and not by topic.",
+      "steps": ["Write 'Index' at the top of your first free pages and keep a line for each topic with its page numbers.", "When you start a new spread or collection, add its title and page to the index immediately.", "Add a few threads, such as 'Books to read', to list scattered pages where one topic appears."],
+      "drills": ["Index 10 pages of notes in 5 minutes.", "Look up 5 items by index and time yourself to find each in under 20 seconds."],
+      "mastery": "You find any entry from the past month in under 20 seconds using only the index.",
+      "mistakes": ["Skipping the index because it feels like extra work.", "Leaving too little space for it.", "Adding entries to the index days late."]
+    },
+    {
+      "id": "future-log", "name": "The Future Log", "tier": 1, "requires": ["key-and-bullets", "index-and-numbering"], "hours": 1.5,
+      "summary": "The future log holds dates and events months away, so they are not forgotten when the daily pages begin.",
+      "steps": ["Divide two facing pages into six boxes, one per month, and label them with month names.", "Write future events, deadlines and birthdays in the right month with the date.", "Check the future log when you set up each new month and move relevant items into it."],
+      "drills": ["Fill the next 6 months with at least 10 dated entries.", "Review it on the last day of the month and move 3 items into the new month."],
+      "mastery": "You hold a six-month future log with at least 10 dated items, and you check it at every monthly setup.",
+      "mistakes": ["Making boxes too small to write in.", "Never looking at it again after setup.", "Adding things in the wrong month."]
+    },
+    {
+      "id": "daily-log", "name": "The Daily Log", "tier": 1, "requires": ["key-and-bullets"], "hours": 2,
+      "summary": "The daily log is where you capture tasks, events and notes as they come, with no pre-planned layout.",
+      "steps": ["Write the date at the top of a fresh page, and then log items as they happen during the day.", "Mark tasks done with an X, events with an open circle and notes with a dash.", "Spend 3 minutes each evening reviewing which tasks remain, and decide to migrate or drop each."],
+      "drills": ["Run a daily log for 7 days, with an evening review of 3 minutes each night.", "Count your incomplete tasks at the end of each day and write the number at the bottom."],
+      "mastery": "You keep a daily log for 14 consecutive days with a nightly review and a clear status on every task.",
+      "mistakes": ["Pre-drawing elaborate daily layouts you then abandon.", "Skipping the evening review.", "Leaving tasks open forever."]
+    },
+    {
+      "id": "monthly-log", "name": "The Monthly Log", "tier": 2, "requires": ["future-log", "daily-log"], "hours": 2,
+      "summary": "A monthly spread gives you a calendar page and a task page, so you see the whole month before the days begin.",
+      "steps": ["On the left page list the dates down one column with the first letter of each weekday, and add events beside them.", "On the right page list the month's task list, drawn from your future log and unfinished tasks from last month.", "Review the whole month at the end, and decide to migrate, schedule or cancel each remaining task."],
+      "drills": ["Set up a monthly log in under 10 minutes, with at least 8 entries.", "Perform a month-end review and migrate or cancel every open task."],
+      "mastery": "You complete two consecutive monthly logs, each set up in under 10 minutes and closed with a review of every task.",
+      "mistakes": ["Copying the whole month's tasks without choosing priorities.", "Making the layout so detailed that setup takes an hour.", "Skipping the migration review."]
+    },
+    {
+      "id": "migration", "name": "Migration and Monthly Review", "tier": 2, "requires": ["daily-log", "monthly-log"], "hours": 2,
+      "summary": "Migration is the habit that keeps a bullet journal honest: moving only the tasks worth your time into the next period.",
+      "steps": ["At the end of the month, scan all open tasks and ask whether each is still worth doing.", "Rewrite worthy tasks in the new month with a chevron on the old one, and strike through those you drop.", "Note how many tasks you migrated and how many you cancelled, to learn what you tend to overcommit to."],
+      "drills": ["Migrate tasks at the end of 2 months, and count how many you cancel.", "Write a one-line reflection on what you learned each month."],
+      "mastery": "You complete two month-end migrations with every open task moved, scheduled or cancelled, and a short written reflection each time.",
+      "mistakes": ["Moving every task blindly.", "Never striking anything through.", "Letting the same task migrate for months."]
+    },
+    {
+      "id": "weekly-spread", "name": "Weekly Spreads", "tier": 2, "requires": ["daily-log", "monthly-log"], "hours": 3,
+      "summary": "A weekly spread gives structure for people who prefer to plan ahead, with a box for each day and room for goals.",
+      "steps": ["Draw seven day boxes on a double page, with one extra box for notes or goals, and use a ruler for clean lines.", "Fill in events and fixed tasks on Sunday evening, and add other tasks as they appear.", "Review each Sunday before you set up the next week, and note what worked in the layout."],
+      "drills": ["Create 3 weekly spreads in a row and note the time for each, aiming for under 8 minutes.", "Try two different layouts, such as horizontal and vertical, and compare for one week each."],
+      "mastery": "You set up and use a weekly spread for 4 consecutive weeks in under 8 minutes each time.",
+      "mistakes": ["Setting up fancy spreads that take an hour.", "Making the day boxes too small.", "Not adjusting the layout when it fails."]
+    },
+    {
+      "id": "collections", "name": "Collections", "tier": 2, "requires": ["index-and-numbering", "daily-log"], "hours": 3,
+      "summary": "Collections are pages for a single topic, such as books to read, trips, gift ideas or project plans.",
+      "steps": ["Pick a topic you keep forgetting, and use the next free page to make a collection with a title and a short list.", "Add the collection to your index with its page number, and add to it whenever the topic comes up.", "Review your collections each month and retire those you no longer use."],
+      "drills": ["Create 5 collections in one sitting, and index each one.", "Add 3 entries to each of them over the following week."],
+      "mastery": "You keep at least 5 indexed collections and update each one at least twice in a month.",
+      "mistakes": ["Starting too many collections at once.", "Forgetting to index a collection.", "Making a collection but never opening it again."]
+    },
+    {
+      "id": "habit-tracker", "name": "Habit and Mood Trackers", "tier": 3, "requires": ["monthly-log", "collections"], "hours": 4,
+      "summary": "Trackers show patterns in habits, sleep, spending or mood, and reveal what you only guess without data.",
+      "steps": ["Choose 3 to 5 habits to track, and draw a grid with dates across the top and habits down the side.", "Fill in a box each evening, using a simple mark, a colour or a shaded square.", "At month-end, count the totals, note any pattern and decide whether to keep, adjust or drop each habit."],
+      "drills": ["Track 4 habits for 30 days and fill the grid every night in under 1 minute.", "Add a mood scale of 1 to 5 and compare it with sleep for 2 weeks."],
+      "mastery": "You complete a 30-day tracker with at least 90 percent of days filled in, and write one insight from the data.",
+      "mistakes": ["Tracking too many habits at once.", "Making the tracker so ornate that you stop filling it in.", "Treating a missed day as failure and quitting."]
+    },
+    {
+      "id": "simple-lettering-and-layout", "name": "Headers, Lettering and Layout", "tier": 3, "requires": ["weekly-spread", "collections"], "hours": 5,
+      "summary": "A few lettering styles, borders and boxes make your pages pleasant to use, without turning them into art projects.",
+      "steps": ["Practise two headline styles, such as a simple block sans and a basic brush script, in pencil first.", "Use a ruler and a few shapes, such as banners, boxes and dividers, to create clear sections.", "Limit yourself to one accent colour and two fonts to keep every page consistent."],
+      "drills": ["Letter the 12 month names in one style in 20 minutes.", "Draw 5 banners and 5 dividers on a scrap page, then use your favourites in the journal."],
+      "mastery": "You produce a spread with a clean header, a divider and one accent colour, in under 10 minutes, that is still easy to scan.",
+      "mistakes": ["Spending hours on decoration at the expense of use.", "Using too many colours.", "Drawing headers in ink without a pencil plan."]
+    },
+    {
+      "id": "goal-planning", "name": "Goals, Projects and Breaking Them Down", "tier": 3, "requires": ["migration", "collections"], "hours": 5,
+      "summary": "Use your journal to plan larger goals: define the outcome, split it into steps and schedule the first action.",
+      "steps": ["Write one goal as a clear outcome, such as 'run 5 km without stopping by 30 June', with a date and a measure.", "Break it into monthly milestones and weekly actions, and add the first week's actions to your weekly spread.", "Review progress monthly, and adjust or drop the goal if it no longer matters."],
+      "drills": ["Plan one goal with 3 milestones and 6 weekly actions in 20 minutes.", "Review the goal at the end of the month and record progress as a percentage."],
+      "mastery": "You hold a written goal with a date, three milestones and weekly actions, and you reach or consciously revise at least one milestone.",
+      "mistakes": ["Writing vague goals like 'get fit'.", "Setting too many goals at once.", "Never scheduling the first step."]
+    },
+    {
+      "id": "custom-system-design", "name": "Designing Your Own System", "tier": 4, "requires": ["habit-tracker", "simple-lettering-and-layout", "goal-planning"], "hours": 8,
+      "summary": "After a few months you know what you use, so you can shape the journal to your life and drop whatever does not earn its space.",
+      "steps": ["Audit your last three months, and mark which spreads you used, which you skipped and which you wished you had.", "Redesign your set-up around the survivors, such as combining the weekly and the tracker, or adding a daily page for gratitude.", "Write a one-page set-up guide for yourself, so you can start the next notebook quickly and consistently."],
+      "drills": ["Audit 3 months of spreads and rate each from 1 to 5 for usefulness.", "Trial one new layout for 2 weeks and decide to keep or drop it."],
+      "mastery": "You run a stable personal system for 3 months with a written guide, and each page type earns its place on a usefulness rating of 4 or more.",
+      "mistakes": ["Copying other people's layouts instead of your own needs.", "Redesigning every month.", "Keeping spreads you never use."]
+    },
+    {
+      "id": "multiple-notebooks-and-digital", "name": "Archiving, Multiple Notebooks and Digital Tools", "tier": 4, "requires": ["custom-system-design"], "hours": 6,
+      "summary": "A full notebook is a record. Learn to close one out, start the next and blend paper with digital calendars when they help.",
+      "steps": ["At the end of a notebook, write a final index, extract key learning and migrate open collections to the new book.", "Decide what stays on paper and what lives in a phone calendar, such as repeating alarms and shared events.", "Scan or photograph key pages for a backup, and store finished notebooks by date."],
+      "drills": ["Practise a notebook close-out with a final review of 30 minutes.", "Set up a rule list of 5 items that must be in the phone and 5 that must be on paper."],
+      "mastery": "You close out one notebook with a written review, start another from your guide in under 45 minutes, and keep a clear paper and digital split.",
+      "mistakes": ["Throwing out an old notebook before extracting key notes.", "Duplicating everything on paper and phone.", "Starting a new notebook with no review of the old one."]
+    },
+    {
+      "id": "reflection-and-review", "name": "Annual Reflection and Review", "tier": 4, "requires": ["goal-planning", "migration"], "hours": 6,
+      "summary": "A yearly review turns months of entries into insight about what you did, what mattered and what to change.",
+      "steps": ["Read your whole journal in one or two sittings, and highlight wins, recurring problems and moments of energy.", "Write a one-page summary covering what you completed, what you dropped and what you learned about your habits.", "Choose three themes or focus areas for the next year, and set up the first quarter around them."],
+      "drills": ["Read 12 months of monthly logs and list the top 10 events in 45 minutes.", "Write a one-page review and choose 3 focus areas for next year."],
+      "mastery": "You complete a written yearly review with measured outcomes and a plan for next year, based on at least 6 months of entries.",
+      "mistakes": ["Skipping the review and starting over every January.", "Only noting failures.", "Choosing ten themes instead of three."]
+    },
+    {
+      "id": "advanced-spreads", "name": "Advanced Spreads and Creative Layouts", "tier": 4, "requires": ["simple-lettering-and-layout", "habit-tracker"], "hours": 8,
+      "summary": "Once the basics are steady, you can add richer spreads such as budget tracking, meal plans, gratitude logs or reading records.",
+      "steps": ["Design a budget spread with income, fixed costs and category totals, and update it weekly.", "Build a reading log with title, dates, rating and a one-line takeaway, and a year-view of books read.", "Experiment with a creative theme for a month, such as a colour palette or a doodle border, and keep it readable."],
+      "drills": ["Create a monthly budget spread and update it for 4 weeks.", "Complete a reading log of 6 books with a rating and a takeaway for each."],
+      "mastery": "You maintain three advanced spreads for two months, each with consistent updates and a result you use to make a decision.",
+      "mistakes": ["Adding spreads that duplicate an app you already use.", "Making a design that is too ornate to keep up.", "Writing sensitive data in a notebook you carry."]
+    },
+    {
+      "id": "teach-and-share", "name": "Teach and Share the Method", "tier": 5, "requires": ["custom-system-design", "reflection-and-review"], "hours": 12,
+      "summary": "Teaching the method forces you to explain why each piece exists, and helps others start with less overwhelm.",
+      "steps": ["Prepare a 45-minute beginner session that covers the key, daily log, monthly log and migration with a live demonstration.", "Create a one-page starter guide and a simple set of spreads that a new user can copy in one sitting.", "Follow up with attendees after a month, and ask which pieces they kept, to refine your teaching."],
+      "drills": ["Teach the basic setup to one friend in 30 minutes and note where they get stuck.", "Run a 45-minute session for 5 people and collect feedback on the starter guide."],
+      "mastery": "You teach at least 5 people to run a working journal, and at least 3 still use it a month later.",
+      "mistakes": ["Overwhelming beginners with decoration.", "Insisting there is only one right way.", "Not following up after the session."]
+    },
+    {
+      "id": "lifelong-practice", "name": "A Sustainable Lifelong Practice", "tier": 5, "requires": ["multiple-notebooks-and-digital", "reflection-and-review", "advanced-spreads"], "hours": 20,
+      "summary": "The last level is consistency: a journal that stays useful across busy, bad and ordinary seasons for years.",
+      "steps": ["Define a minimum version of your practice, such as five minutes of rapid logging, that survives your busiest weeks.", "Keep an unbroken record across at least two full notebooks and one yearly review, adapting layouts to each life stage.", "Share or publish a layout, article or video about your approach, and update it as your needs change."],
+      "drills": ["Run the minimum version for 14 days in a row, even during a busy stretch.", "Write a short page on how your system changed over the last year and why."],
+      "mastery": "You keep a working journal for 12 months across at least 2 notebooks, with a yearly review and a minimum version that you use in busy weeks.",
+      "mistakes": ["Quitting after a gap instead of starting again with a simple page.", "Chasing perfect pages over useful ones.", "Letting the system get so large that it feels like a job."]
+    }
+  ]
+}

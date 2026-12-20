@@ -1,0 +1,160 @@
+{
+  "hobby": "voice-acting",
+  "nodes": [
+    {
+      "id": "breath-support", "name": "Breath Support & Posture", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn to breathe low and steadily so your voice stays strong, relaxed and sustainable through long sessions.",
+      "steps": ["Lie on your back and feel your belly rise and fall as you breathe in through the nose for four counts.", "Stand tall with shoulders relaxed and repeat, letting your lower ribs expand sideways.", "Exhale on a steady 'sss' for 15 seconds, then try 'zzz' for the same length.", "Read a paragraph aloud and mark where you run short of breath."],
+      "drills": ["Hold a steady 'sss' for 20 seconds, five reps, resting 30 seconds between.", "Read a 100 word passage in two breaths, then in one, noting where tension appears."],
+      "mastery": "You hold a steady, unshaken 'sss' for 25 seconds and read a 60 word passage in one breath without sounding strained.",
+      "mistakes": ["Lifting the shoulders to inhale.", "Gulping air mid sentence.", "Slumping at a desk and cramping the diaphragm."]
+    },
+    {
+      "id": "voice-health-warmup", "name": "Warm-Up & Vocal Health", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Build a short warm-up and care routine so you can record for hours without hoarseness or damage.",
+      "steps": ["Start each session with lip trills, tongue trills and gentle sirens across your range for five minutes.", "Sip room temperature water between takes and avoid dairy and heavy caffeine before recording.", "Steam or hydrate on long days and do not clear your throat harshly.", "Rest for at least a full day if your voice feels scratchy."],
+      "drills": ["Do a five minute warm-up before each session for 10 sessions.", "Record the first line of your day before and after warming up and compare the tone."],
+      "mastery": "You run a consistent warm-up and finish a 60 minute recording session with no rasp or fatigue.",
+      "mistakes": ["Recording cold straight from a conversation.", "Whispering to protect a sore voice, which strains it more.", "Working through pain or hoarseness."]
+    },
+    {
+      "id": "clear-articulation", "name": "Clear Articulation & Diction", "tier": 1, "requires": ["breath-support"], "hours": 4,
+      "summary": "Shape every consonant and vowel crisply so listeners understand you easily, even at speed.",
+      "steps": ["Practise tongue twisters slowly, such as 'red leather, yellow leather', then speed up gradually.", "Over-articulate a paragraph, exaggerating lips and jaw, then dial back to natural.", "Pay attention to final consonants, which are often lost.", "Record and listen for muddy words."],
+      "drills": ["Run five tongue twisters three times each, slow, medium and fast.", "Read a 200 word page aloud daily for a week, aiming to land every final 't' and 'd'."],
+      "mastery": "You read a 200 word passage at speed and a listener transcribes it with 98 percent accuracy.",
+      "mistakes": ["Swallowing the ends of words.", "Mumbling instead of opening the mouth.", "Speeding up before the words are clear."]
+    },
+    {
+      "id": "mic-technique", "name": "Microphone Technique", "tier": 1, "requires": ["breath-support"], "hours": 4,
+      "summary": "Use distance, angle and pop control so your recordings sound close, warm and clean without harsh sounds.",
+      "steps": ["Place the mic about a hand's width, 10 to 15 cm, from your mouth and slightly off axis.", "Add a pop filter two fingers from the mic and test with 'P' and 'B' words.", "Record at a steady distance and note how proximity boosts bass.", "Set the gain so your loudest line peaks around minus 12 dB."],
+      "drills": ["Record 'Peter picked a peck of pickled peppers' ten times at different distances and pick the best.", "Do five takes of a line without moving your head, checking the level meter."],
+      "mastery": "You record a one minute read with no plosive pops, no clipping and consistent volume.",
+      "mistakes": ["Speaking directly into the mic with no pop filter.", "Setting gain so high the recording clips.", "Moving closer and farther as you act."]
+    },
+    {
+      "id": "home-studio-setup", "name": "Home Studio Setup", "tier": 1, "requires": ["mic-technique"], "hours": 6,
+      "summary": "Make a quiet, dry recording space with free or cheap treatment so your audio is usable professionally.",
+      "steps": ["Pick the quietest room, away from traffic and appliances, and turn off fans and fridges while recording.", "Reduce echo with blankets, rugs, a closet full of clothes or acoustic panels.", "Set up a USB or XLR microphone with an interface and free software like Audacity.", "Record 10 seconds of silence and listen on headphones for hum, hiss or hum."],
+      "drills": ["Record 30 seconds of room tone before and after treatment and compare noise.", "Do a clap test in each corner of the room and listen for flutter echo."],
+      "mastery": "Your room tone sits below minus 55 dB and a stranger finds the recorded voice dry and clear.",
+      "mistakes": ["Recording in a bathroom or empty kitchen with hard walls.", "Ignoring background hum.", "Spending on gear before treating the room."],
+      "resources": [{ "title": "Audacity", "kind": "tool", "by": "Audacity Team" }]
+    },
+    {
+      "id": "script-reading", "name": "Reading & Marking a Script", "tier": 2, "requires": ["clear-articulation", "home-studio-setup"], "hours": 8,
+      "summary": "Analyse copy before you speak: find the point, the audience and the beats, then mark where to pause and stress.",
+      "steps": ["Read the script through silently and decide who you are talking to and what you want them to do.", "Underline the key words in each sentence and mark pauses with slashes.", "Find the turns in the copy, the places where mood or idea changes.", "Read it aloud once for sense and once for performance."],
+      "drills": ["Mark up three short scripts of 30 seconds each and perform them, noting differences.", "Read one line five ways, changing only which word you stress."],
+      "mastery": "You prepare a 30 second commercial script in under five minutes and deliver it in a single clean take in a given style.",
+      "mistakes": ["Reading cold without marking anything.", "Stressing every noun.", "Ignoring the target listener."]
+    },
+    {
+      "id": "character-voices", "name": "Character Voice Basics", "tier": 2, "requires": ["clear-articulation", "home-studio-setup"], "hours": 12,
+      "summary": "Create distinct voices by varying pitch, resonance, pace and attitude, while keeping them safe for your throat.",
+      "steps": ["Pick five archetypes: hero, villain, old sage, kid and comic sidekick.", "For each, choose a pitch zone, a resonance, a pace and an attitude.", "Keep a log of settings so you can recreate the voice later.", "Record a short line in each voice and listen for similarity."],
+      "drills": ["Do a 10 line rotation through five voices, three times.", "Read the same sentence in each of the five voices and ask a friend to name the archetype."],
+      "mastery": "You deliver five distinct archetype voices that a stranger can tell apart in a blind test.",
+      "mistakes": ["Changing only the pitch.", "Straining the throat for gravelly villains.", "Having no notes, so voices drift."]
+    },
+    {
+      "id": "emotional-truth", "name": "Acting Truth & Emotion", "tier": 2, "requires": ["script-reading"], "hours": 10,
+      "summary": "Make every read honest by finding the character's want, the stakes and the emotion behind each line.",
+      "steps": ["Ask three questions of every script: who am I, what do I want, what is in my way.", "Substitute a personal memory to feel the emotion and let it colour the voice.", "Use the 'smile in the voice' for warm reads and a slight tension for urgency.", "Record and note when you sound like you are reading instead of speaking."],
+      "drills": ["Read a two line scene in joy, anger, fear and boredom, 30 seconds each.", "Do ten reads of a line with a different want each time."],
+      "mastery": "You deliver a 45 second dramatic monologue and a listener can name the character's emotional arc.",
+      "mistakes": ["Playing the emotion on the surface.", "Sounding like you are reading.", "Over-acting in a small recording booth."]
+    },
+    {
+      "id": "commercial-reads", "name": "Commercial & Promo Reads", "tier": 2, "requires": ["script-reading", "mic-technique"], "hours": 10,
+      "summary": "Master the conversational, warm and punchy styles that sell products in 15, 30 and 60 second spots.",
+      "steps": ["Listen to ten radio and online ads and note styles like warm, announcer and real person.", "Time scripts to exact lengths, such as 29 seconds for a 30 second slot.", "Deliver the call to action with energy, keeping the brand name clear.", "Record three styles for each script and choose the best."],
+      "drills": ["Read a 30 second script ten times, hitting 29 to 30 seconds each take.", "Do five takes in 'real person' style, pretending to talk to a single friend."],
+      "mastery": "You read a 30 second spot to exact timing in three different styles, each one clean in one or two takes.",
+      "mistakes": ["Using a fake announcer voice for every job.", "Running over the time limit.", "Unclear brand name or phone number."]
+    },
+    {
+      "id": "animation-and-games", "name": "Animation & Game Performance", "tier": 3, "requires": ["character-voices", "emotional-truth"], "hours": 20,
+      "summary": "Deliver big, repeatable, physical performances for animation, and the effort sounds and varied lines games require.",
+      "steps": ["Perform with your whole body, moving, gesturing and expressing so the voice follows.", "Practise game effort sounds: hits, falls, deaths and exertion, in short safe bursts.", "Record 10 variations of a line, such as 'Look out!', changing intensity each time.", "Learn to match lip flap timing by watching a clip and aligning your read."],
+      "drills": ["Record 20 variations of a short line at different intensities in one session.", "Match a 10 second animated clip with your read, five takes, finishing within a quarter second."],
+      "mastery": "You record a character pack with 20 lines and 15 effort sounds, consistent in voice and delivered without hoarseness.",
+      "mistakes": ["Screaming effort sounds without warming up.", "Recording only one intensity.", "Standing still and reading flat."]
+    },
+    {
+      "id": "narration-style", "name": "Narration & Explainer Reads", "tier": 3, "requires": ["script-reading", "commercial-reads"], "hours": 15,
+      "summary": "Deliver steady, engaging long-form reads for explainers, documentaries and e-learning that hold listeners' attention.",
+      "steps": ["Read a long passage aloud, 10 minutes at a time, keeping pace and energy steady.", "Use different pacing for facts versus transitions and pause at the end of ideas.", "Pre-read for hard names and look up pronunciations before recording.", "Punch in cleanly to fix errors, matching tone and distance."],
+      "drills": ["Record 10 minutes of finished narration with fewer than five noticeable errors.", "Practise punching in a corrected sentence five times so the join is undetectable."],
+      "mastery": "You record a 10 minute narration with consistent tone, correct pronunciation and a seamless edit that a stranger cannot spot.",
+      "mistakes": ["Letting energy fall at the end of long sentences.", "Guessing at pronunciations.", "Changing mic distance across takes."]
+    },
+    {
+      "id": "audio-editing", "name": "Editing & Delivering Clean Audio", "tier": 3, "requires": ["home-studio-setup"], "hours": 12,
+      "summary": "Edit, clean and deliver audio files to professional standard: noise reduction, EQ, compression and loudness.",
+      "steps": ["Remove breaths, clicks and mistakes with cuts and crossfades, keeping natural pauses.", "Apply gentle noise reduction, a high pass filter around 80 Hz and light compression.", "Normalise to the client's spec, such as minus 3 dB peak or an ACX loudness range.", "Export to WAV or MP3 with clear file naming."],
+      "drills": ["Clean and master a one minute clip three times, comparing before and after.", "Meet a spec of RMS minus 23 to minus 18 dB and noise floor below minus 60 dB on one file."],
+      "mastery": "You deliver a 5 minute file that passes a professional spec check on loudness, peak and noise floor on the first submission.",
+      "mistakes": ["Over-applying noise reduction so the voice sounds underwater.", "Cutting every breath.", "Delivering in the wrong format or level."]
+    },
+    {
+      "id": "cold-reading-auditions", "name": "Auditions & Cold Reading", "tier": 3, "requires": ["character-voices", "commercial-reads", "emotional-truth"], "hours": 15,
+      "summary": "Win jobs with fast, confident auditions: read the brief, choose a take and submit within the deadline.",
+      "steps": ["Read the casting brief for age, tone and reference, and ask what is really being sought.", "Do a cold read with two quick takes and one safe choice, then one bold choice.", "Slate clearly with your name and role, and trim head and tail.", "Submit within the deadline, using the requested file format and naming."],
+      "drills": ["Do ten timed auditions of 10 minutes each from real sample scripts.", "Record a 5 second slate and read, and review that you sound clear and confident."],
+      "mastery": "You submit three auditions in under 30 minutes each that follow every instruction in the brief.",
+      "mistakes": ["Overworking the audition into a flat read.", "Ignoring instructions about file format.", "Choosing only one safe style."]
+    },
+    {
+      "id": "demo-reel", "name": "Producing Demo Reels", "tier": 4, "requires": ["animation-and-games", "narration-style", "audio-editing"], "hours": 25,
+      "summary": "Produce professional commercial, animation and narration demos that get you representation and jobs.",
+      "steps": ["Plan the demo as 60 to 90 seconds of five to seven short clips, ordering the strongest first and last.", "Write or license original scripts rather than using real ads.", "Work with a coach or producer, and record with high quality gear and treatment.", "Edit with music and light production, and keep the file under a few megabytes for emailing."],
+      "drills": ["Record five takes of each clip and rank them with a trusted ear.", "Play the finished demo to five listeners and ask them to name the weakest clip."],
+      "mastery": "Your demo runs under 90 seconds with clean audio, strong first 10 seconds, and a casting professional gives positive feedback.",
+      "mistakes": ["Starting with a weak clip.", "Using a long demo with no variety.", "Using copyrighted scripts without permission."]
+    },
+    {
+      "id": "business-and-marketing", "name": "Business, Rates & Marketing", "tier": 4, "requires": ["demo-reel", "cold-reading-auditions"], "hours": 15,
+      "summary": "Run voice acting as a business: pricing, contracts, usage rights, invoices and finding steady clients.",
+      "steps": ["Learn standard rates for web, broadcast and corporate, using a published rate guide.", "Use a simple contract covering usage, term, revisions and payment dates.", "Build a website with demos, a contact form and a short bio.", "Contact 10 prospects a week by email, following up once after a week."],
+      "drills": ["Quote the same job three ways, as a flat fee, per finished minute and per word.", "Send ten outreach emails and track replies in a spreadsheet for a month."],
+      "mastery": "You hold a signed contract and invoice for a paid job and charge rates in line with a published guide.",
+      "mistakes": ["Working without a written agreement.", "Undercharging to win jobs.", "Giving unlimited usage rights for a one-off fee."],
+      "resources": [{ "title": "Voice Over Rates Guide", "kind": "site", "by": "Global Voice Acting Academy" }]
+    },
+    {
+      "id": "directed-sessions", "name": "Working Directed Sessions", "tier": 4, "requires": ["animation-and-games", "cold-reading-auditions"], "hours": 20,
+      "summary": "Take direction live, remotely or in a studio, adjusting your read quickly in response to notes.",
+      "steps": ["Listen to the full direction before reading and repeat it back to confirm.", "Make changes of one clear thing at a time, such as warmer, faster or younger.", "Keep your energy up through repeated takes and many pickup lines.", "Use a remote session tool with a backup phone line, and wear headphones to avoid feedback."],
+      "drills": ["Take ten directions in a mock session and change the read each time.", "Record a pickup line three times and match tone and room to the original."],
+      "mastery": "You complete a 60 minute directed session, hit every note and the director asks you back.",
+      "mistakes": ["Defending a read instead of trying the note.", "Changing five things at once.", "Letting energy drop in later takes."]
+    },
+    {
+      "id": "audiobook-and-long-form", "name": "Long-Form & Audiobook Stamina", "tier": 4, "requires": ["narration-style", "audio-editing"], "hours": 40,
+      "summary": "Narrate full-length projects with stable voices, consistent sound and endurance across hours of audio.",
+      "steps": ["Prepare the book with a character list, pronunciation notes and voice samples.", "Record in short blocks, 2 to 3 hours a day at most, with breaks every 45 minutes.", "Keep a reference clip of each character and room tone so you can match sessions later.", "Proof the audio for mouth clicks and mistakes and meet the retailer's technical spec."],
+      "drills": ["Record 30 minutes of finished audio daily for a week with consistent sound.", "Match a clip from yesterday so a listener cannot tell the sessions apart."],
+      "mastery": "You deliver a finished hour of multi-character narration that passes platform quality checks and shows no drift in voice.",
+      "mistakes": ["Recording more than your voice can take.", "Letting character voices blur over chapters.", "Skipping a final proof listen."],
+      "resources": [{ "title": "ACX Audio Submission Requirements", "kind": "site", "by": "ACX" }]
+    },
+    {
+      "id": "series-lead-and-direction", "name": "Lead Roles & Directing Others", "tier": 5, "requires": ["directed-sessions", "business-and-marketing", "audiobook-and-long-form"], "hours": 60,
+      "summary": "Land lead or recurring roles and direct other voice actors, showing complete control of craft and production.",
+      "steps": ["Audition for lead roles in animation, games or series and keep character bibles for continuity.", "Sustain a character across months of sessions with consistent tone and notes.", "Learn to direct, giving specific, kind notes that guide a performance.", "Build industry relationships through networking and industry events."],
+      "drills": ["Direct a friend through a 10 line scene in five takes, giving only one note per take.", "Record the same character six weeks apart and compare them with the original reference."],
+      "mastery": "You hold a recurring or lead role over a multi-session production, with consistent performance and positive feedback from the director.",
+      "mistakes": ["Giving vague, emotional notes as a director.", "Letting a character drift over time.", "Treating other actors as competitors instead of collaborators."]
+    },
+    {
+      "id": "teach-and-produce", "name": "Teaching & Producing Projects", "tier": 5, "requires": ["series-lead-and-direction", "demo-reel"], "hours": 60,
+      "summary": "Teach voice acting, cast and produce your own audio drama, podcast or game, completing the move from performer to creator.",
+      "steps": ["Create a short course on mic technique, character and auditions, tested with a small class.", "Write, cast and record an original audio drama with at least three actors and sound design.", "Manage the schedule, contracts and payments of the cast, and credit everyone.", "Release the project publicly and gather listener feedback to inform the next one."],
+      "drills": ["Teach a 60 minute workshop to five beginners and gather written feedback.", "Run a table read of your script and rewrite the three weakest scenes."],
+      "mastery": "You release a finished multi-voice audio production and students from your course land their first paid or public roles.",
+      "mistakes": ["Casting friends without auditions or contracts.", "Skipping a table read before recording.", "Teaching tricks without foundations."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "open-water-swimming",
+  "nodes": [
+    {
+      "id": "safety-and-gear", "name": "Safety Kit and Swim Rules", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Open water has no wall to grab. A tow float, bright cap and a few firm rules make swimming outdoors much safer.",
+      "steps": ["Attach a bright inflatable tow float to your waist so boats and friends can see you and you can rest on it.", "Wear a brightly coloured cap, and a second cap underneath in cold water for extra warmth.", "Swim with a buddy or a group, and tell someone on shore your route and expected return time.", "Check the weather, wind and any local water quality or hazard warnings before you get in."],
+      "drills": ["Practise clipping and unclipping your tow float, and resting on it, 5 times in shallow water.", "Write a short swim plan for your local spot, including entry, exit and who to contact."],
+      "mastery": "You can state your swim plan, rest on your tow float and name three local hazards before every swim.",
+      "mistakes": ["Swimming alone with no float or marker.", "Wearing a dark or dull cap that boats cannot see.", "Ignoring wind and wave forecasts."]
+    },
+    {
+      "id": "pool-fitness-base", "name": "Pool Swimming Base", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Before open water, you need comfortable front crawl over distance. A pool is the best place to build that base fitness.",
+      "steps": ["Swim front crawl in a pool for 20 minutes with short rests, focusing on a long, relaxed stroke.", "Breathe bilaterally every 3 strokes, so you can look both ways in open water.", "Build up to swimming 400 metres continuously without stopping.", "Add a weekly session of 8 by 50 metres with 15 seconds of rest to build pace."],
+      "drills": ["Swim 400 metres continuous, three times a week for two weeks, noting your time.", "Do 6 by 100 metres on a fixed rest of 20 seconds, aiming for even splits."],
+      "mastery": "You can swim 400 metres of front crawl continuously in a pool, breathing to both sides.",
+      "mistakes": ["Swimming too fast and tiring after 100 metres.", "Only breathing to one side, which hurts sighting.", "Skipping the warm-up and cool-down."]
+    },
+    {
+      "id": "cold-water-acclimatisation", "name": "Cold Water Acclimatisation", "tier": 1, "requires": ["safety-and-gear"], "hours": 6,
+      "summary": "Cold water shock can be dangerous. Gradual exposure helps your body calm its reflexes and lets you stay in longer and safer.",
+      "steps": ["Enter slowly and let your breathing settle before you swim, because the cold-shock gasp lasts about 1 to 3 minutes.", "Start with 2 to 5 minute swims in cool water, adding a minute each session.", "Bring warm clothes, a hat and a hot drink to wear straight after leaving the water.", "Learn the signs of hypothermia: shivering that stops, confusion, clumsy hands and slurred speech."],
+      "drills": ["Swim 2 minutes, three times a week, adding 1 minute each week as the water cools.", "Time how long it takes to dress after a swim, and aim to be fully clothed in under 5 minutes."],
+      "mastery": "You can enter cold water calmly and swim for 10 minutes while controlling your breathing, then warm up safely.",
+      "mistakes": ["Diving in from the bank, which triggers cold shock.", "Staying too long once your hands stop working.", "Warming up with a hot shower too quickly."]
+    },
+    {
+      "id": "entry-and-exit", "name": "Entries, Exits and Currents", "tier": 1, "requires": ["safety-and-gear"], "hours": 3,
+      "summary": "Many problems happen at the start and end of a swim. Learn how to enter safely and read currents, tides and shorelines.",
+      "steps": ["Walk the shoreline and look for slippery rocks, steep banks and strong flows before you enter.", "Enter feet first where you cannot see the bottom, and wade in rather than diving.", "In the sea, learn about tides and rip currents, and swim parallel to shore to escape a rip.", "Plan an alternative exit point in case you cannot return to your original start."],
+      "drills": ["Walk your local swim spot and mark two entry points and two exit points on a map.", "Practise swimming parallel to shore for 5 minutes, then angling in, to simulate escaping a current."],
+      "mastery": "You can identify entry and exit points, current direction and a backup exit at a new swim site in under 10 minutes.",
+      "mistakes": ["Diving into unknown water and hitting hidden objects.", "Fighting a rip current head-on.", "Having only one exit, which may be blocked by tide."]
+    },
+    {
+      "id": "sighting", "name": "Sighting and Navigation", "tier": 2, "requires": ["pool-fitness-base", "entry-and-exit"], "hours": 8,
+      "summary": "With no black line to follow, you need to lift your eyes and swim straight. Good sighting saves energy and keeps you on course.",
+      "steps": ["Lift your eyes just above the water at the end of a stroke, glance forward, then roll back to breathing.", "Pick large landmarks, such as a tall building or tree, rather than small buoys.", "Sight every 6 to 10 strokes, and adjust that for chop or current.", "Practise a crocodile eyes look, where only your eyes break the surface so your legs stay up."],
+      "drills": ["Swim 10 sets of 100 metres, sighting every 8 strokes, and check how straight you are.", "Swim a 200 metre triangle between 3 buoys and note your drift each lap."],
+      "mastery": "You can swim a 400 metre out-and-back course and stay within 5 metres of the straight line.",
+      "mistakes": ["Lifting the head high, which makes the legs sink.", "Sighting only once per 30 strokes.", "Choosing a moving boat as a landmark."]
+    },
+    {
+      "id": "chop-and-waves", "name": "Swimming in Chop and Waves", "tier": 2, "requires": ["pool-fitness-base", "entry-and-exit"], "hours": 8,
+      "summary": "Wind and swell make open water rough. Adapting your breathing and stroke helps you stay relaxed instead of swallowing water.",
+      "steps": ["Breathe away from oncoming waves, and shorten your stroke to keep a faster rhythm.", "Time your breathing with the troughs, and keep your head low when a wave breaks over you.", "Learn to dive under breaking waves at the shore by taking a breath and ducking beneath the crest.", "Use a higher stroke rate with a bent recovery arm when chop is strong."],
+      "drills": ["Swim 5 sets of 200 metres in choppy water, practising breathing away from the wind.", "Practise duck-diving 10 waves at a beach with lifeguards present."],
+      "mastery": "You can swim 400 metres in 30 centimetre chop, breathing to the lee side and keeping your pace within 10 percent of flat-water speed.",
+      "mistakes": ["Breathing into oncoming waves and swallowing water.", "Using a long, gliding stroke that stalls in chop.", "Swimming in surf without lifeguards."]
+    },
+    {
+      "id": "drafting-and-group", "name": "Drafting and Group Swimming", "tier": 2, "requires": ["sighting"], "hours": 6,
+      "summary": "Swimming behind or beside another swimmer can reduce effort. Learning group etiquette keeps everyone safe in a crowded start.",
+      "steps": ["Swim close behind a partner's feet, with your head near their hips, to feel the draft.", "Try side drafting by swimming at the hip of a swimmer, which also makes sighting easier.", "In a mass start, position yourself wide or at the back if you are less confident.", "Avoid grabbing or touching feet, and give space when someone needs to stop."],
+      "drills": ["Swim 4 by 200 metres drafting behind a partner, then swap leading.", "Do a 5 minute group swim, switching position every 100 metres."],
+      "mastery": "You can draft behind a partner for 400 metres, maintaining contact distance of under 50 centimetres without touching.",
+      "mistakes": ["Tapping the feet of the swimmer ahead.", "Drafting too far behind to benefit.", "Starting in the middle of a pack when you are nervous."]
+    },
+    {
+      "id": "distance-endurance", "name": "Endurance Over 3 km", "tier": 3, "requires": ["sighting", "cold-water-acclimatisation"], "hours": 25,
+      "summary": "A long open water swim demands pacing, feeding and mental stamina. Build up gradually with measured steps.",
+      "steps": ["Increase your longest swim by about 10 percent each week, with a rest week every fourth week.", "Plan feeding for swims longer than 90 minutes, using small carbohydrate gels or a drink from your float.", "Set a steady pace that feels like 6 out of 10 effort, and monitor it with a watch.", "Break the swim into segments, such as 500 metre blocks, to stay mentally engaged."],
+      "drills": ["Swim 1.5 km, 2.5 km and 3 km over three consecutive weeks, with an easy swim in between.", "Practise feeding on a tow float, 3 times, in a controlled environment."],
+      "mastery": "You can swim 3 km continuously in open water at a steady pace, with a feed stop if needed.",
+      "mistakes": ["Starting too fast and fading after 1 km.", "Not practising feeding before a long swim.", "Increasing distance too quickly and risking shoulder injury."]
+    },
+    {
+      "id": "stroke-efficiency", "name": "Efficient Stroke and Kick", "tier": 3, "requires": ["pool-fitness-base", "drafting-and-group"], "hours": 20,
+      "summary": "A smooth stroke saves energy over long distances. Small technique gains compound across thousands of strokes.",
+      "steps": ["Rotate your hips and shoulders together, keeping your head still and eyes down.", "Use a high-elbow catch, anchoring your hand and forearm before pulling back.", "Keep a light two-beat kick for distance, saving legs for the finish.", "Film your stroke from above and below, then compare it with an expert swimmer."],
+      "drills": ["Do 8 by 50 metres of catch-up drill, then 8 by 50 metres of fingertip drag.", "Count strokes per length over 10 lengths, aiming to lower it by 2 strokes."],
+      "mastery": "You can swim 100 metres in 18 strokes or fewer per 25 metres at an easy pace with relaxed breathing.",
+      "mistakes": ["Crossing the hand over the centre line.", "Kicking hard from the knees and wasting energy.", "Pulling a straight, locked arm instead of a high elbow."]
+    },
+    {
+      "id": "tidal-and-river-swimming", "name": "Tides, Rivers and Planning", "tier": 3, "requires": ["chop-and-waves", "distance-endurance"], "hours": 15,
+      "summary": "Moving water can help or hinder you by several kilometres per hour. Planning around tides and flows is a key advanced skill.",
+      "steps": ["Read tide tables and plan your swim to start at slack water or with the tide behind you.", "Check river flow rates and avoid high water after rain, when currents are strong and debris is likely.", "Use a boat or kayak escort for any swim in a tidal channel or shipping area.", "Aim off upstream of your target to compensate for cross-current drift."],
+      "drills": ["Plan 3 routes with tide tables, and note slack, ebb and flood timings.", "Swim a 1 km river section with a support kayaker, aiming off and landing within 20 metres of target."],
+      "mastery": "You can plan a 3 km tidal swim with tide times, an escort and a backup exit, and complete it within your predicted time.",
+      "mistakes": ["Starting a swim against a strong tide.", "Swimming a river after heavy rain.", "Skipping an escort in shipping lanes."]
+    },
+    {
+      "id": "event-racing", "name": "Open Water Racing", "tier": 4, "requires": ["distance-endurance", "drafting-and-group", "stroke-efficiency"], "hours": 30,
+      "summary": "Races bring mass starts, turns around buoys and pace tactics. They test your skills and strengthen your confidence.",
+      "steps": ["Enter a 1 to 2 km event first, and read the safety briefing and course map carefully.", "Practise mass starts by running or dolphin diving in, then settling into a rhythm within 100 metres.", "Round buoys by swimming wide on the approach, then cutting tight on the turn.", "Race with a plan: first third steady, middle third focused, final third increasing effort."],
+      "drills": ["Do 6 practice mass starts with a group, swimming hard for 200 metres then settling.", "Swim 5 by 400 metres at race pace with 30 seconds of rest and review splits."],
+      "mastery": "You have completed a timed open water race of at least 2 km and finished within the top half of your age group.",
+      "mistakes": ["Sprinting the first 200 metres and fading.", "Hugging the buoy and getting swamped in the turn.", "Skipping the safety briefing."]
+    },
+    {
+      "id": "cold-water-endurance", "name": "Cold Water Endurance and Ice Swimming Basics", "tier": 4, "requires": ["tidal-and-river-swimming"], "hours": 30,
+      "summary": "Swimming in water under 10 degrees Celsius demands careful adaptation and strict safety. It is only for well-prepared swimmers.",
+      "steps": ["Acclimatise over a full autumn and winter, increasing time gradually in cooling water.", "Swim with a spotter on shore who has a warm layer, a flask and a plan to call emergency services.", "Limit swim time by temperature, often about one minute per degree Celsius for beginners, then stop.", "Warm up gradually after the swim, with layers and a warm drink, and avoid hot showers right away."],
+      "drills": ["Swim 5 minutes in 8 degree water, three times a week, over 6 weeks.", "Practise a full after-swim warm-up routine, timed from exit to fully dressed."],
+      "mastery": "You can swim safely for 15 minutes in 8 degree water with a shore spotter and recover without afterdrop symptoms.",
+      "mistakes": ["Swimming longer than planned because you feel fine.", "Doing cold swims without a spotter.", "Hot shower immediately after, risking afterdrop."]
+    },
+    {
+      "id": "marathon-swim", "name": "Marathon Swim", "tier": 5, "requires": ["event-racing", "cold-water-endurance"], "hours": 120,
+      "summary": "Marathon swims of 10 km or more, such as channel crossings, are among the toughest endurance feats. They need a crew, planning and months of training.",
+      "steps": ["Join a governing body such as the Marathon Swimmers Federation or a local channel association and read their rules.", "Train with a build of 40 to 60 km per week, including 4 to 6 hour swims in your target conditions.", "Recruit a pilot boat and crew, and plan feeds every 30 to 45 minutes with a rehearsed routine.", "Complete a qualifying swim, such as a 6 hour swim in water under 16 degrees, if your target requires it."],
+      "drills": ["Complete 3 swims of 4 hours or more, with feeding practised at every 30 minutes.", "Run a full dress rehearsal with the crew and boat for at least 3 hours."],
+      "mastery": "You have completed a documented marathon swim of 10 km or more under governing body rules.",
+      "mistakes": ["Underestimating the importance of the support crew.", "Skipping long swims in cold water before a cold crossing.", "Feeding with new products on the day."]
+    },
+    {
+      "id": "coach-and-organiser", "name": "Coaching and Organising Swims", "tier": 5, "requires": ["event-racing"], "hours": 40,
+      "summary": "Helping others swim safely is the final step. Coaches and organisers keep groups safe and welcome new swimmers.",
+      "steps": ["Complete a recognised open water coaching or lifeguard qualification, and a first aid course.", "Write a risk assessment for each venue, covering hazards, water quality, emergency access and weather limits.", "Run a beginner session with a clear briefing, safety cover on shore and a head count at start and end.", "Gather feedback and adjust your sessions, building a small, friendly community of swimmers."],
+      "drills": ["Lead 5 beginner sessions, each with a written risk assessment and head count.", "Mock-rehearse an emergency response with your safety team, timing it from alert to rescue."],
+      "mastery": "You hold a coaching or lifeguard qualification and have safely led a group of at least 10 swimmers through a session.",
+      "mistakes": ["Skipping a head count at the end of the swim.", "Running sessions with no safety cover.", "Using one risk assessment for every venue."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "economics",
+  "nodes": [
+    {
+      "id": "scarcity-and-tradeoffs", "name": "Scarcity and Trade-offs", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Resources are limited and wants are not, so every choice gives something up. This is the starting point of all economics.",
+      "steps": ["List the scarce resources in your own week, such as time, money and attention.", "For three recent choices, name what you gave up and write it as the opportunity cost.", "Learn the production possibilities frontier and draw one for a simple two-good case.", "Notice that 'free' goods usually cost someone time or taxes."],
+      "drills": ["Draw a production possibilities curve for a farm making wheat and sheep, then mark three points in 15 minutes.", "Write opportunity costs for ten real purchases or commitments this week."],
+      "mastery": "You can explain scarcity, opportunity cost and the production possibilities frontier with a worked numeric example, to a beginner, in 5 minutes.",
+      "mistakes": ["Treating opportunity cost as only money spent.", "Thinking that wealthy people or countries face no trade-offs.", "Believing a 'free' service has no cost."]
+    },
+    {
+      "id": "supply-and-demand", "name": "Supply and Demand", "tier": 1, "requires": ["scarcity-and-tradeoffs"], "hours": 5,
+      "summary": "Price settles where the quantity buyers want equals the quantity sellers offer. Shifts in either curve explain most everyday price changes.",
+      "steps": ["Draw a demand curve sloping down and a supply curve sloping up, and mark the equilibrium.", "Shift one curve at a time, such as a frost destroying a crop, and read the new price and quantity.", "Distinguish a movement along a curve from a shift of the curve.", "Check your predictions against real price news, such as petrol or concert tickets."],
+      "drills": ["Work through 10 shift scenarios on paper in 30 minutes, noting direction of price and quantity.", "Pick one real price move this month and write the supply or demand shift that explains it."],
+      "mastery": "You can predict the direction of price and quantity for any single shift, and for two simultaneous shifts state which result is ambiguous, in 10 of 10 test cases.",
+      "mistakes": ["Confusing a change in demand with a change in quantity demanded.", "Moving both curves when only one has changed.", "Ignoring that prices can be stuck by rules."]
+    },
+    {
+      "id": "incentives-and-marginal-thinking", "name": "Incentives and Marginal Thinking", "tier": 1, "requires": ["scarcity-and-tradeoffs"], "hours": 4,
+      "summary": "People respond to incentives and decide at the margin: is one more unit worth its extra cost? This explains behaviour better than averages do.",
+      "steps": ["Ask for any decision what the extra benefit and extra cost of one more unit are.", "Apply it to a daily choice, such as one more hour of work or one more slice of pizza.", "Study a case where an incentive backfired, such as a bounty on pests that bred more pests.", "Spot sunk costs and ignore them in your own choices."],
+      "drills": ["Write marginal benefit and cost tables for three decisions, 10 minutes each.", "Find and explain two cases of perverse incentives from the news."],
+      "mastery": "You can apply marginal analysis to a new decision, finding the stopping point, and correctly flag any sunk cost in it.",
+      "mistakes": ["Using averages where the margin matters.", "Letting sunk costs push you to continue.", "Assuming people ignore incentives they dislike."]
+    },
+    {
+      "id": "trade-and-comparative-advantage", "name": "Gains from Trade", "tier": 2, "requires": ["supply-and-demand", "incentives-and-marginal-thinking"], "hours": 5,
+      "summary": "Even if one party is better at everything, both gain by specialising where their opportunity cost is lowest. It is the logic behind trade and jobs.",
+      "steps": ["Compute each party's opportunity cost of producing each good in a two-person example.", "Find who has the comparative advantage and show how both end up with more after trading.", "Apply it to household chores or to a team dividing work.", "Read about the limits: transition costs for displaced workers."],
+      "drills": ["Solve five two-country, two-good tables in 30 minutes and show the joint gain.", "Plan a chore or project split in your own team using comparative advantage and test it for a week."],
+      "mastery": "You can solve a comparative advantage table and show both sides gain, then explain one real cost of opening to trade.",
+      "mistakes": ["Confusing absolute with comparative advantage.", "Assuming trade gains are shared equally.", "Ignoring the costs borne by displaced workers."]
+    },
+    {
+      "id": "elasticity", "name": "Elasticity", "tier": 2, "requires": ["supply-and-demand"], "hours": 5,
+      "summary": "Elasticity measures how strongly quantity responds to price. It tells you who bears a tax and whether a price rise raises revenue.",
+      "steps": ["Compute price elasticity as percent change in quantity divided by percent change in price.", "Classify demand as elastic or inelastic and relate it to substitutes and necessity.", "Use it to predict whether raising price increases revenue.", "Apply to tax incidence: the less elastic side pays more of the tax."],
+      "drills": ["Calculate elasticity for 8 price-quantity pairs and classify them in 25 minutes.", "Estimate whether a cinema, a petrol station and a streaming service face elastic demand, with reasons."],
+      "mastery": "You can compute elasticity from data and use it to correctly predict revenue and tax burden in five scenarios.",
+      "mistakes": ["Mixing up the sign or using raw rather than percent changes.", "Assuming elasticity is constant on a whole curve.", "Believing the legal payer of a tax bears it."]
+    },
+    {
+      "id": "market-failures", "name": "Externalities and Market Failure", "tier": 2, "requires": ["trade-and-comparative-advantage", "elasticity"], "hours": 6,
+      "summary": "Markets can fail when costs spill onto third parties, public goods are underprovided or information is lopsided. These cases justify many policies.",
+      "steps": ["Define externalities, with pollution as a negative example and vaccination as a positive one.", "Sketch how a Pigouvian tax or a cap-and-trade scheme moves output toward the social optimum.", "Understand public goods and the free-rider problem using street lighting or defence.", "Study asymmetric information through used cars and insurance."],
+      "drills": ["Draw a negative-externality diagram with private and social cost curves, then show a corrective tax, in 20 minutes.", "Classify 12 goods as private, public, club or common-pool resources."],
+      "mastery": "You can diagram an externality, show the effect of a corrective tax and explain adverse selection with a real example.",
+      "mistakes": ["Assuming any market failure automatically justifies government action.", "Mixing up public goods with goods the government merely provides.", "Overlooking that regulation also has costs."]
+    },
+    {
+      "id": "costs-and-market-structures", "name": "Firm Costs and Market Structure", "tier": 3, "requires": ["market-failures", "elasticity"], "hours": 7,
+      "summary": "How firms set prices depends on their costs and competition: perfect competition, monopoly, oligopoly and the space between.",
+      "steps": ["Learn fixed, variable, average and marginal cost, and why marginal cost cuts through average cost at its minimum.", "Derive the profit-maximising rule: produce where marginal revenue equals marginal cost.", "Contrast price takers with monopolists, and show the deadweight loss.", "Use a simple game table to explain oligopoly pricing and the prisoner's dilemma."],
+      "drills": ["Fill in a cost table with 10 output levels, find the profit-maximising output and check against marginal rule in 30 minutes.", "Set up a two-firm payoff matrix for price cuts and find the Nash equilibrium."],
+      "mastery": "You can compute a firm's profit-maximising output from a cost and demand table, and identify the Nash equilibrium of a 2 by 2 pricing game.",
+      "mistakes": ["Including sunk fixed costs in the marginal decision.", "Assuming monopolists can charge any price they like.", "Treating oligopoly outcomes as independent of rivals."]
+    },
+    {
+      "id": "macro-basics", "name": "GDP, Inflation and Unemployment", "tier": 3, "requires": ["supply-and-demand", "market-failures"], "hours": 7,
+      "summary": "The three headline macro measures. Knowing how they are calculated and what they miss lets you read economic news critically.",
+      "steps": ["Learn how GDP is defined and what it excludes, such as unpaid work and some environmental costs.", "Compute inflation from a price index and convert nominal values to real values.", "Distinguish unemployment types: frictional, structural and cyclical.", "Download actual data from a national statistics agency and plot ten years of each measure."],
+      "drills": ["Calculate real income growth from nominal wages and a CPI table for five years, 20 minutes.", "Chart GDP growth, inflation and unemployment together for one country and explain two turning points."],
+      "mastery": "You can convert nominal to real figures, define each measure precisely and explain what a given headline number does and does not show.",
+      "mistakes": ["Reading GDP as a measure of well-being.", "Quoting nominal figures across long periods.", "Treating the unemployment rate as everyone who lacks a job."]
+    },
+    {
+      "id": "personal-finance-economics", "name": "Interest, Risk and Time Value", "tier": 3, "requires": ["incentives-and-marginal-thinking", "elasticity"], "hours": 6,
+      "summary": "Money today is worth more than money later. Compound interest, discounting and diversification connect economic theory to your own savings decisions.",
+      "steps": ["Compute future value and present value with a simple rate, for example 1,000 at 5 percent for 10 years.", "Use the rule of 72 to estimate doubling times quickly.", "Compare the expected return and risk of an index fund, a savings account and a single stock.", "Explain why diversification lowers risk without lowering expected return much."],
+      "drills": ["Build a spreadsheet of five savings paths at different rates and horizons in 30 minutes.", "Discount a stream of 10 future payments at three rates and compare the totals."],
+      "mastery": "You can calculate present and future values by hand and spreadsheet and explain the risk-return trade-off of three assets.",
+      "mistakes": ["Ignoring fees and inflation in returns.", "Chasing last year's best performer.", "Underestimating compounding over long horizons."]
+    },
+    {
+      "id": "money-and-central-banks", "name": "Money, Interest Rates and Central Banks", "tier": 3, "requires": ["macro-basics"], "hours": 6,
+      "summary": "Central banks steer interest rates to balance inflation and employment. Understanding the transmission explains markets, mortgages and savings.",
+      "steps": ["Learn how banks create deposits and why reserves and capital matter.", "Follow the chain from a policy rate change to loans, spending and prices, noting the delays.", "Distinguish real from nominal interest rates using the Fisher relation.", "Read one central bank policy statement and summarise its reasoning in your own words."],
+      "drills": ["Compute real rates for five periods given inflation and nominal rates in 15 minutes.", "Read two central bank statements and note which data they cite for each decision."],
+      "mastery": "You can explain how a rate cut passes to prices through at least three channels and read a central bank statement and extract its stance.",
+      "mistakes": ["Thinking printing money always means immediate inflation.", "Ignoring policy lags.", "Confusing nominal and real rates."]
+    },
+    {
+      "id": "behavioural-economics", "name": "Behavioural Economics", "tier": 4, "requires": ["incentives-and-marginal-thinking", "costs-and-market-structures"], "hours": 12,
+      "summary": "People are predictably irrational: loss aversion, framing, present bias and defaults shape choices and the design of policy and products.",
+      "steps": ["Study prospect theory and loss aversion with standard experiments such as the Asian disease framing.", "Learn present bias and hyperbolic discounting and why people undersave.", "Look at default effects in pension enrolment and organ donation.", "Design a nudge for a real problem and write how you would test it with a control group.", "Evaluate ethical limits of nudging."],
+      "drills": ["Replicate two classic framing experiments with 20 friends each and record the split of answers.", "Draft a nudge and a randomised test plan for a real behaviour, in 90 minutes."],
+      "mastery": "You can design a nudge with a control group, a sample size estimate and success metric, and explain the bias it addresses.",
+      "mistakes": ["Treating every anomaly as proof the standard model is useless.", "Assuming a nudge works without testing.", "Ignoring that small experiments may not replicate."]
+    },
+    {
+      "id": "empirical-economics", "name": "Reading and Doing Empirical Work", "tier": 4, "requires": ["macro-basics", "market-failures"], "hours": 14,
+      "summary": "Economics is tested with data. Learn to distinguish correlation from causation and understand natural experiments, difference-in-differences and regression.",
+      "steps": ["Learn the core regression idea: fitting a line and reading coefficients and standard errors.", "Study causal designs, such as randomised trials, instrumental variables and difference-in-differences.", "Reproduce a published result using open data in a spreadsheet or R or Python.", "Write a one-page critique listing confounders and robustness checks.", "Check effect sizes in real units, not just significance."],
+      "drills": ["Run a simple regression on a public dataset, such as wages by education, and interpret the output in 60 minutes.", "Critique three policy studies for identification strategy, 30 minutes each."],
+      "mastery": "You can reproduce a published empirical result with open data and write a critique naming its identification strategy and two threats to validity.",
+      "mistakes": ["Reading a correlation as a causal effect.", "Chasing p-values and ignoring effect size.", "Running many specifications and reporting only one."]
+    },
+    {
+      "id": "policy-analysis", "name": "Policy Analysis and Cost-Benefit", "tier": 4, "requires": ["market-failures", "money-and-central-banks", "empirical-economics"], "hours": 14,
+      "summary": "Weigh a real policy using evidence: who gains, who loses, costs and benefits over time, and unintended effects.",
+      "steps": ["Define the policy, the counterfactual and the affected groups clearly.", "Estimate costs and benefits in money terms and discount future flows at a stated rate.", "Run sensitivity analysis over the two or three most uncertain inputs.", "Map winners and losers and how any compensation might work.", "Write a two-page brief for a non-expert reader."],
+      "drills": ["Do a cost-benefit analysis of a local project, such as a bike lane or a tax, with a spreadsheet in 4 hours.", "Rerun it at three discount rates and report how the conclusion changes."],
+      "mastery": "You can produce a two-page cost-benefit brief with stated counterfactual, discounting and sensitivity, that a reviewer finds reasonable.",
+      "mistakes": ["Counting transfers as benefits.", "Hiding assumptions that drive the result.", "Ignoring distribution and focusing only on totals."]
+    },
+    {
+      "id": "economic-writing-and-teaching", "name": "Explaining Economics to Others", "tier": 5, "requires": ["policy-analysis", "behavioural-economics"], "hours": 25,
+      "summary": "Mastery means you can explain real events with economic reasoning in plain language and produce original analysis others can use.",
+      "steps": ["Write a 1,200-word public article explaining a current economic event with data and a chart.", "Present a 20-minute talk to non-economists and take questions on the weak points.", "Build a small original analysis, such as local price tracking over six months.", "Publish the data and method so others can check the work, then respond to critics.", "Mentor a beginner through an introductory text and discuss their questions weekly."],
+      "drills": ["Publish four short explainers over two months, each with one clear chart and a source list.", "Give two talks and use audience questions to revise your slides."],
+      "mastery": "You can show a published analysis with open data and method, plus a talk after which a non-expert audience can restate the key trade-off.",
+      "mistakes": ["Using jargon the audience does not know.", "Overstating certainty from a small dataset.", "Ignoring evidence that contradicts a favourite theory."]
+    }
+  ]
+}

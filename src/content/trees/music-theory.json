@@ -1,0 +1,149 @@
+{
+  "hobby": "music-theory",
+  "nodes": [
+    {
+      "id": "notes-and-staff", "name": "Notes, Staff & Clefs", "tier": 1, "requires": [], "hours": 4,
+      "summary": "The staff, clefs and note names are the alphabet of written music. Everything else in theory is built on reading them.",
+      "steps": ["Learn the seven note names A to G and find them on a piano keyboard, with middle C near the centre.", "Memorise the treble clef lines E G B D F and spaces F A C E, then the bass clef lines G B D F A.", "Learn ledger lines and the octave labels, so you can tell C4 from C5.", "Write the notes of a short tune on staff paper and play it on a keyboard app."],
+      "drills": ["Name 30 flash card notes in treble and bass clef in under 60 seconds.", "Write out and play 5 short tunes by reading from the staff."],
+      "mastery": "You can name any note on the treble or bass staff within 2 seconds and find it on the keyboard.",
+      "mistakes": ["Counting up from the bottom line every time instead of learning landmark notes.", "Mixing up the treble and bass clef.", "Forgetting that the octave number changes at C, not at A."]
+    },
+    {
+      "id": "rhythm-and-meter", "name": "Rhythm, Meter & Time Signatures", "tier": 1, "requires": ["notes-and-staff"], "hours": 5,
+      "summary": "Rhythm tells you when to play. Note values, rests and time signatures organise time into bars and beats.",
+      "steps": ["Learn whole, half, quarter, eighth and sixteenth notes and their rests, and how many beats each lasts.", "Learn dotted notes and ties, where a dot adds half the note's length.", "Read the time signatures 4/4, 3/4 and 6/8: the top number counts beats per bar, the bottom names the note.", "Clap and count a 4 bar rhythm, then play it on one note with a metronome at 70 bpm."],
+      "drills": ["Clap 10 different 4 bar rhythms from a book, counting aloud, at 70 bpm.", "Write 5 original rhythms in 3/4 and 4/4 and clap them without a pause."],
+      "mastery": "You can clap and count a 8 bar rhythm using eighth notes, dotted notes and rests at first sight, without errors.",
+      "mistakes": ["Ignoring rests, which are as important as notes.", "Treating 6/8 as if it were 3/4.", "Not counting aloud and letting the rhythm slide."]
+    },
+    {
+      "id": "major-scale", "name": "The Major Scale & Key Signatures", "tier": 1, "requires": ["notes-and-staff"], "hours": 6,
+      "summary": "The major scale is the pattern behind most Western tunes. Its pattern of whole and half steps gives each key its sharps and flats.",
+      "steps": ["Learn the whole step, half step pattern: W W H W W W H, and build C major on the white keys.", "Apply the same pattern starting on G and D, noticing the sharps that appear.", "Learn the order of sharps F C G D A E B and flats B E A D G C F, and how they appear in key signatures.", "Use the circle of fifths to name the key signature for each of the 12 major keys."],
+      "drills": ["Write and play all 12 major scales over 3 weeks, 4 a week, noting the accidentals.", "Quiz yourself on 12 key signatures with flash cards until you answer each in under 3 seconds."],
+      "mastery": "You can spell any major scale from memory and name the key signature of every major key, without hesitation.",
+      "mistakes": ["Forgetting that the pattern is the same in every key.", "Mixing up sharps and flats in the signature.", "Skipping the circle of fifths and counting accidentals slowly."]
+    },
+    {
+      "id": "intervals", "name": "Intervals", "tier": 1, "requires": ["major-scale"], "hours": 6,
+      "summary": "An interval is the distance between two notes. Naming intervals is the key to chords, melody and harmony.",
+      "steps": ["Count the letter names between two notes to get the number: C to E is a third, C to G is a fifth.", "Add the quality using the major scale: major and perfect intervals appear in the scale above the lower note.", "Learn minor intervals as one half step smaller than major, and diminished and augmented as one more step again.", "Match each interval to a song you know, such as the fourth in 'Here Comes the Bride'."],
+      "drills": ["Name 40 random intervals on a keyboard app, aiming for 90 percent accuracy.", "Write the interval above each of 12 notes, and check on the keyboard."],
+      "mastery": "You can name the number and quality of any interval within an octave in 3 seconds, with 90 percent accuracy over 20 examples.",
+      "mistakes": ["Counting half steps and forgetting the letter names.", "Confusing a perfect fifth with a diminished fifth.", "Naming an interval from the wrong lower note."]
+    },
+    {
+      "id": "minor-scales", "name": "Minor Scales & Modes Intro", "tier": 2, "requires": ["major-scale", "intervals"], "hours": 8,
+      "summary": "Minor scales give music a darker colour. Natural, harmonic and melodic forms differ by one or two notes.",
+      "steps": ["Build natural minor from the sixth note of the relative major, such as A minor from C major.", "Raise the seventh note for harmonic minor and the sixth and seventh going up for melodic minor.", "Find the relative minor and parallel minor of each major key.", "Play each form from A, D and E, and listen to how the raised seventh creates a pull to the tonic."],
+      "drills": ["Spell and play all three forms of 6 minor scales over 2 weeks.", "Write 4 bars of melody in A harmonic minor, and mark the raised seventh."],
+      "mastery": "You can spell the natural, harmonic and melodic minor scale for any key up to 4 sharps or flats, and name its relative major.",
+      "mistakes": ["Raising the seventh in natural minor.", "Playing melodic minor the same way going down.", "Mixing up relative and parallel keys."]
+    },
+    {
+      "id": "triads-and-chords", "name": "Triads & Chord Symbols", "tier": 2, "requires": ["intervals", "major-scale"], "hours": 8,
+      "summary": "A triad stacks three notes in thirds. Major, minor, diminished and augmented triads are the building blocks of harmony.",
+      "steps": ["Build a major triad from a root with a major third and a perfect fifth, then lower the third for a minor.", "Learn diminished triads, with a minor third and diminished fifth, and augmented triads with a major third and augmented fifth.", "Learn inversions: root position, first inversion and second inversion.", "Read chord symbols such as C, Am, G7 and Bdim, and play each on a keyboard."],
+      "drills": ["Spell 20 triads of different qualities and play them, daily for a week.", "Play the three inversions of C, F and G major and name them."],
+      "mastery": "You can spell any triad with its quality and inversion, and play it on a keyboard, in under 5 seconds.",
+      "mistakes": ["Forgetting accidentals when spelling minor or diminished chords.", "Calling every first inversion chord a root position.", "Learning chord shapes but not the interval structure."]
+    },
+    {
+      "id": "diatonic-harmony", "name": "Diatonic Chords & Roman Numerals", "tier": 2, "requires": ["triads-and-chords", "minor-scales"], "hours": 10,
+      "summary": "Each note of a scale can carry a triad. Roman numerals let you describe chords in any key and see patterns across songs.",
+      "steps": ["Build a triad on each degree of C major and label them I, ii, iii, IV, V, vi and vii with their qualities.", "Repeat in G major and in A minor, noting the chord qualities are the same by degree.", "Learn the function of the tonic, subdominant and dominant chords.", "Analyse a pop song using Roman numerals, such as I V vi IV."],
+      "drills": ["Write the 7 diatonic triads of 3 keys each week for a month.", "Analyse 5 pop songs, labelling the chords with Roman numerals."],
+      "mastery": "You can write the seven diatonic triads of any major or natural minor key and label a 16 bar chord progression with Roman numerals.",
+      "mistakes": ["Using capital numerals for all the chords.", "Forgetting the seventh chord on the dominant.", "Treating the key as a list of chord names and not as functions."]
+    },
+    {
+      "id": "ear-basics", "name": "Ear Training Basics", "tier": 2, "requires": ["intervals", "major-scale"], "hours": 10,
+      "summary": "Theory means more when you can hear it. Ear training links names to sounds so you can recognise intervals, scales and chords.",
+      "steps": ["Sing a major scale with solfege, do re mi fa sol la ti do, and hear the half steps.", "Learn to recognise ascending intervals using song references, one new interval per week.", "Distinguish major and minor triads by their bright or dark colour.", "Write down a 4 note melody played on the keyboard, and check your answer."],
+      "drills": ["Spend 10 minutes a day on an ear training app, with intervals and chord quality.", "Take 3 melodic dictations of 4 notes a day, in a major key."],
+      "mastery": "You can identify 16 of 20 random intervals and 8 of 10 major or minor triads by ear.",
+      "mistakes": ["Training only by sight and never singing.", "Practising 2 hours once a week.", "Using one reference song and ignoring others."]
+    },
+    {
+      "id": "seventh-chords", "name": "Seventh Chords & Extensions", "tier": 3, "requires": ["diatonic-harmony", "ear-basics"], "hours": 12,
+      "summary": "Adding a seventh gives chords tension and colour. Dominant, major and minor sevenths are central to jazz, blues and pop.",
+      "steps": ["Add the seventh to a triad: major seventh, minor seventh and dominant seventh and half-diminished chords.", "Learn the symbols Cmaj7, Cm7, C7 and Cm7b5, and play each on the keyboard.", "Find the seventh chords in each key, noticing that V7 is the only dominant seventh.", "Learn the sound of the tritone between the third and seventh of V7 and how it resolves to the tonic."],
+      "drills": ["Spell and play 4 seventh chord types on 12 roots over 4 weeks.", "Play a ii V I progression in 6 keys, resolving the tritone each time."],
+      "mastery": "You can spell any seventh chord quality from any root and play a ii V I in all 12 keys without a mistake.",
+      "mistakes": ["Mixing up the major and dominant seventh.", "Forgetting to resolve the tritone.", "Spelling the seventh as a sixth."]
+    },
+    {
+      "id": "voice-leading", "name": "Voice Leading & Part Writing", "tier": 3, "requires": ["diatonic-harmony", "seventh-chords"], "hours": 15,
+      "summary": "Voice leading is how each line moves from chord to chord. Smooth connection of notes is the basis of classical harmony.",
+      "steps": ["Write a four part chorale in C major with soprano, alto, tenor and bass, using root position triads.", "Follow the rules: avoid parallel fifths and octaves, keep the upper voices close, and move by step when possible.", "Double the root in most chords and resolve the leading tone up to the tonic.", "Check your work by playing each voice separately, then all four together."],
+      "drills": ["Write 8 bar chorales in 4 keys, one per day, then play and check each.", "Mark every parallel fifth and octave in one example from a Bach chorale and explain how Bach avoids them."],
+      "mastery": "You write an 8 bar four part chorale with no parallel fifths or octaves and correct resolutions, which a teacher can accept with minor corrections.",
+      "mistakes": ["Leaping in all voices at the same time.", "Writing parallel fifths between the bass and tenor.", "Leaving the leading tone unresolved in an outer voice."]
+    },
+    {
+      "id": "cadences-and-phrases", "name": "Cadences, Phrases & Form", "tier": 3, "requires": ["diatonic-harmony", "rhythm-and-meter"], "hours": 12,
+      "summary": "Cadences punctuate music like commas and full stops. Phrases and larger forms give a piece its shape.",
+      "steps": ["Learn the authentic cadence V to I, the plagal cadence IV to I, the half cadence ending on V and the deceptive cadence V to vi.", "Identify 4 bar phrases and the period, a pair of phrases ending with a half then an authentic cadence.", "Learn binary, ternary, rondo, theme and variations, and 12 bar blues forms.", "Listen to a Mozart sonata exposition and mark its cadences and phrases."],
+      "drills": ["Label the cadences in 5 pieces of music, once a week for a month.", "Write 4 versions of an 8 bar period, each with a different final cadence."],
+      "mastery": "You can label every cadence and phrase in a 32 bar piece and name its form correctly.",
+      "mistakes": ["Calling every V to I chord an authentic cadence even in the middle of a phrase.", "Missing the phrase level and analysing chord by chord.", "Confusing binary and ternary forms."]
+    },
+    {
+      "id": "modulation-and-secondary", "name": "Secondary Dominants & Modulation", "tier": 3, "requires": ["seventh-chords", "voice-leading"], "hours": 15,
+      "summary": "Secondary dominants and modulations move the music outside its key. They are used in Bach, Beethoven, jazz and pop.",
+      "steps": ["Build a secondary dominant, such as V7/V in C major (D7 to G), using the accidental that tonicises the target chord.", "Learn the common chord modulation: find a chord shared by the old and new key and pivot on it.", "Learn direct and pivot modulations and how a key change is prepared in a pop song.", "Analyse a short Bach chorale that modulates to the dominant, labelling each pivot."],
+      "drills": ["Write 5 secondary dominants to every diatonic chord in C major.", "Compose 8 bars modulating from C major to G major with a pivot chord, then play them."],
+      "mastery": "You can identify all the secondary dominants in a 16 bar progression and write an 8 bar modulation to a related key with a clear pivot.",
+      "mistakes": ["Treating a secondary dominant as a key change.", "Choosing a pivot chord that is not in both keys.", "Missing the accidental that signals tonicisation."]
+    },
+    {
+      "id": "modes-and-jazz-harmony", "name": "Modes & Jazz Harmony", "tier": 4, "requires": ["modulation-and-secondary", "seventh-chords"], "hours": 25,
+      "summary": "The modes colour a scale with different tonics. Jazz theory uses them with extended chords and substitutions.",
+      "steps": ["Learn the seven modes of the major scale: Ionian, Dorian, Phrygian, Lydian, Mixolydian, Aeolian and Locrian, and play each from C.", "Match modes to chord types: Dorian over m7, Mixolydian over dominant 7, Lydian over maj7.", "Study extended chords, 9ths, 11ths and 13ths, and alterations such as b9 and #11.", "Learn tritone substitution and the ii V I with altered dominants in a jazz standard."],
+      "drills": ["Play and sing each mode over a drone for 2 minutes, one per day for a week.", "Analyse the chords and scales of a standard such as 'Autumn Leaves', labelling each ii V I."],
+      "mastery": "You can name the mode and chord scale for each chord in a 16 bar jazz progression and improvise a short phrase on each.",
+      "mistakes": ["Treating modes as new scales rather than as colours of the same notes.", "Adding every extension to every chord.", "Ignoring the melody when choosing a substitution."]
+    },
+    {
+      "id": "chromatic-harmony", "name": "Chromatic Harmony & Borrowed Chords", "tier": 4, "requires": ["modulation-and-secondary", "voice-leading"], "hours": 25,
+      "summary": "Borrowed chords, Neapolitan and augmented sixth chords add colour and tension used by composers from Beethoven to film music.",
+      "steps": ["Learn modal mixture: borrow chords from the parallel minor, such as bVI and iv in a major key.", "Build the Neapolitan sixth chord, a major chord on the flat second degree in first inversion, leading to V.", "Learn the Italian, French and German augmented sixth chords and how they resolve to V.", "Analyse a passage from Chopin or Schubert and label its chromatic chords."],
+      "drills": ["Write 8 bars in a major key using one borrowed chord and one Neapolitan, once a week.", "Spell the three augmented sixth chords in 6 keys and resolve them properly."],
+      "mastery": "You can label borrowed, Neapolitan and augmented sixth chords in a 24 bar excerpt of romantic music and write a short progression using each.",
+      "mistakes": ["Confusing a German augmented sixth with a dominant seventh.", "Spelling the Neapolitan with the wrong accidentals.", "Using borrowed chords without preparing them."]
+    },
+    {
+      "id": "counterpoint", "name": "Counterpoint & Fugue", "tier": 4, "requires": ["voice-leading", "cadences-and-phrases"], "hours": 30,
+      "summary": "Counterpoint is the art of combining independent melodies. It is the language of Bach's fugues and teaches control of voices.",
+      "steps": ["Study first species counterpoint, note against note, following Fux's rules about consonances and motion.", "Move on to second, third and fourth species, adding more notes, syncopation and suspensions.", "Learn the parts of a fugue: subject, answer, countersubject and episode.", "Analyse a short Bach fugue from The Well-Tempered Clavier, and write a two voice exposition."],
+      "drills": ["Write 10 first species exercises over a cantus firmus, one a day, and check them against the rules.", "Mark the subject and answer entries in a 3 voice Bach fugue, and trace them in each voice."],
+      "mastery": "You compose a two part exercise in each of the five species with no rule violations and write a two voice fugue exposition.",
+      "mistakes": ["Using parallel perfect intervals between voices.", "Making the counterpoint melody as dull as a scale.", "Forgetting that the answer is transposed to the dominant."]
+    },
+    {
+      "id": "analysis-and-form", "name": "Analysis of Large Forms", "tier": 4, "requires": ["cadences-and-phrases", "chromatic-harmony"], "hours": 25,
+      "summary": "Analysing sonatas, symphonies and songs reveals how composers build long forms from small ideas.",
+      "steps": ["Learn sonata form: exposition with two themes, development, recapitulation and coda.", "Map the key areas of a Mozart or Beethoven sonata first movement, noting the key of the second theme.", "Track motifs through a piece and see how they are changed by rhythm, interval and harmony.", "Write a one page analysis with a harmonic outline, form diagram and a short commentary."],
+      "drills": ["Analyse one sonata exposition each week for 6 weeks, labelling keys and cadences.", "Trace the main motif through a Beethoven symphony movement, listing 10 appearances."],
+      "mastery": "You write a 2 page analysis of a complete sonata movement with correct form, keys, cadences and a motivic summary, which an expert would accept.",
+      "mistakes": ["Describing the surface instead of the structure.", "Labelling every chord without thinking of the larger phrases.", "Missing the key of the second theme."]
+    },
+    {
+      "id": "composition-and-arranging", "name": "Original Composition & Arranging", "tier": 5, "requires": ["modes-and-jazz-harmony", "counterpoint", "analysis-and-form"], "hours": 60,
+      "summary": "The highest use of theory is to create. You compose and arrange with intention, using harmony, counterpoint and form as tools.",
+      "steps": ["Write a 32 bar piece in a defined form, such as ternary, with a clear harmonic plan.", "Arrange a song for a small ensemble, giving each instrument its own range and role.", "Use motivic development, sequence, inversion and modulation to build interest.", "Have the piece played by musicians, then revise it using their feedback."],
+      "drills": ["Compose a new 16 bar piece each week for 6 weeks, each in a different form or mode.", "Arrange one 8 bar melody for 4 different ensembles and compare."],
+      "mastery": "A live ensemble performs your original 3 minute composition, with a clear form and harmony, and musicians can read it with little correction.",
+      "mistakes": ["Following the rules without any musical idea.", "Writing parts outside the instrument's range.", "Never hearing the piece played before calling it finished."]
+    },
+    {
+      "id": "teaching-and-certification", "name": "Teaching Theory & Formal Exams", "tier": 5, "requires": ["analysis-and-form", "counterpoint", "chromatic-harmony"], "hours": 60,
+      "summary": "Teaching exposes gaps in your knowledge, and formal exams such as ABRSM Grade 8 theory give a recognised credential.",
+      "steps": ["Study the syllabus of ABRSM or Trinity Grade 8 theory, which covers harmony, melody writing and analysis.", "Work through past papers under timed conditions and mark them against the examiner reports.", "Tutor a beginner for 10 sessions, explaining intervals, scales and chords with clear examples.", "Write a short lesson plan for each topic, with exercises and a quiz."],
+      "drills": ["Complete 5 timed past papers and aim for 80 percent or more.", "Teach one new concept to a student each week and have them explain it back to you."],
+      "mastery": "You pass a Grade 8 theory exam with at least a merit, or teach a student through the first five grades of theory.",
+      "mistakes": ["Memorising rules without understanding them.", "Teaching with jargon the student does not know.", "Skipping timed practice for exams."]
+    }
+  ]
+}

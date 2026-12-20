@@ -1,0 +1,150 @@
+{
+  "hobby": "sleep-optimization",
+  "nodes": [
+    {
+      "id": "sleep-science-basics", "name": "How Sleep Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Sleep cycles through light, deep and REM stages roughly every 90 minutes. Knowing this explains why timing and consistency matter.",
+      "steps": ["Learn that a night has 4 to 6 cycles, with deep sleep early and REM later.", "Understand the two drivers: sleep pressure (adenosine) and the circadian clock.", "Find your own chronotype: early, intermediate or late.", "Set a target of 7 to 9 hours for most adults."],
+      "drills": ["Read one reliable overview, such as NHS or Sleep Foundation pages, and write 5 key points.", "Work out a bedtime by counting back 7.5 hours from your fixed wake time."],
+      "mastery": "You can explain sleep cycles, sleep pressure and circadian rhythm in your own words in 2 minutes.",
+      "mistakes": ["Believing 5 hours is enough.", "Thinking you can fully catch up at the weekend.", "Judging sleep only by hours, not by how you feel."],
+      "resources": [{ "title": "Why We Sleep", "kind": "book", "by": "Matthew Walker" }]
+    },
+    {
+      "id": "sleep-diary", "name": "Sleep Diary", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A two week diary shows your real pattern, which is often different from what you think.",
+      "steps": ["Each morning record bedtime, estimated time to fall asleep, night wakings and wake time.", "Rate sleep quality and morning alertness from 1 to 5.", "Note caffeine, alcohol, exercise and stress that day.", "After 14 days, look for patterns in bedtime, caffeine, mood and wake-ups."],
+      "drills": ["Fill in the diary for 14 consecutive mornings.", "Mark your three best and three worst nights and compare the days before them."],
+      "mastery": "You have a 14 day diary and can name two habits that match your best nights.",
+      "mistakes": ["Filling it in from memory days later.", "Adjusting entries to look better.", "Giving up after a few days."]
+    },
+    {
+      "id": "fixed-wake-time", "name": "Fixed Wake Time", "tier": 1, "requires": ["sleep-science-basics"], "hours": 3,
+      "summary": "A regular wake time is the strongest anchor for your body clock. It works better than a fixed bedtime.",
+      "steps": ["Choose a wake time you can keep 7 days a week, within 30 minutes.", "Set a single alarm and get up when it rings.", "Allow bedtime to follow sleepiness instead of forcing it.", "Keep this for at least 3 weeks before judging."],
+      "drills": ["Hold your wake time for 14 days without sleeping past it.", "Track how sleepy you feel at your target bedtime."],
+      "mastery": "You wake within 30 minutes of your target on 12 of 14 days.",
+      "mistakes": ["Sleeping in at the weekend by hours.", "Pressing snooze repeatedly.", "Changing the target each week."]
+    },
+    {
+      "id": "bedroom-environment", "name": "Bedroom Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Your bedroom should be dark, quiet, cool and reserved for sleep and sex.",
+      "steps": ["Make the room dark with blackout curtains or a sleep mask.", "Keep the temperature around 16 to 19 degrees Celsius.", "Reduce noise using earplugs or steady white noise.", "Remove work items and screens from the bed area."],
+      "drills": ["Test the room darkness by checking you cannot read a page at night.", "Measure the temperature with a thermometer for 3 nights."],
+      "mastery": "Your bedroom is dark enough that you cannot read in it, and stays between 16 and 19 degrees Celsius.",
+      "mistakes": ["Sleeping with the TV on.", "Keeping the room too warm.", "Using the bed for work."]
+    },
+    {
+      "id": "morning-light", "name": "Morning Light", "tier": 1, "requires": ["sleep-science-basics"], "hours": 2,
+      "summary": "Bright light soon after waking shifts your body clock earlier and improves alertness and sleep that night.",
+      "steps": ["Go outside within an hour of waking for 10 to 30 minutes.", "On cloudy days, stay out longer, as daylight is still far brighter than indoors.", "Do not look directly at the sun; bright outdoor daylight works even on overcast days.", "If you work indoors, sit near a window."],
+      "drills": ["Take a 15 minute morning walk outdoors for 7 days.", "Compare how quickly you fall asleep before and after the week."],
+      "mastery": "You get at least 15 minutes of outdoor light within an hour of waking on 6 of 7 days.",
+      "mistakes": ["Relying on indoor lights.", "Wearing sunglasses all the time.", "Skipping on cloudy days."]
+    },
+    {
+      "id": "caffeine-alcohol", "name": "Caffeine and Alcohol Timing", "tier": 2, "requires": ["sleep-diary"], "hours": 3,
+      "summary": "Caffeine blocks adenosine for 6 to 8 hours, and alcohol fragments sleep. Both affect more than you think.",
+      "steps": ["Stop caffeine at least 8 hours before bed.", "Check hidden sources such as tea, cola, chocolate and pre-workout.", "Finish alcohol at least 3 hours before bed, or cut it down.", "Compare diary entries with and without these."],
+      "drills": ["Move your last coffee to before noon for 10 days and note the difference.", "Skip alcohol for one week and score sleep quality."],
+      "mastery": "You have kept caffeine to before a cut-off for 14 days and know its effect on your diary scores.",
+      "mistakes": ["Thinking alcohol helps sleep.", "Using caffeine to cover short sleep.", "Ignoring decaf's small caffeine content."]
+    },
+    {
+      "id": "wind-down", "name": "Wind-down Routine", "tier": 2, "requires": ["fixed-wake-time"], "hours": 3,
+      "summary": "A calming 30 to 60 minute routine tells your body that sleep is coming.",
+      "steps": ["Pick 3 or 4 calm activities, such as reading, a warm shower, stretches or quiet music.", "Dim the lights and avoid work and news.", "Do them in the same order every night.", "Go to bed when sleepy, not by the clock only."],
+      "drills": ["Do a 45 minute wind-down for 14 nights.", "Keep a card by the bed for a 3 line routine."],
+      "mastery": "You complete your wind-down routine on 5 of 7 nights for 3 weeks.",
+      "mistakes": ["Doomscrolling in bed.", "Making the routine too long.", "Exercising hard right before bed."]
+    },
+    {
+      "id": "evening-light", "name": "Evening Light and Screens", "tier": 2, "requires": ["morning-light", "wind-down"], "hours": 2,
+      "summary": "Bright and blue-rich light in the evening can delay the body clock. Dimming it supports natural sleepiness.",
+      "steps": ["Dim room lights 2 hours before bed.", "Use warm bulbs and night mode on screens.", "Put phones to charge outside the bedroom.", "Keep a lamp for reading instead of the overhead light."],
+      "drills": ["Dim the lights at 8 pm for 7 evenings and compare sleep latency.", "Charge your phone in another room for 7 nights."],
+      "mastery": "You keep screens out of the bedroom and dim lights for 7 nights in a row.",
+      "mistakes": ["Relying only on night mode while still scrolling.", "Bright bathroom lights at 3 am.", "Bringing the phone to bed 'for the alarm'."]
+    },
+    {
+      "id": "temperature-and-bath", "name": "Temperature and Warm Bath", "tier": 2, "requires": ["bedroom-environment"], "hours": 2,
+      "summary": "Core body temperature must drop to start sleep. A warm bath an hour or two before bed helps this.",
+      "steps": ["Take a warm bath or shower 60 to 90 minutes before bed.", "Keep the bedroom cool and use breathable bedding.", "Use socks if your feet are cold, since warm feet help the body shed core heat.", "Avoid heavy blankets that trap heat and wake you in the small hours."],
+      "drills": ["Try a warm bath 60 to 90 minutes before bed for 7 evenings.", "Compare nights with a fan or lighter duvet."],
+      "mastery": "You can identify the bedding and room settings that help you fall asleep within 20 minutes.",
+      "mistakes": ["Taking a bath right before getting into bed.", "Using too many blankets.", "Heating the room."]
+    },
+    {
+      "id": "naps", "name": "Smart Napping", "tier": 2, "requires": ["fixed-wake-time"], "hours": 2,
+      "summary": "A short nap can help alertness, but a long or late nap steals from night sleep.",
+      "steps": ["Keep naps to 10 to 20 minutes to avoid waking groggy from deeper sleep.", "Nap before 3 pm so it does not eat into night sleep pressure.", "Set an alarm and nap in a dim room.", "Skip naps if you have trouble falling asleep at night."],
+      "drills": ["Test a 20 minute nap at 1 pm for 5 days.", "Check effect on night sleep in your diary."],
+      "mastery": "You can nap 20 minutes and wake alert, with no effect on that night's sleep.",
+      "mistakes": ["Napping for 2 hours.", "Napping at 5 pm.", "Relying on naps to cover poor nights."]
+    },
+    {
+      "id": "sleep-tracking", "name": "Reading Sleep Trackers", "tier": 3, "requires": ["sleep-diary", "bedroom-environment"], "hours": 4,
+      "summary": "Wearables give rough estimates, not diagnoses. Learn what they can and cannot tell you.",
+      "steps": ["Use a tracker for 2 weeks and compare it with your diary.", "Focus on trends, such as consistency of bed and wake times, not nightly scores.", "Ignore single night stage numbers, since wearables estimate sleep stages poorly.", "Stop tracking if it creates anxiety about sleep."],
+      "drills": ["Compare tracker and diary for 14 nights.", "Take a week off tracking and note the difference in worry."],
+      "mastery": "You can explain the limits of consumer trackers and use weekly trends without stress.",
+      "mistakes": ["Chasing a perfect score.", "Treating stage data as medical.", "Lying awake checking the device."]
+    },
+    {
+      "id": "worry-management", "name": "Managing Worry", "tier": 3, "requires": ["wind-down"], "hours": 4,
+      "summary": "A busy mind is a common reason for poor sleep. A short written plan before bed helps park it.",
+      "steps": ["Spend 10 minutes earlier in the evening writing worries and one next action for each.", "Practice a 5 minute breathing or body scan routine at bedtime.", "If you cannot sleep, get up after about 20 minutes and do something calm.", "Avoid clock-watching in bed, because checking the time raises alertness."],
+      "drills": ["Do a worry list with one next action per worry for 10 evenings.", "Try 5 minute progressive muscle relaxation on 7 nights."],
+      "mastery": "You can write a worry list and fall asleep within 30 minutes on most nights for 2 weeks.",
+      "mistakes": ["Writing the list in bed.", "Lying awake trying to force sleep.", "Checking the clock."]
+    },
+    {
+      "id": "exercise-and-sleep", "name": "Exercise and Timing", "tier": 3, "requires": ["fixed-wake-time"], "hours": 4,
+      "summary": "Regular exercise deepens sleep, but timing and intensity matter for some people.",
+      "steps": ["Aim for 150 minutes of moderate activity a week.", "Finish hard workouts at least 2 to 3 hours before bed.", "Use gentle stretching or yoga in the evening.", "Track whether morning or evening workouts suit you."],
+      "drills": ["Do 30 minutes of walking daily for 14 days.", "Compare an evening hard workout with a morning one."],
+      "mastery": "You can show in your diary how exercise timing changes your sleep.",
+      "mistakes": ["Late intense sessions.", "Skipping exercise after a bad night.", "Overtraining and sleeping badly."]
+    },
+    {
+      "id": "stimulus-control", "name": "Stimulus Control and Sleep Restriction", "tier": 4, "requires": ["worry-management", "sleep-tracking"], "hours": 8,
+      "summary": "These are core parts of CBT-I, the leading treatment for insomnia. Use them only with guidance if sleep is severely disrupted.",
+      "steps": ["Go to bed only when sleepy and leave the bed if awake for over 20 minutes.", "Use the bed only for sleep and intimacy, and move reading and screens elsewhere.", "Limit time in bed to your average sleep time plus 30 minutes, never below 5.5 hours.", "Review weekly and add 15 minutes when you sleep efficiently."],
+      "drills": ["Practise stimulus control for 14 nights.", "Work with a clinician or CBT-I app for 6 weeks."],
+      "mastery": "You have completed a 6 week CBT-I style programme and your diary shows shorter time to fall asleep.",
+      "mistakes": ["Restricting sleep too far.", "Driving when drowsy.", "Doing this alone for serious insomnia."]
+    },
+    {
+      "id": "jet-lag-shift-work", "name": "Jet Lag and Shift Work", "tier": 4, "requires": ["morning-light", "evening-light"], "hours": 6,
+      "summary": "Travel and irregular shifts challenge the body clock. Light timing is the main tool.",
+      "steps": ["Shift your sleep by 1 hour a day before eastward travel.", "Seek morning light after flying east and evening light after flying west.", "Use anchor sleep of 4 hours on shift work days.", "Consider short-term melatonin only after advice from a doctor."],
+      "drills": ["Plan a 3 day shift for a hypothetical trip.", "Use blackout curtains and sunglasses on a night shift commute."],
+      "mastery": "You can write a simple light and sleep plan for a 5 time zone trip or a night shift rotation.",
+      "mistakes": ["Napping too long after landing.", "Bright light at the wrong time.", "Using supplements without advice."]
+    },
+    {
+      "id": "sleep-disorder-awareness", "name": "Sleep Disorder Awareness", "tier": 4, "requires": ["sleep-tracking"], "hours": 4,
+      "summary": "Some problems need medical help, not habits. Knowing the signs ensures you get the right care.",
+      "steps": ["Learn signs of sleep apnoea: loud snoring, gasping and daytime sleepiness.", "Know signs of restless legs, narcolepsy and chronic insomnia.", "See a doctor if problems last over 3 months or if you fall asleep while driving.", "Ask about a sleep study if needed."],
+      "drills": ["Review a symptoms checklist like the Epworth Sleepiness Scale.", "Write a short summary to take to a doctor."],
+      "mastery": "You can describe the warning signs of at least 3 sleep disorders and know when to seek medical advice.",
+      "mistakes": ["Self-treating with sleeping pills.", "Ignoring loud snoring.", "Blaming willpower."]
+    },
+    {
+      "id": "personal-sleep-protocol", "name": "Personal Sleep Protocol", "tier": 5, "requires": ["stimulus-control", "jet-lag-shift-work", "exercise-and-sleep"], "hours": 10,
+      "summary": "Combine what works for you into a stable plan that flexes with life.",
+      "steps": ["List the five habits with the largest effect in your diary.", "Write them as a one-page protocol with fallbacks.", "Review the whole protocol every 3 months against your diary and tracker data.", "Adjust the plan for travel, illness and stress rather than abandoning it."],
+      "drills": ["Run your protocol for 8 weeks and compare diary data to your baseline.", "Create a travel version of the plan that fits hotel rooms and new time zones."],
+      "mastery": "Your diary shows improved sleep latency and morning alertness over a baseline, kept over 8 weeks.",
+      "mistakes": ["Overcomplicating the plan.", "Dropping it when you feel fine.", "Obsessing over every night."]
+    },
+    {
+      "id": "sleep-coaching", "name": "Sharing Sleep Skills", "tier": 5, "requires": ["personal-sleep-protocol", "sleep-disorder-awareness"], "hours": 12,
+      "summary": "Helping friends or colleagues improve sleep shows you can explain the science and know your limits.",
+      "steps": ["Give a talk covering the basics and common myths.", "Help one person start a diary and read it with them.", "Refer to a doctor when problems are serious.", "Consider a recognised qualification in sleep coaching."],
+      "drills": ["Deliver a 20 minute talk to 5 or more people.", "Help one person through a 4 week plan."],
+      "mastery": "You have helped at least one person measurably improve their sleep and referred any red flags to a doctor.",
+      "mistakes": ["Giving medical advice.", "Pushing one routine on everyone.", "Overstating certainty."]
+    }
+  ]
+}

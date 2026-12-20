@@ -1,0 +1,103 @@
+{
+  "hobby": "field-recording",
+  "nodes": [
+    {
+      "id": "recorder-basics", "name": "Know Your Recorder", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn what every control on a portable recorder does, so you can capture a clean take without fumbling while the sound is happening.",
+      "steps": ["Read the manual and find record, pause, input gain, low-cut filter, limiter and the headphone volume on your own recorder.", "Set format to WAV at 24-bit and 48 kHz, since compressed MP3 throws away detail you cannot recover later.", "Format the SD card in the recorder itself and check the battery level before leaving home.", "Record 30 seconds of a quiet room and play it back on headphones to confirm both channels work."],
+      "drills": ["Practise changing gain, filter and format settings by feel, eyes closed, 10 times in a row.", "Record the same kitchen sound at three gain levels and note which one clips and which one is noisy."],
+      "mastery": "You can power on, set format, gain and low-cut, and start a clean 24-bit WAV recording in under 20 seconds.",
+      "mistakes": ["Recording in MP3 because it was the default.", "Forgetting to check that the card has space and the batteries are fresh.", "Leaving the recorder on auto gain, which pumps the noise floor up in quiet moments."],
+      "resources": [{ "title": "Zoom H4n Pro / Tascam DR-series manuals", "kind": "site", "by": "Manufacturer" }]
+    },
+    {
+      "id": "listening-walks", "name": "Critical Listening Walks", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Train your ears to separate layers of sound before you ever press record, because good recordists hear problems and treasures first.",
+      "steps": ["Walk a familiar route for 15 minutes with no phone, stopping every few minutes to close your eyes and list every sound you hear.", "Sort each sound into foreground, middle distance and background, and note which ones are steady and which are events.", "Notice human noise sources such as traffic, aircraft, refrigerators and distant machinery that will spoil a recording.", "Repeat the same spot at a different time of day and compare how the soundscape changes."],
+      "drills": ["Write down at least 12 distinct sounds from one spot in five minutes of listening.", "Do three listening walks across a week, one at dawn, one at midday and one at night."],
+      "mastery": "You can stand in an unfamiliar place for five minutes and name at least 10 separate sounds, ranking them by loudness and distance.",
+      "mistakes": ["Listening only for the loud obvious sound and missing the textures behind it.", "Ignoring steady hums that the recorder will faithfully capture.", "Wearing headphones the whole time and never hearing the space with open ears."]
+    },
+    {
+      "id": "gain-staging", "name": "Gain and Levels", "tier": 1, "requires": ["recorder-basics"], "hours": 3,
+      "summary": "Set input level so quiet sounds sit above the noise floor and loud ones never clip, the single most important technical skill in recording.",
+      "steps": ["Watch the meter while the sound is at its loudest and set gain so peaks reach about minus 12 dB, leaving headroom.", "Turn on the low-cut filter around 80 to 100 Hz for outdoor work to remove wind rumble and handling thump.", "Use the limiter only as a safety net, never as the main tool for loud sources.", "Do a 10 second test of any new scene, play it back, and adjust before the real take."],
+      "drills": ["Record a hand clap, a speech and a closing door at peaks of minus 12 dB, 10 takes each.", "Deliberately clip one take, then compare it with a clean one on headphones to learn what distortion sounds like."],
+      "mastery": "You record five different sources in a row with peaks between minus 18 and minus 6 dB and no clipping, without re-adjusting after the first test.",
+      "mistakes": ["Turning gain up on quiet scenes until hiss dominates.", "Setting levels on a quiet moment and then clipping when a loud event arrives.", "Trusting the screen meter without monitoring on headphones."]
+    },
+    {
+      "id": "wind-and-handling", "name": "Wind and Handling Noise", "tier": 2, "requires": ["gain-staging"], "hours": 4,
+      "summary": "Wind and fingers are the two biggest enemies of outdoor recording, and a few cheap habits and tools remove most of the damage.",
+      "steps": ["Fit a foam windscreen for light breeze and a furry windjammer for anything stronger, and test both in the same gust.", "Hold the recorder with relaxed fingers away from the mic capsules, or mount it on a tripod, stand or a soft beanbag.", "Shelter behind a wall, car or tree trunk, and point the mic away from the wind direction.", "Use a short cable and a small shock mount or pistol grip if you are moving."],
+      "drills": ["Record the same 30 seconds of outdoor ambience with no windscreen, foam and furry cover, and compare.", "Record 10 minutes while holding the recorder, then 10 minutes on a stand, and listen for handling thumps."],
+      "mastery": "You record a two minute outdoor ambience in a moderate breeze with no audible wind blasts and no handling bumps.",
+      "mistakes": ["Relying on a high-pass filter alone to fix wind that has already overloaded the mic.", "Gripping the recorder tightly and squeaking the case.", "Placing the recorder on a hard table that transmits vibration."]
+    },
+    {
+      "id": "stereo-techniques", "name": "Stereo Mic Techniques", "tier": 2, "requires": ["gain-staging", "listening-walks"], "hours": 5,
+      "summary": "Understand X/Y, ORTF, spaced pair and mid-side so you can choose a stereo image that suits the scene rather than whichever the recorder defaults to.",
+      "steps": ["Learn the pattern of your recorder's mics and how X/Y gives a tight coherent image with good mono compatibility.", "Set up ORTF with two cardioids 17 cm apart at 110 degrees and compare its width to X/Y on the same scene.", "Try a spaced omni pair for wide natural ambiences and listen for the hole in the middle.", "Experiment with mid-side by decoding it later, and adjust the width after recording."],
+      "drills": ["Record one street scene in three techniques, 60 seconds each, and label them clearly on the track.", "Check each take summed to mono and note which one loses low frequencies or sounds phasey."],
+      "mastery": "You can explain why you chose a particular stereo technique for a scene, and your take collapses to mono without obvious comb filtering.",
+      "mistakes": ["Pointing the recorder at the subject and ignoring that stereo images the whole space.", "Using a wide spaced pair for a close source and creating a hole in the middle.", "Never checking a mono fold-down before sharing."]
+    },
+    {
+      "id": "monitoring-notes", "name": "Monitoring and Field Notes", "tier": 2, "requires": ["recorder-basics"], "hours": 3,
+      "summary": "Good monitoring catches problems on location, and good notes make a library usable months later.",
+      "steps": ["Use closed-back headphones and listen to the whole take, not only the first few seconds.", "Record a voice slate at the start of each take with location, date, time and weather.", "Keep a simple log with file number, description, equipment and any issues, in a notes app or paper notebook.", "Rename and tag files the same evening, before you forget what each one was."],
+      "drills": ["Slate and log 10 takes in one outing, then rename every file within 24 hours.", "Reopen three old recordings and see if your notes alone let you identify them."],
+      "mastery": "A friend can find a specific recording in your library of at least 30 files using only your filenames and notes.",
+      "mistakes": ["Monitoring on speakers or not at all and discovering noise at home.", "Trusting file names like TASCAM_0043.wav.", "Skipping the slate and losing track of where a sound came from."]
+    },
+    {
+      "id": "dawn-chorus", "name": "Dawn Chorus and Nature Ambience", "tier": 2, "requires": ["wind-and-handling", "stereo-techniques"], "hours": 6, "partyTrick": 5,
+      "summary": "Capture a bird dawn chorus or woodland ambience cleanly, which tests patience, placement and noise control all at once.",
+      "steps": ["Scout a spot the day before at the same hour, checking for roads, farms and flight paths.", "Arrive 45 minutes before sunrise, set up on a stand and stay still and quiet.", "Record for at least 30 minutes with gain low enough to avoid clipping on a loud singer.", "Be ethical: never use playback to lure birds and keep your distance from nests."],
+      "drills": ["Record three dawn sessions in different places and compare the noise floor of each.", "Pick the best 5 minutes of each and write down which species you can identify."],
+      "mastery": "You deliver a 10 minute dawn recording with no clipping, no handling noise and a background quieter than the birds.",
+      "mistakes": ["Starting too late when the traffic has woken up.", "Wearing noisy waterproofs that rustle.", "Disturbing wildlife by getting too close or using playback."]
+    },
+    {
+      "id": "urban-ambience", "name": "City and Interior Soundscapes", "tier": 3, "requires": ["stereo-techniques", "monitoring-notes"], "hours": 8,
+      "summary": "Capture the character of a place, from a tram station to a market, with clean perspective and permission where it matters.",
+      "steps": ["Choose positions that give a clear perspective, such as a corner for traffic or a balcony for a plaza.", "Record long takes of at least 3 minutes so editors can loop and cut around events.", "Note the law on recording in your country and avoid capturing identifiable private conversations.", "Capture a room tone of 60 seconds in every indoor location."],
+      "drills": ["Record the same intersection at rush hour, midday and midnight and compare.", "Capture room tone in three rooms and note how each differs."],
+      "mastery": "You build a set of five locations each with a clean long ambience, room tone and notes, ready for use in film or games.",
+      "mistakes": ["Recording only 20 seconds and leaving no room to edit.", "Standing under a noisy air conditioner without noticing.", "Capturing private conversations without considering consent and law."]
+    },
+    {
+      "id": "contact-mics", "name": "Contact Mics and Hydrophones", "tier": 3, "requires": ["gain-staging", "wind-and-handling"], "hours": 8, "partyTrick": 10,
+      "summary": "Use contact microphones and hydrophones to capture vibrations and underwater life that ordinary mics can never hear.",
+      "steps": ["Build or buy a piezo contact mic, and attach it with putty or tape to a metal fence, gate or radiator.", "Use a preamp or a recorder with plug-in power matched to the mic and start with low gain.", "Lower a hydrophone into a pond, harbour or stream on a long cable, tied off securely.", "Never put electronics near water without waterproofing, and avoid unsafe banks and fast currents."],
+      "drills": ["Record 10 different surfaces with a contact mic, 30 seconds each, and label the best three.", "Record 10 minutes underwater at two depths and compare insect, water and boat sounds."],
+      "mastery": "You deliver a set of at least eight distinctive textures from contact mics and a hydrophone, clean and free from handling noise.",
+      "mistakes": ["Overloading the piezo with too much gain.", "Letting the hydrophone cable bang against the side of the boat or bank.", "Working near deep water, fast flows or electrical sources without a safety plan."]
+    },
+    {
+      "id": "editing-cleanup", "name": "Editing and Cleanup", "tier": 3, "requires": ["monitoring-notes", "dawn-chorus"], "hours": 8,
+      "summary": "Trim, fade, normalise and gently clean recordings in an editor so they are ready to share without damaging the natural sound.",
+      "steps": ["Open WAVs in Audacity, Reaper or iZotope RX and mark the best segment by listening, not by waveform.", "Apply fades of 10 to 50 ms at every cut to avoid clicks.", "Use high-pass filtering and light spectral noise reduction, checking you do not create watery artefacts.", "Normalise to about minus 1 dB peak, or loudness-match, and export a master WAV plus an MP3 preview."],
+      "drills": ["Edit five raw recordings to under 90 seconds each, with fades and no audible clicks.", "Apply noise reduction at three strengths on one take and choose the most natural."],
+      "mastery": "You can take a raw 10 minute recording to a polished master in under 20 minutes without audible artefacts.",
+      "mistakes": ["Applying heavy noise reduction that turns birds into watery blobs.", "Cutting on a loud sound and leaving clicks.", "Overwriting the original WAV."]
+    },
+    {
+      "id": "sound-library", "name": "Building a Sound Library", "tier": 4, "requires": ["editing-cleanup", "urban-ambience", "contact-mics"], "hours": 20,
+      "summary": "Curate, metadata-tag and publish your recordings as a professional library that others can search, license and use.",
+      "steps": ["Create a naming and folder standard with category, location, descriptor, perspective and date, and stick to it.", "Embed metadata using a tool like Soundminer, BWF MetaEdit or Reaper so every file carries its description.", "Master all files consistently at 24-bit 48 kHz or 96 kHz with a loudness range and peak limit.", "Publish on Freesound, Bandcamp or a sound-effects marketplace with clear licensing such as CC0 or CC BY."],
+      "drills": ["Tag and publish 50 recordings with full metadata over four weeks.", "Ask two sound designers to use your files in a project and note what they ask you to change."],
+      "mastery": "You release a library of at least 100 clean, tagged files that others have downloaded or licensed.",
+      "mistakes": ["Uploading unedited long files with no description.", "Inconsistent loudness across the library.", "Ignoring licence terms and recorded private or copyrighted material."],
+      "resources": [{ "title": "Freesound", "kind": "site", "by": "Music Technology Group, Universitat Pompeu Fabra" }]
+    },
+    {
+      "id": "soundscape-composition", "name": "Soundscape Composition and Expedition Work", "tier": 5, "requires": ["sound-library"], "hours": 40,
+      "summary": "Create original work from field recordings, such as an album, installation or documentary soundtrack, and plan multi-day expeditions to capture it.",
+      "steps": ["Plan an expedition with permits, a gear list, spare power and a backup routine that copies every card twice each night.", "Compose with intention, layering ambiences and events, and shaping dynamics rather than just playing files in sequence.", "Mix in stereo or ambisonics, check on speakers and headphones, and master at a consistent loudness.", "Share the work through a release, an exhibition or a live listening session, with notes on location and method."],
+      "drills": ["Create a 10 minute piece from three locations and play it for five listeners, then record their feedback.", "Complete an expedition of at least two days and return with a catalogued, backed-up set of recordings."],
+      "mastery": "You release or exhibit a finished soundscape piece of at least 10 minutes built from your own field recordings and documented methods.",
+      "mistakes": ["Skipping the backup routine and losing a trip's work to a corrupt card.", "Stacking too many layers until the mix is mud.", "Entering protected areas or private land without permission."]
+    }
+  ]
+}

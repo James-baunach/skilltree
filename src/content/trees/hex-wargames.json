@@ -1,0 +1,101 @@
+{
+  "hobby": "hex-wargames",
+  "nodes": [
+    {
+      "id": "reading-the-map", "name": "Reading the Map and Counters", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn what the hexes, terrain symbols and counter numbers mean so you can read any hex wargame at a glance.",
+      "steps": ["Open a simple game such as a Battle for Germany or a short introductory title and punch out and sort the counters by unit type.", "Read a counter: unit type symbol, size marker, attack strength, defence strength and movement allowance.", "Study the terrain key on the map and the terrain effects chart, noting forests, rivers, towns and hills.", "Place your counters on the starting hexes listed in the scenario setup and double-check each one."],
+      "drills": ["Read 20 counters aloud and state their type, strength and movement without looking at the rules.", "Set up the full scenario twice, timing yourself and aiming for under 10 minutes the second time."],
+      "mastery": "You can set up a small scenario in under 10 minutes and describe every counter's stats and the terrain effects on its hex.",
+      "mistakes": ["Mixing up attack and defence values.", "Ignoring the movement point cost of terrain.", "Using a rulebook as a novel instead of reading the sequence of play first."]
+    },
+    {
+      "id": "sequence-of-play", "name": "Sequence of Play and Movement", "tier": 1, "requires": ["reading-the-map"], "hours": 3,
+      "summary": "Understand the I-go-you-go turn structure and how movement points, zones of control and stacking work.",
+      "steps": ["Read the sequence of play chart and play a solo turn for both sides to see each phase.", "Move units through terrain, spending movement points from the terrain key and never exceeding the allowance.", "Apply zones of control: enemy-adjacent hexes cost extra, and units must stop on entering one.", "Respect stacking limits so that no hex holds more units than allowed."],
+      "drills": ["Play 3 complete solo turns, tracking each unit's movement point cost on a note sheet.", "Place 10 units and count how many hexes each can reach given the terrain and ZOC."],
+      "mastery": "You can play a full turn for both sides without consulting the rules more than twice and without making an illegal move.",
+      "mistakes": ["Forgetting that entering a ZOC ends movement.", "Over-stacking a hex beyond the limit.", "Moving after combat when the rules say you cannot."]
+    },
+    {
+      "id": "combat-odds", "name": "Combat and the Combat Results Table", "tier": 1, "requires": ["sequence-of-play"], "hours": 3,
+      "summary": "Compute attack odds ratios, roll on the CRT and apply the results, which is the core engine of most hex games.",
+      "steps": ["Add attacking strengths and compare them with the defender's strength, then reduce the ratio in the defender's favour, such as 3 to 1.", "Apply terrain modifiers that shift the odds column, for instance a defender in a forest or behind a river.", "Roll the die, read the result on the CRT and apply retreats, step losses or eliminations.", "Play 10 practice combats at different odds to see how the results vary."],
+      "drills": ["Resolve 20 practice combats and record the odds, die roll and result.", "Calculate the odds for 15 random attacks with terrain modifiers within 3 minutes."],
+      "mastery": "You compute the correct odds column and apply the CRT result correctly for 20 combats in a row.",
+      "mistakes": ["Rounding odds the wrong way.", "Forgetting to apply terrain shifts.", "Rolling before declaring all attackers in the same combat."]
+    },
+    {
+      "id": "supply-and-reinforcements", "name": "Supply, Reinforcements and Victory Conditions", "tier": 2, "requires": ["combat-odds"], "hours": 8,
+      "summary": "Learn how supply lines, reinforcements and victory points shape what is worth doing on any given turn.",
+      "steps": ["Trace supply from a unit back to a supply source along a legal path, avoiding enemy ZOC.", "Apply out-of-supply penalties such as halved attack strength or no movement, as the rules direct.", "Track reinforcement arrival turns and the hex where each unit enters.", "Read the victory conditions at the start and decide your plan around them."],
+      "drills": ["Trace supply for 15 units on a test board and mark which are cut off.", "Write the victory conditions of three games in your own words and the plan each suggests."],
+      "mastery": "You correctly determine supply for every unit in a test position and state the main victory condition and how to achieve it.",
+      "mistakes": ["Ignoring supply until your units collapse.", "Misreading the victory conditions and fighting for the wrong objective.", "Missing reinforcement entry hexes."]
+    },
+    {
+      "id": "tactical-concepts", "name": "Tactical Concepts: Odds, Reserves and ZOC", "tier": 2, "requires": ["combat-odds", "sequence-of-play"], "hours": 10,
+      "summary": "Apply concentrated attacks, defence in depth, exploitation through gaps and using zones of control to restrict the enemy.",
+      "steps": ["Plan an attack that concentrates on a weak point to get 3 to 1 odds or better rather than spreading units evenly.", "Hold a reserve behind your line to plug breaks and counterattack.", "Use ZOC to seal river crossings and block enemy exploitation.", "Replay two scenarios and annotate where a concentration or reserve decided the result."],
+      "drills": ["Play 5 scenarios and for each write one sentence on where you concentrated and why.", "Set up 10 defensive lines on a map and count the hexes where an enemy could break through."],
+      "mastery": "You win a balanced scenario as either side against a competent opponent using a documented plan.",
+      "mistakes": ["Attacking everywhere at poor odds.", "Leaving no reserve.", "Walking into an enemy ZOC trap during exploitation."]
+    },
+    {
+      "id": "solo-and-learning-games", "name": "Learning Several Rule Systems", "tier": 2, "requires": ["supply-and-reinforcements"], "hours": 12,
+      "summary": "Move through at least three different systems such as an introductory game, a mid-weight grand tactical game and a block or card-driven game to learn how designs differ.",
+      "steps": ["Play an introductory title, then a mid-weight title from series such as Operational Combat or Standard Combat Series.", "Compare how each handles supply, combat and fog of war, and write a short comparison.", "Try one card-driven or block game to see a different tension model.", "Keep a log of rules you found elegant or awkward."],
+      "drills": ["Play 3 different games to completion and fill in a one-page comparison chart.", "Learn the key rules of a new game within one evening using the quick-start sheet and solo-test one turn."],
+      "mastery": "You can learn a new medium-complexity wargame from its rulebook and play a full scenario within one week.",
+      "mistakes": ["Reading the rulebook straight through without playing.", "Assuming a rule from one game applies to another.", "Playing only one series and never widening your view."]
+    },
+    {
+      "id": "operational-planning", "name": "Operational Planning and Tempo", "tier": 3, "requires": ["tactical-concepts", "solo-and-learning-games"], "hours": 25,
+      "summary": "Plan multi-turn campaigns, manage the schedule of attacks and defence, and keep initiative over long turn sequences.",
+      "steps": ["Write a three-turn plan at the start of a scenario with intermediate objectives.", "Track the enemy's reinforcements and pace your offensive to arrive before they do.", "Learn when to pause and consolidate, repairing broken units or rebuilding supply.", "Review each game and mark the turn where the initiative changed."],
+      "drills": ["Play 5 long scenarios and write a short plan before turn 1 and after turn 5.", "Estimate 10 times how many turns an advance will take and compare with results."],
+      "mastery": "You win a long scenario with a written plan and can explain in one paragraph why your timing mattered.",
+      "mistakes": ["Over-extending past supply.", "Rushing an attack that needs another turn of preparation.", "Planning only for the current turn."]
+    },
+    {
+      "id": "historical-research", "name": "Historical Research and Order of Battle", "tier": 3, "requires": ["solo-and-learning-games"], "hours": 20,
+      "summary": "Read about the battle you are playing, compare the game's order of battle with histories and learn to judge how faithful a design is.",
+      "steps": ["Read a reputable campaign history such as a standard account of Waterloo, Gettysburg or the Eastern Front before playing.", "Check the game's order of battle against the historical sources and note the abstractions.", "Replay the real decisions of the commanders and compare them with your own plan.", "Write a one-page note on what the game gets right and wrong."],
+      "drills": ["Read one history chapter before each of 4 scenarios and note 3 historical facts each.", "Write a one-page comparison of the game against history for two battles."],
+      "mastery": "You can describe the real battle in 5 minutes and identify three ways the game abstracts or changes it.",
+      "mistakes": ["Treating the game as a perfect simulation.", "Relying on a single source.", "Forcing a historical outcome rather than testing a plan."]
+    },
+    {
+      "id": "advanced-play-vassal", "name": "Advanced Play and Online Tools", "tier": 3, "requires": ["operational-planning"], "hours": 20,
+      "summary": "Play remote games using VASSAL or Cyberboard, manage double-blind rules and learn to run a tournament scenario.",
+      "steps": ["Install VASSAL and load a module for a game you own, learning the stack, dice and log features.", "Play a full game by email or in a live session, logging each turn.", "Learn to handle hidden units or fog-of-war rules with an umpire or the module's tools.", "Save and review the log files to find where you misjudged odds."],
+      "drills": ["Complete 2 full VASSAL games and keep a turn log.", "Play 10 rapid turns using the module's built-in dice and note any rule disputes."],
+      "mastery": "You can run and finish a complete remote game with a stranger, with no rules disputes left unresolved.",
+      "mistakes": ["Skipping the logs, so a disputed result cannot be checked.", "Accepting rule disputes without checking the rulebook.", "Trying to learn the module and the game at once."]
+    },
+    {
+      "id": "reading-opponents", "name": "Reading Opponents and Bluffing", "tier": 3, "requires": ["tactical-concepts", "solo-and-learning-games"], "hours": 15,
+      "summary": "Infer what your opponent plans from their setup and moves, and use feints, dummy stacks and timing to hide your own intentions.",
+      "steps": ["Note where the opponent places reserves and which flank they thin, then predict their attack hex before they move.", "Use feints: a noisy low-odds attack in one sector while your real strength forms in another.", "In games with hidden units or blocks, practise bluff stacks and tell-free movement.", "After each game, ask your opponent to reveal their plan and compare it with your guess."],
+      "drills": ["Play 8 games and write your prediction of the enemy plan before turn 3 each time.", "Run 5 scenarios using one deliberate feint and note whether the opponent reacted."],
+      "mastery": "You predict the opponent's main attack sector correctly in 6 of 10 games and win at least one game through a successful feint.",
+      "mistakes": ["Making every move obvious.", "Committing the reserve to a feint.", "Assuming the opponent plays like you."]
+    },
+    {
+      "id": "tournament-play", "name": "Convention and Tournament Play", "tier": 4, "requires": ["advanced-play-vassal", "historical-research"], "hours": 60,
+      "summary": "Play in organised events such as those at WBC or local conventions, handling time limits, bidding for sides and playing complete games against experienced opponents.",
+      "steps": ["Join a club or online community and enter a tournament in a game you know well.", "Learn the event's rules on bidding, sides and time limits, and practise the opening of your assigned side.", "Play the whole event, keeping notes after each round on what worked.", "Review your results and plan your next event."],
+      "drills": ["Play 10 timed games under a tournament time limit with a friend as a referee.", "Write a one-page opening plan for each side of the tournament game."],
+      "mastery": "You complete a tournament with at least 50 percent wins against experienced players.",
+      "mistakes": ["Entering an event with a game you only half know.", "Spending too long on early turns and rushing the end.", "Not asking the organiser to clarify the rules before play."]
+    },
+    {
+      "id": "design-and-teach", "name": "Scenario Design and Teaching", "tier": 5, "requires": ["tournament-play"], "hours": 80,
+      "summary": "Design an original scenario or variant, playtest it and teach others how to play, contributing to the hobby.",
+      "steps": ["Pick a historical action and research its order of battle and terrain from at least two sources.", "Build a scenario using an existing system, adjusting the setup, reinforcement schedule and victory conditions.", "Playtest it at least 10 times with different players, logging balance data.", "Write up the scenario with a clear setup sheet and share it on a community site such as BoardGameGeek."],
+      "drills": ["Run 10 playtests and record the win rate by side.", "Teach 5 newcomers a game and gather feedback on what confused them."],
+      "mastery": "You publish a playtested scenario with a balanced win rate between 40 and 60 percent over 10 plays, and have taught a newcomer to play a full game.",
+      "mistakes": ["Releasing a scenario with a lopsided win rate.", "Giving too little historical context.", "Teaching with the full rulebook before a simple example."]
+    }
+  ]
+}

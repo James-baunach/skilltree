@@ -1,0 +1,101 @@
+{
+  "hobby": "microscopy",
+  "nodes": [
+    {
+      "id": "scope-anatomy", "name": "Know Your Microscope", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn every part of a compound microscope and how to carry and care for it, so you never damage the optics.",
+      "steps": ["Name the eyepiece, objective lenses, stage, condenser, diaphragm, coarse and fine focus knobs.", "Carry the scope with one hand on the arm and one under the base, and keep it covered when not in use.", "Learn magnification: eyepiece power times objective power, such as 10x times 40x gives 400x.", "Clean lenses only with lens paper, never a tissue or your shirt."],
+      "drills": ["Label a diagram of your microscope from memory 3 times with no errors.", "Calculate total magnification for all 4 objective and eyepiece combinations you own."],
+      "mastery": "You can name all parts, set up the scope without help and state the magnification for each objective.",
+      "mistakes": ["Touching lenses with fingers.", "Lowering the objective onto the slide while looking through the eyepiece.", "Starting at high power instead of low."]
+    },
+    {
+      "id": "first-slide", "name": "Your First Wet Mount", "tier": 1, "requires": ["scope-anatomy"], "hours": 3,
+      "summary": "Make a simple wet mount slide and get it in focus. This is the basic move for most home microscopy.",
+      "steps": ["Place a thin sample such as an onion skin or a hair on a clean slide.", "Add one drop of water and lower a cover slip at an angle to avoid trapping air bubbles.", "Start at 4x, focus with the coarse knob, then move up to 10x and 40x using only fine focus.", "Centre the specimen before each jump to a higher objective."],
+      "drills": ["Make 10 wet mounts with at most one air bubble each.", "Focus on a hair at 4x, 10x and 40x within 90 seconds."],
+      "mastery": "You prepare a clean wet mount and get it sharp at 40x in under 2 minutes, 5 times in a row.",
+      "mistakes": ["Using too much water so the cover slip floats.", "Using thick samples that block light.", "Using coarse focus at 40x and cracking the slide."]
+    },
+    {
+      "id": "lighting-contrast", "name": "Lighting & Contrast", "tier": 1, "requires": ["first-slide"], "hours": 4,
+      "summary": "Adjust the diaphragm and condenser to reveal transparent specimens instead of a washed-out blur.",
+      "steps": ["Close the iris diaphragm part way until edges and details of a clear specimen appear.", "Raise or lower the condenser to get an evenly lit field of view.", "Try a dark background by using oblique light or a simple dark-field stop.", "Compare the same slide at full light and reduced light and note what each shows."],
+      "drills": ["Take 3 slides and find the best diaphragm setting for each, writing it down.", "Compare a clear specimen under bright and reduced light for 5 minutes each."],
+      "mastery": "You can make a colourless specimen such as a cheek cell visibly clear by adjusting the diaphragm alone.",
+      "mistakes": ["Opening the diaphragm fully and losing contrast.", "Using the condenser to dim the light rather than the diaphragm.", "Not centring the light before observing."]
+    },
+    {
+      "id": "pond-life", "name": "Pond Water & Living Samples", "tier": 2, "requires": ["lighting-contrast"], "hours": 10,
+      "summary": "Find and identify the living things in pond water, from algae to ciliates and rotifers.",
+      "steps": ["Collect water with debris from the edges of a pond into a clean jar and let it settle for a day.", "Sample from the bottom, the surface and plant stems, then make wet mounts.", "Slow fast swimmers with a drop of methyl cellulose or a few cotton fibres.", "Identify what you see with a guide: paramecium, euglena, rotifers, diatoms and water fleas."],
+      "drills": ["Examine 5 different pond samples and identify at least 3 organisms in each.", "Draw 5 organisms with a scale based on a measured field of view."],
+      "mastery": "You find and correctly name 10 different pond organisms and note the sample location for each.",
+      "mistakes": ["Looking only at clear water, not debris.", "Using too much light that kills or hides organisms.", "Failing to wash hands after pond water."]
+    },
+    {
+      "id": "stains-prep", "name": "Stains & Section Cutting", "tier": 2, "requires": ["lighting-contrast"], "hours": 10,
+      "summary": "Cut thin sections and stain them to show the structure of plant and animal tissues.",
+      "steps": ["Cut very thin sections of a stem or leaf with a fresh single-edge razor blade, cutting away from your fingers.", "Use stains such as iodine for starch or methylene blue for nuclei, with one drop under the cover slip.", "Wick away excess stain with a small piece of paper towel at the edge.", "Label slides with the specimen, date and stain."],
+      "drills": ["Cut and stain 10 sections, keeping the 3 thinnest and best ones.", "Stain cheek cells from yourself and photograph the nuclei."],
+      "mastery": "You prepare a stained section where individual cells and nuclei are visible at 400x on 3 different specimens.",
+      "mistakes": ["Cutting sections too thick to see through.", "Cutting towards your own hand with a razor.", "Over-staining until detail is lost."]
+    },
+    {
+      "id": "measure-scale", "name": "Measuring & Scale", "tier": 2, "requires": ["first-slide"], "hours": 6,
+      "summary": "Measure what you see, so your observations and drawings have real sizes.",
+      "steps": ["Measure the field of view at each objective using a clear ruler or a stage micrometer.", "Estimate specimen size by comparing it to the known field diameter.", "Record sizes in micrometres, where 1000 micrometres equals 1 millimetre.", "Add scale bars to drawings and photos."],
+      "drills": ["Measure the field of view at 4x, 10x and 40x and write them on a card.", "Measure 10 specimens and record their lengths in micrometres."],
+      "mastery": "You can measure a specimen to within 10 percent of a reference stage micrometer reading.",
+      "mistakes": ["Mixing millimetres and micrometres.", "Forgetting to re-measure after changing the eyepiece.", "Drawing sizes by guess with no scale bar."]
+    },
+    {
+      "id": "pollen-crystals", "name": "Pollen, Fibres & Crystals", "tier": 3, "requires": ["stains-prep", "measure-scale"], "hours": 15,
+      "summary": "Explore non-living and dry specimens: pollen grains, textile fibres, salt and mineral crystals.",
+      "steps": ["Dust pollen from several flowers onto slides and compare shapes and surface patterns.", "Compare natural fibres such as cotton, wool and silk with synthetics.", "Grow and view salt and sugar crystals from an evaporating drop on a slide.", "Use polarising film above and below the sample to see crystal colours."],
+      "drills": ["Collect pollen from 8 plant species and sketch 3 distinct types with sizes.", "Compare 6 fibre types and write one identifying feature of each."],
+      "mastery": "You build a reference set of at least 8 labelled slides of pollen, fibres or crystals with measured sizes.",
+      "mistakes": ["Breathing on dry powders and scattering the sample.", "Using too much pollen and stacking grains.", "Not labelling slides, then losing track of the source."]
+    },
+    {
+      "id": "photomicrography", "name": "Photomicrography", "tier": 3, "requires": ["pond-life", "measure-scale"], "hours": 20,
+      "summary": "Capture sharp, well-lit pictures through the microscope with a phone or camera adapter.",
+      "steps": ["Align a phone camera with the eyepiece using a clip adapter, or use a dedicated microscope camera.", "Lock exposure and focus on the specimen, and use a remote or timer to avoid shake.", "Shoot a series at different focus depths of the same specimen.", "Edit with cropping and gentle colour correction and add scale bars."],
+      "drills": ["Capture 20 images of one slide and select the 3 sharpest.", "Shoot a 10 image focus series of a pollen grain."],
+      "mastery": "You deliver 10 sharp, correctly exposed micrographs with scale bars from at least 3 different specimen types.",
+      "mistakes": ["Letting the phone drift off the eyepiece centre.", "Shooting vibrations by tapping the screen.", "Over-sharpening in editing until it looks artificial."]
+    },
+    {
+      "id": "focus-stacking", "name": "Focus Stacking & Dark Field", "tier": 4, "requires": ["photomicrography", "pollen-crystals"], "hours": 25,
+      "summary": "Combine several focus layers and use dark field lighting to make professional-looking micrographs.",
+      "steps": ["Capture 10 to 30 images at slightly different focus depths with a steady fine focus motion.", "Merge them with stacking software such as Helicon Focus or the free CombineZP.", "Build a dark field stop from black card to make edges glow against a dark background.", "Retouch artefacts and compare the stack with the single frames."],
+      "drills": ["Stack 5 different specimens and compare them with their single best frames.", "Make a dark field disc and photograph 3 diatoms or fibres with it."],
+      "mastery": "You produce a stacked image with sharp detail from front to back and no visible stacking artefacts.",
+      "mistakes": ["Moving the slide between frames.", "Stacking frames with changing brightness.", "Cloning out real features by accident."]
+    },
+    {
+      "id": "specialist-techniques", "name": "Specialist Techniques & Slides", "tier": 4, "requires": ["stains-prep", "photomicrography"], "hours": 30,
+      "summary": "Make permanent slides and try advanced contrast methods such as polarising and phase effects.",
+      "steps": ["Make a permanent slide by mounting a dry or fixed specimen in a suitable mounting medium and sealing with nail varnish.", "Use cross-polarised light to reveal birefringent crystals and fibres.", "Try Rheinberg or oblique illumination to give colour contrast to unstained specimens.", "Keep a catalogue of slides with specimen, stain, mount and date."],
+      "drills": ["Make 6 permanent slides and check them again after one month for drying or bubbles.", "Photograph 4 specimens under cross-polarised light."],
+      "mastery": "You keep a catalogue of at least 20 permanent slides that are clean, labelled and stable after 3 months.",
+      "mistakes": ["Mounting wet specimens that later rot.", "Using too much mounting medium that squeezes out.", "Failing to label and date slides."]
+    },
+    {
+      "id": "insects-small-animals", "name": "Insects & Small Animals", "tier": 3, "requires": ["stains-prep", "measure-scale"], "hours": 15,
+      "summary": "Study wings, legs, scales and mouthparts of insects and other tiny animals under low and medium power.",
+      "steps": ["Collect only dead insects found naturally, such as a fly or moth wing, and dry them before mounting.", "Mount a wing or leg flat under a cover slip with a drop of water or mountant.", "Use low power with side lighting to see scales, hairs and compound eye patterns.", "Sketch each part and label its function with a reference book."],
+      "drills": ["Mount and sketch 6 insect parts, each with a measured scale bar.", "Compare moth and butterfly wing scales at 100x and 400x."],
+      "mastery": "You prepare 5 labelled insect slides showing scales, hairs or eyes sharply at 100x or higher.",
+      "mistakes": ["Pressing the cover slip so hard it crushes the specimen.", "Using fresh wet specimens that decay on the slide.", "Not washing hands after handling insects."]
+    },
+    {
+      "id": "citizen-science", "name": "Research & Sharing", "tier": 5, "requires": ["focus-stacking", "specialist-techniques"], "hours": 50,
+      "summary": "Turn your hobby into original work: a survey, a published photo set or a teaching kit.",
+      "steps": ["Design a small project such as a year-long survey of the plankton in one local pond.", "Record methods, magnification, dates and sizes to a standard that someone else could repeat.", "Share results with a local natural history society or a microscopy club and take their feedback.", "Prepare a loan slide set and short guide for a school or library."],
+      "drills": ["Collect 12 monthly samples from the same site and compare them in a chart.", "Present a 10 minute talk with your own micrographs to a club."],
+      "mastery": "You complete a documented year-long project and present it to an outside audience who can follow your methods.",
+      "mistakes": ["Skipping the method notes so results cannot be compared.", "Naming organisms with false confidence.", "Never asking an expert to check identifications."]
+    }
+  ]
+}

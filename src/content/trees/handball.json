@@ -1,0 +1,117 @@
+{
+  "hobby": "handball",
+  "nodes": [
+    {
+      "id": "rules-and-court", "name": "Court and Rules", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the court layout, the 6 metre goal area and the basic rules about steps, dribbling and contact.",
+      "steps": ["Learn the court: 40 by 20 metres, a 6 metre goal area line, a 9 metre free-throw line and a 7 metre penalty line.", "Learn that you may take three steps with the ball, hold it for three seconds, then you must pass, shoot or dribble.", "Learn that only the goalkeeper may enter the goal area, though field players may jump in it and release before landing.", "Learn the penalty types: free throw, 7 metre throw, 2 minute suspension and red card."],
+      "drills": ["Watch a match and count the passive play warnings and two-minute suspensions.", "Walk the court markings and name each line and its purpose from memory."],
+      "mastery": "You can explain the three steps rule, the goal area rule and the 7 metre throw to a beginner without notes.",
+      "mistakes": ["Taking more than three steps without dribbling.", "Stepping into the goal area before releasing the ball.", "Mixing up the 6 and 9 metre lines."]
+    },
+    {
+      "id": "grip-and-passing", "name": "Grip and Passing", "tier": 1, "requires": ["rules-and-court"], "hours": 4, "partyTrick": 10,
+      "summary": "Handballs are small enough to hold in one hand, so learn a firm, spread-finger grip and an accurate overhand pass.",
+      "steps": ["Spread your fingers wide on the ball, with only your fingertips and the base of your palm in contact.", "Bring the ball behind your ear with your elbow raised at shoulder height.", "Step with the opposite foot and snap your wrist forward as your arm whips through.", "Learn the chest pass and bounce pass for short distances."],
+      "drills": ["Do 50 overhead passes at a partner 8 metres away, 5 sets of 10.", "Throw 20 passes with your weak hand at 5 metres."],
+      "mastery": "You can hit a partner's chest with 9 out of 10 passes at 10 metres, using either hand.",
+      "mistakes": ["Holding the ball in your palm, which loses control.", "Throwing without stepping.", "Dropping your elbow."]
+    },
+    {
+      "id": "catching-dribbling", "name": "Catching and Dribbling", "tier": 1, "requires": ["grip-and-passing"], "hours": 4,
+      "summary": "Catching with soft hands and dribbling with one hand at a time are the base skills for moving the ball in attack.",
+      "steps": ["Show a target with both hands at chest level and watch the ball into your hands.", "Catch with fingers spread and give a little as the ball arrives.", "Dribble using your fingertips with a bent wrist, keeping the bounce at waist height.", "Learn that you may dribble once, then catch and hold, but not dribble a second time."],
+      "drills": ["Do 40 catches of passes at 8 metres, 4 sets of 10.", "Dribble through a 15 metre cone line in 10 seconds with each hand."],
+      "mastery": "You can dribble 20 metres at speed with either hand, then pass accurately to a partner 7 times out of 10.",
+      "mistakes": ["Slapping the ball with your palm.", "Dribbling twice, which is a double dribble.", "Catching with stiff arms."]
+    },
+    {
+      "id": "jump-shot", "name": "The Jump Shot", "tier": 2, "requires": ["catching-dribbling"], "hours": 8, "partyTrick": 15,
+      "summary": "The jump shot is the most important attacking skill: you leap, cock your throwing arm and fire at the goal over defenders.",
+      "steps": ["Take a run-up of two or three steps, then plant your take-off foot, opposite to your throwing arm.", "Drive your knee up and leap, and bring the ball behind your head with a bent elbow.", "Whip your arm forward from the shoulder, extending your elbow and snapping the wrist at the top.", "Land on both feet and look for the rebound."],
+      "drills": ["Take 40 jump shots at an empty goal from 9 metres, tracking the corners hit.", "Take 20 jump shots against a goalkeeper."],
+      "mastery": "You can hit the goal frame's top corners from 9 metres 5 out of 10 times, with a jump of clear height.",
+      "mistakes": ["Landing in the goal area before releasing the ball.", "Throwing with the elbow low.", "Skipping a warm-up for the shoulder."]
+    },
+    {
+      "id": "footwork-and-feints", "name": "Footwork and Feints", "tier": 2, "requires": ["catching-dribbling"], "hours": 8,
+      "summary": "Good footwork and feints help you get past defenders using quick changes of direction within the three-step limit.",
+      "steps": ["Learn the 1-2 step: stepping on your left, then right, then a jump on your left when throwing with the right.", "Learn the body feint: leaning one way, then driving in the other direction.", "Learn the shot feint: showing a throw, holding the ball, and passing or dribbling instead.", "Learn the crossover step to change direction while keeping the ball safe from the defender."],
+      "drills": ["Do 20 body feints against a cone, then 20 against a passive defender.", "Complete a 3-step run and shot drill 15 times from the left and right wings."],
+      "mastery": "You can beat a defender with a feint in at least 5 of 10 one-on-ones, without a steps violation.",
+      "mistakes": ["Taking four steps.", "Making feints too slow.", "Telegraphing which way you will go."]
+    },
+    {
+      "id": "defence-6-0", "name": "Defence: The 6-0 Wall", "tier": 2, "requires": ["rules-and-court", "footwork-and-feints"], "hours": 10,
+      "summary": "In the 6-0 defence, six players line up along the 6 metre line and move as a unit to block shots and passes.",
+      "steps": ["Stand at arm's length from your attacker with your feet shoulder-width apart and knees bent.", "Keep your arms up and out to block shots and passes, and your hands visible to the referee.", "Slide sideways with your teammates without crossing your feet.", "Learn the legal contact rules: you may use your torso to block but not hold, push or hit the arm."],
+      "drills": ["Do 5 minutes of shadow defence with the ball moving around the wall.", "Do 10 blocks of a jump shot, timing the jump with the shooter."],
+      "mastery": "Your defence holds a team of attackers to under 50 percent shooting accuracy in a 10 minute scrimmage.",
+      "mistakes": ["Reaching with your arms instead of moving your feet.", "Hitting the shooter's throwing arm, which draws a penalty.", "Leaving gaps between defenders."]
+    },
+    {
+      "id": "goalkeeping", "name": "Goalkeeping", "tier": 3, "requires": ["jump-shot", "defence-6-0"], "hours": 20,
+      "summary": "The goalkeeper stops shots of more than 100 km/h with their body, using fast reflexes, and also starts fast breaks with long throws.",
+      "steps": ["Take a ready position with knees bent, arms out and weight on the balls of the feet, 1 metre from the goal line.", "Cover the near post and use your hands and feet to stop shots, using the 'star jump' position to fill the goal.", "Learn the leg save for low shots: the foot goes out to the side to block.", "Throw a quick outlet pass after a save to start the counterattack."],
+      "drills": ["Face 60 shots from 9 metres and track your save percentage.", "Do 10 breakaway one-on-ones from the 7 metre line."],
+      "mastery": "You save at least 30 percent of shots from 9 metres in a 50-shot drill, and start 5 fast breaks with accurate outlet passes.",
+      "mistakes": ["Flinching away from hard shots.", "Not warming up the shoulders and hips.", "Moving off the line too early."]
+    },
+    {
+      "id": "fast-break", "name": "Fast Break and Transition", "tier": 3, "requires": ["jump-shot", "footwork-and-feints"], "hours": 14,
+      "summary": "A fast break takes advantage of a turnover to attack before the defence is organised, and it is the most efficient way to score.",
+      "steps": ["Run immediately when your team wins the ball, with two or three players sprinting ahead.", "Use quick passes that bypass the defence, such as a long pass from the goalkeeper to a winger.", "Finish with a quick shot, or a wing shot from a steep angle.", "Learn the 'second wave' where more attackers arrive to support."],
+      "drills": ["Do 15 fast break sprints 40 metres to a shot, 3 sets.", "Run a 3 v 2 fast break drill, 10 reps."],
+      "mastery": "You can score on 6 of 10 fast break opportunities in a scrimmage.",
+      "mistakes": ["Rushing a poor shot.", "Passing too slowly.", "Neglecting to track back after a failed break."]
+    },
+    {
+      "id": "pivot-play", "name": "Pivot Play and Screens", "tier": 3, "requires": ["defence-6-0", "footwork-and-feints"], "hours": 14,
+      "summary": "The pivot (circle runner) plays between defenders at the 6 metre line, taking passes and setting screens for teammates.",
+      "steps": ["Position yourself between two defenders and show your hands as a target.", "Catch passes while being bumped and spin to shoot from close range.", "Set legal screens by standing still, letting a teammate run past you.", "Learn to block out defenders using your body, without using your arms."],
+      "drills": ["Do 20 pivot catches and spin shots against a passive defender.", "Do 10 screens and rolls with a partner."],
+      "mastery": "You can catch and shoot or pass from the pivot position in 6 out of 10 plays against a live defender.",
+      "mistakes": ["Moving during a screen.", "Holding the defender's arm.", "Not showing a target hand."]
+    },
+    {
+      "id": "attack-systems", "name": "Attack Systems and Crossings", "tier": 4, "requires": ["pivot-play", "fast-break"], "hours": 25,
+      "summary": "In set attack, teams use crossings and passing patterns to create gaps in the 6-0 defence and free the back players for shots.",
+      "steps": ["Learn the basic crossing: two backs pass and swap positions, drawing the defenders out.", "Learn the 'parallel' and 'screen' variations against 6-0 and 5-1 defences.", "Learn to pass to the pivot via the 'diagonal pass' as the defence opens.", "Learn to call plays using hand signals or numbers."],
+      "drills": ["Run 5 set plays 10 times each against a passive defence.", "Run 3 plays against an active defence, with scoring tracked."],
+      "mastery": "You can run 4 set plays at game speed and score on at least 50 percent of possessions in a 10 minute scrimmage.",
+      "mistakes": ["Passing too slowly.", "Running the same play too often.", "Neglecting the wings."]
+    },
+    {
+      "id": "7m-penalty-and-strength", "name": "Penalty Throws and Strength", "tier": 4, "requires": ["goalkeeping", "jump-shot"], "hours": 25,
+      "summary": "Penalty throws and shoulder strength are keys to elite scoring: a 7 metre throw is a one-on-one with the keeper.",
+      "steps": ["Place your front foot on the 7 metre line, and do not cross it until the ball leaves your hand.", "Use a quick arm action and mix up corners, bounce shots and the 'spin' shot.", "Build shoulder strength with rotator cuff exercises, band work and overhead presses twice a week.", "Include core and leg work for jump power, such as box jumps and squats."],
+      "drills": ["Take 50 penalty throws per week, tracking corners and goals.", "Do 3 sets of 15 band external rotations per shoulder."],
+      "mastery": "You score at least 7 of 10 penalty throws against a goalkeeper, and you can throw a ball at over 80 km/h.",
+      "mistakes": ["Overtraining your throwing shoulder.", "Stepping over the 7 metre line.", "Aiming at the same corner each time."]
+    },
+    {
+      "id": "wing-shooting", "name": "Wing Shooting and Angles", "tier": 3, "requires": ["jump-shot", "footwork-and-feints"], "hours": 14,
+      "summary": "Wingers shoot from a tight angle by leaping out and across the goal area, so they must master body control in the air.",
+      "steps": ["Start wide near the sideline and take off from the outside foot, leaping toward the goal area line.", "Hang in the air and rotate your hips so your shoulders face the goal when you release.", "Aim for the near top corner, the far low corner or a lob over the keeper's shoulder.", "Land outside the goal area or release before touching the line."],
+      "drills": ["Take 30 wing shots from each side, tracking goals and line violations.", "Practise 15 lob shots over a goalkeeper from the wing."],
+      "mastery": "You can score on 4 of 10 wing shots against a goalkeeper with no line violations.",
+      "mistakes": ["Landing in the goal area before release.", "Shooting at the keeper's body.", "Not turning your hips in the air."]
+    },
+    {
+      "id": "shoulder-prehab", "name": "Warm-up and Shoulder Care", "tier": 2, "requires": ["grip-and-passing"], "hours": 6,
+      "summary": "Throwing sports load the shoulder heavily, so a structured warm-up and rotator cuff routine prevents the most common handball injuries.",
+      "steps": ["Start with 5 minutes of jogging and arm circles, building from small to large.", "Do band external rotations and scapular retractions, 2 sets of 15 per arm.", "Throw easy passes at 50 percent power for 3 minutes before any shooting.", "Finish sessions with gentle stretches for the chest and the back of the shoulder."],
+      "drills": ["Do the full warm-up routine before every session for 4 weeks.", "Do 3 sets of 15 band external rotations twice a week."],
+      "mastery": "You complete a 10 minute warm-up routine before each session for 6 weeks with no shoulder pain.",
+      "mistakes": ["Throwing at full power cold.", "Ignoring a sore shoulder.", "Skipping band work once it feels easy."]
+    },
+    {
+      "id": "match-leadership", "name": "Match Play, Leadership and Refereeing", "tier": 5, "requires": ["attack-systems", "7m-penalty-and-strength"], "hours": 40,
+      "summary": "At master level you lead a team in competition, coach juniors and know the IHF rules well enough to referee.",
+      "steps": ["Play a full season in a club league and keep records of your shooting percentage and assists.", "Take a coaching course through your national federation and run a team of juniors.", "Complete a referee course and officiate a youth tournament.", "Review match video and write a tactical report on your own team and the opposition."],
+      "drills": ["Coach 10 sessions with a specific focus such as fast break or defence.", "Referee 5 youth matches and review them with a mentor."],
+      "mastery": "You have completed a coaching or referee course and have run or officiated at least a full tournament.",
+      "mistakes": ["Pushing young players to throw hard too early.", "Applying rules inconsistently as a referee.", "Ignoring injury warning signs in the shoulder."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "soldering",
+  "nodes": [
+    {
+      "id": "iron-setup-safety", "name": "Iron, Solder & Safe Setup", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Choose sensible gear and set up a safe bench before you melt anything, which saves burns, bad joints and ruined parts.",
+      "steps": ["Pick a temperature-controlled iron with a conical or small chisel tip, and set it to about 330 to 350 degrees Celsius for leaded solder.", "Use 0.6 to 0.8 mm rosin-core solder, and know the difference between leaded 60/40 or 63/37 and lead-free alloys.", "Set up fume extraction or a small fan pulling fumes away from your face, plus good light and a heat-proof mat.", "Always return the iron to its stand, keep a damp sponge or brass wool to clean the tip and wash hands after handling solder."],
+      "drills": ["Heat and tin the tip, wipe it and re-tin it 10 times until it stays bright and shiny.", "Practise holding the iron like a pen for 5 minutes, touching the tip to scrap pads without applying solder."],
+      "mastery": "You can heat the iron, tin the tip, and put it safely back on its stand, with fume extraction running, without any prompting.",
+      "mistakes": ["Setting the iron far too hot, which burns flux and lifts pads.", "Laying a hot iron on the bench instead of on its stand.", "Breathing flux fumes directly with no airflow."]
+    },
+    {
+      "id": "basic-joint", "name": "The Perfect Through-Hole Joint", "tier": 1, "requires": ["iron-setup-safety"], "hours": 3,
+      "summary": "Learn to form a shiny, volcano-shaped joint that bonds the lead to the pad every time.",
+      "steps": ["Press the clean tip so it touches both the component lead and the pad together for about a second.", "Feed solder to the junction of lead and pad, not onto the iron tip, until a small cone of solder forms.", "Remove the solder first, then the iron, and keep the part still for 2 to 3 seconds while it cools.", "Inspect with a magnifier: a good joint is smooth, concave and shiny, with the lead visible inside."],
+      "drills": ["Solder 50 resistors onto a practice board, aiming for 45 good joints with no re-work.", "Time yourself, cutting the heat-to-lift time of each joint to under 4 seconds."],
+      "mastery": "You solder 40 through-hole joints in a row that are shiny, concave and bridge-free under a magnifier.",
+      "mistakes": ["Using too much solder, producing round blobs that hide poor contact.", "Moving the part while the solder cools, giving a dull, cracked cold joint.", "Heating only the lead or only the pad."]
+    },
+    {
+      "id": "component-fitting", "name": "Fitting Parts & Reading Boards", "tier": 1, "requires": ["basic-joint"], "hours": 4, "partyTrick": 30,
+      "summary": "Build a complete simple kit in the right order, with parts in the right way round.",
+      "steps": ["Read the kit instructions and sort parts, checking resistor values with the colour code or a multimeter.", "Start with the lowest-profile parts such as resistors and diodes, then work up to capacitors, sockets and connectors.", "Check polarity before soldering diodes, LEDs and electrolytic capacitors, using the silkscreen mark and the longer lead as a guide.", "Trim leads flush with side cutters, wearing eye protection, because clipped leads can fly off."],
+      "drills": ["Build a simple blinking-LED or flashing-badge kit in under 90 minutes and test it first time.", "Identify 10 mystery resistors by colour code and confirm each with a multimeter."],
+      "mastery": "You build a 30-part through-hole kit with correct polarity on every part and it works the first time you power it.",
+      "mistakes": ["Soldering an electrolytic capacitor in backwards.", "Fitting tall parts first, so the board will not sit flat while you work.", "Clipping leads without eye protection."]
+    },
+    {
+      "id": "desoldering", "name": "Desoldering & Rework", "tier": 1, "requires": ["basic-joint"], "hours": 3,
+      "summary": "Everyone makes mistakes, so learn to remove solder and parts without destroying the board.",
+      "steps": ["Use a spring-loaded desoldering pump: heat the joint until it is fully molten, then trigger the pump and pull the iron away.", "Try solder wick, pressing it flat onto the joint with the iron to draw the solder up by capillary action.", "Add a little fresh solder with flux to old joints before removing them, as it helps heat flow.", "Wiggle the part gently only after every lead is freed, rather than levering it out."],
+      "drills": ["Remove 20 resistors from a scrap board without lifting any pads.", "Clear 10 blocked holes so a lead can pass through cleanly."],
+      "mastery": "You remove and replace a through-hole part, with the pad intact and the new joint looking good, in under 3 minutes.",
+      "mistakes": ["Yanking parts out while the solder is still partly solid and tearing pads.", "Overheating a joint for so long that the pad lifts.", "Burning through wick without cutting off the used, solder-filled end."]
+    },
+    {
+      "id": "perfboard-prototyping", "name": "Perfboard & Point-to-Point Builds", "tier": 2, "requires": ["component-fitting"], "hours": 6, "partyTrick": 20,
+      "summary": "Turn a schematic into a working circuit on perfboard, planning the layout and routing links with solder bridges and wire.",
+      "steps": ["Sketch the layout on paper first, marking where each part sits and which pads need linking.", "Solder the parts in place, then bend over leads or add short bare-wire links to join neighbouring pads.", "Use solder bridges only for adjacent pads and insulated jumpers for longer runs that cross other tracks.", "Check every connection against the schematic with a multimeter in continuity mode before applying power."],
+      "drills": ["Build a 555-timer LED flasher on perfboard and have it work on first power-up.", "Redo one build with a tidier layout, cutting the wire count by a third."],
+      "mastery": "You build a 15-part circuit on perfboard from a schematic and it passes a continuity check with no unintended shorts.",
+      "mistakes": ["Skipping the paper layout, then running out of room halfway.", "Letting bare links touch neighbouring pads.", "Powering up before checking for shorts between supply and ground."]
+    },
+    {
+      "id": "wire-splicing", "name": "Wires, Connectors & Heat Shrink", "tier": 2, "requires": ["component-fitting"], "hours": 5,
+      "summary": "Make strong, insulated wire connections for cables, batteries and prototypes.",
+      "steps": ["Strip about 4 mm of insulation with proper strippers, twist the strands and tin them with a thin coat of solder.", "Slide heat shrink onto the wire before you solder, then shrink it with a heat gun or the side of the iron afterwards.", "Create a lineman's splice and a simple butt joint, then check the pull strength by hand.", "Solder wires to a pin header, a JST connector or a PCB pad using a helping-hands or third-hand tool to hold them."],
+      "drills": ["Make 10 joints between two wires, each insulated, and pull-test every one.", "Wire a 3-pin connector cable with correct colours and no strands escaping."],
+      "mastery": "You build a 4-wire cable with solder joints that survive a firm pull test and show no stray strands.",
+      "mistakes": ["Forgetting to slide the heat shrink on before soldering.", "Wicking solder too far up the wire so it goes stiff and snaps.", "Leaving frayed strands that short against neighbouring pins."]
+    },
+    {
+      "id": "flux-temperature", "name": "Flux, Heat Control & Tip Choice", "tier": 2, "requires": ["desoldering"], "hours": 4,
+      "summary": "Understand why joints behave the way they do, and adjust temperature, flux and tip shape to suit the job.",
+      "steps": ["Learn how flux cleans oxides and lets solder wet the metal, then add liquid or gel flux for difficult joints.", "Swap between a conical, chisel and bevel tip, matching tip size to the pad so heat transfer is quick.", "Raise the iron's temperature for large ground planes and thick wires, and lower it for fine parts.", "Compare leaded and lead-free solder joints, noticing that lead-free needs more heat and looks duller."],
+      "drills": ["Solder the same 10 joints with and without added flux and compare the results side by side.", "Join a heavy ground-plane pad at 3 different temperatures and record which gives the cleanest joint."],
+      "mastery": "You can pick a tip and temperature for a given job and justify your choice, producing a good joint on a large ground pad first try.",
+      "mistakes": ["Compensating for a dirty tip by turning the heat up.", "Leaving sticky flux residue on the board and never cleaning it with isopropyl alcohol.", "Using a tip far smaller than the pad, so heat takes too long to transfer."]
+    },
+    {
+      "id": "drag-solder-smd-basics", "name": "Larger SMD Parts", "tier": 2, "requires": ["flux-temperature"], "hours": 8, "partyTrick": 15,
+      "summary": "Step into surface-mount with 0805 and 1206 resistors and capacitors, SOT-23 and SOIC parts.",
+      "steps": ["Tin one pad, hold the part with tweezers, and tack one side before soldering the other end.", "Use tweezers, a fine tip and thin 0.5 mm solder, plus plenty of flux.", "For SOIC chips, tack two opposite corners to align the pins, then solder each remaining pin.", "Inspect under a microscope or strong magnifier for bridges and tombstoned parts."],
+      "drills": ["Place 30 0805 resistors on a practice board and fix any that lift or sit crooked.", "Solder 5 SOIC-8 chips onto breakout boards with no bridges."],
+      "mastery": "You solder an SOIC-8 chip and 10 0805 parts on a practice board with every joint passing a magnified inspection.",
+      "mistakes": ["Applying too much solder so pins bridge together.", "Heating one end of a small part only, causing it to stand up (tombstoning).", "Working without magnification and missing bridges."]
+    },
+    {
+      "id": "drag-soldering-fine-pitch", "name": "Drag Soldering & Fine Pitch", "tier": 3, "requires": ["drag-solder-smd-basics"], "hours": 12,
+      "summary": "Solder QFP and fine-pitch chips quickly by dragging a bead of solder along the pins and clearing bridges with flux and wick.",
+      "steps": ["Align the chip carefully on its pads, tack two diagonal corners, and check alignment under magnification.", "Flood the pins with flux, load the tip with a small blob of solder and drag it along each row.", "Remove bridges by adding more flux and drawing wick across the pins, then clean with isopropyl alcohol.", "Test continuity between neighbouring pins with a multimeter set to the diode or beep mode."],
+      "drills": ["Solder 6 TQFP-44 chips onto test boards and check every pin pair for shorts.", "Practise on 0.5 mm and then 0.4 mm pitch parts, noting your fail rate for each."],
+      "mastery": "You solder a 0.5 mm pitch QFP with no bridges or lifted pins on 4 out of 5 attempts, verified by multimeter.",
+      "mistakes": ["Not tacking the chip before dragging, so it slides out of alignment.", "Skipping flux, which makes bridges far more likely.", "Assuming it works without a continuity check."]
+    },
+    {
+      "id": "hot-air-reflow", "name": "Hot Air & Reflow", "tier": 3, "requires": ["drag-solder-smd-basics"], "hours": 12,
+      "summary": "Use solder paste with hot air or a hotplate to place many parts at once and handle packages with hidden pins.",
+      "steps": ["Apply solder paste to pads with a fine syringe tip or a stencil, using only a small dab per pad.", "Place parts with tweezers and heat evenly with hot air at around 300 to 350 degrees Celsius with moderate airflow.", "Preheat the board from underneath on a hotplate to avoid thermal shock when working on large boards.", "Watch for the paste turning shiny and parts self-aligning on surface tension, then let it cool undisturbed."],
+      "drills": ["Reflow a board with 20 small parts and count any that need touch-ups.", "Remove and replace a SOIC chip using hot air without disturbing neighbouring parts."],
+      "mastery": "You reflow a small board of 20 or more SMD parts with at most one touch-up, and no damaged neighbouring components.",
+      "mistakes": ["Using too much airflow and blowing small parts off the board.", "Overheating plastic connectors until they melt.", "Using lead-free paste at leaded temperatures, giving grainy joints."]
+    },
+    {
+      "id": "troubleshooting-repair", "name": "Troubleshooting & Board Repair", "tier": 3, "requires": ["wire-splicing", "hot-air-reflow"], "hours": 14,
+      "summary": "Locate faults with a multimeter, then fix lifted pads, broken traces and dead parts.",
+      "steps": ["Learn to check continuity, resistance and voltages on a multimeter, starting from the power input and working forward.", "Repair a lifted pad by scraping the solder mask, tinning the trace and bridging with a thin jumper wire.", "Fix a broken trace with a fine enamelled wire (magnet wire) soldered between two clean points.", "Reflow suspected cold joints on problem boards, using fresh flux first and then re-test the circuit."],
+      "drills": ["Diagnose and fix 5 broken boards from a secondhand bag of dead electronics.", "Repair 3 deliberately damaged practice pads and traces and test continuity across each."],
+      "mastery": "You find and fix a real fault on an unfamiliar dead board, such as a cold joint or lifted pad, within 45 minutes.",
+      "mistakes": ["Probing live mains-powered boards, which is a shock hazard.", "Replacing parts at random instead of measuring first.", "Not discharging capacitors before touching a power supply board."]
+    },
+    {
+      "id": "esd-precision-tools", "name": "ESD Safety & Precision Tooling", "tier": 4, "requires": ["drag-soldering-fine-pitch", "troubleshooting-repair"], "hours": 8,
+      "summary": "Protect sensitive parts from static and equip a bench that supports professional-grade work.",
+      "steps": ["Use an ESD mat and wrist strap grounded properly, and store sensitive chips in anti-static bags.", "Add a microscope or loupe, a good pair of fine tweezers, a smoke extractor and a bench power supply with current limit.", "Check your iron's tip temperature against a thermometer or calibration tool at least every few months.", "Keep leaded and lead-free tools and tip tinners separate, and label them."],
+      "drills": ["Audit your bench against a checklist and fix three weaknesses.", "Measure and log iron tip temperature at three set points to see its drift."],
+      "mastery": "Your bench passes your own written audit, with grounded ESD protection and a calibrated iron, and you can explain each choice.",
+      "mistakes": ["Wearing a wrist strap that is not actually grounded.", "Using a bench supply without current limit on first power-up.", "Mixing leaded and lead-free contamination on tips."]
+    },
+    {
+      "id": "bga-micro-soldering", "name": "BGA, 0201 & Micro Soldering", "tier": 4, "requires": ["drag-soldering-fine-pitch", "hot-air-reflow"], "hours": 25,
+      "summary": "Handle the hardest packages: ball grid arrays, tiny 0402 and 0201 parts and fine-wire repair under a microscope.",
+      "steps": ["Place 0402 and 0201 parts under a stereo microscope using fine-tip tweezers and a low-temperature solder paste.", "Learn reballing a BGA with a stencil and leaded balls, with preheating to protect the board.", "Use a preheater and hot air profile suited to the chip, watching board temperature rather than guessing.", "Practise on scrap boards, since BGA repair on valuable devices should only be attempted with experience."],
+      "drills": ["Place 20 0402 parts and 5 0201 parts, counting the ones that need a second attempt.", "Reball and reflow 3 scrap BGA chips onto a donor board and check them with a continuity test."],
+      "mastery": "You reball and reflow a BGA chip on a scrap board so that every connection tests good, and place 0201 parts with a 90 percent success rate.",
+      "mistakes": ["Overheating the board so it warps or delaminates.", "Practising on a valuable device before succeeding on scrap boards.", "Not baking moisture-sensitive chips before reflow."]
+    },
+    {
+      "id": "solder-certification-teaching", "name": "Certified, Teaching & Showpiece Work", "tier": 5, "requires": ["esd-precision-tools", "bga-micro-soldering"], "hours": 30, "partyTrick": 30,
+      "summary": "Reach professional standards by training to IPC workmanship criteria, teaching others and producing showpiece builds.",
+      "steps": ["Study the IPC J-STD-001 and IPC-A-610 workmanship standards and learn to judge joints against their acceptance criteria.", "Take an IPC soldering certification course if one is available near you, or train with a colleague who holds one.", "Run a beginner workshop where you coach 5 newcomers to complete a through-hole kit, giving feedback on their joints.", "Build a showpiece such as a dense mixed-technology board or a restored vintage device, and document it with close-up photos."],
+      "drills": ["Inspect 20 joints from other people's work against the IPC criteria, and write down your accept or reject decision for each.", "Complete one precision build each month for 3 months, photographing every stage."],
+      "mastery": "You can inspect a board to professional standards and teach a beginner to make good through-hole joints in a single 2-hour session.",
+      "mistakes": ["Judging by looks only, without checking against a written standard.", "Teaching without watching learners' hands, so bad habits stick.", "Taking on a valuable repair job before you are ready."]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "hobby": "powerlifting",
+  "nodes": [
+    {
+      "id": "gym-orientation", "name": "Gym Setup and Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Get comfortable around a barbell, a rack and safety equipment before the weight gets heavy.",
+      "steps": ["Learn the parts of a barbell, plates, collars and a power rack.", "Set the safety pins or arms just below your lowest squat or bench position.", "Warm up with 5 minutes of light cardio and dynamic movement.", "Always collar the plates and load both sides evenly."],
+      "drills": ["Practise setting rack height and safeties for squat and bench 5 times.", "Load and unload the bar with 60 kg total, checking plates are even."],
+      "mastery": "You can set up a rack, safeties and a loaded bar for all three lifts without help and explain how to bail from a failed squat.",
+      "mistakes": ["Skipping the safeties.", "Loading uneven plates.", "Not using collars on heavy sets."]
+    },
+    {
+      "id": "hip-hinge-deadlift", "name": "Hip Hinge and Deadlift Setup", "tier": 1, "requires": ["gym-orientation"], "hours": 6,
+      "summary": "Learn the hinge and pull a barbell from the floor with a neutral spine.",
+      "steps": ["Practise the hip hinge with a dowel on your back, touching head, mid-back and tailbone.", "Stand with the bar over your mid-foot, hands just outside the legs.", "Brace your core, pull slack from the bar and push the floor away.", "Lock out with hips and knees together and do not lean back."],
+      "drills": ["Do 5 sets of 5 deadlifts with a light bar, focusing on setup.", "Do 3 x 10 Romanian deadlifts with a light bar."],
+      "mastery": "You can deadlift 1 x body weight for 5 reps with a flat back and the bar close to your legs.",
+      "mistakes": ["Rounding the lower back.", "Jerking the bar off the floor.", "Letting the bar drift away from the shins."]
+    },
+    {
+      "id": "goblet-back-squat", "name": "Goblet and Back Squat", "tier": 1, "requires": ["gym-orientation"], "hours": 6,
+      "summary": "Learn squat depth, bracing and bar position with light loads.",
+      "steps": ["Start with goblet squats to learn an upright torso and depth.", "Place the bar on your upper back, squeezing shoulder blades to make a shelf.", "Take a big belly breath, brace, and sit between your hips.", "Descend until the hip crease is below the top of the knee, then drive up."],
+      "drills": ["Do 5 x 5 goblet squats with a 12 to 16 kg weight.", "Do 3 x 8 pause squats with a bar for 2 seconds at the bottom."],
+      "mastery": "You can squat the bar for 10 clean reps to full depth with heels flat and knees tracking over your toes.",
+      "mistakes": ["Letting knees cave in.", "Folding forward out of the hole.", "Cutting depth short."]
+    },
+    {
+      "id": "bench-press-basics", "name": "Bench Press Basics", "tier": 1, "requires": ["gym-orientation"], "hours": 6,
+      "summary": "Learn a stable, safe bench setup with feet planted and shoulder blades pinned.",
+      "steps": ["Lie with your eyes under the bar, feet flat and shoulder blades pulled back and down.", "Grip the bar about 1.5 times shoulder width, wrists stacked over elbows.", "Lower the bar to your lower chest under control and press back over the shoulders.", "Keep your glutes on the bench and use a spotter or safety arms."],
+      "drills": ["Do 5 x 5 with the empty bar, then add 2.5 kg per week.", "Do 3 x 8 pause reps with a 1 second pause."],
+      "mastery": "You can bench 0.5 x body weight for 5 clean reps with a pause on the chest.",
+      "mistakes": ["Flaring elbows to 90 degrees.", "Bouncing the bar off the chest.", "Lifting the hips off the bench."]
+    },
+    {
+      "id": "linear-progression", "name": "Linear Progression", "tier": 1, "requires": ["hip-hinge-deadlift", "goblet-back-squat", "bench-press-basics"], "hours": 20,
+      "summary": "Add small weight every session to build early strength fast.",
+      "steps": ["Train three days a week with squat, bench and deadlift or a similar full-body template.", "Add 2.5 kg to upper-body lifts and 5 kg to lower-body lifts each session.", "Record every set and rep in a training log.", "Reset by 10 percent when you fail the same weight three times."],
+      "drills": ["Log every set for four weeks and check progress each Sunday.", "Do 3 x 5 at the same weight and add weight only when all reps are clean."],
+      "mastery": "You can show a log of 8 weeks of steady increases, with squat, bench and deadlift all up by at least 20 percent.",
+      "mistakes": ["Adding weight too fast.", "Skipping the log.", "Ego lifting with poor form."]
+    },
+    {
+      "id": "bracing-breathing", "name": "Bracing and Valsalva", "tier": 2, "requires": ["linear-progression"], "hours": 5,
+      "summary": "Create torso tension by breathing into your belly and bracing against a belt or your own core.",
+      "steps": ["Take a big breath into your belly, not your chest.", "Push your abs out as if bracing for a punch, then hold the air through the rep.", "Practise bracing on the bar at 80 percent before heavy singles.", "Exhale only at lockout or after the rep."],
+      "drills": ["Do 5 sets of 3 bracing drills with an empty bar.", "Do 3 x 3 at 80 percent, holding the brace the whole way."],
+      "mastery": "You can hold a stable brace through a heavy set of 3 with no rounding or visible loss of tension.",
+      "mistakes": ["Breathing into the chest.", "Letting the air out mid-rep.", "Bracing only the belly and not the back."]
+    },
+    {
+      "id": "squat-technique-refined", "name": "Squat Technique Refined", "tier": 2, "requires": ["bracing-breathing"], "hours": 12,
+      "summary": "Fine-tune bar position, stance, depth and the way you leave the hole.",
+      "steps": ["Test high bar and low bar positions to see which suits your levers.", "Set your stance width and toe angle so the knees track naturally.", "Practise pause squats for 2 seconds at the bottom to build control.", "Film from the side at 80 percent of your max to check depth."],
+      "drills": ["Do 4 x 5 pause squats at 70 percent.", "Do 5 x 3 tempo squats with a 3 second descent."],
+      "mastery": "You can squat 1.25 x body weight for 5 reps to full depth with consistent bar path.",
+      "mistakes": ["Changing stance every session.", "Letting your hips shoot up first.", "Looking up and extending the neck."]
+    },
+    {
+      "id": "bench-technique-refined", "name": "Bench Technique Refined", "tier": 2, "requires": ["bracing-breathing"], "hours": 12,
+      "summary": "Build a strong arch, leg drive and bar path.",
+      "steps": ["Create a moderate upper-back arch with your shoulder blades locked.", "Drive your legs into the floor on the press, as if pushing yourself up the bench.", "Find a bar path that lowers to the lower chest and presses back toward the shoulders.", "Pause each rep on the chest to match competition standards."],
+      "drills": ["Do 5 x 3 paused bench at 75 percent.", "Do 3 x 10 dumbbell rows to balance the pressing."],
+      "mastery": "You can bench 1 x body weight for 3 paused reps with the feet quiet and the bar path consistent.",
+      "mistakes": ["Losing leg drive at lockout.", "Letting the wrists bend back.", "Pressing straight up instead of back."]
+    },
+    {
+      "id": "deadlift-variations", "name": "Deadlift Style and Variations", "tier": 2, "requires": ["bracing-breathing"], "hours": 12,
+      "summary": "Choose conventional or sumo and strengthen weak points with variations.",
+      "steps": ["Try conventional and sumo with the same weight and see which feels stronger.", "Keep your lats engaged to keep the bar against you.", "Use deficit deadlifts for weakness off the floor and block pulls for lockout.", "Pull the slack out of the bar before the lift begins."],
+      "drills": ["Do 4 x 3 deficit deadlifts at 65 percent.", "Do 3 x 5 block pulls at 85 percent."],
+      "mastery": "You can deadlift 1.75 x body weight for a single with a tight back and a clean lockout.",
+      "mistakes": ["Jerking the bar.", "Hitching at lockout.", "Letting the hips rise first."]
+    },
+    {
+      "id": "accessory-training", "name": "Accessory Training", "tier": 2, "requires": ["linear-progression"], "hours": 15,
+      "summary": "Add targeted exercises to fix weak points and build muscle.",
+      "steps": ["Add rows, pull-ups and face pulls for upper-back strength.", "Use triceps work and overhead press for bench support.", "Use leg press, lunges and hamstring curls for leg volume.", "Pick 3 to 5 accessories per session in 3 sets of 8 to 12."],
+      "drills": ["Do 4 x 10 barbell rows per week.", "Do 3 x 12 triceps pushdowns after benching."],
+      "mastery": "You can follow a written accessory plan that targets your weakest lift and show progress over 6 weeks.",
+      "mistakes": ["Doing too many exercises.", "Choosing exercises that do not match weak points.", "Training accessories to failure every set."]
+    },
+    {
+      "id": "periodisation", "name": "Periodisation", "tier": 3, "requires": ["squat-technique-refined", "bench-technique-refined", "deadlift-variations", "accessory-training"], "hours": 25,
+      "summary": "Organise training into blocks to build strength and peak without stalling.",
+      "steps": ["Learn the basics of linear, block and daily undulating periodisation.", "Plan a 12 week block with accumulation, intensification and peaking phases.", "Use RPE or percentages to manage heavy days.", "Schedule a deload week every 4 to 6 weeks."],
+      "drills": ["Run a 4 week block at 70 to 80 percent for sets of 5.", "Test an RPE 8 single on each lift."],
+      "mastery": "You can write a 12 week plan and complete it with at least 90 percent of planned sessions and a new rep max.",
+      "mistakes": ["Always training at 100 percent.", "Skipping deloads.", "Changing the programme every two weeks."]
+    },
+    {
+      "id": "rpe-autoregulation", "name": "RPE and Autoregulation", "tier": 3, "requires": ["periodisation"], "hours": 10,
+      "summary": "Adjust weights to how you feel using rate of perceived exertion.",
+      "steps": ["Learn RPE: 10 is no reps left, 8 means two reps in reserve.", "Calibrate using sets taken to near failure with a spotter.", "Choose top-set weights at RPE 8 and back-off sets at 10 percent less.", "Record your RPE for each lift to see trends."],
+      "drills": ["Do 3 sets of 3 at RPE 8 for each lift.", "Do 2 back-off sets of 5 at 10 percent less than the top set."],
+      "mastery": "Your self-rated RPE matches reps in reserve within one rep on 8 out of 10 working sets.",
+      "mistakes": ["Reading RPE as how tired you feel.", "Calling every set RPE 10.", "Ignoring bad sleep days."]
+    },
+    {
+      "id": "equipment-belt-shoes", "name": "Belt, Sleeves and Shoes", "tier": 3, "requires": ["periodisation"], "hours": 6,
+      "summary": "Use supportive gear sensibly and know competition equipment rules.",
+      "steps": ["Use a lever or prong belt on heavy sets, tightening it so you can push your belly against it.", "Wear flat shoes for deadlift and raised heel shoes for squat if they suit you.", "Check federation rules for sleeves, wraps, singlets and suits.", "Practise with competition gear in training before the meet."],
+      "drills": ["Do 3 sets of 3 at 85 percent with and without a belt to feel the difference.", "Do a full practice session in meet gear."],
+      "mastery": "You can lift a heavy single with a belt that adds at least 5 percent to your lift and know your federation's equipment rules.",
+      "mistakes": ["Using the belt as a crutch for every warm-up.", "Buying gear before learning technique.", "Wearing banned equipment at a meet."]
+    },
+    {
+      "id": "injury-management", "name": "Injury Prevention and Recovery", "tier": 3, "requires": ["periodisation"], "hours": 10,
+      "summary": "Recognise warning signs, manage soreness and keep training through niggles.",
+      "steps": ["Warm up with mobility drills and gradual loading.", "Tell muscle soreness apart from sharp or joint pain.", "Reduce load or swap variations when something hurts.", "Get a physiotherapist's assessment for pain lasting over two weeks."],
+      "drills": ["Do a 10 minute mobility routine before each session for four weeks.", "Track sleep and soreness in a log."],
+      "mastery": "You can show a plan to work around a minor injury while maintaining training volume at 70 percent.",
+      "mistakes": ["Training through sharp pain.", "Skipping warm-ups.", "Ignoring poor sleep."]
+    },
+    {
+      "id": "meet-prep", "name": "Competition Prep and Attempts", "tier": 4, "requires": ["periodisation", "equipment-belt-shoes"], "hours": 25,
+      "summary": "Peak for a meet by choosing attempts and practising commands.",
+      "steps": ["Pick a federation, read its rulebook and register for a local meet.", "Plan 9 attempts: openers you can hit for a triple, second at 95 percent, third at a PR.", "Practise the commands: squat, press and rack, and the deadlift down signal.", "Peak with 8 to 12 weeks of structured training and a taper."],
+      "drills": ["Do a mock meet in the gym with all nine attempts.", "Rehearse the squat, bench and deadlift commands with a partner."],
+      "mastery": "You can run a full mock meet and make at least 8 of 9 attempts with clean technique.",
+      "mistakes": ["Opening too heavy.", "Skipping the rulebook.", "Trying new gear on meet day."]
+    },
+    {
+      "id": "first-meet", "name": "Your First Meet", "tier": 4, "requires": ["meet-prep"], "hours": 20,
+      "summary": "Compete on the platform, manage nerves and weigh-in, and learn from the day.",
+      "steps": ["Plan weigh-in and water intake early and do not cut hard on a first meet.", "Warm up with a timed schedule to match your flight.", "Use a handler to help with attempt selection.", "Record your results and review them afterwards."],
+      "drills": ["Run a warm-up timing drill for 90 minutes.", "Do 3 practice sessions at the same time of day as the meet."],
+      "mastery": "You can complete a sanctioned meet with at least 6 of 9 good lifts and a total you can record.",
+      "mistakes": ["Cutting weight too aggressively.", "Missing the weigh-in window.", "Changing attempts out of nerves."]
+    },
+    {
+      "id": "advanced-programming", "name": "Advanced Programming and Peaking", "tier": 4, "requires": ["rpe-autoregulation", "meet-prep"], "hours": 30,
+      "summary": "Design multi-cycle plans, specific weak-point blocks and peaks.",
+      "steps": ["Plan an annual cycle with hypertrophy, strength and peaking blocks.", "Choose specialised variations such as pin presses or pause squats for your weak points.", "Use fatigue management and taper to peak at the right week.", "Review each cycle with notes on what worked."],
+      "drills": ["Plan a 16 week cycle with a clear peak week.", "Do a 3 week taper with volume down by 40 percent."],
+      "mastery": "You can show a plan and result where your total increased in consecutive meets using your own programming.",
+      "mistakes": ["Peaking too often.", "Ignoring recovery between cycles.", "Copying an elite programme."]
+    },
+    {
+      "id": "coaching-lifters", "name": "Coaching and Judging", "tier": 5, "requires": ["advanced-programming", "first-meet"], "hours": 60,
+      "summary": "Coach other lifters or qualify as a referee for your federation.",
+      "steps": ["Coach a beginner through their first 12 weeks, focusing on technique cues.", "Learn the rulebook in detail and shadow a referee at a meet.", "Take your federation's referee exam if available.", "Give clear cues: one cue at a time, with video feedback."],
+      "drills": ["Coach 3 beginners for 12 weeks.", "Referee two local meets under supervision."],
+      "mastery": "You can coach a lifter from novice to a first meet, or pass a national referee qualification.",
+      "mistakes": ["Overloading with cues.", "Imposing your technique on every lifter.", "Judging without knowing the rulebook."]
+    },
+    {
+      "id": "elite-total", "name": "Elite Totals and National Competition", "tier": 5, "requires": ["advanced-programming", "first-meet"], "hours": 200,
+      "summary": "Compete at national or international level with qualifying totals.",
+      "steps": ["Study qualifying standards for national and international meets.", "Train 4 to 5 days per week with periodised blocks.", "Manage weight class, recovery and travel for meets.", "Work with a coach to select attempts in high-pressure meets."],
+      "drills": ["Hit competition-level totals in training twice per cycle.", "Run a full dress rehearsal two weeks before the meet."],
+      "mastery": "You can post a total that qualifies you for a national championship in your class.",
+      "mistakes": ["Neglecting recovery.", "Ignoring anti-doping rules and testing.", "Chasing totals at the cost of health."]
+    }
+  ]
+}

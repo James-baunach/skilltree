@@ -1,0 +1,157 @@
+{
+  "hobby": "go",
+  "nodes": [
+    {
+      "id": "rules-and-capture", "name": "Rules, Liberties and Capture", "tier": 1, "requires": [], "hours": 2, "partyTrick": 10,
+      "summary": "Learn how stones are placed on intersections, how liberties work and how surrounded stones are captured, the foundation of everything else.",
+      "steps": ["Play on a 9 by 9 board: Black moves first, players alternate placing one stone on an empty intersection, and stones never move once placed.", "Count liberties, the empty points directly adjacent to a stone or connected group, and capture a group by removing its last liberty.", "Learn that suicide, a move that removes your own last liberty without capturing, is illegal in most rule sets.", "Play ten quick games against a beginner bot or a friend, focusing only on capturing stones."],
+      "drills": ["Do 20 capture problems from a free beginner app, each solved in under 30 seconds.", "Play five 9 by 9 capture games where the first player to capture three stones wins."],
+      "mastery": "You can count the liberties of any group on a board in under 5 seconds and play a legal game on 9 by 9 without a rules mistake.",
+      "mistakes": ["Forgetting that diagonally adjacent stones do not share liberties.", "Playing a move that removes your own last liberty.", "Ignoring your own groups while chasing a capture."]
+    },
+    {
+      "id": "ko-and-eyes", "name": "Ko, Eyes and Living Groups", "tier": 1, "requires": ["rules-and-capture"], "hours": 3,
+      "summary": "A group with two separate eyes cannot be captured, and the ko rule stops endless repetition, so these ideas define life and death.",
+      "steps": ["Study the ko shape, where one stone can be captured and recaptured, and learn that you cannot retake immediately but must play elsewhere first.", "Learn that a group with two real eyes, two separate empty points inside it, can never be captured.", "Recognise false eyes where a diagonal point is filled by the opponent, which can be broken.", "Practise making two eyes with small groups in the corner or along the edge."],
+      "drills": ["Solve 30 beginner life-and-death problems, noting for each whether the group lives, dies or is in ko.", "Make a living group with two eyes in a 5 by 5 corner area in a practice game, three times in a row."],
+      "mastery": "You can look at a small corner group and say correctly whether it has two eyes, one eye or a false eye, and explain why within 15 seconds.",
+      "mistakes": ["Recapturing a ko immediately, which is illegal.", "Thinking one big empty space always equals two eyes.", "Filling in your own eye space and killing your own group."]
+    },
+    {
+      "id": "scoring-and-territory", "name": "Scoring and Territory", "tier": 1, "requires": ["rules-and-capture"], "hours": 2,
+      "summary": "Go is won by controlling more of the board, so learn how territory, area and komi are counted at the end of the game.",
+      "steps": ["Learn the idea of territory: empty points surrounded by one colour at game end.", "Understand Japanese scoring, territory plus captured stones, versus Chinese area scoring, stones plus territory.", "Learn komi, the compensation for White moving second, usually 6.5 or 7.5 points so that draws are impossible.", "Pass when no profitable moves remain and agree on dead stones before counting."],
+      "drills": ["Count five finished 9 by 9 positions using both area and territory scoring, and check the result.", "Play three games to the end and score each carefully with a partner."],
+      "mastery": "You can score a finished 9 by 9 game correctly under both scoring methods in under three minutes.",
+      "mistakes": ["Counting dead stones as live territory.", "Forgetting komi when deciding the winner.", "Mixing up territory scoring with area scoring."]
+    },
+    {
+      "id": "basic-shape-and-connection", "name": "Basic Shape, Connection and Cutting", "tier": 1, "requires": ["ko-and-eyes"], "hours": 4,
+      "summary": "Good shape keeps your stones strong and connected, while bad shape gives your opponent chances to cut and capture.",
+      "steps": ["Learn the solid connection, the hane, the diagonal, the bamboo joint and the one-point jump as shapes that stay connected.", "Recognise the empty triangle as inefficient shape, and avoid piling stones in ugly clumps.", "Practise cutting points: look for diagonal weaknesses between enemy stones and exploit them.", "Review your games and mark every stone that was cut or nearly cut."],
+      "drills": ["Study 20 shape problems from a book or app and name the correct connection in each.", "Play three 9 by 9 games where your only goal is to leave no cutting points in your formation."],
+      "mastery": "You can play a 9 by 9 game in which your opponent finds no cut against your stones, and name three solid shapes from memory.",
+      "mistakes": ["Playing the empty triangle instead of a more efficient shape.", "Leaving cutting points because the stones look close enough.", "Connecting when a cut would be harmless, wasting a move."]
+    },
+    {
+      "id": "ladders-and-nets", "name": "Ladders, Nets and Capturing Tactics", "tier": 1, "requires": ["ko-and-eyes"], "hours": 3,
+      "summary": "Ladders and nets are the first tactical tools for chasing and trapping stones, and every player must read them reliably.",
+      "steps": ["Learn the ladder, a diagonal chase where a stone in atari keeps running with one liberty, and how a stone on its path breaks it.", "Learn the net, or geta, which captures a stone loosely without chasing it.", "Learn the snapback, where you sacrifice a stone to capture a bigger group immediately after.", "Read each tactic move by move before playing it, and check the whole ladder path for stones."],
+      "drills": ["Solve 25 ladder and net problems, reading the full sequence in your head before clicking.", "Set up a ladder on a board, add a ladder breaker and test whether it works."],
+      "mastery": "You can read a ladder across a half-board with and without a breaker and decide correctly in under 20 seconds.",
+      "mistakes": ["Starting a ladder without checking the far end of its path.", "Chasing a stone that can escape with a breaker stone.", "Missing the snapback after a greedy capture."]
+    },
+    {
+      "id": "opening-principles", "name": "Opening Principles and Corners First", "tier": 2, "requires": ["basic-shape-and-connection", "scoring-and-territory"], "hours": 5,
+      "summary": "In the opening, corners are most efficient to claim, then sides, then the centre, and basic joseki shapes guide the corner fights.",
+      "steps": ["Play the 4-4 star point and 3-4 komoku on the corners of a 19 by 19 board and learn what each aims for.", "Learn the order of value: corners, then sides, then the centre, because fewer stones are needed to secure corners.", "Learn the approach, the pincer and the enclosure, which are the basic ways to expand around a corner.", "Learn three or four simple corner patterns, joseki, and the reason behind each move rather than memorising shapes blindly."],
+      "drills": ["Play ten 13 by 13 games using corners first and review the first 20 moves of each.", "Write down five opening shapes and the purpose of every move in them."],
+      "mastery": "You can play the first 30 moves of a 19 by 19 game with sensible corner and side shapes and explain the purpose of each move.",
+      "mistakes": ["Playing in the centre too early before corners are claimed.", "Memorising joseki without understanding the reasons.", "Responding to every approach move even when a bigger point is available."]
+    },
+    {
+      "id": "life-and-death-basics", "name": "Life and Death Basics", "tier": 2, "requires": ["ko-and-eyes", "ladders-and-nets"], "hours": 8,
+      "summary": "Reading whether a group lives or dies is the single most useful skill in Go, and regular practice improves it fastest.",
+      "steps": ["Learn the vital point of common eye shapes: three in a row, bent three, four in a row, bulky five and rabbity six.", "Practise the key moves, such as the throw-in, the placement at the vital point and the squeeze.", "Solve problems by reading every candidate move and every response until the sequence ends.", "Review failures by finding the move you missed in the solution, and re-solve the problem a week later."],
+      "drills": ["Solve 10 life-and-death problems a day for two weeks, tracking accuracy in a notebook.", "Memorise the vital points of the six standard eye shapes and test yourself with a partner."],
+      "mastery": "You can solve 80 percent of 15 kyu to 10 kyu life-and-death problems within a minute each.",
+      "mistakes": ["Playing the first plausible move without checking the opponent's best reply.", "Playing on the outside when the vital point is inside.", "Not reading ko fights through to the end."]
+    },
+    {
+      "id": "invasions-and-reductions", "name": "Territory, Invasion and Reduction", "tier": 2, "requires": ["opening-principles", "life-and-death-basics"], "hours": 6,
+      "summary": "Mid-game is about balancing your own territory and limiting your opponent's, using invasions and reductions at the right moment.",
+      "steps": ["Learn when an invasion of a large open area can live or at least gain profit, by looking for weak boundaries.", "Learn the shoulder hit and other light reductions that erode territory without committing to a fight.", "Estimate the territory count at move 100 by counting both sides roughly.", "Choose whether to invade or reduce based on the score, not on how brave you feel."],
+      "drills": ["Review three of your games and mark every invasion, noting if it lived and what it gained.", "Do 15 reduction problems from a strategy book or app and explain the key move for each."],
+      "mastery": "You can estimate the score within 10 points at move 100 and pick a reduction or invasion that actually changes the result.",
+      "mistakes": ["Invading when you are already ahead and creating needless risk.", "Reducing too shallowly so it gives the opponent sente.", "Ignoring your own weaknesses while attacking."]
+    },
+    {
+      "id": "tesuji-and-tactics", "name": "Tesuji and Tactical Reading", "tier": 2, "requires": ["life-and-death-basics", "basic-shape-and-connection"], "hours": 7,
+      "summary": "Tesuji are the clever, precise moves that win fights, such as the crane's nest, the double atari and the clamp.",
+      "steps": ["Learn named tesuji: the throw-in, the wedge, the clamp, the crane's nest and the squeeze.", "Practise reading three to five moves ahead and visualising the board without touching the stones.", "Use a timer so that you read first and move second, building steady habits.", "Replay professional game fights and try to find the tesuji before the next move is shown."],
+      "drills": ["Solve 20 tesuji problems daily for ten days, and log those you got wrong.", "Pause three pro games at a fight and guess the move, scoring how often you matched the pro."],
+      "mastery": "You can solve 70 percent of 10 kyu to 5 kyu tesuji problems in under 45 seconds each.",
+      "mistakes": ["Reading only your own moves and not your opponent's best reply.", "Using a clever move where a simple one is better.", "Giving up on reading after one or two moves."]
+    },
+    {
+      "id": "online-play-and-handicap", "name": "Playing Online and Handicap Games", "tier": 2, "requires": ["opening-principles", "scoring-and-territory"], "hours": 10,
+      "summary": "Regular games against varied opponents on servers like OGS or KGS give rank-based improvement, and handicap stones keep games fair.",
+      "steps": ["Create an account on an online Go server and play rated 19 by 19 games with a time setting of 15 to 30 minutes.", "Learn handicap placement: stones placed on star points for the weaker player, with White moving first after.", "Play at least three games a week and note your result after each.", "Use the server's review tools, including an AI review, to see your biggest mistakes after each game."],
+      "drills": ["Play 20 rated games over four weeks and record the number of wins in each rank band.", "Play two handicap games as White against a weaker player and focus on punishing overplays."],
+      "mastery": "You hold a stable online rank for 20 games, with a rating that no longer swings by more than one stone.",
+      "mistakes": ["Playing many fast games without reviewing any.", "Accepting an even game against a much stronger player and learning little.", "Resigning too early when the opponent's lead is not decisive."]
+    },
+    {
+      "id": "joseki-and-fuseki", "name": "Joseki and Whole-Board Fuseki", "tier": 3, "requires": ["opening-principles", "tesuji-and-tactics"], "hours": 12,
+      "summary": "Joseki are balanced corner sequences, and fuseki is the whole-board opening plan that decides how those corners combine.",
+      "steps": ["Learn a dozen common joseki, such as the small knight approach and the 3-3 invasion, with the reason behind each move.", "Study how stones in one corner change the best joseki in the next, for example when a ladder is involved.", "Practise fuseki on 19 by 19 with plans such as the Chinese opening, the sanrensei and the Kobayashi.", "Review each game's first 50 moves and compare them with strong amateur or professional games."],
+      "drills": ["Replay ten professional openings from memory and explain each of the first 15 moves aloud.", "Play five games using one fuseki style on purpose and note which plans worked."],
+      "mastery": "You can play a full opening on 19 by 19, change your corner patterns depending on the board, and justify each choice.",
+      "mistakes": ["Playing a joseki move by move even when a ladder breaks it.", "Treating corners separately and ignoring the whole board.", "Switching styles after each loss without understanding why."]
+    },
+    {
+      "id": "reading-and-visualisation", "name": "Deep Reading and Visualisation", "tier": 3, "requires": ["tesuji-and-tactics", "life-and-death-basics"], "hours": 15,
+      "summary": "Strong players read long, accurate sequences in their heads, and a systematic reading routine makes your analysis reliable.",
+      "steps": ["Use a structured routine: list candidate moves, read each to a stable outcome, compare results and then choose.", "Practise reading problems without touching the board, then check the answer, building a mental image of positions.", "Learn to count liberties in semeai, capturing races, by listing liberties and eyes for each group.", "Use a timer to build the habit of reading to a stable result before every key move."],
+      "drills": ["Solve 10 problems rated 5 kyu to 1 dan daily with no board for two weeks.", "Do 8 semeai problems, writing the liberty count for each side before reading moves."],
+      "mastery": "You can read a 10-move sequence without a board and correctly decide the result of a capturing race with two shared liberties.",
+      "mistakes": ["Reading one branch deeply and ignoring the other candidates.", "Miscounting liberties in a race by forgetting shared liberties.", "Moving before the read is finished."]
+    },
+    {
+      "id": "attack-and-defence", "name": "Attack, Defence and Sabaki", "tier": 3, "requires": ["invasions-and-reductions", "reading-and-visualisation"], "hours": 12,
+      "summary": "Strong middle-game play attacks weak groups to gain profit rather than killing them, and uses light shape to escape pressure.",
+      "steps": ["Learn to attack by aiming at a weak group and building walls or territory as it runs, not by trying to capture it outright.", "Learn sabaki, light and flexible moves such as the shoulder hit, the attachment and the sacrifice, to settle a group under attack.", "Identify your weak groups every 20 moves and decide whether to strengthen them or sacrifice them.", "Review games and mark where an attack could have gained more than it did."],
+      "drills": ["Replay three of your games from the middle game and find the weakest group of each side.", "Play five games where you aim to profit from an attack rather than to kill."],
+      "mastery": "You can launch an attack on a weak group that gains at least 15 points of profit elsewhere on the board in a typical game.",
+      "mistakes": ["Chasing a group to the death when it can live easily.", "Defending heavily when a light sacrifice is better.", "Attacking without checking your own weak spots."]
+    },
+    {
+      "id": "endgame-yose", "name": "Endgame and Yose Calculation", "tier": 3, "requires": ["scoring-and-territory", "attack-and-defence"], "hours": 10,
+      "summary": "Endgame, or yose, can decide close games, and accurate counting of each move's value gives you a reliable edge.",
+      "steps": ["Learn to calculate the value of a gote or sente endgame move as the points gained for each side.", "Learn the order: play the biggest double-sente and sente moves first, then the largest gote moves.", "Learn about tedomari, the last move, and the hane at the head of two stones.", "Practise endgame problems that ask for the best move and the exact point difference."],
+      "drills": ["Solve 20 endgame value problems and check each count against the solution.", "Play out ten finished positions from your own games and find an extra point you missed."],
+      "mastery": "You can rank three endgame moves by value in under a minute and correctly choose the biggest each time.",
+      "mistakes": ["Playing small gote moves while a bigger sente move remains.", "Ignoring the endgame until the board looks full.", "Miscounting the value of a ko in the endgame."]
+    },
+    {
+      "id": "ai-review-and-study", "name": "AI Review and Structured Study", "tier": 4, "requires": ["joseki-and-fuseki", "endgame-yose"], "hours": 20,
+      "summary": "Modern AI such as KataGo shows precise win rates and best moves, and used well it sharpens your judgement far faster than games alone.",
+      "steps": ["Install KataGo with a GUI such as Lizzie or Sabaki, or use an online review feature, and review each serious game.", "Mark moves that lose more than 5 percent win rate, then work out why AI prefers a different move.", "Study AI joseki variations and shapes, checking which old patterns are now disfavoured.", "Keep a mistake journal with categories, such as reading, shape, direction and endgame, and look for recurring ones."],
+      "drills": ["Review 20 of your games with AI and tally the biggest mistakes by category.", "Re-solve every position where you lost more than 10 percent win rate, a week after the review."],
+      "mastery": "You can review a game in 30 minutes, identify your three biggest turning-point mistakes and explain the better alternatives without the engine.",
+      "mistakes": ["Copying AI moves without understanding the reasoning behind them.", "Reviewing only lost games and ignoring what you did well.", "Over-relying on win percentage and neglecting human style."]
+    },
+    {
+      "id": "tournament-play", "name": "Tournament Play and Time Management", "tier": 4, "requires": ["online-play-and-handicap", "reading-and-visualisation", "endgame-yose"], "hours": 25,
+      "summary": "Playing in rated tournaments tests your concentration, time control and temperament under real conditions.",
+      "steps": ["Enter a local or national club tournament, such as one run by your national Go association, and learn the rules and time control used.", "Practise byo-yomi and Fischer time controls so you can pace the opening, middle game and endgame.", "Record your games by hand with a game sheet, and review each one the same day.", "Build a routine for tournament days: sleep, food, warm-up problems and a calm break between rounds."],
+      "drills": ["Play a four-round event and write a short report on time used in each phase.", "Play five games with a 30-minute plus byo-yomi clock and aim to never drop into last period before move 150."],
+      "mastery": "You complete a full tournament with no time losses and a result within one stone of your online rank.",
+      "mistakes": ["Burning time in the opening and rushing the endgame.", "Not recording the game, so you cannot review it.", "Letting a loss in round one affect the next games."]
+    },
+    {
+      "id": "pro-game-study", "name": "Studying Professional Games and Joseki Theory", "tier": 4, "requires": ["joseki-and-fuseki", "ai-review-and-study"], "hours": 25,
+      "summary": "Studying master games builds judgement of the whole board, and learning why professionals choose moves trains deeper strategic thinking.",
+      "steps": ["Replay complete games by players such as Go Seigen, Lee Sedol or Shin Jinseo with commentary, predicting each move before it is shown.", "Compare the commentary with an AI evaluation and note where they disagree.", "Study joseki theory from books such as the Dictionary of Basic Joseki series or online resources and learn the key branch points.", "Choose one professional style, such as sanrensei or the Chinese opening, and apply it in your own games."],
+      "drills": ["Replay 10 professional games over 10 weeks, guessing each move and logging accuracy.", "Pick a joseki and write a one-page summary of the variations and the reasons for each branch."],
+      "mastery": "You can predict a professional's next move correctly in 30 percent of positions in a game and explain the idea behind the moves.",
+      "mistakes": ["Only skimming the game without trying to predict moves.", "Copying a pro's opening without matching their fighting skills.", "Skipping the commentary that explains the intentions."]
+    },
+    {
+      "id": "dan-level-and-teaching", "name": "Dan Level Play and Teaching Others", "tier": 5, "requires": ["tournament-play", "pro-game-study"], "hours": 60,
+      "summary": "Reaching amateur dan rank means reliable reading, balanced strategy and calm play, and teaching others consolidates all of it.",
+      "steps": ["Aim for a stable 1 dan or higher on a major server and in tournaments, and learn the ranking system used by your national association.", "Teach beginners at a club or school, starting with the rules and 9 by 9 games, and review their games with them.", "Give game commentary on your own or strong players' games in writing or video, explaining the plan behind each phase.", "Work on specific weaknesses identified by AI and tournament reports, rotating through reading, endgame and strategy blocks."],
+      "drills": ["Teach eight beginner sessions of 60 minutes each and track how many learners can play a full 9 by 9 game by the end.", "Write a 2,000 word commentary on one of your tournament wins, with variations and mistakes."],
+      "mastery": "You hold a stable 1 dan or stronger rank over 50 rated games and can teach a beginner to play a complete 9 by 9 game in a single session.",
+      "mistakes": ["Teaching by showing moves instead of explaining ideas.", "Resting on rank without targeted study of weaknesses.", "Dismissing handicap games, which are a core teaching tool."]
+    },
+    {
+      "id": "go-composition-and-innovation", "name": "Original Study, Problem Composition and Strategy Research", "tier": 5, "requires": ["ai-review-and-study", "dan-level-and-teaching"], "hours": 40,
+      "summary": "At the highest level, you contribute new ideas: composing problems, analysing new openings and sharing research with the community.",
+      "steps": ["Compose original life-and-death or tesuji problems and test them against AI to verify a unique solution.", "Research an unusual opening or joseki branch with AI, play it in 20 games and publish your findings.", "Contribute to the community by writing guides, curating problem sets or giving lectures at a club or congress.", "Study the history and aesthetic of Go, including old masters' games and traditional problem collections such as the Igo Hatsuyoron."],
+      "drills": ["Compose five original problems, test each with a strong engine and ask three players to solve them.", "Play 20 games with a new opening idea and write up a summary of results and the best variations."],
+      "mastery": "You publish a set of original problems or opening analysis that strong players use, and verify every solution with engine analysis.",
+      "mistakes": ["Composing problems with multiple solutions that you did not check.", "Claiming a new opening is good after only a handful of games.", "Ignoring traditional study and the history of the game."]
+    }
+  ]
+}

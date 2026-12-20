@@ -1,0 +1,101 @@
+{
+  "hobby": "vr-creation",
+  "nodes": [
+    {
+      "id": "vr-basics-and-comfort", "name": "VR Basics & Comfort", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Experience a range of VR apps with a critical eye so you know what makes presence strong and what makes people ill.",
+      "steps": ["Set up your headset, guardian boundary and a clear play space of at least 2 by 2 metres.", "Try locomotion styles: teleport, smooth stick movement, and room-scale walking, and note how each feels.", "Take a break every 20 to 30 minutes, and stop at once if you feel nausea or eye strain.", "Write down what felt comfortable or uncomfortable in each app, and why."],
+      "drills": ["Play 10 different experiences for 15 minutes each and rate comfort from 1 to 5.", "Compare the same scene with smooth turning and snap turning and note which you prefer."],
+      "mastery": "You can explain, with examples, three causes of VR discomfort and three design choices that reduce it.",
+      "mistakes": ["Playing in a cluttered room.", "Pushing through nausea.", "Judging VR design only on graphics."]
+    },
+    {
+      "id": "engine-setup", "name": "Engine Setup: Unity or Unreal", "tier": 1, "requires": ["vr-basics-and-comfort"], "hours": 8,
+      "summary": "Install a game engine, configure it for your headset and get a hello-world scene running in VR.",
+      "steps": ["Install Unity with the OpenXR and XR Interaction Toolkit packages, or Unreal with its VR template.", "Set the build target, such as Windows or Android for standalone headsets like Quest.", "Create a scene with a floor, a cube and the XR rig, and enter play mode in the headset.", "Learn the editor basics: hierarchy, inspector, prefabs and the scene view."],
+      "drills": ["Build and run an empty scene on your headset three times, fixing any errors that appear.", "Add 10 objects with different scales and check how each feels at arm's length."],
+      "mastery": "You can start a new project, place an XR rig and run it in your headset in under 20 minutes.",
+      "mistakes": ["Using out-of-date plugins that conflict with each other.", "Forgetting to set the correct build platform.", "Putting the XR rig below the floor."]
+    },
+    {
+      "id": "scale-and-presence", "name": "Scale, Presence & Comfort Design", "tier": 1, "requires": ["engine-setup"], "hours": 8,
+      "summary": "Use real-world scale, steady frame rates and a grounded body to make a space feel believable and comfortable.",
+      "steps": ["Model everything at real scale, with doors about 2 metres high and tables at 0.75 metres.", "Aim for a locked 72 or 90 frames per second, since dropped frames cause discomfort.", "Provide a fixed reference such as a cockpit, nose or floor so the brain has an anchor.", "Test the same scene with three people and ask each how it felt."],
+      "drills": ["Build a one-room scene with accurate scale and check heights against a tape measure.", "Profile the scene and keep draw calls and triangles within your headset's budget."],
+      "mastery": "Three testers rate your room as comfortable and believably sized, and the scene holds its target frame rate.",
+      "mistakes": ["Scaling objects by eye instead of by measurement.", "Ignoring frame rate until late.", "Moving the camera without the player's input."]
+    },
+    {
+      "id": "grab-and-interaction", "name": "Grabbing & Interaction", "tier": 1, "requires": ["engine-setup"], "hours": 12, "partyTrick": 20,
+      "summary": "Let players pick up, throw and use objects with their hands, the core of what makes VR feel physical.",
+      "steps": ["Add grab interactables with colliders and rigidbodies using the XR Interaction Toolkit.", "Tune throw velocity, hand offsets and attach points so objects sit naturally in the palm.", "Add haptic pulses on grab and release, short at 0.1 to 0.2 seconds.", "Build a push button, a lever and a drawer that respond to hand movement."],
+      "drills": ["Make a table with 10 grabbable objects, and test throw, drop and stack behaviour.", "Build one drawer and one lever using physics joints, then test 20 uses each."],
+      "mastery": "Testers can pick up, hand over and throw objects in your scene with no help, and objects never fall through the floor.",
+      "mistakes": ["Giving objects too little mass so they jitter.", "Forgetting two-handed grabbing.", "Using colliders that are bigger than the visible mesh."]
+    },
+    {
+      "id": "locomotion-systems", "name": "Locomotion Systems", "tier": 2, "requires": ["scale-and-presence", "grab-and-interaction"], "hours": 14,
+      "summary": "Implement teleport, smooth movement, snap turning and vignette options so players can pick what suits them.",
+      "steps": ["Add a teleport area with an arc, a valid and invalid indicator, and a fade or blink.", "Implement smooth movement with a speed setting between 1 and 3 metres per second.", "Add snap turn at 30 or 45 degrees, plus a comfort vignette that narrows the view while moving.", "Offer these as options in a settings menu and save the choice."],
+      "drills": ["Build three locomotion modes and test each for 10 minutes with a new user.", "Add a vignette and compare reported discomfort with and without it."],
+      "mastery": "Your scene offers at least three locomotion modes and a vignette setting, and a new user finds a comfortable setup within 5 minutes.",
+      "mistakes": ["Offering only smooth locomotion.", "Letting the player walk through walls.", "Hiding comfort options deep in menus."]
+    },
+    {
+      "id": "spatial-audio", "name": "Spatial Audio", "tier": 2, "requires": ["scale-and-presence"], "hours": 10,
+      "summary": "Use 3D sound that reacts to distance and rooms, which lifts presence more than most visual upgrades.",
+      "steps": ["Use a spatializer plugin such as Steam Audio, Meta XR Audio or the engine's built-in tools.", "Set rolloff curves so sounds fade with distance realistically, and mix at moderate volume.", "Add reverb zones that suit the size of each room, such as a tiled bathroom or a cave.", "Test with headphones and the headset's speakers and check direction cues."],
+      "drills": ["Place 8 sound sources around a room and have a tester point to each with eyes closed.", "Create three reverb zones and compare how each changes the sense of space."],
+      "mastery": "Testers with eyes closed locate at least 7 of 8 placed sounds within about 30 degrees of the true direction.",
+      "mistakes": ["Using stereo music with no spatial cues.", "Setting sounds too loud.", "Leaving reverb the same in every space."]
+    },
+    {
+      "id": "assets-and-optimisation", "name": "Assets & Optimisation", "tier": 2, "requires": ["scale-and-presence"], "hours": 16,
+      "summary": "Create or import 3D models and textures that fit tight performance budgets, especially on standalone headsets.",
+      "steps": ["Model low poly assets in Blender, aiming for under 10k triangles for hero props.", "Use texture atlases, compressed formats and baked lighting to cut draw calls.", "Profile with the engine profiler or OVR Metrics Tool, and check GPU and CPU frame times.", "Use level of detail meshes and occlusion culling in larger scenes."],
+      "drills": ["Reduce a 200k triangle model to under 10k and compare it in headset.", "Profile one scene before and after baking lights, and note the frame time change."],
+      "mastery": "Your scene runs at the headset's native frame rate on standalone hardware, with frame times under 11 ms at 90 Hz.",
+      "mistakes": ["Importing high poly scans directly.", "Using real-time shadows on everything.", "Optimising by guess instead of profiling."]
+    },
+    {
+      "id": "ui-and-onboarding", "name": "VR UI & Onboarding", "tier": 3, "requires": ["locomotion-systems", "spatial-audio"], "hours": 16,
+      "summary": "Design menus, prompts and tutorials for 3D space so new players never feel lost.",
+      "steps": ["Place world-space UI 1 to 2 metres away and about 10 degrees below eye level, never glued to the face.", "Use large buttons, clear contrast and a laser pointer or direct hand poke for input.", "Teach one action at a time with audio, highlights and a short practice area.", "Watch silent playtests and note where players hesitate."],
+      "drills": ["Build a tutorial that teaches grab, throw and teleport in under 3 minutes and test it with 3 new players.", "Redesign one menu until a first-time user selects an option within 10 seconds."],
+      "mastery": "Five new players finish your tutorial without asking for help, and the average time is under 3 minutes.",
+      "mistakes": ["Placing text too close, which causes eye strain.", "Using small UI intended for flat screens.", "Explaining everything before the player can act."]
+    },
+    {
+      "id": "multiplayer-and-social", "name": "Multiplayer & Social VR", "tier": 3, "requires": ["grab-and-interaction", "assets-and-optimisation"], "hours": 24,
+      "summary": "Add networked avatars, voice and shared objects so people can meet and play together.",
+      "steps": ["Use a networking library such as Photon, Netcode for GameObjects or Mirror and sync head and hand positions.", "Add spatial voice chat and a mute and block control for each player.", "Sync grabbed objects with clear ownership transfer to avoid tug-of-war.", "Design personal space bubbles and moderation tools to reduce harassment."],
+      "drills": ["Run a two-player test where each can grab and pass an object 20 times without desync.", "Add a personal space bubble and test it with 3 players."],
+      "mastery": "Four players join a room, talk, hand objects between them and leave without desync or crashes over a 20 minute session.",
+      "mistakes": ["Skipping moderation and safety tools.", "Sending hand data at too high a rate.", "Ignoring latency testing on real networks."]
+    },
+    {
+      "id": "hand-tracking-and-haptics", "name": "Hand Tracking & Haptics", "tier": 3, "requires": ["grab-and-interaction", "ui-and-onboarding"], "hours": 18,
+      "summary": "Support controller-free hand tracking, gestures and richer haptic feedback so interactions work for more players and feel more tactile.",
+      "steps": ["Enable the hand tracking feature in your XR package and map pinch and fist poses to grab actions.", "Design gestures that are easy to detect and hard to trigger by accident, with a short hold time.", "Provide visual feedback, such as a highlighted fingertip, because there is no physical button press.", "Fall back to controllers gracefully, and tune haptic patterns by strength and duration for each event."],
+      "drills": ["Build a scene where 6 objects can be grabbed with pinch gestures, and count missed grabs over 50 tries.", "Create three distinct haptic patterns for tap, hold and impact, and test whether users can tell them apart."],
+      "mastery": "Testers complete a hand-tracked task with under 10 percent failed grabs, and your app switches cleanly between hands and controllers.",
+      "mistakes": ["Using gestures that tire the arms quickly.", "Giving no visual feedback when a pinch registers.", "Making haptic buzzes too long or strong."]
+    },
+    {
+      "id": "playtesting-and-iteration", "name": "Playtesting & Iteration", "tier": 4, "requires": ["ui-and-onboarding", "multiplayer-and-social"], "hours": 30,
+      "summary": "Run structured tests with varied users, track comfort and performance, and iterate on what you learn.",
+      "steps": ["Recruit at least 10 testers with different heights, headset experience and comfort levels.", "Give them a short comfort questionnaire, such as a simplified simulator sickness rating, before and after.", "Record play sessions with the testers' consent and note where they stall or look confused.", "Rank issues by severity, fix the top five, and retest with some of the same people."],
+      "drills": ["Run two test rounds with 5 testers each and compare your comfort scores.", "Fix the top three issues from round one and measure whether they are gone in round two."],
+      "mastery": "Over two rounds, reported discomfort drops and at least 80 percent of testers finish your experience without assistance.",
+      "mistakes": ["Testing only with friends who already know VR.", "Ignoring quiet signs like removing the headset.", "Fixing minor problems before serious ones."]
+    },
+    {
+      "id": "publishing-and-release", "name": "Publishing & Release", "tier": 5, "requires": ["playtesting-and-iteration"], "hours": 60, "partyTrick": 30,
+      "summary": "Ship a finished experience to a store such as App Lab, Quest, Steam or SideQuest, and support it after launch.",
+      "steps": ["Read the store's technical requirements, content rules and age rating process before you finish.", "Prepare a store page with a trailer, screenshots, a clear description and a privacy policy.", "Submit the build, handle review feedback and fix any failed technical checks.", "Monitor reviews and crash reports, and publish updates within the first month."],
+      "drills": ["Pass a store's technical checklist on a test build before the final submission.", "Record a 60 second trailer that shows in-headset footage, and test it on 5 viewers."],
+      "mastery": "Your experience is live on a public store, has passed review, and has received at least one update based on player feedback.",
+      "mistakes": ["Leaving the privacy policy until last.", "Using a trailer that shows flat footage only.", "Ignoring crash reports after launch."]
+    }
+  ]
+}

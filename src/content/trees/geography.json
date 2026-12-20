@@ -1,0 +1,117 @@
+{
+  "hobby": "geography",
+  "nodes": [
+    {
+      "id": "map-basics", "name": "Reading a Map", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand latitude, longitude, scale, projections and legends, the tools you need before memorising anything on a map.",
+      "steps": ["Learn the equator, prime meridian, tropics and polar circles, and what a degree of latitude means in kilometres.", "Practise reading coordinates by finding five cities from latitude and longitude on an atlas.", "Compare the Mercator and Robinson projections and note which regions each one distorts.", "Use a map scale bar to measure the distance between two cities."],
+      "drills": ["Locate 10 cities from coordinates in 10 minutes.", "Estimate distances between 5 city pairs using the scale, then check against an online tool."],
+      "mastery": "You find any city within about 5 degrees from its coordinates and explain why Greenland looks too large on a Mercator map.",
+      "mistakes": ["Mixing up latitude and longitude.", "Trusting Mercator sizes.", "Ignoring the scale bar."]
+    },
+    {
+      "id": "continents-oceans", "name": "Continents and Oceans", "tier": 1, "requires": ["map-basics"], "hours": 3,
+      "summary": "Fix the big picture first: seven continents, five oceans, major seas and the largest islands, deserts and mountain ranges.",
+      "steps": ["Label a blank world map with the seven continents and five oceans, then check and repeat.", "Add major seas such as the Mediterranean, Caribbean, Caspian, Bering and South China Sea.", "Add the largest islands: Greenland, New Guinea, Borneo, Madagascar and Baffin.", "Place the main mountain ranges and deserts such as the Andes, Himalayas, Sahara and Gobi."],
+      "drills": ["Fill a blank world map with 30 features in 10 minutes.", "Repeat the same map on three different days until you make 0 errors."],
+      "mastery": "You label 30 major physical features on a blank world map in 10 minutes with at most 2 errors.",
+      "mistakes": ["Confusing the Atlantic and Pacific edges.", "Forgetting the Arctic and Southern Oceans.", "Placing Madagascar on the wrong side of Africa."]
+    },
+    {
+      "id": "europe-countries", "name": "Countries of Europe", "tier": 1, "requires": ["continents-oceans"], "hours": 6,
+      "summary": "Learn all 44 to 50 European countries, their capitals and where they sit, including the small states and the Balkans.",
+      "steps": ["Start with western Europe: France, Spain, Portugal, Germany, Italy and the Benelux countries.", "Add Scandinavia and the Baltic states, then the central group of Poland, Czechia, Slovakia, Hungary and Austria.", "Learn the Balkans carefully, including Serbia, North Macedonia, Kosovo and Montenegro, with capitals.", "Finish with microstates such as Andorra, Monaco, Liechtenstein, San Marino and Malta."],
+      "drills": ["Use an online quiz to place 20 countries per session across 5 sessions.", "Recite capitals for 30 countries in 5 minutes."],
+      "mastery": "You name and place every European country on a blank map and give the capital for at least 40 of them in 15 minutes.",
+      "mistakes": ["Mixing up Slovakia and Slovenia.", "Forgetting Moldova, Belarus and Luxembourg.", "Using out of date names such as Macedonia or Czech Republic only."]
+    },
+    {
+      "id": "africa-countries", "name": "Countries of Africa", "tier": 2, "requires": ["continents-oceans"], "hours": 7,
+      "summary": "Learn Africa's 54 countries by region, plus capitals, which are often the hardest part of any geography quiz.",
+      "steps": ["Learn North Africa first: Morocco, Algeria, Tunisia, Libya, Egypt and Sudan.", "Learn West Africa as a block, from Senegal to Nigeria, and note small coastal states such as Togo and Benin.", "Learn Central, East and Southern Africa in turn, using rivers and lakes as landmarks.", "Add capitals in groups of 10, and note recent changes such as Eswatini."],
+      "drills": ["Place 15 African countries per session on a blank map for 4 sessions.", "Do a timed quiz of 54 countries and aim to beat your score each week."],
+      "mastery": "You identify all 54 African countries on a blank map in under 12 minutes, with capitals for at least 45.",
+      "mistakes": ["Mixing up the two Congos.", "Confusing Niger and Nigeria.", "Treating Africa as a single place instead of regions."]
+    },
+    {
+      "id": "asia-countries", "name": "Countries of Asia", "tier": 2, "requires": ["continents-oceans"], "hours": 8,
+      "summary": "Cover the Middle East, Central Asia, South, Southeast and East Asia, a huge region with many easy-to-confuse neighbours.",
+      "steps": ["Learn the Middle East, including Gulf states, then Iran, Iraq, Turkey and the Caucasus countries.", "Learn the five Central Asian countries ending in stan and their capitals.", "Learn South and Southeast Asia, including island countries such as Indonesia and the Philippines.", "Finish with East Asia: China, Japan, the two Koreas, Mongolia and Taiwan."],
+      "drills": ["Place 15 Asian countries per session for 5 sessions.", "Learn the Gulf states in order along the coast and recite them in 30 seconds."],
+      "mastery": "You place all 48 Asian countries on a blank map in 15 minutes with capitals for at least 40.",
+      "mistakes": ["Mixing up Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan.", "Forgetting Brunei and Timor-Leste.", "Confusing Georgia the country with Georgia the US state."]
+    },
+    {
+      "id": "americas-oceania", "name": "Americas and Oceania", "tier": 2, "requires": ["continents-oceans"], "hours": 7,
+      "summary": "Complete the world map with North, Central and South America, the Caribbean and the Pacific island nations.",
+      "steps": ["Learn the seven Central American countries in order from Guatemala to Panama.", "Place all South American countries and capitals, noting Bolivia and Paraguay as landlocked.", "Learn the Caribbean island states group by group, such as the Greater and Lesser Antilles.", "Learn the Pacific countries including Fiji, Samoa, Tonga, Vanuatu and Papua New Guinea."],
+      "drills": ["Do a timed blank map quiz for the Americas, aiming for under 8 minutes.", "Learn 5 Caribbean states per session over 4 sessions."],
+      "mastery": "You place every country in the Americas and Oceania on a blank map in 15 minutes with at most 3 errors.",
+      "mistakes": ["Mixing up Dominica and the Dominican Republic.", "Forgetting Pacific micro states such as Nauru and Tuvalu.", "Placing Central American countries in the wrong order."]
+    },
+    {
+      "id": "flags-capitals", "name": "Flags and Capitals", "tier": 3, "requires": ["europe-countries", "africa-countries"], "hours": 12,
+      "summary": "Memorise flags and capitals with mnemonic links and spaced repetition, the standard core of competitive geography.",
+      "steps": ["Group flags by pattern, such as tricolours, Nordic crosses and Pan-African colours.", "Create a memory hook for each hard flag, for example Chad versus Romania, which differ by a shade.", "Use a spaced repetition deck with country, flag and capital cards.", "Review tricky capitals with a story or sound link, like Ouagadougou or Ulaanbaatar."],
+      "drills": ["Review 30 new flags per day for 7 days, then 50 mixed flags daily.", "Take a 100 flag timed quiz weekly until you pass 95."],
+      "mastery": "You identify 190 of 200 flags and 170 capitals in one timed session with at most 5 percent errors.",
+      "mistakes": ["Learning flags without spaced review.", "Mixing up near identical flags such as Indonesia and Monaco.", "Ignoring recent capital changes such as Kazakhstan's naming."]
+    },
+    {
+      "id": "physical-geography", "name": "Rivers, Lakes and Mountains", "tier": 3, "requires": ["asia-countries", "americas-oceania"], "hours": 12,
+      "summary": "Learn the great rivers, lakes, mountains and straits, with lengths, heights and the countries they touch.",
+      "steps": ["Learn the world's 15 longest rivers and trace each from source to mouth.", "Learn the Great Lakes, Great Rift Valley lakes and the Caspian and Aral Seas.", "Learn the highest peak on each continent, such as Everest, Aconcagua and Denali.", "Learn key straits and canals including Hormuz, Malacca, Gibraltar, Suez and Panama."],
+      "drills": ["Draw the courses of 10 major rivers on a blank map from memory.", "Make a table of the 14 highest peaks with height and range."],
+      "mastery": "You trace 20 major rivers with source, mouth and countries crossed and give heights of 15 famous mountains within about 10 percent.",
+      "mistakes": ["Confusing river sources with mouths.", "Mixing up the Nile and the Congo basins.", "Memorising lengths that sources disagree on without noting the range."]
+    },
+    {
+      "id": "earth-systems", "name": "Earth Systems and Climate", "tier": 3, "requires": ["physical-geography"], "hours": 10,
+      "summary": "Understand why places look as they do: plate tectonics, climate zones, ocean currents, biomes and monsoons.",
+      "steps": ["Learn the main tectonic plates and the three boundary types: divergent, convergent and transform.", "Learn the Koppen climate classes and match them to well-known cities.", "Study ocean currents such as the Gulf Stream and Humboldt, and why they change climate.", "Explain the Himalayan rain shadow and the Indian monsoon in your own words."],
+      "drills": ["Place the Ring of Fire volcanoes and trenches on a blank map.", "Match 20 cities to their Koppen climate in under 10 minutes."],
+      "mastery": "You explain in two minutes why the Atacama is dry and western Europe is mild for its latitude, citing the right mechanisms.",
+      "mistakes": ["Confusing weather with climate.", "Thinking seasons come from distance to the sun.", "Ignoring ocean currents in climate."]
+    },
+    {
+      "id": "human-geography", "name": "Human Geography", "tier": 3, "requires": ["flags-capitals"], "hours": 10,
+      "summary": "Learn how people shape places: population, cities, languages, religions, borders and migration.",
+      "steps": ["Learn the 20 largest cities and country populations, noting the shifts over the last 30 years.", "Study the map of language families and major world religions.", "Learn how borders came to be, such as colonial lines in Africa and the Sykes-Picot line.", "Study demographic transition and why Japan and Nigeria are in different positions."],
+      "drills": ["Rank the 15 most populous countries from memory and check.", "Write a paragraph explaining one border dispute and its history."],
+      "mastery": "You list the 15 most populous countries in order and explain two border disputes with their historical causes.",
+      "mistakes": ["Using outdated population figures.", "Treating borders as natural.", "Stating contested territories as settled facts."]
+    },
+    {
+      "id": "subnational-maps", "name": "Regions and Subdivisions", "tier": 4, "requires": ["human-geography", "earth-systems"], "hours": 25,
+      "summary": "Go beyond countries to US states, Canadian provinces, Indian states, Chinese provinces, Russian regions and European regions.",
+      "steps": ["Place all 50 US states and capitals, then Canada's 10 provinces and 3 territories.", "Learn India's 28 states and 8 union territories and China's 22 provinces.", "Learn the 16 German states, Swiss cantons and Italian regions.", "Add Russian federal districts, Brazilian and Australian states, and Mexican states."],
+      "drills": ["Do a blank map of one country's regions per session over 10 sessions.", "Take a 100 item subnational quiz weekly and track the score."],
+      "mastery": "You place the first level subdivisions of at least 10 countries on blank maps with 95 percent accuracy.",
+      "mistakes": ["Skipping regions that have recently changed.", "Mixing up Georgia, Washington and DC.", "Learning only names, not neighbours."]
+    },
+    {
+      "id": "geoguessing-skills", "name": "Visual Clues and Geoguessing", "tier": 4, "requires": ["human-geography", "flags-capitals"], "hours": 30,
+      "summary": "Read photos and street views: road lines, bollards, vegetation, soil, architecture, script and driving side.",
+      "steps": ["Learn driving side, plate formats and road line colours by country.", "Learn bollard types, utility poles and signs that identify countries.", "Learn vegetation, soil colour and terrain by climate zone and match them to regions.", "Practise on a rapid guessing site and review every round where you missed by over 1000 km."],
+      "drills": ["Play 20 rounds a day for 14 days and write one new clue per round you missed.", "Make a personal clue notebook with at least 60 entries."],
+      "mastery": "You average over 20000 points on a five round no-move game across the world map, and country identification above 85 percent.",
+      "mistakes": ["Guessing the same country when unsure.", "Ignoring camera generation and coverage clues.", "Not reviewing misses."]
+    },
+    {
+      "id": "geobee-competitor", "name": "Quiz Competition Preparation", "tier": 4, "requires": ["subnational-maps", "physical-geography"], "hours": 25,
+      "summary": "Prepare for geography bees, quiz leagues and online tournaments with timed practice, past papers and pacing.",
+      "steps": ["Collect past papers from geography bees and quiz leagues and sort questions by topic.", "Work out your weakest 3 topics and plan a weekly drill block for each.", "Practise answering aloud against a clock, giving the answer in under 5 seconds.", "Enter at least one local or online event and review your results afterwards."],
+      "drills": ["Complete 3 timed past papers and score each against the answer key.", "Do 100 rapid fire questions daily for 21 days."],
+      "mastery": "You score in the top quarter in a public geography competition or quiz league with at least 20 contestants.",
+      "mistakes": ["Studying only strengths.", "Never practising under time pressure.", "Ignoring the question style of the actual competition."]
+    },
+    {
+      "id": "geography-expert", "name": "Geography Master and Mentor", "tier": 5, "requires": ["geoguessing-skills", "geobee-competitor"], "hours": 40,
+      "summary": "Reach elite level: you can answer almost any location, boundary or physical feature question, and you can teach the skill to others.",
+      "steps": ["Build your own atlas notes covering boundaries, rivers, capitals and flags with source links and dates.", "Compete in a high level event such as a national geography bee or a top GeoGuessr tournament.", "Write or record a series of 10 short lessons explaining your methods for memorising maps.", "Coach at least two learners through a 12 week plan and track their quiz scores."],
+      "drills": ["Run a mock event for friends with 100 questions written by you.", "Keep a log of every error for 30 days and fix each by next week."],
+      "mastery": "You place all countries, capitals and flags plus 150 physical features in one mock exam at 95 percent accuracy, and your coached learners improve by 20 percent or more.",
+      "mistakes": ["Relying only on rote memory without understanding.", "Not updating for new borders and names.", "Teaching tricks without checking learners' accuracy."]
+    }
+  ]
+}

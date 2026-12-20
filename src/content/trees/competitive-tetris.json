@@ -1,0 +1,101 @@
+{
+  "hobby": "competitive-tetris",
+  "nodes": [
+    {
+      "id": "basics-and-bag", "name": "Rules, Bag and Preview", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the seven tetrominoes, line clears, scoring and how the randomiser works, so every piece decision is informed.",
+      "steps": ["Learn the names and shapes of I, O, T, S, Z, J and L, and which rotations each piece has.", "Use the next-piece preview and the hold box if your version has one, and plan where the next piece goes before the current one lands.", "Learn that modern Tetris uses a 7-bag randomiser, so every seven pieces contain one of each, while classic NES Tetris uses a plain random pick.", "Play ten games focused only on keeping the stack flat, with no holes."],
+      "drills": ["Play five marathon games, aiming to clear 100 lines without topping out and noting your hole count at the end.", "Name the next three pieces aloud as you play for one full game to build preview awareness."],
+      "mastery": "You can clear 150 lines in one game with fewer than five holes in the stack and name the seven pieces and their rotations from memory.",
+      "mistakes": ["Placing pieces without looking at the preview.", "Leaving holes under flat pieces when a different rotation would fit.", "Chasing single-line clears while the stack climbs unevenly."]
+    },
+    {
+      "id": "clean-stacking", "name": "Flat and Clean Stacking", "tier": 1, "requires": ["basics-and-bag"], "hours": 6,
+      "summary": "Keep the surface smooth and low, with a well on one side for the I piece, so you rarely get stuck needing a specific piece.",
+      "steps": ["Keep your stack height at around half of the board, and place pieces so the surface stays within a two-block height difference.", "Leave a single column on one edge open as a well for the I piece to clear four lines.", "Learn the best resting spots for each piece to avoid creating wells in the middle of the stack.", "Review games after you top out and mark the first move that created a hole."],
+      "drills": ["Play ten games where your only goal is zero holes for the first 50 pieces.", "Run a game with a self-imposed rule that you may not place anything above row 10 until after 100 lines."],
+      "mastery": "You can play 200 lines with no more than three holes and a stack that never rises above the midpoint of the board.",
+      "mistakes": ["Burying the well with an off-piece.", "Stacking one side high, which cuts off your options.", "Panicking at height and making rushed placements."]
+    },
+    {
+      "id": "movement-and-das", "name": "Movement, DAS and Timing", "tier": 1, "requires": ["basics-and-bag"], "hours": 8,
+      "summary": "Learn how delayed auto shift and auto repeat move pieces, and use them to place pieces quickly and accurately.",
+      "steps": ["Learn what DAS (the delay before a held key starts repeating) and ARR (the repeat rate) do in your version of the game.", "Set your controls so that pieces slide to the wall with one press and hold, and practise stopping exactly where you want.", "Practise soft drop and hard drop, using hard drop for speed on modern versions and soft drop for fine control.", "Time how long you take to place a piece, starting from spawn, and aim to reduce it."],
+      "drills": ["Place 100 pieces moving each from the centre to the left and right walls without overshooting.", "Play a 40-line sprint daily for a week and track your time."],
+      "mastery": "You can complete a 40-line sprint in under two minutes consistently across five attempts.",
+      "mistakes": ["Tapping repeatedly where a held key would do.", "Overshooting by holding too long in tight spaces.", "Changing control settings between every session."]
+    },
+    {
+      "id": "surface-reading", "name": "Reading the Surface and Spawns", "tier": 2, "requires": ["clean-stacking", "movement-and-das"], "hours": 12,
+      "summary": "Recognise which surfaces suit which pieces, and decide each placement by looking two or three pieces ahead.",
+      "steps": ["Learn the surface patterns that suit each piece: flat for O, a single step for S and Z, and a one-wide dip for J and L.", "Look at the preview and decide where the next three pieces will go before placing the current one.", "Keep a mental list of acceptable placements for each piece, ranked by hole risk and height.", "Review replays and mark each place where a different placement would have kept the surface cleaner."],
+      "drills": ["Play ten games where you say aloud the planned location of each of the next three pieces.", "Review five replays and note every placement that made the surface worse."],
+      "mastery": "You can play a 300-line game with fewer than four holes and no placement you would revise after review.",
+      "mistakes": ["Placing the current piece without considering the next two.", "Forcing S or Z pieces onto flat surfaces and making holes.", "Ignoring column heights at the board edges."]
+    },
+    {
+      "id": "tetris-setups", "name": "Tetris Clears and Basic Openers", "tier": 2, "requires": ["surface-reading"], "hours": 12,
+      "summary": "Build towards four-line clears and use simple, reliable opening sequences to start each game cleanly.",
+      "steps": ["Stack four rows with one column left open and wait for the I piece to clear them all at once.", "Use the hold feature, where available, to save an I piece for the well when it appears early.", "Learn one standard opener for your version, using the first seven pieces in an arrangement that leaves a flat surface.", "Track your tetris rate, the share of lines cleared by four-line clears, and aim for at least 60 percent."],
+      "drills": ["Play ten marathon games and record your tetris rate in each, trying to raise it by five points each week.", "Practise your chosen opener twenty times from a fresh board."],
+      "mastery": "You can reach a tetris rate of 70 percent over a 150-line game and reliably execute one opener without holes.",
+      "mistakes": ["Clearing three lines when a tetris was one piece away.", "Digging into the well to fit an awkward piece.", "Holding a piece you did not need, losing the surface."]
+    },
+    {
+      "id": "hypertapping", "name": "Hypertapping and Rolling", "tier": 3, "requires": ["tetris-setups"], "hours": 40,
+      "summary": "Learn the high-speed techniques used in classic Tetris, where players press the direction button around 10 to 14 times a second with fast taps.",
+      "steps": ["Learn the hypertap method of vibrating one finger or the controller to produce rapid taps, because classic DAS is slow to start.", "Try rolling, where fingers on the back of the controller roll against the edge, which can reach a higher tap rate and spares your hands.", "Start slowly at low levels, building a consistent rhythm before speeding up, and avoid forcing tension in your hands.", "Take a break every 30 minutes and stop if your hand or wrist is sore, since repetitive strain is a real risk."],
+      "drills": ["Practise 10-second tap tests daily and record your taps per second, aiming to add one tap per second each month.", "Play levels 18 to 19 with a goal of clean placements at hypertapping speed, ten games per week."],
+      "mastery": "You can sustain a tap rate of 10 taps per second for 30 seconds and play through level 19 without breaking your stack.",
+      "mistakes": ["Tensing the whole arm, which brings fatigue and pain.", "Hypertapping before you have clean stacking habits.", "Ignoring wrist pain instead of resting."]
+    },
+    {
+      "id": "downstack-and-recovery", "name": "Downstacking and Recovery", "tier": 3, "requires": ["surface-reading", "tetris-setups"], "hours": 15,
+      "summary": "Recover calmly from messy stacks, clearing garbage and holes efficiently without panicking or topping out.",
+      "steps": ["Identify which rows have holes and clear the pieces above them in the order that exposes the holes fastest.", "Use T-spins, where available, or tucks and slides to place pieces under overhangs.", "Choose to take small clears over risking a spawn-blocking stack when you are near the top.", "Practise from preset messy boards in a training mode, starting at two rows of garbage and building up."],
+      "drills": ["Clear ten pre-made messy boards in a practice tool, aiming to finish each in under 60 seconds.", "Play versus bots at a level that puts you under pressure and note when you top out."],
+      "mastery": "You can recover from a stack ten rows high with four holes and return to a flat surface without topping out in nine of ten attempts.",
+      "mistakes": ["Digging straight down through the stack and losing the well.", "Ignoring the spawn area while chasing a clear.", "Not using tucks and slides that fix holes quickly."]
+    },
+    {
+      "id": "advanced-modern-tech", "name": "T-Spins, Combos and Back-to-Back", "tier": 3, "requires": ["downstack-and-recovery"], "hours": 25,
+      "summary": "On modern guideline Tetris, use T-spins, combos and back-to-back chains to score big and send garbage in versus play.",
+      "steps": ["Learn the T-spin triple and double setups, and practise the standard T-spin double on a flat surface.", "Learn combo play, clearing a line with every piece to keep a combo going, using a four-wide setup as a starting point.", "Keep back-to-back status by chaining tetrises and T-spins without clearing a single line in between.", "Use a training tool to drill each setup until you can execute it without thinking."],
+      "drills": ["Perform 20 T-spin doubles and five T-spin triples in a practice tool, with a cleaner setup each round.", "Play a 40-line sprint where every clear must be a T-spin or tetris, even if it is slow."],
+      "mastery": "You can complete a 2-minute blitz with a back-to-back chain of at least eight clears and no holes in the stack.",
+      "mistakes": ["Breaking back-to-back with a single clear.", "Setting up a T-spin without checking the next pieces.", "Spending the whole game on setups and starving the stack of pieces."]
+    },
+    {
+      "id": "advanced-classic-play", "name": "Level 19 to 29 and Beyond", "tier": 4, "requires": ["hypertapping", "downstack-and-recovery"], "hours": 120,
+      "summary": "Play classic Tetris at the highest speeds, from level 19 through the level 29 kill screen, using rolling, short-gap reading and precise stack control.",
+      "steps": ["Develop a clean, low stack at level 18 and 19, with the speeds becoming faster, adjusting to the gravity increases.", "Learn to place pieces by feel at level 29 where pieces fall one row per frame, and use your tap rate to reach columns before the piece locks.", "Study maxout strategy, aiming for 999,999 points, and the point at which levels transition, and plan lines to hit the right levels.", "Record each session and review the last ten pieces before every top out to find your common errors."],
+      "drills": ["Play five runs from level 19 each practice session and log score, lines and cause of top out.", "Run 10-minute sessions at level 29 purely on survival, noting how many lines you clear."],
+      "mastery": "You can reach level 29 with a score above 500,000 on a standard classic setup in at least one of every five attempts.",
+      "mistakes": ["Playing too fast and making holes at level 19.", "Neglecting rest, causing wrist strain and sloppy form.", "Never reviewing your top outs."]
+    },
+    {
+      "id": "competition-play", "name": "Tournament and Match Play", "tier": 4, "requires": ["advanced-classic-play", "advanced-modern-tech"], "hours": 60,
+      "summary": "Compete in head-to-head or scored events, adapting your play to the format, handling pressure and playing consistently on stream or on stage.",
+      "steps": ["Join an online tournament, such as the Classic Tetris World Championship qualifier or a regional Tetris event.", "Learn the format's rules, such as best-of-three matches, starting levels, and how scoring or garbage works.", "Practise under pressure by playing with an audience or on stream, and plan a warm-up routine before each match.", "Review match footage afterwards and note each decision that cost you the lead."],
+      "drills": ["Play ten timed practice matches against peers at the same level and record each result and the reason for each loss.", "Run a mock tournament with a four-round bracket and a one-hour warm-up routine."],
+      "mastery": "You have played in at least three official tournaments and finished in the top half of the bracket in one.",
+      "mistakes": ["Trying new techniques in a match.", "Skipping a warm-up and playing a cold first round.", "Dwelling on a lost game rather than resetting for the next."]
+    },
+    {
+      "id": "maxout-and-kill-screen", "name": "Maxouts and Rebirth", "tier": 5, "requires": ["competition-play"], "hours": 200,
+      "summary": "Reach elite goals such as maxing out classic Tetris at 999,999 points and pushing past the kill screen to reach the later levels with rebirth.",
+      "steps": ["Build a maxout plan, with a planned number of tetrises per level and a target of reaching level 29 with a strong score.", "Study rebirth techniques, such as using the rollover of the level counter or playing past level 29 with clever tap timings.", "Record each attempt and track your maxout rate over time, with a target of at least one in ten runs.", "Learn from top players by watching their recordings and analysing their placements frame by frame."],
+      "drills": ["Run a block of 20 full-length attempts across a week and record how many reach level 29 and how many max out.", "Practise the last 50 lines of a run repeatedly to build calm in the highest-speed segment."],
+      "mastery": "You have achieved a verified maxout of 999,999 points on classic Tetris, with a video record of the run.",
+      "mistakes": ["Burning out by playing many long sessions without a break.", "Skipping a plan for the middle levels and wasting early lines.", "Ignoring posture, hand health and hydration during long runs."]
+    },
+    {
+      "id": "coach-and-community", "name": "Coaching and Community Leadership", "tier": 5, "requires": ["competition-play", "advanced-modern-tech"], "hours": 40,
+      "summary": "Teach newer players, commentate or organise events, and contribute to the community that keeps competitive Tetris growing.",
+      "steps": ["Coach at least two newer players through a full learning plan, from clean stacking to either hypertapping or modern guideline techniques.", "Review their replays and provide specific, kind feedback on each piece placement and decision.", "Help run a small tournament by managing a bracket, finding commentators and handling rules questions.", "Write or record a guide on one advanced technique, such as rolling or T-spin setups, with clear footage."],
+      "drills": ["Run a series of four weekly coaching sessions with one student and track their improvement in tetris rate.", "Organise a small online bracket for eight players with a simple rules document and a clear schedule."],
+      "mastery": "You have coached two players to measurable improvement and run at least one tournament that finished on schedule with clear rulings.",
+      "mistakes": ["Teaching too many techniques to a beginner at once.", "Giving feedback without showing the replay moment.", "Running events without a written rules document."]
+    }
+  ]
+}

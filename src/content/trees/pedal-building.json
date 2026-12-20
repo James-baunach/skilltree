@@ -1,0 +1,101 @@
+{
+  "hobby": "pedal-building",
+  "nodes": [
+    {
+      "id": "pedal-basics", "name": "How a Pedal Works", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand the signal path of a guitar pedal: input, effect, output, plus a 9 volt power supply and a bypass switch.",
+      "steps": ["Open a spare pedal or study a schematic and mark the input jack, true bypass switch, effect circuit and output jack.", "Learn that a typical pedal runs from a 9V DC centre negative supply and draws only a few milliamps.", "Read resistor colour codes and note the difference between ceramic, film and electrolytic capacitors."],
+      "drills": ["Label every part on a pedal photo in 15 minutes.", "Sort 20 components from a parts kit by type and value."],
+      "mastery": "You can explain the signal path of a simple pedal and identify its power, bypass and effect sections on a schematic.",
+      "mistakes": ["Using a power supply with the wrong polarity.", "Using an 18 volt supply on a 9 volt design.", "Mixing up input and output jacks."]
+    },
+    {
+      "id": "soldering-for-pedals", "name": "Soldering Pedal Boards", "tier": 1, "requires": ["pedal-basics"], "hours": 4,
+      "summary": "Neat soldering makes pedals quiet and reliable. Practise on scrap boards before building a kit.",
+      "steps": ["Set your iron to about 340 C, clean and tin the tip, then heat pad and lead together for 2 seconds before adding solder.", "Fit parts from the lowest profile up, resistors then diodes, sockets, capacitors and pots.", "Trim leads flush after soldering and wear eye protection to guard against flying clippings.", "Ventilate the room and keep the hot iron in its stand."],
+      "drills": ["Solder 30 joints on a practice board and check each under a loupe.", "Desolder and replace 4 parts without damaging pads."],
+      "mastery": "You can solder a 50 joint pedal board with shiny, clean joints and no bridges.",
+      "mistakes": ["Applying too much heat and lifting pads.", "Fitting electrolytics the wrong way round.", "Ignoring leads that were left too long."]
+    },
+    {
+      "id": "first-kit-build", "name": "Building a First Kit", "tier": 1, "requires": ["soldering-for-pedals"], "hours": 5, "partyTrick": 20,
+      "summary": "A simple fuzz or booster kit is the best first project. You will end with a working pedal and a feel for the whole process.",
+      "steps": ["Choose a kit with few parts, such as a fuzz face style or a clean boost, with clear instructions.", "Check the bill of materials, then solder the board before wiring to pots, jacks and switch.", "Wire the 3PDT footswitch for true bypass using the diagram, and check each wire before closing the case.", "Test with a battery and guitar, then power up through a supply."],
+      "drills": ["Build one kit and note every step you got wrong.", "Test the bypass in both states with a signal at 3 volume levels."],
+      "mastery": "You have built a working pedal that passes signal in bypass and makes your intended effect with no hum or crackle.",
+      "mistakes": ["Wiring the footswitch with lugs mixed up.", "Powering up before checking for shorts.", "Rushing the off-board wiring."]
+    },
+    {
+      "id": "enclosure-drilling", "name": "Drilling and Finishing Enclosures", "tier": 2, "requires": ["first-kit-build"], "hours": 5,
+      "summary": "A good enclosure is half the pedal. Learn to measure, drill and finish a case cleanly.",
+      "steps": ["Print a drilling template, tape it to the case and mark the centres with a centre punch.", "Drill a small pilot hole, then step up with a step bit or drill press, clamping the case firmly.", "Wear eye protection and deburr each hole with a file.", "Sand, prime and paint, or use water-slide decals and clear coat, curing each layer for 24 hours."],
+      "drills": ["Drill and finish 2 enclosures, checking all holes line up with the board.", "Practise on a scrap case first."],
+      "mastery": "You can drill a 1590B enclosure for jacks, pot, LED and footswitch with all holes centred within 1 mm.",
+      "mistakes": ["Drilling without clamping, so the bit grabs the case.", "Not deburring holes.", "Painting without sanding or priming."]
+    },
+    {
+      "id": "pots-and-tone", "name": "Pots, Capacitors and Tone", "tier": 2, "requires": ["first-kit-build"], "hours": 6,
+      "summary": "Component choices shape tone. Learn how pot tapers, capacitor types and resistor values change what you hear.",
+      "steps": ["Learn linear versus audio (log) pot tapers and where each belongs in the circuit.", "Swap a coupling capacitor between 4.7 nF and 47 nF in a test build and listen to the bass response.", "Try different diode types, such as silicon, germanium and LEDs, in a clipping stage.", "Record all changes with notes and audio clips."],
+      "drills": ["Swap 5 capacitors in one circuit and note the tone differences.", "Test three clipping diode types on a single overdrive."],
+      "mastery": "You can predict how changing a given capacitor or diode will shift the bass or gain of a pedal and prove it by ear.",
+      "mistakes": ["Using a linear pot where audio taper is needed.", "Changing many parts at once.", "Believing expensive parts always sound better."]
+    },
+    {
+      "id": "reading-schematics", "name": "Reading Pedal Schematics", "tier": 2, "requires": ["pots-and-tone"], "hours": 8,
+      "summary": "Reading a schematic lets you build from public designs and modify them with confidence.",
+      "steps": ["Learn the standard symbols for transistors, op amps, diodes and capacitors.", "Take a well-known overdrive and mark the input buffer, gain stage, clipping stage and tone stage.", "Calculate the cutoff frequency of an RC filter using f = 1 / (2 pi R C).", "Compare your marked-up copy to a trusted write-up."],
+      "drills": ["Annotate 4 schematics and compute 3 filter cutoffs.", "Draw a block diagram of your favourite pedal."],
+      "mastery": "You can read a typical drive pedal schematic and identify each stage and what its main parts do.",
+      "mistakes": ["Skipping the power section of a schematic.", "Misreading polarised capacitors.", "Trusting uncredited schematics from forums."]
+    },
+    {
+      "id": "stripboard-layouts", "name": "Perfboard and Stripboard Builds", "tier": 3, "requires": ["reading-schematics", "enclosure-drilling"], "hours": 10, "partyTrick": 30,
+      "summary": "Build from a schematic without a kit by laying out your own circuit on stripboard or perfboard.",
+      "steps": ["Use free layout tools to plan the board, cutting tracks with a spot cutter where needed.", "Check the plan against the schematic net by net, ticking each connection.", "Solder jumpers first, then parts, and test each section before moving on.", "Keep signal wires short and group ground returns at one point."],
+      "drills": ["Build a 2 transistor boost on stripboard and check each net with a meter.", "Compare the noise against your kit build."],
+      "mastery": "You can build a working pedal from a schematic on stripboard with no kit and no mistakes after the first power-up.",
+      "mistakes": ["Forgetting to cut a track under an IC.", "Long unshielded input wires picking up hum.", "Mistaking pad connections without a continuity check."]
+    },
+    {
+      "id": "noise-and-grounding", "name": "Noise, Grounding and Power", "tier": 3, "requires": ["stripboard-layouts"], "hours": 8,
+      "summary": "A pedal that hums is no use on stage. Learn how to track down and cure noise.",
+      "steps": ["Use a star ground, with all grounds returning to one point near the power jack.", "Add a 100 uF filter capacitor and a reverse polarity diode on the power input.", "Shield sensitive wires with twisted pairs or shielded cable, grounded at one end.", "Test with a single-coil guitar and try isolated power supplies for ground loops."],
+      "drills": ["Measure noise floor on 3 pedals using an audio recording.", "Fix a deliberately noisy build."],
+      "mastery": "You can reduce a pedal's hum so it is inaudible at gig volume with a single-coil pickup.",
+      "mistakes": ["Daisy-chaining high-gain pedals on one noisy supply.", "Running power wires beside signal wires.", "Leaving ground loops through the enclosure."]
+    },
+    {
+      "id": "modding-pedals", "name": "Modding Commercial Pedals", "tier": 3, "requires": ["noise-and-grounding"], "hours": 8,
+      "summary": "Mod existing pedals to change their character: swap clipping diodes, add a tone switch or change the gain range.",
+      "steps": ["Look up documented mods for a well-known drive pedal and read the original schematic.", "Open the pedal with its power disconnected, and photograph the board before changing anything.", "Make one mod at a time, such as adding a toggle for different diodes.", "Compare before and after by recording both."],
+      "drills": ["Apply 2 mods to one pedal and log the changes by audio clip.", "Reverse a mod to restore the stock circuit."],
+      "mastery": "You can safely modify a commercial pedal with a documented mod and demonstrate the audible change.",
+      "mistakes": ["Modding a pedal you cannot afford to lose.", "Lifting traces with too much heat.", "Making changes with no photos to return to."]
+    },
+    {
+      "id": "delay-and-digital", "name": "Delay, Modulation and Digital Pedals", "tier": 4, "requires": ["modding-pedals"], "hours": 20,
+      "summary": "Advanced effects use delay chips, LFOs and DSP. These builds are bigger and need careful attention.",
+      "steps": ["Build an analogue delay or chorus based on a bucket brigade chip, with a clock and compander section.", "Try a digital delay using a DSP board such as an open-source platform, programming the firmware.", "Tune the LFO rate and depth trimmers while listening with a guitar.", "Check noise and clock whine at several settings."],
+      "drills": ["Build one modulation pedal and set trimmers for lowest noise.", "Compare analogue and digital delays at 3 repeat times."],
+      "mastery": "You have built a working delay or modulation pedal, tuned for low noise and a musical range of settings.",
+      "mistakes": ["Wrong bias voltages on a bucket brigade chip.", "Anti-static handling ignored for chips.", "Leaving clock noise untreated."]
+    },
+    {
+      "id": "original-circuit-design", "name": "Designing Your Own Circuit", "tier": 4, "requires": ["delay-and-digital", "reading-schematics"], "hours": 25,
+      "summary": "Design an original pedal circuit by combining stages you understand and tuning it by ear.",
+      "steps": ["Define the sound goal, such as a mid-focused overdrive with a clean blend.", "Simulate the stages in LTspice, then breadboard them and adjust values by ear.", "Choose a final value for each component and draw a clean schematic.", "Build a prototype in an enclosure and play it with 3 different guitars and amps."],
+      "drills": ["Make 3 revisions of the circuit and record them for comparison.", "Test with single coils and humbuckers."],
+      "mastery": "You have designed an original pedal circuit that works well with different guitars and has a documented schematic.",
+      "mistakes": ["Copying a circuit and calling it original without credit.", "Never testing with other guitars.", "Missing the output impedance matching."]
+    },
+    {
+      "id": "selling-and-sharing", "name": "Sharing, Selling and Teaching", "tier": 5, "requires": ["original-circuit-design"], "hours": 25,
+      "summary": "Share your designs with the community, run a small batch or teach others. Know the legal basics before selling.",
+      "steps": ["Write up your build with schematic, drilling template, parts list and photos.", "Check local rules before selling electronics, including electrical safety, RoHS and WEEE compliance.", "Test and burn-in every unit for several hours before shipping.", "Teach a workshop with a safety briefing covering soldering, drilling and eye protection."],
+      "drills": ["Build and test 5 units of one design and log faults.", "Teach 4 beginners to build a booster in one session."],
+      "mastery": "You have published an original pedal design and produced or taught builds that others use on stage.",
+      "mistakes": ["Selling without checking compliance requirements.", "Shipping untested units.", "Using trademarked names or artwork of famous brands."]
+    }
+  ]
+}

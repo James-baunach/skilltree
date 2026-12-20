@@ -1,0 +1,157 @@
+{
+  "hobby": "fire-craft",
+  "nodes": [
+    {
+      "id": "fire-safety-site", "name": "Fire Safety & Site Choice", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Check the rules and pick a site before you strike anything. Most wildfires start with a careless camper.",
+      "steps": ["Check local fire bans, permit rules and the day's fire danger rating before you leave home.", "Pick bare mineral soil or an existing fire ring, 3 metres from tents and clear of overhanging branches.", "Clear a circle of leaves and duff down to dirt, about 2 metres across, and never build on peat or roots.", "Keep a bucket of water and a shovel within reach before the first spark."],
+      "drills": ["Inspect 3 possible sites and rate each for risk, giving one reason for the best and the worst.", "Clear a fire site, light nothing, then restore it so no one could tell you were there."],
+      "mastery": "You can choose and prepare a safe site in 10 minutes and explain the local fire rules and today's danger rating.",
+      "mistakes": ["Lighting under low branches that can catch from rising sparks.", "Building on dry grass, peat or tree roots that can smoulder underground.", "Ignoring wind direction and strength when picking the spot."]
+    },
+    {
+      "id": "tinder-kindling", "name": "Tinder, Kindling & Fuel", "tier": 1, "requires": ["fire-safety-site"], "hours": 3,
+      "summary": "A fire is a three-step ladder: tinder, kindling, then fuel. Each rung must be the right size to catch the next one.",
+      "steps": ["Collect tinder such as birch bark, dry grass, fatwood shavings or cattail fluff, and fluff it until it is loose.", "Gather kindling from pencil-thin to thumb-thick that snaps cleanly, which proves it is dry inside.", "Stack fuel wood from wrist to forearm thickness, taking standing dead wood rather than wet ground wood.", "Sort the three piles by size and keep them on bark or a groundsheet so they stay dry."],
+      "drills": ["Gather three complete piles of tinder, kindling and fuel in 10 minutes, then snap-test every kindling stick.", "Identify 5 tinder sources around your home area and test which one catches from a single spark."],
+      "mastery": "You can gather complete, dry tinder, kindling and fuel for a fire in 15 minutes and justify each choice.",
+      "mistakes": ["Using green or damp wood that only smokes.", "Collecting fuel that is too thick for the kindling to ignite.", "Starting the fire before you have enough kindling in reach."]
+    },
+    {
+      "id": "match-lighter", "name": "Match & Lighter Fires", "tier": 1, "requires": ["tinder-kindling"], "hours": 2,
+      "summary": "Start with a simple flame source and a sound lay. The teepee and log cabin are the two fires to learn first.",
+      "steps": ["Build a teepee of kindling around a palm-sized tinder bundle, leaving a gap on the windward side.", "Light the tinder from the windward side with your body shielding the flame, so the wind pushes fire into the lay.", "Add kindling gradually as it catches, thin sticks first, without crushing the flame.", "Add fuel wood only after the kindling is burning steadily and the flame is stable."],
+      "drills": ["Light 10 fires using no more than 2 matches each, alternating teepee and log cabin lays.", "Build a log cabin lay 3 times and time how long each takes to burn through the kindling."],
+      "mastery": "You can light a fire with a single match, 5 times in a row, with the fire self-sustaining after 3 minutes.",
+      "mistakes": ["Smothering the flame with too much fuel too early.", "Lighting from the leeward side so the flame is blown away from the lay.", "Using damp matches or lighters stored in a wet pocket."]
+    },
+    {
+      "id": "ferro-rod", "name": "Ferro Rod Technique", "tier": 1, "requires": ["match-lighter"], "hours": 3,
+      "summary": "A ferrocerium rod throws 3000 C sparks and works when wet. Technique matters far more than force.",
+      "steps": ["Scrape the black protective coating from a new rod first, so it throws bright sparks.", "Hold the rod still against the tinder and pull the striker back along it, rather than pushing the rod forward.", "Angle the rod about 45 degrees toward the tinder and keep it within 2 cm so the sparks land on target.", "Use the sharp spine of the knife as the striker, and press firmly with a long, steady stroke."],
+      "drills": ["Do 30 strikes onto a tinder bundle, counting how many sparks catch.", "Light 5 fires in 5 minutes using a ferro rod and a dry tinder bundle."],
+      "mastery": "You can light a tinder bundle with a ferro rod in 3 strikes or fewer, 5 times in a row.",
+      "mistakes": ["Pushing the rod forward so the tinder gets blown away.", "Skipping the coating scrape, so the sparks are weak.", "Holding the rod too far from the tinder so sparks go out before landing."]
+    },
+    {
+      "id": "fire-extinguish", "name": "Putting Out a Fire Completely", "tier": 1, "requires": ["fire-safety-site"], "hours": 1,
+      "summary": "A fire is out only when it is cold to the touch. Drown, stir and feel is the rule, because buried embers can reignite hours later.",
+      "steps": ["Let the wood burn to ash where possible, and stop adding fuel at least an hour before you leave.", "Pour water slowly and stir the embers with a stick until the hissing stops, then repeat.", "Feel the ashes with the back of your hand and move every piece, including half-burned logs.", "Scatter cold ashes widely and restore the site, packing out any foil and trash."],
+      "drills": ["Extinguish 5 fires using the drown, stir and feel method and note the water used each time.", "Time how long one fire takes to go cold, using a bucket of 8 litres."],
+      "mastery": "You can leave a fire site cold to the back of your hand within 15 minutes of starting to put it out.",
+      "mistakes": ["Covering embers with dirt only, which insulates them for the next day.", "Leaving too early before you have checked the ashes by hand.", "Using too little water, so the lower layers stay hot."]
+    },
+    {
+      "id": "fire-lays", "name": "Fire Lays for Cooking & Warmth", "tier": 2, "requires": ["ferro-rod"], "hours": 4,
+      "summary": "Different layouts suit different jobs: teepee, log cabin, star, Dakota hole and reflector. Choosing the right one saves wood and effort.",
+      "steps": ["Build a star fire, laying logs like spokes and pushing them inward as they burn, for slow, wood-saving heat.", "Build a log cabin lay with a platform, which gives a stable, flat bed of coals for cooking.", "Dig a Dakota hole about 30 cm deep with a side air tunnel for windy conditions and minimal smoke.", "Stack a reflector wall of green logs or stones behind the fire to push heat toward you."],
+      "drills": ["Build all 4 lay types and boil 1 litre of water on each, recording the time.", "Light a Dakota hole in wind above 20 km per hour and keep it going for 20 minutes."],
+      "mastery": "You can boil 1 litre of water on a fire in 10 minutes using a lay chosen for the conditions.",
+      "mistakes": ["Using an open lay in strong wind, which scatters sparks.", "Building fires too big for the task and wasting wood.", "Packing logs so tightly that no air reaches the coals."]
+    },
+    {
+      "id": "wet-weather-fire", "name": "Fire in Rain & Wind", "tier": 2, "requires": ["ferro-rod", "fire-lays"], "hours": 6,
+      "summary": "Keep a fire going when everything is wet. The skill is finding dry material inside wet wood and protecting the flame.",
+      "steps": ["Split wet logs and use the dry heartwood inside, shaving feather sticks from it for tinder.", "Make 5 to 10 feather sticks by shaving thin curls along a dry stick without removing them.", "Build a platform of sticks or bark so the fire sits off wet ground.", "Shield the fire with a tarp, a rock wall or your body, and light with a ferro rod rather than a damp match."],
+      "drills": ["Light 5 fires in rain or on a wet day, using only natural tinder and kindling.", "Make 10 feather sticks in 10 minutes and check each lights from 2 strikes."],
+      "mastery": "You can light a fire in steady rain using natural materials and a ferro rod in under 10 minutes.",
+      "mistakes": ["Using wet bark as tinder, which will not catch.", "Building the fire directly on wet ground that drains the heat.", "Giving up before splitting wood to find dry heartwood."]
+    },
+    {
+      "id": "fire-starters", "name": "Making Fire Starters", "tier": 2, "requires": ["tinder-kindling"], "hours": 3,
+      "summary": "Make waterproof tinder at home so a fire starts even when everything outside is damp. A few good starters weigh almost nothing.",
+      "steps": ["Rub petroleum jelly into cotton pads and keep them in a small tin or zip bag.", "Dip pine cones or egg-carton cups in melted candle wax, then let them set, melting wax only over a gentle heat away from flames.", "Shave a fatwood stick into curls and carry a few in your kit.", "Test each type with a ferro rod in light wind and note which lights fastest."],
+      "drills": ["Make 20 starters in one evening and store them in a waterproof tin.", "Light 5 different starters in a breeze and time each to a stable flame."],
+      "mastery": "You can make 10 starters and light each with a ferro rod in under 5 strikes.",
+      "mistakes": ["Using too much wax so the starter will not catch from a spark.", "Storing starters beside a heat source such as a car dashboard.", "Never testing them outdoors before you rely on them."]
+    },
+    {
+      "id": "flint-steel", "name": "Flint & Steel", "tier": 2, "requires": ["ferro-rod"], "hours": 5,
+      "summary": "The traditional method uses a high-carbon steel striker, flint and char cloth. The steel shaves off tiny hot particles that char cloth catches.",
+      "steps": ["Make char cloth by heating cotton strips in a tin with a small vent hole until smoke stops, then seal it to cool.", "Strike the steel down along a sharp edge of flint, holding the char cloth against the flint.", "Catch the spark on the char cloth until it glows, then blow gently.", "Fold the glowing cloth into a tinder bundle and blow it to flame."],
+      "drills": ["Make 10 pieces of char cloth and store them in a dry tin.", "Light 5 fires with flint, steel and char cloth, timing each from first strike."],
+      "mastery": "You can light char cloth with flint and steel and then a tinder bundle, 5 times in a row.",
+      "mistakes": ["Using blunt flint with no sharp edge to shave the steel.", "Burning the cloth to ash because the tin had too much air.", "Blowing too hard on the ember, which blows it out."]
+    },
+    {
+      "id": "cooking-fire", "name": "Cooking on Coals", "tier": 3, "requires": ["fire-lays"], "hours": 6,
+      "summary": "Cook on glowing coals, not flames, for even heat and food that is not burnt black. Coals give steady, controllable heat.",
+      "steps": ["Burn the fire down for 30 to 45 minutes until the coals glow with a grey ash coat.", "Rake coals into a bed and set a grill or flat rock above them, keeping a hotter and a cooler side.", "Wrap potatoes or fish in foil and bury them at the edge of the coals, turning every 10 minutes.", "Use only green, non-toxic sticks for skewers, and peel the bark off first."],
+      "drills": ["Cook 5 meals on coals: one foil packet, one skewer meal and one pan meal.", "Boil 1 litre of water on a coal bed in under 12 minutes."],
+      "mastery": "You can cook a full meal on coals with a safe fire and no burnt food, using both hot and cool zones.",
+      "mistakes": ["Cooking over tall flames that char the outside and leave the middle raw.", "Using toxic sticks such as oleander or laurel for skewers.", "Leaving hot grills or rocks where children can touch them."]
+    },
+    {
+      "id": "fire-signals", "name": "Signal & Emergency Fires", "tier": 3, "requires": ["wet-weather-fire"], "hours": 4,
+      "summary": "Make dense smoke by day and bright flame by night to signal rescuers. Preparing in advance is what makes it work.",
+      "steps": ["Build 3 fires in a triangle about 30 metres apart, the international distress pattern, on an open clearing.", "Keep a stack of green leaves or spruce boughs beside each fire, and add them on the flame for dense white smoke.", "For black smoke in an open area, add a little oil or rubber from your vehicle only where it is safe and legal, and never in forests.", "Prepare tinder and fuel beforehand so you can light as soon as you hear or see aircraft."],
+      "drills": ["Build one signal fire with a green-leaf smoke stack and test it from 1 kilometre away.", "Pre-stage a signal fire and light it with a single ferro rod in under 2 minutes."],
+      "mastery": "You can build a signal fire that produces smoke visible from 1 kilometre and is lit within 2 minutes of being needed.",
+      "mistakes": ["Starting too late once the aircraft is already overhead.", "Burning toxic items such as plastics that are dangerous to breathe.", "Letting the fire spread because the clearing was not cleared."]
+    },
+    {
+      "id": "fire-lighting-tools", "name": "Magnifier & Alternative Methods", "tier": 3, "requires": ["ferro-rod"], "hours": 4,
+      "summary": "Know backup ways to start a fire when your lighter or rod is lost, and respect their dangers.",
+      "steps": ["Focus a magnifying glass or lens on dark, fluffy tinder on a bright day.", "Stretch fine steel wool across the terminals of a 9V battery, keeping it clear of anything flammable in a pocket.", "Try a fire piston in a safe place and learn to hold it firmly.", "Keep each backup tool dry and test it at the start of the season."],
+      "drills": ["Light 3 fires: one with a lens, one with steel wool and a battery, one with a fire piston.", "Compare the time to light for each method over 5 attempts."],
+      "mastery": "You can light a tinder bundle with at least 2 alternative methods within 5 minutes.",
+      "mistakes": ["Carrying a 9V battery loose in a pocket with keys.", "Aiming a lens when the sun is low or cloudy.", "Skipping the dry tinder prep."]
+    },
+    {
+      "id": "hand-drill-bow", "name": "Bow Drill Set", "tier": 3, "requires": ["flint-steel", "wet-weather-fire"], "hours": 12,
+      "summary": "Build a complete bow drill kit and produce a glowing coal by friction. It teaches wood selection and rhythm.",
+      "steps": ["Select dry, soft, non-resinous wood such as cedar, willow or basswood for the spindle and fireboard.", "Carve a straight spindle about 2 cm thick and 20 cm long, a flat fireboard, a bearing block and a bow with a strong cord.", "Cut a V-shaped notch in the board with a small pocket under it, so the dust forms a pile that glows.", "Use long, steady strokes with the spindle loaded, then speed up and press harder until dense smoke rises, then stop and check for a coal."],
+      "drills": ["Practise 30 minutes on 5 days, tracking how often smoke appears within 15 strokes.", "Produce 5 embers across separate sessions and transfer each to a tinder bundle."],
+      "mastery": "You can make an ember with a bow drill in 3 attempts or fewer and flame it in a tinder bundle.",
+      "mistakes": ["Letting the spindle slip out of the socket, often from a wet or glazed bearing block.", "Applying too little downward pressure so only black powder forms.", "Cutting the notch too wide so the dust scatters instead of piling."]
+    },
+    {
+      "id": "fire-management-long", "name": "Managing Long Fires", "tier": 4, "requires": ["cooking-fire", "fire-lays"], "hours": 10,
+      "summary": "Hold a fire through a long night with minimal wood, using big logs and banked coals.",
+      "steps": ["Build a long fire with two large logs laid side by side, nose to nose, so they burn slowly and feed each other.", "Bank the coals with ash at bedtime to keep a glowing bed for the morning.", "Stack tomorrow's wood near the fire, never so close that it ignites.", "Wake and check the fire on a set schedule, and never leave a lit fire unattended while you sleep outside the camp."],
+      "drills": ["Keep a fire through 8 hours using a single armload of wood per hour, logging fuel use.", "Revive a banked fire at dawn with only 1 match, 3 times."],
+      "mastery": "You can keep a fire alive overnight and restart it from coals in under 3 minutes.",
+      "mistakes": ["Burning small wood that needs constant feeding.", "Falling asleep with the fire unbanked.", "Stacking spare wood too close to the flame."]
+    },
+    {
+      "id": "hand-drill", "name": "Hand Drill", "tier": 4, "requires": ["hand-drill-bow"], "hours": 20,
+      "summary": "The hardest friction method: rolling a straight spindle between your palms while pressing down. Success depends on perfect wood and a relentless rhythm.",
+      "steps": ["Choose very dry, soft species such as yucca, mullein or cattail for the spindle, and a matching soft board.", "Roll the spindle fast between flat palms while pressing down, sliding your hands to the base and regripping near the top each pass.", "Cut the board notch and keep the spindle perpendicular so dust builds into a glowing pile.", "Warm up with a short burn-in, then rest 1 to 2 minutes between sets to save your skin and breath."],
+      "drills": ["Practise 20 sets of 15 seconds with a slow count, resting between sets.", "Reach smoke from the first 10 sets, then aim for an ember within 10 attempts."],
+      "mastery": "You can make an ember with a hand drill within 10 attempts, in dry conditions, and flame it into a tinder bundle.",
+      "mistakes": ["Using damp or resinous wood that never forms a coal.", "Pressing too hard, which causes blisters and breaks the rhythm.", "Poor posture that wastes power, such as hunched shoulders."]
+    },
+    {
+      "id": "fire-ecology", "name": "Fire Law & Ecology", "tier": 4, "requires": ["fire-safety-site"], "hours": 8,
+      "summary": "Know the regulations, fire danger ratings and leave no trace so your fire craft is legal and sustainable.",
+      "steps": ["Learn the local fire danger rating system, such as the Fire Danger Index, and what each level allows.", "Read the local fire laws and permit rules for each area before travel, including seasonal bans.", "Know when to use a stove instead, such as in alpine zones, on dry peat or during a total fire ban.", "Minimise impact by using existing rings, burning only dead and down wood, and scattering cold ash."],
+      "drills": ["Research the fire rules of 3 areas you could visit and write a one-page summary.", "Plan a Leave No Trace fire for a weekend, listing fuel, site and clean-up steps."],
+      "mastery": "You can explain the local fire rules and today's danger rating, and decide whether a fire is legal and appropriate.",
+      "mistakes": ["Ignoring bans because the weather looks wet.", "Burning green wood and live branches.", "Lighting without a permit where one is required."]
+    },
+    {
+      "id": "fire-teaching", "name": "Teaching Fire Craft", "tier": 5, "requires": ["fire-management-long", "fire-ecology"], "hours": 20,
+      "summary": "Teach others to light and manage a fire safely, which is a real responsibility.",
+      "steps": ["Plan a 90 minute lesson with a safety brief, a demonstration and supervised practice.", "Set a fire circle with 3 metres of clear radius and a water source before anyone lights up.", "Limit the group to 4 to 6 learners per instructor.", "Debrief afterwards, covering what went well and one safety improvement."],
+      "drills": ["Teach 3 sessions and write a one-page review of each.", "Run a mock emergency drill to rehearse a fire spreading."],
+      "mastery": "You can deliver a safe 90 minute lesson in which every learner lights a fire with a ferro rod.",
+      "mistakes": ["Skipping the safety brief when the group is experienced.", "Taking on too many learners.", "Walking away from a lit fire."]
+    },
+    {
+      "id": "fire-master-bow", "name": "Primitive Fire Mastery", "tier": 5, "requires": ["hand-drill", "fire-signals"], "hours": 30,
+      "summary": "Light fire dependably by several friction methods, in different conditions, and know your own success rate.",
+      "steps": ["Keep a log of every attempt: wood species, weather, method and result.", "Compare spindle and board pairs, such as willow, cedar and yucca, across 10 attempts each.", "Practise in damp, cold and windy conditions as well as ideal ones.", "Share your results with a bushcraft or primitive skills group."],
+      "drills": ["Do 50 logged bow drill sets across 5 woods.", "Do 20 logged hand drill sets."],
+      "mastery": "You can produce an ember with a bow drill in 4 of 5 attempts, in any condition you have practised.",
+      "mistakes": ["Skipping the log, so you repeat failures.", "Using wet or resinous wood.", "Quitting after one hot day of success."]
+    },
+    {
+      "id": "fire-expedition", "name": "Fire in Snow, Altitude & Desert", "tier": 5, "requires": ["wet-weather-fire", "fire-management-long"], "hours": 20,
+      "summary": "Adapt your fire craft to extreme conditions where fuel, oxygen and ground are all different.",
+      "steps": ["In snow, build a platform of green logs so the fire does not sink and melt out.", "At altitude, expect slower burning and more smoke, and use extra kindling and a windbreak.", "In desert, use dry brush sparingly, never burn near vegetation, and confirm fires are legal.", "Carry waterproof starters and a lighter in an inside pocket to keep them warm and working."],
+      "drills": ["Light a fire on 20 centimetres of snow using a log platform.", "Complete 3 trips in different extreme conditions and log fuel use for each."],
+      "mastery": "You can light and keep a fire for 2 hours in snow or wind using only local fuel and your kit.",
+      "mistakes": ["Building directly on snow so the fire drops out.", "Burning scarce desert vegetation.", "Keeping lighters in cold outer pockets where they fail."]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "hobby": "technical-writing",
+  "nodes": [
+    {
+      "id": "know-your-reader", "name": "Know Your Reader", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Good technical writing starts with one specific reader and one specific job they want to finish. This node teaches you to define both before you type a word.",
+      "steps": ["Write a one-sentence reader profile: who they are, what they already know, and what they are trying to get done today.", "List three things this reader does not know yet, and decide which ones you must explain and which you can link to.", "Write the task goal as a verb phrase, such as 'Install the CLI and run a first command', and keep it at the top of your notes.", "Interview or watch one real person attempt the task, and note every place they hesitate."],
+      "drills": ["Write reader profiles for three different audiences of the same product (beginner, admin, developer), each under 40 words.", "Take a page you wrote earlier and cross out every sentence that does not help your stated reader finish the task."],
+      "mastery": "You can state the reader, their starting knowledge and their task goal in three sentences, and a stranger agrees the profile fits.",
+      "mistakes": ["Writing for yourself, so steps skip things that feel obvious to you.", "Aiming at 'everyone', which ends up helping nobody.", "Explaining background the reader did not ask for before the task."]
+    },
+    {
+      "id": "plain-language", "name": "Plain Language", "tier": 1, "requires": [], "hours": 3, "partyTrick": 5,
+      "summary": "Short words, short sentences and active voice make instructions faster to read and harder to misread. This is the base layer under every other technical writing skill.",
+      "steps": ["Rewrite passive sentences into active ones with a clear actor, such as 'The server sends the token' instead of 'The token is sent'.", "Swap vague or fancy words for plain ones: use 'use' not 'utilize', 'start' not 'commence'.", "Split any sentence over 25 words into two, and keep one idea per sentence.", "Read your draft aloud and mark every place you stumble or run out of breath."],
+      "drills": ["Take a 200-word paragraph from a terms-of-service page and rewrite it at a general reading level in under 120 words.", "Do ten sentence rewrites a day for five days, converting passive to active and cutting filler words."],
+      "mastery": "You rewrite a dense 150-word paragraph so it is at least 30 percent shorter, uses mostly active voice, and a colleague gets every fact from it.",
+      "mistakes": ["Stacking nouns into long chains like 'user account password reset request form'.", "Keeping hedges such as 'basically' and 'in order to' that add nothing.", "Using the same term for two things, or two terms for one thing."]
+    },
+    {
+      "id": "numbered-procedures", "name": "Writing Numbered Procedures", "tier": 1, "requires": ["know-your-reader"], "hours": 3,
+      "summary": "A procedure is a numbered list where each step is one action the reader can perform and verify. It is the most common unit of real-world documentation.",
+      "steps": ["Start every step with an imperative verb: 'Click Save', 'Run the command', 'Open Settings'.", "Keep one action per step, and put the result on its own line, such as 'The dialog closes and a green banner appears'.", "State prerequisites and expected time before step 1, not buried in the middle.", "Bold interface labels exactly as they appear on screen and put commands in code formatting."],
+      "drills": ["Write a 6 to 10 step procedure for a task you do daily, such as setting up a printer, and test it on a friend without helping.", "Take a paragraph-style how-to from a forum and convert it into a numbered procedure with prerequisites and expected results."],
+      "mastery": "A first-time reader completes your 8-step procedure without asking a single question and without skipping or reordering a step.",
+      "mistakes": ["Combining several actions in one step, so readers miss the second one.", "Describing the goal instead of giving the action.", "Leaving out the expected result, so readers cannot tell if they went wrong."]
+    },
+    {
+      "id": "test-your-own-docs", "name": "Follow Your Own Instructions", "tier": 1, "requires": ["numbered-procedures"], "hours": 2,
+      "summary": "The cheapest quality check is doing exactly what your text says on a clean machine or fresh setup. It exposes missing steps faster than any review.",
+      "steps": ["Set up a clean environment, such as a new user account, a virtual machine or a freshly reset device.", "Follow your procedure literally, touching only what the text tells you to touch, and write down every gap.", "Fix the gaps in the text rather than in your memory, then repeat the run until it passes untouched.", "Record the version of the product and date you tested against at the end of the page."],
+      "drills": ["Run a full procedure test on one 10-step guide and log at least the number of gaps you found and fixed.", "Swap procedures with a friend, follow theirs literally, and return a list of every point where you had to guess."],
+      "mastery": "You complete a full clean-environment run of your own guide with zero deviations and record the tested version.",
+      "mistakes": ["Testing on your own machine where hidden settings already exist.", "Quietly fixing problems while testing instead of updating the text.", "Assuming a guide that worked once still works after a software update."]
+    },
+    {
+      "id": "document-structure", "name": "Structure and Headings", "tier": 2, "requires": ["plain-language", "numbered-procedures"], "hours": 5,
+      "summary": "Readers scan before they read. Strong headings, short sections and consistent patterns let them find the answer in seconds.",
+      "steps": ["Sort content into types: tasks (how to), concepts (what and why), and reference (lookup facts), and keep them in separate sections.", "Write headings that carry meaning on their own, like 'Reset a forgotten password' instead of 'Overview'.", "Put the most important point first in every section and paragraph, then supporting detail.", "Limit paragraphs to 3 or 4 sentences and use lists or tables for parallel items."],
+      "drills": ["Take a rambling 2000-word page, label each paragraph as task, concept or reference, then reorganise it into three clearly headed sections.", "Read only the headings of five of your pages and check that the headings alone tell the story."],
+      "mastery": "A reader skimming only your headings can state what the document covers and find a named topic in under 15 seconds.",
+      "mistakes": ["Using generic headings like 'Introduction' and 'Details'.", "Mixing a long concept explanation into the middle of a task steps list.", "Burying the key warning at the bottom of a page."]
+    },
+    {
+      "id": "markup-and-tools", "name": "Markdown and Docs Tooling", "tier": 2, "requires": ["document-structure"], "hours": 6,
+      "summary": "Modern documentation lives in plain-text markup, version control and publishing tools. Learning them lets you work alongside engineers and ship docs with the product.",
+      "steps": ["Learn Markdown fully: headings, lists, tables, code fences with language tags, links and images with alt text.", "Create a free Git repository, commit your doc changes with clear messages and open a pull request for a review.", "Build a small site with a static generator such as MkDocs, Docusaurus or Sphinx and read its config file.", "Set up a spell checker and a prose linter such as Vale with a simple style rule set."],
+      "drills": ["Publish a 5-page docs site from Markdown and deploy it to a free host such as GitHub Pages.", "Make 10 small commits across two weeks, each fixing one thing in your docs, and review them in a pull request."],
+      "mastery": "You publish a multi-page docs site from a Git repository with working navigation, a linter in the build and no broken links.",
+      "mistakes": ["Committing giant unfocused changes that nobody can review.", "Forgetting alt text and descriptive link text.", "Using screenshots of code instead of copyable code blocks."]
+    },
+    {
+      "id": "visuals-and-screenshots", "name": "Screenshots, Diagrams and Visuals", "tier": 2, "requires": ["document-structure"], "hours": 5,
+      "summary": "A well-chosen picture can replace a paragraph, but a bad one adds noise and goes out of date quickly. Learn when to show and how to keep visuals maintainable.",
+      "steps": ["Capture screenshots at a consistent window size and crop to the relevant area, with numbered callouts for steps.", "Redact personal data and use dummy accounts so images are safe to publish.", "Draw simple flow diagrams in a text-based tool such as Mermaid or PlantUML so they can live in version control.", "Add alt text that describes what the image means, and never rely on colour alone to carry information."],
+      "drills": ["Illustrate one procedure with five consistently sized, annotated screenshots and compare it with the text-only version.", "Redraw a messy architecture diagram with no more than 8 labelled boxes and arrows with verbs."],
+      "mastery": "You produce a visual set where every image has a caption, alt text and a callout, and a reader completes the task faster than with text alone.",
+      "mistakes": ["Using full-screen screenshots where a small crop would do.", "Letting UI screenshots go stale after a redesign.", "Making diagrams with too many crossing arrows."]
+    },
+    {
+      "id": "editing-for-clarity", "name": "Self-Editing and Style Guides", "tier": 2, "requires": ["plain-language", "test-your-own-docs"], "hours": 5,
+      "summary": "Writing is the first draft; editing makes it usable. Following a recognised style guide keeps terms, tone and formatting consistent across a whole doc set.",
+      "steps": ["Pick a style guide, such as the Google developer documentation style guide or the Microsoft Writing Style Guide, and use it for a month.", "Edit in passes: structure first, then paragraphs, then sentences, then spelling and punctuation.", "Build a glossary of product terms and a list of words you never use, then search your docs for violations.", "Wait at least a day before a final read and print or change the font to see the page afresh."],
+      "drills": ["Edit a 1000-word draft in four labelled passes and track the word count drop at each pass.", "Create a glossary of 20 product terms with an approved spelling and a one-line definition, and check one page against it."],
+      "mastery": "A page you edited passes a style linter with no errors and a peer reviewer finds no inconsistent terms in it.",
+      "mistakes": ["Fixing commas on a page whose structure is still broken.", "Mixing two style guides in the same doc set.", "Editing immediately after writing, when every sentence still feels right."]
+    },
+    {
+      "id": "api-and-code-docs", "name": "API and Code Documentation", "tier": 3, "requires": ["markup-and-tools", "editing-for-clarity"], "hours": 12,
+      "summary": "Developers read docs to get a request working. Good API docs combine a clear reference, runnable examples and a short quickstart.",
+      "steps": ["Learn to read an OpenAPI or Swagger spec and document each endpoint with parameters, types, defaults and error responses.", "Write a quickstart that gets a developer from nothing to a first successful call in under 10 minutes.", "Provide runnable code samples in at least two languages and test that each one actually executes.", "Document authentication, rate limits and common error codes with causes and fixes."],
+      "drills": ["Document a public sample API such as a weather or Pokemon API with five endpoints, an auth section and a working quickstart.", "Write and run code samples in two languages and fix every error until all pass in a clean environment."],
+      "mastery": "A developer unfamiliar with your API makes their first successful call from your quickstart in under 10 minutes and says nothing was missing.",
+      "mistakes": ["Copying code samples that were never run.", "Listing parameters without types, allowed values or an example.", "Only documenting the success case."]
+    },
+    {
+      "id": "information-architecture", "name": "Information Architecture and Navigation", "tier": 3, "requires": ["document-structure", "visuals-and-screenshots"], "hours": 10,
+      "summary": "A doc set is only useful if people can find things in it. Information architecture is the discipline of organising, labelling and linking pages so search and menus both work.",
+      "steps": ["Run a card-sorting exercise with five users to learn how they group topics, then compare with your current menu.", "Design a navigation tree no more than three levels deep, with labels in your users' vocabulary.", "Add cross-links between related tasks, concepts and reference pages, and a 'next steps' block at the end of each guide.", "Review search analytics or query logs to find the terms readers use that find nothing."],
+      "drills": ["Sort 30 page titles into groups with five testers and write down where at least three of them disagreed.", "Fix the 10 most common failed searches by adding keywords, aliases or new pages."],
+      "mastery": "In a five-person findability test, at least four of five locate a named answer in your doc set in under 30 seconds.",
+      "mistakes": ["Organising menus by company org chart, not by reader goals.", "Burying key pages four or five levels deep.", "Renaming pages without adding redirects."]
+    },
+    {
+      "id": "docs-as-code-workflow", "name": "Docs-as-Code Workflow", "tier": 3, "requires": ["markup-and-tools", "api-and-code-docs"], "hours": 12,
+      "summary": "Treating docs like software means reviews, automated checks and releases tied to product versions. It keeps docs correct as the product changes.",
+      "steps": ["Add continuous integration that builds the docs on every pull request and fails on broken links, lint errors and spelling.", "Use branches that match product versions and publish a version selector for readers.", "Write a contribution guide and a pull request template so engineers can submit docs fixes.", "Set up a review rule so every feature merge needs a docs change or an explicit exemption."],
+      "drills": ["Configure a CI job that runs a link checker and prose linter, and trigger it with three deliberate errors.", "Get one engineer to submit a docs pull request using only your contribution guide."],
+      "mastery": "Your docs repo blocks a bad merge automatically and ships two versioned releases, with at least one fix contributed by a non-writer.",
+      "mistakes": ["Adding so many lint rules that everyone ignores the failures.", "Keeping docs in a separate repo that no developer ever opens.", "Skipping versioning, so users of old releases read wrong instructions."]
+    },
+    {
+      "id": "usability-testing-docs", "name": "Usability Testing and Feedback Loops", "tier": 3, "requires": ["information-architecture", "test-your-own-docs"], "hours": 8,
+      "summary": "Real readers find problems you cannot see. Think-aloud tests, page ratings and support tickets tell you what to fix first.",
+      "steps": ["Recruit five target readers and ask each to complete a task using only your docs while thinking aloud.", "Observe silently, record the time and every hesitation, and resist the urge to help.", "Tag page feedback and support tickets by topic to find the pages that cause the most confusion.", "Prioritise fixes by frequency times severity, then retest after the change."],
+      "drills": ["Run a five-person think-aloud test on one guide and produce a ranked list of at least eight issues.", "Compare the support ticket count for one feature before and after a rewrite of its docs over four weeks."],
+      "mastery": "You run a test round, fix the top issues and show a measurable gain such as higher task success or fewer tickets after retesting.",
+      "mistakes": ["Helping testers mid-task, which hides the real problem.", "Testing colleagues who already know the product.", "Collecting feedback and never closing the loop."]
+    },
+    {
+      "id": "docs-strategy", "name": "Documentation Strategy and Planning", "tier": 4, "requires": ["docs-as-code-workflow", "usability-testing-docs"], "hours": 20,
+      "summary": "At expert level you decide what to document, in what order and with what resources. Strategy connects documentation to product launches, support costs and business goals.",
+      "steps": ["Audit the whole doc set: list every page, its owner, last review date, traffic and accuracy, and flag the gaps.", "Define a content model with standard templates for tutorials, how-tos, concepts and reference.", "Set measurable goals such as time to first success, ticket deflection and search success rate, and report on them quarterly.", "Plan a style for content ownership, reviews and retirement so pages do not rot."],
+      "drills": ["Audit at least 50 pages of a real project and produce a prioritised roadmap of the top 10 fixes with effort estimates.", "Write a one-page documentation plan for an upcoming launch, with deliverables, owners and a timeline."],
+      "mastery": "You present a documentation strategy to stakeholders with metrics, a roadmap and a staffing plan, and get it adopted.",
+      "mistakes": ["Documenting everything equally instead of by user impact.", "Setting goals that cannot be measured.", "Leaving pages unowned so nobody updates them."]
+    },
+    {
+      "id": "specialist-domain", "name": "Specialist and Regulated Documentation", "tier": 4, "requires": ["api-and-code-docs", "usability-testing-docs"], "hours": 25,
+      "summary": "Some fields demand more rigour: medical devices, aviation, finance, hardware and safety-critical software. Writers here handle standards, controlled vocabulary and legal risk.",
+      "steps": ["Learn the standards in your field, such as ISO and IEC 82079 for instructions for use, or ASD-STE100 Simplified Technical English for aerospace.", "Write warnings in the standard hierarchy (danger, warning, caution) and place them before the step they apply to.", "Use structured authoring such as DITA or DocBook with reusable topics and conditional text for variants.", "Keep a documented review and sign-off trail with subject experts for every release."],
+      "drills": ["Rewrite a 10-step manual procedure in ASD-STE100 and check every word against the approved dictionary.", "Build a small DITA topic set with a map and conditional output for two product variants."],
+      "mastery": "You deliver a complete controlled-vocabulary or regulated manual that passes subject-expert review and compliance checks with no rewrites.",
+      "mistakes": ["Placing a warning after the step that causes the hazard.", "Copying text between variants by hand instead of reusing it.", "Skipping expert sign-off to meet a deadline."]
+    },
+    {
+      "id": "lead-docs-team", "name": "Lead and Mentor a Docs Team", "tier": 5, "requires": ["docs-strategy", "specialist-domain"], "hours": 40,
+      "summary": "The master level is multiplying your impact: building teams, standards and people. You raise the writing quality of every engineer and writer around you.",
+      "steps": ["Create a hiring and onboarding plan for writers, including a writing test, a style guide and a first-month project.", "Run regular doc reviews with specific, kind feedback that points to the style guide, not to taste.", "Teach workshops to engineers on writing release notes, READMEs and design documents.", "Track team metrics and rotate writers across products so knowledge does not sit with one person."],
+      "drills": ["Run three doc-review sessions with a junior writer over six weeks and track their edit count dropping.", "Deliver a 45-minute workshop on clear technical writing to a group of at least eight engineers and collect written feedback."],
+      "mastery": "Your team ships docs on schedule across several products, new writers are productive within a month, and engineers write good first drafts unprompted.",
+      "mistakes": ["Rewriting everything yourself instead of coaching.", "Giving feedback based on personal taste, not agreed standards.", "Measuring output by page count rather than reader success."]
+    },
+    {
+      "id": "publish-and-certify", "name": "Public Portfolio and Certification", "tier": 5, "requires": ["docs-strategy"], "hours": 30,
+      "summary": "Recognised credentials and public work prove your skill. A portfolio, conference talks and certifications open senior roles and community standing.",
+      "steps": ["Build a portfolio site with three to five samples that show the reader, the problem and the result, not only the text.", "Study for a recognised credential such as the Certified Professional Technical Communicator (CPTC) offered by the Society for Technical Communication.", "Contribute docs to an open-source project, and keep a log of merged pull requests.", "Submit a talk or article to a documentation community, such as Write the Docs, and present it."],
+      "drills": ["Publish a portfolio with at least four samples, each with a short case study of 150 words on audience and outcome.", "Make at least five merged documentation contributions to an open-source project over three months."],
+      "mastery": "You hold a recognised credential or have spoken publicly, and your portfolio leads to interviews or freelance clients.",
+      "mistakes": ["Showing only polished text with no context on the reader or goal.", "Including confidential work without permission.", "Waiting for a perfect portfolio instead of publishing and improving."]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "hobby": "recreational-math",
+  "nodes": [
+    {
+      "id": "number-puzzles", "name": "Number Puzzles and Patterns", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Warm up with sequences, magic squares and digit puzzles that build number sense.",
+      "steps": ["Solve a handful of sequence puzzles, finding differences, ratios and the Fibonacci rule.", "Build a 3 by 3 magic square with the rows, columns and diagonals summing to 15.", "Try cryptarithms like SEND + MORE = MONEY, assigning digits to letters.", "Write down each pattern you find and test it on the next term."],
+      "drills": ["Solve 10 sequence puzzles in 30 minutes.", "Solve 3 cryptarithms and check the answers by adding."],
+      "mastery": "You solve 8 of 10 mixed number puzzles from a puzzle book without hints.",
+      "mistakes": ["Guessing a rule from two terms.", "Not checking the pattern on a later term.", "Giving up before trying small cases."]
+    },
+    {
+      "id": "logic-and-liars", "name": "Logic Puzzles and Knights and Knaves", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Reason carefully with statements that may be true or false, as in Smullyan's puzzles.",
+      "steps": ["Learn the setup where knights always tell the truth and knaves always lie.", "Test each possibility with a small table of cases.", "Use contradiction: assume a statement is true and see if it leads to nonsense.", "Check your final answer against every statement in the puzzle."],
+      "drills": ["Solve 8 knights and knaves puzzles using a truth table.", "Invent one puzzle of your own and test it on a friend."],
+      "mastery": "You solve a three person knights and knaves puzzle in under 10 minutes and explain every step.",
+      "mistakes": ["Skipping the check of the answer.", "Assuming statements are independent.", "Mixing up who lies and who tells the truth."]
+    },
+    {
+      "id": "counting-and-combinations", "name": "Counting and Combinations", "tier": 1, "requires": ["number-puzzles"], "hours": 4,
+      "summary": "Count arrangements without listing them: permutations, combinations and the pigeonhole principle.",
+      "steps": ["Learn that arranging n different items gives n factorial, and practise with 5 and 6 items.", "Learn choosing k from n using the combination formula n choose k.", "Use the pigeonhole principle on simple problems, like two people sharing a birthday month in a group of 13.", "Check your counts by listing small cases by hand."],
+      "drills": ["Solve 10 counting problems with cards and coins.", "Compute 5 choose 2 and 10 choose 3 by hand."],
+      "mastery": "You correctly answer 8 of 10 counting problems and explain each choice of formula.",
+      "mistakes": ["Counting the same arrangement twice.", "Using permutations when order does not matter.", "Forgetting to divide for repeated items."]
+    },
+    {
+      "id": "paradoxes-and-probability", "name": "Probability Paradoxes", "tier": 1, "requires": ["logic-and-liars"], "hours": 4,
+      "summary": "Wrestle with the Monty Hall problem, the birthday paradox and other results that feel wrong.",
+      "steps": ["Simulate the Monty Hall game with three cups and a friend, 30 rounds, switching every time.", "Compute the birthday paradox: with 23 people the chance of a shared birthday passes 50 percent.", "Study the two child problem and see why wording changes the answer.", "Explain each result in a sentence to someone else."],
+      "drills": ["Run 30 Monty Hall trials with and without switching and compare.", "Calculate the birthday probability for 10, 23 and 40 people."],
+      "mastery": "You explain why switching wins 2 in 3 times in Monty Hall using a clear case table.",
+      "mistakes": ["Trusting intuition over enumeration.", "Ignoring how the host chooses a door.", "Confusing independent events with conditional ones."]
+    },
+    {
+      "id": "proof-by-induction-and-contradiction", "name": "Induction and Contradiction", "tier": 2, "requires": ["number-puzzles", "counting-and-combinations"], "hours": 8,
+      "summary": "Learn the two proof methods behind many beautiful results: induction and proof by contradiction.",
+      "steps": ["Prove that the sum 1 + 2 + ... + n equals n(n+1)/2 by induction, checking the base case first.", "Prove that the square root of 2 is irrational by contradiction.", "Write each proof in your own words and name the base case and inductive step.", "Try a domino or tile problem where induction fits."],
+      "drills": ["Write out 5 inductive proofs of sum formulas.", "Reproduce the proof of irrationality of root 2 from memory."],
+      "mastery": "You write a correct induction proof for a new sum formula and check it with n = 1 to 5.",
+      "mistakes": ["Forgetting the base case.", "Assuming the claim you want to prove.", "Skipping the inductive step."]
+    },
+    {
+      "id": "graph-puzzles", "name": "Graph Puzzles and Bridges", "tier": 2, "requires": ["counting-and-combinations"], "hours": 8,
+      "summary": "Model puzzles as networks, from Euler's bridges of Konigsberg to colouring maps.",
+      "steps": ["Redraw the Konigsberg bridges as a graph with four nodes and seven edges.", "Learn Euler's rule: a path covering every edge once exists if zero or two nodes have odd degree.", "Colour a map with four colours and see how the graph helps.", "Solve a handshake problem using the degree sum rule."],
+      "drills": ["Test 10 drawings for an Euler path by counting degrees.", "Colour 5 maps with as few colours as possible."],
+      "mastery": "You decide in under a minute whether a drawn network can be traced without lifting your pen and justify it.",
+      "mistakes": ["Counting nodes instead of edges at each vertex.", "Forgetting to check connectivity.", "Treating crossings as nodes."]
+    },
+    {
+      "id": "number-theory-fun", "name": "Primes, Divisibility and Modular Tricks", "tier": 2, "requires": ["proof-by-induction-and-contradiction"], "hours": 8,
+      "summary": "Explore primes, divisibility rules and clock arithmetic that power card tricks and codes.",
+      "steps": ["Use the sieve of Eratosthenes to list the primes up to 100 by hand.", "Learn divisibility rules for 3, 9 and 11 and prove the rule for 9.", "Practise clock arithmetic, for example what is 17 mod 5, and day of the week calculations.", "Try a Caesar cipher using modular arithmetic."],
+      "drills": ["Find all primes below 200 by sieve in 20 minutes.", "Work out the day of the week for 5 dates by mod 7."],
+      "mastery": "You find the last digit of 7 to the power of 100 using cycles and explain your method.",
+      "mistakes": ["Counting 1 as prime.", "Ignoring remainders when negative.", "Memorising rules without proof."]
+    },
+    {
+      "id": "geometry-and-tiling", "name": "Geometry, Tilings and Dissections", "tier": 2, "requires": ["number-puzzles"], "hours": 7,
+      "summary": "Cut, fold and tile shapes to find area proofs and surprising dissections.",
+      "steps": ["Prove the Pythagorean theorem with a rearrangement of four triangles in a square.", "Learn which regular polygons tile the plane: triangle, square and hexagon.", "Try the mutilated chessboard problem and colour the board to see why it fails.", "Fold paper to make a regular hexagon or a golden rectangle."],
+      "drills": ["Do 3 different dissection puzzles with paper.", "Tile a plane with 3 different shapes on graph paper."],
+      "mastery": "You explain the mutilated chessboard impossibility using a colouring argument.",
+      "mistakes": ["Trusting a picture without proof.", "Measuring instead of reasoning.", "Forgetting to check the angles at vertices."]
+    },
+    {
+      "id": "infinity-and-sets", "name": "Infinity and Cantor's Ideas", "tier": 3, "requires": ["number-theory-fun", "proof-by-induction-and-contradiction"], "hours": 15,
+      "summary": "Compare sizes of infinite sets and meet countable and uncountable infinities.",
+      "steps": ["Match the natural numbers with the even numbers to see they have the same size.", "Show that the rationals are countable using a zigzag listing.", "Learn Cantor's diagonal argument that the real numbers are not countable.", "Read about Hilbert's Hotel and explain it to a friend."],
+      "drills": ["Write out the diagonal argument for a list of 8 numbers.", "Create a bijection between integers and naturals."],
+      "mastery": "You present Cantor's diagonal proof clearly in five minutes to someone who has not seen it.",
+      "mistakes": ["Treating infinity as a number.", "Assuming all infinite sets are the same size.", "Diagonalising without changing every digit."]
+    },
+    {
+      "id": "game-theory-and-nim", "name": "Combinatorial Games and Nim", "tier": 3, "requires": ["number-theory-fun", "graph-puzzles"], "hours": 15,
+      "summary": "Solve games like Nim using binary and winning positions, and learn the idea of a strategy.",
+      "steps": ["Play Nim with piles of 3, 4 and 5 and find the winning moves by hand.", "Learn the nim sum using binary exclusive or and apply it.", "Analyse small games by working backwards from the end positions.", "Invent a variation and find who wins with perfect play."],
+      "drills": ["Solve 10 Nim positions by nim sum.", "Win 5 games in a row against a friend as the second player."],
+      "mastery": "You win Nim from any winning position against a friend and explain the nim sum rule.",
+      "mistakes": ["Not working backwards from the end.", "Mixing up normal and misere play.", "Skipping the binary check."]
+    },
+    {
+      "id": "recreational-topology", "name": "Knots, Mobius Strips and Topology", "tier": 3, "requires": ["geometry-and-tiling", "graph-puzzles"], "hours": 14,
+      "summary": "Discover shapes that deform without tearing: Mobius bands, Klein bottles and knots.",
+      "steps": ["Make a Mobius strip with a paper strip and one half twist, and cut it down the middle.", "Compare with a strip with two half twists and record the results.", "Learn Euler's formula V - E + F = 2 and test it on five solids.", "Tie simple knots and decide if two are the same using the Reidemeister moves."],
+      "drills": ["Cut 5 paper bands with different twists and predict the outcome.", "Check Euler's formula on 6 polyhedra."],
+      "mastery": "You predict the result of cutting a strip with one, two or three twists before you cut.",
+      "mistakes": ["Calling a twisted band a different surface without checking.", "Counting faces incorrectly.", "Pulling a knot tight before checking."]
+    },
+    {
+      "id": "original-puzzle-design", "name": "Designing Original Puzzles", "tier": 4, "requires": ["game-theory-and-nim", "infinity-and-sets"], "hours": 30,
+      "summary": "Invent your own puzzles with a unique answer and a satisfying insight.",
+      "steps": ["Start from a known puzzle and change one rule to create a variation.", "Check that the puzzle has exactly one solution by exhausting cases or by proof.", "Test on three friends, timing how long they take and where they get stuck.", "Refine the wording until the puzzle is clear and fair."],
+      "drills": ["Design 5 puzzles and test each with at least two people.", "Verify uniqueness of solution for each by a written argument."],
+      "mastery": "You publish a puzzle that at least 10 strangers solve and none finds an alternative answer.",
+      "mistakes": ["Leaving ambiguous wording.", "Forgetting to prove uniqueness.", "Making puzzles harder without an insight."]
+    },
+    {
+      "id": "math-communication", "name": "Explaining and Presenting Maths", "tier": 4, "requires": ["infinity-and-sets", "recreational-topology"], "hours": 30,
+      "summary": "Share results through talks, videos or writing so that non mathematicians enjoy them.",
+      "steps": ["Pick a topic and write a one page explanation that uses no jargon.", "Prepare a 10 minute talk with a hands on demonstration.", "Rehearse with a friend and cut anything that confuses them.", "Give the talk at a club, school or online meetup."],
+      "drills": ["Give three short talks to different audiences.", "Rewrite one explanation three times to make it shorter."],
+      "mastery": "You give a 10 minute talk that a non specialist audience can summarise correctly afterwards.",
+      "mistakes": ["Using notation before an example.", "Skipping the motivating question.", "Overrunning the time."]
+    },
+    {
+      "id": "olympiad-style-problems", "name": "Olympiad Style Problem Solving", "tier": 4, "requires": ["number-theory-fun", "proof-by-induction-and-contradiction"], "hours": 40,
+      "summary": "Tackle contest level problems that need creativity and strong technique.",
+      "steps": ["Work through past problems from a national maths olympiad or Putnam style contests.", "Learn key tools: invariants, extremal principle, pigeonhole and modular arithmetic.", "Write a full proof for each problem, then compare to a published solution.", "Keep a log of techniques and the problems where each helped."],
+      "drills": ["Spend 3 hours on three problems with no hints, then check solutions.", "Solve 20 problems in a month and log techniques."],
+      "mastery": "You solve 4 of 10 past national olympiad problems with full written proofs.",
+      "mistakes": ["Reading the solution too early.", "Writing sketches rather than proofs.", "Not reviewing missed problems."]
+    },
+    {
+      "id": "mathematical-discovery", "name": "Original Discovery and Experiment", "tier": 5, "requires": ["original-puzzle-design", "olympiad-style-problems"], "hours": 60,
+      "summary": "Explore conjectures with code and paper, finding patterns no one told you about.",
+      "steps": ["Pick an open ended question, such as patterns in the Collatz sequence or sums of squares.", "Write a short program to generate data and look for regularities.", "State a conjecture precisely and try to prove it or find a counterexample.", "Write up the result and share it with a maths community for feedback."],
+      "drills": ["Compute a table of 1000 values and plot a pattern.", "Prove or disprove three small conjectures a month."],
+      "mastery": "You write up a new result or an original proof of a known one that experienced mathematicians confirm is correct.",
+      "mistakes": ["Trusting data without proof.", "Not checking for known results.", "Stating a conjecture too vaguely."]
+    },
+    {
+      "id": "mentoring-and-clubs", "name": "Mentoring and Running a Maths Circle", "tier": 5, "requires": ["math-communication"], "hours": 40,
+      "summary": "Lead a maths circle or club where others discover ideas for themselves.",
+      "steps": ["Plan a weekly session with a hook, an open problem and time for discussion.", "Guide with questions rather than giving answers.", "Adapt problems for different ages and experience.", "Collect feedback and keep a library of tested problems."],
+      "drills": ["Run 8 sessions with the same group.", "Prepare 10 problems with hints on three levels."],
+      "mastery": "You run a circle of at least 6 regular attendees for a full term, with returning participants.",
+      "mistakes": ["Giving the answer too fast.", "Using problems that are too hard.", "Not preparing hints."]
+    }
+  ]
+}

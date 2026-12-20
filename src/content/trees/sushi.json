@@ -1,0 +1,157 @@
+{
+  "hobby": "sushi",
+  "nodes": [
+    {
+      "id": "sushi-rice-cooking", "name": "Cooking Sushi Rice", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Short-grain Japanese rice is the heart of sushi, and cooking it evenly with the right water ratio matters more than any fish.",
+      "steps": ["Wash short-grain rice in cold water, swirling and draining five or six times until the water runs nearly clear.", "Soak the rice for 30 minutes, then cook with a 1 to 1 rice to water ratio by volume in a rice cooker or heavy pot.", "Rest the cooked rice, covered, for 10 minutes so the steam finishes the grains evenly.", "Keep the lid on until you are ready to season, so the surface never dries out."],
+      "drills": ["Cook three batches, changing only the water ratio each time, and note which gives separate but tender grains.", "Cook the same batch with and without a 30 minute soak and compare the texture."],
+      "mastery": "You cook a batch where every grain is tender, intact and slightly sticky, with no hard centres and no mushy base.",
+      "mistakes": ["Skipping the washing, which leaves gummy surface starch.", "Using long-grain or basmati rice that will not hold together.", "Lifting the lid during cooking and losing steam."]
+    },
+    {
+      "id": "sushi-vinegar-seasoning", "name": "Seasoning with Sushi Vinegar", "tier": 1, "requires": ["sushi-rice-cooking"], "hours": 2,
+      "summary": "Sushi rice, or shari, is seasoned with a sweet and salty rice vinegar mix and cooled quickly to get its gloss and gentle tang.",
+      "steps": ["Warm rice vinegar, sugar and salt until dissolved, about 4 parts vinegar to 1 part sugar and a little salt, then cool it.", "Tip hot rice into a wide wooden or plastic tub and pour the vinegar over a spatula so it spreads evenly.", "Use a cutting motion with a flat paddle to separate the grains rather than stirring or mashing them.", "Fan the rice while you fold it until it reaches body temperature and shines.", "Cover with a damp cloth so the rice stays soft until you use it."],
+      "drills": ["Season four cups of rice and taste it on its own, adjusting the vinegar mix by small amounts on the next batch.", "Practise the cut and fold motion for five minutes on plain cooked rice until no clumps remain."],
+      "mastery": "You produce glossy, body-temperature rice that tastes balanced and tangy, with every grain separate and no clumps.",
+      "mistakes": ["Stirring the rice like porridge and crushing the grains.", "Adding vinegar to cold rice so it does not absorb.", "Over-seasoning, which makes the rice sharp and overpowers the fish."]
+    },
+    {
+      "id": "sushi-knife-care", "name": "Knife Handling and Sharpening", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A sharp knife cuts fish cleanly without tearing, so safe grip, a pull cut and basic whetstone sharpening come first.",
+      "steps": ["Hold the knife with a pinch grip at the base of the blade, and curl the fingertips of your other hand behind the knuckles.", "Practise drawing the blade through a cucumber in one long pull stroke from heel to tip instead of sawing.", "Soak a 1000 grit whetstone and sharpen at a steady angle of about 15 degrees, working both sides evenly.", "Finish on a fine stone or strop and test by slicing a sheet of paper cleanly.", "Wipe the blade with a damp cloth between cuts to stop rice and fish residue building up."],
+      "drills": ["Slice a cucumber into 40 even slices of 3 mm using one pull per slice.", "Sharpen a knife for 15 minutes on a whetstone twice a week for a month and keep a log of the results."],
+      "mastery": "You can slice a tomato in a single pull without pressure and your knife cleanly slices paper held in the air.",
+      "mistakes": ["Sawing back and forth, which shreds fish flesh.", "Changing the sharpening angle mid stroke and rounding the edge.", "Leaving the knife wet or dirty, which dulls it and spreads bacteria."]
+    },
+    {
+      "id": "sushi-food-safety", "name": "Fish Selection and Food Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Raw fish carries real risks, so you need to know what to buy, how to store it and how to keep your work area clean.",
+      "steps": ["Buy fish labelled sushi-grade or intended to be eaten raw from a fishmonger you trust, and ask when it was frozen or caught.", "Check that fish smells of the sea, not ammonia, and that the flesh is firm, bright and springs back when pressed.", "Transport it in a cooler with ice and refrigerate at 0 to 4 degrees Celsius until you slice it.", "Use separate boards and knives for raw fish, and wipe all surfaces with a food-safe sanitiser before and after.", "Wash your hands often and keep rice, fish and fillings out of the fridge for no more than about an hour at a time."],
+      "drills": ["Visit a fishmonger and compare three fish for smell, colour and firmness, writing a short note on each.", "Set up a clean prep station with a thermometer in the fridge and check it reads under 4 degrees Celsius for a week."],
+      "mastery": "You can explain how you chose, stored and handled each ingredient so that someone else could repeat the process safely.",
+      "mistakes": ["Buying fish only because it is cheap or looks pretty.", "Leaving fish at room temperature while you prepare the rice.", "Using the same board for raw fish and vegetables without cleaning."]
+    },
+    {
+      "id": "sushi-tamagoyaki-and-prep", "name": "Preparing Fillings and Garnishes", "tier": 1, "requires": ["sushi-knife-care"], "hours": 2,
+      "summary": "Cucumber, avocado, omelette and pickled ginger are the supporting cast of sushi, and clean cutting of them builds your knife control.",
+      "steps": ["Cut cucumber into long thin batons of about 7 mm, removing the seedy core for a firmer bite.", "Slice avocado just before use and brush it with a little lemon juice so it does not brown.", "Cook a thin tamagoyaki omelette in a pan, rolling it in layers, and slice it into strips.", "Cut nori sheets in half with scissors or a sharp knife, and keep them in a sealed bag so they stay crisp."],
+      "drills": ["Cut 20 cucumber batons that are all the same length and thickness.", "Make three tamagoyaki, aiming for an even yellow colour with no browning."],
+      "mastery": "You prepare a tray of fillings with uniform size and no browning that is ready to roll in under ten minutes.",
+      "mistakes": ["Cutting fillings too thick so the roll will not close.", "Letting avocado sit exposed and turn brown.", "Using soggy nori that tears when you roll."]
+    },
+    {
+      "id": "sushi-hosomaki", "name": "Hosomaki Thin Rolls", "tier": 2, "requires": ["sushi-vinegar-seasoning", "sushi-tamagoyaki-and-prep"], "hours": 3, "partyTrick": 10,
+      "summary": "Hosomaki are slim single-filling rolls wrapped in nori, and they teach the basic rolling motion with the bamboo mat.",
+      "steps": ["Wrap the bamboo mat in plastic wrap, place a half sheet of nori shiny side down and spread a thin layer of rice, leaving a strip clear at the far edge.", "Lay one filling, such as cucumber or tuna, in a line across the middle of the rice.", "Lift the near edge of the mat and roll it over the filling, pressing gently to tuck it in.", "Moisten the clear edge of nori with a little water, finish the roll and squeeze lightly to firm it up.", "Cut the roll in half, then slice each half into three pieces with a wet sharp knife."],
+      "drills": ["Roll ten cucumber kappa maki and check that each is round and tightly packed.", "Roll five tuna tekka maki and inspect the cross section for a centred filling."],
+      "mastery": "You roll ten hosomaki in a row with centred filling, tight round shape and clean cuts of equal size.",
+      "mistakes": ["Spreading rice too thick so the roll bursts.", "Over-filling the roll so it will not close.", "Pressing too hard and squashing the rice flat."]
+    },
+    {
+      "id": "sushi-futomaki-uramaki", "name": "Futomaki and Uramaki Rolls", "tier": 2, "requires": ["sushi-hosomaki"], "hours": 4, "partyTrick": 15,
+      "summary": "Thicker futomaki and inside-out uramaki use several fillings and a more confident rolling hand, and they cover most of the rolls on a typical menu.",
+      "steps": ["For futomaki, use a full sheet of nori with rice to the edges, and layer three or four fillings in the centre.", "For uramaki, spread rice over the whole nori sheet, flip it so rice faces the mat and add fillings on the nori side.", "Roll tightly and shape the roll into a rounded square or circle by pressing the mat around it.", "Coat the outside of uramaki in toasted sesame seeds or fish roe before slicing.", "Slice with a wet blade in a single pull and wipe it between cuts."],
+      "drills": ["Make three california rolls, checking that each has no loose rice and is evenly round.", "Roll two futomaki with four fillings and cut each into eight clean slices."],
+      "mastery": "You roll an inside-out roll and a futomaki that hold together when lifted with chopsticks and show an even spiral on the cut face.",
+      "mistakes": ["Using too much rice, which makes rolls bulky and dense.", "Leaving the plastic-wrapped mat loose so the roll sags.", "Cutting with a dry knife that drags the rice."]
+    },
+    {
+      "id": "sushi-temaki-and-gunkan", "name": "Temaki and Gunkan Maki", "tier": 2, "requires": ["sushi-hosomaki"], "hours": 3,
+      "summary": "Hand rolls and battleship rolls need no mat, and they are ideal for soft toppings like roe, uni and chopped fish.",
+      "steps": ["For temaki, lay a half sheet of nori in your palm, spread a thin patch of rice on the left side and add fillings on a diagonal.", "Fold the bottom corner up and roll the nori into a cone, sealing it with a grain of rice.", "For gunkan, shape a small oval of rice and wrap a strip of nori around the side as a wall.", "Spoon salmon roe, chopped tuna or a quail egg yolk on top just before serving.", "Serve temaki straight away, since nori softens within a couple of minutes."],
+      "drills": ["Make six temaki and aim for a tight cone in under 40 seconds each.", "Make eight gunkan with even nori walls and no gaps."],
+      "mastery": "You make a tight hand roll in under a minute, and eight gunkan with straight walls and toppings that stay in place.",
+      "mistakes": ["Overfilling the hand roll so it unrolls.", "Wrapping the nori too loosely around the gunkan so it gapes.", "Preparing temaki ahead so the nori turns chewy."]
+    },
+    {
+      "id": "sushi-rice-shaping", "name": "Shaping Rice for Nigiri", "tier": 2, "requires": ["sushi-vinegar-seasoning"], "hours": 4,
+      "summary": "A nigiri base should hold together in the hand yet fall apart gently in the mouth, which takes consistent weight and light pressure.",
+      "steps": ["Dip your hands in tezu, water with a splash of rice vinegar, to stop rice sticking.", "Pick up about 15 to 20 grams of rice and form it into a loose oblong with gentle pressure.", "Use your thumb and two fingers to form the ends and top, turning the piece a few times.", "Weigh a finished piece on a scale and compare it to the next to build consistency.", "Check that the piece is airy inside, with grains still lightly aligned."],
+      "drills": ["Shape 30 rice bases and weigh each, aiming for pieces within 2 grams of each other.", "Drop each rice piece from 5 cm and check it holds its form without squashing."],
+      "mastery": "You shape ten rice bases within 2 grams of each other that hold their form when picked up but fall apart softly on the tongue.",
+      "mistakes": ["Squeezing so hard that the rice becomes a dense brick.", "Working with dry hands so grains stick to your skin.", "Forming pieces of inconsistent size."]
+    },
+    {
+      "id": "sushi-fish-slicing", "name": "Slicing Fish for Nigiri and Sashimi", "tier": 3, "requires": ["sushi-food-safety", "sushi-knife-care"], "hours": 5,
+      "summary": "Fish is cut across the grain in single smooth strokes, with slice thickness and angle chosen to suit each type of flesh.",
+      "steps": ["Start with a pre-trimmed block of salmon or tuna called a saku, keeping it cold and patted dry.", "Identify the grain, then cut across it using the full length of the blade in one pull toward you.", "Cut nigiri slices about 5 mm thick at a slight angle, and sashimi slices closer to 8 to 10 mm.", "Cut lean, firm fish like tuna thinner, and fatty fish like salmon belly slightly thicker.", "Keep the block on ice and return it to the fridge as soon as you finish."],
+      "drills": ["Slice 20 pieces from a salmon block, measuring thickness with a ruler on every fifth cut.", "Practise one-pull slicing on a block of firm tofu for ten minutes before touching real fish."],
+      "mastery": "You cut 20 slices of fish with smooth shiny surfaces, with thickness varying by no more than 1 mm between pieces.",
+      "mistakes": ["Sawing the fish, which leaves ragged surfaces.", "Cutting along the grain so that slices fall apart.", "Letting the fish warm up on the board while you work."]
+    },
+    {
+      "id": "sushi-nigiri", "name": "Assembling Nigiri", "tier": 3, "requires": ["sushi-rice-shaping", "sushi-fish-slicing"], "hours": 6, "partyTrick": 15,
+      "summary": "Nigiri brings rice and topping together with a dab of wasabi and a quick, light press, and it is the true test of your skill.",
+      "steps": ["Place a slice of fish in your left palm and dab a small amount of fresh wasabi on the centre.", "Lay the rice base on top of the fish, press lightly with your index finger and turn the piece over.", "Shape the topping with two fingers on top and your thumb at the sides, pressing just once or twice.", "Rotate the piece 180 degrees and press again, so the topping hugs the rice.", "Serve straight away with the fish facing up and the rice slightly warm."],
+      "drills": ["Assemble 20 pieces of salmon nigiri in 30 minutes, then rate each for shape and tightness.", "Do 10 pieces with each hand movement slowed down, repeating until the fish sits flat without gaps."],
+      "mastery": "You build ten matching nigiri that hold together when lifted by hand and show no gaps between topping and rice.",
+      "mistakes": ["Pressing too many times so the rice compacts.", "Adding too much wasabi, which masks the fish.", "Using rice that is too cold, making it hard and dry."]
+    },
+    {
+      "id": "sushi-seafood-varieties", "name": "Handling Squid, Shrimp, Eel and Shellfish", "tier": 3, "requires": ["sushi-nigiri"], "hours": 6,
+      "summary": "Different seafood needs different preparation, from scoring squid to butterflying shrimp and glazing eel, to be safe and tender.",
+      "steps": ["Butterfly cooked ebi shrimp by skewering them straight to stop curling, boiling gently, then slicing along the belly.", "Score squid in a fine crosshatch with the knife tip so it holds soy and is easier to chew.", "Brush grilled unagi with sweet tare sauce and warm it quickly under a grill or blowtorch.", "Buy shellfish like scallops alive or very fresh, keep them cold and cook any that look doubtful.", "Always cook seafood fully if you are unsure of its source, and avoid raw shellfish when pregnant or immunocompromised."],
+      "drills": ["Prepare five ebi and five squid pieces, checking that none curl or tear.", "Make a batch of tare by simmering soy, mirin and sugar for 15 minutes until it coats a spoon."],
+      "mastery": "You prepare four different seafood toppings, each correctly cooked or cut, and serve them as nigiri with neat matching presentation.",
+      "mistakes": ["Overcooking shrimp so it turns rubbery.", "Skipping the scoring on squid so it is tough.", "Assuming all shellfish is safe raw without checking the source."]
+    },
+    {
+      "id": "sushi-sauces-and-condiments", "name": "Sauces, Wasabi and Pickled Ginger", "tier": 3, "requires": ["sushi-hosomaki"], "hours": 3,
+      "summary": "Good condiments finish a plate, and making gari, tare and spicy mayo yourself gives sushi balance and freshness.",
+      "steps": ["Slice young ginger paper thin on a mandoline and salt it for 10 minutes before pickling in sweet rice vinegar.", "Grate real wasabi rhizome on a fine grater in a circular motion, and use it within 15 minutes.", "Mix Japanese mayonnaise with sriracha and a little lime juice for a spicy sauce.", "Pour a small amount of soy into a dish and never dunk the rice side of nigiri."],
+      "drills": ["Make a jar of gari and taste it after 24 hours and after 3 days.", "Mix three versions of spicy mayo with different ratios and pick your favourite."],
+      "mastery": "You serve a plate with homemade ginger and sauce that complement the fish, with nothing overpowering the topping.",
+      "mistakes": ["Using too much wasabi paste from a tube that hides the fish.", "Slicing ginger too thick so it stays harsh.", "Drowning the rice in soy sauce."]
+    },
+    {
+      "id": "sushi-whole-fish-breakdown", "name": "Breaking Down a Whole Fish", "tier": 4, "requires": ["sushi-seafood-varieties", "sushi-fish-slicing"], "hours": 8,
+      "summary": "Filleting a whole fish with a long knife gives you the best quality and value, and teaches the anatomy behind sashimi cuts.",
+      "steps": ["Scale and gut a whole fish such as sea bream or mackerel, rinsing the cavity under cold running water and drying it.", "Cut behind the gill plate down to the backbone, then slide the knife along the spine in long strokes to free each fillet.", "Remove pin bones with tweezers, and peel away the skin by starting at the tail with the blade flat.", "Trim the fillet into a rectangular saku and keep every offcut for soup or cooked dishes.", "Clean the board and knife immediately, and keep the fish on ice throughout."],
+      "drills": ["Fillet five whole mackerel in a row, comparing the yield of each against its starting weight.", "Time yourself breaking down one bream, aiming for under 15 minutes with no tears in the flesh."],
+      "mastery": "You fillet a whole fish in under 15 minutes with clean bones and flesh, losing less than a fifth of the flesh to waste.",
+      "mistakes": ["Cutting too close to the spine and wasting flesh.", "Missing pin bones that spoil the texture.", "Working at room temperature and letting the fish soften."]
+    },
+    {
+      "id": "sushi-curing-and-aging", "name": "Curing, Marinating and Aging Fish", "tier": 4, "requires": ["sushi-whole-fish-breakdown"], "hours": 8,
+      "summary": "Traditional sushi uses salt, vinegar, kombu and rest time to improve texture and flavour, and this is where chefs show real craft.",
+      "steps": ["Salt mackerel for 30 to 45 minutes, rinse it, then marinate in rice vinegar for about 20 minutes to make shime saba.", "Press a fillet of white fish between sheets of kombu for several hours in the fridge to make kobujime.", "Soak tuna slices in a soy, mirin and sake mix for 15 minutes for zuke.", "Age a thick saku wrapped in paper towel for one to three days in the fridge to deepen flavour, checking smell daily.", "Discard any fish that smells off, since curing does not make poor quality fish safe."],
+      "drills": ["Cure one mackerel and taste it at the 20 minute, 40 minute and 60 minute vinegar marks.", "Make kobujime with two types of white fish and compare them side by side."],
+      "mastery": "You serve three cured or aged toppings, such as shime saba and kobujime, with balanced seasoning and a firm, silky texture.",
+      "mistakes": ["Over-salting or over-marinating until the fish turns tough and sour.", "Aging fish without checking freshness each day.", "Using poor-quality fish and hoping the cure will rescue it."]
+    },
+    {
+      "id": "sushi-omakase-menu", "name": "Designing an Omakase Course", "tier": 4, "requires": ["sushi-curing-and-aging", "sushi-sauces-and-condiments"], "hours": 10, "partyTrick": 60,
+      "summary": "An omakase is a planned sequence of bites, moving from light to rich, with each piece seasoned and finished by the chef.",
+      "steps": ["Choose 10 to 12 pieces that progress from white fish to silver skin, then fatty tuna, then eel, and finish with tamago.", "Season each piece yourself with a brush of nikiri soy or a pinch of salt, so no dipping is needed.", "Vary the rice temperature and the vinegar level slightly across the course to match each topping.", "Time the service so every piece reaches the guest within seconds of being shaped.", "Ask guests about allergies and dietary needs before you begin, and label ingredients clearly."],
+      "drills": ["Plan a 10 piece menu on paper, then make a full dress rehearsal for two people.", "Serve the full menu to four friends and ask for notes on the pacing and balance."],
+      "mastery": "You serve a 10 piece tasting menu to four guests within 45 minutes, with every piece shaped and seasoned to order.",
+      "mistakes": ["Starting with the richest fish so later pieces taste bland.", "Rushing the pacing so guests feel overwhelmed.", "Skipping the allergy check before serving raw fish."]
+    },
+    {
+      "id": "sushi-regional-styles", "name": "Regional and Pressed Styles", "tier": 4, "requires": ["sushi-futomaki-uramaki", "sushi-nigiri"], "hours": 6,
+      "summary": "Beyond nigiri and maki, styles like oshizushi, chirashi and inari show the breadth of the tradition and test your rice control.",
+      "steps": ["Press seasoned rice and cured fish in a wooden oshibako box to make oshizushi, then cut it into blocks with a wet blade.", "Build chirashi by scattering sliced fish, egg and vegetables over seasoned rice in a bowl in an arranged pattern.", "Simmer aburaage tofu pouches in sweet soy dashi and stuff them with rice for inari.", "Roll temari balls by hand using plastic wrap and decorate them with a slice of fish or vegetable."],
+      "drills": ["Make a pressed mackerel box and check that the layers stay together when sliced.", "Make 12 inari and 12 temari in a single session, matching their sizes."],
+      "mastery": "You prepare four regional styles in one session and each holds its shape and shows a balance of rice and topping.",
+      "mistakes": ["Packing the press too hard so the rice becomes dense.", "Using tofu pouches that are too sweet and drown the rice.", "Cutting pressed sushi with a dry knife that drags."]
+    },
+    {
+      "id": "sushi-teaching-and-service", "name": "Teaching and Running a Sushi Night", "tier": 5, "requires": ["sushi-omakase-menu", "sushi-regional-styles"], "hours": 12, "partyTrick": 90,
+      "summary": "Passing on your skills and running a smooth service for a group shows you understand sushi well enough to explain every step.",
+      "steps": ["Write a one-page plan that lists shopping, prep timing, station layout and the order of courses.", "Teach a beginner to cook and season rice, then watch them shape their first ten nigiri and correct their grip.", "Run a 3 hour sushi night for eight guests, with a food safety checklist for temperatures and cleaning.", "Debrief afterwards, noting what ran late, what ran out and what to change next time."],
+      "drills": ["Teach two different people the same roll and note which instruction confused them.", "Run a timed mise en place of every topping for eight guests and aim to finish 20 minutes before service."],
+      "mastery": "You run a sushi night for eight guests with safe handling, no long gaps between courses and a student who can then roll a hosomaki alone.",
+      "mistakes": ["Prepping fish too early so it sits warm.", "Explaining too much at once and overwhelming beginners.", "Skipping the temperature log because it feels like a formality."]
+    },
+    {
+      "id": "sushi-original-creations", "name": "Original Recipes and Mastery of Craft", "tier": 5, "requires": ["sushi-omakase-menu"], "hours": 15,
+      "summary": "At the highest level you develop your own pieces, respecting tradition while using local ingredients and your own judgement of balance.",
+      "steps": ["Pick a local seasonal fish and design a topping using a curing, smoking or aging method that suits it.", "Adjust your rice vinegar blend and temperature to match the richness of your new topping.", "Test each creation on three tasters and record their comments on texture, salt and aftertaste.", "Refine the recipe over at least five attempts until you can repeat it exactly and write it down.", "Study a classic text on the tradition and compare its guidance with your own results."],
+      "drills": ["Create three original pieces in a month and make each one five times.", "Make one composed plate that uses only seasonal local ingredients and photograph the result."],
+      "mastery": "You present three original pieces with documented recipes that guests rate highly and that you can recreate consistently.",
+      "mistakes": ["Adding flashy toppings that hide the fish.", "Changing too many variables at once and learning nothing.", "Ignoring tradition and losing the balance of rice and fish."]
+    }
+  ]
+}

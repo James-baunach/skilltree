@@ -1,0 +1,165 @@
+{
+  "hobby": "ear-training",
+  "nodes": [
+    {
+      "id": "pitch-high-low", "name": "Higher or Lower", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Judge whether one note is higher or lower than another. This is the base layer of all listening and it trains you to attend to pitch rather than loudness or tone colour.",
+      "steps": ["Play two notes on a piano or app, a wide gap apart, and say aloud whether the second is higher or lower.", "Narrow the gap gradually from an octave down to a whole tone as you get them right.", "Hum or sing each note back so your voice confirms what your ear decided.", "Switch instruments or timbres, such as piano then sine tone, to prove you hear pitch and not tone colour."],
+      "drills": ["Do 20 pairs a day for a week, starting with gaps of 5 semitones or more, and log the percentage correct.", "Shrink the gap to 1 or 2 semitones once you hit 90 percent, then repeat 20 pairs."],
+      "mastery": "You can name the higher note correctly in 18 of 20 pairs that are only 2 semitones apart, on two different timbres.",
+      "mistakes": ["Judging by loudness or brightness instead of pitch.", "Playing the notes too fast to register the second one.", "Skipping the humming step, so the pitch never leaves your head."]
+    },
+    {
+      "id": "major-scale-singing", "name": "Singing the Major Scale", "tier": 1, "requires": ["pitch-high-low"], "hours": 3,
+      "summary": "Sing do re mi fa sol la ti do in tune. The major scale is the ruler against which you will measure every other interval and melody.",
+      "steps": ["Play a reference note, then sing up and down the major scale using solfege syllables.", "Check each sung note against the piano and fix any note more than a quarter of a semitone off.", "Practise singing scale degrees out of order, such as 1 5 3 1, with the keynote sounding first.", "Repeat from at least three different starting pitches, so the scale shape matters more than the notes."],
+      "drills": ["Sing the scale up and down 5 times from C, then 5 times from G, checking with a tuner app.", "Sing degrees 1 3 5 3 1 and 1 5 4 2 1 from memory, 10 times each, in two keys."],
+      "mastery": "You can sing a major scale in tune from any starting note you are given, within about 20 cents on a tuner app.",
+      "mistakes": ["Singing along with the piano without ever singing alone.", "Going flat on the seventh degree and landing short of the octave.", "Learning only in C, so the sound is tied to white keys."]
+    },
+    {
+      "id": "interval-songs", "name": "Interval Reference Songs", "tier": 1, "requires": ["major-scale-singing"], "hours": 4,
+      "summary": "Attach each interval to a familiar tune so you can recall its sound on demand. Reference songs are a scaffold that you will eventually outgrow.",
+      "steps": ["Choose one song per interval from minor second to octave, picking tunes you know well, such as Jaws for the minor second.", "Check each song's first two notes on an instrument, since many people misremember them.", "Use ascending and descending songs separately, as the same interval can feel different in each direction.", "Write your list on a card and sing each starting on different notes."],
+      "drills": ["Play 24 random intervals from an app, naming each by singing your reference tune in your head first.", "Sing every interval from one chosen note up and down in 10 minutes, then check against the piano."],
+      "mastery": "You can name 8 of 10 random ascending intervals within an octave, using reference songs if needed.",
+      "mistakes": ["Using a song whose first interval is not the one you think.", "Memorising only ascending versions of the songs.", "Relying on the song forever instead of building direct recognition."]
+    },
+    {
+      "id": "rhythm-clapping", "name": "Clapping Back Rhythms", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Hear a short rhythm and reproduce it accurately. Rhythm is half of dictation, so training it from the start prevents lopsided ears.",
+      "steps": ["Play a metronome at 70 beats per minute and clap along until your claps land on the clicks.", "Listen to a one-bar rhythm made of quarter and eighth notes, then clap it back exactly.", "Speak the rhythm with syllables such as ta and ti-ti, which makes the pattern easier to remember.", "Add rests and later sixteenth notes once eighths feel automatic."],
+      "drills": ["Do 15 one-bar rhythms from a drill app or a friend, clapping each back after one hearing.", "Tap a favourite song's melody rhythm on a table for 2 minutes without humming, then check against the recording."],
+      "mastery": "You can clap back a four-beat rhythm of quarters, eighths and rests after hearing it once, 8 times out of 10.",
+      "mistakes": ["Rushing eighth notes against the beat.", "Counting the rhythm in your head instead of internalising a steady pulse.", "Skipping rests, so they become accidental holds."]
+    },
+    {
+      "id": "tonic-sense", "name": "Feeling the Tonic", "tier": 1, "requires": ["major-scale-singing"], "hours": 3,
+      "summary": "Sense which note feels like home in a melody. Hearing the tonic anchors every scale degree and is the first step to relative pitch.",
+      "steps": ["Play a simple major tune such as Happy Birthday and stop before the last note.", "Hum the note that feels like home, then check whether you landed on the key note.", "Play a few chords I, IV, V, I, and sing the tonic over each of them.", "Try the same with a short minor tune, noticing how home feels different."],
+      "drills": ["Play 10 half-finished familiar tunes, stopping before the last note, and sing the missing tonic each time.", "Play a I IV V I progression in three keys and sing the tonic over every chord, 5 times per key."],
+      "mastery": "You can hum the tonic of an unfamiliar short tune after hearing it twice, in 8 of 10 attempts.",
+      "mistakes": ["Guessing the first note rather than the resting note.", "Confusing the tonic with the highest or loudest note.", "Listening to melodies only, with no harmony underneath."]
+    },
+    {
+      "id": "scale-degrees", "name": "Scale Degree Recognition", "tier": 2, "requires": ["tonic-sense", "interval-songs"], "hours": 8,
+      "summary": "Identify any note in a key by its scale degree, from 1 to 7. This moves you from interval thinking to hearing each note's role in context.",
+      "steps": ["Play a I IV V I cadence to set the key, then a single note, and name its degree number.", "Learn each degree's feel, such as the pull of 7 up to 1 and the stability of 5.", "Sing the degree back to the keynote, resolving it stepwise if it is not 1, 3 or 5.", "Mix keys, always starting each question with the cadence."],
+      "drills": ["Do 30 questions on degrees 1 to 7 in C major, then 30 more in a different key, logging your score.", "Hum each degree after a cadence and resolve it to 1 by step, 5 times per degree."],
+      "mastery": "You can name the scale degree of 9 out of 10 single notes after a cadence in any major key.",
+      "mistakes": ["Skipping the cadence, so the key feels vague.", "Learning absolute note names rather than degrees.", "Treating degree 4 and degree 6 as interchangeable."]
+    },
+    {
+      "id": "melodic-dictation-basic", "name": "Short Melodic Dictation", "tier": 2, "requires": ["scale-degrees", "rhythm-clapping"], "hours": 10,
+      "summary": "Write down a short melody you hear, in notes and rhythm. Dictation proves that what you hear is firmly connected to symbols you can read.",
+      "steps": ["Play a four-note melody within a major scale, in a key you know, after the cadence.", "Sing it back, then write the degrees underneath the notes before you reach for an instrument.", "Add rhythm in a second pass using stems and beams.", "Check by playing your answer and comparing it to the original."],
+      "drills": ["Do 10 four-note dictations a day in C and G major for 5 days, aiming for 8 correct per day.", "Extend to six-note melodies with simple rhythms, 5 per session, three sessions a week."],
+      "mastery": "You can notate a four-bar melody in a major key within 5 hearings, with no more than one wrong note.",
+      "mistakes": ["Writing notes as you hear them with no key in mind.", "Ignoring rhythm until the end and losing the melody.", "Playing the melody on an instrument too early, which short-circuits your ear."]
+    },
+    {
+      "id": "triad-qualities", "name": "Major, Minor, Diminished, Augmented", "tier": 2, "requires": ["interval-songs"], "hours": 6,
+      "summary": "Tell the four triad qualities apart by colour. Chord quality is the basic vocabulary of harmony.",
+      "steps": ["Play root position triads in each quality and describe the colour in your own words, such as bright, sad, tense, floating.", "Compare major with minor by lowering only the third and listening to that single change.", "Play diminished and augmented triads, noting the unstable pull to resolve.", "Arpeggiate each triad, then play it as a block chord, to hear it both ways."],
+      "drills": ["Do 40 random triads from an app in the four qualities, spending 5 minutes a day for 10 days.", "Play a major triad, then lower the third and then the fifth, saying aloud what you hear each time."],
+      "mastery": "You can name the quality of 9 of 10 root position triads played in any register, as block chords.",
+      "mistakes": ["Relying on mood adjectives from one instrument only.", "Confusing diminished with minor when the chord is in a high register.", "Skipping augmented because it is rare."]
+    },
+    {
+      "id": "minor-modes-color", "name": "Minor Scale Forms", "tier": 2, "requires": ["scale-degrees"], "hours": 6,
+      "summary": "Hear natural, harmonic and melodic minor as distinct flavours. Minor tonality is everywhere in popular and classical music, and its raised degrees cause many errors.",
+      "steps": ["Sing natural minor from A and notice how degree 7 sits a whole tone below the tonic.", "Raise the seventh to make harmonic minor and listen for the augmented second between 6 and 7.", "Play melodic minor ascending with raised 6 and 7, then descending as natural minor.", "Pick a minor tune such as Greensleeves and spot which form it uses."],
+      "drills": ["Sing each of the three minor scales up and down from three starting notes, 3 times each, checking on a keyboard.", "Listen to 10 minor melodies and label the seventh degree as natural or raised."],
+      "mastery": "You can tell natural, harmonic and melodic minor apart by ear, 8 of 10 times, in two different keys.",
+      "mistakes": ["Treating all minor as natural minor.", "Missing that melodic minor descends differently.", "Hearing only the third and ignoring the other degrees."]
+    },
+    {
+      "id": "chord-progression-basic", "name": "Hearing I IV V and vi", "tier": 2, "requires": ["triad-qualities", "tonic-sense"], "hours": 8,
+      "summary": "Recognise the common chord progressions behind pop, folk and rock songs. This is the most immediately useful skill for playing by ear.",
+      "steps": ["Learn the sound of I, IV, V and vi in a major key by playing each after the tonic.", "Listen for the bass note first, because it usually reveals the root of each chord.", "Identify progressions such as I V vi IV, I IV V, and vi IV I V in songs you know.", "Check your guess by playing along on guitar or piano."],
+      "drills": ["Pick 10 pop songs and write the chord numbers for their choruses, then verify against a chord chart.", "Play 20 random four-chord loops from an app and name the numerals, 5 minutes a day."],
+      "mastery": "You can write out the chord numbers for a four-chord pop chorus after 3 listens, correctly in 8 of 10 songs.",
+      "mistakes": ["Listening to the melody and ignoring the bass.", "Naming chords by letter before the numerals are secure.", "Confusing IV with ii because both can feel subdominant."]
+    },
+    {
+      "id": "seventh-chords", "name": "Seventh Chord Qualities", "tier": 3, "requires": ["chord-progression-basic"], "hours": 12,
+      "summary": "Distinguish major seventh, dominant seventh, minor seventh and half diminished chords. The seventh adds the colour that defines jazz, soul and much modern pop.",
+      "steps": ["Play each seventh chord on the piano and sing its seventh against the root.", "Learn the dominant seventh's pull towards resolution, a tritone between the third and seventh.", "Contrast major seventh dreaminess with the grit of a dominant seventh.", "Practise in inversions, since the bass note changes the character."],
+      "drills": ["Do 30 random seventh chords daily from an app, in root position only, for a week.", "Play a ii V I in three keys and name each chord's quality, 10 repetitions per key."],
+      "mastery": "You can name the quality of 8 of 10 random root-position seventh chords from the five common types.",
+      "mistakes": ["Mistaking a major seventh for a plain major triad with a bright voicing.", "Only listening at piano pitch, where the register hides colours.", "Ignoring the inversion, which blurs the chord identity."]
+    },
+    {
+      "id": "chord-inversions", "name": "Hearing Inversions and Bass Lines", "tier": 3, "requires": ["chord-progression-basic"], "hours": 10,
+      "summary": "Tell which chord tone is in the bass and follow bass movement. Bass lines carry the harmony and make transcription much easier.",
+      "steps": ["Play triads in root position, first inversion and second inversion and sing the bass note each time.", "Identify the bass interval from the tonic to name the figured bass, such as 6 or 6/4.", "Listen to songs with walking basslines and sing along an octave below the track.", "Write the bass note letters or numerals of a simple verse."],
+      "drills": ["Do 25 random inversion questions a day for 6 days, tracking accuracy per inversion.", "Transcribe the bass line of one 8-bar song section, then play it against the recording to check."],
+      "mastery": "You can identify the inversion of 8 of 10 triads and write the bass line of an 8-bar pop section after 4 listens.",
+      "mistakes": ["Confusing first inversion with a root position chord of a different name.", "Listening only at the top of the texture.", "Not singing the bass, so it stays abstract."]
+    },
+    {
+      "id": "rhythm-dictation-syncopation", "name": "Syncopated Rhythm Dictation", "tier": 3, "requires": ["melodic-dictation-basic"], "hours": 10,
+      "summary": "Notate rhythms with syncopation, ties and sixteenth notes. Real music rarely stays on simple downbeats, and clean rhythm reading prevents messy transcription.",
+      "steps": ["Listen to a two-bar rhythm with a click on the beat and label the offbeat entries.", "Subdivide aloud using one-e-and-a counting, tapping the sixteenths with one hand.", "Notate ties and rests, and then compare against the original.", "Work through compound time, such as 6/8, once simple time is steady."],
+      "drills": ["Do 12 two-bar rhythmic dictations a session, with syncopations and sixteenths, 3 sessions a week for 3 weeks.", "Transcribe the drum groove of a funk song for 4 bars, then program it into a drum app to check."],
+      "mastery": "You can notate a two-bar syncopated rhythm in 4/4 or 6/8 after 4 hearings, error free in 8 of 10 tries.",
+      "mistakes": ["Hearing syncopation but placing it a sixteenth too early.", "Dropping the subdivision count mid-bar.", "Ignoring tied notes, so durations come out wrong."]
+    },
+    {
+      "id": "melodic-dictation-chromatic", "name": "Chromatic Melody Dictation", "tier": 3, "requires": ["melodic-dictation-basic", "minor-modes-color"], "hours": 14,
+      "summary": "Notate melodies that include accidentals, chromatic passing notes and modulations. This is the step that pushes you past diatonic crutches.",
+      "steps": ["Hear a melody with one chromatic passing tone and sing it with the syllables di, ri, fi, si, li.", "Mark accidentals as raised or lowered degrees before you place them on the staff.", "Learn to recognise a brief modulation by the new leading tone.", "Transcribe full eight-bar tunes in sections of two bars."],
+      "drills": ["Take 6 eight-bar chromatic melodies from a dictation book or app and do two bars at a time, checking each pass.", "Sing chromatic scales up and down in three keys, 5 minutes a day for 2 weeks."],
+      "mastery": "You can notate an eight-bar melody with chromatic notes after 6 hearings, with no more than two errors.",
+      "mistakes": ["Calling every chromatic note a sharp.", "Writing out the whole line before establishing the key.", "Skipping singing, which is how chromatic syllables become automatic."]
+    },
+    {
+      "id": "transcribe-song", "name": "Transcribing a Full Song", "tier": 4, "requires": ["seventh-chords", "chord-inversions", "rhythm-dictation-syncopation"], "hours": 25,
+      "summary": "Work out a complete song by ear: melody, chords, bass and form. Transcription is where every earlier skill gets used together.",
+      "steps": ["Slow the recording to 70 percent with a tool such as Transcribe! and mark the sections.", "Get the bass line first, then the chord roots, then qualities and extensions.", "Add the melody and write it down with rhythms, using loops of two bars at a time.", "Check your chart by playing along with the original, then correct disagreements."],
+      "drills": ["Transcribe the chord chart of 5 pop songs and compare with a published chart, noting every difference.", "Transcribe one full verse and chorus of a jazz standard recording, taking 3 sessions of 45 minutes."],
+      "mastery": "You can produce an accurate chart for an unfamiliar three-minute song in under 90 minutes, with no more than 5 wrong chords.",
+      "mistakes": ["Starting with the melody and losing the harmonic context.", "Never slowing the recording down.", "Trusting online charts over your own ear without checking."]
+    },
+    {
+      "id": "four-part-harmony-dictation", "name": "Four-Part Harmony Dictation", "tier": 4, "requires": ["chord-inversions", "melodic-dictation-chromatic"], "hours": 25,
+      "summary": "Notate all four voices of a chorale or hymn texture by ear. It is the standard conservatory test and trains independent voice hearing.",
+      "steps": ["Start with the bass and soprano as outer voices, since they are easiest to separate.", "Fill in the alto and tenor by listening for stepwise motion and shared notes.", "Check voice leading for parallel fifths and octaves in your own transcription.", "Replay and sing each line separately against a keyboard drone."],
+      "drills": ["Take 8 Bach chorale phrases and notate the bass and soprano first, then the inner voices, over 4 sessions.", "Sing each voice of a four-bar chorale against a recording, then notate it, once a week for a month."],
+      "mastery": "You can notate a four-bar chorale excerpt in all four voices after 6 hearings with fewer than 4 wrong notes.",
+      "mistakes": ["Attempting all voices at once.", "Ignoring register, which hides the tenor.", "Writing parallel fifths because you did not listen for them."]
+    },
+    {
+      "id": "extended-altered-chords", "name": "Extended and Altered Chords", "tier": 4, "requires": ["seventh-chords"], "hours": 22,
+      "summary": "Recognise ninths, elevenths, thirteenths, sus chords and altered dominants by ear. This is the vocabulary of jazz and modern harmony.",
+      "steps": ["Add a ninth to a dominant seventh and sing it against the root, then do the same with the sharp ninth.", "Learn the sound of sus4 and sus2 against a plain triad.", "Hear the altered dominant, with flat nine and sharp nine, as the sound of tension before a minor ii V I resolution.", "Voice each chord with the extension on top, then buried, to learn it in any position."],
+      "drills": ["Do 30 random extended chords daily for 10 days, naming the chord type and the top extension.", "Transcribe the harmony of one jazz ballad with at least 8 extended chords, checking in a notation app."],
+      "mastery": "You can distinguish dominant 7, 9, 13, sus and altered chords by ear in 8 of 10 random questions.",
+      "mistakes": ["Calling every rich chord a seventh.", "Memorising only one voicing of each.", "Ignoring context, which makes altered dominants easy to spot."]
+    },
+    {
+      "id": "pitch-memory-relative", "name": "Instant Relative Pitch", "tier": 4, "requires": ["scale-degrees", "melodic-dictation-chromatic"], "hours": 30,
+      "summary": "Identify any interval or note against a reference without reference songs. Relative pitch is what allows fast, fluent playing by ear.",
+      "steps": ["Drop reference songs and name intervals up to a thirteenth by the direct feel of the gap.", "Run a drone on the tonic and sing each random note you hear as a degree.", "Move between keys quickly, after only a single reference note rather than a full cadence.", "Test yourself on melodies by ear on your instrument, finding the first note then continuing."],
+      "drills": ["Do 100 random chromatic interval questions in under 15 minutes, aiming at 90 percent, 4 days a week.", "Learn 10 new songs by ear on your instrument in a month, starting from a random note."],
+      "mastery": "You can name 9 of 10 random chromatic intervals up to an octave and a half within 3 seconds each, with no reference songs.",
+      "mistakes": ["Leaning on reference songs when speed matters.", "Practising only with piano timbre.", "Testing too rarely, so errors go unnoticed."]
+    },
+    {
+      "id": "polyphonic-dictation", "name": "Polyphonic and Atonal Dictation", "tier": 5, "requires": ["four-part-harmony-dictation", "pitch-memory-relative"], "hours": 40,
+      "summary": "Notate two-voice counterpoint, fugue entries and atonal pitch sets. This level is advanced conservatory territory and demands a mind that tracks several lines at once.",
+      "steps": ["Start with two-voice invention excerpts, notating the top line, then the bottom line over two passes.", "Learn to hear intervals without tonal context, such as 0 1 4 6 sets in atonal music.", "Follow entries of a fugue subject through different voices and keys.", "Check by playing your answer and listening for each line's independence."],
+      "drills": ["Take 6 Bach two-part inventions and notate four bars of each, one voice at a time, over 6 sessions.", "Do 20 atonal four-note sets a session, naming the interval classes, for 3 weeks."],
+      "mastery": "You can notate a four-bar two-voice counterpoint excerpt after 6 hearings with no more than 3 wrong notes.",
+      "mistakes": ["Hearing the two lines as one blended melody.", "Applying tonal expectations to atonal material.", "Avoiding the discomfort of repeated listening."]
+    },
+    {
+      "id": "teach-ear-training", "name": "Teaching Ear Training", "tier": 5, "requires": ["transcribe-song", "extended-altered-chords", "pitch-memory-relative"], "hours": 40,
+      "summary": "Design a progressive ear training course and coach another person through it. Teaching exposes gaps in your own hearing and cements the skills for good.",
+      "steps": ["Map out a 12-week course from intervals to triads to dictation, with weekly targets and quizzes.", "Coach one student for 8 sessions, noting where they stall and altering your exercises.", "Build a bank of at least 100 original dictation and chord recognition exercises, with answers.", "Review progress with recordings of the student's singing, giving specific feedback on tuning."],
+      "drills": ["Run a trial lesson and have the student retell what they learned, then fix any wrong ideas, 3 times.", "Write 20 original eight-bar melodies at graded difficulty and test them on a peer."],
+      "mastery": "You can take a complete beginner through a graded course so they pass your own test of 80 percent on intervals and triads within 12 weeks.",
+      "mistakes": ["Teaching with only your own reference songs.", "Moving to a harder level before the student is solid.", "Giving answers rather than letting them listen again."]
+    }
+  ]
+}

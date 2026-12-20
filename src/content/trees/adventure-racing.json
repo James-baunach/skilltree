@@ -1,0 +1,101 @@
+{
+  "hobby": "adventure-racing",
+  "nodes": [
+    {
+      "id": "ar-fitness-base", "name": "Endurance Fitness Base", "tier": 1, "requires": [], "hours": 20,
+      "summary": "Build the aerobic base for hours of moving on foot, bike and water, with strength to protect against injury.",
+      "steps": ["Build to 4 to 6 hours a week of easy aerobic work across running, hiking and cycling, with one day fully off.", "Add two short strength sessions weekly: squats, lunges, planks and calf raises to protect knees and ankles.", "Increase weekly time by no more than 10 percent to avoid overuse injuries.", "Practise eating and drinking on the move, around 30 to 60 g of carbohydrate per hour."],
+      "drills": ["Do a 2-hour easy brick: 1 hour bike then 1 hour hike, 2 times in a month.", "Complete a 3-hour steady hike with a 5 kg pack, eating on a schedule."],
+      "mastery": "You can keep moving at an easy pace for 4 hours across mixed running, hiking and cycling with no injury or bonk.",
+      "mistakes": ["Jumping in volume too quickly.", "Neglecting strength work.", "Starting long days without food or drink plans.", "Skipping rest days."]
+    },
+    {
+      "id": "ar-map-and-compass", "name": "Map and Compass Navigation", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Navigation wins races: learn to read topographic maps, take bearings and pace distance, without relying on a phone.",
+      "steps": ["Learn map symbols, contour lines, scale and grid references on a 1:25,000 or 1:50,000 map.", "Set the map to north, take a bearing with a baseplate compass and follow it across open ground.", "Count paces for 100 m to estimate distance, and use catching features like streams and tracks.", "Practise relocating by matching land features to the map when you are unsure of position."],
+      "drills": ["Walk 5 bearing legs of 300 m each and finish within 20 m of the target.", "Do an orienteering course of at least 3 km and note two moments when you made a navigational error."],
+      "mastery": "You can find 6 of 6 checkpoints on a 5 km off-trail course using only map and compass in under 90 minutes.",
+      "mistakes": ["Following the bearing without checking the map.", "Misreading contour direction.", "Relying on a phone with a flat battery.", "Not pacing distance."]
+    },
+    {
+      "id": "ar-pack-and-kit", "name": "Pack, Kit and Mandatory Gear", "tier": 1, "requires": ["ar-fitness-base"], "hours": 4,
+      "summary": "Carry what you need and nothing more: mandatory kit, nutrition, layers and a safe, light pack.",
+      "steps": ["Read the race's mandatory kit list: usually whistle, first aid, emergency blanket, headtorch, compass and waterproofs.", "Pack heavy items near your back, wet gear separate from dry, and often-used items in top pockets.", "Choose a 15 to 25 L pack that rides without bouncing, and test it on a 3-hour hike.", "Rehearse changing layers and eating without removing the pack."],
+      "drills": ["Pack and unpack your race kit 3 times, timing each, until it takes under 5 minutes.", "Run 30 minutes with the full pack and adjust straps until nothing bounces."],
+      "mastery": "You can show a complete mandatory kit check with a pack under a target weight, and run 30 minutes with no rubbing or bounce.",
+      "mistakes": ["Carrying unnecessary extras.", "Forgetting the mandatory kit items.", "Packing wet and dry gear together.", "Never testing the pack on a long day."]
+    },
+    {
+      "id": "ar-mtb-and-trail-skills", "name": "Mountain Biking and Trail Running", "tier": 2, "requires": ["ar-fitness-base", "ar-pack-and-kit"], "hours": 25,
+      "summary": "Develop the core skills for the biggest legs: riding off-road bikes on rough tracks and running or hiking trails efficiently.",
+      "steps": ["Learn basic bike handling: braking before corners, body position on descents, and shifting for climbs.", "Ride trails of increasing difficulty, wearing a helmet and carrying repair kit with spare tube and pump.", "Train running on technical trails, using short quick steps downhill and power hiking steep uphills.", "Practise transitions between bike and foot, such as dismounting smoothly and changing shoes."],
+      "drills": ["Ride 3 trail rides of 2 hours, including at least 600 m of climbing each.", "Run 2 trail runs of 90 minutes, power-hiking all steep sections."],
+      "mastery": "You can ride a 40 km mixed trail and run a 15 km trail in the same week with sound technique and no injuries.",
+      "mistakes": ["Riding without a helmet or repair kit.", "Braking mid-corner.", "Running all uphills and burning out.", "Neglecting bike maintenance."]
+    },
+    {
+      "id": "ar-paddling-skills", "name": "Paddling Skills", "tier": 2, "requires": ["ar-fitness-base"], "hours": 15,
+      "summary": "Learn to paddle a canoe or kayak efficiently in a team, steer in wind and current, and stay safe on water.",
+      "steps": ["Wear a lifejacket at all times and learn basic strokes: forward, sweep, draw and stern rudder.", "Practise paddling in a straight line with a partner, matching stroke rhythm and switching sides on a call.", "Learn to read wind, current and wave direction, and how to launch and land on shore.", "Practise capsize recovery and self-rescue in calm, warm water with a helper."],
+      "drills": ["Paddle 5 km on flat water with a partner, holding a straight line within 10 m of a target heading.", "Do 3 capsize recoveries and re-entries in calm water."],
+      "mastery": "You can paddle 10 km on open water in a team, steering straight, and recover from a capsize in under 3 minutes.",
+      "mistakes": ["Paddling without a lifejacket.", "Out-of-sync strokes.", "Paddling into strong wind without a plan.", "Not practising capsize recovery."]
+    },
+    {
+      "id": "ar-race-navigation", "name": "Race Navigation and Route Choice", "tier": 2, "requires": ["ar-map-and-compass"], "hours": 15,
+      "summary": "Apply map skills at race speed: choose routes, spot attack points, and avoid costly mistakes.",
+      "steps": ["Plan legs before moving: identify the control, the attack point and a safe handrail, such as a path or stream.", "Choose between a direct line and an easier route by weighing climb, vegetation and terrain.", "Use the thumb on the map, fold it small and keep it set to north as you move.", "Recover quickly from errors by stopping, relocating to a large feature and re-planning."],
+      "drills": ["Do 3 orienteering races or training courses of 5 km and review your route choices afterwards.", "Practise 10 relocation exercises by blindfolding your partner and asking them to locate themselves."],
+      "mastery": "You can find 8 of 8 checkpoints on a 10 km off-trail course in decent time and recover from a deliberate mistake in under 5 minutes.",
+      "mistakes": ["Running fast before you know where you are.", "Choosing risky shortcuts.", "Skipping attack points.", "Not stopping to relocate."]
+    },
+    {
+      "id": "ar-rope-skills", "name": "Rope Skills: Abseil and Ascend", "tier": 3, "requires": ["ar-pack-and-kit", "ar-mtb-and-trail-skills"], "hours": 12,
+      "summary": "Adventure races often include rope sections: learn to abseil, jumar and traverse safely under instruction.",
+      "steps": ["Learn to put on a harness correctly, tie a figure-eight, and double-check with a partner.", "Abseil using a rack or figure-eight device with a backup belay, holding the brake hand firmly.", "Ascend a fixed rope using mechanical ascenders and learn to change over from ascending to descending.", "Follow marshal instructions precisely, since a mistake on rope can be fatal."],
+      "drills": ["Do 5 abseils of at least 15 m with a partner check before each.", "Ascend 20 m of fixed rope twice, under 6 minutes each, at a calm rate."],
+      "mastery": "You can rig, check and abseil 20 m and ascend 20 m of rope safely under instruction, with every check passed.",
+      "mistakes": ["Skipping the partner check.", "Taking the brake hand off the rope.", "Rushing in a race.", "Wearing loose clothing that can jam in devices."]
+    },
+    {
+      "id": "ar-team-dynamics", "name": "Team Dynamics and Tow Systems", "tier": 3, "requires": ["ar-mtb-and-trail-skills", "ar-paddling-skills"], "hours": 15,
+      "summary": "Races are decided by the slowest member: learn to share load, keep morale and use tow systems to keep the team together.",
+      "steps": ["Agree roles before the race: navigator, pace-setter, logistics and morale, and who makes the final call.", "Use a bungee or rope tow on bike and foot to help a tired teammate, and share heavy kit.", "Check in with each person every hour about food, water, blisters and mood.", "Plan how to handle conflict: stop, calm down, and agree a decision rule."],
+      "drills": ["Train with a tow system on a 10 km run and 20 km ride, swapping the towed person each time.", "Run one 6-hour team session with a written role list and a debrief afterwards."],
+      "mastery": "Your team completes a 6-hour training race together, with no one dropping off the pace by more than 100 m, and a clear debrief.",
+      "mistakes": ["Leaving a slower teammate behind.", "Ignoring early signs of fatigue or dehydration.", "Letting disputes fester.", "Not agreeing a decision rule."]
+    },
+    {
+      "id": "ar-nutrition-sleep-and-recovery", "name": "Nutrition, Sleep and Recovery", "tier": 3, "requires": ["ar-fitness-base"], "hours": 10,
+      "summary": "Long races are lost on food, water and sleep mistakes: build a plan that keeps you moving for 24 hours or more.",
+      "steps": ["Calculate hourly fuel: roughly 60 g carbohydrate, 500 ml fluid and extra sodium on hot days, tested in training.", "Mix solid food and gels so your stomach holds up, and carry real food for night hours.", "Plan power naps of 10 to 20 minutes in the dark hours, and use caffeine strategically.", "Care for your feet with dry socks, tape or lube, and treat hot spots early."],
+      "drills": ["Do a 12-hour training day following a written fuel and hydration plan.", "Take two 15-minute naps during a long training night and rate your alertness afterwards."],
+      "mastery": "You complete a 12-hour training effort following your plan, with no vomiting, severe bonking or untreated blisters.",
+      "mistakes": ["Trying new food on race day.", "Ignoring hot spots until blisters form.", "Skipping sleep planning.", "Under-drinking in cool weather."]
+    },
+    {
+      "id": "ar-sprint-and-short-race", "name": "Sprint and 6 to 12 Hour Races", "tier": 4, "requires": ["ar-race-navigation", "ar-team-dynamics", "ar-nutrition-sleep-and-recovery"], "hours": 30,
+      "summary": "Enter real events: use your skills at race speed in short formats and learn from each result.",
+      "steps": ["Register for a sprint or 6-hour race, read the rules, and attend the pre-race briefing.", "Plan your transition areas, gear boxes and time targets for each leg.", "Race with a focus on error-free navigation first, speed second.", "Debrief within 48 hours, noting time lost, route errors and team issues."],
+      "drills": ["Complete 3 short races in a season and aim to improve your placing each time.", "Time each transition and cut 20 percent from your slowest one."],
+      "mastery": "You finish a 6 to 12 hour race with every checkpoint collected and a result in the top half of the field.",
+      "mistakes": ["Skipping the briefing.", "Going out too fast in the first leg.", "Not tracking your own time.", "Skipping the post-race debrief."]
+    },
+    {
+      "id": "ar-expedition-length-racing", "name": "24 to 72 Hour Expedition Races", "tier": 4, "requires": ["ar-sprint-and-short-race", "ar-rope-skills"], "hours": 60,
+      "summary": "Tackle multi-day races with sleep deprivation, remote navigation and logistics across all disciplines.",
+      "steps": ["Build to a 24-hour training effort, covering all disciplines with a team, before entering a long race.", "Prepare a support plan with drop boxes, a gear list for each leg and a weather contingency.", "Use a night navigation plan with larger-scale features and conservative route choices.", "Monitor teammates for signs of hypothermia, hallucination and severe fatigue, and be ready to retire safely."],
+      "drills": ["Complete a 24-hour self-supported training expedition with at least 100 km total.", "Run a night navigation session of 4 hours, finding 6 controls in the dark."],
+      "mastery": "You finish a 24-hour or longer expedition race with a full team and all required checkpoints, with no medical evacuation.",
+      "mistakes": ["Starting a long race without a trial.", "Ignoring signs of hypothermia.", "Navigating the night with risky shortcuts.", "Forgetting resupply plans."]
+    },
+    {
+      "id": "ar-race-leadership-and-coaching", "name": "Race Leadership, Coaching and Organising", "tier": 5, "requires": ["ar-expedition-length-racing"], "hours": 80,
+      "summary": "Lead top-level teams, coach newcomers, and help organise or set courses, giving back to the sport.",
+      "steps": ["Race at a regional or national championship level, targeting a podium or qualification for a world series.", "Coach new teams, covering navigation, kit, nutrition and teamwork, with structured sessions.", "Volunteer as course setter, marshal or safety officer to learn the organiser's side, including risk assessments.", "Complete first aid training, such as wilderness first aid, and keep it up to date."],
+      "drills": ["Coach one new team through a 6-hour race, from planning to debrief.", "Write a risk assessment and course plan for a 4-hour local event."],
+      "mastery": "You have podiumed at a regional or national race, coached a team to completion or helped run a licensed event, and hold a current wilderness first aid certificate.",
+      "mistakes": ["Coaching without current first aid training.", "Setting courses without risk assessment.", "Ignoring feedback from newer teams.", "Overtraining in the build-up to a championship."]
+    }
+  ]
+}

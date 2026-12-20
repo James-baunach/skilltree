@@ -1,0 +1,141 @@
+{
+  "hobby": "3d-animation",
+  "nodes": [
+    {
+      "id": "interface-timeline", "name": "Interface and Timeline", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn to navigate the 3D viewport, the timeline and the dope sheet so you can move through a scene without fighting the software.",
+      "steps": ["Open Blender and practise orbiting, panning and zooming the viewport until it is automatic, using a numpad or the view gizmo.", "Switch to the Animation workspace and find the timeline, dope sheet and graph editor, noting what each shows.", "Set the frame rate to 24 fps and the end frame to 48 so you have a two second playground.", "Select a cube, press I to insert a location keyframe on frame 1, move to frame 24, move the cube, and insert another."],
+      "drills": ["Keyframe a cube sliding across the floor in 24 frames, then scrub the timeline back and forth 20 times to see how it plays.", "Rebuild the Animation workspace layout from memory three times, with timeline, dope sheet and viewport visible."],
+      "mastery": "You can open a blank scene, set 24 fps, keyframe an object's position, and play it back in under three minutes without help.",
+      "mistakes": ["Forgetting to set the frame rate and then wondering why timing feels off.", "Moving an object on a frame without inserting a keyframe, so the move vanishes on scrub.", "Working in the wrong workspace and hunting for panels that are hidden."]
+    },
+    {
+      "id": "transform-keyframes", "name": "Transforms and Keyframes", "tier": 1, "requires": ["interface-timeline"], "hours": 6,
+      "summary": "Animate position, rotation and scale with keyframes, and understand how the software fills in the frames between them.",
+      "steps": ["Keyframe location, rotation and scale separately on a cube and watch each channel appear in the dope sheet.", "Select keys in the dope sheet and slide them left or right to change timing without touching the pose.", "Learn the difference between a pose key and the in-between frames the computer interpolates.", "Delete a key, undo it, and duplicate a key with Shift+D to reuse a pose later in the shot."],
+      "drills": ["Animate a cube that moves, spins 90 degrees and scales up, all within 36 frames, then retime it to 24 frames using only the dope sheet.", "Make three versions of the same move with the key spacing at 6, 12 and 18 frames and note how the feel changes."],
+      "mastery": "You can animate a cube through three poses, then retime the whole move by dragging keys, without re-posing anything.",
+      "mistakes": ["Keying every frame by hand instead of setting a few strong poses.", "Keying only location and forgetting rotation, so the object looks glued on.", "Dragging keys on the wrong channel and breaking another property's timing."]
+    },
+    {
+      "id": "bouncing-ball", "name": "The Bouncing Ball", "tier": 1, "requires": ["transform-keyframes"], "hours": 8, "partyTrick": 5,
+      "summary": "The classic first exercise: a ball that bounces teaches timing, spacing and gravity better than anything else.",
+      "steps": ["Create a sphere and a ground plane, then set contact keys where the ball touches the floor at frames 1, 13 and 25.", "Add the peak keys halfway between contacts, with the highest peak on the first bounce.", "Open the graph editor and make the curves for height look like arcs, with sharp points at each contact.", "Reduce each peak by about 30 percent so the ball loses energy and settles."],
+      "drills": ["Animate a ball dropping and bouncing four times, then compare against a video reference of a real ball filmed on your phone.", "Make a heavy bowling ball bounce version and a light beach ball version with different timing."],
+      "mastery": "You deliver a ball bounce that clearly reads as heavy or light, with believable energy loss, within 24 to 72 frames.",
+      "mistakes": ["Smooth curves at the floor contact, which makes the ball feel like it floats.", "Equal timing for every bounce so it feels mechanical.", "Ignoring the reference footage and animating from imagination."]
+    },
+    {
+      "id": "twelve-principles", "name": "The 12 Principles", "tier": 1, "requires": ["bouncing-ball"], "hours": 8,
+      "summary": "The twelve principles of animation from the Disney animators are the vocabulary every 3D animator uses, from squash and stretch to appeal.",
+      "steps": ["Read through the twelve principles and write one sentence for each in your own words.", "Pick squash and stretch, anticipation and follow through, and find a clip of each in a film you love.", "Frame step through the clip and count how many frames each action takes at 24 fps.", "Apply anticipation and follow through to a simple object, such as a flag or a pendulum, in your scene."],
+      "drills": ["Animate a ball with squash on contact and stretch in flight, using scale keys, over 36 frames.", "Add anticipation to a cube jump: a 6 frame crouch before it launches."],
+      "mastery": "You can name all twelve principles and point to at least five of them in a shot you animated yourself.",
+      "mistakes": ["Over-squashing until the volume visibly changes.", "Adding anticipation that is so long it kills the snappiness.", "Treating the principles as a checklist instead of a toolbox you choose from."]
+    },
+    {
+      "id": "graph-editor", "name": "Graph Editor and Interpolation", "tier": 2, "requires": ["bouncing-ball"], "hours": 14,
+      "summary": "Move from the dope sheet to the graph editor to control easing, overshoot and arcs with curves instead of guesswork.",
+      "steps": ["Change interpolation between keys from Bezier to constant to linear and note how each plays.", "Edit Bezier handles so a move eases in slowly and eases out quickly, then reverse it.", "Add overshoot by letting a curve pass the target value and settle back over 4 to 6 frames.", "Use the normalise tool and curve filters to tidy noisy motion-capture style data when it appears."],
+      "drills": ["Take a 24 frame object move and give it three different ease settings, then render each and pick which feels best.", "Fix a deliberately bumpy curve by cleaning it up until the motion is smooth in 10 minutes."],
+      "mastery": "You can read a graph and predict how an object will move, and fix a pop in the motion by editing the curve alone.",
+      "mistakes": ["Leaving every curve on default Bezier, which makes motion feel floaty.", "Dragging handles so far that curves loop or reverse.", "Fixing timing problems with extra keys instead of the curve."]
+    },
+    {
+      "id": "rigging-basics", "name": "Rigs and Armatures", "tier": 2, "requires": ["twelve-principles"], "hours": 14,
+      "summary": "A rig is the puppet you animate. Understanding bones, parenting, weight painting and controls lets you work with any character rig.",
+      "steps": ["Add an armature to a simple low-poly character and parent the mesh with automatic weights.", "Enter Pose Mode and rotate bones to see the mesh deform, noting where it pinches or stretches badly.", "Learn forward kinematics (FK) and inverse kinematics (IK) by posing an arm both ways.", "Open a free production rig such as Rigify in Blender and identify the controls for the hands, feet and spine."],
+      "drills": ["Pose a rigged character in 10 different poses, one per minute, and save each as a pose asset.", "Switch an arm between IK and FK and match the pose across the switch in 5 attempts."],
+      "mastery": "You can open an unfamiliar rig, identify its main controls within five minutes, and pose it into a clear silhouette.",
+      "mistakes": ["Animating the deform bones instead of the controls.", "Using IK for everything, so the arms never swing naturally.", "Moving the root so far from the origin that the whole rig breaks."]
+    },
+    {
+      "id": "pose-to-pose", "name": "Pose to Pose Blocking", "tier": 2, "requires": ["graph-editor", "rigging-basics"], "hours": 18,
+      "summary": "Block a shot with strong, held poses first, in stepped mode, before any smoothing. This is how studios keep shots fixable.",
+      "steps": ["Plan the shot with thumbnails: draw 4 to 6 key poses with clear silhouettes on paper.", "Set the rig's interpolation to constant (stepped) and key the main poses at their planned frames.", "Check the silhouette of each pose by turning off lighting and viewing only the black shape.", "Review timing at 24 fps by playing the blocking loop and adjust the gaps between poses before moving on."],
+      "drills": ["Block a character picking up a box in 8 poses, stepped, in under 90 minutes.", "Block the same action three times with different timings: 1 second, 2 seconds and 3 seconds."],
+      "mastery": "You deliver a stepped blocking pass that reads clearly as an action when played, with no unnecessary poses.",
+      "mistakes": ["Smoothing too early, which hides weak poses.", "Posing the whole body with equal emphasis, so nothing leads.", "Skipping thumbnails and finding the idea mid-block."]
+    },
+    {
+      "id": "walk-cycle", "name": "The Walk Cycle", "tier": 2, "requires": ["pose-to-pose"], "hours": 20, "partyTrick": 5,
+      "summary": "A loop of one walking stride is the rite of passage that teaches contact, down, passing and up poses and how weight transfers.",
+      "steps": ["Key the contact poses: front foot heel strike on frame 1, mirrored on frame 13, and the same as frame 1 on frame 25.", "Add the down poses where weight drops, then the passing poses where the back leg swings through.", "Add the up poses, with the hips rising and the body slightly forward of the planted foot.", "Offset the arms and head so they lag behind the body by 2 to 3 frames, then loop the cycle in the graph editor."],
+      "drills": ["Animate a 24 frame walk cycle and loop it 10 times, watching for a pop at the loop point.", "Do a second cycle with a tired, heavy walk by changing the timing and pelvis drop."],
+      "mastery": "You deliver a 24 frame walk cycle that loops without a pop, with feet that do not slide on the ground.",
+      "mistakes": ["Foot sliding because the planted foot is moving.", "Perfect symmetry that makes the walk robotic.", "Forgetting the hip rotation and shoulder counter rotation."]
+    },
+    {
+      "id": "weight-and-timing", "name": "Weight, Timing and Spacing", "tier": 3, "requires": ["walk-cycle"], "hours": 25,
+      "summary": "Make characters feel like they have mass: heavy things start slowly, light things snap, and spacing sells the difference.",
+      "steps": ["Animate a character lifting a heavy box, with a longer anticipation and a body lean back to counterbalance.", "Animate the same lift with an empty box and compare how the timing shortens.", "Draw spacing charts on paper for an ease out and an ease in, then match them in the graph editor.", "Study a reference video of a real person lifting and count the frames of each phase."],
+      "drills": ["Animate three jumps of different heights and note the airtime of each: 8, 14 and 20 frames.", "Fix a floaty action by making a 6 frame hold on the apex stronger and the landing faster."],
+      "mastery": "An audience watching your lift animation can tell whether the box is heavy or light with no sound.",
+      "mistakes": ["Matching heavy action only with slow movement and no body counterbalance.", "Using the same timing for every character regardless of size.", "Ignoring the contact between the hands and the object."]
+    },
+    {
+      "id": "body-mechanics", "name": "Body Mechanics and Arcs", "tier": 3, "requires": ["weight-and-timing"], "hours": 30,
+      "summary": "Full-body action such as runs, jumps and throws depends on arcs, overlap and a moving centre of gravity.",
+      "steps": ["Animate a run cycle with a flight phase, where both feet leave the ground for 2 to 4 frames.", "Trace the arc of the hand, head and hips across the action using motion trails and smooth them.", "Add overlap by delaying the hair, clothing or tail by 2 to 4 frames from the body.", "Animate a throw with wind-up, strike and recovery, shifting the weight from back foot to front foot."],
+      "drills": ["Create a 48 frame run-and-jump shot and check each limb's motion trail for sharp kinks.", "Animate a 60 frame ball throw and film yourself doing the same motion for comparison."],
+      "mastery": "You can animate a full-body action with smooth arcs and visible weight shift, with no foot slide, in a 3 second shot.",
+      "mistakes": ["Straight line limb paths that look mechanical.", "Keeping the head still while the body moves.", "Overlap that is the same on every part, so it looks like noise."]
+    },
+    {
+      "id": "acting-and-facial", "name": "Acting and Facial Animation", "tier": 3, "requires": ["body-mechanics"], "hours": 30,
+      "summary": "Animation is acting. Learn to make a character think, react and speak, using eyes, brows, mouth shapes and body language.",
+      "steps": ["Record yourself performing a line of dialogue on your phone and keep it as video reference.", "Break the audio into phonemes and key mouth shapes only on the key sounds, not every syllable.", "Animate the eyes first: a thought is shown by the eyes moving a few frames before the head turns.", "Add blinks, brow raises and small head tilts to support the emotion, offsetting them from the lip sync by 2 to 3 frames."],
+      "drills": ["Animate a 5 second lip-sync clip from a free audio library with 8 distinct mouth shapes.", "Show five emotions with a still face by changing only the brows and eyelids."],
+      "mastery": "You deliver a 5 second acting shot where a viewer reads the character's feeling even with the sound muted.",
+      "mistakes": ["Hitting every syllable with a mouth shape so the face chatters.", "Neglecting the eyes so the character looks dead.", "Acting with the face alone while the body is frozen."]
+    },
+    {
+      "id": "polish-and-refine", "name": "Splining and Polish", "tier": 4, "requires": ["acting-and-facial"], "hours": 40,
+      "summary": "Turn blocking into finished animation through splining, cleaning arcs, adding moving holds and removing every distracting pop.",
+      "steps": ["Convert the blocking from stepped to spline and fix the first problems in the graph editor, body first, then extremities.", "Add breakdowns between key poses to control the arc and add character to the transition.", "Replace dead holds with moving holds, adding subtle drift of 1 to 2 frames' worth of motion.", "Review the shot at full speed, half speed and frame by frame, and write a short list of notes before each pass."],
+      "drills": ["Polish a 5 second shot over four passes, each one with a single focus: timing, arcs, overlap and then details.", "Record a screen capture of the polish and compare the first and last version side by side."],
+      "mastery": "You deliver a 5 second shot that passes a frame-by-frame review with no pops, foot slides or jitter.",
+      "mistakes": ["Polishing before the blocking is approved.", "Adding detail everywhere so nothing reads.", "Ignoring feedback because it requires reworking a whole section."]
+    },
+    {
+      "id": "camera-and-staging", "name": "Camera, Staging and Layout", "tier": 4, "requires": ["polish-and-refine"], "hours": 30,
+      "summary": "Where the camera sits and how the shot is composed decides whether your animation reads. Learn staging, lenses and cuts.",
+      "steps": ["Set a 35 mm focal length camera and animate it with a slow push in over 72 frames, easing in and out.", "Apply the rule of thirds and the 180 degree rule when you place two characters in conversation.", "Plan a 3 shot sequence with an establishing shot, a medium and a close-up, with a cut on action.", "Check that every important pose faces camera or reads clearly from the shot's angle."],
+      "drills": ["Layout a 3 shot sequence in 3 hours, using blocking-only characters, and test the cut rhythm.", "Make the same action in a wide and a close-up lens and adjust the performance scale for each."],
+      "mastery": "You can lay out a 3 shot sequence where each cut feels natural and the character's intention is always clear.",
+      "mistakes": ["Cutting on a static pose, so the edit feels jarring.", "Ultra wide lenses that distort the face.", "Staging two characters so one hides the other's face."]
+    },
+    {
+      "id": "pipeline-and-render", "name": "Lighting, Render and Pipeline", "tier": 4, "requires": ["polish-and-refine"], "hours": 25,
+      "summary": "Get the shot out of the software: learn lighting, render engines, file formats, and how animation hands off to other departments.",
+      "steps": ["Light a shot with a key, fill and rim light, and render a test frame in Eevee, then in Cycles.", "Render the animation as an image sequence (PNG or EXR) rather than a video, so a crash does not lose work.", "Compose the sequence with audio in a video editor and export an H.264 file at 1080p.", "Learn to link a rig and a set as library files so many shots can share the same character."],
+      "drills": ["Render a 120 frame shot at 1080p and time how long each frame takes, then cut the render time by 30 percent with optimisation.", "Set up a linked library scene with a shared character and animate two shots from it."],
+      "mastery": "You can take a polished shot from the animation file to a finished 1080p video with sound, and rebuild it from a clean file in under an hour.",
+      "mistakes": ["Rendering straight to a video file and losing everything to a crash.", "Setting sample counts so high that renders take hours.", "Editing the original rig file instead of working from a link."]
+    },
+    {
+      "id": "demo-reel", "name": "The Demo Reel and Critique", "tier": 4, "requires": ["polish-and-refine"], "hours": 40,
+      "summary": "A short reel of your best shots is how animators get work. Learn to select, trim and present, and to give and take critique.",
+      "steps": ["Choose your 3 to 5 strongest shots and cut the reel to under 60 seconds, with the best shot first.", "Post work in progress to a community such as an animation forum and ask for specific notes.", "Give a critique to 3 other animators, using timing, spacing and silhouette language in your notes.", "Revise one shot per week based on feedback, tracking the changes in a journal."],
+      "drills": ["Produce a 30 second reel with a title card, running order and credit, then ask five people which shot they remember.", "Write a 100 word breakdown for each shot, saying what you did and what the brief was."],
+      "mastery": "You publish a reel under 60 seconds that a working animator reviews and says is ready to send to a studio, or you win a place in a community challenge.",
+      "mistakes": ["Padding the reel with weaker shots.", "Putting a long logo intro before the first shot.", "Taking critique personally and not testing the notes."]
+    },
+    {
+      "id": "original-short", "name": "Original Short Film", "tier": 5, "requires": ["camera-and-staging", "pipeline-and-render", "demo-reel"], "hours": 150, "partyTrick": 30,
+      "summary": "Write, board, animate and finish an original short of 30 to 90 seconds, taking a story from idea to a screening.",
+      "steps": ["Write a one-page story with a single character, a clear want and a clear ending, then draw an animatic of 30 to 60 panels.", "Time the animatic against temp audio, and cut it until each shot is as short as it can be.", "Animate shot by shot in order of difficulty, with a weekly review against the animatic and a locked schedule.", "Finish with sound design, music, titles and submit to at least three festivals or online showcases."],
+      "drills": ["Block the whole short in stepped mode within 25 hours and watch it as a full film before any polishing.", "Host a screening for 5 viewers and ask them to write down what they understood in one sentence."],
+      "mastery": "You finish a 30 to 90 second original short with story, sound and credits, and submit it to at least three festivals or screenings.",
+      "mistakes": ["Scoping a short so big it never finishes.", "Polishing shot one for weeks before blocking the rest.", "Skipping sound, which is half the impression."]
+    },
+    {
+      "id": "teach-and-specialise", "name": "Teaching and Specialisation", "tier": 5, "requires": ["demo-reel", "camera-and-staging"], "hours": 100,
+      "summary": "Master-level animators specialise and pass on knowledge, such as character acting, creature animation or motion capture cleanup.",
+      "steps": ["Pick one specialism: creature quadrupeds, character performance, cartoon snap or mocap cleanup, and study its references deeply.", "Animate a piece of extremely demanding work in that specialism, such as a quadruped gallop or a 20 second dialogue shot.", "Teach it: record a 15 minute tutorial or run a workshop and answer the questions that arise.", "Review the work of two juniors weekly for a month, and track how their shots improve against your notes."],
+      "drills": ["Animate a quadruped gallop cycle of 16 frames with a visible suspension phase and spine flex.", "Record a 15 minute screen tutorial and check that a beginner can replicate the result."],
+      "mastery": "You are known for a specialism, with a shot that stands out, and a learner you coached produces a polished shot following your notes.",
+      "mistakes": ["Trying to be good at everything so nothing stands out.", "Teaching what you know without checking learners can follow.", "Copying a favourite animator's style instead of finding your own choices."]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "hobby": "bushcraft",
+  "nodes": [
+    {
+      "id": "knife-safety", "name": "Knife Safety & Grips", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Every bushcraft skill starts with a knife, so safe grips and a blood circle are the base.",
+      "steps": ["Choose a fixed-blade knife with a 9 to 11 cm blade, a full tang and a Scandi or flat grind.", "Learn the forehand, reverse and chest-lever grips, always cutting away from your body.", "Establish a blood circle: stretch your arm, spin and check nobody and nothing is within reach.", "Sheath the knife every time you put it down and pass it handle first."],
+      "drills": ["Do 30 minutes of controlled slicing cuts on a softwood stick with 5 grips.", "Make 50 push cuts without the blade passing your knee."],
+      "mastery": "You can carve a 20 cm stick into a smooth point using 3 different grips without the blade crossing your body.",
+      "mistakes": ["Cutting towards your leg or hand.", "Using a blunt knife that slips.", "Carving with a folding knife that can close on your fingers."]
+    },
+    {
+      "id": "knife-sharpening", "name": "Sharpening the Knife", "tier": 1, "requires": ["knife-safety"], "hours": 3,
+      "summary": "A sharp knife is a safe knife. Keep the edge with a stone and a strop.",
+      "steps": ["Use a coarse then fine whetstone, soaked as directed, and hold a consistent angle of 20 degrees.", "Match the bevel by laying the blade flat then raising the spine slightly.", "Raise a burr, flip the blade, and repeat on the other side.", "Finish by stropping on leather with compound."],
+      "drills": ["Sharpen your knife 5 times, testing on paper each time.", "Strop 30 strokes per side after each session."],
+      "mastery": "You can sharpen a dull knife to the point where it shaves arm hair or slices paper cleanly in 15 minutes.",
+      "mistakes": ["Changing the angle with each stroke.", "Pressing too hard.", "Skipping the strop."]
+    },
+    {
+      "id": "saw-axe-basics", "name": "Saw & Axe Safety", "tier": 1, "requires": ["knife-safety"], "hours": 4,
+      "summary": "Learn to process wood with a folding saw and a small axe, safely and efficiently.",
+      "steps": ["Use a folding saw for dead wood up to 10 cm thick, braced on a stump or log.", "Learn to swing a hatchet in a controlled motion, keeping legs and body out of the swing zone.", "Kneel when chopping, and always chop on a block, never on stone.", "Use the axe only when you have a clear 2 metre circle around you."],
+      "drills": ["Saw 10 logs to length with a folding saw.", "Split 5 kindling pieces with a hatchet."],
+      "mastery": "You can saw a 10 cm log into 3 pieces and split kindling from it using a hatchet, with no dangerous strikes.",
+      "mistakes": ["Swinging while standing over the block.", "Chopping with a dull blade.", "Wearing loose gloves or sandals."]
+    },
+    {
+      "id": "wood-selection", "name": "Wood Identification & Selection", "tier": 1, "requires": ["saw-axe-basics"], "hours": 4,
+      "summary": "Know which trees give good fuel, tools, cordage and shelter materials.",
+      "steps": ["Learn 10 common local trees from bark, leaves and form.", "Know which woods burn hot, such as oak and ash, and which spit, such as conifers.", "Find dry standing deadwood rather than wet ground wood.", "Learn poisonous plants and avoid them, such as poison ivy or yew."],
+      "drills": ["Identify 10 trees on a walk.", "Collect and label 5 wood samples."],
+      "mastery": "You can identify 10 local tree species and pick the right wood for fuel, a spoon and a tent peg.",
+      "mistakes": ["Burning toxic or green wood.", "Cutting live trees without permission.", "Misidentifying plants."]
+    },
+    {
+      "id": "camp-setup", "name": "Camp Setup & Leave No Trace", "tier": 1, "requires": ["wood-selection"], "hours": 3,
+      "summary": "Choose a site and set up a camp that is safe and low impact.",
+      "steps": ["Select a flat, dry site away from dead branches, game trails and water edges.", "Set camp 60 metres from water where possible and check the wind.", "Follow local rules about fire and cutting.", "Pack out everything and restore the site."],
+      "drills": ["Set up and break down a camp 3 times with no trace.", "Spot 5 hazards on a site walk."],
+      "mastery": "You can pick a safe site and set up a tarp camp in 20 minutes, leaving no trace after.",
+      "mistakes": ["Camping under dead branches.", "Ignoring flood-prone ground.", "Leaving a fire scar."]
+    },
+    {
+      "id": "tarp-shelter", "name": "Tarp Shelters", "tier": 2, "requires": ["camp-setup"], "hours": 6,
+      "summary": "A tarp is the most versatile shelter. Learn several pitches so you can match the wind, rain and trees you find.",
+      "steps": ["Learn the A-frame, lean-to and wedge pitches, and note which one suits wind from the side, the front or a changing direction.", "Pitch the low, closed end toward the windward side, with the ridge about 1 metre high and the sides pegged taut to the ground.", "Tie the ridgeline between two trees with a trucker's hitch, and keep it above waist height so the tarp sheds water cleanly.", "Lay a groundsheet and a layer of dry leaves or a sleeping mat, since cold ground steals more heat than cold air."],
+      "drills": ["Pitch an A-frame, a lean-to and a wedge in 15 minutes each, then take each one down and repack the tarp.", "Camp one night under a tarp, then check at dawn for drips, sagging lines and any place the wind got under the edge."],
+      "mastery": "You can pitch a taut A-frame in 10 minutes in moderate wind and stay dry through an hour of steady rain.",
+      "mistakes": ["Pitching the open end straight into the wind.", "Leaving lines slack so the tarp flaps and pools water.", "Camping in a gully where cold air and rainwater collect.", "Tying to dead trees that could drop a branch."]
+    },
+    {
+      "id": "cordage-knots", "name": "Cordage & Essential Knots", "tier": 2, "requires": ["camp-setup"], "hours": 5,
+      "summary": "Tie the core knots and make strong natural cordage from plant fibre, so you can lash, hang and repair with what the woods give you.",
+      "steps": ["Learn the bowline, clove hitch, taut-line hitch and trucker's hitch, and say what each is for as you tie it.", "Strip nettle stalks or inner bark into long fibres, dry them, and twist two-ply cordage by reverse-wrapping each strand around the other.", "Add new fibre every few centimetres, staggered, so the cord keeps an even thickness along its whole length.", "Test your cord by hanging increasing weight from it, and keep a record of which fibre held the most."],
+      "drills": ["Tie each of the 4 knots 10 times with your eyes closed, then once under a tight 10 second limit.", "Make 2 metres of two-ply natural cordage and load-test one metre with a 5 kilogram bag for 1 minute."],
+      "mastery": "You can make 1 metre of natural cord that holds 5 kilograms for a minute and tie the 4 core knots in under 10 seconds each.",
+      "mistakes": ["Twisting weak, uneven strands that unravel.", "Using brittle fibre that was not dried or soaked properly.", "Tying a slip knot where a hitch is needed.", "Trusting untested cord for a load such as a ridgeline."]
+    },
+    {
+      "id": "fire-lighting", "name": "Fire Lighting & Management", "tier": 2, "requires": ["wood-selection", "knife-safety"], "hours": 6,
+      "summary": "Light and control a fire in any weather by building tinder, kindling and fuel in the right order, then put it fully out.",
+      "steps": ["Build a tinder bundle the size of a fist from birch bark, fatwood shavings, dry grass or feather sticks.", "Hold the ferro rod still and pull the striker back along it at about 45 degrees, aiming sparks at the bundle's centre.", "Add pencil-thin kindling first, then thumb thick, then wrist thick, leaving air gaps so the flame can climb.", "Clear a 2 metre circle to bare soil, keep water and a shovel beside you, and stir the ashes with water until cold."],
+      "drills": ["Light 10 fires with a ferro rod, each in under 5 minutes, using only materials you gathered on site.", "Light a fire twice in wet weather by splitting damp sticks to reach the dry core and starting from standing deadwood."],
+      "mastery": "You can light a fire with a ferro rod in under 3 minutes from natural materials, 5 times in a row, and leave a cold, clean site.",
+      "mistakes": ["Adding fuel too early and smothering the flame.", "Building on peat or tree roots where fire can creep underground.", "Leaving embers that are still warm when you walk away.", "Lighting fires during a ban or in high fire danger."]
+    },
+    {
+      "id": "water-purification", "name": "Water Collection & Purification", "tier": 2, "requires": ["camp-setup"], "hours": 4,
+      "summary": "Find water and make it safe to drink, since dehydration and giardia are real risks even from clear streams.",
+      "steps": ["Look for moving water downhill and in valleys, and collect upstream of camp, trails, grazing animals and toilet areas.", "Pre-filter cloudy water through a cloth or a bottle packed with charcoal, sand and grass to remove silt.", "Bring water to a rolling boil for at least 1 minute, or 3 minutes above 2000 metres, or use a filter or tablets.", "Store it in a clean, lidded container and keep treated and untreated water in clearly different bottles."],
+      "drills": ["Collect, filter and boil water from 3 different sources, and compare how clear each one looks before and after.", "Build a layered charcoal and sand filter in a cut bottle and run 1 litre through it, then boil the result."],
+      "mastery": "You can collect, filter and boil 2 litres of safe water in 30 minutes using only kit you carry or can make.",
+      "mistakes": ["Drinking untreated stream water because it looks clear.", "Collecting water below camp toilets or animal tracks.", "Under-boiling, or not boiling at a full rolling boil.", "Mixing treated and untreated water containers."]
+    },
+    {
+      "id": "basic-carving", "name": "Carving Tent Pegs & Tools", "tier": 2, "requires": ["knife-sharpening", "saw-axe-basics"], "hours": 5,
+      "summary": "Make tent pegs, toggles and simple hooks from raw wood, and learn to read the grain as you cut.",
+      "steps": ["Split a small green log into halves and quarters by batoning the knife with a stick, driving it straight down the grain.", "Carve a long, shallow point on a peg, then cut a notch about 3 cm from the top so a line cannot slip.", "Make a toggle and a pot hook by carving a notch and a small shoulder, always cutting away from your body.", "Sit with your elbows resting on your knees or on a block, so a slip lands in the air and not in a leg."],
+      "drills": ["Make 5 tent pegs from straight branches, each about 20 cm long with a clean notch and an even point.", "Carve 3 toggles and 2 hooks and test each by hanging a full water bottle from it for 5 minutes."],
+      "mastery": "You can make 4 usable tent pegs in 30 minutes that survive being driven into firm ground with a mallet.",
+      "mistakes": ["Carving through knots that split the peg.", "Batoning across the grain and jamming the blade.", "Carving with your legs directly under the cut.", "Gripping the blade so tightly that your hand cramps."]
+    },
+    {
+      "id": "camp-cooking", "name": "Camp Cooking & Food Storage", "tier": 3, "requires": ["fire-lighting", "water-purification"], "hours": 8,
+      "summary": "Cook on coals and keep food safe from animals, with clean habits that also prevent illness.",
+      "steps": ["Burn the fire down for 20 minutes until you have a bed of glowing coals, then cook over those and not the flames.", "Build a tripod from three straight poles lashed at the top and hang a pot from a hook cut at the right height.", "Hang food and scented items in a bag at least 4 metres up and 2 metres out from the trunk, away from where you sleep.", "Wash pots 60 metres from water, strain scraps out, and scatter the grey water so it does not attract animals."],
+      "drills": ["Cook 3 full meals on coals, one boiled, one fried and one wrapped in foil, and time each one.", "Practise a bear hang 3 times with a rope and a weighted bag until you can finish it in under 10 minutes."],
+      "mastery": "You can cook a full meal for two on coals in under an hour, hang the food 4 metres up, and leave no food trace at camp.",
+      "mistakes": ["Cooking over high flames and burning food.", "Leaving food or toothpaste in the tent.", "Dumping waste water near camp or a stream.", "Undercooking meat to save time."]
+    },
+    {
+      "id": "lashing-structures", "name": "Lashings & Camp Furniture", "tier": 3, "requires": ["cordage-knots", "basic-carving"], "hours": 8,
+      "summary": "Use square, diagonal and shear lashings to build a rack, a tripod or a table that stays rigid under load.",
+      "steps": ["Tie a square lashing by starting with a clove hitch, making 3 wraps, then 2 frapping turns pulled tight between the poles.", "Tie a diagonal lashing for poles that spring apart, using a timber hitch to start and wrapping both diagonals before frapping.", "Build a tripod with a shear lashing, spreading the legs to about 60 degrees before you tighten the frapping turns.", "Assemble a camp table or pot rack and test it by loading it gradually, watching which joint moves first."],
+      "drills": ["Tie each of the 3 lashing types 5 times and pull on each by hand, then retie any that slip.", "Build 3 structures, a tripod, a pot rack and a small table, each in under 45 minutes using only cordage and cut wood."],
+      "mastery": "You can build a camp table that holds 20 kilograms for 5 minutes without any joint shifting.",
+      "mistakes": ["Leaving loose wraps that never bite the wood.", "Skipping the frapping turns that make the joint rigid.", "Using rotten or brittle wood for load-bearing poles.", "Tying cord that is too thin for the load."]
+    },
+    {
+      "id": "debris-shelter", "name": "Debris Hut & Natural Shelters", "tier": 3, "requires": ["tarp-shelter", "wood-selection"], "hours": 10,
+      "summary": "Build a warm shelter with no gear, using branches and leaf litter, so you could survive a night after losing your pack.",
+      "steps": ["Prop a ridgepole about 20 cm longer than your body on a stump or forked stick, so the entrance sits roughly hip high.", "Lean ribs along both sides at a steep angle, then cover them with a lattice of thin sticks to hold the debris in place.", "Pile dry leaves or bracken at least 1 metre thick over the frame, and stuff the entrance with a leaf-filled bag or pack.", "Fill the floor with 30 cm of dry leaves as a bed, since ground insulation matters more than the roof."],
+      "drills": ["Build a debris hut in 2 hours using only a knife and a saw, and measure how little of your body touches the walls.", "Sleep one night in it, then check at dawn whether the inside stayed dry and a few degrees warmer than the air outside."],
+      "mastery": "You can build a debris hut in 2 hours that stays dry in rain and keeps you warm through a cool night without a sleeping bag liner.",
+      "mistakes": ["Making the hut too big to heat with your body.", "Using wet or rotting leaves that hold water.", "Skipping the thick floor bed of insulation.", "Building under dead branches or in a flood-prone hollow."]
+    },
+    {
+      "id": "friction-fire", "name": "Friction Fire: Bow Drill", "tier": 3, "requires": ["fire-lighting", "basic-carving", "cordage-knots"], "hours": 15,
+      "summary": "Make an ember with a bow, a spindle and a fireboard, which teaches patience, wood choice and rhythm.",
+      "steps": ["Choose dry, non-resinous softwood such as cedar, willow, poplar or basswood, and check that your thumbnail can dent it.", "Carve a straight spindle about 2 cm thick and 20 cm long, and a fireboard with a shallow pit and a V-shaped notch cut to its centre.", "Brace your foot on the board, press down with a bearing block, and saw the bow with long, smooth strokes while keeping the cord on the spindle.", "Once smoke is steady, speed up for 10 more strokes, ease off, tap the board, and move the ember onto a tinder bundle to blow."],
+      "drills": ["Practise 30 minutes a day for a week, logging how many strokes it takes to get thick smoke each time.", "Attempt 10 full sets in one outing and record how many produce a coal that lasts at least 30 seconds."],
+      "mastery": "You can make a coal that ignites a tinder bundle with a bow drill in 5 attempts or fewer, using a kit you made yourself.",
+      "mistakes": ["Using damp or resinous wood that glazes.", "Letting the spindle jump out of the pit.", "Giving up before the ember has formed.", "Pushing down so hard that the bow cord slips."]
+    },
+    {
+      "id": "spoon-carving", "name": "Spoon & Bowl Carving", "tier": 3, "requires": ["basic-carving", "knife-sharpening"], "hours": 15,
+      "summary": "Carve a spoon from green wood using an axe, a knife and a hook knife, paying close attention to the grain.",
+      "steps": ["Choose a straight green branch of birch, sycamore or cherry about 5 cm thick and split it into a half-round blank.", "Rough out the outline with a small axe, working from the bowl end toward the handle and following the grain.", "Hollow the bowl with a hook knife, pulling the blade toward you across the chest with the thumb braced on the handle.", "Shape the handle and neck with controlled slicing cuts, sand lightly, and finish with linseed or walnut oil."],
+      "drills": ["Carve 3 spoons in a week, and compare each against the previous one for thin spots and tear-out.", "Carve one spoon left-handed and one right-handed bowl cut, so you can always cut with the grain."],
+      "mastery": "You can carve a smooth, functional spoon from green wood in 2 hours with no tear-out or cracks in the bowl.",
+      "mistakes": ["Carving against the grain and tearing the wood.", "Working with blades that need sharpening.", "Holding the spoon between your legs while you cut.", "Making the bowl wall so thin that it cracks."]
+    },
+    {
+      "id": "tracking-nature", "name": "Tracking & Nature Awareness", "tier": 4, "requires": ["wood-selection", "camp-setup"], "hours": 20,
+      "summary": "Read tracks, sign and weather to find food, water and safe routes, and to notice what lives around your camp.",
+      "steps": ["Learn the tracks of 10 local animals, noting the toe count, claw marks, stride length and gait pattern of each.", "Follow a single track for 100 metres by finding the next print before leaving the last, and mark each print with a small stick.", "Read cloud types, wind shifts and falling pressure to predict weather for the next 6 to 12 hours.", "Keep a field journal that records date, weather, tracks, scats and plants, with a sketch and a measurement for each find."],
+      "drills": ["Track 5 different animals over 5 outings, photographing each print with a coin or ruler beside it for scale.", "Write 20 journal entries across a season and compare how the tracks and weather changed."],
+      "mastery": "You can identify 10 sets of local tracks from the print and gait, and follow one trail for 100 metres without losing it.",
+      "mistakes": ["Ignoring ground moisture, which changes how a print looks.", "Walking over the trail and destroying the evidence.", "Misidentifying species from one blurred print.", "Predicting weather from a single sign."]
+    },
+    {
+      "id": "foraging-basics", "name": "Foraging Edible Plants", "tier": 4, "requires": ["wood-selection", "camp-cooking"], "hours": 25,
+      "summary": "Identify and harvest a small set of safe edible plants with absolute caution, because mistakes here can be fatal.",
+      "steps": ["Learn 10 safe plants with a local expert and a regional field guide, one family at a time, across all four seasons.", "Follow the rule that you never eat anything you cannot identify with 100 percent certainty, using leaf, stem, flower and habitat.", "Study the dangerous look-alikes such as hemlock for wild carrot or parsnip, and always cross-check at least two sources.", "Harvest no more than a tenth of a patch, away from roads and treated land, and cook or prepare each plant as directed."],
+      "drills": ["Identify the same 10 plants in 5 separate outings and name the key feature that separates each from its look-alike.", "Cook 3 foraged dishes, each tasted first in a tiny amount and watched for 24 hours before eating more."],
+      "mastery": "You can identify 10 safe edible plants in the field and name 3 dangerous look-alikes along with the feature that tells them apart.",
+      "mistakes": ["Eating a plant you only half recognise.", "Over-harvesting a small patch.", "Picking beside roads, farms or polluted water.", "Trusting a phone app as the only check."]
+    },
+    {
+      "id": "advanced-carving", "name": "Advanced Woodcraft", "tier": 4, "requires": ["spoon-carving", "lashing-structures"], "hours": 30,
+      "summary": "Make bowls, knife handles and bushcraft chairs, which test your joinery, grain reading and finishing at a higher level.",
+      "steps": ["Hollow a bowl from a green log, roughing it with an axe, then refining it with a gouge or hook knife to a 6 mm wall.", "Shape and fit a handle on a fixed blade, drilling the tang slot, gluing with epoxy and pinning with a brass rod.", "Build a chair from poles using drilled mortise and tenon joints, with the joints made oversize and shrunk dry for a tight fit.", "Finish each piece by scraping, sanding to 240 grit, and oiling with 2 coats of food-safe oil or wax."],
+      "drills": ["Complete 2 projects from raw wild wood in a month, one hollow piece and one jointed piece.", "Document each project with photos at 3 stages, and list what you would change in the next one."],
+      "mastery": "You can complete a bowl with an even wall and a stable stool from wild wood, with joints that carry 80 kilograms.",
+      "mistakes": ["Using wet wood that cracks while it dries.", "Cutting poor joints that rock under load.", "Rushing the finish and leaving tool marks.", "Cutting a bowl wall so thin it splits."]
+    },
+    {
+      "id": "multi-day-trip", "name": "Multi-Day Bushcraft Trip", "tier": 5, "requires": ["debris-shelter", "camp-cooking", "friction-fire"], "hours": 40,
+      "summary": "Live in the woods for 3 days using minimal kit and every skill so far, with planning that keeps the trip safe.",
+      "steps": ["Plan a route on a map, check land access and fire rules, and leave a written plan with a contact, including a bailout point.", "Pack a minimal kit: knife, saw, tarp, pot, ferro rod, cord, first aid and a spare layer, and weigh it to keep it light.", "Each day build or adjust shelter, treat water, cook a hot meal, and rest before dark so mistakes do not pile up.", "Break camp leaving no trace, and write a debrief covering what worked, what failed and what you will change."],
+      "drills": ["Do a 2-night trip within 10 km of a road, using your tarp, fire and water skills but carrying a full back-up kit.", "Do a 3-night trip with a reduced kit and one planned practice of a friction fire or a debris shelter."],
+      "mastery": "You can complete a 3-day trip with minimal gear and no resupply, finishing with a clean site and a written debrief.",
+      "mistakes": ["Overpacking until the pack is too heavy.", "Ignoring the forecast and a falling barometer.", "Neglecting a bailout plan.", "Going solo without telling anyone your route."]
+    },
+    {
+      "id": "teach-bushcraft", "name": "Teaching Bushcraft", "tier": 5, "requires": ["tracking-nature", "friction-fire", "lashing-structures"], "hours": 40,
+      "summary": "Lead a group workshop and teach others the safe use of knife, saw and fire, since safe teaching is the surest mark of mastery.",
+      "steps": ["Take a recognised bushcraft instructor or outdoor leader course, and add a current first aid certificate.", "Plan a 3 hour workshop with a 15 minute safety briefing, 3 short skill blocks, and a clear finish time.", "Set firm rules for blades and fire, including a blood circle for each learner and a marked no-go zone around the fire.", "Collect written feedback from each learner and rework the plan, cutting one block if learners were rushed."],
+      "drills": ["Teach 3 workshops of 3 hours to groups of at least 4 people, each time with an adult helper.", "Review feedback forms after each session and change at least 2 things before the next one."],
+      "mastery": "You can run a safe 3-hour workshop for 6 learners with no injuries, and every learner leaves able to light a fire and carve a peg.",
+      "mistakes": ["Overloading a session with too many skills.", "Skipping the safety talk to save time.", "Letting too many learners use blades unsupervised.", "Teaching from memory without a written plan."]
+    }
+  ]
+}

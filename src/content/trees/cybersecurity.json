@@ -1,0 +1,165 @@
+{
+  "hobby": "cybersecurity",
+  "nodes": [
+    {
+      "id": "legal-ethics-scope", "name": "Law, Ethics & Scope", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn where legitimate security testing ends and crime begins, so every skill you build after this stays on the right side of the line.",
+      "steps": ["Read the computer misuse law for your country (CFAA in the US, Computer Misuse Act in the UK) and note what counts as unauthorised access.", "Learn what a scope document and written authorisation look like, and why a verbal OK is never enough.", "Set up your own isolated lab network so every target you touch is something you own.", "Read the rules of a bug bounty programme and note which assets are in scope and which are banned."],
+      "drills": ["Write a one-page rules of engagement for your home lab listing what you may scan, attack and never touch.", "Read three public bug bounty policies and list the out-of-scope items each one names."],
+      "mastery": "You can explain in two minutes why scanning a stranger's server is unsafe, and show the written scope that covers every target in your own lab.",
+      "mistakes": ["Assuming a public IP address is fair game because it answers.", "Testing a work or school network without written permission.", "Skipping the scope document because the target is a friend's site."]
+    },
+    {
+      "id": "cia-triad-threats", "name": "CIA Triad & Threat Thinking", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand confidentiality, integrity and availability, and how to think in terms of assets, threats, vulnerabilities and risk rather than scary headlines.",
+      "steps": ["Define confidentiality, integrity and availability and give one real breach example for each.", "Learn the vocabulary: asset, threat actor, vulnerability, exploit, control, risk, and how they connect.", "Read the OWASP Top 10 and MITRE ATT&CK front pages to see how defenders catalogue attacks.", "Pick your own home setup and list its five most valuable assets and what could harm each."],
+      "drills": ["Build a simple threat model for your email account with at least 6 threats and a control for each.", "Classify 10 news breach stories by which CIA property failed."],
+      "mastery": "You can take any small system and produce a threat model naming assets, likely attackers, top five risks and one control per risk.",
+      "mistakes": ["Treating security as only about hackers and ignoring accidents and outages.", "Listing tools before listing what you are actually protecting.", "Ranking risks by how dramatic they sound, not by likelihood and impact."]
+    },
+    {
+      "id": "networking-basics", "name": "Networking Fundamentals", "tier": 1, "requires": [], "hours": 12,
+      "summary": "Learn how data moves across networks: IP addressing, TCP and UDP, DNS, HTTP and the OSI model. You cannot attack or defend what you do not understand.",
+      "steps": ["Learn IPv4 addressing, subnet masks and CIDR notation until you can split a /24 into four subnets by hand.", "Capture your own traffic in Wireshark and follow a TCP three-way handshake packet by packet.", "Trace a DNS lookup with dig and note each record type returned: A, AAAA, MX, TXT, CNAME.", "Send a raw HTTP request with curl or netcat and read the headers that come back."],
+      "drills": ["Subnet 10 random CIDR blocks on paper, listing network, broadcast and usable host range.", "Capture a 5 minute browsing session and label every protocol you can find."],
+      "mastery": "You can explain, with a Wireshark capture open, exactly what happens from typing a URL to the page rendering, naming every protocol layer involved.",
+      "mistakes": ["Memorising the OSI layers without ever opening a packet capture.", "Ignoring DNS, which underlies many attacks and defences.", "Capturing traffic on networks you do not own."]
+    },
+    {
+      "id": "linux-command-line", "name": "Linux Command Line", "tier": 1, "requires": [], "hours": 12,
+      "summary": "Get comfortable in a Linux shell, because most security tools, servers and exploit targets live there.",
+      "steps": ["Install a Linux distribution such as Kali or Ubuntu in a virtual machine so a mistake cannot hurt your main system.", "Learn navigation and file work: ls, cd, cat, grep, find, chmod, chown and pipes.", "Understand users, groups, file permissions and the meaning of 755 versus 600.", "Write a short Bash script that loops over a list of hosts and pings each one."],
+      "drills": ["Complete the first 10 levels of the OverTheWire Bandit wargame.", "Use grep, awk and sort to find the top 5 IP addresses in a sample web log."],
+      "mastery": "You can finish 15 levels of Bandit without looking up solutions and write a five line Bash script to process a log file.",
+      "mistakes": ["Running every command as root out of habit.", "Copying commands from forums without reading what they do.", "Practising on your main OS instead of a disposable virtual machine."]
+    },
+    {
+      "id": "passwords-hygiene", "name": "Passwords, MFA & Digital Hygiene", "tier": 1, "requires": ["cia-triad-threats"], "hours": 4,
+      "summary": "Secure your own accounts first: password managers, multi-factor authentication, updates and backups are the highest value defences most people skip.",
+      "steps": ["Move every account into a password manager and generate unique passwords of 16 or more characters.", "Turn on app-based or hardware-key MFA for email, banking and your password manager, avoiding SMS where possible.", "Check your addresses at Have I Been Pwned and rotate anything that appears.", "Set up automatic updates and a tested backup that follows the 3-2-1 rule."],
+      "drills": ["Audit your 20 most important accounts and record which have unique passwords and MFA.", "Restore one file from your backup to prove it actually works."],
+      "mastery": "You can show every important account has a unique password and MFA, plus a backup you restored in the last month.",
+      "mistakes": ["Reusing one strong password across many sites.", "Storing MFA recovery codes in the same place as the password.", "Never testing the backup until you need it."]
+    },
+    {
+      "id": "crypto-fundamentals", "name": "Cryptography Basics", "tier": 2, "requires": ["cia-triad-threats", "linux-command-line"], "hours": 14,
+      "summary": "Learn symmetric and asymmetric encryption, hashing, signatures and TLS well enough to spot when they are used wrongly.",
+      "steps": ["Distinguish symmetric ciphers like AES from asymmetric ones like RSA and elliptic curves, and say when each is used.", "Hash files with SHA-256 using sha256sum and see how one changed bit changes the whole digest.", "Generate a key pair with openssl, sign a file, then verify the signature.", "Inspect a real TLS certificate chain with openssl s_client and read issuer, expiry and SANs."],
+      "drills": ["Encrypt and decrypt a file with GPG, then break it on purpose by editing one byte.", "Solve 10 beginner challenges on the Cryptopals or CryptoHack sites."],
+      "mastery": "You can explain why salted bcrypt or Argon2 beats plain SHA-256 for passwords, and inspect a TLS certificate chain unaided.",
+      "mistakes": ["Trying to invent your own encryption scheme.", "Confusing encoding such as base64 with encryption.", "Using fast hashes like MD5 for password storage."]
+    },
+    {
+      "id": "scripting-python", "name": "Python for Security", "tier": 2, "requires": ["linux-command-line", "networking-basics"], "hours": 20,
+      "summary": "Automate the boring parts of security work with Python: parsing logs, talking to sockets and APIs, and writing small tools.",
+      "steps": ["Learn core Python: functions, dictionaries, file handling, exceptions and virtual environments.", "Write a TCP port connect scanner using the socket module against a host in your own lab.", "Use the requests library to call a REST API and parse the JSON response.", "Parse an auth log with regular expressions and count failed logins per source address."],
+      "drills": ["Write three small tools: a port scanner, a hash cracker for a lab wordlist and a log summariser.", "Rewrite one tool so it uses threads and measure the speed gain."],
+      "mastery": "You can write a working 50 line tool from a blank file in under an hour, with error handling and command-line arguments.",
+      "mistakes": ["Pasting exploit scripts you do not understand.", "Pointing home-made scanners at hosts outside your lab.", "Skipping error handling so a timeout crashes the whole run."]
+    },
+    {
+      "id": "recon-scanning", "name": "Reconnaissance & Scanning", "tier": 2, "requires": ["networking-basics", "legal-ethics-scope"], "hours": 14,
+      "summary": "Map a target in your lab by finding live hosts, open ports and running services with Nmap and passive research methods.",
+      "steps": ["Build a lab with at least two intentionally vulnerable virtual machines on a host-only network.", "Run Nmap host discovery, a SYN scan and a service version scan, and read each result line.", "Use the Nmap Scripting Engine for safe checks such as banner and SSL information.", "Practise passive recon on your own domain with whois, certificate transparency and DNS enumeration."],
+      "drills": ["Scan your lab and write a one page inventory listing every host, port and service version.", "Compare results of -sS, -sT and -sU scans and explain the differences."],
+      "mastery": "You can produce an accurate inventory of an unfamiliar lab network in 30 minutes, with every finding verified by a second method.",
+      "mistakes": ["Running aggressive scans on production or shared networks.", "Trusting a single scan result without verifying.", "Forgetting UDP services entirely."]
+    },
+    {
+      "id": "web-fundamentals", "name": "How Web Apps Work", "tier": 2, "requires": ["networking-basics", "scripting-python"], "hours": 12,
+      "summary": "Understand HTTP, cookies, sessions, authentication and the browser security model before attacking web applications.",
+      "steps": ["Use browser developer tools to watch requests, headers, cookies and responses on a site you own.", "Learn HTTP methods, status codes, same-origin policy, CORS and cookie flags like HttpOnly and SameSite.", "Run a local app such as DVWA or OWASP Juice Shop in a container and click through it.", "Set up Burp Suite Community as a proxy and intercept your own browser traffic."],
+      "drills": ["Capture a login in Burp and list every parameter, cookie and header involved.", "Explain in writing how a session cookie proves identity and how it can be stolen."],
+      "mastery": "You can intercept, modify and replay any request from a local web app in Burp and explain what each field does.",
+      "mistakes": ["Pointing an intercepting proxy at sites you do not own.", "Ignoring cookie flags and caching headers.", "Learning attacks before understanding normal behaviour."]
+    },
+    {
+      "id": "os-hardening", "name": "System Hardening & Defence", "tier": 2, "requires": ["passwords-hygiene", "linux-command-line"], "hours": 12,
+      "summary": "Reduce the attack surface of a machine with patching, least privilege, firewalls and secure configuration.",
+      "steps": ["Install a fresh Linux server VM and list every listening service with ss -tulpn.", "Disable unused services, set up ufw or nftables to deny by default and allow only what is needed.", "Configure SSH with key-only login, no root login and fail2ban.", "Run Lynis or the CIS benchmark checks and fix the top five findings."],
+      "drills": ["Harden a fresh VM until Lynis scores above 80 and document each change.", "Break your own firewall rule on purpose and recover through the console."],
+      "mastery": "You can take a default server install and harden it to a documented baseline in under an hour, with verification scans afterward.",
+      "mistakes": ["Locking yourself out of SSH before testing a second session.", "Hardening once and never patching again.", "Applying benchmark settings without understanding their purpose."]
+    },
+    {
+      "id": "web-vulns", "name": "Web Vulnerabilities", "tier": 3, "requires": ["web-fundamentals", "recon-scanning"], "hours": 30,
+      "summary": "Find and exploit the classic web flaws in labs: SQL injection, XSS, CSRF, broken access control, SSRF and insecure file upload.",
+      "steps": ["Work through PortSwigger Web Security Academy topics for SQL injection and XSS using only lab targets.", "Learn how parameterised queries and output encoding stop each class, not just how to break them.", "Test for broken access control by swapping IDs between two accounts, known as IDOR.", "Practise SSRF and file upload bypasses in a lab, then write the fix for each."],
+      "drills": ["Complete 20 PortSwigger labs, recording payload and root cause for each.", "Fix one vulnerable endpoint in DVWA's source code and verify the exploit now fails."],
+      "mastery": "You can exploit and then correctly patch SQL injection, stored XSS and an IDOR bug in a lab app, writing a clear report for each.",
+      "mistakes": ["Throwing automated scanners at targets without understanding the findings.", "Reporting a vulnerability without proof of impact.", "Learning only the exploit and never the fix."]
+    },
+    {
+      "id": "network-attacks", "name": "Network & Service Exploitation", "tier": 3, "requires": ["recon-scanning", "scripting-python"], "hours": 28,
+      "summary": "Exploit misconfigured and outdated services in a lab: weak credentials, known CVEs, SMB, FTP and man-in-the-middle techniques.",
+      "steps": ["Use Metasploit against a deliberately vulnerable VM such as Metasploitable and read what each module does.", "Test weak credentials with Hydra against lab services and understand lockout and rate limits.", "Study ARP spoofing and TLS stripping on an isolated network to see why encryption matters.", "Search exploit-db and CVE entries by service version, then reproduce one exploit manually."],
+      "drills": ["Gain a shell on three different lab machines and document each path from scan to access.", "Reproduce one public CVE by hand without Metasploit."],
+      "mastery": "You can compromise a lab machine from a scan result alone and write a repeatable walkthrough another person can follow.",
+      "mistakes": ["Relying on one-click modules without learning what they send.", "Running man-in-the-middle tests on a shared or public network.", "Not recording steps, so the result cannot be reproduced."]
+    },
+    {
+      "id": "privilege-escalation", "name": "Privilege Escalation", "tier": 3, "requires": ["network-attacks", "os-hardening"], "hours": 25,
+      "summary": "Turn a low-privilege foothold into full control by finding misconfigurations on Linux and Windows hosts.",
+      "steps": ["On Linux, check sudo -l, SUID binaries, writable cron jobs and capabilities for escalation paths.", "On Windows, study unquoted service paths, weak service permissions, stored credentials and token privileges.", "Use enumeration scripts like LinPEAS and WinPEAS, then confirm each finding by hand.", "Write down the defender's fix next to every escalation path you find."],
+      "drills": ["Escalate to root on 10 Linux lab machines on TryHackMe or Hack The Box.", "Complete 5 Windows escalation rooms and note the common causes."],
+      "mastery": "You can escalate privileges on an unseen lab Linux box within 45 minutes and name the hardening step that would have prevented it.",
+      "mistakes": ["Running enumeration scripts and never reading the output.", "Ignoring simple misconfigurations while hunting for kernel exploits.", "Using destructive kernel exploits that crash the lab VM."]
+    },
+    {
+      "id": "ctf-practice", "name": "CTF & Wargames", "tier": 3, "requires": ["web-vulns", "crypto-fundamentals"], "hours": 30,
+      "summary": "Sharpen your skills against timed challenges in web, crypto, forensics, binary and reverse engineering categories.",
+      "steps": ["Join a beginner friendly CTF such as picoCTF and play every category at least once.", "Keep a notes repository with a write-up for each solved challenge, including dead ends.", "Learn a few fast tools: CyberChef, strings, binwalk, exiftool and a hex editor.", "Join a team or Discord community and review other people's write-ups after each event."],
+      "drills": ["Play 3 live CTFs and solve at least 5 challenges in each.", "Write full public write-ups for 10 solved challenges."],
+      "mastery": "You can finish in the top third of a beginner CTF and explain your approach to every solved challenge.",
+      "mistakes": ["Reading the write-up after five minutes instead of struggling a bit first.", "Specialising too early in one category.", "Not keeping notes, so the same lesson is relearned each event."]
+    },
+    {
+      "id": "blue-team-monitoring", "name": "Detection, Logging & SIEM", "tier": 4, "requires": ["os-hardening", "network-attacks"], "hours": 40,
+      "summary": "Build the defender's view: collect logs, write detections and spot attacks as they happen, using the same lab attacks you ran earlier.",
+      "steps": ["Deploy a SIEM such as Wazuh or Elastic Security in your lab and ship Linux, Windows and firewall logs into it.", "Install Sysmon on a Windows VM and learn which event IDs reveal process creation and network connections.", "Write Sigma or SIEM rules that fire on brute force, new admin accounts and suspicious PowerShell.", "Replay your own attacks from earlier tiers and tune each rule until it catches them with few false alerts."],
+      "drills": ["Create 10 detection rules mapped to MITRE ATT&CK techniques and test each against a real lab attack.", "Triage 20 alerts, labelling each true or false positive with a written reason."],
+      "mastery": "You can detect 8 of 10 scripted lab attacks within five minutes and show the log evidence and rule behind each detection.",
+      "mistakes": ["Collecting every log with no detection plan.", "Writing rules so noisy that analysts ignore them.", "Never testing rules against real attacker behaviour."]
+    },
+    {
+      "id": "incident-forensics", "name": "Incident Response & Forensics", "tier": 4, "requires": ["blue-team-monitoring", "privilege-escalation"], "hours": 40,
+      "summary": "Respond to a compromise methodically: contain, preserve evidence, investigate and recover, then learn from it.",
+      "steps": ["Learn the NIST incident response phases: preparation, detection, containment, eradication, recovery and lessons learned.", "Practise evidence handling: take a disk image with dd or FTK Imager and record hashes before analysis.", "Analyse memory with Volatility and disk artefacts with Autopsy to build a timeline.", "Write a post-incident report with root cause, timeline, impact and prevention actions."],
+      "drills": ["Investigate 3 public forensic challenge images, such as those from CyberDefenders, and reconstruct the attack timeline.", "Run a tabletop exercise with a friend for a ransomware scenario and record the decisions."],
+      "mastery": "You can take an unseen compromised image and produce a timestamped timeline, root cause and containment plan in a clear report.",
+      "mistakes": ["Powering off or modifying the evidence before imaging it.", "Skipping the chain of custody notes.", "Blaming the user instead of finding the technical root cause."]
+    },
+    {
+      "id": "active-directory", "name": "Active Directory Security", "tier": 4, "requires": ["privilege-escalation", "network-attacks"], "hours": 45,
+      "summary": "Understand and attack the identity system running most corporate networks, then learn how defenders harden and monitor it.",
+      "steps": ["Build a small AD lab with a domain controller and two workstations on an isolated network.", "Enumerate with BloodHound and understand how attack paths such as Kerberoasting and ACL abuse arise.", "Practise credential attacks in the lab: Kerberoasting, AS-REP roasting and pass-the-hash.", "Defend: apply tiered admin, LAPS, strong service account passwords and relevant event ID monitoring."],
+      "drills": ["Take a lab domain from a standard user to Domain Admin and document each hop.", "Then fix your lab so that same path fails, and prove it with a rerun."],
+      "mastery": "You can compromise your lab domain and also deliver a prioritised hardening plan that closes every path you used.",
+      "mistakes": ["Learning attack tools without understanding Kerberos.", "Building the lab on a network connected to a real domain.", "Offering fixes that break legitimate administration."]
+    },
+    {
+      "id": "pentest-reporting", "name": "Penetration Test Methodology & Reporting", "tier": 4, "requires": ["ctf-practice", "active-directory"], "hours": 35,
+      "summary": "Turn technical findings into value: plan a test, follow a methodology, rate risk and write a report a client can act on.",
+      "steps": ["Study PTES and the OWASP Testing Guide to structure a test from scoping to retest.", "Rate each finding with CVSS and add business context so critical items stand out.", "Write an executive summary a non-technical reader can follow, plus technical detail with reproduction steps.", "Run a full mock engagement against your lab and deliver a report to a friend for feedback."],
+      "drills": ["Produce 3 complete mock reports on different lab targets, each with at least 8 rated findings.", "Have a peer follow your reproduction steps and fix every step where they get stuck."],
+      "mastery": "You can deliver a clear 15 page report on a lab target in which a peer reproduces every finding using only your written steps.",
+      "mistakes": ["Dumping scanner output as the report.", "Rating everything critical so nothing stands out.", "Leaving out remediation advice."]
+    },
+    {
+      "id": "cloud-security", "name": "Cloud & Container Security", "tier": 5, "requires": ["pentest-reporting", "blue-team-monitoring"], "hours": 50,
+      "summary": "Secure and test modern infrastructure: IAM, storage permissions, containers, Kubernetes and infrastructure as code.",
+      "steps": ["Create a free-tier cloud account with billing alerts and learn IAM roles, policies and least privilege.", "Find and fix misconfigurations such as public storage buckets and over-broad roles using ScoutSuite or Prowler.", "Scan container images with Trivy and understand why running as root in a container is dangerous.", "Review Terraform code with a scanner like Checkov and fix findings before deployment."],
+      "drills": ["Deploy a deliberately vulnerable cloud lab such as CloudGoat, exploit three paths and then remediate each.", "Build a CI pipeline that fails a build when it finds a high severity misconfiguration."],
+      "mastery": "You can audit a small cloud account, produce a ranked list of misconfigurations and fix them through code, with automated checks that keep them fixed.",
+      "mistakes": ["Leaving cloud resources running and paying for them.", "Committing access keys to a public repository.", "Treating the cloud provider as responsible for everything."]
+    },
+    {
+      "id": "certs-and-contribution", "name": "Certifications, Research & Teaching", "tier": 5, "requires": ["pentest-reporting", "incident-forensics", "ctf-practice"], "hours": 80,
+      "summary": "Prove and share your skill: earn a recognised credential, find real vulnerabilities through responsible disclosure and teach what you know.",
+      "steps": ["Choose a credential that fits your path, such as Security+, OSCP for offence or GCIH for response, and plan the study.", "Join bug bounty programmes with clear scope and submit well-written, reproducible reports.", "Follow coordinated disclosure: contact the vendor privately, give a fair fix window and agree publication.", "Give a talk at a local meetup or publish a tutorial series that teaches one topic end to end."],
+      "drills": ["Sit a full practice exam under timed conditions and review every missed topic.", "Submit 5 valid reports to bug bounty programmes or open-source security issue trackers."],
+      "mastery": "You hold a recognised certification, have at least one accepted responsible disclosure and have taught a session that others rated useful.",
+      "mistakes": ["Collecting certificates without hands-on practice.", "Publishing a vulnerability before the vendor can fix it.", "Submitting low-effort bounty reports that waste triagers' time."]
+    }
+  ]
+}

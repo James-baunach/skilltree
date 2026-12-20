@@ -1,0 +1,149 @@
+{
+  "hobby": "metal-detecting",
+  "nodes": [
+    {
+      "id": "detector-basics", "name": "Know Your Detector", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understanding the controls of your machine is the basis of everything. Sensitivity, discrimination and ground balance shape each signal.",
+      "steps": ["Read the manual and identify the coil, control box, shaft, armrest and headphone jack.", "Learn the key settings: sensitivity, discrimination, ground balance and operating frequency.", "Assemble the detector and adjust the shaft length so you stand upright with the coil flat.", "Fit headphones to hear faint signals and to avoid disturbing other people."],
+      "drills": ["Swing over a test garden with five buried coins at different depths and note which are detected.", "Change sensitivity in steps of one and note the effect on depth and false signals."],
+      "mastery": "You can assemble your detector, set its basic controls and detect five test targets in a garden.",
+      "mistakes": ["Setting sensitivity too high on noisy ground.", "Not reading the manual before the first outing.", "Wearing metal jewellery or boots while testing, which causes false signals.", "Holding the coil too far from the ground."]
+    },
+    {
+      "id": "law-permission", "name": "Law and Permission", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Rules about where you can detect and what you must report vary widely. Respect the law and landowners.",
+      "steps": ["Check national and local laws on detecting and finds, such as treasure acts and scheduled monument rules.", "Ask landowners for permission in writing, and agree who keeps which finds before you start.", "Learn what must be reported, such as treasure, hoards or archaeological finds, and to whom.", "Avoid protected sites, scheduled monuments, nature reserves and war graves."],
+      "drills": ["Write a permission request and send it to one landowner, with a finds agreement attached.", "Look up the reporting rules in your country and summarise them in half a page."],
+      "mastery": "You can explain the finds reporting rules in your area and hold written permission for one site.",
+      "mistakes": ["Detecting on protected sites, which is often a criminal offence.", "Not asking permission, which is trespass and theft.", "Keeping reportable finds that should go to a coroner or museum.", "Not signing a finds agreement with the landowner."]
+    },
+    {
+      "id": "swing-technique", "name": "The Swing", "tier": 1, "requires": ["detector-basics"], "hours": 3,
+      "summary": "A smooth, low and overlapping sweep covers ground thoroughly. Good technique finds more targets.",
+      "steps": ["Hold the coil parallel to the ground and about 2 cm above it, without bumping or lifting at the ends.", "Swing in a slow arc from left to right with a short step forward after each sweep.", "Overlap each sweep by about half the coil width so no strip is missed.", "Cover ground in straight lines or grids, and keep your pace the same throughout."],
+      "drills": ["Sweep a marked 5 by 5 metre area with consistent overlap, using string lines to keep straight.", "Record how many test targets you detect at two different swing speeds over the same area."],
+      "mastery": "You can search a 5 by 5 metre grid and detect every test target buried at 10 cm depth.",
+      "mistakes": ["Lifting the coil at the end of the swing, which loses depth.", "Swinging too fast so signals fade before you hear them.", "Skipping overlap and leaving gaps.", "Walking in straight lines but missing the edges."]
+    },
+    {
+      "id": "target-id", "name": "Reading Signals and Target ID", "tier": 1, "requires": ["swing-technique"], "hours": 4,
+      "summary": "Tones and the visual ID number tell you what might be under the coil. Learning your machine's language saves wasted digging.",
+      "steps": ["Test coins, a ring, a ring pull and foil in air with the detector and record each ID number.", "Learn tone differences for ferrous and non ferrous metals, such as low growl for iron and high tone for silver.", "Check each signal from several directions, because a good target gives the same answer from every side.", "Listen for repeatable, solid tones and be wary of broken or jumping ones."],
+      "drills": ["Test 10 items in air and record their ID numbers in a notebook.", "Dig 20 signals and note how accurate the ID was for each one."],
+      "mastery": "You can predict whether a signal is iron, foil or coin with 70 percent accuracy over 20 targets.",
+      "mistakes": ["Ignoring faint, broken tones that may be deep good targets.", "Trusting only the number and not the tone.", "Walking away from deep iron that may hide good finds.", "Digging every signal blindly and wearing yourself out."]
+    },
+    {
+      "id": "pinpoint-dig", "name": "Pinpointing and Digging", "tier": 2, "requires": ["target-id"], "hours": 4,
+      "summary": "Clean, neat digging keeps landowners happy and finds undamaged. A pinpointer speeds recovery.",
+      "steps": ["Pinpoint with the coil by crossing the signal from both sides and marking the centre with your foot.", "Use a pinpointer probe to locate the target in the hole or plug, sweeping it around the edges.", "Cut a three sided plug at least 15 cm deep and flip it back like a flap, leaving the grass attached.", "Refill the hole, tread down the plug and check the turf so the site looks undisturbed."],
+      "drills": ["Recover 10 targets with plugs that leave no trace, and have a friend look for the holes.", "Time yourself from signal to recovery and aim for under 2 minutes each, without rushing the plug."],
+      "mastery": "You can recover a target in under 2 minutes with a neat plug and no visible damage to turf or find.",
+      "mistakes": ["Digging large holes that take too long to refill.", "Using a screwdriver that scratches coins and other finds.", "Leaving trash or sharp objects in holes.", "Forgetting to refill, which injures livestock and annoys landowners."]
+    },
+    {
+      "id": "trash-handling", "name": "Handling Trash and Junk", "tier": 2, "requires": ["pinpoint-dig"], "hours": 3,
+      "summary": "Most signals are junk. Efficient handling lets you reach the good stuff.",
+      "steps": ["Dig the first foil or ring pull tab you meet, but move on if the signal suggests heavy iron.", "Pick up trash such as cans, wire and tabs and take it with you in a pouch.", "Adjust discrimination carefully, since high settings can mask good targets such as gold rings.", "Use notch settings to reject specific bad numbers, rather than blanket rejection of all low tones."],
+      "drills": ["Search a trashy area for 30 minutes and count how many junk and good finds you make.", "Compare results over the same plot with discrimination off and then set to a notch."],
+      "mastery": "You can search a junk filled area for 60 minutes, collect all the trash and still find at least two good targets.",
+      "mistakes": ["Discriminating too high and missing gold and other good finds.", "Leaving trash behind for the next person to dig again.", "Ignoring deep signals because they sound unclear.", "Getting frustrated and leaving before the good finds appear."]
+    },
+    {
+      "id": "ground-balance", "name": "Ground Balance and Mineralisation", "tier": 2, "requires": ["target-id"], "hours": 4,
+      "summary": "Mineralised soil and wet sand can cause false signals. Ground balancing restores depth and stability.",
+      "steps": ["Learn manual and automatic ground balance on your detector, and when each one is best.", "Pump the coil up and down over bare ground and adjust until the signal is quiet or slightly positive.", "Retune whenever the soil changes, such as moving from a ploughed field to a pasture.", "Use lower sensitivity on very mineral ground so the machine stays stable and quiet."],
+      "drills": ["Ground balance on three different soils and note how the depth on a test coin changes.", "Compare depth on a buried coin with and without balance, and write down the difference in centimetres."],
+      "mastery": "You can ground balance your detector on three different soils and recover a target at the claimed depth.",
+      "mistakes": ["Skipping ground balance and fighting false signals all day.", "Balancing over a piece of metal, which sets the wrong value.", "Never retuning when the ground changes.", "Setting sensitivity too high so the machine chatters."]
+    },
+    {
+      "id": "coil-and-mode-choice", "name": "Choosing Coils and Modes", "tier": 2, "requires": ["target-id"], "hours": 3,
+      "summary": "Coil size and search mode change depth, sensitivity and trash handling. Matching them to the site helps every hunt.",
+      "steps": ["Compare a small coil for trashy sites with a larger coil for open fields, noting how they separate close targets.", "Try all modes: all metal, coins and jewellery, and relics, on the same ground.", "Note how each mode changes depth and iron response, and write results in a notebook.", "Keep notes of the best setup for each site so you can start quicker next time."],
+      "drills": ["Search the same 3 by 3 metre plot with two coils and list the differences in what you find.", "Test five targets in each mode and record the ID and depth for each."],
+      "mastery": "You can pick a coil and mode for a given site and justify the choice with results from a test plot.",
+      "mistakes": ["Using the biggest coil everywhere, even in trashy ground.", "Staying in one mode and missing targets that another would find.", "Not recording settings, so you cannot repeat a good day.", "Ignoring coil cable wear, which causes random false signals."]
+    },
+    {
+      "id": "research-sites", "name": "Research and Site Selection", "tier": 3, "requires": ["law-permission", "trash-handling"], "hours": 5,
+      "summary": "Finding the right place matters more than the machine. Old maps and local history reveal lost spots.",
+      "steps": ["Study old maps to find old roads, farms, fairs, fords and long-gone buildings.", "Search local archives, historic records and aerial photos for clues about past use.", "Walk the site first and look for surface clues such as pottery scatter, building stone or worn tracks.", "Talk to farmers and local people about previous finds and where they were made."],
+      "drills": ["Compare an old map with a modern one and mark three target sites, with notes on why each is promising.", "Walk a site and record clues such as pottery scatter on a sketch map."],
+      "mastery": "You can choose three research backed sites and justify each with a map or record.",
+      "mistakes": ["Detecting only on modern parks where little old material lies.", "Ignoring land history and searching at random.", "Not recording locations, so good spots are lost.", "Skipping the surface walk before you switch on the machine."]
+    },
+    {
+      "id": "beach-water", "name": "Beaches and Water Detecting", "tier": 3, "requires": ["ground-balance"], "hours": 5,
+      "summary": "Wet salt sand requires different settings and tides to work well. Waterproof gear opens new ground.",
+      "steps": ["Learn tide tables and search after storms and on a falling tide, when new sand is moved.", "Use a waterproof coil and a salt tolerant or beach mode, and ground balance on wet sand.", "Use a long handled sand scoop to dig, filling holes before the tide returns.", "Check surf safety, wear a lifejacket when wading, and never get cut off by an incoming tide."],
+      "drills": ["Search a beach on a falling tide for 2 hours and log the finds and their depths.", "Practise using a scoop to recover 10 targets in wet sand within 5 minutes each."],
+      "mastery": "You can search a beach safely on a tide, recover targets with a scoop and log the finds.",
+      "mistakes": ["Ignoring tide times and getting cut off.", "Using non waterproof gear in salt water.", "Leaving holes that can trip swimmers and children.", "Detecting in surf without a safety plan or a companion."]
+    },
+    {
+      "id": "coin-relic-id", "name": "Identifying Finds", "tier": 3, "requires": ["research-sites"], "hours": 5,
+      "summary": "Knowing what you found tells the story of the site. Careful identification adds value.",
+      "steps": ["Photograph finds with a scale and note the find spot before you clean them in any way.", "Learn basic coin dating, mint marks, monarch portraits and legends.", "Use reference books, online databases and museum finds officers to check unusual items.", "Keep records in a log, spreadsheet or app with a number for each find."],
+      "drills": ["Identify and record 10 finds with date, material and location.", "Take three finds to a local expert or museum and note what they tell you."],
+      "mastery": "You can identify and date ten finds with documented reference and location.",
+      "mistakes": ["Cleaning coins harshly before you identify them.", "Losing find spots, which removes the context.", "Guessing dates without checking a reference.", "Not photographing before cleaning."]
+    },
+    {
+      "id": "conservation-cleaning", "name": "Cleaning and Conservation", "tier": 3, "requires": ["coin-relic-id"], "hours": 4,
+      "summary": "Wrong cleaning destroys historical value. Gentle, minimal methods protect finds.",
+      "steps": ["Soak coins in distilled water and brush gently with a soft brush or a wooden stick.", "Never use abrasives, polish or acid on old silver, bronze or gold, as they destroy the patina.", "Stabilise iron and bronze by drying thoroughly, then seek advice before any treatment.", "Store finds in labelled bags and boxes with silica gel, away from damp."],
+      "drills": ["Clean five coins using only distilled water and soft tools, and photograph before and after.", "Store 10 finds with labels and silica gel, and check them after a month."],
+      "mastery": "You can clean and store ten finds without scratching or causing corrosion.",
+      "mistakes": ["Using metal polish or dips that strip the surface.", "Scrubbing with wire brushes that scratch.", "Storing finds damp so they corrode further.", "Not labelling bags, so find spots are lost."]
+    },
+    {
+      "id": "deep-seeker", "name": "Depth and Difficult Targets", "tier": 4, "requires": ["ground-balance", "trash-handling"], "hours": 6,
+      "summary": "Expert detectorists find what others miss, through advanced tuning and patience over hunted ground.",
+      "steps": ["Learn to use different coils: small for trash, large for depth, and double D for rough ground.", "Tune the audio for iron and listen to tone breaks in the signal over several passes.", "Work slowly over previously searched ground, since the first hunters often missed deeper targets.", "Use multi tone and audio only modes, and learn to read faint repeatable signals."],
+      "drills": ["Search a hunted site again with a smaller coil and count the extra finds.", "Swap coils over the same test targets and compare the depth in centimetres."],
+      "mastery": "You can find five targets in a previously searched area using alternative coils and settings.",
+      "mistakes": ["Never changing coils and settings, so you find what others found.", "Giving up in heavy iron, where good finds often hide.", "Using a loud, fast swing that hides faint tones.", "Ignoring earlier hunts that show where others searched."]
+    },
+    {
+      "id": "grid-systems", "name": "Systematic Grid Searching", "tier": 4, "requires": ["research-sites", "deep-seeker"], "hours": 5,
+      "summary": "Methodical gridding covers every metre and builds distribution maps of finds.",
+      "steps": ["Peg out a grid with string in 10 metre squares, using a tape and compass for accuracy.", "Search each square in two perpendicular directions so no strip is missed.", "Record each find with a GPS or tape location from the grid corner.", "Map the finds to see patterns, such as a line of coins along an old track."],
+      "drills": ["Search a 30 by 30 metre site in grids and map every find on squared paper.", "Produce a plot of finds to reveal a pattern and note what it suggests about past use."],
+      "mastery": "You can grid and fully search a 30 by 30 metre site and produce a find distribution map.",
+      "mistakes": ["Skipping the second direction and missing targets.", "Poor find location records that make the map useless.", "Moving pegs by accident and spoiling the grid.", "Rushing the grid so that coverage is patchy."]
+    },
+    {
+      "id": "club-community", "name": "Clubs, Rallies and Community", "tier": 4, "requires": ["coin-relic-id"], "hours": 4,
+      "summary": "Joining a club gives access to sites, expertise and good practice. Rallies offer big searches.",
+      "steps": ["Join a local club or association and attend meetings to meet experienced detectorists.", "Take part in an organised dig or rally, following the rules and recording each find.", "Learn local reporting and ethics, and the code of conduct your club follows.", "Share finds responsibly, with a talk or a display, and without revealing sensitive site locations."],
+      "drills": ["Attend three club meetings and one organised search, and write up what you learned.", "Present one find to the club with a short history and a photograph."],
+      "mastery": "You can take part in an organised rally and present one find with its history to a group.",
+      "mistakes": ["Hiding finds from the club or the landowner.", "Ignoring club rules and rally boundaries.", "Not reporting finds that the law requires you to report.", "Disrespecting landowners and spoiling access for everyone."]
+    },
+    {
+      "id": "archaeology-partnership", "name": "Working with Archaeologists", "tier": 5, "requires": ["grid-systems", "club-community", "conservation-cleaning"], "hours": 10,
+      "summary": "Top detectorists collaborate with archaeologists, report finds and contribute to knowledge.",
+      "steps": ["Report finds to the local finds liaison officer or museum, using an official scheme where one exists.", "Join an archaeology led survey as a volunteer, following the site director's instructions.", "Record context precisely, with depth, soil and nearby features, so finds are useful to researchers.", "Learn the basics of stratigraphy and how layers of soil date what lies in them."],
+      "drills": ["Report 10 finds through an official scheme, with photographs and grid references.", "Take part in a survey, following the site director's recording system for a full day."],
+      "mastery": "You can contribute to an archaeology survey and show ten properly reported finds.",
+      "mistakes": ["Not recording location precisely, which makes the find worthless.", "Keeping valuable finds quiet instead of reporting them.", "Disturbing context by digging beyond the topsoil on a known site.", "Treating archaeologists as rivals instead of partners."]
+    },
+    {
+      "id": "find-documentation", "name": "Publishing Your Finds", "tier": 5, "requires": ["archaeology-partnership"], "hours": 8,
+      "summary": "Sharing your research adds long term value. Good documentation makes your work reusable.",
+      "steps": ["Build a database with photos, grid references, weight, dimensions, material and notes for each find.", "Write short reports on significant finds, with a description, parallels and a comment on date.", "Share through a local society, a journal or an official finds database.", "Archive data securely, with backups in two places, and keep a copy with the museum."],
+      "drills": ["Write a 1,000 word report on a site's finds, with photographs and a map.", "Build a 50 record find database with consistent fields and check it for gaps."],
+      "mastery": "You can publish a documented report on a site with at least 50 recorded finds.",
+      "mistakes": ["Missing measurements, which limits what others can do with the record.", "Taking photographs with no scale.", "Losing data because it was not backed up.", "Publishing exact locations of vulnerable sites, which invites thieves."]
+    },
+    {
+      "id": "mentor-detecting", "name": "Mentoring New Detectorists", "tier": 5, "requires": ["club-community", "find-documentation"], "hours": 6, "partyTrick": 20,
+      "summary": "Mentoring spreads good practice and protects the hobby's reputation.",
+      "steps": ["Run a beginner session on law, ethics and swing, using a test garden with buried coins.", "Demonstrate recovery with a neat plug and show how to fill holes properly.", "Show reporting routes, including how to contact the finds liaison officer.", "Follow up after their first month by looking at their notes and finds."],
+      "drills": ["Mentor two beginners through their first 5 hunts, giving written feedback after each.", "Run a one hour workshop on pinpointing and digging for at least four people."],
+      "mastery": "You can mentor a beginner through ethics, technique and reporting with documented progress.",
+      "mistakes": ["Skipping ethics and law in favour of the fun part.", "Taking all the good spots and leaving the learner with trash.", "Talking too much instead of letting them try.", "Not explaining reporting, so finds go unrecorded."]
+    }
+  ]
+}

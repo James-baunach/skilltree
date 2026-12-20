@@ -1,0 +1,125 @@
+{
+  "hobby": "winemaking",
+  "nodes": [
+    {
+      "id": "wine-sanitation", "name": "Sanitation and Equipment", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Wine is a long, slow process, and one infected batch wastes months. Clean equipment and a basic kit are the foundation.",
+      "steps": ["Learn the difference between cleaning with detergent or percarbonate and sanitising with a no-rinse acid or sulphite solution.", "Gather primary fermenters, glass carboys, airlocks, a long spoon, a siphon and a hydrometer with test jar.", "Sanitise everything that touches juice or wine immediately before use and rinse with a little clean water if the sanitiser requires it.", "Keep a dedicated clean space and wash your hands before handling equipment."],
+      "drills": ["Clean and sanitise a full set of equipment twice, timing each pass.", "Check each carboy against a bright light for residue and re-clean until it is spotless."],
+      "mastery": "You can prepare every item for a batch in under 20 minutes and explain when to use cleaner and when to use sanitiser.",
+      "mistakes": ["Using scented detergent that leaves flavour in plastic.", "Skipping a rinse after chemical cleaners.", "Reusing a cloth that has touched the floor."]
+    },
+    {
+      "id": "wine-kit-first", "name": "First Wine Kit", "tier": 1, "requires": ["wine-sanitation"], "hours": 4,
+      "summary": "A concentrate or fresh juice kit is the quickest route to a drinkable wine. It teaches the whole sequence without crushing a single grape.",
+      "steps": ["Choose a mid-range 23 litre kit that includes yeast, finings and stabilisers, and read all the instructions first.", "Mix the concentrate with water in the primary, check the starting gravity and pitch the yeast packet.", "Rack to a carboy once gravity falls to the figure in the instructions, then add stabilisers and finings in order.", "Bottle after clearing for several weeks, then rest the bottles for a month before tasting."],
+      "drills": ["Take readings on days 1, 3, 5 and 7 and compare them against the kit schedule.", "Keep a one-page diary of temperatures and actions for the entire batch."],
+      "mastery": "You can make a complete kit wine from mix to bottle with all readings logged and no stuck fermentation.",
+      "mistakes": ["Fermenting in a cold room so yeast stalls.", "Adding stabilisers and finings in the wrong order.", "Bottling before the wine is clear and degassed."]
+    },
+    {
+      "id": "must-measurements", "name": "Sugar, Acid and pH", "tier": 1, "requires": ["wine-sanitation"], "hours": 3,
+      "summary": "Brix, titratable acidity and pH are the three numbers that decide whether wine tastes balanced and stays stable. You need to measure and understand each.",
+      "steps": ["Use a hydrometer or refractometer to measure sugar in Brix, with a correction chart for temperature.", "Titrate with sodium hydroxide and phenolphthalein indicator to find titratable acidity in grams per litre.", "Measure pH with a calibrated meter and recalibrate with fresh buffers at every session.", "Compare your numbers to typical targets, such as 3.2 to 3.5 pH for whites and 3.4 to 3.7 for reds."],
+      "drills": ["Test the TA of a lemonade sample and a bottle of grape juice and record each result.", "Calibrate a pH meter with two buffers on three separate days and note any drift."],
+      "mastery": "You can measure sugar, TA and pH of a must and state whether each falls in range for a chosen style.",
+      "mistakes": ["Using out-of-date pH buffer solutions.", "Reading the hydrometer without temperature correction.", "Titrating a coloured red juice without a pH meter endpoint."]
+    },
+    {
+      "id": "yeast-fermentation", "name": "Yeast and Fermentation Management", "tier": 1, "requires": ["wine-kit-first"], "hours": 4,
+      "summary": "Healthy yeast and steady temperature produce clean wine. Stuck and smelly fermentations nearly always trace back to stress.",
+      "steps": ["Choose a yeast strain matched to the style, such as EC-1118 for robust reliability or a Burgundy strain for pinot noir.", "Rehydrate yeast with a nutrient such as Go-Ferm and add yeast nutrient in two doses early in fermentation.", "Hold white ferments at 12 to 16 degrees and reds at 24 to 28 degrees using a thermometer or brew belt.", "Watch for hydrogen sulphide smell and treat early with aeration, copper sulphate or fresh yeast nutrient."],
+      "drills": ["Ferment two one-litre juice trials at different temperatures and compare aroma.", "Practise recording a fermentation curve with a reading each day."],
+      "mastery": "You can complete three fermentations without a stall or sulphur problem, with temperature logs to prove it.",
+      "mistakes": ["Letting fermentation temperature spike above 32 degrees.", "Adding nutrients when it is too late to help.", "Ignoring a rotten egg smell until it is fixed with great difficulty."]
+    },
+    {
+      "id": "fresh-juice-whites", "name": "White Wine from Fresh Juice", "tier": 2, "requires": ["must-measurements", "yeast-fermentation"], "hours": 8,
+      "summary": "Making white wine from pressed juice teaches pressing, settling and cool fermentation. It is the simplest way to start working with real fruit.",
+      "steps": ["Source grapes or fresh juice, check Brix, TA and pH, and correct sugar or acid with chaptalisation or tartaric acid as needed.", "Add sulphite at 30 to 50 parts per million, settle juice overnight cold, and rack off the heavy solids.", "Ferment cool at 13 to 16 degrees with a well-chosen yeast and monitor gravity daily.", "Rack off lees after fermentation, stabilise and clarify with bentonite or cold stabilisation as needed."],
+      "drills": ["Make a 10 litre trial of white wine and record every addition in grams per litre.", "Taste the juice at pressing, at dry fermentation and at the first racking and write notes on each."],
+      "mastery": "You can ferment fresh white juice to dry with clear aroma and no oxidation or sulphur faults.",
+      "mistakes": ["Leaving juice warm and oxidising before pitching.", "Adding too much sulphite and blocking fermentation.", "Skipping the settling step and having a muddy ferment."]
+    },
+    {
+      "id": "red-maceration", "name": "Red Wine, Crushing and Maceration", "tier": 2, "requires": ["must-measurements", "yeast-fermentation"], "hours": 10,
+      "summary": "Red wine gets colour and tannin from skins, so extraction control matters. Punch-downs and temperature are your key levers.",
+      "steps": ["Destem and crush grapes into an open fermenter, add sulphite at crush and take must readings of Brix, TA and pH.", "Inoculate with yeast, then punch down the cap two to three times a day to keep skins wet and extract colour.", "Press once gravity nears dry or at the skin contact time you set, and keep free-run and press wine in separate containers.", "Move the wine to sealed vessels topped up fully and add sulphite to protect it."],
+      "drills": ["Do a 20 kilogram crush and log cap temperature at each punch-down.", "Taste free-run and press fractions separately and note differences in tannin."],
+      "mastery": "You can make a batch of red wine with controlled extraction, with colour and tannin you can describe from your notes.",
+      "mistakes": ["Letting the cap dry out and grow bacteria.", "Pressing too hard and extracting harsh tannin.", "Leaving new wine in half-full containers."]
+    },
+    {
+      "id": "malolactic", "name": "Malolactic Fermentation", "tier": 2, "requires": ["red-maceration"], "hours": 5,
+      "summary": "Malolactic bacteria convert sharp malic acid into softer lactic acid. It is routine for reds and a stylistic choice for whites such as chardonnay.",
+      "steps": ["Inoculate with a commercial Oenococcus oeni culture after alcoholic fermentation, at 18 to 22 degrees and without added sulphite.", "Keep the wine warm and keep free sulphur dioxide low until conversion is finished.", "Track progress by paper chromatography kit or enzymatic test until malic acid is under 0.1 gram per litre.", "Add sulphite right after completion to stop bacteria and protect the wine."],
+      "drills": ["Run a paper chromatography test on three wines at different stages.", "Taste a wine before and after MLF and write down differences in acidity and mouthfeel."],
+      "mastery": "You can complete MLF, confirm it with a chromatography or enzymatic test, and then stabilise the wine.",
+      "mistakes": ["Adding sulphite at crush and blocking the bacteria.", "Assuming MLF is done without testing.", "Leaving the wine warm and unsulphited for months afterwards."]
+    },
+    {
+      "id": "racking-fining", "name": "Racking, Fining and Filtration", "tier": 2, "requires": ["fresh-juice-whites"], "hours": 5,
+      "summary": "Clean, clear wine comes from moving it off sediment, fining colloids and, when needed, filtering. Each step must match the wine.",
+      "steps": ["Rack after fermentation, again at about three months and again before bottling, using an auto-siphon and minimal splashing.", "Fine with bentonite for protein haze in whites, or with egg white or gelatin for harsh tannin in reds, after bench trials.", "Cold stabilise white wine at about minus 2 degrees for two weeks to precipitate tartrate crystals.", "Filter with pad or cartridge filters if you need brilliant clarity, then check SO2 again."],
+      "drills": ["Run a bench fining trial with three bentonite doses in 100 millilitre samples.", "Rack a batch and measure volume loss to keep it under 4 percent."],
+      "mastery": "You can bring a wine to clear, stable condition by planned racking, fining and optional filtration.",
+      "mistakes": ["Fining without bench trials and stripping flavour.", "Splashing wine during racking and picking up oxygen.", "Filtering a wine that still has live yeast."]
+    },
+    {
+      "id": "sulphite-management", "name": "Sulphur Dioxide Management", "tier": 3, "requires": ["racking-fining", "malolactic"], "hours": 6,
+      "summary": "SO2 protects wine against oxidation and spoilage, but only free SO2 at the right pH does the work. Measuring and dosing is essential for ageing wine.",
+      "steps": ["Learn the molecular SO2 target of 0.5 to 0.8 mg per litre and look up free SO2 needed for your wine's pH.", "Measure free SO2 using an aeration-oxidation or Ripper titration kit at least at each racking.", "Calculate additions of potassium metabisulphite using 1.5 times the grams per litre of SO2 needed.", "Record every addition and every measurement on a batch sheet."],
+      "drills": ["Calculate SO2 additions for three wines of different pH and check against a published table.", "Test free SO2 on the same wine on three different days to check repeatability."],
+      "mastery": "You can maintain a wine at its target free SO2 for six months, with logged measurements all within tolerance.",
+      "mistakes": ["Adding a standard dose without measuring pH.", "Confusing free and total SO2.", "Stirring in sulphite unevenly so top layers are unprotected."]
+    },
+    {
+      "id": "oak-ageing", "name": "Oak and Barrel Ageing", "tier": 3, "requires": ["racking-fining", "red-maceration"], "hours": 8,
+      "summary": "Oak adds vanilla, spice and gentle oxygen exposure. Home winemakers can use chips, staves or small barrels with careful maintenance.",
+      "steps": ["Start with oak chips or staves at 1 to 3 grams per litre and taste weekly to avoid over-oaking.", "If using a small barrel, fill it fully, top up weekly, and keep it cool at around 13 to 15 degrees.", "Keep the barrel bung wet and the barrel full to avoid vinegar contamination and evaporation loss.", "Rack out of barrel when the oak flavour balances against fruit, which is often between 6 and 18 months."],
+      "drills": ["Add toasted oak chips to three small samples at different doses and rank them blind.", "Top up a barrel weekly for a month and record each volume."],
+      "mastery": "You can age a wine in oak for 12 months with weekly topping up and no vinegar taint or over-oaking.",
+      "mistakes": ["Leaving headspace in a barrel.", "Using a new barrel on a delicate wine.", "Failing to clean and store an empty barrel properly."]
+    },
+    {
+      "id": "blending-trials", "name": "Blending and Bench Trials", "tier": 3, "requires": ["racking-fining"], "hours": 6,
+      "summary": "Blending lots can fix flaws and create something better than any single wine. Trials in small glasses let you test ratios before committing.",
+      "steps": ["Taste each component wine on its own and write down its strengths and flaws.", "Use graduated pipettes to mix 100 millilitre blends in ratios such as 90/10, 80/20 and 70/30.", "Taste blends blind with a friend and score on aroma, palate and finish.", "Scale the winning ratio up to the full batch and mix thoroughly before bottling."],
+      "drills": ["Prepare five trial blends from two wines and rank them blind with two friends.", "Calculate the final volumes needed for a 23 litre blend of three components."],
+      "mastery": "You can build a blend from two or three wines that blind tasters consistently rank above each component alone.",
+      "mistakes": ["Blending without bench trials.", "Using bad wine to fill the gap and dragging the blend down.", "Blending unstable wine that restarts fermentation."]
+    },
+    {
+      "id": "bottling-cellaring", "name": "Bottling, Corking and Cellaring", "tier": 3, "requires": ["racking-fining"], "hours": 5,
+      "summary": "Bottling at the right moment and storing correctly lets the wine develop. A poor cork or warm cellar can ruin months of work.",
+      "steps": ["Check free SO2, clarity and stability, then prepare sanitised bottles and good-quality corks.", "Fill with a bottling wand, leaving 2 to 3 cm of headspace, and insert corks with a floor or bench corker.", "Store bottles on their sides at 12 to 15 degrees with humidity near 70 percent in a dark place.", "Label every bottle and keep an inventory with drinking window notes."],
+      "drills": ["Bottle and cork 30 bottles in a session without a single bad insertion.", "Open one bottle of each vintage yearly and record tasting notes."],
+      "mastery": "You can bottle a full batch with consistent fill levels and keep an up-to-date cellar record.",
+      "mistakes": ["Overfilling bottles so corks push out.", "Storing wine in a heated garage.", "Using cheap corks that taint or fail."]
+    },
+    {
+      "id": "fault-diagnosis", "name": "Diagnosing Wine Faults", "tier": 4, "requires": ["sulphite-management", "blending-trials"], "hours": 10,
+      "summary": "Spotting and fixing faults separates good winemakers from lucky ones. Volatile acidity, reduction, brettanomyces and oxidation each need a specific response.",
+      "steps": ["Train your nose on fault standards such as acetic acid, ethyl acetate, 4-ethylphenol and diacetyl in spiked samples.", "Smell for reduction, treat with splash aeration and a trace of copper after bench trials, then re-test.", "Test volatile acidity with a Cash still or a VA kit and keep it below legal limits and below your own tasting threshold.", "Prevent Brettanomyces with clean barrels, SO2 control and sterile filtration for risky wines."],
+      "drills": ["Spike three glasses of wine with different faults and identify each blind.", "Run a copper fining trial on a reductive sample in 100 millilitre bench lots."],
+      "mastery": "You can identify five common wine faults by nose and propose a tested remedy for each.",
+      "mistakes": ["Using copper without bench trials and leaving metal residue.", "Misreading brett as an interesting character.", "Waiting too long to treat a fault."]
+    },
+    {
+      "id": "vineyard-harvest", "name": "Vineyard Sourcing and Harvest Decisions", "tier": 4, "requires": ["fresh-juice-whites", "red-maceration"], "hours": 12,
+      "summary": "Great wine begins in the vineyard. Choosing sites, tasting fruit and picking at the right ripeness has more impact than any cellar step.",
+      "steps": ["Build a relationship with a grower and visit the vineyard through the season to see canopy and yields.", "Sample berries weekly before harvest, measuring Brix, pH and TA, and tasting skins and seeds for ripeness.", "Choose a pick date and crew, harvesting cool in the morning into clean bins and getting fruit to the winery fast.", "Compare results across vintages in a written log tying weather to wine."],
+      "drills": ["Sample 100 berries across a vineyard row and compute average Brix and pH.", "Compare wine from two picking dates two weeks apart in small ferments."],
+      "mastery": "You can pick fruit at a justified ripeness, process it within hours and tie the resulting wine's character to your field notes.",
+      "mistakes": ["Picking by sugar alone and ignoring seed and skin ripeness.", "Leaving harvested fruit warm for hours.", "Failing to record vintage conditions."]
+    },
+    {
+      "id": "competition-teaching", "name": "Judging, Competition and Teaching", "tier": 5, "requires": ["fault-diagnosis", "vineyard-harvest"], "hours": 15,
+      "summary": "Masters measure themselves against peers and pass on their craft. Competition feedback and teaching sharpen both palate and technique.",
+      "steps": ["Enter your wines in a recognised amateur competition such as a regional or national home winemaking contest.", "Join a tasting panel and practise structured systematic tasting of appearance, nose, palate and finish.", "Lead a workshop on a topic such as sanitation, SO2 or fault detection with live samples.", "Mentor a new winemaker through a full vintage and review their logs together."],
+      "drills": ["Enter two wines each year in different categories and collect all score sheets.", "Teach a two-hour session with a handout and gather feedback from each attendee."],
+      "mastery": "You can win a medal at a sanctioned competition and teach a beginner to complete a sound batch of wine.",
+      "mistakes": ["Entering unready wines for the sake of entering.", "Ignoring critical judge feedback.", "Teaching without a clear plan or live demonstration."]
+    }
+  ]
+}

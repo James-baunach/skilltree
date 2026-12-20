@@ -1,0 +1,149 @@
+{
+  "hobby": "minecraft-building",
+  "nodes": [
+    {
+      "id": "creative-mode-controls", "name": "Creative Mode and Controls", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Creative mode gives unlimited blocks and flight, so you can focus on design. Knowing the controls makes building fast and fun.",
+      "steps": ["Create a new Creative world and learn movement: double-tap jump to fly, and sprint to move faster.", "Open the inventory to pick blocks, and learn the hotbar so you can switch blocks with number keys or scroll.", "Place blocks against faces, break them with left click, and use sneak (shift) to stop falling off edges while building.", "Try the pick-block key (middle click) to copy any block you are looking at."],
+      "drills": ["Build a 10 by 10 block floor in under two minutes using fast flying and sneaking at the edge.", "Practise swapping between five different blocks on the hotbar without looking."],
+      "mastery": "You can fly, place and swap blocks smoothly and build a flat 10 by 10 platform in under 90 seconds.",
+      "mistakes": ["Walking off edges because you forgot to sneak.", "Using Survival mode and wasting time gathering blocks.", "Placing blocks from far away so they land in the wrong spot."]
+    },
+    {
+      "id": "basic-shapes", "name": "Walls, Floors and Boxes", "tier": 1, "requires": ["creative-mode-controls"], "hours": 3,
+      "summary": "Most builds begin as simple boxes. Clean walls, floors and rooms are the foundation of every house, castle and city.",
+      "steps": ["Build a rectangular house with walls at least three blocks tall so you can walk through doors.", "Leave a door gap two blocks high and window gaps at eye level, and add a floor and roof.", "Keep corners square by counting blocks and checking from above and the side.", "Use F3 debug coordinates to check your build lines up on the same axis."],
+      "drills": ["Build a 7 by 9 house with a door, four windows and a flat roof in 10 minutes.", "Build the same house three times with different block palettes."],
+      "mastery": "You can build a square, symmetrical small house with door, windows and roof in 10 minutes with no gaps.",
+      "mistakes": ["Making ceilings too low to walk through.", "Letting walls end up uneven because you did not count blocks.", "Using one block type for everything."]
+    },
+    {
+      "id": "block-palette-basics", "name": "Block Palettes", "tier": 1, "requires": ["basic-shapes"], "hours": 3,
+      "summary": "Choosing a few blocks that go well together is the fastest way to make a build look good. A limited palette looks intentional.",
+      "steps": ["Pick three to five blocks: a main wall block, a darker or lighter accent, a roof block and a trim block.", "Use contrast in value, mixing light and dark blocks so details stand out.", "Avoid mixing too many textures, such as noisy blocks like gravel next to cobblestone and dirt.", "Look at screenshots of builds you like and write down the palettes they use."],
+      "drills": ["Build the same cottage in three palettes: warm wood, cool stone and dark nether, and compare.", "Collect five screenshots of good builds and list each palette in a note."],
+      "mastery": "You can choose a three to five block palette that looks cohesive and justify why each block is there.",
+      "mistakes": ["Using ten or more block types in a small build.", "Matching blocks of the same brightness so nothing stands out.", "Using noisy textures for large flat surfaces."]
+    },
+    {
+      "id": "roofs-and-stairs", "name": "Roofs, Stairs and Slabs", "tier": 1, "requires": ["basic-shapes"], "hours": 4,
+      "summary": "Stairs and slabs let you create slopes and half-block steps. Good roofs are what make a build look like a building instead of a box.",
+      "steps": ["Place stairs facing the right direction to make a pitched roof, working from the outside in.", "Use slabs for half-height steps to make gentle slopes and flat decorative edges.", "Add an overhang of one block around the walls to give depth and cast a shadow line.", "Try gable, hip and flat roofs to see how each changes the building's character."],
+      "drills": ["Build one house with three roof types, gable, hip and a shallow slab roof, and compare.", "Add a one-block overhang to a roof and note how the shading improves the look."],
+      "mastery": "You can build a clean gable roof with an overhang on a house of any size without gaps or wrongly oriented stairs.",
+      "mistakes": ["Facing stairs the wrong way and leaving rough corners.", "Making roofs flat and flush with the walls.", "Leaving holes at the roof peak."]
+    },
+    {
+      "id": "lighting-and-survival-safety", "name": "Lighting and Placing Light", "tier": 1, "requires": ["block-palette-basics"], "hours": 2,
+      "summary": "Light stops monsters spawning in Survival and sets mood in any build. Hidden, well-placed light makes builds look polished.",
+      "steps": ["Learn that mobs spawn in light level 0 on most blocks in current versions, so keep interiors lit.", "Use torches, lanterns, glowstone and sea lanterns, hiding sources behind trapdoors or inside slabs.", "Place light so there are no dark corners that would spawn monsters in Survival builds.", "Use light to show features, such as lanterns on doors and glow along paths."],
+      "drills": ["Light a 15 by 15 room with no visible torches and no dark spots, checking with F3 light levels.", "Add accent lighting to a build and take two screenshots, day and night."],
+      "mastery": "You can light an interior so no spot is below light level 8, with light sources that look like part of the design.",
+      "mistakes": ["Placing torches everywhere in a visible grid.", "Leaving dark corners where mobs can spawn.", "Using bright blocks in a way that breaks the style."]
+    },
+    {
+      "id": "detail-and-depth", "name": "Detailing and Depth", "tier": 2, "requires": ["roofs-and-stairs", "lighting-and-survival-safety"], "hours": 8,
+      "summary": "Flat walls look boring. Adding depth with beams, windows set back, trim and small props makes a build feel real.",
+      "steps": ["Set windows one block back and add frames, shutters or trapdoors to create shadow and depth.", "Add vertical beams or pillars at corners and every few blocks, breaking up flat walls.", "Use trapdoors, fences, buttons, banners and item frames as small details and furniture.", "Vary the wall with a base of different material at the bottom and a trim line at the top."],
+      "drills": ["Take a plain box house and add depth in three ways, then compare before and after screenshots.", "Furnish a single room with at least 10 pieces of detail, including a table, bed and shelves."],
+      "mastery": "You can take a plain house and make it look detailed with recessed windows, beams, trim and furniture in 30 minutes.",
+      "mistakes": ["Leaving walls flat and unbroken.", "Overdetailing to the point of clutter.", "Placing details with no purpose in the design."]
+    },
+    {
+      "id": "terrain-and-landscaping", "name": "Terrain and Landscaping", "tier": 2, "requires": ["block-palette-basics"], "hours": 8,
+      "summary": "A build sits in a landscape. Shaping hills, paths, water and trees makes the whole scene feel natural and gives buildings context.",
+      "steps": ["Shape terrain with irregular heights rather than flat grids, using noise-like patterns of one to three blocks.", "Place trees of varied sizes and shapes and mix flowers, tall grass and bushes with leaves.", "Make paths using a mix of block types like gravel, dirt path and cobblestone that wander and vary.", "Build water features, such as ponds and streams, with sloped edges and plants."],
+      "drills": ["Landscape a 40 by 40 area around a house with hills, a path, two ponds and five different trees.", "Build five custom trees with different shapes and leaf styles."],
+      "mastery": "You can landscape a 40 by 40 area so it looks natural with varied heights, vegetation and a believable path.",
+      "mistakes": ["Leaving the ground flat and perfectly regular.", "Planting trees in straight lines.", "Using one single path block in an unbroken stripe."]
+    },
+    {
+      "id": "worldedit-and-tools", "name": "Building Tools and Commands", "tier": 2, "requires": ["creative-mode-controls", "basic-shapes"], "hours": 6,
+      "summary": "Commands like /fill and /clone, plus mods like WorldEdit, let you build large structures in seconds. They save hours on big projects.",
+      "steps": ["Learn /fill to fill a region with a block, /clone to copy areas, and /setblock to place a single block.", "Use /gamemode and /tp to move between modes and positions quickly while working.", "Use structure blocks to save and copy builds across worlds.", "Install WorldEdit on a server or in single player where available, learning selections, //set, //replace and //copy."],
+      "drills": ["Use /fill to build a 30 by 30 platform and a hollow box in under a minute.", "Save a small build with a structure block and paste it in a new world."],
+      "mastery": "You can build and replace large areas with commands, and copy a build between worlds with structure blocks.",
+      "mistakes": ["Running /fill with the wrong coordinates and wiping out a build.", "Not making a backup before large operations.", "Using commands for everything and losing design feel."]
+    },
+    {
+      "id": "architectural-styles", "name": "Architectural Styles", "tier": 2, "requires": ["detail-and-depth"], "hours": 10,
+      "summary": "Medieval, modern, Japanese, gothic and fantasy builds each have their own proportions and details. Copying real styles gives you a design vocabulary.",
+      "steps": ["Choose a style and gather real reference photos, noting roof shapes, window styles and materials.", "Translate proportions into blocks, for example steep gable roofs for medieval and long overhangs for Japanese.", "Use the right block palette for the style, such as stone brick and dark oak for medieval.", "Build a small study piece, like a cottage or a gate, in each of three different styles."],
+      "drills": ["Build three small houses, medieval, modern and Japanese, each based on a reference photo.", "Make a mood board of 10 reference images for one style and list recurring features."],
+      "mastery": "You can build a recognisable small building in three different architectural styles using accurate proportions and materials.",
+      "mistakes": ["Mixing styles unintentionally in one building.", "Copying details without the style's proportions.", "Building without reference images."]
+    },
+    {
+      "id": "interior-design", "name": "Interior Design", "tier": 3, "requires": ["detail-and-depth", "architectural-styles"], "hours": 8,
+      "summary": "Interiors give builds life. Furniture, lighting and layout show how a place is used, and make a build worth exploring.",
+      "steps": ["Plan the layout so rooms have a purpose, such as a kitchen, bedroom, library and a hall.", "Build furniture from stairs, slabs, trapdoors, banners, fences and item frames at realistic scale.", "Add textures on floors, like carpets and mixed planks, and details such as rugs, curtains and paintings.", "Light each room with hidden or fitting fixtures and keep room-specific colour themes."],
+      "drills": ["Design a five-room interior with at least 10 custom furniture pieces, and photograph each room.", "Build 10 different chairs, tables or lamps using only stairs, slabs and trapdoors."],
+      "mastery": "You can fully furnish a multi-room house with custom furniture and lighting so that each room's purpose is clear at a glance.",
+      "mistakes": ["Leaving rooms empty and echoing.", "Making furniture out of scale with the player.", "Filling rooms with items that have no purpose."]
+    },
+    {
+      "id": "organic-and-curves", "name": "Organic Shapes and Curves", "tier": 3, "requires": ["terrain-and-landscaping", "worldedit-and-tools"], "hours": 12,
+      "summary": "Circles, domes, spheres and natural forms need a different method from boxes. Learning block-curve patterns makes round things look smooth.",
+      "steps": ["Use a circle and sphere generator to plan circles at the right size, and follow a block-by-block layout.", "Build domes and towers using layer-by-layer templates, and use stairs and slabs to soften steps.", "Sculpt organic forms such as cliffs, caves, giant trees and mountains using irregular edges.", "Use brush tools like WorldEdit's brush or VoxelSniper to paint and smooth large forms where permitted."],
+      "drills": ["Build a 25-block diameter dome using a template and smooth the edges with stairs and slabs.", "Sculpt a cliff face 30 blocks tall with at least five block types and varied overhangs."],
+      "mastery": "You can build a smooth dome or organic landform of 25 blocks or more with no obvious stair-step artefacts.",
+      "mistakes": ["Eyeballing circles and ending up lopsided.", "Using a single block type on large natural forms.", "Making cliffs with perfectly vertical walls."]
+    },
+    {
+      "id": "redstone-basics", "name": "Redstone Basics", "tier": 3, "requires": ["worldedit-and-tools", "lighting-and-survival-safety"], "hours": 12,
+      "summary": "Redstone is Minecraft's wiring. It powers automatic doors, lamps and machines, and it is the key to engineering projects.",
+      "steps": ["Learn the power components: redstone dust, torches, levers, buttons and pressure plates.", "Learn repeaters for delay and range extension, and comparators for signal strength and detection.", "Build a piston door, a hidden staircase and a clock circuit that repeats a signal.", "Learn about quasi-connectivity and observers, and test builds in a flat world first."],
+      "drills": ["Build a 2 by 2 piston door that opens with a button and closes after 3 seconds.", "Build a hidden staircase that appears with a lever, then make it work for both directions."],
+      "mastery": "You can design and build a working 2 by 2 piston door or hidden entrance from scratch with no tutorial.",
+      "mistakes": ["Putting redstone dust directly next to other dust and getting unwanted connections.", "Building in a dense area and not leaving space to debug.", "Copying tutorials without understanding the logic."]
+    },
+    {
+      "id": "large-scale-planning", "name": "Large Scale Planning", "tier": 3, "requires": ["interior-design", "organic-and-curves"], "hours": 15,
+      "summary": "Large builds such as castles, cities and mega projects need planning. A good plan keeps a project from collapsing under its own scale.",
+      "steps": ["Create a plan with a master footprint, roads, key landmarks and zones, using a flat creative world.", "Build in phases: layout, shell, detail and interior, and finish each phase across the whole project.", "Use grid markers, wool lines or WorldEdit to mark the lengths of roads and walls.", "Take regular screenshots and make backup copies of your world before each major phase."],
+      "drills": ["Plan and block out a small village with 10 buildings, a road network and a market square in one session.", "Take a build through all four phases with screenshots after each."],
+      "mastery": "You can plan and complete a village of 10 or more buildings with a clear layout and consistent style.",
+      "mistakes": ["Starting fine detail before the layout is set.", "Never backing up the world.", "Letting a project grow without a plan and giving up."]
+    },
+    {
+      "id": "advanced-redstone", "name": "Advanced Redstone Engineering", "tier": 4, "requires": ["redstone-basics", "large-scale-planning"], "hours": 30,
+      "summary": "Advanced redstone includes compact logic, item sorters, farms and computers. It combines careful design with systematic testing.",
+      "steps": ["Learn logic gates, like AND, OR and NOT, and build them using torches and comparators.", "Build an item sorting system and an automatic farm for crops, mobs or iron.", "Design a tileable, compact piston machine and learn about update order and block events.", "Debug with F3 tools, frame-by-frame tick advancing and, on Java, the /tick command."],
+      "drills": ["Build a working 8-slot item sorter and test it with 500 mixed items.", "Build an automatic wheat or iron farm that produces at least 1,000 items per hour."],
+      "mastery": "You can build a reliable automatic farm or item sorter from your own design and explain each part of the circuit.",
+      "mistakes": ["Skipping testing under load and getting jams.", "Building in chunk boundaries that unload machines.", "Over-complicating a design that a simpler one would solve."]
+    },
+    {
+      "id": "custom-terrain-mega-builds", "name": "Mega Builds and Custom Terrain", "tier": 4, "requires": ["large-scale-planning", "organic-and-curves"], "hours": 40,
+      "summary": "Mega builds, such as a whole castle city or a mountain fortress, join terrain and architecture at a huge scale and need serious planning.",
+      "steps": ["Use a tool such as WorldPainter or WorldEdit to sculpt the base terrain before building on it.", "Build with modules, designing a repeatable wall, tower and house kit to speed up large areas.", "Use varied heights, skylines and focal points so the build has a visual hierarchy, not a flat sprawl.", "Dedicate time to optimisation, such as using a lower render distance and splitting work across sessions."],
+      "drills": ["Design 5 modular building parts and use them to build a 100 by 100 block district.", "Create a mountain fortress with at least three tiers and a clear central landmark."],
+      "mastery": "You can complete a 200 by 200 block mega build with a clear focal point, varied skyline and coherent style.",
+      "mistakes": ["Repeating the same building so the city looks cloned.", "No focal point so the eye has nowhere to rest.", "Letting performance drop by overfilling a single chunk."]
+    },
+    {
+      "id": "data-packs-and-mods", "name": "Commands, Data Packs and Mods", "tier": 4, "requires": ["worldedit-and-tools", "advanced-redstone"], "hours": 25,
+      "summary": "Command blocks, data packs and mods extend what you can build, from custom items and mini-games to new mechanics and maps.",
+      "steps": ["Learn command blocks with selectors like @p and @e, scoreboards and execute commands.", "Write a data pack with functions, advancements and loot tables, following the pack format for your version.", "Try mods like Create or Chisel and Bits for additional building and engineering tools.", "Test your creations in a separate world and version-control or back up your pack files."],
+      "drills": ["Build a mini-game using command blocks and scoreboards with a visible score and win condition.", "Write a data pack that adds one function and test it in a fresh world."],
+      "mastery": "You can create a working adventure map section using command blocks or a data pack and play it start to finish without errors.",
+      "mistakes": ["Using the wrong pack format for the game version.", "Not testing in a copy of the world first.", "Writing long commands without comments or notes."]
+    },
+    {
+      "id": "map-making-and-adventure", "name": "Map Making and Storytelling", "tier": 5, "requires": ["data-packs-and-mods", "custom-terrain-mega-builds"], "hours": 60,
+      "summary": "A finished adventure map combines builds, redstone, commands and a story. It is original work others can play and enjoy.",
+      "steps": ["Design a map concept with a clear goal, a progression of areas and a defined difficulty.", "Build distinct areas that tell the story through environment, signs, books and set pieces.", "Script mechanics with command blocks or data packs, and give clear hints and fair rules.", "Playtest with at least five players, observe where they get stuck and revise before release."],
+      "drills": ["Playtest your map with five new players and log every confusion point and bug.", "Write a one-page design document with story, areas, mechanics and win condition."],
+      "mastery": "You can release a polished adventure map that a fresh player completes in the intended time with no game-breaking bugs.",
+      "mistakes": ["Skipping playtesting and shipping bugs.", "Giving players no clear objective.", "Releasing without testing on the stated game version."]
+    },
+    {
+      "id": "showcase-and-community", "name": "Showcasing and Collaboration", "tier": 5, "requires": ["custom-terrain-mega-builds", "advanced-redstone"], "hours": 40,
+      "summary": "Top builders share their work, join team builds and take part in contests, which pushes quality and gives work an audience.",
+      "steps": ["Learn cinematic screenshots and videos using shaders, camera paths and good time-of-day lighting.", "Join a build team or server project and learn to match a shared style and workflow.", "Enter a build contest or showcase to receive feedback from experienced judges and peers.", "Write guides or record tutorials to teach techniques and build a reputation."],
+      "drills": ["Produce a 60-second cinematic of one build with at least five camera shots and edit it.", "Contribute to a team project for four weeks and follow its style guide."],
+      "mastery": "You can lead or contribute to a multi-person build project and produce a showcase that earns peer or contest recognition.",
+      "mistakes": ["Posting low quality screenshots that hide good work.", "Ignoring a team's style guide.", "Taking criticism personally instead of using it."]
+    }
+  ]
+}

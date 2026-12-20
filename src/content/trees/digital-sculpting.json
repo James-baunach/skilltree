@@ -1,0 +1,117 @@
+{
+  "hobby": "digital-sculpting",
+  "nodes": [
+    {
+      "id": "interface-and-navigation", "name": "Interface and Navigation", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn to orbit, pan and zoom, pick brushes and set up your tablet in Blender sculpt mode or ZBrush so you stop fighting the software.",
+      "steps": ["Install Blender or ZBrush, open a default sphere and learn orbit, pan and zoom with your tablet or mouse.", "Set pen pressure to affect brush strength and size, and map shortcuts for brush size, intensity and symmetry.", "Switch between the Clay Strips, Draw, Smooth, Grab and Mask brushes and note how each behaves.", "Save versions with incremental names such as head_v01, head_v02 so you can go back."],
+      "drills": ["Sculpt 10 random blobs in 20 minutes, using only Clay, Grab and Smooth.", "Practice orbiting around a sphere while sculpting for 15 minutes without losing your view."],
+      "mastery": "You can open the software, switch among 5 brushes by shortcut and change size and intensity without opening a menu, within a 30 minute test session.",
+      "mistakes": ["Pressing Shift for smooth without knowing what it does.", "Never saving incremental versions and losing work to a crash.", "Working at low pen pressure sensitivity so strokes feel mushy."]
+    },
+    {
+      "id": "primary-forms-and-symmetry", "name": "Primary Forms and Symmetry", "tier": 1, "requires": ["interface-and-navigation"], "hours": 8,
+      "summary": "Block out big masses first with spheres and cylinders, using symmetry wisely and checking silhouettes from every angle.",
+      "steps": ["Start with a sphere and use the Grab and Clay Strips brushes to push it into a rough head shape, with no details.", "Turn on X symmetry and block out a head with skull, jaw and neck in 20 minutes.", "Rotate every few strokes and check the front, side, top and three-quarter silhouettes.", "Turn symmetry off at the end and add asymmetry to avoid a mirrored look."],
+      "drills": ["Block out 10 different heads or creatures in 15 minutes each, with only primary forms.", "Take one blockout and check its silhouette from 8 angles, then fix the weakest view."],
+      "mastery": "You can block out a recognizable head, bust or small creature in 20 minutes with correct overall proportions, checked from 6 different angles.",
+      "mistakes": ["Adding wrinkles and pores before the large shapes are right.", "Sculpting only from the front view.", "Leaving symmetry on to the end so everything is bland."]
+    },
+    {
+      "id": "brush-control-and-surface-quality", "name": "Brush Control and Surface Quality", "tier": 1, "requires": ["primary-forms-and-symmetry"], "hours": 8,
+      "summary": "Build and clean surfaces with controlled strokes, smoothing and pressure so the sculpt has crisp edges and no lumpy noise.",
+      "steps": ["Build volume with Clay Buildup at low intensity, then smooth with Smooth brush and Polish.", "Cut sharp edges with the Dam Standard or Trim brushes and soften them with Smooth at low strength.", "Use Mask and Polish to keep flat planes clean on hard-surface parts.", "Sculpt a sphere into an egg, a pebble and a knuckle bone by building flat planes and rolling them smooth."],
+      "drills": ["Fill a canvas with 12 pebbles of different shapes, each in 5 minutes, with clean surface flow.", "Make 10 strokes that each build a clean ridge and a crisp groove without lumps."],
+      "mastery": "You can sculpt a smooth, lump-free egg and a faceted gem on a sphere in 10 minutes each, judged under a matcap with a strong light angle.",
+      "mistakes": ["Using maximum brush intensity for every stroke.", "Smoothing everything until forms go soft and lose character.", "Judging the surface only under flat lighting."]
+    },
+    {
+      "id": "matcaps-and-evaluating-forms", "name": "Matcaps and Evaluating Forms", "tier": 1, "requires": ["interface-and-navigation"], "hours": 3,
+      "summary": "Use matcaps, lighting and view settings to read your forms honestly and spot problems early.",
+      "steps": ["Switch between a clay matcap, a shiny one and a dark one, and watch which reveals bumps.", "Rotate a single light over your sculpt, checking every plane under raking light.", "Turn on wireframe to see polygon density, and turn on a ruler or reference image for proportions.", "Take a screenshot, flip it, and look at it again in grayscale to see errors."],
+      "drills": ["Review one of your sculpts under 4 matcaps and 4 light angles, noting 5 flaws you did not see before.", "Mirror the screen view of a sculpt every 10 minutes during a 40 minute session."],
+      "mastery": "You can review a sculpt under 3 lighting setups and list at least 5 specific form problems that you then fix in the next 20 minutes.",
+      "mistakes": ["Sculpting always with the same flattering matcap.", "Never flipping the view to check symmetry errors.", "Trusting the wireframe instead of the shape."]
+    },
+    {
+      "id": "head-and-facial-anatomy", "name": "Head and Facial Anatomy", "tier": 2, "requires": ["brush-control-and-surface-quality", "matcaps-and-evaluating-forms"], "hours": 25,
+      "summary": "Learn the skull, facial muscles and landmarks, and sculpt a believable realistic or stylized head with eyes, nose, mouth and ears.",
+      "steps": ["Study the skull: cranium, brow ridge, cheekbone, maxilla and mandible, and block them out in a head.", "Add eye sockets and eyeballs first, then lids that wrap over the sphere with thickness.", "Build the nose from planes, the mouth from a barrel shape and the ears with their helix, antihelix and lobe.", "Compare your sculpt with 3 reference photos at the same angle and adjust distances between landmarks."],
+      "drills": ["Sculpt 4 heads of different age and ethnicity in 3 hours each, with consistent landmarks.", "Sculpt an eye and eyelids in 30 minutes, 5 times, until the lids look thick and natural."],
+      "mastery": "You can sculpt a realistic head with correct landmarks in 3 hours, and when overlaid with a reference photo the eye line, nose base and mouth line are within 5 percent of the proportions.",
+      "mistakes": ["Making eyelids paper thin and flat.", "Putting the ear too high or too small.", "Sculpting the skin before understanding the skull below."]
+    },
+    {
+      "id": "dynamic-topology-and-subdivision-workflow", "name": "Dynamic Topology and Subdivision Workflow", "tier": 2, "requires": ["brush-control-and-surface-quality"], "hours": 12,
+      "summary": "Manage polygon density through Dyntopo, Voxel Remesh, Multires or ZRemesher so you can sculpt large forms first and fine details later.",
+      "steps": ["Remesh the blockout at a low resolution of about 50 thousand polygons for the big forms.", "Increase density only where you need detail, using local Dyntopo or Multires subdivision levels.", "Use Decimate or ZRemesher to create a cleaner mesh with good edge flow around eyes and mouth.", "Keep a polygon budget and check the count in the statistics overlay."],
+      "drills": ["Sculpt a head at 3 resolution stages in 3 sessions, and note when each stage was needed.", "Run Remesh on a messy sculpt and compare the surface before and after."],
+      "mastery": "You can take a sculpt from 20 thousand to 2 million polygons through staged subdivision or remeshing without losing any large form or hitting lag.",
+      "mistakes": ["Jumping to very high density while forms are still wrong.", "Using Dyntopo on a final sculpt and getting messy triangles.", "Ignoring edge flow so deformation later looks bad."]
+    },
+    {
+      "id": "reference-and-proportion-studies", "name": "Reference and Proportion Studies", "tier": 2, "requires": ["matcaps-and-evaluating-forms", "primary-forms-and-symmetry"], "hours": 15,
+      "summary": "Sculpt master studies and anatomical references to train your eye for proportion, so your original work is grounded instead of guessed.",
+      "steps": ["Set up a front and side reference image in the viewport at matching scale and sculpt a bust from it.", "Copy a classical bust or an anatomy cast in 2 hours, then compare it against the reference by toggling opacity.", "Measure key distances in head heights and eye widths, and write them down before you start each study.", "Repeat the study from memory the next day and note which landmarks you misplaced."],
+      "drills": ["Do 3 master studies of 2 hours each and overlay your result on the reference to count the errors.", "Sculpt the same bust from memory 3 times over a week and compare each with the original."],
+      "mastery": "You can reproduce a reference bust in 2 hours with every key landmark within 5 percent of the original when overlaid, and repeat it from memory with only minor errors.",
+      "mistakes": ["Copying surface details while ignoring the large proportions.", "Never overlaying the sculpt on the reference to check it.", "Using a single photo taken with a wide lens distortion as the only guide."]
+    },
+    {
+      "id": "full-body-and-anatomy-sculpting", "name": "Full Body and Anatomy Sculpting", "tier": 2, "requires": ["head-and-facial-anatomy"], "hours": 40,
+      "summary": "Sculpt a full figure with correct proportions, major muscle groups and a natural pose, from skeletal landmarks outward.",
+      "steps": ["Block out the skeleton landmarks: ribcage, pelvis, spine curve, scapula, knees and ankles at 7.5 heads tall.", "Add major muscle masses: pectorals, deltoids, lats, glutes, quadriceps and calves, noting their origin and insertion.", "Sculpt hands and feet separately, in simple blocks first, then add knuckles, tendons and toes.", "Pose the figure with a transpose tool or mask and rotate, keeping weight balanced."],
+      "drills": ["Sculpt 3 full body anatomy figures of different builds in 8 hours each.", "Sculpt a hand from 5 angles in 90 minutes, with a clear knuckle structure."],
+      "mastery": "You can sculpt a full anatomical figure in a balanced pose in 8 hours, and an artist reviewing it can name the major muscle groups and finds no proportion errors over 5 percent.",
+      "mistakes": ["Making muscles by carving cartoon lumps with no underlying anatomy.", "Sculpting hands as mitten shapes.", "Posing a figure whose weight falls outside the feet."]
+    },
+    {
+      "id": "creature-and-character-design-sculpts", "name": "Creature and Character Design Sculpts", "tier": 3, "requires": ["full-body-and-anatomy-sculpting", "dynamic-topology-and-subdivision-workflow"], "hours": 60,
+      "summary": "Design original creatures and stylized characters in 3D, mixing real animal anatomy with strong silhouettes and appealing proportions.",
+      "steps": ["Collect references from 3 real animals and decide which anatomical features to blend, such as bird legs and a feline spine.", "Block out the creature at low resolution and try 4 different silhouettes before refining one.", "Add secondary forms: horns, ridges, scales and folds, with sizes grouped in large, medium and small.", "Use alphas and stamp brushes carefully for skin texture, and remove repeated patterns by hand."],
+      "drills": ["Sculpt 5 creature blockouts in 90 minutes each, and choose one to refine.", "Create a stylized character with exaggerated proportions and check readability at a distance."],
+      "mastery": "You can complete a unique creature or stylized character in 15 hours that has a clear silhouette, believable anatomy and a distinct material difference between skin, horn and cloth.",
+      "mistakes": ["Applying one alpha stamp everywhere so the skin looks repeated.", "Designing a creature that could not stand or move.", "Detailing everything equally, with no rest areas for the eye."]
+    },
+    {
+      "id": "hard-surface-and-costume-sculpting", "name": "Hard Surface and Costume Sculpting", "tier": 3, "requires": ["full-body-and-anatomy-sculpting"], "hours": 45,
+      "summary": "Add armor, clothing, leather and fabric folds to a sculpt with believable tension, thickness and wear.",
+      "steps": ["Build cloth with Cloth or Fold brushes, driven by gravity and tension points at shoulders, hips and elbows.", "Use ZModeler, Boolean or Mask extract to create armor plates with consistent thickness and bevels.", "Add stitches, straps, buckles and rivets as separate subtools or objects so they can be edited.", "Add wear: edge scratches, dents and worn leather, concentrating on contact points."],
+      "drills": ["Sculpt one cloak with 4 fold types in 3 hours, labeling tension, drop and zigzag folds.", "Model a armor shoulder piece with bevels and wear in 4 hours."],
+      "mastery": "You can sculpt a costumed figure with 3 different materials, cloth, leather and metal, and a viewer can tell them apart by form alone without color.",
+      "mistakes": ["Giving armor zero thickness so it looks like paper.", "Sculpting folds that ignore body movement.", "Adding wear evenly instead of at contact points."]
+    },
+    {
+      "id": "texturing-and-polypaint", "name": "Texturing and Polypaint", "tier": 3, "requires": ["creature-and-character-design-sculpts"], "hours": 35,
+      "summary": "Paint color on your sculpt using polypaint or texture maps, with layered skin tones, subsurface hints and material variation.",
+      "steps": ["Start with a flat base color and add layers of color variation: reds in cheeks and ears, blues around the jaw.", "Use alpha noise and cavity masks to add pores, freckles and dirt in recessed areas.", "Create separate roughness and specular maps so skin, metal and cloth reflect differently.", "Bake your high resolution detail to normal and displacement maps on a low polygon mesh."],
+      "drills": ["Paint 3 skin tones on the same sculpt in 4 hours each, with consistent anatomy lighting.", "Bake a normal map at 4096 pixels and check for seams and stretching."],
+      "mastery": "You can bake and apply a complete texture set at 4096 pixels with color, normal and roughness maps to a sculpt, and it renders without visible seams or stretching under 3 lighting setups.",
+      "mistakes": ["Painting flat single-color skin.", "Baking with overlapping UVs.", "Pushing normal map strength so high that it looks plastic."]
+    },
+    {
+      "id": "rendering-and-presentation", "name": "Rendering and Presentation", "tier": 4, "requires": ["texturing-and-polypaint", "hard-surface-and-costume-sculpting"], "hours": 40,
+      "summary": "Present your sculpt with a professional render: lighting, camera, materials, turntable and a clean background.",
+      "steps": ["Set a three-point light rig with key, fill and rim light, and match intensity ratios of about 4 to 2 to 1.", "Use a camera focal length of 85 to 100 millimeters for portrait work to avoid distortion.", "Render a beauty pass, an ambient occlusion pass and a clay render, and combine them in compositing.", "Render a 360 degree turntable of 120 frames and export as a loop."],
+      "drills": ["Render the same sculpt under 5 lighting setups and pick the best, in 3 hours.", "Produce a turntable of 120 frames, and check the loop for any flicker."],
+      "mastery": "You can produce a portfolio-quality render set, with beauty, clay and turntable of a sculpt, in under 6 hours, and they look clean on a calibrated display.",
+      "mistakes": ["Using a very wide lens for a portrait.", "Presenting only a front view with default lighting.", "Letting noise remain in the render because of low sample counts."]
+    },
+    {
+      "id": "retopology-and-production-pipeline", "name": "Retopology and Production Pipeline", "tier": 4, "requires": ["texturing-and-polypaint"], "hours": 45,
+      "summary": "Prepare a sculpt for animation, games or printing by creating clean low polygon topology, UVs and exportable files.",
+      "steps": ["Retopologize with quads that follow muscle flow, with loops around the eyes and mouth, using a tool like ZRemesher guides or Blender's retopo mode.", "Unwrap UVs with minimal stretching and seams placed in hidden spots, then pack at consistent texel density.", "Bake high-to-low maps and test the model in a game engine or Blender with a basic rig.", "For 3D printing, hollow the model, set a wall of at least 2 millimeters, and check for non-manifold geometry."],
+      "drills": ["Retopologize one head to 5000 polygons in 4 hours and test its deformation with 5 expressions.", "Prepare one sculpt for printing and run a mesh check with no errors."],
+      "mastery": "You can deliver a game-ready model under 20 thousand triangles with clean UVs and baked maps, and an engineer imports it into an engine with no errors or visible shading artifacts.",
+      "mistakes": ["Leaving triangles and poles in deforming areas.", "Printing a model with thin walls that snap.", "Baking without matching the cage, producing artifacts."]
+    },
+    {
+      "id": "professional-portfolio-and-teaching", "name": "Professional Portfolio and Teaching", "tier": 5, "requires": ["rendering-and-presentation", "retopology-and-production-pipeline"], "hours": 120,
+      "summary": "Build a hire-ready character portfolio, take on commissions or studio work, and teach others the craft with credible, clear methods.",
+      "steps": ["Select 5 to 8 best sculpts, covering realistic human, stylized character, creature and hard-surface, with wireframes and breakdowns.", "Show process: blockout, secondary forms, detail and render, in a clear case study for each piece.", "Take a real or mock commission with a brief, a price, a schedule and a contract.", "Teach a 3 hour workshop or record a tutorial series, and ask attendees for specific feedback."],
+      "drills": ["Do a 24 hour character sculpt challenge with a brief and submit it as a portfolio piece.", "Review 3 beginner sculpts, writing 5 specific improvement notes for each."],
+      "mastery": "You can deliver a paid commission from brief to final render on schedule, with a portfolio rated hire-ready by at least one working character artist, and teach a beginner to sculpt a head in a single session.",
+      "mistakes": ["Showing unfinished or untextured work only.", "Taking a commission with no written scope or revisions limit.", "Teaching tool buttons without explaining forms and anatomy."]
+    }
+  ]
+}

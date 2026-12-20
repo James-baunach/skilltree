@@ -1,0 +1,117 @@
+{
+  "hobby": "model-rocketry",
+  "nodes": [
+    {
+      "id": "safety-code-and-fields", "name": "Safety Code and Launch Sites", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the model rocketry safety code, the rules on motors and the kind of field that makes launching legal and safe.",
+      "steps": ["Read the NAR or Tripoli model rocket safety code in full and write its key rules on a card you take to every launch.", "Check your national or local law on rocket motors, age limits and airspace, and get the landowner's written permission for any field.", "Pick an open field at least 450 metres across with no power lines, trees, roads or buildings downwind.", "Check the wind is under 20 kilometres per hour and the sky is clear of low cloud before you set up."],
+      "drills": ["Scout three possible fields and score each against a checklist of size, hazards and access.", "Write a pre-launch checklist of 12 items and test it by walking a friend through it."],
+      "mastery": "You can name 10 rules from the safety code and justify a launch site with a written checklist.",
+      "mistakes": ["Launching near power lines or roads because the field looks empty.", "Skipping landowner permission.", "Launching in strong wind that carries rockets away.", "Ignoring local rules on airspace and motor purchase."]
+    },
+    {
+      "id": "first-kit-build", "name": "Build a First Kit", "tier": 1, "requires": ["safety-code-and-fields"], "hours": 4, "partyTrick": 20,
+      "summary": "Assemble a beginner rocket kit with clean fins, a straight body and a well-fitted recovery system, the foundation of every later design.",
+      "steps": ["Sand the balsa fins smooth, then mark the body tube with a fin guide so all three or four fins sit perfectly aligned.", "Glue fins with wood glue or thin epoxy, adding fillets of glue along the root edge for strength.", "Attach the shock cord to the body tube and nose cone with a strong anchor, using a mount that will not pull out.", "Fold the parachute or streamer carefully, add a heat shield of recovery wadding, and check the nose cone slides freely."],
+      "drills": ["Build two kits in a row, comparing fin alignment with a straight edge until both are within 1 millimetre.", "Pull-test the shock cord attachment with a firm tug to check it holds."],
+      "mastery": "You can build a kit with fins aligned within 1 millimetre and a recovery system that passes a firm pull test.",
+      "mistakes": ["Gluing fins crooked so the rocket spirals in flight.", "Using too little glue on the root edge.", "Packing a tight nose cone that will not eject.", "Skipping a heat shield so the parachute melts."]
+    },
+    {
+      "id": "motors-and-ignition", "name": "Motors, Codes and Ignition", "tier": 1, "requires": ["safety-code-and-fields"], "hours": 2,
+      "summary": "Read motor codes such as A8-3 or C6-5, choose the right size for your rocket and install igniters safely.",
+      "steps": ["Decode a motor code: the letter gives total impulse, the first number average thrust and the last number the delay in seconds.", "Match the motor to the kit's recommended range and check the rocket weight against the motor's lift capacity.", "Install the motor with a motor retention clip and insert the igniter deep, held with a plug, only at the pad.", "Keep the safety key out of the launch controller until everyone is clear, and check continuity before launch."],
+      "drills": ["Decode 15 motor codes on paper and predict the flight type for each.", "Practise installing a dummy motor and igniter 10 times until each step is automatic."],
+      "mastery": "You can read any motor code, choose a suitable motor for a 100 gram rocket and install an igniter correctly.",
+      "mistakes": ["Choosing a motor too powerful for the airframe.", "Picking a delay too long so ejection happens after the rocket falls.", "Leaving the safety key in while setting up.", "Modifying motors, which is dangerous and often illegal."]
+    },
+    {
+      "id": "pad-and-launch-routine", "name": "Pad Setup and Launch Routine", "tier": 1, "requires": ["first-kit-build", "motors-and-ignition"], "hours": 3,
+      "summary": "Set up a launch pad, run a countdown and recover your rocket using the same safe routine every time.",
+      "steps": ["Set the launch rod angle up to 30 degrees away from the crowd, and slide the rocket on so it moves freely.", "Check the area is clear, connect the igniter clips so they do not touch each other or the blast deflector, and walk back to at least 5 metres.", "Count down from five with a loud voice, press the launch button and keep your finger down until liftoff.", "Watch the rocket all the way down, wait until it lands, then disconnect the controller before approaching."],
+      "drills": ["Do five launches with the same rocket and log apogee estimates, wind and recovery quality.", "Practise a spoken countdown and range check three times with a friend as the spotter."],
+      "mastery": "You can fly your first rocket five times with a complete log and no misfires caused by setup errors.",
+      "mistakes": ["Walking to the rocket before it has landed.", "Letting the clips touch and short the igniter.", "Standing under the rocket in flight.", "Skipping a pad check and sending the rocket off at an angle."]
+    },
+    {
+      "id": "recovery-systems", "name": "Parachutes, Streamers and Recovery", "tier": 2, "requires": ["pad-and-launch-routine"], "hours": 4,
+      "summary": "Choose and size recovery gear so your rocket comes down at a safe speed without damage or drifting too far.",
+      "steps": ["Pick a streamer for light rockets and a parachute for heavier ones, aiming for a descent of 3 to 5 metres per second.", "Calculate the parachute diameter from rocket mass using a simple drag formula or an online calculator.", "Fold the parachute neatly, pack it with fire-proof wadding and keep the shroud lines free of tangles.", "Test the deployment by ejecting with a hand-held pull test and a light dummy payload before real flights."],
+      "drills": ["Drop test three parachute sizes from 10 metres and time each descent.", "Pack and unpack a parachute five times without tangling the lines."],
+      "mastery": "You can size a parachute for a given rocket mass and land within a 3 to 5 metre per second descent in three flights.",
+      "mistakes": ["Using a chute so small the rocket lands hard.", "Folding it so tight that it will not open.", "Leaving no wadding so ejection burns the cloth.", "Chasing a landed rocket into traffic or onto power lines."]
+    },
+    {
+      "id": "stability-and-cg-cp", "name": "Stability: Centre of Gravity and Pressure", "tier": 2, "requires": ["pad-and-launch-routine"], "hours": 5,
+      "summary": "Learn why a rocket flies straight, using the centre of gravity and centre of pressure, and check stability before every new design.",
+      "steps": ["Balance the loaded rocket on a finger to find the centre of gravity, and mark it with tape.", "Find the centre of pressure with simulation software such as OpenRocket or with the Barrowman method on paper.", "Check that the centre of pressure sits at least one body diameter behind the centre of gravity, a stability margin of 1 calibre.", "Fix an unstable design by adding nose weight or enlarging the fins, then re-check."],
+      "drills": ["Calculate the stability margin for three kits on paper and in software and compare results.", "Add 10 gram weights to a nose cone and chart how the margin changes."],
+      "mastery": "You can calculate the stability margin of a rocket and fix a design from 0.5 to above 1.0 calibres.",
+      "mistakes": ["Measuring the centre of gravity without the motor in place.", "Launching a rocket with a margin under 1 calibre.", "Over-stabilising until it weather-cocks into the wind.", "Trusting software without a physical balance check."]
+    },
+    {
+      "id": "altitude-tracking", "name": "Altitude Tracking and Flight Data", "tier": 2, "requires": ["recovery-systems", "stability-and-cg-cp"], "hours": 5,
+      "summary": "Measure how high your rocket flies using trigonometry, then compare with simulation to understand drag and mass.",
+      "steps": ["Stand a measured baseline of 100 metres from the pad and use an inclinometer or a phone app to read the apogee angle.", "Calculate height with the tangent formula, height equals baseline times tan of the angle, adding the observer's eye height.", "Use two trackers at right angles on the baseline to average the results and reduce error.", "Compare measured altitude against OpenRocket's prediction and record the differences."],
+      "drills": ["Track 5 flights and compare your calculated altitudes against simulation for each.", "Repeat the same flight on two windy and two calm days and chart the difference."],
+      "mastery": "You can measure apogee within 10 percent of the true value and explain differences from simulation.",
+      "mistakes": ["Taking the angle while the rocket is still climbing.", "Forgetting the baseline distance is a flat measurement.", "Trusting one observer's single reading.", "Ignoring wind that bends the flight path."]
+    },
+    {
+      "id": "design-in-openrocket", "name": "Design and Simulate in OpenRocket", "tier": 2, "requires": ["stability-and-cg-cp"], "hours": 5,
+      "summary": "Design a rocket from scratch in free OpenRocket software, simulate its flight and pick a motor with confidence before cutting any parts.",
+      "steps": ["Build a design from a standard body tube, nose cone and fin set, entering real masses from a kitchen scale.", "Run simulations with three different motors and note apogee, maximum velocity and the speed at ejection.", "Check the stability margin at launch and at burnout, aiming for between 1 and 2 calibres.", "Tune the fin size and the parachute until the simulation matches a real flight within 15 percent."],
+      "drills": ["Model a rocket you already own and compare simulation against two real flights.", "Design three original rockets for target altitudes of 100, 200 and 300 metres."],
+      "mastery": "You can design a rocket in software and predict its real apogee within 15 percent.",
+      "mistakes": ["Entering estimated masses rather than weighed ones.", "Ignoring rail exit speed.", "Picking a motor that ejects while the rocket is still fast.", "Treating the simulation as certain without a real test."]
+    },
+    {
+      "id": "scratch-building", "name": "Scratch Building and Finishing", "tier": 3, "requires": ["design-in-openrocket", "altitude-tracking"], "hours": 10, "partyTrick": 30,
+      "summary": "Build your own design from raw materials with through-the-wall fins, a custom nose cone and a smooth paint finish that cuts drag.",
+      "steps": ["Cut body tubes square with a tube marking guide and a fine saw, then cut fin slots for through-the-wall fins using a hobby knife.", "Mix epoxy by weight, bond fins and motor mount, and add fillets for strength, working in a ventilated room with gloves.", "Fill the tube spirals and fin edges with sanding sealer, then sand with 400 and 600 grit until the surface is smooth.", "Prime and paint in thin coats, with a clear coat last, and check the finished weight against the simulation."],
+      "drills": ["Build a rocket from raw materials in under 10 hours and compare its weight with the simulated value.", "Sand and finish a body tube until a fingernail cannot catch on any seam."],
+      "mastery": "You can complete a scratch-built rocket within 5 percent of its simulated mass that flies straight on its first launch.",
+      "mistakes": ["Cutting tubes out of square so fins sit crooked.", "Using epoxy without gloves or ventilation.", "Skipping fillets so fins snap on landing.", "Applying thick paint coats that add weight and drips."]
+    },
+    {
+      "id": "electronics-and-altimeters", "name": "Altimeters and Dual Deployment Basics", "tier": 3, "requires": ["scratch-building"], "hours": 8,
+      "summary": "Add an onboard altimeter that records flight data and triggers recovery events, the step from hobby rockets towards high-power flying.",
+      "steps": ["Mount a small altimeter such as a Jolly Logic or Featherweight in an electronics bay, secured with standoffs and a battery holder.", "Read the data after flight to find apogee, maximum speed and descent rate, and compare it with simulation.", "Use a dedicated altimeter with a deployment channel to fire an ejection charge, with black powder measured by weight.", "Test the charge on the ground with a dummy rocket first, standing well back and wearing eye protection."],
+      "drills": ["Fly an altimeter on 5 flights and build a table of apogee against simulation.", "Run three ground tests of an ejection charge, adjusting grams until separation is clean."],
+      "mastery": "You can fly an altimeter, read the data and run a safe ground test of an ejection charge that separates the airframe cleanly.",
+      "mistakes": ["Over-charging so the airframe is damaged.", "Wiring batteries loose so power drops at liftoff.", "Skipping the ground test.", "Placing the altimeter where it cannot sense pressure."]
+    },
+    {
+      "id": "clusters-and-staging", "name": "Clusters and Staged Flights", "tier": 3, "requires": ["scratch-building", "design-in-openrocket"], "hours": 8,
+      "summary": "Fly multiple motors together or in sequence to reach new altitudes, which needs careful ignition and stability work.",
+      "steps": ["Wire cluster igniters in parallel so all motors ignite together, using enough battery current and tested clips.", "Design a two-stage rocket with a staging coupler and a motor whose delay is set to ignite the upper stage.", "Check stability for both configurations, including the upper stage after the booster separates.", "Fly a cluster first on a rail rather than a rod, with a long spotter distance of 15 metres."],
+      "drills": ["Test a three-motor cluster ignition on the ground with dummy igniters until all fire at once 5 times.", "Simulate a staged flight in OpenRocket and fly it only when the upper stage has a safe margin."],
+      "mastery": "You can fly a two-stage or three-motor rocket with all motors igniting and a stable path.",
+      "mistakes": ["Using weak batteries so only some igniters fire.", "Forgetting the booster has no recovery and falls free.", "Skipping the upper stage stability check.", "Standing too close to a multi-motor launch."]
+    },
+    {
+      "id": "level-one-certification", "name": "High-Power Level 1 Certification", "tier": 4, "requires": ["electronics-and-altimeters", "clusters-and-staging"], "hours": 20,
+      "summary": "Earn Level 1 high-power certification by building and flying a rocket on an H or I motor and landing it in safe condition.",
+      "steps": ["Join NAR or Tripoli, which both run certification programs, and find a local club with an experienced mentor on site.", "Build a rocket rated for an H or I motor, with a strong airframe, a reliable motor retention system and a tested recovery.", "Fly it at a sanctioned launch under the eye of a certifying member, then land it so it is safe to fly again.", "Complete the paperwork with the club certifier and keep a record for the next level."],
+      "drills": ["Fly three non-certification flights on G motors to prove your build before the real attempt.", "Run a full pre-flight inspection with a club mentor and fix every item they find."],
+      "mastery": "You can complete a Level 1 certification flight with a recoverable rocket at a sanctioned launch.",
+      "mistakes": ["Attempting certification without a club mentor.", "Using a weak motor retention system.", "Skipping range safety officer instructions.", "Buying motors without checking the legal requirements."]
+    },
+    {
+      "id": "dual-deployment", "name": "Dual Deployment and Level 2 Flights", "tier": 4, "requires": ["level-one-certification"], "hours": 25,
+      "summary": "Fly higher with a drogue chute at apogee and a main chute lower down, the standard way to recover rockets that reach thousands of feet.",
+      "steps": ["Build an electronics bay with redundant altimeters, separate batteries and arming switches reachable from the outside.", "Use shear pins to hold the airframe sections together until the ejection charge fires.", "Program the first altimeter for drogue at apogee and the main at 150 metres above ground, then test on the ground.", "Prepare for Level 2 by passing the written test and a flight on a J, K or L motor under supervision."],
+      "drills": ["Ground-test every charge, switch and wire twice, with a second person checking, before each flight.", "Fly three dual-deploy flights, recording the actual main deployment height each time."],
+      "mastery": "You can fly a dual-deploy rocket with redundant altimeters that deploys the main within 15 metres of target height.",
+      "mistakes": ["Wiring the battery without a switch accessible outside.", "Leaving the vent holes out so pressure fires charges early.", "Skipping shear pins so the rocket separates during boost.", "Not testing charges at the same pressure as the flight."]
+    },
+    {
+      "id": "club-leader-and-mentor", "name": "Mentor, Range Safety and Competitions", "tier": 5, "requires": ["dual-deployment"], "hours": 30, "partyTrick": 60,
+      "summary": "Give back as a range safety officer, mentor and competitor, helping new flyers fly safely and testing yourself in contests.",
+      "steps": ["Train as a range safety officer at your club, learning to inspect rockets, check wiring and approve every launch.", "Mentor a new flyer through their first build and first certification attempt with checklists you wrote.", "Enter a competition such as the Team America Rocketry Challenge or a club altitude contest, designing to its rules.", "Document an original design with a build report, simulation data and flight results to share with other flyers."],
+      "drills": ["Inspect and approve 10 launches as a range safety officer without missing a hazard.", "Run a beginner workshop for 6 people covering build, safety and launch."],
+      "mastery": "You can serve as a range safety officer at a club launch and guide a new flyer to a safe certified flight.",
+      "mistakes": ["Approving a rocket you have not inspected.", "Pushing a mentee to fly in marginal wind.", "Letting competition pressure override safety rules.", "Skipping the written report so your design is lost."]
+    }
+  ]
+}

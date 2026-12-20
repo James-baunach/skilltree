@@ -1,0 +1,101 @@
+{
+  "hobby": "science-communication",
+  "nodes": [
+    {
+      "id": "know-audience", "name": "Know Your Audience", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Decide who you are talking to and what they already know before you write or say a word.",
+      "steps": ["Write a one-sentence description of your audience, such as 'curious 12 year olds' or 'adults who skipped physics'.", "List what they already know and what misconceptions they likely hold.", "Pick one thing they should take away, and cut everything else.", "Ask two real people from that audience what they find confusing about the topic."],
+      "drills": ["Write audience profiles for 5 different topics in 10 minutes each.", "Explain one idea to two different audiences and note what you changed."],
+      "mastery": "You can state the audience, the starting knowledge and the single takeaway for any piece before drafting it.",
+      "mistakes": ["Writing for yourself and other experts.", "Trying to cover everything in one piece.", "Assuming jargon is understood."]
+    },
+    {
+      "id": "plain-explaining", "name": "Plain-Language Explaining", "tier": 1, "requires": ["know-audience"], "hours": 6,
+      "summary": "Explain a scientific idea in short, clear sentences with no unexplained jargon.",
+      "steps": ["Take a concept and write a 100 word explanation using only common words.", "Replace each technical term with a plain phrase, or define it once the first time you use it.", "Read it aloud and mark where you stumble.", "Have a friend repeat it back to you in their own words."],
+      "drills": ["Explain 10 concepts in 100 words or less, from photosynthesis to vaccines.", "Do the 'explain it to a friend in 60 seconds' test on 5 topics."],
+      "mastery": "A non-expert can paraphrase your explanation correctly in 4 out of 5 tests.",
+      "mistakes": ["Replacing one jargon term with another.", "Making it so simple it becomes wrong.", "Skipping the check with a real listener."]
+    },
+    {
+      "id": "analogies-stories", "name": "Analogies & Stories", "tier": 1, "requires": ["plain-explaining"], "hours": 6,
+      "summary": "Use metaphors and narrative to make ideas stick, while being honest about where an analogy breaks.",
+      "steps": ["Collect 10 analogies from good science writers and note where each one stops being accurate.", "Build your own analogy for a concept and state its limits in one sentence.", "Structure a short piece as a story with a question, a struggle and an answer.", "Use a concrete example before an abstract rule."],
+      "drills": ["Write 3 analogies for one concept and rank them by accuracy and clarity.", "Retell a classic experiment as a 200 word story."],
+      "mastery": "You can supply a clear analogy and its limits for 5 different concepts, and listeners remember the point a week later.",
+      "mistakes": ["Letting an analogy imply something false.", "Telling a story that hides the evidence.", "Overloading a piece with too many metaphors."]
+    },
+    {
+      "id": "reading-research", "name": "Reading & Checking Sources", "tier": 2, "requires": ["plain-explaining"], "hours": 12,
+      "summary": "Read a research paper, judge its quality and report what it really says, not just the press release.",
+      "steps": ["Read the abstract, then the methods and figures before the conclusion.", "Check sample size, controls, and whether the finding is correlation or causation.", "Find the original paper, not just news coverage, and read at least one independent expert view.", "Note conflicts of interest and funding."],
+      "drills": ["Summarise 5 papers in 150 words each, stating the limits of each study.", "Compare a press release with the paper for 3 stories and list the differences."],
+      "mastery": "You can read a new paper and give a fair summary with 3 stated limitations that a researcher in the field would accept.",
+      "mistakes": ["Relying on the abstract alone.", "Reporting a single small study as settled fact.", "Confusing preprints with peer-reviewed work."]
+    },
+    {
+      "id": "clear-writing", "name": "Writing for the Public", "tier": 2, "requires": ["analogies-stories", "reading-research"], "hours": 15,
+      "summary": "Write blog posts and articles with a strong opening, a clear structure and accurate content.",
+      "steps": ["Open with a hook that poses a question or a surprising fact, then state why it matters.", "Structure with short paragraphs and one idea per paragraph.", "Cut 20 percent of the draft in revision and remove hedging filler.", "Use a fact-check list of every claim and its source."],
+      "drills": ["Write and edit three 600 word articles, cutting each by at least 100 words.", "Fact-check one article line by line and cite every number."],
+      "mastery": "You publish 3 articles that are accurate, well structured and under 800 words, and each gets a reader's comment showing they understood it.",
+      "mistakes": ["Burying the main point in the fifth paragraph.", "Quoting numbers with no source.", "Overselling a result with 'breakthrough' language."]
+    },
+    {
+      "id": "visuals-data", "name": "Visuals & Data Graphics", "tier": 2, "requires": ["clear-writing"], "hours": 12,
+      "summary": "Make clear charts and diagrams that tell the truth and help people see the point.",
+      "steps": ["Choose the chart type that fits the question: lines for trends, bars for comparison, scatter for relationships.", "Label axes, include units and start bar charts at zero.", "Remove clutter and use one highlight colour for the key message.", "Test each graphic on a person with no background."],
+      "drills": ["Redesign 3 poor charts from the news so that the message is clear.", "Make a simple diagram of a process in under 7 labelled steps."],
+      "mastery": "A first-time viewer can state the main message of your chart in under 10 seconds, 4 times out of 5.",
+      "mistakes": ["Truncating axes to exaggerate effects.", "Using 3D charts and rainbow colour scales.", "Leaving out units and sources."]
+    },
+    {
+      "id": "live-speaking", "name": "Talks & Live Presenting", "tier": 3, "requires": ["clear-writing", "visuals-data"], "hours": 25,
+      "summary": "Deliver a talk or live demo that is engaging, well paced and handles audience questions.",
+      "steps": ["Build a talk around one message with a clear opening, 3 key points and a closing call.", "Design slides with one idea each and large images, not text walls.", "Rehearse out loud with a timer at least 5 times, then record one run and review it.", "Practise answering questions, including 'I don't know, but here is how I'd find out'."],
+      "drills": ["Give 3 talks of 10 minutes to friends and collect 3 written suggestions each.", "Practise 10 hard questions and answer each in under 45 seconds."],
+      "mastery": "You give a 10 minute talk within 30 seconds of the time limit, without reading from notes, and answer 5 audience questions.",
+      "mistakes": ["Reading from slides.", "Running long and cutting the ending.", "Bluffing an answer instead of admitting uncertainty."]
+    },
+    {
+      "id": "video-audio", "name": "Video & Audio Production", "tier": 3, "requires": ["clear-writing", "visuals-data"], "hours": 30,
+      "summary": "Script, record and edit short explainer videos or podcast episodes with clean sound.",
+      "steps": ["Write a script of about 150 words per minute and read it aloud to test the flow.", "Record in a quiet room with a decent microphone placed 10 to 15 cm from your mouth.", "Edit out pauses and mistakes, add visuals that match what is being said, and normalise audio levels.", "Add captions and check the video in mute mode."],
+      "drills": ["Produce three 2 to 3 minute videos or episodes, improving the audio each time.", "Do a retention check by asking viewers where they stopped watching."],
+      "mastery": "You publish 3 explainers with clean audio and captions where the majority of viewers watch past the halfway point.",
+      "mistakes": ["Ignoring audio quality.", "Cramming too many facts into 2 minutes.", "Using visuals that contradict the narration."]
+    },
+    {
+      "id": "interviews-experts", "name": "Interviewing Scientists", "tier": 3, "requires": ["clear-writing", "reading-research"], "hours": 15,
+      "summary": "Prepare for and run interviews with researchers so you get clear quotes and accurate detail.",
+      "steps": ["Read the person's recent papers and write 8 open questions, ordered from simple to deep.", "Ask permission to record and explain how you will use the material.", "Ask for a plain example when an answer becomes technical, and follow up on surprises.", "Send quotes or key claims back for a fact check before publishing."],
+      "drills": ["Conduct 3 interviews of 20 minutes with local scientists or students and transcribe key quotes.", "Turn one interview into a 500 word profile and have the scientist check it."],
+      "mastery": "You complete an interview, publish a profile, and the interviewee confirms that it is accurate.",
+      "mistakes": ["Asking yes or no questions.", "Putting words in the expert's mouth.", "Publishing without a fact check."]
+    },
+    {
+      "id": "myths-misinfo", "name": "Handling Myths & Misinformation", "tier": 4, "requires": ["live-speaking", "reading-research"], "hours": 30,
+      "summary": "Correct false claims in a way that persuades rather than entrenches, and handle disagreement calmly.",
+      "steps": ["Lead with the fact, then briefly state the myth, then explain why it is wrong and give the right account.", "Use the 'fact, myth, fallacy, fact' structure of a debunking.", "Listen to why someone believes the claim before responding.", "Never mock people, and know when to stop an exchange."],
+      "drills": ["Write 3 debunkings of common myths using the fact-first format.", "Role play 5 difficult conversations with a friend playing a sceptic."],
+      "mastery": "You can respond to a false claim with a short, accurate correction that a sceptical listener rates as respectful and clear.",
+      "mistakes": ["Repeating the myth more than the fact.", "Arguing in comment threads for hours.", "Dismissing real uncertainty as ignorance."]
+    },
+    {
+      "id": "outreach-programs", "name": "Events & Public Engagement", "tier": 4, "requires": ["live-speaking", "video-audio"], "hours": 40,
+      "summary": "Plan and run hands-on events such as school visits, science cafes, stalls and festival shows.",
+      "steps": ["Define the aim, the audience size and the timeline, then plan activities that each fit 3 to 5 minutes.", "Write a risk assessment for any demo and check the venue rules and safeguarding needs.", "Train helpers and run a rehearsal with the full set of activities.", "Collect feedback with a short survey and record numbers attending."],
+      "drills": ["Run a 45 minute school session for 25 children and collect their written feedback.", "Plan a 2 hour stall with 4 activities and test it on 10 passers-by."],
+      "mastery": "You plan and run an event for at least 50 people on time and within the risk assessment, and use the feedback in the next one.",
+      "mistakes": ["Running a demo without a risk assessment.", "Planning activities too long for a passing crowd.", "Ignoring accessibility for disabled visitors."]
+    },
+    {
+      "id": "science-voice", "name": "Building a Body of Work", "tier": 5, "requires": ["myths-misinfo", "outreach-programs"], "hours": 80,
+      "summary": "Develop a recognised voice and a body of work that informs the public and holds up to expert scrutiny.",
+      "steps": ["Pick a niche, publish consistently for 12 months and track which pieces reach people.", "Pitch an article or talk to an outside outlet, festival or magazine.", "Get new work reviewed by a scientist before publishing, and publish corrections openly.", "Mentor a newer communicator and review their drafts."],
+      "drills": ["Publish at least 24 pieces in 12 months and review analytics every quarter.", "Pitch 6 outlets and make at least 1 successful commission."],
+      "mastery": "You have 12 months of consistent output, a commission or invited talk from an outside group, and no uncorrected factual errors.",
+      "mistakes": ["Chasing clicks at the cost of accuracy.", "Hiding corrections.", "Working alone with no expert review."]
+    }
+  ]
+}

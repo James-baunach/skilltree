@@ -1,0 +1,117 @@
+{
+  "hobby": "satellite-tracking",
+  "nodes": [
+    {
+      "id": "why-satellites-shine", "name": "Why Satellites Are Visible", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn why you can see a satellite at all: it reflects sunlight while you sit in darkness, so timing around dusk and dawn is everything.",
+      "steps": ["Read how a satellite in sunlight crosses a sky that is already dark for you, which only happens in the hours after sunset or before sunrise.", "Learn that satellites do not blink; aircraft carry flashing lights, while satellites glow with a steady, silent light.", "Step outside at dusk and notice how the sky darkens in stages from civil to nautical to astronomical twilight."],
+      "drills": ["Watch the sky for 20 minutes after sunset on two clear evenings and note when the first stars appear.", "List five differences between a plane and a satellite in a notebook."],
+      "mastery": "You can explain to a friend in under one minute why satellites are only visible near dusk and dawn, and how to tell one from an aircraft.",
+      "mistakes": ["Looking at midnight, when satellites are usually inside Earth's shadow.", "Mistaking a blinking aircraft for a satellite.", "Expecting a satellite to move as fast as a shooting star."]
+    },
+    {
+      "id": "first-tracking-app", "name": "Using a Tracking App", "tier": 1, "requires": ["why-satellites-shine"], "hours": 2,
+      "summary": "Set up a pass prediction app or website so it knows your location and tells you exactly when and where to look.",
+      "steps": ["Install a free pass prediction app or open a site such as Heavens-Above or NASA's Spot the Station, and set your exact location.", "Find the next ISS pass and read its start time, maximum altitude and magnitude.", "Note the compass direction where it rises and where it sets, then match them to landmarks around your home."],
+      "drills": ["Check predictions for the next seven days and list every pass above 30 degrees.", "Set a phone alert for one pass 10 minutes before it starts."],
+      "mastery": "You can read a pass table and point to the exact rise direction, peak height and set direction for tonight's pass without checking the app again.",
+      "mistakes": ["Leaving the app on the wrong time zone or default city.", "Ignoring passes with low maximum altitude that are hidden behind trees.", "Confusing azimuth degrees with altitude degrees."]
+    },
+    {
+      "id": "spot-the-iss", "name": "Spot the ISS", "tier": 1, "requires": ["first-tracking-app"], "hours": 2, "partyTrick": 5,
+      "summary": "Watch your first International Space Station pass, the brightest satellite in the sky, and see a crew's home cross the heavens.",
+      "steps": ["Pick a pass with a maximum altitude above 40 degrees and a magnitude brighter than minus 2.", "Go outside five minutes early, let your eyes adjust and face the rise direction.", "Follow it as a steady white light for several minutes until it fades into Earth's shadow, and note where it vanished.", "Wave to the crew, who are about 400 kilometres above you."],
+      "drills": ["Watch three separate ISS passes and write down the time it appeared, the time it vanished and the brightest point.", "Compare your notes with the predicted times and measure the difference in seconds."],
+      "mastery": "You see the ISS on three different nights, and your observed rise time is within 30 seconds of the prediction each time.",
+      "mistakes": ["Choosing a pass that peaks at only 10 degrees where haze or buildings block the view.", "Staring at your phone and ruining your night vision.", "Giving up when the sky is slightly cloudy instead of checking for gaps."]
+    },
+    {
+      "id": "sky-navigation", "name": "Finding Your Way Around the Sky", "tier": 1, "requires": ["first-tracking-app"], "hours": 2,
+      "summary": "Learn the basic sky coordinates and a few anchor constellations so a prediction translates into a real place to look.",
+      "steps": ["Use a compass app to find north, east, south and west from your viewing spot and mark them on a sketch.", "Measure altitude using your fist at arm's length, which spans about 10 degrees.", "Learn Polaris or the Southern Cross and the brightest planets as anchor points for your predictions."],
+      "drills": ["Estimate the height of five objects in degrees using your fist, then check with an app.", "Point to the four compass directions with your eyes closed, then check."],
+      "mastery": "You can point to any altitude and azimuth given in a prediction and be within about 10 degrees of the correct spot.",
+      "mistakes": ["Using magnetic north from a phone sitting next to a magnet or a car.", "Mixing up your fist width with your finger width.", "Forgetting that east and west swap sides in a mirrored star chart."]
+    },
+    {
+      "id": "pass-magnitude", "name": "Reading Magnitude and Pass Quality", "tier": 2, "requires": ["spot-the-iss", "sky-navigation"], "hours": 4,
+      "summary": "Understand the magnitude scale, so you can tell a dazzling pass from one that is barely visible before you go outside.",
+      "steps": ["Learn that lower magnitude numbers are brighter: Venus is about minus 4, the ISS can reach minus 5 and the faintest naked-eye stars are near plus 6.", "Compare a pass's predicted magnitude with known stars of the same brightness, such as Vega at zero.", "Check elevation, range and sun angle on the pass details to see why some passes shine brighter."],
+      "drills": ["Rate 10 passes as poor, fair or good using magnitude and altitude, then watch three of them to test your ratings.", "Estimate the magnitude of a satellite by comparing it with two nearby stars on five occasions."],
+      "mastery": "You can predict from the pass table alone whether a satellite will be easily seen, and your estimated magnitude is within 1 of the predicted value.",
+      "mistakes": ["Reading a bigger magnitude as brighter.", "Ignoring light pollution that hides faint passes.", "Trusting magnitude on a pass that starts inside Earth's shadow."]
+    },
+    {
+      "id": "bright-satellites", "name": "Tiangong and Other Bright Satellites", "tier": 2, "requires": ["pass-magnitude"], "hours": 5,
+      "summary": "Move beyond the ISS to the Chinese Tiangong station, the Hubble Space Telescope and large rocket bodies that give bright, repeatable passes.",
+      "steps": ["Add Tiangong and the Hubble Space Telescope to your tracking app's watch list.", "Look up bright objects such as spent rocket bodies and note that they can tumble and flash on a regular period.", "Compare how the ISS, Tiangong and Hubble differ in speed, brightness and track across the sky."],
+      "drills": ["Observe at least three different satellites in one month and log each in a notebook.", "Time the interval between brightness flashes of a tumbling rocket body over five flashes."],
+      "mastery": "You identify the ISS, Tiangong and Hubble by brightness and motion on separate nights, and you can say which one you saw without checking the app.",
+      "mistakes": ["Assuming every moving light is the ISS.", "Missing passes because you only checked one satellite.", "Trusting old orbital data after a reboost."]
+    },
+    {
+      "id": "starlink-trains", "name": "Starlink Trains and Launch Passes", "tier": 2, "requires": ["pass-magnitude"], "hours": 5,
+      "summary": "Watch a newly launched batch of Starlink satellites travel in a straight line of lights before they spread out.",
+      "steps": ["Follow a launch tracker to find a recent Starlink launch and use the app to see the first visible passes in your area.", "Look for the train within the first few days after launch, when satellites are still close together.", "Watch as they move in line, and note how many lights you count and how long the train lasts."],
+      "drills": ["Count and record the number of satellites in one Starlink train on two different nights.", "Compare how the train spreads out after three days of drift."],
+      "mastery": "You catch a Starlink train within a week of a launch and give a count of satellites within 10 percent of the number launched.",
+      "mistakes": ["Looking after the train has dispersed and finding only a single dim dot.", "Expecting a train to hover rather than glide at orbital speed.", "Calling every dotted line a UFO."]
+    },
+    {
+      "id": "iridium-flares-and-flashes", "name": "Flashes, Tumblers and Magnitude Changes", "tier": 2, "requires": ["bright-satellites"], "hours": 5,
+      "summary": "Learn why some satellites brighten and fade as they tumble, and how to record those changes as real observational data.",
+      "steps": ["Identify a tumbling object, such as a rocket body, by its regular rise and fall in brightness.", "Time ten flashes with a stopwatch and calculate the average period.", "Note the phase angle between sun, satellite and observer to explain peak brightness."],
+      "drills": ["Record the brightness period for three tumbling objects across two weeks.", "Compare your measured period with the published value on a satellite database."],
+      "mastery": "You time a tumbling object's flash period to within 10 percent of the published value on at least two different objects.",
+      "mistakes": ["Starting the stopwatch late and missing the first flash.", "Confusing a flash with a passing aircraft strobe.", "Not recording the exact time to the second."]
+    },
+    {
+      "id": "orbits-and-tles", "name": "Orbits and Two-Line Elements", "tier": 3, "requires": ["bright-satellites", "starlink-trains"], "hours": 8,
+      "summary": "Understand the orbital data behind every prediction, so you can interpret and refresh the numbers that drive the apps.",
+      "steps": ["Download current Two-Line Element sets from CelesTrak and read the epoch, inclination and mean motion fields.", "Learn the difference between low Earth, medium Earth, geostationary and polar orbits.", "Load TLEs into desktop software such as Stellarium or Gpredict and compare their predicted passes to an app's."],
+      "drills": ["Decode the inclination and period of five satellites from their TLE lines by hand.", "Update your TLEs weekly for a month and note how a prediction shifts as the epoch ages."],
+      "mastery": "You can read a TLE and state the satellite's orbital period, inclination and approximate altitude without any tool beyond a calculator.",
+      "mistakes": ["Using TLEs that are weeks old for a low orbit satellite.", "Mixing mean motion in revolutions per day with period in minutes.", "Assuming every satellite follows a perfect circle."]
+    },
+    {
+      "id": "geostationary-and-deep-sky", "name": "Geostationary Belt and Faint Targets", "tier": 3, "requires": ["orbits-and-tles"], "hours": 8,
+      "summary": "Use binoculars and long exposures to find satellites that never move across your sky, and learn why the geostationary belt matters.",
+      "steps": ["Use a star app to find the geostationary arc, which sits in the southern sky for northern observers.", "Mount a camera on a tripod and take 30 second exposures to find faint stationary points among star trails.", "Match the faint points to known satellites by overlaying a predicted belt chart."],
+      "drills": ["Capture five exposures of the belt and identify at least three satellites by name.", "Photograph the belt near an equinox, when satellites enter Earth's shadow around midnight."],
+      "mastery": "You photograph the geostationary belt and correctly name at least five satellites in a single frame.",
+      "mistakes": ["Pointing at the wrong declination for your latitude.", "Using exposures long enough that stars trail into the satellites.", "Assuming every stationary dot is a satellite instead of a hot pixel."]
+    },
+    {
+      "id": "satellite-photography", "name": "Satellite Trail Photography", "tier": 3, "requires": ["starlink-trains", "orbits-and-tles"], "hours": 10, "partyTrick": 10,
+      "summary": "Capture the ISS and other satellites as bright trails across a night sky, with the right exposure and framing for the pass.",
+      "steps": ["Place a camera on a tripod, set manual focus to infinity and use a wide lens at f/2.8 or faster.", "Take a series of 15 to 30 second exposures at ISO 1600 through the whole pass.", "Stack the frames in free software to show the path across stars, and add a foreground."],
+      "drills": ["Shoot three passes and keep the best frame from each.", "Stack 30 frames into one image showing the full arc across the sky."],
+      "mastery": "You produce a sharp stacked image of a full ISS pass with the stars still pin sharp and the track unbroken.",
+      "mistakes": ["Leaving autofocus on in the dark.", "Overexposing so the track is a white smear.", "Forgetting to turn off the lens stabiliser on a tripod."]
+    },
+    {
+      "id": "visual-observation-reports", "name": "Visual Observation Reports", "tier": 4, "requires": ["iridium-flares-and-flashes", "orbits-and-tles"], "hours": 15,
+      "summary": "Record timed, calibrated sightings the way amateur observers do, by noting exact transit times against star positions.",
+      "steps": ["Learn to note the star field a satellite crosses and the time to the nearest second using a synchronised clock or GPS time.", "Record the start and end points relative to named stars, along with brightness and any flashes.", "Submit reports to a community database such as the Satobs archive or a regional satellite observers group.", "Compare your recorded position with a predicted track to find an along-track timing error."],
+      "drills": ["Make 20 timed observations in two months and submit at least 10.", "Calculate the average timing error of your observations against a prediction."],
+      "mastery": "You submit 20 accepted timing observations with an average error under two seconds against the orbital prediction.",
+      "mistakes": ["Using a clock that is not synchronised, which ruins timing.", "Writing star names from memory and misidentifying them.", "Recording only the best passes and skewing the dataset."]
+    },
+    {
+      "id": "decay-and-reentry-watching", "name": "Decay and Re-entry Watching", "tier": 4, "requires": ["orbits-and-tles", "visual-observation-reports"], "hours": 15,
+      "summary": "Follow low orbit objects as atmospheric drag pulls them down, and plan to see spectacular re-entries from safe viewing spots.",
+      "steps": ["Track decay predictions on a re-entry watch list and compare the predicted window with the shrinking orbit in new TLEs.", "Understand that re-entry times carry large uncertainty, often hours either side, so plan with wide margins.", "Choose a safe viewing location under the predicted ground track and confirm debris does not land near public areas.", "Photograph or video the fireball with a wide lens and log the time for the record."],
+      "drills": ["Follow one decaying object for four weeks and plot its altitude loss each week.", "Prepare a viewing plan for a predicted re-entry with a backup site and a weather check."],
+      "mastery": "You plot a decay curve for an object from TLEs and predict its re-entry day to within two days a week in advance.",
+      "mistakes": ["Trusting a single re-entry time when the model uncertainty is hours wide.", "Approaching fallen debris, which can be hazardous and is often property of a government.", "Forgetting that solar activity changes decay speed."]
+    },
+    {
+      "id": "run-a-sky-watch", "name": "Lead a Public Sky Watch", "tier": 5, "requires": ["satellite-photography", "decay-and-reentry-watching"], "hours": 20, "partyTrick": 30,
+      "summary": "Organise and host a public watching night, teach others how to read predictions and share your own tracked data and photos.",
+      "steps": ["Pick a date with an ISS pass above 60 degrees and a clear weather forecast, then book a dark site with permission from the owner.", "Prepare a one page handout with the times, directions and magnitude for each target in the evening.", "Brief the group on dark adaptation, safe parking and red torch use before the first pass.", "Guide the group through the ISS, a Starlink train and a flash from a tumbling body, and answer questions.", "Share your photos and observation logs afterwards with the community."],
+      "drills": ["Host two public watch nights in a year with at least ten attendees each.", "Collect written feedback from five attendees and revise your handout once."],
+      "mastery": "You lead a watch night for at least ten people in which every planned pass is seen on time, and you can explain every prediction on the handout.",
+      "mistakes": ["Picking a site without safe parking or permission.", "Over-promising a pass without a weather backup date.", "Talking so much that the group misses the pass."]
+    }
+  ]
+}

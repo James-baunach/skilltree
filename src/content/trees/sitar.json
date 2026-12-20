@@ -1,0 +1,109 @@
+{
+  "hobby": "sitar",
+  "nodes": [
+    {
+      "id": "sitting-holding", "name": "Sitting, Holding and Mizrab", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn the traditional seated posture, how to hold the sitar and how to wear the mizrab wire plectrum. The right setup protects your wrist and tone.",
+      "steps": ["Sit cross-legged and rest the sitar's gourd against your left foot and the neck on your left shoulder.", "Slide the mizrab onto your right index finger so the wire tip extends slightly past the fingertip.", "Rest the right forearm lightly on the gourd and keep the wrist loose, not locked.", "Pluck the main string (baj tar) with a downward stroke called da."],
+      "drills": ["Do 100 clean da strokes on the open Sa string at 60 bpm, resting every 25.", "Sit in posture for ten minutes daily and note any numbness, adjusting the support."],
+      "mastery": "You can sit comfortably for 20 minutes and pluck a steady string stroke with no wrist or hip pain.",
+      "mistakes": ["Gripping the neck with a tight left hand.", "Wearing the mizrab so far forward it scrapes the fret.", "Slouching until the back aches."]
+    },
+    {
+      "id": "tuning-strings", "name": "Tuning the Strings and Frets", "tier": 1, "requires": ["sitting-holding"], "hours": 8,
+      "summary": "A sitar has main strings, chikari drone strings and about 13 sympathetic strings. Tuning them is a skill in itself, tackled before every session.",
+      "steps": ["Use a tanpura or electronic drone to find your Sa, often C sharp or D for a standard sitar.", "Tune the main string and bass string to Sa and Pa or Ma, using the large pegs at the top.", "Tune the two chikari strings to Sa one octave above and the Sa two octaves above.", "Learn to adjust the movable frets, called parde, so each note is in tune with the drone."],
+      "drills": ["Tune the full instrument in under 25 minutes, five days in a row.", "Slide a fret slightly and compare to a drone until you hear the beat disappear."],
+      "mastery": "You can tune the main strings, chikari and frets against a drone to your satisfaction within 20 minutes.",
+      "mistakes": ["Tuning without a drone reference.", "Cranking pegs too quickly and breaking a string.", "Letting frets slip out of position between sessions."]
+    },
+    {
+      "id": "sargam-basics", "name": "Sargam and the Seven Notes", "tier": 1, "requires": ["sitting-holding"], "hours": 8,
+      "summary": "Indian music names notes Sa Re Ga Ma Pa Dha Ni. Learn them by voice and by sitar to build the base for every raga.",
+      "steps": ["Sing Sa Re Ga Ma Pa Dha Ni Sa against a tanpura recording, matching pitch.", "Play the notes on the sitar in the Bilawal scale, which matches the Western major scale.", "Learn the komal (flat) and tivra (sharp) versions of each note.", "Say the sargam names aloud while playing each one."],
+      "drills": ["Sing and play the Bilawal scale five times daily for a week at 60 bpm.", "Play random sargam notes called out by a friend and name them within two seconds."],
+      "mastery": "You can sing and play the seven notes up and down with correct pitch against a drone.",
+      "mistakes": ["Ignoring the drone and drifting out of tune.", "Treating sargam as Western do re mi with the same tuning.", "Never singing, so the ear stays undeveloped."]
+    },
+    {
+      "id": "da-ra-strokes", "name": "Da and Ra Strokes", "tier": 1, "requires": ["tuning-strings"], "hours": 10,
+      "summary": "The basic right hand strokes are da (down) and ra (up). Alternating them at speed is the engine of all sitar playing.",
+      "steps": ["Play da on a single string, then ra with a small upward flick of the index finger.", "Alternate da ra da ra at a slow steady pace and keep both strokes equal in volume.", "Move to different strings while keeping the stroke rhythm steady.", "Play the sargam scale with alternating da ra on each note."],
+      "drills": ["Play da ra for 5 minutes at 60 bpm, raising to 90 bpm over two weeks.", "Play the scale with da ra, then ra da, 10 times each."],
+      "mastery": "You can play 100 alternating strokes at 90 bpm with equal volume and no missed strings.",
+      "mistakes": ["Making ra weaker than da.", "Moving the whole forearm instead of the wrist.", "Rushing the tempo and losing clarity."]
+    },
+    {
+      "id": "alankars-palta", "name": "Alankars and Paltas", "tier": 2, "requires": ["sargam-basics", "da-ra-strokes"], "hours": 25,
+      "summary": "Alankars are melodic patterns that train the fingers and ear. Practised daily, they are the sitar equivalent of scales and etudes.",
+      "steps": ["Learn the first alankar: Sa Re Ga, Re Ga Ma, Ga Ma Pa, and so on up the scale.", "Play each alankar with strict da ra rhythm at 60 bpm.", "Reverse it on the descent and keep the fingering even.", "Learn five alankars and cycle through them in a 20 minute warm-up."],
+      "drills": ["Play five alankars each morning for 20 minutes, raising tempo by 5 bpm each week.", "Play one alankar in double speed with a metronome ten times."],
+      "mastery": "You can play five alankars up and down at 100 bpm with even strokes and clean finger changes.",
+      "mistakes": ["Skipping the descent so the left hand stays weak.", "Pressing too hard on frets, causing a sharp note.", "Practising only with the metronome and never with the drone."]
+    },
+    {
+      "id": "meend-slides", "name": "Meend and Pulling the String", "tier": 2, "requires": ["alankars-palta"], "hours": 40,
+      "summary": "Meend is the sitar's famous glide, made by pulling the string sideways across the fret. It lets one pluck cover several notes in a single breath of sound.",
+      "steps": ["Press the main string at a fret and pull it down towards the palm of your hand to raise the pitch.", "Aim for a one-fret meend, say Sa to Re, and listen for a smooth glide with no break.", "Increase the pull to reach two, then three notes from one pluck.", "Release slowly and return to the starting pitch without a pop."],
+      "drills": ["Do 30 one-fret meends on Sa-Re with a drone, checking pitch each time.", "Play a two-note meend, hold the top note for four beats and return."],
+      "mastery": "You can pull a clean three-note meend and return to the start pitch in tune against a drone.",
+      "mistakes": ["Pulling with the wrist instead of the finger.", "Letting the string snap back with noise.", "Over-pulling and breaking the main string."]
+    },
+    {
+      "id": "first-raga-yaman", "name": "Your First Raga: Yaman", "tier": 2, "requires": ["alankars-palta"], "hours": 30,
+      "summary": "A raga is more than a scale: it has characteristic phrases, mood and time of day. Raga Yaman, an evening raga, is the usual starting point.",
+      "steps": ["Learn Yaman's notes: Ni Re Ga tivra Ma Pa Dha Ni Sa with tivra (sharp) Ma.", "Study its aroha (ascending) and avaroha (descending) patterns and its pakad phrase Ni Re Ga Re Sa.", "Play the pakad slowly with a tanpura and sing it as well.", "Improvise short phrases that stay within the raga's rules."],
+      "drills": ["Play the pakad phrase 50 times in different rhythms.", "Improvise five 8-beat phrases a day for ten days using only Yaman notes."],
+      "mastery": "You can play the aroha, avaroha and pakad of Yaman in tune and improvise a short phrase that a teacher recognises as Yaman.",
+      "mistakes": ["Playing Ma shuddh (natural) by mistake.", "Treating the raga as a scale without its characteristic phrases.", "Playing it at midday and ignoring tradition."]
+    },
+    {
+      "id": "tala-rhythm", "name": "Tala: Teental and the Beat Cycle", "tier": 2, "requires": ["da-ra-strokes", "sargam-basics"], "hours": 25,
+      "summary": "Indian rhythm is organised in talas, repeating cycles with claps and waves. Teental, 16 beats, is the first cycle to learn.",
+      "steps": ["Learn the 16 beats of Teental in four groups of four: dha dhin dhin dha.", "Clap on beats 1, 5 and 13 and wave on beat 9 (the khali).", "Play your sargam patterns while keeping the cycle in your hands.", "Recognise the sam (first beat) and land your phrases on it."],
+      "drills": ["Keep Teental with claps for 10 cycles while singing a simple phrase.", "Play an alankar in Teental and end on sam ten times."],
+      "mastery": "You can keep Teental with hand claps and land a four-bar phrase exactly on sam without losing count.",
+      "mistakes": ["Losing the count when the sitar phrases get complex.", "Ignoring the khali (empty) beat.", "Rushing the cycle as you get excited."]
+    },
+    {
+      "id": "alap-jor-jhala", "name": "Alap, Jor and Jhala", "tier": 3, "requires": ["meend-slides", "first-raga-yaman"], "hours": 60,
+      "summary": "A classical performance begins with alap, a slow, unmetered exploration of the raga, then adds pulse in jor and speed in jhala.",
+      "steps": ["Start alap on Sa and slowly introduce each note of Yaman with meend and pauses.", "Move into jor by adding a steady pulse using da ra strokes over the notes.", "Speed up into jhala, adding the chikari strings in a repeating rhythmic strum.", "Record each section and compare with a master recording."],
+      "drills": ["Play a 5 minute alap daily, with no pulse and long pauses.", "Play jhala for 2 minutes at increasing speed, resting your forearm after."],
+      "mastery": "You can perform a 10 minute alap, jor and jhala in Yaman with a clear arc from slow to fast.",
+      "mistakes": ["Starting with speed before the mood is set.", "Overusing meend until every phrase blurs.", "Letting the chikari strings ring out of time."]
+    },
+    {
+      "id": "gat-compositions", "name": "Gats and Tihai", "tier": 3, "requires": ["tala-rhythm", "first-raga-yaman"], "hours": 50,
+      "summary": "A gat is a fixed instrumental composition played with tabla. A tihai is a phrase repeated three times to land on sam.",
+      "steps": ["Learn a slow Teental gat in Yaman from your teacher, bar by bar.", "Play it with a tabla recording at 60 bpm, landing on sam each cycle.", "Add tans (fast melodic runs) and sargam improvisation between returns to the gat.", "Compose a simple tihai that fits a 16-beat cycle."],
+      "drills": ["Play the gat ten times with a tabla loop and record the sam each time.", "Compose and play three different tihais ending on sam."],
+      "mastery": "You can play a gat with a tabla player for 10 minutes, improvising and landing on sam each cycle.",
+      "mistakes": ["Landing off sam and ending on the wrong beat.", "Ignoring the tabla player's dynamics.", "Learning by notation only and skipping the teacher's phrasing."]
+    },
+    {
+      "id": "multiple-ragas", "name": "A Repertoire of Ragas", "tier": 3, "requires": ["alap-jor-jhala"], "hours": 80,
+      "summary": "Widen your range beyond Yaman with ragas of different moods and times, such as Bhoopali, Bhairav, Kafi and Bageshree.",
+      "steps": ["Learn one new raga every two months, covering aroha, avaroha, pakad and key phrases.", "Note its time of day and mood, for example Bhairav as a dawn raga.", "Compare ragas that share notes, such as Yaman and Kalyan, and note the differences.", "Play each raga with an alap and a short gat."],
+      "drills": ["Alternate five minutes each of three ragas daily for a month.", "Record yourself identifying ragas from a listening list of 10 tracks."],
+      "mastery": "You can play five distinct ragas with correct phrasing and name them from a recording.",
+      "mistakes": ["Mixing the notes of similar ragas.", "Memorising the scale and ignoring vadi and samvadi notes.", "Playing ragas at the wrong time of day without understanding why."]
+    },
+    {
+      "id": "advanced-taan-layakari", "name": "Advanced Taans and Layakari", "tier": 4, "requires": ["gat-compositions", "multiple-ragas"], "hours": 120,
+      "summary": "Master fast melodic runs and rhythmic play with the beat, such as double and triple speed, to reach concert fluency.",
+      "steps": ["Practise tans at 140 bpm using the Bilawal scale in da ra patterns.", "Learn layakari: play two, three or four notes per beat in the same cycle.", "Work on murki, kan and zamzama ornaments in your phrases.", "Record yourself and check for missing notes at speed."],
+      "drills": ["Play a taan in three speeds: 1x, 2x and 4x over one Teental cycle.", "Practise a 5-3-4 note layakari pattern for 10 minutes daily."],
+      "mastery": "You can play a 4x speed taan in Yaman with clean articulation and land on sam.",
+      "mistakes": ["Sacrificing accuracy for speed.", "Tensing the forearm during fast jhala.", "Ignoring kan and murki, which gives the sitar its character."]
+    },
+    {
+      "id": "concert-performance", "name": "Full Concert and Guru-Shishya", "tier": 5, "requires": ["advanced-taan-layakari"], "hours": 250,
+      "summary": "Give a full concert of 45 minutes or more with tabla and tanpura, and take on the responsibility of passing the tradition forward.",
+      "steps": ["Plan a concert with alap, jor, jhala, slow gat and fast gat in one raga.", "Rehearse with a tabla player until you can follow their cues and give your own.", "Perform for an audience, keeping time and mood across the whole piece.", "Seek a guru to continue your training and teach a beginner what you know."],
+      "drills": ["Run the full concert structure once a week for a month.", "Teach a beginner the sitting posture and da ra for four sessions."],
+      "mastery": "You can perform a 45 minute raga recital with tabla before an audience and a guru would say it is faithful to the tradition.",
+      "mistakes": ["Rushing through the alap to reach the fast parts.", "Not communicating with the tabla player.", "Teaching without a guru's guidance."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "tiny-house-building",
+  "nodes": [
+    {
+      "id": "plan-lifestyle-rules", "name": "Planning, Lifestyle and Legal Rules", "tier": 1, "requires": [], "hours": 20,
+      "summary": "Decide how you will live in the house and which rules apply, since zoning and road law shape every later design choice.",
+      "steps": ["List what you do each day and what you need: sleeping, cooking, bathing, working, storage, and how many people share the space.", "Check zoning, building code and parking rules with your local planning office, especially for foundations versus wheels.", "For a trailer build, find the legal road limits on width (often 2.5 m), height (about 4.1 m in the US, 4.0 m in much of Europe) and weight.", "Set a realistic budget with a 20 percent contingency."],
+      "drills": ["Write a one-page brief of needs, rules and budget, then show it to one person who has built or lived in a tiny home.", "Phone the planning office and ask three specific questions, then record the answers."],
+      "mastery": "You hold a written brief with budget, size limits and legal route confirmed in writing by your local authority.",
+      "mistakes": ["Starting to build before checking whether you can legally live in it where you want.", "Underestimating the budget and ignoring contingency.", "Designing for a lifestyle you imagine rather than the one you have."]
+    },
+    {
+      "id": "design-and-drawings", "name": "Design, Layout and Drawings", "tier": 1, "requires": ["plan-lifestyle-rules"], "hours": 25,
+      "summary": "Turn your brief into measured plans, because every hour on drawings saves several on site.",
+      "steps": ["Sketch layouts at 1:20 scale and mark furniture clearances, such as 600 mm in front of a cooker and 700 mm for walkways.", "Use free CAD or SketchUp to model the shell, windows and loft, and check headroom of at least 1.9 m where you stand.", "Plan the weight: every extra 100 kg matters on a trailer, and calculate a rough total.", "Produce framing, electrical and plumbing drawings, and ask an engineer or experienced builder to review them."],
+      "drills": ["Draw three alternate floor plans and score each against your brief.", "Build a cardboard or tape-on-floor mock-up at full size and live in it for one evening."],
+      "mastery": "You have a full set of dimensioned drawings and a weight estimate that a reviewer found no major errors in.",
+      "mistakes": ["Forgetting to design for the walls' thickness, which eats into floor area.", "Ignoring weight until the trailer is nearly full.", "Putting the bathroom door where it hits the stove."]
+    },
+    {
+      "id": "tools-and-safety", "name": "Tools, Site Safety and Materials", "tier": 1, "requires": ["plan-lifestyle-rules"], "hours": 15,
+      "summary": "Assemble a working tool kit and safe habits before you start cutting expensive lumber.",
+      "steps": ["Get a circular saw, mitre saw, drill and impact driver, a level, a speed square, clamps and a tape measure.", "Wear eye and hearing protection, a dust mask and gloves, and keep a first aid kit and fire extinguisher on site.", "Learn to store lumber flat and dry, and to check for twist and bow before buying.", "Never work at height without fall protection, and keep cords and tools off walkways."],
+      "drills": ["Make ten straight, square crosscuts on 2x4s and check each with a square.", "Rip a 2.4 m sheet of plywood to width in a straight line on a track or guide."],
+      "mastery": "You can cut and drill accurately to within 1 mm on framing lumber, using the tools safely and without guesswork.",
+      "mistakes": ["Buying cheap lumber that is already warped.", "Working with an unguarded saw or removing a guard.", "Skipping hearing protection during long cutting days."]
+    },
+    {
+      "id": "trailer-foundation", "name": "Trailer or Foundation Base", "tier": 2, "requires": ["design-and-drawings", "tools-and-safety"], "hours": 40,
+      "summary": "Prepare a solid, level base, either a purpose-built trailer chassis or a concrete foundation, that carries the whole house.",
+      "steps": ["For wheels, choose a trailer with a rated gross weight above your estimated finished weight plus 20 percent, with a tough frame and tested axles.", "Level the trailer on jacks and check it diagonally to ensure it is square.", "For a foundation, plan a pier, slab or strip footing sized for the load and soil, with engineering advice and permits.", "Add a flashing and a sill plate, bolting it to the frame with galvanised hardware and a sill gasket."],
+      "drills": ["Measure the trailer deck diagonals and correct any difference above 3 mm.", "Add up the weights of every major material in your plan and compare to the trailer rating."],
+      "mastery": "You have a level, square, bolted base with a verified weight rating that is well above your design weight.",
+      "mistakes": ["Choosing a trailer under-rated for the final weight.", "Drilling through the trailer frame without checking for structural members.", "Skipping flashing, letting water rot the sill."]
+    },
+    {
+      "id": "floor-framing", "name": "Floor Framing and Insulation", "tier": 2, "requires": ["trailer-foundation"], "hours": 30,
+      "summary": "Build the floor system with insulation and a vapour strategy, so you have a warm, flat platform for wall framing.",
+      "steps": ["Lay joists at 400 mm centres, with blocking, on top of the sill, and keep the top surface within 3 mm of flat.", "Fit rigid foam or mineral wool between joists, tight with no gaps.", "Add a subfloor of 18 mm tongue and groove plywood, glued and screwed.", "Add a weather-resistant barrier or underside cover to keep rodents and moisture out."],
+      "drills": ["Frame a 1 m x 2 m test floor panel and check that it is flat within 3 mm.", "Cut and fit insulation boards between joists without gaps over 3 mm."],
+      "mastery": "You finish a floor that is flat within 3 mm over 2 m, fully insulated and bolted to the base.",
+      "mistakes": ["Leaving gaps in insulation that become cold bridges.", "Using plywood that is not rated for moisture.", "Not staggering the subfloor joints."]
+    },
+    {
+      "id": "wall-framing-raising", "name": "Wall Framing and Raising", "tier": 2, "requires": ["floor-framing"], "hours": 40,
+      "summary": "Frame walls flat on the floor, then raise them plumb, a skill that rewards planning and teamwork.",
+      "steps": ["Lay out the plates with stud positions at 400 mm centres and mark openings with king, jack and cripple studs.", "Nail the frame, check diagonals for square, and sheathe it before raising for stiffness.", "With at least two helpers, lift each wall, brace it plumb with temporary diagonals and nail it to the floor.", "Tie wall corners and plates, and fit a double top plate overlapped at corners."],
+      "drills": ["Frame a window wall with a header and check the opening size within 2 mm.", "Plumb and brace a wall in under 10 minutes with a level."],
+      "mastery": "You raise a wall that is plumb within 3 mm over its height and square by diagonal measurement.",
+      "mistakes": ["Raising an unbraced wall alone, which is dangerous in wind.", "Mis-sizing a window rough opening.", "Not tying the walls to the floor and each other."]
+    },
+    {
+      "id": "roof-framing", "name": "Roof Framing and Weatherproofing", "tier": 3, "requires": ["wall-framing-raising"], "hours": 50,
+      "summary": "Frame a roof that sheds water and carries snow, wind and uplift loads, then close the shell against weather.",
+      "steps": ["Pick a pitch that matches your climate, such as a shed roof at 15 to 20 degrees or a gable at 30 degrees, and check load charts for snow.", "Cut rafters with a bird's mouth or use hurricane ties, and brace the ridge and collar ties.", "Fit sheathing, underlayment and metal or membrane roofing with flashing at all edges and penetrations.", "Wrap walls with a weather barrier, tape every seam, and install windows with sill pans and flashing."],
+      "drills": ["Cut and test-fit six identical rafters, with a variation under 2 mm.", "Mock up a window flashing on a scrap wall and spray it with a hose for 10 minutes."],
+      "mastery": "You finish a dry shell with a roof, flashed openings and a weather barrier that passes a 15 minute hose test with no leaks.",
+      "mistakes": ["Skipping flashing at the roof edge or around windows, which is where most leaks begin.", "Under-sizing rafters for snow.", "Working on a roof without fall protection."]
+    },
+    {
+      "id": "electrical-system", "name": "Electrical Systems", "tier": 3, "requires": ["wall-framing-raising"], "hours": 40,
+      "summary": "Plan and install safe wiring, from shore power inlet to outlets, and learn when to hire a licensed electrician.",
+      "steps": ["Calculate loads for lights, outlets, heater and appliances, and size the service, such as a 30 A inlet for a trailer.", "Run cable through protected paths with nail plates, using the right gauge, a consumer unit with breakers and GFCI/RCD protection.", "Label and test each circuit with a multimeter before closing walls.", "Have the work inspected or installed by a licensed electrician where the law demands it."],
+      "drills": ["Draw a circuit diagram and list breaker and wire sizes for each circuit.", "Test continuity and polarity on a bench panel with a multimeter."],
+      "mastery": "You hold a written load calculation and a circuit plan that a licensed electrician approves, and every circuit tests correctly.",
+      "mistakes": ["Working on live circuits instead of isolating and testing first.", "Under-sizing wire for the breaker.", "Closing walls before an inspection."]
+    },
+    {
+      "id": "plumbing-water-systems", "name": "Plumbing, Water and Waste", "tier": 3, "requires": ["floor-framing", "wall-framing-raising"], "hours": 40,
+      "summary": "Install fresh water, drainage and a toilet system that suits your site, while preventing freezing, leaks and odours.",
+      "steps": ["Choose a water source: a hose inlet, a tank with a pump, or a mix, and a heater type such as a tankless or small tank.", "Run PEX supply lines with shut-off valves and drain lines with a continuous fall of about 1 in 50 and a vented trap on each fixture.", "Pick a toilet suited to the law and site: composting, cassette or sewer connected.", "Pressure test the supply at about 1.5 times working pressure for an hour before closing walls."],
+      "drills": ["Assemble a bench manifold of PEX and fittings and pressure test it for an hour with no drop.", "Draw a vent and drain layout that keeps every trap within the allowed distance."],
+      "mastery": "You install a plumbing system that holds pressure for an hour and drains each fixture without gurgling.",
+      "mistakes": ["Running pipes along exterior walls with no freeze protection.", "Forgetting a vent, which causes slow drains and sewer smell.", "Skipping access panels at fittings."]
+    },
+    {
+      "id": "insulation-interior", "name": "Insulation, Moisture Control and Interior", "tier": 4, "requires": ["roof-framing", "electrical-system", "plumbing-water-systems"], "hours": 60,
+      "summary": "Insulate and ventilate to avoid condensation, then finish walls, ceilings, cabinets and joinery in a small space.",
+      "steps": ["Choose insulation type for your climate, such as mineral wool, closed cell foam or rigid boards, and treat thermal bridging at studs.", "Plan ventilation with a heat recovery or extractor fan and a bathroom vent to the outside.", "Line walls with plywood or tongue and groove, and fit built-in furniture with storage and multi-use features.", "Fit trim, paint and flooring, and measure humidity for a week to check for condensation."],
+      "drills": ["Monitor indoor humidity with a hygrometer for 7 days and keep it between 40 and 60 percent.", "Build one fitted cabinet with a drawer and a hinged door within 1 mm tolerance."],
+      "mastery": "You complete an insulated interior with controlled humidity and no condensation after one cold week.",
+      "mistakes": ["Trapping moisture behind a vapour barrier in the wrong place.", "Not ventilating a shower or cooking area.", "Choosing heavy materials that blow the weight budget."]
+    },
+    {
+      "id": "heating-off-grid", "name": "Heating, Off-Grid Power and Comfort", "tier": 4, "requires": ["insulation-interior"], "hours": 40,
+      "summary": "Choose heating and power systems that fit your climate and site, safely and with realistic energy budgets.",
+      "steps": ["Calculate heat loss in watts and choose a heater, such as a diesel, gas or electric unit, or a small wood stove with a certified flue.", "Install a carbon monoxide alarm and a smoke alarm, and keep clearances from combustibles as rated.", "Size solar panels, batteries and an inverter from a daily watt-hour audit, with fusing near each battery.", "Test the whole system under load for a full winter week before you rely on it."],
+      "drills": ["Make a daily energy audit in watt-hours for each appliance.", "Run the heater for 8 hours and check the CO alarm and temperature profile."],
+      "mastery": "You live in the house for a full cold week using your own heating and power, with safe flue and alarm tests passed.",
+      "mistakes": ["Installing combustion heaters without a CO alarm or proper venting.", "Undersizing batteries and cables.", "Skipping fuses between the battery and the inverter."]
+    },
+    {
+      "id": "inspection-certification", "name": "Inspection, Certification and Move-In", "tier": 5, "requires": ["heating-off-grid", "insulation-interior"], "hours": 40,
+      "summary": "Finish with inspections, certification where available, weight checks and a full snag list, then teach others from your lessons.",
+      "steps": ["Weigh the finished trailer on a certified weighbridge and compare it with the plate rating.", "Book inspections or certification that your region offers, such as a recognised RV or modular certificate or a building inspector's sign-off.", "Run a 30-day snag list covering leaks, drafts, squeaks and wear, and fix each item.", "Document the build with photos, a cost breakdown and drawings, and share them to help future builders."],
+      "drills": ["Spray the exterior with a hose for 20 minutes while a helper checks inside for leaks.", "Write a build report listing three things you would do differently."],
+      "mastery": "You pass a recognised inspection or weigh-in, have a clean snag list after 30 days and can mentor another builder through their plan.",
+      "mistakes": ["Moving in before an inspection that your insurer or the law needs.", "Overloading axles after adding belongings.", "Not keeping records, which makes resale and insurance harder."]
+    }
+  ]
+}

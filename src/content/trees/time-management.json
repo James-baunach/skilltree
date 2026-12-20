@@ -1,0 +1,149 @@
+{
+  "hobby": "time-management",
+  "nodes": [
+    {
+      "id": "time-audit", "name": "Time Audit", "tier": 1, "requires": [], "hours": 3,
+      "summary": "You cannot manage time you have not measured. A one-week log shows where your hours really go versus where you think they go.",
+      "steps": ["For seven days, log what you do in 30-minute chunks using a notebook or a simple spreadsheet.", "Group the entries into categories such as work, commuting, admin, family, rest and screens.", "Total each category and compare it with your guess from before you started.", "Circle the two biggest surprises and the two activities that matter most to you."],
+      "drills": ["Log every half hour for three weekdays and total the categories each evening.", "Write down your estimate for each category before totalling and note the biggest gap."],
+      "mastery": "You can state, within about 10 percent, how many hours a week you spend in each of five main categories, backed by a log.",
+      "mistakes": ["Filling the log at day's end from memory, which hides time sinks.", "Judging yourself harshly instead of simply observing.", "Auditing only the workdays and ignoring weekends."]
+    },
+    {
+      "id": "single-task-list", "name": "One Trusted Task List", "tier": 1, "requires": ["time-audit"], "hours": 2,
+      "summary": "Tasks scattered across sticky notes, emails and memory create stress. One list you trust frees your head to think.",
+      "steps": ["Choose one place for tasks, such as a notebook or an app like Todoist, and commit to it.", "Do a brain dump: write every open task, errand and commitment without sorting.", "Rewrite each item as a clear next action starting with a verb, such as 'Email Sam about quote'.", "Add due dates only to items that truly have a deadline."],
+      "drills": ["Spend 20 minutes on a full brain dump and count how many items you wrote.", "Rewrite your 10 vaguest tasks as concrete next actions and complete three of them today."],
+      "mastery": "You can show one list holding every commitment, with each item written as a specific next action.",
+      "mistakes": ["Keeping parallel lists in several apps.", "Writing vague entries like 'taxes' or 'plan trip'.", "Giving every task a due date, which dilutes real deadlines."]
+    },
+    {
+      "id": "calendar-basics", "name": "Calendar Basics", "tier": 1, "requires": ["time-audit"], "hours": 2,
+      "summary": "A calendar is for things that happen at a specific time. Use it as a trustworthy record of your commitments, not as a dumping ground.",
+      "steps": ["Put every appointment, event and deadline into one calendar, including travel time before and after.", "Set reminders for important events, usually the day before and one hour before.", "Keep tasks off the calendar unless they need a specific time slot.", "Review tomorrow's calendar each evening and today's each morning."],
+      "drills": ["Enter all commitments for the next four weeks and check for conflicts or missing travel time.", "For one week, review the calendar every morning and note surprises."],
+      "mastery": "You can go a full month with no missed or double-booked appointments.",
+      "mistakes": ["Keeping some events in your head and others in the calendar.", "Forgetting to include travel and prep time.", "Cluttering the calendar with vague wishes."]
+    },
+    {
+      "id": "say-no-skills", "name": "Saying No Politely", "tier": 1, "requires": ["calendar-basics"], "hours": 2,
+      "summary": "Every yes is a no to something else. Declining politely protects your hours without damaging relationships.",
+      "steps": ["Before agreeing to a request, pause and say 'let me check my calendar and get back to you'.", "Compare the request against your top priorities and your current load.", "Decline kindly with a short reason or none, and offer an alternative if you honestly can, such as a later date.", "Practise a standard phrase such as 'I can't take that on right now, thanks for thinking of me'."],
+      "drills": ["Use the 'let me check' pause on every new request for a week and log how many you declined.", "Rehearse three polite refusals out loud so they sound natural."],
+      "mastery": "You can decline or renegotiate at least two requests in a week in a way that keeps the relationship warm.",
+      "mistakes": ["Agreeing on the spot to avoid awkwardness.", "Over-explaining and inviting argument.", "Saying no to everything instead of choosing deliberately."]
+    },
+    {
+      "id": "eisenhower-matrix", "name": "Urgent vs Important", "tier": 2, "requires": ["single-task-list"], "hours": 3,
+      "summary": "The Eisenhower matrix separates urgent from important. Most gains come from spending more time on important but not urgent work.",
+      "steps": ["Draw a two by two grid: urgent and important, important only, urgent only, neither.", "Place each task from your list into a quadrant honestly, asking what happens if it waits a week.", "Schedule quadrant two items (important, not urgent) first, as they are where long-term results come from.", "Delegate or minimise urgent-only items and delete tasks that are neither."],
+      "drills": ["Sort your current 20 tasks into the grid and count how many fall in each quadrant.", "Do the sort again after one week and see whether quadrant two grew."],
+      "mastery": "You can sort a full task list in 10 minutes and show at least 30 percent of your week going to important but not urgent work.",
+      "mistakes": ["Calling everything urgent and important.", "Ignoring quadrant two because nothing screams for it.", "Doing quadrant three tasks to please others."]
+    },
+    {
+      "id": "daily-planning", "name": "Daily Planning", "tier": 2, "requires": ["single-task-list", "calendar-basics"], "hours": 4,
+      "summary": "A five-minute plan each day keeps you from drifting into whatever is loudest. Pick a small number of tasks and commit.",
+      "steps": ["Each evening or morning, choose one must-do task and two or three should-do tasks.", "Check them against your calendar for realistic time; estimate each task and add 25 percent.", "Start with the must-do before checking messages.", "At the end of the day, mark what is finished and move the rest consciously, not automatically."],
+      "drills": ["Write a three-item daily plan for 14 days and record how many days you completed the must-do.", "Time a task you estimated at 30 minutes and compare the actual time."],
+      "mastery": "You can complete your must-do task on at least 10 of 14 consecutive days.",
+      "mistakes": ["Planning 12 tasks and finishing three.", "Forgetting to leave space for interruptions.", "Rolling tasks forward forever without rethinking them."]
+    },
+    {
+      "id": "time-blocking-basics", "name": "Time Blocking", "tier": 2, "requires": ["daily-planning", "eisenhower-matrix"], "hours": 4,
+      "summary": "Give tasks a specific home on your calendar. Blocking converts a to-do list into a day you can actually follow.",
+      "steps": ["Block time for your most important task first, ideally during your best energy hours.", "Fill in meetings, admin batches and breaks around it with realistic durations.", "Add a flexible buffer block of 30 to 60 minutes for overruns and surprises.", "Review at midday and move blocks if needed, keeping the overall shape."],
+      "drills": ["Time block every weekday for two weeks and note how closely you kept to the plan.", "Add a daily buffer block and count how often you use it."],
+      "mastery": "You can follow your time-blocked plan within 30 minutes of schedule on at least four days out of five.",
+      "mistakes": ["Packing the day edge to edge.", "Giving yourself no time for lunch or transitions.", "Giving up the plan as soon as one thing goes wrong."]
+    },
+    {
+      "id": "estimation-skills", "name": "Estimating Task Time", "tier": 2, "requires": ["daily-planning"], "hours": 4,
+      "summary": "People are famously optimistic about how long tasks take. Tracking actual times builds a more honest sense of your capacity.",
+      "steps": ["Before starting a task, write your estimate in minutes.", "Time the task with a stopwatch and record the real duration.", "Calculate the ratio between actual and estimated, and use that multiplier for future plans.", "For large projects, break them into pieces under two hours and estimate each piece."],
+      "drills": ["Track estimates and actuals for 20 tasks and calculate your average overrun.", "Apply your multiplier to a week's plan and compare it to how it actually went."],
+      "mastery": "You can estimate typical tasks to within 20 percent of the actual time over a set of 10 tasks.",
+      "mistakes": ["Assuming nothing will go wrong, known as the planning fallacy.", "Estimating whole projects without breaking them down.", "Never checking actual time against the estimate."]
+    },
+    {
+      "id": "weekly-review", "name": "Weekly Review", "tier": 3, "requires": ["time-blocking-basics"], "hours": 5,
+      "summary": "A weekly review is the habit that keeps the whole system honest. It resets lists, calendar and priorities for the week ahead.",
+      "steps": ["Pick a fixed slot, such as Friday afternoon or Sunday evening, and keep it to 30 to 45 minutes.", "Empty inboxes, clear your desk and review the past week's calendar for follow-ups.", "Review your task list, deleting stale items and choosing three outcomes for the coming week.", "Block time on next week's calendar for those outcomes before anything else."],
+      "drills": ["Run a 30-minute weekly review for four consecutive weeks and record items cleared each time.", "Set three weekly outcomes and check afterwards how many you completed."],
+      "mastery": "You can complete a weekly review in 30 minutes for eight weeks straight, entering each week with outcomes already blocked.",
+      "mistakes": ["Skipping the review when the week was bad.", "Making it so long it feels like a chore.", "Writing outcomes but not blocking time for them."]
+    },
+    {
+      "id": "goal-to-project", "name": "Goals to Projects to Actions", "tier": 3, "requires": ["eisenhower-matrix", "weekly-review"], "hours": 6,
+      "summary": "A goal is only real when it is broken into projects and next actions. This chain connects your values to your calendar.",
+      "steps": ["Write three to five goals for the year, each with a measurable result such as 'run a half marathon in October'.", "Break each into projects with clear done states and a quarterly milestone.", "For each active project, define the next physical action and put it on your task list.", "Limit active projects to a handful so progress is possible, and park the rest."],
+      "drills": ["Take one goal and write its projects, milestones and the next five actions in a single sheet.", "Count your active projects and reduce them to five or fewer for the quarter."],
+      "mastery": "You can trace any item on today's task list back to a project and a yearly goal in one sentence.",
+      "mistakes": ["Setting goals without a measurable outcome.", "Running 15 projects simultaneously.", "Forgetting to define next actions, so projects stall."]
+    },
+    {
+      "id": "batching-and-themes", "name": "Batching and Theme Days", "tier": 3, "requires": ["time-blocking-basics", "estimation-skills"], "hours": 5,
+      "summary": "Grouping similar tasks cuts context switching. Batching email, errands and calls, or assigning days to themes, reduces wasted transitions.",
+      "steps": ["List recurring shallow tasks such as email, invoices, calls and errands.", "Assign each category a fixed slot, such as email at 11:00 and 16:00, errands on Thursday afternoon.", "Consider a theme for each weekday, such as Monday planning, Tuesday writing, Wednesday meetings.", "Review after two weeks and move batches that did not fit your energy."],
+      "drills": ["Batch email into two daily slots for a week and compare time spent with the previous week.", "Run one theme day and note how many switches you avoided."],
+      "mastery": "You can show a week where email, errands and admin each fit into fixed blocks totalling under a set limit, such as 6 hours.",
+      "mistakes": ["Batching but then checking mail between batches anyway.", "Using theme days so rigidly that urgent work is blocked.", "Putting a batch at your peak-energy time."]
+    },
+    {
+      "id": "procrastination-tools", "name": "Beating Procrastination", "tier": 3, "requires": ["daily-planning", "estimation-skills"], "hours": 6,
+      "summary": "Procrastination is usually about avoiding a feeling, not laziness. Practical tools make the first step small and the cost of delay visible.",
+      "steps": ["Shrink the task: commit to just five minutes and allow yourself to stop afterwards.", "Name the feeling behind the delay, such as fear of getting it wrong, and write the first small step.", "Use implementation intentions: 'At 9:00 at my desk I will open the report and write the heading'.", "Remove one friction point in advance, such as laying out documents or closing distracting tabs."],
+      "drills": ["Apply the five-minute rule to three avoided tasks this week and record how many you continued past five minutes.", "Write an if-then plan for tomorrow's hardest task and check whether it started on time."],
+      "mastery": "You can start a task you have been avoiding within 10 minutes of deciding to, on most days over two weeks.",
+      "mistakes": ["Waiting until you feel motivated.", "Choosing a first step that is still too large.", "Punishing yourself, which makes avoidance worse."]
+    },
+    {
+      "id": "handling-interruptions", "name": "Handling Interruptions", "tier": 3, "requires": ["time-blocking-basics", "say-no-skills"], "hours": 5,
+      "summary": "Interruptions are part of life, but how you respond decides whether a day survives them. Triage quickly, then return to your block.",
+      "steps": ["When interrupted, decide in ten seconds whether it is urgent, can wait for a set time or belongs to someone else.", "Offer a specific later time, such as 'I can talk at 2:30', and write it on your calendar.", "Jot the thread you were on before switching, so returning takes seconds instead of minutes.", "Use a visible signal such as headphones or a closed door during your most important block."],
+      "drills": ["Log every interruption for three days and mark which ones truly could not wait.", "Practise the 'I can talk at 2:30' reply on five interruptions this week and count how many accepted it."],
+      "mastery": "You can defer at least half of your daily interruptions to a set time and return to your task within two minutes of the rest.",
+      "mistakes": ["Dropping everything for every request.", "Deferring without giving a concrete time.", "Forgetting to note where you stopped."]
+    },
+    {
+      "id": "delegation-and-automation", "name": "Delegation and Automation", "tier": 4, "requires": ["goal-to-project", "batching-and-themes"], "hours": 8,
+      "summary": "Your time is limited; some tasks can be done by others or by machines. Learning what to hand off frees hours for what only you can do.",
+      "steps": ["List recurring tasks and mark those that are low-value, rule-based or disliked by you.", "Automate with tools such as bill auto-pay, email filters, calendar booking links and scheduled reminders.", "Delegate by writing a clear brief with the desired outcome, deadline and decision limits.", "Check results early on, give feedback and then let go."],
+      "drills": ["Automate or delegate three recurring tasks this month and add up the hours saved each week.", "Write a one-paragraph delegation brief and test it with someone for a small task."],
+      "mastery": "You can show at least 3 hours a week recovered by automation or delegation, with quality standards still met.",
+      "mistakes": ["Delegating with vague instructions and then redoing the work.", "Automating a task that should simply be dropped.", "Micromanaging every step after handing off."]
+    },
+    {
+      "id": "energy-and-rhythm", "name": "Energy-Based Scheduling", "tier": 4, "requires": ["weekly-review", "procrastination-tools"], "hours": 8,
+      "summary": "Hours are not equal. Matching demanding work to your best energy and routine work to low energy gives more output from the same time.",
+      "steps": ["Rate your energy from 1 to 5 three times a day for two weeks and look for patterns.", "Place your hardest, most important work in your highest-energy window.", "Use low-energy periods for admin, errands or light reading.", "Protect sleep and breaks, since they are the source of the energy you are scheduling."],
+      "drills": ["Chart two weeks of energy scores and mark your top two daily peaks.", "Move your hardest task into your peak window for a week and compare the time it took."],
+      "mastery": "You can show data on your energy rhythm and a schedule that puts key work there on at least 80 percent of days.",
+      "mistakes": ["Assuming everyone peaks in the morning.", "Cutting sleep to gain hours.", "Filling low-energy hours with demanding work."]
+    },
+    {
+      "id": "quarterly-planning", "name": "Quarterly Planning", "tier": 4, "requires": ["goal-to-project", "weekly-review"], "hours": 8,
+      "summary": "Twelve-week planning cycles give goals urgency that a yearly plan lacks. Review results, choose focus areas and set the next quarter's targets.",
+      "steps": ["At each quarter's end, review what you finished, what slipped and why, using your weekly review notes.", "Choose up to three priorities for the next 12 weeks with measurable outcomes.", "Break each into monthly milestones and weekly outcomes, then block the first month.", "Name what you will deliberately not do this quarter."],
+      "drills": ["Run a 90-minute quarterly planning session and produce a one-page plan with three priorities.", "At week six, check your progress against the milestones and adjust one."],
+      "mastery": "You can complete two consecutive quarters, each with three measurable priorities, and report the results honestly against them.",
+      "mistakes": ["Setting ten priorities.", "Not recording what you chose to drop.", "Skipping the mid-quarter check."]
+    },
+    {
+      "id": "teach-time-skills", "name": "Coaching Others in Time Management", "tier": 5, "requires": ["delegation-and-automation", "quarterly-planning"], "hours": 12,
+      "summary": "Helping someone else restructure their week tests whether you truly understand your system and not just your own habits.",
+      "steps": ["Offer to help a friend or colleague run a one-week time audit and review the results with them.", "Guide them to build one task list, a calendar routine and a weekly review, starting small.", "Adapt the methods to their situation, such as shift work or caring duties, rather than imposing yours.", "Follow up at two and six weeks, and record what stuck."],
+      "drills": ["Coach one person through a four-week programme with a weekly 30-minute call.", "Write a one-page guide from the lessons and test it on a second person."],
+      "mastery": "You can show two people who, after your coaching, still run a weekly review and complete their key tasks eight weeks later.",
+      "mistakes": ["Pushing your exact system on someone with a different life.", "Giving advice without having them measure first.", "Dropping the follow-up, which is where habits form."]
+    },
+    {
+      "id": "sustainable-system", "name": "A System That Survives Chaos", "tier": 5, "requires": ["energy-and-rhythm", "quarterly-planning", "delegation-and-automation"], "hours": 20,
+      "summary": "A mature system bends rather than breaks. It handles illness, travel and crises, and gets you back on track within days rather than months.",
+      "steps": ["Define a minimum viable routine of three habits, such as daily plan, weekly review and one protected block, for bad weeks.", "Write a recovery checklist for returning after disruption, including inbox triage and calendar reset.", "Stress-test by deliberately running the minimum routine for a week and noting what holds.", "Review the whole system yearly, removing tools and rules that no longer earn their place."],
+      "drills": ["Run the minimum routine for one full busy week and measure which commitments you still met.", "After a disruption, time how long recovery takes and aim to shorten it next time."],
+      "mastery": "You can show a year of use in which every disruption was recovered within three working days and priorities were met.",
+      "mistakes": ["Building a system so complex it collapses when you are ill.", "Abandoning everything after one chaotic week.", "Keeping tools out of habit rather than usefulness."]
+    }
+  ]
+}

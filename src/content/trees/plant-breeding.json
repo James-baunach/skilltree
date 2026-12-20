@@ -1,0 +1,101 @@
+{
+  "hobby": "plant-breeding",
+  "nodes": [
+    {
+      "id": "flower-anatomy", "name": "Flower Anatomy and Pollination", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the parts of a flower and how pollen travels, so you know exactly where to place your brush.",
+      "steps": ["Dissect a lily or tomato flower and identify the anther, filament, stigma, style and ovary.", "Learn the difference between self pollinating plants such as tomato and peas, and cross pollinating plants such as squash and many flowers.", "Check whether your plant has perfect flowers with both parts or separate male and female flowers.", "Watch the flower over a few days to see when the stigma is receptive and when pollen is shed."],
+      "drills": ["Draw and label 3 different flowers from your garden.", "Track a tomato flower for 5 days and note when it opens and when pollen is visible."],
+      "mastery": "You can label the parts of a flower on a fresh specimen and say whether it is self or cross pollinating.",
+      "mistakes": ["Not knowing which flower parts are male or female.", "Crossing at the wrong time when the stigma is not receptive.", "Using plants that are sterile hybrids."]
+    },
+    {
+      "id": "genetics-basics", "name": "Genetics for Breeders", "tier": 1, "requires": ["flower-anatomy"], "hours": 4,
+      "summary": "Understand dominant and recessive traits, F1 and F2 generations and why offspring do not look like their parents.",
+      "steps": ["Learn the terms: genotype, phenotype, dominant, recessive, heterozygous and homozygous.", "Work through a Mendel pea style cross on paper with a 3 to 1 ratio in the F2.", "Understand the difference between an F1 hybrid, which is uniform, and an open pollinated variety, which stays true.", "Learn why inbreeding can cause weak plants and why some crops need wide crossing."],
+      "drills": ["Solve 10 Punnett square problems for single trait crosses.", "Predict the F2 ratio for a two trait cross and check it against a textbook example."],
+      "mastery": "You can predict the F1 and F2 outcomes of a simple single gene cross and explain what a stable line is.",
+      "mistakes": ["Expecting the F1 to show every trait of both parents.", "Saving seed from F1 hybrids and expecting uniform plants.", "Ignoring that many traits come from several genes."]
+    },
+    {
+      "id": "first-cross", "name": "Your First Hand Pollination", "tier": 1, "requires": ["genetics-basics"], "hours": 6, "partyTrick": 20,
+      "summary": "Make a first deliberate cross on an easy plant such as a tomato or pea, using a small brush and a notebook.",
+      "steps": ["Pick a mother flower that has not yet opened and remove its anthers with fine tweezers before pollen is shed, called emasculation.", "Collect pollen from the chosen father plant on a clean brush or by tapping the anther cone onto a card.", "Brush the pollen onto the stigma of the mother flower, then cover it with a small paper or mesh bag.", "Tie a labelled tag to the flower with both parents' names and the date."],
+      "drills": ["Make 10 crosses on the same species and count how many set fruit.", "Clean your tools with alcohol between each cross to avoid stray pollen."],
+      "mastery": "You make 10 labelled crosses and get fruit from at least 5 of them.",
+      "mistakes": ["Leaving the flower open and letting insects add their own pollen.", "Emasculating too late, after self pollination has happened.", "Losing the label so you do not know the parents."]
+    },
+    {
+      "id": "records", "name": "Records and Labelling", "tier": 2, "requires": ["first-cross"], "hours": 4,
+      "summary": "Keep a clean breeding notebook or spreadsheet so every seed lot can be traced back to its parents.",
+      "steps": ["Give each parent plant a code and record the date, mother, father and number of flowers pollinated.", "Label every seed packet with the cross, the year and the generation such as F1 or F2.", "Keep photographs of parents and offspring at the same growth stage for later comparison.", "Back up your notebook so a spilled coffee does not wipe out years of work."],
+      "drills": ["Set up a record sheet with columns for cross, date, fruit set and seed count.", "Record 20 seedlings by trait notes and a photo each."],
+      "mastery": "You can trace every plant in your trial back to its parents using your records alone.",
+      "mistakes": ["Relying on memory for crosses.", "Using labels that fade in the sun.", "Mixing seed from different crosses in one envelope."]
+    },
+    {
+      "id": "seed-saving", "name": "Seed Harvesting and Storage", "tier": 2, "requires": ["first-cross"], "hours": 5,
+      "summary": "Collect, clean, dry and store your hybrid seed so it stays viable until the next season.",
+      "steps": ["Let fruit ripen fully, then ferment tomato seeds in water for 2 to 3 days to remove the gel coating, and rinse them.", "Dry seeds on a paper plate in a warm, shady place for a week, never on paper towels where they stick.", "Store seeds in labelled paper envelopes in a cool, dark, dry place, with silica gel in an airtight tin for long storage.", "Run a germination test on a sample of 10 seeds before sowing the full lot."],
+      "drills": ["Process seed from 5 crosses and test germination on 10 seeds each.", "Compare the germination of seeds stored in a tin and in an open envelope after 3 months."],
+      "mastery": "You store seed from each cross with a germination rate of 80 percent or higher.",
+      "mistakes": ["Storing damp seeds, which then rot or go mouldy.", "Skipping fermentation, which leaves germination inhibitors.", "Not testing germination before the main sowing."]
+    },
+    {
+      "id": "grow-out", "name": "Growing Out the F1 and F2", "tier": 2, "requires": ["seed-saving", "records"], "hours": 8,
+      "summary": "Grow offspring in good conditions so you can judge what the cross produced.",
+      "steps": ["Sow your F1 seed under identical conditions and compare it to both parents, with a few plants of each parent as a control.", "Check the F1 for uniformity: it should look the same if both parents were stable.", "Grow at least 100 plants of the F2 to see the full spread of traits.", "Isolate plants from other varieties by distance or bagging, so you only save seed from controlled crosses."],
+      "drills": ["Grow 10 F1 plants alongside both parents and score them on 5 traits.", "Plant a 60 plant F2 row and note the proportion of each trait."],
+      "mastery": "You can describe the F1 and F2 results and compare them with the ratio your genetics predicted.",
+      "mistakes": ["Growing too few F2 plants to see the variation.", "Letting open pollination contaminate your seed.", "Changing growing conditions between generations."]
+    },
+    {
+      "id": "selection", "name": "Selection and Breeding Goals", "tier": 3, "requires": ["grow-out"], "hours": 12,
+      "summary": "Choose clear goals and select the best plants each generation to move your line towards a target.",
+      "steps": ["Write down 3 breeding goals, such as flavour, disease resistance or flower colour, and decide how to score each.", "Make selections on a scorecard in the field at the right stage, such as taste tests at ripeness.", "Save seed from the top 5 to 10 percent of plants and discard the rest.", "Keep some weaker plants as a back up in case a trait only emerges later."],
+      "drills": ["Score 50 plants on a 1 to 5 scale for 3 traits and pick the top 5.", "Run a blind taste test with 3 friends and compare scores."],
+      "mastery": "You select from an F2 population against written goals and grow a F3 that shows clear improvement in at least one trait.",
+      "mistakes": ["Choosing only on looks and ignoring flavour or yield.", "Selecting on one trait and losing others.", "Changing goals each generation."]
+    },
+    {
+      "id": "backcross-disease", "name": "Backcrossing and Disease Traits", "tier": 3, "requires": ["selection"], "hours": 12,
+      "summary": "Move a single useful trait, such as a disease resistance gene, into a favourite variety by repeated backcrossing.",
+      "steps": ["Cross your donor plant carrying the trait with the recurrent parent you want to improve.", "Cross the best F1 back to the recurrent parent and select plants carrying the trait, repeating for 4 to 6 generations.", "Test for the trait by exposing seedlings to the disease in a controlled way, or use published resistance markers where available.", "Keep diseased material away from your main garden, and burn or bin infected plants."],
+      "drills": ["Plan a backcross scheme on paper and work out the expected percentage of recurrent genes after each cycle.", "Screen 30 seedlings for a trait and record the proportion that carry it."],
+      "mastery": "You plan and carry out two backcross generations and confirm that the target trait is present in the offspring.",
+      "mistakes": ["Skipping the screening step and assuming the trait is present.", "Spreading disease by working with infected plants.", "Losing track of the generation number."]
+    },
+    {
+      "id": "wide-crosses", "name": "Wide Crosses and Fertility Barriers", "tier": 3, "requires": ["selection"], "hours": 10,
+      "summary": "Attempt crosses between more distant relatives and learn how to overcome incompatibility.",
+      "steps": ["Research whether your two species can cross at all by checking ploidy and published hybrid records.", "Try crossing in both directions, because the mother and father roles can matter.", "Pollinate several flowers on several days, since success rates are often low.", "Use embryo rescue or bud pollination only if you have the right training or access to a lab."],
+      "drills": ["Attempt 30 pollinations across 3 days on a wide cross and record the fruit set.", "Cross back and forth with a known compatible pair and compare yield."],
+      "mastery": "You carry out a wide cross attempt with at least 30 pollinations and produce viable seed or understand and document why it failed.",
+      "mistakes": ["Trying crosses that are known to be impossible.", "Giving up after a handful of attempts.", "Not recording reciprocal crosses separately."]
+    },
+    {
+      "id": "stabilising", "name": "Stabilising a New Variety", "tier": 4, "requires": ["backcross-disease", "wide-crosses"], "hours": 25,
+      "summary": "Turn a promising selection into a uniform, true breeding variety over several generations.",
+      "steps": ["Self pollinate or inbreed your best selection for 5 to 7 generations, keeping the best plants each time.", "Grow at least 200 plants of the candidate line and cull any off types, those that do not match the description.", "Assess uniformity over at least two seasons and in two different sites.", "Write a variety description listing height, colour, shape and flowering time."],
+      "drills": ["Grow 100 plants per generation, culling to the 5 percent that match your ideotype.", "Compare your line against a commercial check variety for 3 traits."],
+      "mastery": "You grow a line over at least 3 seasons where 95 percent of plants match your written description.",
+      "mistakes": ["Calling a line stable after only two generations.", "Not keeping off types from entering the seed lot.", "Growing in only one season or place."]
+    },
+    {
+      "id": "trial-share", "name": "Trialling and Sharing", "tier": 4, "requires": ["stabilising"], "hours": 12,
+      "summary": "Test your new line with other growers and share it responsibly through a seed network.",
+      "steps": ["Send small seed lots to at least 5 other growers in different areas and ask them to score the same traits.", "Collect their results to see how your line performs in other climates.", "Pick a name and keep a clear record of its parents so nobody mistakes it for a commercial variety.", "Share seed through a seed library or a seed saving network and respect plant breeders' rights on named varieties."],
+      "drills": ["Send trial packets to 5 growers with a standard scoring sheet.", "Compile their scores in a table of 5 sites and 4 traits."],
+      "mastery": "You receive scored results from at least 5 growers and publish your line with a full description.",
+      "mistakes": ["Calling a cross by a protected variety name.", "Sending seed across borders without checking plant health rules.", "Failing to ask for honest feedback on weaknesses."]
+    },
+    {
+      "id": "breeder-master", "name": "Registered Breeder", "tier": 5, "requires": ["trial-share"], "hours": 40,
+      "summary": "Work at the standard of a serious amateur or small scale breeder, with registered or recognised varieties and a long term programme.",
+      "steps": ["Register a flower variety with a national registrar such as the RHS for dahlias, or list your vegetable with a recognised heritage seed group.", "Run a multi year programme with crosses planned from your records and tracked against targets.", "Study quantitative genetics and population breeding methods, such as recurrent selection, to improve whole populations.", "Write or present your methods to a breeders' society or at a seed event."],
+      "drills": ["Plan a 5 year breeding programme with crosses, targets and selection numbers per year.", "Prepare a variety application with description, photos and parentage."],
+      "mastery": "You have registered or formally released at least one variety, with documented parentage and trial results from several sites.",
+      "mistakes": ["Breeding without clear goals or records.", "Ignoring the rules on plant breeders' rights.", "Releasing a variety before it is genuinely stable."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "tangrams",
+  "nodes": [
+    {
+      "id": "know-the-pieces", "name": "Know the Seven Pieces", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn the five triangles, one square and one parallelogram, and how they relate in area and edge length.",
+      "steps": ["Lay out the set and name each piece: two large triangles, one medium triangle, two small triangles, one square and one parallelogram.", "Notice that every edge is a multiple of the small triangle's short side or its hypotenuse, so edges match in predictable ways.", "Rebuild the original square from the seven pieces by following a printed solution, then shuffle and do it from memory.", "Flip the parallelogram over and see that it is the only piece that gives a different shape when reflected."],
+      "drills": ["Rebuild the full square three times from the printed solution, then three times without looking.", "Place all seven pieces into a rectangle outline and record how long it takes."],
+      "mastery": "You can name every piece on sight and rebuild the starting square from memory in under three minutes.",
+      "mistakes": ["Forgetting the parallelogram can be flipped but others cannot change.", "Trying to force pieces by edges that do not match in length.", "Ignoring the area relationships between pieces."]
+    },
+    {
+      "id": "easy-silhouettes", "name": "Solve Easy Silhouettes", "tier": 1, "requires": ["know-the-pieces"], "hours": 2,
+      "summary": "Work through simple shapes such as the house, cat and boat, where outlines and sample solutions give you plenty of hints.",
+      "steps": ["Start with puzzles that show internal lines, so you copy the placements piece by piece.", "Move to outline-only puzzles and begin with the largest triangles, which anchor the shape.", "Note which angles are 45 and 90 degrees, since every tangram corner is a multiple of 45.", "Check each finished shape by running a finger along the border to confirm there are no gaps or overlaps."],
+      "drills": ["Solve ten beginner puzzles with internal lines shown, aiming for under two minutes each.", "Solve five outline-only beginner puzzles without turning to the solution page."],
+      "mastery": "You can solve five outline-only beginner silhouettes in a row, each in under three minutes, with no gaps or overlaps.",
+      "mistakes": ["Starting with small pieces and leaving large awkward gaps.", "Leaving pieces slightly overlapping on the outline.", "Checking the answer too early instead of rotating your attempt."]
+    },
+    {
+      "id": "angle-matching", "name": "Angle and Edge Matching", "tier": 1, "requires": ["easy-silhouettes"], "hours": 2,
+      "summary": "Read an outline by its corners and edges, deciding which piece must fill each angle before you place anything.",
+      "steps": ["Find the sharp 45-degree points in an outline, which only triangles and the parallelogram can fill.", "Identify right-angle corners that need the square or a triangle's right angle, and straight runs that fit large hypotenuses.", "Measure edge lengths using the small triangle's leg as one unit, so you know a long edge is a two-unit or three-unit run.", "Mark each placed piece's corner on your sketch so you can undo choices cleanly."],
+      "drills": ["Annotate ten outlines with the angle types at every corner before touching a piece.", "Build five shapes by placing the piece for the sharpest corner first each time."],
+      "mastery": "You can look at a new outline and correctly name the piece for at least three of its corners before you start placing.",
+      "mistakes": ["Treating corners as equal when some can only be filled by one piece.", "Not counting edge units, which hides which pieces fit a long side.", "Placing the square early where a triangle pair would fit better."]
+    },
+    {
+      "id": "medium-silhouettes", "name": "Medium Puzzles and Symmetry", "tier": 2, "requires": ["angle-matching"], "hours": 5,
+      "summary": "Solve outlines with fewer visual clues, using symmetry and piece groupings to cut down your options.",
+      "steps": ["Look for symmetry in the outline and test whether the solution can mirror across the same axis.", "Group pieces into compound shapes, such as two small triangles making a square or a medium triangle, and use them as single blocks.", "Place the largest pieces first and work towards the details at tips and corners.", "If stuck for five minutes, remove the last two pieces and try a different grouping."],
+      "drills": ["Solve fifteen medium puzzles, with a target of five minutes or less for each.", "Find two different ways to build the same square using different pieces, and note the groupings."],
+      "mastery": "You can solve ten unseen medium outline puzzles in a row, averaging under six minutes each.",
+      "mistakes": ["Searching randomly rather than reasoning about corners.", "Missing that two small triangles can swap with the square or medium triangle.", "Giving up early instead of undoing two pieces."]
+    },
+    {
+      "id": "piece-equivalences", "name": "Equivalences and Swaps", "tier": 2, "requires": ["know-the-pieces", "angle-matching"], "hours": 4,
+      "summary": "Learn which combinations of pieces can replace one another, a key tool for making progress when a solution is stuck.",
+      "steps": ["Show that two small triangles form the square, the medium triangle and the parallelogram, each by a different arrangement.", "Show that the medium triangle plus a small triangle plus the square can fill a large triangle's area in several ways.", "Practise swapping a compound block for another with the same outline and test whether the rest of the puzzle still fits.", "Write a quick reference of at least six equivalences you can recall."],
+      "drills": ["Construct each of the three shapes from two small triangles in under ten seconds.", "Take a solved puzzle and find at least two valid swaps that keep the outline unchanged."],
+      "mastery": "You can list six piece equivalences from memory and use at least two of them to fix a stuck puzzle.",
+      "mistakes": ["Assuming that equal area means equal outline.", "Swapping blocks without checking the border edges still align.", "Forgetting that the parallelogram is directional."]
+    },
+    {
+      "id": "convex-shapes", "name": "The 13 Convex Tangram Shapes", "tier": 2, "requires": ["medium-silhouettes"], "hours": 4,
+      "summary": "Explore the famous fact that exactly thirteen convex polygons can be built with all seven pieces, and find them yourself.",
+      "steps": ["Build the easy convex ones first: the square, the large rectangle and the large triangle.", "Build the trapezoids and the parallelograms by combining blocks you already know from earlier solutions.", "Identify the hexagons and other less obvious convex forms by trial, starting from the symmetric pieces.", "Record each solution in a sketchbook so you can show all thirteen in order."],
+      "drills": ["Find at least eight of the thirteen convex shapes without help from a book.", "Time yourself building all thirteen from your own recorded notes and aim to beat twenty minutes."],
+      "mastery": "You can build all thirteen convex shapes using the full set, each in under ninety seconds from your notes.",
+      "mistakes": ["Counting a non-convex shape with a dent as convex.", "Mistaking a mirror image for a different shape.", "Forgetting that every shape must use all seven pieces."]
+    },
+    {
+      "id": "hard-silhouettes", "name": "Hard Silhouettes and Thin Shapes", "tier": 3, "requires": ["medium-silhouettes", "piece-equivalences"], "hours": 10,
+      "summary": "Tackle spindly figures, animals with thin limbs and puzzles with hidden pieces, where outline reading becomes the main skill.",
+      "steps": ["Study the classic historical collections, then choose figures with long narrow limbs, which restrict where the large pieces can go.", "Identify which narrow parts can only take a single triangle or the parallelogram and place those first.", "Count how many pieces the outline can hold in each region and eliminate impossible placements.", "Keep a log of puzzles that took you over fifteen minutes and revisit them a week later."],
+      "drills": ["Solve twenty hard puzzles and log the time and key insight for each.", "Revisit three unsolved puzzles after a week and record whether the insight came faster."],
+      "mastery": "You can solve ten unseen hard silhouettes, each within fifteen minutes, without looking at a solution.",
+      "mistakes": ["Starting with the thinnest limb's neighbour instead of the thin limb itself.", "Using brute force random placing for longer than five minutes.", "Skipping a solution check that would teach a new trick."]
+    },
+    {
+      "id": "paradox-tangrams", "name": "Paradoxes and Missing Foot", "tier": 3, "requires": ["hard-silhouettes"], "hours": 6,
+      "summary": "Explore tangram paradoxes in which two nearly identical figures appear to use the same pieces, and explain where the area goes.",
+      "steps": ["Build the classic pair of monks or figures where one seems to lose a foot, and compare the pieces used.", "Measure each outline's perimeter and area in small-triangle units to see which differs.", "Describe the effect using the fact that tiny edge changes hide area differences in a long narrow outline.", "Create a simple pair of your own using a slightly shifted piece."],
+      "drills": ["Rebuild both versions of one paradox and write a one-paragraph explanation.", "Find a second paradox online or in a book and explain it to a friend in under two minutes."],
+      "mastery": "You can build a paradox pair and clearly explain where the missing area appears to go, using measured edge lengths.",
+      "mistakes": ["Assuming the pieces are altered between versions.", "Not counting the thin sliver along an edge.", "Explaining with hand-waving instead of measured units."]
+    },
+    {
+      "id": "speed-solving", "name": "Speed Solving", "tier": 3, "requires": ["hard-silhouettes", "convex-shapes"], "hours": 10,
+      "summary": "Train fast recognition, using a library of memorised templates so you assemble known sub-shapes automatically.",
+      "steps": ["Memorise at least fifteen common sub-shapes, such as the square from triangles or the long rectangle from the big pair.", "Practise moving pieces with both hands, picking up two at a time to place at once.", "Use a timer and a set of twenty mixed puzzles, recording your solving time for each over several sessions.", "Review the three slowest puzzles each session and identify which sub-shape you failed to recognise."],
+      "drills": ["Run a timed set of twenty medium puzzles each week for four weeks and chart your average.", "Build the thirteen convex shapes against a stopwatch, beating your previous total each session."],
+      "mastery": "You can solve a set of twenty unseen medium puzzles at an average of under ninety seconds each.",
+      "mistakes": ["Practising only puzzles you already know.", "Moving pieces one at a time with one hand.", "Ignoring accuracy and leaving tiny gaps in rushed solutions."]
+    },
+    {
+      "id": "design-your-own", "name": "Design Original Silhouettes", "tier": 4, "requires": ["speed-solving", "paradox-tangrams"], "hours": 15,
+      "summary": "Create original tangram figures, such as animals, letters and scenes, that have unique, solvable and pleasing solutions.",
+      "steps": ["Arrange the seven pieces into a figure you like, touching at edges so the outline is one connected shape.", "Trace the outline and test it on a solver who has not seen your arrangement.", "Check uniqueness by trying to find alternative solutions and refine the outline until only one remains, or note the extras.", "Draw clean final outlines on grid paper with a solution key and scale."],
+      "drills": ["Design twelve original figures in a month, each with a clean outline and solution key.", "Run three test solvers through your set and record their solving time and complaints."],
+      "mastery": "You have a set of at least twelve original silhouettes that test solvers can solve and that have a documented solution for each.",
+      "mistakes": ["Making figures with touching points that are not a real connection.", "Not testing on someone fresh.", "Designing shapes that are solvable only in unintended ways."]
+    },
+    {
+      "id": "compose-puzzle-book", "name": "Compose a Set or Book", "tier": 4, "requires": ["design-your-own"], "hours": 15,
+      "summary": "Curate your original silhouettes into a graded collection with consistent difficulty, clear layouts and printable outlines.",
+      "steps": ["Grade your puzzles by testing solve times across several solvers, then sort them into easy, medium and hard sets.", "Format clean outlines at one scale and add solution pages in a separate section of the book.", "Write a short introduction explaining the history of tangrams and how to use the set.", "Proofread the whole set by solving every puzzle yourself from the printed page."],
+      "drills": ["Solve every puzzle in your own draft book from print and fix any ambiguous outline.", "Share the first ten pages with five testers and revise based on their solve times."],
+      "mastery": "You have a printable or published collection of at least thirty graded puzzles with verified solutions, tested by at least five solvers.",
+      "mistakes": ["Grading by your own feeling instead of tested times.", "Using inconsistent scale between puzzles.", "Skipping a final proofread of the solution pages."]
+    },
+    {
+      "id": "teach-tangrams", "name": "Teach and Present Tangrams", "tier": 5, "requires": ["compose-puzzle-book", "speed-solving"], "hours": 20,
+      "summary": "Share the craft by running workshops, speaking about the maths and history, or competing and judging at puzzle events.",
+      "steps": ["Plan a forty-minute lesson linking tangrams to geometry, area and symmetry, with a graded set of puzzles for different ages.", "Run the session with at least ten participants and record which puzzles caused frustration or delight.", "Present at a puzzle gathering, school or library, showing the convex shapes and a paradox as a demonstration.", "Help organise a timed solving contest, writing the puzzle set and acting as judge."],
+      "drills": ["Teach three separate groups and revise your lesson plan after each one.", "Write and run a ten-puzzle timed contest with a clear scoring sheet."],
+      "mastery": "You have taught at least three groups and run one contest in which every puzzle was verified as solvable and fairly graded.",
+      "mistakes": ["Giving answers away too early to participants.", "Using puzzles of widely mixed difficulty in one round.", "Over-explaining the maths before people have played."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "digital-collage",
+  "nodes": [
+    {
+      "id": "software-and-canvas", "name": "Software & Canvas Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up an image editor such as Photoshop, Affinity Photo, Photopea or GIMP with a canvas that will not limit you later.",
+      "steps": ["Create a document at 3000 by 4000 pixels and 300 ppi so it can be printed or cropped without blur.", "Learn the layers panel: create, rename, reorder, group and hide layers.", "Use the move, marquee and lasso tools, plus the undo history, to experiment safely.", "Save a layered file in PSD or the app's native format, never only a flattened JPEG."],
+      "drills": ["Create 10 layers from different images, rename each, and group them into three folders.", "Save, close and reopen a layered file, then undo 20 steps without losing work."],
+      "mastery": "You can build a five layer document, rearrange it, and reopen it from a saved file with every layer intact.",
+      "mistakes": ["Working on a small canvas and enlarging later.", "Flattening layers too early.", "Leaving layers named 'Layer 14'."]
+    },
+    {
+      "id": "sourcing-images", "name": "Sourcing Images Legally", "tier": 1, "requires": ["software-and-canvas"], "hours": 3,
+      "summary": "Find high resolution material in public domain archives so your collages are free of copyright trouble.",
+      "steps": ["Search the Met Open Access, Library of Congress, Wikimedia Commons and the Internet Archive for public domain items.", "Check the licence label on each image, such as CC0 or Public Domain Mark, before downloading.", "Download the largest file available and keep a spreadsheet of source, date and licence.", "Build a folder of 50 images sorted by type, such as portraits, skies, textures and plants."],
+      "drills": ["Collect 50 usable images from at least three archives and log each licence.", "Find 10 high resolution texture scans, such as paper, stone or rust, in one hour."],
+      "mastery": "You have a library of at least 100 images with every source and licence recorded, and you can explain why each is safe to reuse.",
+      "mistakes": ["Pulling images from a search engine without checking the licence.", "Downloading small thumbnails.", "Not recording where an image came from."]
+    },
+    {
+      "id": "selection-and-cutouts", "name": "Selections & Cutouts", "tier": 1, "requires": ["software-and-canvas"], "hours": 5,
+      "summary": "Cut subjects cleanly from their backgrounds so they can be placed in any scene.",
+      "steps": ["Use the pen tool for hard edges like buildings and the quick selection or subject select for rough starts.", "Refine edges with the select and mask workspace, using a 1 to 2 pixel feather.", "Apply the selection as a layer mask rather than erasing so you can repaint edges later.", "Decontaminate colour fringes so a white halo does not show against dark backgrounds."],
+      "drills": ["Cut out 10 subjects, including at least two with hair or fur, using layer masks.", "Place each cutout on a dark and a light background to check for halos."],
+      "mastery": "Ten cutouts, viewed at 100 percent on both light and dark backgrounds, show no halos, jagged edges or missing details.",
+      "mistakes": ["Deleting pixels with the eraser, which cannot be undone later.", "Using a feather that is too large and blurs the subject.", "Ignoring colour fringing."]
+    },
+    {
+      "id": "layers-masks-blend", "name": "Layers, Masks & Blend Modes", "tier": 1, "requires": ["selection-and-cutouts"], "hours": 6, "partyTrick": 10,
+      "summary": "Combine images with masks, opacity and blend modes such as Multiply, Screen and Overlay to merge parts into one scene.",
+      "steps": ["Mask a texture over a photo and paint with a soft black brush to reveal what lies below.", "Compare Multiply, Screen, Overlay, Soft Light and Difference modes on one pair of layers.", "Lower opacity to 40 to 70 percent to let layers show through.", "Use clipping masks to restrict a texture to one subject."],
+      "drills": ["Blend a paper texture over 10 photos using three different modes each.", "Make a double exposure of a portrait and a forest in under 15 minutes."],
+      "mastery": "You can make a convincing double exposure with masks and blend modes, with no visible edges where images meet.",
+      "mistakes": ["Using Normal mode for every layer.", "Painting masks with hard brushes.", "Stacking too many textures so the image becomes mud."]
+    },
+    {
+      "id": "composition-and-balance", "name": "Composition & Visual Balance", "tier": 2, "requires": ["layers-masks-blend"], "hours": 10,
+      "summary": "Arrange elements with focal points, scale contrast and negative space so the eye knows where to go.",
+      "steps": ["Pick one focal element and place it near a third line, then use leading lines to direct attention.", "Vary scale sharply: put a tiny figure against a giant moon or an enormous hand.", "Balance heavy dark areas with lighter areas and leave at least 30 percent of the canvas calm.", "Squint or blur the image to check that the main shape still reads."],
+      "drills": ["Make five thumbnail layouts of the same four images before building any one at full size.", "Create three versions of a collage with different focal points and ask a friend which is strongest."],
+      "mastery": "In a blur test, viewers pick your intended focal point in at least 4 of 5 collages.",
+      "mistakes": ["Filling every part of the canvas.", "Giving all elements the same size.", "Skipping thumbnails."]
+    },
+    {
+      "id": "light-colour-matching", "name": "Matching Light & Colour", "tier": 2, "requires": ["layers-masks-blend"], "hours": 12,
+      "summary": "Make pieces from different photographs share one light direction, colour temperature and contrast so they feel like one world.",
+      "steps": ["Identify the light direction, hardness and colour in each source, noting where shadows fall.", "Use Curves and Color Balance adjustment layers clipped to each piece to match black points and white points.", "Paint soft shadows on a Multiply layer under cutouts so they sit on the ground.", "Add a unified colour grade at the top using a gradient map or Color Lookup."],
+      "drills": ["Drop three differently lit subjects into one scene and match them in 45 minutes.", "Paint contact shadows for 10 cutouts, checking that each shadow follows the same light direction."],
+      "mastery": "A scene built from five source images shows a single believable light direction, with no piece looking pasted on.",
+      "mistakes": ["Mixing warm and cool light without reason.", "Skipping shadows under objects.", "Matching only brightness and ignoring colour."]
+    },
+    {
+      "id": "texture-and-paper", "name": "Texture, Grain & Paper Effects", "tier": 2, "requires": ["layers-masks-blend"], "hours": 8,
+      "summary": "Add torn edges, halftones, film grain and paper fibre so digital work feels as tactile as scissors and glue.",
+      "steps": ["Scan or photograph real torn paper, then use it as a mask for torn edges on cutouts.", "Convert a photo to halftone dots using a bitmap conversion at 45 degrees and 60 lines per inch.", "Add 3 to 8 percent monochrome noise or a film grain layer over the whole piece.", "Use a drop shadow with low opacity and slight blur to lift layers off the page."],
+      "drills": ["Make 10 torn paper edges from scans and save them as a reusable brush or mask set.", "Create a halftone version of one portrait and compare it to the original at print size."],
+      "mastery": "You make a collage that looks like physical paper cut-outs, with edges, shadows and grain that survive a 100 percent zoom.",
+      "mistakes": ["Using a heavy drop shadow that looks fake.", "Over-applying noise until the image is dirty.", "Using one torn edge repeatedly so patterns are obvious."]
+    },
+    {
+      "id": "concept-and-surrealism", "name": "Concept & Surreal Storytelling", "tier": 3, "requires": ["composition-and-balance", "light-colour-matching"], "hours": 16,
+      "summary": "Develop a clear idea behind each piece, using juxtaposition, metaphor and scale so the image says something.",
+      "steps": ["Write one sentence describing what the image means before collecting material.", "Pair unlike things deliberately, such as an anatomical heart with a birdcage, and look for a shared shape.", "Use scale shifts, repeated forms and impossible architecture to build dream logic.", "Review your sketch against the sentence and cut every element that does not serve it."],
+      "drills": ["Make five collages from five single sentence concepts, each in under 90 minutes.", "Rebuild one old collage with half as many elements and compare the result."],
+      "mastery": "Viewers can state the concept of your piece, in their own words, without being told what it is, in at least 3 of 5 tests.",
+      "mistakes": ["Adding random odd objects with no link.", "Over-complicating with too many ideas.", "Not writing the concept first."]
+    },
+    {
+      "id": "typography-in-collage", "name": "Type & Text in Collage", "tier": 3, "requires": ["composition-and-balance", "texture-and-paper"], "hours": 10,
+      "summary": "Integrate lettering, cut-out headlines and text blocks so the words are part of the image.",
+      "steps": ["Pick one or two typefaces and a hierarchy of sizes, and keep the contrast between them clear.", "Build ransom-note headlines from mixed scanned letters, aligning baselines loosely but not randomly.", "Wrap or warp text with the Warp tool or Perspective to fit on surfaces within the scene.", "Check legibility at thumbnail size, since poster and cover work is seen small."],
+      "drills": ["Design a poster with a three-level text hierarchy using only collaged letters for the headline.", "Make a 6 word ransom headline and test its legibility at 300 pixels wide."],
+      "mastery": "A poster collage reads clearly at 300 pixels wide, with the headline legible and not fighting the image.",
+      "mistakes": ["Using too many typefaces.", "Placing text over busy areas without a mask or shape behind it.", "Making text too small to read."]
+    },
+    {
+      "id": "print-and-colour-management", "name": "Print & Colour Management", "tier": 3, "requires": ["light-colour-matching"], "hours": 8,
+      "summary": "Prepare files for print so the physical piece matches the screen.",
+      "steps": ["Work in a wide gamut space like Adobe RGB or ProPhoto, and soft proof against the printer's ICC profile.", "Resize to final size at 300 ppi with sharpening for the paper type, using bicubic sharper.", "Order a small test print on matte and on gloss, and compare against the screen under daylight.", "Save a print-ready TIFF or high quality JPEG with the correct profile embedded."],
+      "drills": ["Soft proof three collages and note which colours go out of gamut and need adjustment.", "Print the same file on two papers and write down three differences you see."],
+      "mastery": "Your test print matches the screen closely enough that you only need one correction round before a final print.",
+      "mistakes": ["Judging colour on a dim, unprofiled screen.", "Printing at 72 ppi.", "Skipping test prints before ordering a large run."]
+    },
+    {
+      "id": "series-and-style", "name": "Series & Personal Style", "tier": 4, "requires": ["concept-and-surrealism", "typography-in-collage"], "hours": 40,
+      "summary": "Build a cohesive body of work with a recognisable palette, subject matter and technique that makes your collages identifiable at a glance.",
+      "steps": ["Pick a theme and a limited palette of five colours, then make 10 collages that explore it.", "Record your recurring choices, such as materials, scale shifts and grain, in a style sheet.", "Review the series side by side and cut the weakest third.", "Photograph or export a consistent set of presentation images for portfolio use."],
+      "drills": ["Complete a 12 piece series in six weeks, one piece every 3 to 4 days.", "Ask five viewers to pick which work is yours from a lineup of unlabelled collages."],
+      "mastery": "A stranger shown three of your pieces can identify a fourth as yours, and you have a series of at least 10 coherent works.",
+      "mistakes": ["Changing style every piece so nothing coheres.", "Keeping weak pieces to pad the series.", "Not documenting the series for portfolios."]
+    },
+    {
+      "id": "exhibit-and-publish", "name": "Exhibiting & Publishing", "tier": 5, "requires": ["series-and-style", "print-and-colour-management"], "hours": 50, "partyTrick": 30,
+      "summary": "Show your collages in print, in a zine, online or on a gallery wall, and handle licensing, pricing and feedback.",
+      "steps": ["Edit a portfolio of 12 pieces and write a short artist statement of under 150 words.", "Print a zine or book through a print-on-demand service and sell or trade copies.", "Submit to open calls, local galleries or magazines, tracking each submission in a sheet.", "Document licence details for every source image and keep them ready if a buyer asks."],
+      "drills": ["Submit your work to five open calls or shows within one month.", "Produce a 16 page zine, proof it twice, and print at least 20 copies."],
+      "mastery": "Your work has appeared in at least one public show, publication or sold print run, and you have licence records for all source images.",
+      "mistakes": ["Selling prints made from unlicensed images.", "Sending submissions with no statement or poor image files.", "Taking one rejection as a verdict on the work."]
+    }
+  ]
+}

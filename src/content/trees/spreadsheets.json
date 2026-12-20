@@ -1,0 +1,149 @@
+{
+  "hobby": "spreadsheets",
+  "nodes": [
+    {
+      "id": "grid-navigation", "name": "Grid, Cells & Navigation", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Move around quickly and understand rows, columns, cells, ranges and sheets before writing a formula.",
+      "steps": ["Learn the keyboard shortcuts: Ctrl+arrow to jump to data edges, Ctrl+Shift+arrow to select, and Ctrl+Home to return.", "Practise selecting ranges such as A1:D20 and whole columns with the keyboard only.", "Enter text, numbers and dates and notice how each is aligned and stored.", "Freeze the top row and use multiple sheets in one workbook."],
+      "drills": ["Navigate a 5,000 row sheet to the last cell and back 10 times without using the mouse.", "Enter 20 dates in different formats and check how the sheet reads each one."],
+      "mastery": "You can jump to the end of any data block, select it and freeze its header row using only the keyboard in under 10 seconds.",
+      "mistakes": ["Scrolling with the mouse in big sheets.", "Typing numbers as text so formulas ignore them.", "Merging cells in a data table and breaking sorting."]
+    },
+    {
+      "id": "basic-formulas", "name": "Formulas & References", "tier": 1, "requires": ["grid-navigation"], "hours": 4,
+      "summary": "Write formulas that calculate, and understand relative and absolute cell references.",
+      "steps": ["Start formulas with an equals sign, then use SUM, AVERAGE, MIN, MAX and COUNT on ranges.", "Copy a formula down a column and watch the relative references shift.", "Lock a reference with dollar signs, such as $B$1, and press F4 to cycle the styles.", "Use the order of operations and parentheses to control calculation."],
+      "drills": ["Build a multiplication table with one formula copied across 10 by 10 cells using mixed references.", "Calculate a 5 item invoice with tax held in a single locked cell."],
+      "mastery": "You can build a 10 by 10 multiplication table from one formula using mixed references without any manual edits.",
+      "mistakes": ["Typing numbers into formulas instead of referencing cells.", "Forgetting to lock a reference so it drifts when copied.", "Mixing up the range ends and missing a row."]
+    },
+    {
+      "id": "formatting-clean", "name": "Formatting & Clean Layout", "tier": 1, "requires": ["grid-navigation"], "hours": 3,
+      "summary": "Make sheets readable using number formats, alignment, borders and consistent styles.",
+      "steps": ["Apply number, currency, percentage and date formats, remembering that a format changes display, not the value.", "Use bold headers, light borders and consistent column widths to guide the eye.", "Keep inputs, calculations and outputs visually separate with colour and labelled sections.", "Convert a plain range to a table so styles and filters expand with new rows."],
+      "drills": ["Reformat a messy exported sheet into a clean report in 20 minutes.", "Apply a consistent style to 3 sheets and compare their readability with a friend."],
+      "mastery": "A colleague can find the inputs and the results in your sheet within 30 seconds without being told where to look.",
+      "mistakes": ["Using too many colours with no meaning.", "Rounding with a format and then summing hidden decimals.", "Putting notes and totals inside the data range."]
+    },
+    {
+      "id": "sort-filter", "name": "Sorting, Filtering & Data Hygiene", "tier": 1, "requires": ["basic-formulas"], "hours": 3,
+      "summary": "Order and filter data safely and clean the typical mess in real exports.",
+      "steps": ["Turn on filters and sort by one column, then by several levels.", "Use TRIM, CLEAN, UPPER, PROPER and Find and Replace to fix spacing and case.", "Use Remove Duplicates carefully, after copying the sheet as a backup.", "Split combined text with Text to Columns or the TEXTSPLIT function."],
+      "drills": ["Clean a 500 row contact list with inconsistent spaces and case in 15 minutes.", "Sort a table with a multi-level key and verify that no row was split."],
+      "mastery": "You can clean a messy 500 row list, with duplicates removed and consistent casing, with every row intact.",
+      "mistakes": ["Sorting only one column and scrambling row data.", "Removing duplicates with no backup.", "Leaving blank rows that break the data range."]
+    },
+    {
+      "id": "logic-text-date", "name": "IF, Text & Date Functions", "tier": 2, "requires": ["basic-formulas", "sort-filter"], "hours": 6,
+      "summary": "Make formulas that decide, assemble text and calculate with dates.",
+      "steps": ["Write IF with nested conditions, and combine tests with AND and OR.", "Use SUMIF, COUNTIF and AVERAGEIF, then their multi-criteria versions SUMIFS and COUNTIFS.", "Use LEFT, MID, RIGHT, FIND, LEN and TEXT to pull apart and rebuild strings.", "Use TODAY, EDATE, EOMONTH, DATEDIF and NETWORKDAYS to work out deadlines."],
+      "drills": ["Grade 30 scores into A to F bands with IFS in a single formula.", "Compute due dates 30 working days out for 20 invoices, skipping weekends."],
+      "mastery": "You can build a single formula that returns a status label from three conditions and a working-day deadline correctly on 20 rows.",
+      "mistakes": ["Nesting IF seven deep when IFS or a lookup is simpler.", "Using text dates that cannot be calculated.", "Forgetting that COUNTIF criteria with operators need quotes."]
+    },
+    {
+      "id": "lookup-functions", "name": "Lookups: XLOOKUP, INDEX & MATCH", "tier": 2, "requires": ["logic-text-date"], "hours": 6,
+      "summary": "Pull data from one table into another, the single most useful spreadsheet skill.",
+      "steps": ["Use XLOOKUP with a lookup value, lookup array and return array, plus the if-not-found argument.", "Learn VLOOKUP's exact match flag FALSE and its limit of looking only to the right.", "Combine INDEX and MATCH to look left and in two dimensions.", "Handle errors with IFERROR or IFNA, and make sure the keys match exactly in type and spaces."],
+      "drills": ["Join a 200 row orders sheet to a product price table, and check that all rows return a value.", "Build a two-way lookup of month by region with INDEX and MATCH."],
+      "mastery": "You can join two tables on a key, handle missing matches with a clear label and prove no row returns a wrong match.",
+      "mistakes": ["Using approximate match by accident in VLOOKUP.", "Keys that look equal but have trailing spaces or number-as-text.", "Wrapping every error in IFERROR and hiding real problems."]
+    },
+    {
+      "id": "charts-basics", "name": "Charts That Tell the Truth", "tier": 2, "requires": ["formatting-clean", "basic-formulas"], "hours": 5,
+      "summary": "Choose the right chart for the data and make it honest and legible.",
+      "steps": ["Pick a column chart for comparison, a line for trends over time, and a scatter for relationships.", "Start bar axes at zero, label axes and use a chart title that states the finding.", "Remove gridline clutter and use one accent colour with grey for context.", "Link chart ranges to a table so it updates when you add rows."],
+      "drills": ["Turn one dataset into 3 chart types and decide which one answers the question best.", "Rebuild a cluttered default chart with a clear title, 2 colours and direct labels."],
+      "mastery": "A stranger can state the chart's main finding in one sentence within 10 seconds of looking.",
+      "mistakes": ["Using 3D or pie charts with many slices.", "Truncating a bar chart axis to exaggerate differences.", "Leaving default titles like Series1 or Chart Title."]
+    },
+    {
+      "id": "pivot-tables", "name": "Pivot Tables", "tier": 3, "requires": ["lookup-functions", "sort-filter"], "hours": 8,
+      "summary": "Summarise thousands of rows into a clear table by dragging fields, with no formulas needed.",
+      "steps": ["Format the source as a table with one header row and no blanks or merged cells.", "Insert a pivot table and place fields in Rows, Columns, Values and Filters.", "Change value settings to Sum, Count, Average or percent of total, and group dates by month or year.", "Add slicers and a timeline, and refresh the pivot after the source changes."],
+      "drills": ["Summarise a 5,000 row sales sheet by region and month in under 5 minutes.", "Build 3 pivots from the same data answering 3 different questions."],
+      "mastery": "You can answer an unseen business question from a 5,000 row table with a pivot and a chart in under 10 minutes.",
+      "mistakes": ["Source data with blank rows or merged headers.", "Forgetting to refresh after the data changes.", "Counting text fields when you meant to sum numbers."]
+    },
+    {
+      "id": "conditional-validation", "name": "Conditional Formatting & Data Validation", "tier": 3, "requires": ["logic-text-date", "formatting-clean"], "hours": 5,
+      "summary": "Highlight what matters automatically and stop bad data at the door.",
+      "steps": ["Apply conditional formatting with colour scales, data bars and custom formula rules such as =$C2<TODAY().", "Create drop-down lists with data validation, linked to a named range.", "Use validation rules to restrict numbers, dates or text length, with a clear error message.", "Add dependent drop-downs using INDIRECT or FILTER."],
+      "drills": ["Build a task tracker where overdue rows turn red and status is a drop-down.", "Create a country to city dependent drop-down pair."],
+      "mastery": "You can build an entry form where bad data is rejected and overdue rows highlight automatically, tested with 10 deliberate errors.",
+      "mistakes": ["Relative references in the rule formula that point to the wrong row.", "Validation that users bypass by pasting.", "Colour rules so many that nothing stands out."]
+    },
+    {
+      "id": "named-ranges-structure", "name": "Model Structure & Named Ranges", "tier": 3, "requires": ["lookup-functions", "formatting-clean"], "hours": 6,
+      "summary": "Build workbooks that other people can understand, audit and extend.",
+      "steps": ["Separate sheets into Inputs, Calculations and Outputs, and put every assumption in one place.", "Use named ranges and structured table references so formulas read like sentences.", "Avoid hard-coded numbers inside formulas, and add check cells that flag when totals do not tie.", "Document the workbook with a front sheet covering purpose, author, version and instructions."],
+      "drills": ["Refactor a messy workbook so every constant lives in a labelled input cell.", "Add 3 reconciliation checks that turn red if totals differ."],
+      "mastery": "Someone new can change an assumption and get the right result, and your checks catch an injected error.",
+      "mistakes": ["Hard-coding numbers inside formulas.", "Hiding calculations on random sheets.", "Having no checks and discovering errors only from the output."]
+    },
+    {
+      "id": "array-dynamic", "name": "Dynamic Arrays & Modern Functions", "tier": 4, "requires": ["pivot-tables", "named-ranges-structure"], "hours": 12,
+      "summary": "Use FILTER, SORT, UNIQUE, SEQUENCE and LET to build formulas that spill and adapt.",
+      "steps": ["Use UNIQUE and SORT to build a live list of distinct customers.", "Use FILTER to return all rows matching conditions, and combine conditions with multiplication for AND.", "Use LET to name intermediate values and LAMBDA to create reusable functions.", "Use MAP, REDUCE and SCAN, or SUMPRODUCT, for calculations across arrays."],
+      "drills": ["Replace a pivot with a formula-driven dynamic summary and compare results.", "Write a LAMBDA to compute a custom metric and call it in 5 places."],
+      "mastery": "You can build a dashboard table of top 10 customers by sales that updates automatically when 100 new rows are pasted in.",
+      "mistakes": ["Blocking a spill range with stray data.", "Writing one huge unreadable formula instead of using LET.", "Using older array formulas in tools that do not support them."]
+    },
+    {
+      "id": "power-query", "name": "Power Query & Importing Data", "tier": 4, "requires": ["pivot-tables", "sort-filter"], "hours": 14,
+      "summary": "Import, clean and reshape data from files and databases with a repeatable, recorded process.",
+      "steps": ["Load a CSV or folder of files into Power Query, or use IMPORTRANGE in Google Sheets.", "Apply steps: promote headers, change types, remove columns, split, unpivot and merge queries.", "Append monthly files from a folder so new data loads automatically.", "Load the result to a table or data model and refresh with one click."],
+      "drills": ["Combine 12 monthly CSVs into one table and refresh with a new file added.", "Unpivot a wide report into a tidy table in 10 minutes."],
+      "mastery": "You can drop a new file into a folder and refresh to produce an updated clean table with zero manual steps.",
+      "mistakes": ["Letting data types auto-detect wrongly.", "Cleaning by hand and losing the repeatable process.", "Hard-coding file paths on one machine."]
+    },
+    {
+      "id": "dashboard-build", "name": "Build an Interactive Dashboard", "tier": 4, "requires": ["array-dynamic", "charts-basics", "conditional-validation"], "hours": 14, "partyTrick": 10,
+      "summary": "Combine KPIs, charts, slicers and drop-downs into one screen that updates itself.",
+      "steps": ["Define 4 to 6 key questions and the metrics that answer them before drawing anything.", "Create a clean data and calculation layer, then link tiles and charts to it.", "Add slicers or drop-downs to filter by region, time or product and test every combination.", "Lock formulas, protect the sheet and keep the inputs editable."],
+      "drills": ["Build a one-page sales dashboard with 5 KPIs, 3 charts and 2 slicers.", "Test the dashboard with 5 different filters and check that totals reconcile."],
+      "mastery": "A manager can use your dashboard with no instructions to answer 3 questions, and every number ties to the source.",
+      "mistakes": ["Too many charts competing for attention.", "Charts linked directly to messy raw data.", "Unprotected formulas that users overwrite."]
+    },
+    {
+      "id": "financial-modelling", "name": "Financial & Scenario Modelling", "tier": 4, "requires": ["named-ranges-structure", "lookup-functions"], "hours": 14,
+      "summary": "Model money over time: loans, budgets, forecasts and what-if scenarios.",
+      "steps": ["Use PMT, NPV, IRR and FV to model loans and investments, checking signs on cash flow.", "Build a 12 month budget with scenario switches for best, base and worst cases.", "Use Goal Seek and Data Tables for sensitivity analysis.", "Add checks so the balance and totals always reconcile."],
+      "drills": ["Build a mortgage schedule and verify it against a bank calculator to the nearest cent.", "Run a sensitivity table of profit versus price and volume."],
+      "mastery": "Your three-scenario model switches with one cell, reconciles in every scenario and matches a trusted calculator.",
+      "mistakes": ["Mixing monthly and annual rates.", "Wrong sign convention on cash flow.", "Hard-coded assumptions buried in formulas."]
+    },
+    {
+      "id": "macros-scripts", "name": "Automation with Macros & Apps Script", "tier": 4, "requires": ["array-dynamic", "named-ranges-structure"], "hours": 16,
+      "summary": "Automate repetitive tasks with VBA, Office Scripts or Google Apps Script.",
+      "steps": ["Record a macro and read the code it generates, then clean it of select and activate calls.", "Write a loop that processes each row and uses variables and error handling.", "Add buttons that run macros, and write functions that other formulas can call.", "Keep backups and sign off by testing on a copy before running on real data."],
+      "drills": ["Automate a 10 step weekly report that currently takes you 30 minutes.", "Write a macro that splits a sheet into one file per region."],
+      "mastery": "Your macro runs a weekly task in under 1 minute that used to take 30, handles an empty input without crashing and works on a copy first.",
+      "mistakes": ["Running new macros on the only copy of the data.", "Recorded code that depends on the active cell.", "No error handling when a file is missing."]
+    },
+    {
+      "id": "formula-debugging", "name": "Auditing & Debugging Workbooks", "tier": 4, "requires": ["named-ranges-structure", "lookup-functions"], "hours": 8,
+      "summary": "Find and fix errors in other people's spreadsheets quickly and systematically.",
+      "steps": ["Use Trace Precedents, Trace Dependents and Evaluate Formula to follow a calculation.", "Check for mixed formulas in a row with Go To Special and the inconsistent formula indicator.", "Test with extreme and zero inputs and compare totals with an independent calculation.", "Write up each error found with its cell, cause and fix."],
+      "drills": ["Find 5 planted errors in a test workbook in under 30 minutes.", "Review a colleague's model and produce a one-page error log."],
+      "mastery": "You find at least 4 of 5 planted errors in a 10 sheet workbook within 30 minutes and explain each fix.",
+      "mistakes": ["Trusting totals without cross-checks.", "Fixing the symptom in the output cell and not the source.", "Ignoring numbers stored as text."]
+    },
+    {
+      "id": "enterprise-templates", "name": "Design Tools for Other People", "tier": 5, "requires": ["dashboard-build", "formula-debugging", "macros-scripts"], "hours": 25,
+      "summary": "Build robust templates and tools for a team that others can use without breaking.",
+      "steps": ["Interview users about tasks and errors, then design simple input screens that guide them.", "Lock formula cells, validate every input and add a clear instructions tab.", "Version the file, keep a change log and test with users who did not build it.", "Provide training and a feedback route, then retire old versions."],
+      "drills": ["Observe 3 users on your tool and note every point they hesitate.", "Run a 15 minute training session and measure error rate before and after."],
+      "mastery": "A team of 5 uses your tool for a month with no formula breakage and a measurable time saving.",
+      "mistakes": ["Designing for yourself and not the user.", "No version control, so teams edit different copies.", "Leaving the whole sheet unlocked."]
+    },
+    {
+      "id": "teach-spreadsheets", "name": "Teach & Certify", "tier": 5, "requires": ["dashboard-build", "financial-modelling"], "hours": 20,
+      "summary": "Prove and pass on your skills through certification, workshops and clear written guides.",
+      "steps": ["Prepare for a recognised credential such as Microsoft Office Specialist Excel Expert or a Google Sheets certificate.", "Run a 2 hour workshop on one topic, such as lookups or pivots, with a take-home exercise.", "Write a short cheat-sheet and a worked example for each function you teach.", "Review learners' work and give specific, actionable feedback."],
+      "drills": ["Take a timed practice exam and score above 80 percent.", "Teach a function to a colleague and have them use it correctly the next day."],
+      "mastery": "You pass a recognised spreadsheet certification or lead a workshop after which 80 percent of attendees complete the exercise on their own.",
+      "mistakes": ["Teaching every function at once.", "Showing only the finished answer and not the thinking.", "Skipping real-world examples from the learner's own job."]
+    }
+  ]
+}

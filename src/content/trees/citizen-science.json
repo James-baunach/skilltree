@@ -1,0 +1,117 @@
+{
+  "hobby": "citizen-science",
+  "nodes": [
+    {
+      "id": "choose-a-project", "name": "Choose a Project That Fits You", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Find a real research project whose tasks match your time, location and interests, so you keep contributing instead of dropping out.",
+      "steps": ["Browse SciStarter, Zooniverse and iNaturalist and list five projects whose subjects, such as birds, galaxies or insects, interest you.", "Check each project's time needs, whether it is online or outdoors, and whether it asks for training or a tool.", "Read the project's about page to see which research question your data answers and who will use it.", "Sign up for one project and write down a weekly goal that fits your schedule."],
+      "drills": ["Compare five projects in a table covering time per session, skills needed and data use.", "Complete one 20 minute trial task on each of two projects and pick the better fit."],
+      "mastery": "You can name the research question of your chosen project and commit to a weekly goal you meet for four weeks.",
+      "mistakes": ["Joining many projects and finishing none.", "Choosing a project with no clear research purpose.", "Ignoring tasks that need equipment you do not own.", "Skipping the project's tutorial and making errors."]
+    },
+    {
+      "id": "online-classification", "name": "Online Classification Tasks", "tier": 1, "requires": ["choose-a-project"], "hours": 4, "partyTrick": 5,
+      "summary": "Classify images of galaxies, animals or historical documents on platforms like Zooniverse, where many volunteers' answers are combined for accuracy.",
+      "steps": ["Complete the tutorial for a Zooniverse project, then classify images slowly at first, checking the field guide for each choice.", "Use the Talk forum to ask scientists and other volunteers about an odd image rather than guessing.", "Aim for consistency, since the project compares your answers with those of other volunteers.", "Take a break every 30 minutes, because tired volunteers make more errors."],
+      "drills": ["Classify 100 images in your first week and review the ones you found hard on the project's forum.", "Complete a session of 50 classifications in under 30 minutes without losing accuracy."],
+      "mastery": "You can classify 100 images with a consistent agreement rate above 90 percent against the project's expert checks.",
+      "mistakes": ["Rushing to raise your count and lowering quality.", "Guessing instead of choosing the unsure option.", "Skipping the tutorial and field guide.", "Ignoring feedback shown by the project."]
+    },
+    {
+      "id": "observation-basics", "name": "Observation, Notes and Photos", "tier": 1, "requires": ["choose-a-project"], "hours": 4,
+      "summary": "Record what you see in a careful, repeatable way, the base skill behind every field-based citizen science project.",
+      "steps": ["Carry a notebook or phone app and record date, time, place, weather and what you saw for every observation.", "Take clear photos with a scale reference such as a coin, from two angles, and include the surroundings.", "Write down only what you saw, separating observations from guesses and noting how sure you are.", "Use location services or a GPS app to record coordinates with accuracy of 10 metres or better."],
+      "drills": ["Log 20 observations in a week, each with date, time, place and photos.", "Re-read your records after a week and mark every missing detail, then fix your habit."],
+      "mastery": "You can produce 20 observations in a row that include date, place, weather and a clear photo, with no missing fields.",
+      "mistakes": ["Recording only unusual sightings and skipping the common ones.", "Leaving out the date or location.", "Taking blurry photos from too far away.", "Entering guesses as certain facts."]
+    },
+    {
+      "id": "inaturalist-and-ebird", "name": "iNaturalist and eBird Logging", "tier": 2, "requires": ["observation-basics"], "hours": 8,
+      "summary": "Submit wildlife observations to iNaturalist and complete bird checklists on eBird, the two largest open biodiversity datasets in the world.",
+      "steps": ["Upload each observation to iNaturalist with at least one clear photo, the date and a precise location, then suggest a species ID.", "Use eBird's complete checklist format, recording every bird you identify and the time and distance you spent.", "Respond to identifications from the community, learning why they agree or disagree with your first guess.", "Mark observations of captive or planted organisms correctly so they do not enter wild records."],
+      "drills": ["Upload 30 iNaturalist observations and aim for 20 reaching Research Grade.", "Submit 10 eBird complete checklists of at least 20 minutes each."],
+      "mastery": "You can submit 30 observations where at least two thirds reach Research Grade and 10 complete eBird checklists.",
+      "mistakes": ["Submitting incomplete eBird checklists as complete.", "Posting a photo with no location.", "Ignoring corrections from other users.", "Disturbing nests or animals to get a better photo."]
+    },
+    {
+      "id": "species-identification", "name": "Identifying Species", "tier": 2, "requires": ["observation-basics"], "hours": 12,
+      "summary": "Use field guides and key features to name the plants, insects or birds in your area, which makes your records much more valuable.",
+      "steps": ["Choose one group, such as common garden birds or wildflowers, and learn its 20 most frequent species by sight and sound.", "Use a field guide or app such as Merlin Bird ID or Seek to narrow candidates, then check them against key features.", "Note the size, colour, shape, habitat and behaviour, and keep a list of look-alike pairs with their differences.", "Verify uncertain IDs with a local expert group or forum and record the final answer."],
+      "drills": ["Learn 20 species, then quiz yourself with photos until you score 18 of 20.", "Identify 15 look-alike pairs and write one distinguishing feature for each."],
+      "mastery": "You can correctly name 18 of 20 common local species from photos, with a distinguishing feature for each.",
+      "mistakes": ["Relying on a single app without checking features.", "Naming a species by colour alone.", "Skipping habitat, which helps rule species out.", "Treating an uncertain ID as confirmed."]
+    },
+    {
+      "id": "data-quality", "name": "Data Quality and Protocols", "tier": 2, "requires": ["online-classification", "observation-basics"], "hours": 6,
+      "summary": "Follow a project's protocol exactly so your data can be combined with that of thousands of other people.",
+      "steps": ["Read the protocol document before you start, noting the exact survey time, area, method and units the project asks for.", "Use the same route, time of day and effort every visit, so counts from different days can be fairly compared.", "Record zeros as well as presences, writing down surveys where you found nothing.", "Check each entry for typos, odd dates and impossible numbers before you submit."],
+      "drills": ["Complete 5 repeated surveys of the same route at the same time, with identical effort.", "Review 20 old entries and fix every error you can find."],
+      "mastery": "You can complete 5 repeat surveys with identical methods and submit data with no errors flagged by the project.",
+      "mistakes": ["Changing the route or time between visits.", "Only reporting when you see something.", "Rounding counts to neat numbers.", "Skipping the protocol because the task seems obvious."]
+    },
+    {
+      "id": "ethics-and-safety", "name": "Field Safety, Ethics and Privacy", "tier": 2, "requires": ["choose-a-project"], "hours": 4,
+      "summary": "Keep yourself, wildlife and other people safe while collecting data, and handle location and personal information responsibly.",
+      "steps": ["Tell someone your route and return time before any field outing, and carry water, a charged phone and a first aid kit.", "Keep your distance from nests, dens and rare plants, and never handle or move animals unless the protocol says how.", "Hide exact locations of sensitive species such as nesting raptors or rare orchids by using the obscure-location setting in the app.", "Photograph people only with permission and avoid including faces, house numbers or number plates in uploaded images."],
+      "drills": ["Write a safety plan for your next field outing covering route, weather, hazards and a check-in time.", "Review 20 of your uploaded photos and remove or blur anything that shows people or private property."],
+      "mastery": "You can write a safety and ethics plan for a field survey that covers sensitive species, privacy and a check-in contact.",
+      "mistakes": ["Posting the exact location of a rare nest.", "Going alone into remote ground without telling anyone.", "Entering private land for a better view.", "Uploading photos with people or number plates visible."]
+    },
+    {
+      "id": "water-and-air-monitoring", "name": "Water and Air Quality Monitoring", "tier": 3, "requires": ["data-quality", "ethics-and-safety"], "hours": 12,
+      "summary": "Measure stream health or air quality with test kits and low-cost sensors, producing data that local agencies and researchers can actually use.",
+      "steps": ["Join a programme such as FreshWater Watch or a local stream monitoring group and complete its training and calibration session.", "Test water for nitrate, phosphate, pH and temperature with the supplied kit, wearing gloves and washing your hands afterwards.", "Place an air quality sensor outdoors away from chimneys and traffic at about 2 metres height, and compare it with a nearby official station.", "Photograph the sample site each visit and note recent rain, since runoff changes the readings sharply."],
+      "drills": ["Sample the same stream site every two weeks for 3 months and chart each nutrient.", "Run your air sensor beside an official station for a week and calculate the difference."],
+      "mastery": "You can complete 6 repeat water samples at one site using the standard kit with readings consistent to within the kit's stated error.",
+      "mistakes": ["Entering unstable banks or fast water to take a sample.", "Using expired reagent tablets.", "Sampling straight after heavy rain without recording it.", "Placing the air sensor beside a cooker vent or exhaust."]
+    },
+    {
+      "id": "sensors-and-tools", "name": "Sensors, Traps and Kits", "tier": 3, "requires": ["inaturalist-and-ebird", "data-quality"], "hours": 12,
+      "summary": "Use simple instruments such as rain gauges, air quality sensors, moth traps or bat detectors to gather measurements for projects.",
+      "steps": ["Choose a project that provides a calibrated kit, such as CoCoRaHS rain gauges, a Globe Observer protocol or a bat detector scheme.", "Install the device in a spot that follows the project guide, away from walls, trees and heat sources.", "Calibrate or check the sensor against a reference, and record when you cleaned or moved it.", "Upload readings on schedule, logging any gaps such as power loss, so scientists can filter them."],
+      "drills": ["Take a daily reading for 30 days at the same time and log any missed days with the reason.", "Compare your sensor with a nearby official reading for a week and calculate the average error."],
+      "mastery": "You can run a sensor for 30 days with fewer than 3 missed readings and an average error below the project's limit.",
+      "mistakes": ["Placing a rain gauge under a tree.", "Never checking the sensor against a reference.", "Moving the device without recording it.", "Handling traps or detectors with no permission on private land."]
+    },
+    {
+      "id": "data-analysis", "name": "Looking at Your Own Data", "tier": 3, "requires": ["data-quality", "species-identification"], "hours": 12,
+      "summary": "Download your records, clean them in a spreadsheet and look for patterns across seasons and places.",
+      "steps": ["Export your observations as a CSV file from iNaturalist or eBird and open it in a spreadsheet or in Python.", "Clean it by removing duplicates, fixing species names and checking dates and coordinates for errors.", "Make a chart of counts by month and a map of locations, noting any gaps in your effort.", "Write down three questions the data could answer and which of them your effort allows you to test."],
+      "drills": ["Make a chart of your monthly counts for one year and describe the seasonal pattern.", "Map 100 observations and spot where you never recorded anything."],
+      "mastery": "You can produce a clean dataset, a chart and a one-paragraph summary that notes the limits of your effort.",
+      "mistakes": ["Reading a trend from uneven effort.", "Using raw counts without noting time spent.", "Leaving duplicates in the data.", "Drawing a firm cause from a simple chart."]
+    },
+    {
+      "id": "run-local-survey", "name": "Run a Local Survey", "tier": 3, "requires": ["sensors-and-tools", "data-analysis"], "hours": 15,
+      "summary": "Design and run a standardised local survey, such as a garden bioblitz or a stream insect count, and submit it to a regional recorder.",
+      "steps": ["Pick a site and a question, such as which pollinators visit your street, and get written permission to survey there.", "Write a simple protocol with fixed times, area, method and a recording sheet, then pilot it on one visit.", "Recruit three to five volunteers, train them on the protocol and pair beginners with experienced recorders.", "Collect the sheets, enter them in a shared spreadsheet and send the verified records to the county or regional recorder."],
+      "drills": ["Run a pilot survey with 2 helpers and note every point where the protocol was unclear.", "Complete 4 surveys across the seasons and compare the results in one table."],
+      "mastery": "You can run a four-visit survey with trained volunteers and have the results accepted by a regional recording scheme.",
+      "mistakes": ["Surveying private land without permission.", "Not training the volunteers.", "Changing the protocol halfway through.", "Forgetting to send the results to the recorder."]
+    },
+    {
+      "id": "validate-and-mentor", "name": "Verify Records and Mentor Others", "tier": 4, "requires": ["run-local-survey"], "hours": 25,
+      "summary": "Help check other people's records and guide new volunteers, which raises the quality of the whole project.",
+      "steps": ["Become an identifier on iNaturalist or a reviewer for a Zooniverse project, giving evidence-based IDs with notes on the key features.", "Review records against known ranges and dates, and flag unusual records for expert review, rather than approving them.", "Teach a newcomer to take good photos and notes in a hands-on session of an hour.", "Give feedback kindly, pointing out what a record did well before suggesting improvements."],
+      "drills": ["Review 100 records in one project and have a senior reviewer check 20 of your decisions.", "Run two one-hour training sessions and survey the attendees on what was unclear."],
+      "mastery": "You can review 100 records with a senior reviewer agreeing on at least 95 percent of your decisions.",
+      "mistakes": ["Confirming IDs from photos too poor to decide.", "Being harsh with beginners and driving them away.", "Skipping the check on out-of-range records.", "Agreeing with the first ID without checking."]
+    },
+    {
+      "id": "co-author-research", "name": "Contribute to Published Research", "tier": 4, "requires": ["run-local-survey", "data-analysis"], "hours": 30,
+      "summary": "Work with scientists so your data or analysis feeds into a paper, report or conservation decision.",
+      "steps": ["Contact the project team about open questions, offering your dataset and describing your methods and effort in full.", "Read papers that used similar citizen data to learn how scientists handle bias and uneven effort.", "Help with tasks such as cleaning data, mapping or writing a methods section for the team.", "Check the project's authorship and data-sharing policy, and agree on credit in writing before you start."],
+      "drills": ["Read 5 papers based on citizen science and note how each deals with observer bias.", "Write a one-page methods summary of your own dataset and share it with a project scientist."],
+      "mastery": "You can be credited in a report or paper that uses your data, with a documented methods summary.",
+      "mistakes": ["Sharing data without the project's permission.", "Overstating what your records show.", "Skipping the credit agreement.", "Ignoring the biases in the dataset."]
+    },
+    {
+      "id": "start-a-community-project", "name": "Launch a Community Science Project", "tier": 5, "requires": ["validate-and-mentor", "co-author-research"], "hours": 60, "partyTrick": 30,
+      "summary": "Start your own project with a clear research question, protocol, training and data pipeline that other people join and the scientists can use.",
+      "steps": ["Find a research partner such as a university or a conservation group, and agree a question that needs many eyes and wide coverage.", "Design the protocol, the app or form, the training guide and a data-sharing licence, and test them with a pilot group of 10.", "Recruit through schools, clubs and social media, and run a launch event that trains the first volunteers.", "Check the incoming data weekly for errors, share results with volunteers each season and publish the dataset openly."],
+      "drills": ["Run a pilot with 10 volunteers for 4 weeks and write down every protocol change you made.", "Publish a seasonal summary for volunteers with charts and thanks."],
+      "mastery": "You can run a project with at least 30 active volunteers and a dataset used by a research partner.",
+      "mistakes": ["Launching without a research partner.", "Making the protocol too complex for beginners.", "Skipping volunteer feedback and losing people.", "Collecting personal data without a privacy plan."]
+    }
+  ]
+}

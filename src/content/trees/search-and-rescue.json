@@ -1,0 +1,101 @@
+{
+  "hobby": "search-and-rescue",
+  "nodes": [
+    {
+      "id": "sar-orientation", "name": "How SAR Teams Work", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn how volunteer search and rescue is organised, who calls you out, and what a team expects from a new member.",
+      "steps": ["Find your local volunteer SAR team through your sheriff, police or national association and attend an open information night.", "Read the team's membership requirements, including background checks, fitness tests, callout availability and training commitments.", "Learn the basics of the Incident Command System: incident commander, operations, planning and logistics roles.", "Ask a current member to walk you through a typical callout from page to debrief."],
+      "drills": ["Write a one-page summary of your local team's chain of command and who you would report to on arrival.", "Shadow or interview two members and list three things they wish they had known as rookies."],
+      "mastery": "You can explain, without notes, how a callout is requested, who authorises it and what a volunteer's role is within it.",
+      "mistakes": ["Joining for adventure rather than service to the subject and their family.", "Assuming you can self-deploy to a search without being called by the authority in charge.", "Underestimating the weeks or months of unpaid training before a first field callout."]
+    },
+    {
+      "id": "sar-fitness-pack", "name": "Fitness and the 24-Hour Pack", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Build the endurance to move through rough terrain for hours and pack a kit that keeps you self-sufficient overnight.",
+      "steps": ["Pack the team's recommended 24-hour kit: water, food, insulation, shelter, headlamp with spares, first aid, whistle, radio and navigation tools.", "Weigh the loaded pack and aim for a weight you can carry comfortably for 8 hours on trails and off.", "Train with weekly loaded hikes, building from 5 km to 15 km with elevation gain.", "Practise eating and drinking on a schedule while walking, not only when you feel hungry."],
+      "drills": ["Do a 10 km loaded hike carrying your full kit twice a month, keeping a steady pace and noting any hot spots.", "Repack your pack from memory in under 10 minutes, then check it against the team list."],
+      "mastery": "You can hike 15 km with your full 24-hour pack on mixed terrain in under 4 hours and arrive able to work.",
+      "mistakes": ["Carrying cotton clothing that holds water and chills you.", "Skipping spare batteries and a backup light.", "Neglecting foot care until blisters end your shift."]
+    },
+    {
+      "id": "sar-map-compass", "name": "Map and Compass Navigation", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Navigate with a topographic map, baseplate compass and grid coordinates, the foundation of every ground search.",
+      "steps": ["Learn to read contour lines, scale and symbols on a topographic map of your region.", "Practise taking and following a bearing, adjusting for magnetic declination.", "Give and plot a grid reference such as UTM or MGRS to within 100 metres.", "Use handrails, catching features and aiming off to relocate yourself when unsure."],
+      "drills": ["Walk 10 legs of 300 to 500 metres by bearing and pacing and finish within 20 metres of each target.", "Plot 10 grid references from a partner and navigate to three of them in unfamiliar terrain."],
+      "mastery": "You can navigate to a coordinate 2 km away through off-trail terrain and arrive within 30 metres using only map and compass.",
+      "mistakes": ["Forgetting to set declination before taking bearings.", "Trusting a phone GPS with no paper backup.", "Following the compass blindly into a cliff or river instead of going around."]
+    },
+    {
+      "id": "sar-first-aid", "name": "Wilderness First Aid", "tier": 2, "requires": ["sar-orientation", "sar-fitness-pack"], "hours": 20,
+      "summary": "Assess and stabilise an injured or hypothermic person far from an ambulance, using what is in your pack.",
+      "steps": ["Take a recognised wilderness first aid course, typically 16 to 20 hours, and keep the certificate current.", "Practise the primary survey: scene safety, airway, breathing, circulation, disability and exposure.", "Learn to treat hypothermia, heat illness, fractures, bleeding, and spinal injury suspicion.", "Run scenario drills where you must improvise splints and insulation from pack gear."],
+      "drills": ["Complete 5 full patient assessments on a partner in under 10 minutes each, narrating findings aloud.", "Build a pack-based splint and a hypothermia wrap in under 8 minutes each."],
+      "mastery": "You can run a full patient assessment and package a simulated hypothermic, injured subject in a scenario within 20 minutes.",
+      "mistakes": ["Rushing to treat before checking the scene is safe for you.", "Forgetting to insulate the patient from the ground.", "Not recording times, vitals and treatments for the handover."]
+    },
+    {
+      "id": "sar-radio-comms", "name": "Radio Communications", "tier": 2, "requires": ["sar-orientation"], "hours": 8,
+      "summary": "Use team radios clearly and briefly so command always knows where you are and what you have found.",
+      "steps": ["Learn your team's radio channels, call signs and the plain-language protocols used on tasking.", "Practise short structured reports: who you are, where you are, what you see, what you need.", "Understand line-of-sight limits and how to relay through a high point or a teammate.", "Learn to check the radio, battery and antenna before leaving the staging area."],
+      "drills": ["Run 10 radio checks and position reports during a training hike, each under 20 seconds.", "Practise reporting a clue find with grid reference, description and photo confirmation to a partner playing command."],
+      "mastery": "You can send a clear 15-second clue or status report with a correct grid reference on the first attempt, 9 times out of 10.",
+      "mistakes": ["Keying the mic before thinking about what to say.", "Using slang or codes that others do not understand.", "Letting the battery die with no spare."]
+    },
+    {
+      "id": "sar-search-theory", "name": "Search Theory and Clue Awareness", "tier": 2, "requires": ["sar-map-compass", "sar-orientation"], "hours": 12,
+      "summary": "Understand lost-person behaviour, probability of area and detection, and how to spot and protect clues.",
+      "steps": ["Study lost-person behaviour by category, such as hikers, dementia patients, children and hunters, using published statistics.", "Learn the difference between hasty, grid, sweep and contour searches and when each is used.", "Learn spacing and probability of detection: tighter spacing finds more but covers less ground.", "Practise noticing and flagging clues like footprints, litter or broken vegetation without disturbing them."],
+      "drills": ["Run a 6-person line sweep with 5 metre spacing across a 200 by 200 metre training area, keeping the line straight.", "Plant 10 mock clues and see how many a partner finds, then repeat with tighter spacing."],
+      "mastery": "You can keep line spacing within 1 metre on a sweep and correctly mark, report and protect a clue you find.",
+      "mistakes": ["Walking through a clue and destroying footprints.", "Staring only at the ground and missing clues at eye level.", "Breaking formation to chase a hunch."]
+    },
+    {
+      "id": "sar-ropes-technical", "name": "Rope Rescue Basics", "tier": 3, "requires": ["sar-first-aid", "sar-radio-comms"], "hours": 30,
+      "summary": "Learn the knots, anchors and hauling systems used to move patients on steep ground, always under qualified supervision.",
+      "steps": ["Learn the core knots: figure eight follow-through, bowline, clove hitch, Prusik and water knot.", "Build and test anchors using natural features and equalised multi-point systems with a safety factor of at least 10 to 1 on rescue loads.", "Set up a simple lowering system with a belay line and a rated friction device.", "Practise on a low-angle slope before ever working near an edge, with an experienced rigger checking everything."],
+      "drills": ["Tie each core knot correctly 10 times with your eyes closed, and dress and check each.", "Build a two-point anchor and lowering system in under 12 minutes, then have a partner buddy-check every connection."],
+      "mastery": "You can build a checked anchor and a belayed lower of a 80 kg load on low-angle terrain with your instructor signing off on every connection.",
+      "mistakes": ["Skipping the independent buddy check.", "Working near an edge unclipped and unlined.", "Using gear of unknown age or history, or mixing gear with unrated components."]
+    },
+    {
+      "id": "sar-night-weather-nav", "name": "Night and Bad-Weather Operations", "tier": 3, "requires": ["sar-map-compass", "sar-first-aid"], "hours": 20,
+      "summary": "Work safely and navigate reliably in the dark, fog, rain and cold, when many real callouts actually happen.",
+      "steps": ["Practise navigating by compass and pacing with a red or low-level headlamp setting in the dark.", "Learn to use GPS or a mapping app as a cross-check, with batteries managed in the cold.", "Layer clothing for wet cold, and practise setting up a bivouac shelter in under 10 minutes.", "Train in rain and wind so you know how your gear fails before a real mission does."],
+      "drills": ["Complete a 5 km night navigation course through unfamiliar forest and finish within 50 metres of the final control.", "Set up an emergency bivouac blindfolded or in darkness in under 8 minutes."],
+      "mastery": "You can complete a navigation leg of 3 km at night in rain and be within 40 metres of the target, keeping yourself warm and dry.",
+      "mistakes": ["Pushing on when hypothermic and making navigation errors.", "Wearing a bright white headlamp that ruins your night vision.", "Leaving the team to follow a distant light or sound."]
+    },
+    {
+      "id": "sar-field-team-member", "name": "Field Team Member Sign-off", "tier": 3, "requires": ["sar-search-theory", "sar-night-weather-nav", "sar-ropes-technical"], "hours": 40,
+      "summary": "Complete your team's formal assessment and begin deploying on real callouts as a qualified ground searcher.",
+      "steps": ["Complete the full list of required courses and field evaluations set by your team and any state or national standard.", "Pass an assessed overnight scenario in which you navigate, search, treat a patient and report.", "Join callouts as a junior member under a team leader and take on tasks like clue logging and radio relay.", "Attend every debrief and write your own notes on what you would do differently."],
+      "drills": ["Participate in at least 6 training weekends over a season and log your tasks and lessons in a notebook.", "Run a mock hasty search of an assigned segment and brief your partner on what you did in under 3 minutes."],
+      "mastery": "You pass your team's field qualification and are rostered on at least 2 real callouts or full-scale exercises as a field member.",
+      "mistakes": ["Hiding mistakes instead of raising them at debrief.", "Taking on tasks beyond your sign-off because you feel pressure to help.", "Burning out by answering every callout without rest."]
+    },
+    {
+      "id": "sar-subject-care-handling", "name": "Subject Contact and Evacuation", "tier": 3, "requires": ["sar-first-aid", "sar-radio-comms"], "hours": 16,
+      "summary": "Approach a found subject calmly, keep them warm and safe, and help move them out using carries and litters.",
+      "steps": ["Approach in a way that does not frighten the subject, introduce yourself and ask their name and what happened.", "Radio in the find with grid reference and condition before starting any treatment or move.", "Protect the subject from wind, ground cold and rain with insulation, a bivouac sack and warm drinks if they are alert.", "Learn to assemble a wheeled or carry litter and move with a team of 4 to 6, calling steps and obstacles aloud."],
+      "drills": ["Carry a 70 kg volunteer on a litter 300 metres over uneven ground with a team of 6, rotating bearers every 50 metres.", "Practise a first contact script with a partner playing a scared or confused subject, 5 times."],
+      "mastery": "You can make first contact, report, insulate and package a subject in a litter and help move them 500 metres within 45 minutes.",
+      "mistakes": ["Giving the subject food or drink without checking they can swallow safely.", "Letting bearers lift or step out of sync and drop the litter.", "Leaving the subject alone before handover."]
+    },
+    {
+      "id": "sar-team-leader", "name": "Team Leader and Tracker Skills", "tier": 4, "requires": ["sar-field-team-member"], "hours": 60,
+      "summary": "Lead a small field team, make sound decisions under stress and use sign-cutting to follow a subject's trail.",
+      "steps": ["Take a recognised team leader or search-management course and shadow an experienced leader on at least 3 deployments.", "Learn to brief a team on task, hazards, communications, turnaround time and check-in schedules.", "Study track and sign interpretation: step length, depth, edge definition and aging of tracks.", "Practise sign-cutting and tracking exercises on different surfaces, using a stick to measure stride."],
+      "drills": ["Lead 5 training tasks, writing a briefing, turnaround time and a safety plan each time, and review them with your instructor.", "Follow a 500 metre trail laid 4 hours earlier across mixed ground and record the sign you used to stay on it."],
+      "mastery": "You lead a 4-person field team through a full multi-hour mission, keeping everyone accounted for, and your evaluator signs you off as a team leader.",
+      "mistakes": ["Failing to set and enforce a turnaround time.", "Taking over every task instead of delegating.", "Ignoring team members' fatigue or discomfort until it becomes a safety issue."]
+    },
+    {
+      "id": "sar-specialist-instructor", "name": "Specialist and Instructor Path", "tier": 5, "requires": ["sar-team-leader"], "hours": 100,
+      "summary": "Earn an advanced specialty such as dog handling, swiftwater, technical rope, mountain or incident management, and teach new volunteers.",
+      "steps": ["Choose a specialty that your team needs, such as K9, swiftwater, high-angle rope or planning section work, and complete the full qualification standard.", "Assist a certified instructor for at least 2 training courses before teaching any block yourself.", "Design a scenario exercise with clear learning objectives, safety officers and an after-action review.", "Mentor two new members from sign-up to field qualification and track their progress."],
+      "drills": ["Teach a 2-hour session on one core skill, such as navigation or knots, and collect written feedback from the learners.", "Write an after-action report for a major exercise, listing at least 5 lessons and the owners of each fix."],
+      "mastery": "You hold a recognised specialist certification, have taught a full course block, and can run a scenario with an independent safety officer.",
+      "mistakes": ["Teaching techniques you have not personally recertified.", "Running exercises without a dedicated safety officer.", "Letting your own skills lapse while focusing on administration."]
+    }
+  ]
+}

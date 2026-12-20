@@ -1,0 +1,101 @@
+{
+  "hobby": "virtual-photography",
+  "nodes": [
+    {
+      "id": "photo-mode-tour", "name": "Photo Mode Tour", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn what photo mode can do in your favourite game, so you know which controls are available before you chase a shot.",
+      "steps": ["Open the photo mode in a game and list every slider, such as field of view, depth of field, exposure and filters.", "Pause an action scene and move the free camera around the frozen moment to see how far you can travel.", "Take 20 shots of one spot, changing a single setting each time, and compare them in your gallery.", "Find where the game saves screenshots on console or PC so you can copy them out at full resolution."],
+      "drills": ["Spend 30 minutes testing each slider in isolation and write one note per slider.", "Shoot the same spot at 3 times of day in the game and compare the results."],
+      "mastery": "You explain what each photo mode control does and take a shot that uses at least four settings deliberately.",
+      "mistakes": ["Pushing every slider to maximum and getting garish results.", "Not checking whether photo mode hides the HUD and characters.", "Saving low-resolution screenshots when a high-quality capture is available."]
+    },
+    {
+      "id": "framing-basics", "name": "Framing & Composition", "tier": 1, "requires": ["photo-mode-tour"], "hours": 4,
+      "summary": "Use the rule of thirds, leading lines and negative space to turn a game scene into a real picture. Composition is the biggest step up for any beginner.",
+      "steps": ["Turn on the grid overlay if your game has one and place your subject on a third line, not dead centre.", "Look for leading lines such as roads, rails or corridors and align the camera so they point toward the subject.", "Leave breathing space in the direction the character looks, instead of cropping the face against the edge.", "Take three alternative framings of every scene, one wide, one medium and one close, and keep only the best."],
+      "drills": ["Reshoot 10 earlier screenshots with proper composition and compare before and after.", "Make 5 portraits and 5 landscapes in one session, using thirds for every one."],
+      "mastery": "You deliver a set of five varied shots, each with a clear subject, a deliberate crop and no distracting elements at the edges.",
+      "mistakes": ["Centring everything out of habit.", "Cutting off a character at the joints.", "Ignoring bright, distracting objects in the background."]
+    },
+    {
+      "id": "light-and-time-of-day", "name": "Light & Time of Day", "tier": 1, "requires": ["photo-mode-tour"], "hours": 4,
+      "summary": "Use in-game time and weather to find golden hour, blue hour and moody storms. Light decides whether an image feels special.",
+      "steps": ["Wait for or set the in-game time to sunrise or sunset and shoot with the sun low and to the side.", "Try backlighting a character with the sun behind them to create a glowing rim of light.", "Shoot in rain, fog and snow and notice how the weather softens colour and adds atmosphere.", "Take the same scene at four times of day and pick the strongest for each type of subject."],
+      "drills": ["Capture one location at dawn, noon, dusk and night and make a 4 image set.", "Spend 3 sessions chasing weather only, with a goal of 10 keepers in total."],
+      "mastery": "You shoot a golden hour portrait with a visible rim light and balanced exposure, with no blown highlights on the face.",
+      "mistakes": ["Shooting at noon when light is harsh and flat.", "Letting the sky blow out to pure white.", "Always shooting in clear weather."]
+    },
+    {
+      "id": "depth-of-field-and-lens", "name": "Depth of Field & Lens Choice", "tier": 2, "requires": ["framing-basics"], "hours": 6,
+      "summary": "Use field of view, focal distance and aperture-style blur to separate your subject from the background, as a real photographer would.",
+      "steps": ["Drop the field of view to around 30 degrees for a telephoto look and compress the background.", "Set focus on the subject's eyes and increase the aperture blur until the background softens.", "Compare a wide 90 degree shot with a long 25 degree shot of the same character from different distances.", "Avoid very wide fields of view for portraits as they distort faces and noses."],
+      "drills": ["Shoot 5 portraits at 3 different fields of view each and pick the best of each trio.", "Make a close-up with strong blur and a wide shot with everything sharp, then compare."],
+      "mastery": "You produce a portrait with tack-sharp eyes, a soft background and a lens choice that flatters the face, without visible blur artefacts around the edges.",
+      "mistakes": ["Using wide field of view for close portraits.", "Focusing on the nose instead of the eyes.", "Setting blur so high that edges look cut out."]
+    },
+    {
+      "id": "subject-and-story", "name": "Subject & Storytelling", "tier": 2, "requires": ["framing-basics", "light-and-time-of-day"], "hours": 8,
+      "summary": "Choose a subject and make the image say something, from a lonely traveller to a street at night. A story gives a screenshot meaning.",
+      "steps": ["Pick a theme, such as solitude, speed or ruin, and write one sentence describing the feeling you want.", "Pose the character with emotion using the game's emotes or by pausing at a moment of action.", "Add context, such as a distant town or a stormy sky, that supports the theme without crowding the subject.", "Review the image and remove or hide anything that does not serve the story."],
+      "drills": ["Shoot a 3 image series about a single theme over one evening.", "Give a friend five of your shots and ask them to say what is happening in each."],
+      "mastery": "You create a series of three images with a clear shared theme, and viewers can describe the intended mood without being told.",
+      "mistakes": ["Taking random pretty shots with no idea behind them.", "Showing too many characters competing for attention.", "Choosing poses that do not match the setting."]
+    },
+    {
+      "id": "free-camera-and-mods", "name": "Free Camera & Mods", "tier": 3, "requires": ["depth-of-field-and-lens", "subject-and-story"], "hours": 10,
+      "summary": "Go beyond built-in photo modes using free-roam camera tools and trusted community mods. These let you shoot places and angles the developer never intended.",
+      "steps": ["Research camera tools for your game from its official forums or well-known community sites, and read the install notes carefully.", "Back up your game files, then install one tool at a time and test in offline or single-player mode only.", "Use the free camera to find unusual angles, such as extreme low shots through windows, and pause time for complex shots.", "Check the game's terms of service so you never use mods in online multiplayer where they could cause a ban."],
+      "drills": ["Install and test a camera tool, then take 15 shots from angles photo mode cannot reach.", "Create a time-frozen action shot with a character mid-jump from 3 different heights."],
+      "mastery": "You safely set up a free camera in a single-player game and produce a series of five shots impossible with the built-in mode.",
+      "mistakes": ["Using mods online and risking an account ban.", "Downloading tools from unofficial or unverified sites.", "Installing several mods at once so you cannot find which one broke the game."]
+    },
+    {
+      "id": "reshade-and-filters", "name": "ReShade & Post Filters", "tier": 3, "requires": ["depth-of-field-and-lens", "light-and-time-of-day"], "hours": 10,
+      "summary": "Apply post-processing shaders such as colour grading, sharpening, ambient occlusion and ray-traced lighting in games that allow it, for a cinematic look.",
+      "steps": ["Confirm the game allows shaders offline, then install ReShade from its official site and select a standard shader pack.", "Enable one effect at a time, such as colour curves or sharpening, and toggle it to see its real effect.", "Build a preset with a subtle grade, and save it so you can reuse it across a whole set.", "Keep effect strengths low, and disable shaders when playing online to avoid anti-cheat trouble."],
+      "drills": ["Create 3 presets, natural, cinematic and moody, and apply each to the same 5 scenes.", "Compare shots with and without ambient occlusion and note the difference in depth."],
+      "mastery": "You build a preset that lifts colour and contrast subtly, so it works across four different games or locations without crushed blacks.",
+      "mistakes": ["Stacking effects until the picture looks over-processed.", "Running shaders in online games that ban them.", "Using a preset made for another game without adjusting it."]
+    },
+    {
+      "id": "editing-workflow", "name": "Editing Workflow", "tier": 3, "requires": ["subject-and-story"], "hours": 8,
+      "summary": "Edit your captures in Lightroom, Darktable or a free editor, adjusting exposure, crop, colour and noise like a real photographer's workflow.",
+      "steps": ["Import screenshots at full resolution, ideally as PNG or the game's uncompressed format, into your editor.", "Set white balance, exposure and contrast first, then adjust colours and finish with a crop for composition.", "Create a consistent look by saving your edit steps as a preset and applying it with small tweaks per image.", "Export a 2048 pixel version for sharing and keep the original untouched."],
+      "drills": ["Edit 10 screenshots to a single consistent style in under 2 hours.", "Make a before-and-after comparison for 3 images to see how much the edit changes."],
+      "mastery": "You edit a series of ten images into a cohesive set where lighting, colour and crop are consistent, and the originals are kept safely.",
+      "mistakes": ["Editing JPEG screenshots that have already lost detail.", "Overwriting the original files.", "Applying a heavy filter that hides the game's art."]
+    },
+    {
+      "id": "genre-specialities", "name": "Genre Specialities", "tier": 4, "requires": ["free-camera-and-mods", "editing-workflow"], "hours": 20,
+      "summary": "Develop a specialty such as street, portrait, landscape, action or astrophotography in games, with the techniques each genre demands.",
+      "steps": ["Pick one genre and study 20 real photographs in it, noting lens, light and framing choices.", "Plan shoots around the genre's best conditions, such as rain-slick night streets for neon street photography.", "Build a shot list of 12 images and complete it over several sessions, re-shooting weak ones.", "Share the set with a community and ask for specific feedback on lighting and story."],
+      "drills": ["Complete a 12 image shot list in one genre across 3 weekends.", "Recreate a classic real-world photograph in-game as faithfully as you can."],
+      "mastery": "You produce a cohesive 12 image portfolio in one genre that wins positive feedback from experienced virtual photographers.",
+      "mistakes": ["Switching genres every week and never building depth.", "Copying a real photo without adapting to the game's strengths.", "Not planning shots in advance."]
+    },
+    {
+      "id": "community-and-curation", "name": "Community & Curation", "tier": 4, "requires": ["editing-workflow"], "hours": 10,
+      "summary": "Share your work responsibly, join communities and curate galleries. Virtual photography grows through feedback and exchange.",
+      "steps": ["Create a dedicated account or portfolio page for your game photography with a consistent name and style.", "Credit the game, its developer and any mod makers in every post, and respect each game's content policy.", "Join a community challenge and comment on five other entries with specific, kind feedback each week.", "Curate a monthly gallery of your ten best images and reflect on how they changed."],
+      "drills": ["Post one finished image a week for 8 weeks and track which get the most response.", "Write constructive critiques of 10 other people's shots, naming one strength and one idea each."],
+      "mastery": "You maintain a public portfolio for three months with steady posts, proper credits and at least one feature from a community account.",
+      "mistakes": ["Posting without crediting the game or mod authors.", "Giving only empty praise in feedback.", "Chasing likes by copying whatever is trending."]
+    },
+    {
+      "id": "action-and-motion", "name": "Action & Motion Shots", "tier": 3, "requires": ["depth-of-field-and-lens", "subject-and-story"], "hours": 8,
+      "summary": "Freeze or suggest motion in racing, combat and parkour scenes by timing the pause and using motion blur on purpose.",
+      "steps": ["Pause at the peak of a jump or impact, then step the camera around the frozen moment to find the strongest angle.", "Use a low camera angle and a medium field of view so the subject looks powerful and large.", "Add controlled motion blur, if the game offers it, to the background only so the subject stays crisp.", "Shoot a burst of 15 pauses from the same action and keep the single best frame."],
+      "drills": ["Capture 10 mid-air or mid-corner moments in one session and keep only the best 2.", "Shoot one action scene at 3 different camera heights and compare the sense of speed."],
+      "mastery": "You capture an action frame with a crisp subject, clear direction of movement and a clean background, in at least 3 of 10 attempts.",
+      "mistakes": ["Pausing a moment too early or too late.", "Using a flat eye-level angle that kills drama.", "Blurring the subject along with the background."]
+    },
+    {
+      "id": "exhibition-and-print", "name": "Exhibition & Print", "tier": 5, "requires": ["genre-specialities", "community-and-curation"], "hours": 30,
+      "summary": "Take game photography beyond the screen: prints, exhibitions, books and published features. This is the mark of a recognised virtual photographer.",
+      "steps": ["Upscale and prepare your best images at 300 dpi for printing, and order test prints at A4 to check colour.", "Choose a theme and edit a body of 12 to 20 images into a coherent exhibition or photo book.", "Approach a local gallery, cafe, game convention or online magazine with a short artist statement and samples.", "Check the publisher's licence terms so your exhibition respects the game's rules on commercial use."],
+      "drills": ["Order two prints of the same image on different papers and compare tone and detail.", "Write a 150 word artist statement and revise it three times with feedback."],
+      "mastery": "You exhibit or publish a body of at least twelve images, in print or online, with a clear artist statement and proper licence checks.",
+      "mistakes": ["Printing low-resolution screenshots that look soft on paper.", "Selling prints without checking the game's licence.", "Showing a large set with no editing or sequence."]
+    }
+  ]
+}

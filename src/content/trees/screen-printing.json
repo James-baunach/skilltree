@@ -1,0 +1,117 @@
+{
+  "hobby": "screen-printing",
+  "nodes": [
+    {
+      "id": "how-screens-work", "name": "How a Screen Print Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A mesh screen holds a stencil, and ink is pushed through the open areas to land on the paper or fabric below.",
+      "steps": ["Study the parts: frame, mesh, stencil, squeegee, flood bar and platen or hinge clamps.", "Learn mesh count: a low count like 43T passes thick ink for textiles and a high count like 110T to 160T holds fine detail.", "Understand that the image is the open mesh and the stencil blocks the rest.", "Watch a print pulled step by step, noting flood, print stroke and lift."],
+      "drills": ["Label a diagram of a screen printing setup from memory and check against a reference.", "List which mesh counts suit posters, T-shirts and fine halftones."],
+      "mastery": "You can explain the print cycle and choose a mesh count for three different jobs, without a reference.",
+      "mistakes": ["Thinking the stencil is on top of the ink rather than blocking the mesh.", "Using a coarse mesh for fine detail.", "Mixing up positive and negative artwork."]
+    },
+    {
+      "id": "artwork-films", "name": "Preparing Artwork and Film Positives", "tier": 1, "requires": ["how-screens-work"], "hours": 3,
+      "summary": "Photo emulsion needs a dense black positive, so artwork prep decides how crisp your stencil will be.",
+      "steps": ["Draw or design in black on white at final print size, with each colour as a separate layer.", "Print the artwork on transparency film with a laser or inkjet, making the black as dense as you can.", "Check that fine lines are at least 0.5 mm thick and gaps are at least 0.5 mm wide for your mesh.", "Add registration marks to each colour layer for alignment."],
+      "drills": ["Make film positives of a two colour design with matching registration marks.", "Hold each film to a window and check for pinholes or weak black."],
+      "mastery": "You can produce a dense film positive with registration marks that blocks light so no light shows through the black.",
+      "mistakes": ["Printing films too pale so light leaks through.", "Forgetting registration marks on colour layers.", "Using lines too thin for the mesh to hold."]
+    },
+    {
+      "id": "coating-and-exposing", "name": "Coating and Exposing a Screen", "tier": 1, "requires": ["artwork-films"], "hours": 5,
+      "summary": "Photo emulsion is coated onto mesh, dried in the dark and burned with UV light through your film positive.",
+      "steps": ["Degrease and dry the screen, then coat both sides with a scoop coater in a dim, yellow-lit room.", "Dry the screen flat in a dark, ventilated cupboard with the print side down for 30 to 60 minutes.", "Place film positive right-reading on the print side, add glass and a weight, then expose under UV for the tested time.", "Rinse out the stencil with a gentle spray and dry it fully before use."],
+      "drills": ["Make a step wedge exposure test with 5 times from 30 seconds to 4 minutes and find the best.", "Coat and expose 3 screens in a session and compare the detail."],
+      "mastery": "You can coat, expose and wash out a screen so that a 0.5 mm line holds cleanly, in 3 screens in a row.",
+      "mistakes": ["Under-exposing so the stencil washes away.", "Coating in bright light so the emulsion hardens early.", "Placing the film backwards so it blurs."]
+    },
+    {
+      "id": "first-print-pull", "name": "Flooding and Pulling the Squeegee", "tier": 1, "requires": ["coating-and-exposing"], "hours": 4,
+      "summary": "A clean print needs the right squeegee angle, pressure and a flood stroke that fills the mesh before each print.",
+      "steps": ["Tape the screen edge with masking tape to stop ink leaking at the frame, and set an off-contact gap of a few millimetres.", "Pour a line of ink above the image and flood it gently with the squeegee at a low angle.", "Pull a single print stroke toward you at about 70 degrees, using firm, even pressure.", "Lift the screen, peel the print and inspect for pinholes, bleeding and ink coverage."],
+      "drills": ["Pull 20 prints on scrap paper, adjusting pressure and angle until all 20 look the same.", "Practise flood and print strokes for 10 minutes with water on a dry screen."],
+      "mastery": "You can pull 20 prints in a row with solid coverage and sharp edges, using one print stroke each.",
+      "mistakes": ["Pressing too hard and squeezing ink under the stencil.", "Skipping the flood stroke and getting patchy prints.", "Leaving ink to dry in the screen mid session."]
+    },
+    {
+      "id": "ink-types-paper", "name": "Inks, Papers and Substrates", "tier": 2, "requires": ["first-print-pull"], "hours": 5,
+      "summary": "Water-based, plastisol and discharge inks behave differently, and the right ink depends on whether you print paper or fabric.",
+      "steps": ["Use water-based or acrylic inks with an extender and retarder on paper and for fabric when starting.", "Learn that plastisol stays wet until heat-cured and needs a heat source and proper ventilation.", "Cure water-based fabric inks by heat setting with an iron or dryer at the manufacturer's temperature.", "Test inks on offcuts of the exact substrate, since cotton, paper and card all differ."],
+      "drills": ["Print the same design on paper, cotton and card and compare density.", "Wash-test a printed cotton swatch five times after curing and check for loss."],
+      "mastery": "You can pick an ink and cure method for paper and for cotton, and a printed sample survives 5 washes without cracking.",
+      "mistakes": ["Skipping heat setting so the print washes out.", "Using plastisol without ventilation and gloves.", "Printing on dirty or sized fabric that rejects ink."]
+    },
+    {
+      "id": "registration-multi-colour", "name": "Multi-colour Registration", "tier": 2, "requires": ["first-print-pull", "artwork-films"], "hours": 8,
+      "summary": "Layered colours only look right if each screen prints in exactly the same place every time.",
+      "steps": ["Use a hinge-clamp print bed and fix the screen so it lifts and lowers in the same spot.", "Mark three paper stops (tabs) on the bed so each sheet lands at the same position.", "Print light colours first and use the registration marks to align the next screen.", "Allow ink to dry between layers, or use a flash dryer on fabric."],
+      "drills": ["Print a 3 colour poster edition of 10 with registration within 1 mm.", "Run a test of 20 sheets against the paper stops and measure the variance."],
+      "mastery": "You can print a two or three colour edition of 10 with registration off by less than 1 mm on every print.",
+      "mistakes": ["Moving the paper stops between colours.", "Printing dark colours first and hiding the lighter ones.", "Not letting ink dry and smudging the previous layer."]
+    },
+    {
+      "id": "garment-printing", "name": "T-shirt and Garment Printing", "tier": 2, "requires": ["ink-types-paper", "first-print-pull"], "hours": 8,
+      "summary": "Printing textiles needs a pallet, spray adhesive and attention to stretch, shrinkage and curing.",
+      "steps": ["Spray a pallet with a light coat of pallet adhesive and smooth the shirt on without wrinkles.", "Insert a cardboard sheet inside the shirt so ink does not bleed to the back.", "Print a flash coat then a final pull for dense colour on dark garments, curing as per ink instructions.", "Check that the cured print stretches without cracking."],
+      "drills": ["Print 10 shirts in a batch and measure position variance from the neck line.", "Print on a dark shirt using an underbase and a colour layer."],
+      "mastery": "You can print 10 shirts with a 20 cm graphic within 5 mm of the target position and cured so that they survive a 40 degree wash.",
+      "mistakes": ["Printing with wrinkles in the fabric.", "Skipping the cardboard insert and printing through to the back.", "Under-curing so the print cracks in the wash."]
+    },
+    {
+      "id": "screen-reclaiming", "name": "Reclaiming and Maintaining Screens", "tier": 2, "requires": ["coating-and-exposing"], "hours": 3,
+      "summary": "Cleaning, de-hazing and storing screens keeps mesh healthy for reuse, and makes prints more consistent.",
+      "steps": ["Wipe off ink with the proper solvent or water, depending on the ink type, wearing gloves and eye protection.", "Apply emulsion remover to both sides and let it sit for a minute before rinsing with a pressure washer.", "Use a haze remover on stubborn ghost images, and rinse thoroughly.", "Dry the screen flat and check the tension with a gentle press."],
+      "drills": ["Reclaim 3 screens in one session and compare how clean the mesh is.", "Check a mesh with a tension meter or by sound and tap test, and log the result."],
+      "mastery": "You can reclaim a screen in under 15 minutes with no leftover ghost image, ready to recoat.",
+      "mistakes": ["Using strong chemicals without gloves or ventilation.", "Pressure washing too close and tearing the mesh.", "Storing wet screens that then sag."]
+    },
+    {
+      "id": "halftones-and-tones", "name": "Halftones and Tonal Images", "tier": 3, "requires": ["registration-multi-colour", "screen-reclaiming"], "hours": 12,
+      "summary": "Convert photos into dot patterns so a single ink can simulate shades of grey on a high-mesh screen.",
+      "steps": ["Convert a photo to a high-contrast greyscale in software and apply a halftone at 35 to 55 lines per inch.", "Match the mesh to the halftone, such as 160T for fine dots, and use a thin emulsion layer.", "Expose with a sharper UV source and test with a step wedge for the right time.", "Print with a light squeegee pressure and a tight off-contact to hold dot shape."],
+      "drills": ["Make three halftone screens at 35, 45 and 55 lpi and compare.", "Print a portrait halftone edition of 5 and check for dot gain."],
+      "mastery": "You can print a halftone portrait that shows at least five clear tones with no filled-in dots, across an edition of 5.",
+      "mistakes": ["Using too coarse a mesh so dots fill in.", "Overexposing and closing the small dots.", "Pressing too hard and spreading the dot gain."]
+    },
+    {
+      "id": "colour-mixing-pantone", "name": "Colour Mixing and Matching", "tier": 3, "requires": ["registration-multi-colour", "ink-types-paper"], "hours": 8,
+      "summary": "Mix inks from base colours to hit a target colour, and record recipes so you can match them again.",
+      "steps": ["Weigh each ink on a gram scale so the recipe is repeatable, and record weights in a notebook.", "Match a Pantone swatch by mixing small amounts, printing a drawdown and drying it, since colours shift when dry.", "Use transparent base to make lighter tints without opaque white that dulls colour.", "Mix enough for the whole edition plus 20 percent extra."],
+      "drills": ["Match 3 Pantone swatches to within a visible eye match after drying.", "Mix a 100 g batch, record the recipe and reproduce it a week later."],
+      "mastery": "You can reproduce a recorded ink recipe so that two mixes, made a week apart, print visibly identical.",
+      "mistakes": ["Judging colour wet when it dries darker.", "Mixing too little ink and running out mid edition.", "Not recording weights so you cannot match again."]
+    },
+    {
+      "id": "special-effects-inks", "name": "Specialty Inks and Effects", "tier": 3, "requires": ["registration-multi-colour", "screen-reclaiming"], "hours": 8,
+      "summary": "Metallic, glow, discharge, puff and split-fountain techniques add depth beyond flat colour.",
+      "steps": ["Print metallic or glitter inks through a coarse mesh and check they clean from the screen quickly.", "Try a split fountain by placing two colours side by side on the screen and blending as you print.", "Use a discharge agent on dark cotton, with excellent ventilation and following manufacturer instructions.", "Test effects on scrap fabric before committing to an edition."],
+      "drills": ["Print a split-fountain poster edition of 8 with a consistent blend.", "Test two specialty inks on three fabrics and note the result."],
+      "mastery": "You can produce an edition of 8 with a specialty ink effect that looks consistent from first to last.",
+      "mistakes": ["Using discharge agents without ventilation.", "Letting metallic ink dry in the mesh.", "Skipping tests and wasting a full edition."]
+    },
+    {
+      "id": "four-colour-separation", "name": "Colour Separations and Process Printing", "tier": 4, "requires": ["halftones-and-tones", "colour-mixing-pantone"], "hours": 15,
+      "summary": "Break a full-colour image into cyan, magenta, yellow and black halftone layers, or into spot colours, and print them in register.",
+      "steps": ["Separate an image into CMYK channels, apply rotated halftone angles of 15, 75, 0 and 45 degrees to avoid moire.", "Expose four screens of 160T mesh with registration marks and a tight tolerance.", "Print yellow, magenta, cyan, then black, with drying between each, and check overprints.", "Alternatively make a 6 colour spot separation using simulated process techniques."],
+      "drills": ["Print a four colour test chart and measure registration within 0.5 mm.", "Compare printed results against a proof and note tone shifts."],
+      "mastery": "You can print a four colour process image with no moire pattern and registration within 0.5 mm on 5 of 5 prints.",
+      "mistakes": ["Using the same halftone angle on every screen and creating moire.", "Registering with loose paper stops.", "Not allowing for dot gain during separation."]
+    },
+    {
+      "id": "workshop-business", "name": "Running a Print Studio Safely and Profitably", "tier": 4, "requires": ["garment-printing", "special-effects-inks"], "hours": 15,
+      "summary": "Manage workflow, safety, waste, pricing and customer jobs so a print run is profitable and repeatable.",
+      "steps": ["Set a workflow: artwork approval, screen prep, test print, run, cure, quality check and packing.", "Handle chemicals properly, with SDS sheets, gloves, ventilation and the right drain and waste practices.", "Price jobs by setup, number of colours, garments and time, and quote with a clear minimum order.", "Keep a job log with ink recipes, exposure times and registration settings."],
+      "drills": ["Run a mock job of 24 shirts, timing each stage and calculating profit.", "Write a price sheet covering setup fee and per-print rates for 1 to 4 colours."],
+      "mastery": "You can deliver a 24 shirt, 2 colour job with under 2 rejects, from artwork to packed order, with a quote that covers costs.",
+      "mistakes": ["Washing emulsion and ink into drains against local rules.", "Underpricing setup time.", "Skipping test prints before a full run."]
+    },
+    {
+      "id": "screen-printing-mastery", "name": "Original Editions and Teaching", "tier": 5, "requires": ["four-colour-separation", "workshop-business"], "hours": 40,
+      "summary": "Produce a personal body of work, exhibit or sell it, and teach others safe, repeatable screen printing.",
+      "steps": ["Develop a series of 6 to 10 posters or garments with a consistent theme, palette and edition size.", "Submit to a print fair, gallery or poster show, with prints signed, numbered and mounted.", "Run a beginner workshop covering design, exposing, printing and clean-up with safety guidance.", "Document your methods in a studio manual with exposure times, ink recipes and troubleshooting."],
+      "drills": ["Teach 4 beginners to expose and print a one colour poster in a 3 hour session.", "Write a one page troubleshooting sheet for pinholes, bleed and poor registration."],
+      "mastery": "You exhibit or sell a numbered series of at least 6 prints and teach a group so each person pulls a clean, registered print.",
+      "mistakes": ["Skipping safety training when teaching.", "Producing editions without recording how they were made.", "Chasing every trend instead of developing a consistent voice."]
+    }
+  ]
+}

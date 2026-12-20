@@ -1,0 +1,101 @@
+{
+  "hobby": "puzzle-hunts",
+  "nodes": [
+    {
+      "id": "hunt-structure", "name": "How a Hunt Works", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understand the format: puzzles with no instructions, each yielding an answer word, and answers feeding into a final metapuzzle.",
+      "steps": ["Read a hunt's rules and note that puzzles give no instructions, so your first job is to work out what the puzzle wants.", "Look at an archived hunt such as MIT Mystery Hunt or Puzzled Pint and trace how answers feed a metapuzzle.", "Learn standard terms: answer, extraction, aha, flavor text, backsolve and meta.", "Work through a short beginner hunt with a friend to feel the flow from start to finish."],
+      "drills": ["Read three archived puzzles with their solutions and write down the first clue that revealed the mechanism in each.", "Solve a ten-puzzle beginner hunt over two sessions and note where you were stuck."],
+      "mastery": "You can explain how an answer, an extraction and a metapuzzle connect, and finish a beginner hunt with a partner.",
+      "mistakes": ["Searching for instructions that the puzzle intentionally lacks.", "Forgetting that answers are typically words or phrases that fit a given length.", "Ignoring flavor text, which often hides the first hint."]
+    },
+    {
+      "id": "pattern-spotting", "name": "Spotting Patterns and Oddities", "tier": 1, "requires": ["hunt-structure"], "hours": 4,
+      "summary": "Notice the strange features that signal a mechanism: odd phrasing, repeated words, unusual lengths and numbers.",
+      "steps": ["For each new puzzle, list every unusual feature: a title pun, a repeated item, a word list of equal length or an oddly worded clue.", "Check counts, such as the number of items, letters or lines, since matching numbers usually point to indexing.", "Try basic transformations, like reading first letters, last letters or every nth letter.", "Keep a notes sheet with the observations so your teammates can build on them."],
+      "drills": ["Take five solved puzzles and write down the oddity that gave away each mechanism within one minute.", "Practise listing ten features of an unfamiliar puzzle in under three minutes."],
+      "mastery": "You can list at least eight distinct oddities in a new puzzle in five minutes and name which are likely to matter.",
+      "mistakes": ["Trying clever theories before gathering basic observations.", "Missing that an equal-length word list suggests indexing.", "Working silently so teammates repeat your attempts."]
+    },
+    {
+      "id": "ciphers-and-encodings", "name": "Ciphers and Encodings", "tier": 1, "requires": ["pattern-spotting"], "hours": 6,
+      "summary": "Recognise and decode the common encodings that hunts use again and again, such as Morse, semaphore, braille, A1Z26 and Caesar shifts.",
+      "steps": ["Memorise or keep a reference sheet of Morse, braille, semaphore, NATO alphabet, ASCII binary and the A1Z26 mapping.", "Learn to spot signs of a Caesar or Atbash cipher by checking single-letter shifts and frequency.", "Decode ten sample messages by hand before using online tools, to understand the methods.", "Use a tool such as Nutrimatic or a spreadsheet for brute force checks, once you know what pattern to expect."],
+      "drills": ["Decode twenty short encoded phrases across six systems, timing yourself on each.", "Create a one-page cheat sheet and test yourself on recall of the six main systems."],
+      "mastery": "You can identify and decode any of six standard encodings in under two minutes each from a new example.",
+      "mistakes": ["Reaching for a cipher solver without checking for simpler encodings.", "Counting from zero when A1Z26 starts at one.", "Missing that some puzzles encode with colours or shapes rather than letters."]
+    },
+    {
+      "id": "wordplay-skills", "name": "Wordplay and Search Tools", "tier": 2, "requires": ["pattern-spotting"], "hours": 8,
+      "summary": "Master anagrams, hidden words, homophones, wordplay clues and the tools that search them quickly.",
+      "steps": ["Practise spotting anagram indicators and solving them by grouping letters, and learn to use a tool such as an anagram solver once you know the target.", "Use pattern search tools like Nutrimatic and OneLook to find words that fit a letter pattern, including blanks.", "Learn to find hidden words across phrase boundaries, and homophones that sound alike but are spelled differently.", "Keep a personal toolkit of search sites and bookmark them for quick access."],
+      "drills": ["Solve fifteen anagrams of 8 to 12 letters, first by hand and then with a tool, comparing times.", "Use Nutrimatic to find five phrases matching a pattern like a 3-4-5 word shape."],
+      "mastery": "You can find a six-word phrase from a letter pattern using a search tool in under five minutes, and explain the search you used.",
+      "mistakes": ["Relying on tools before understanding the likely mechanism.", "Missing multi-word answers because you searched single words.", "Forgetting that the answer length is a clue in itself."]
+    },
+    {
+      "id": "team-workflow", "name": "Working Well on a Team", "tier": 2, "requires": ["hunt-structure"], "hours": 6,
+      "summary": "Use shared documents, clear roles and good communication so the team solves more puzzles than any single person could.",
+      "steps": ["Set up a shared spreadsheet or document for each puzzle, with the data copied in and a notes column for observations.", "Share partial progress early and mark clearly which puzzle you are working on to avoid duplication.", "Assign roles like answer-submitter, hint-requester and tracker for the metapuzzle during live events.", "Hold a short debrief after each hunt to note what slowed the team down."],
+      "drills": ["Run a mock hunt with three friends, using a shared sheet and recording the time per puzzle.", "Practise handing off a stuck puzzle with a two-minute summary of what you have tried."],
+      "mastery": "You can run a team through a ten-puzzle hunt using a shared sheet with no duplicated work and a clean record of every submission.",
+      "mistakes": ["Solving alone for an hour without updating teammates.", "Submitting answers without confirming spelling and extraction.", "Failing to record what you tried, so others repeat it."]
+    },
+    {
+      "id": "extraction-methods", "name": "Extraction and Indexing", "tier": 2, "requires": ["ciphers-and-encodings", "wordplay-skills"], "hours": 8,
+      "summary": "Turn a set of intermediate answers into the final answer word by indexing, ordering, and reading selected letters.",
+      "steps": ["Identify which items should be indexed by a number, such as 'third letter of each answer', and which need ordering first.", "Look for ordering clues like dates, alphabetic order, numeric order or positions in a story.", "Check that the extracted letters form a word or phrase that matches the answer length.", "If the extraction yields gibberish, check the order, the indexing count and whether a different ordering clue exists."],
+      "drills": ["Extract the answer from ten sample puzzles that have solved intermediate words and an index list.", "Take one puzzle's solved data and try three alternative orderings to see how the final output changes."],
+      "mastery": "You can extract the final answer from a solved puzzle's intermediate data in under five minutes, and explain why the order is right.",
+      "mistakes": ["Indexing from zero when puzzles count from one.", "Using the wrong ordering clue.", "Giving up when letters look like gibberish rather than trying a different order."]
+    },
+    {
+      "id": "specialist-puzzles", "name": "Specialist Puzzle Types", "tier": 3, "requires": ["extraction-methods", "team-workflow"], "hours": 14,
+      "summary": "Handle the broader families of hunt puzzles: logic grids, crosswords, cryptics, maps, image identification and spreadsheet-style data puzzles.",
+      "steps": ["Learn the basics of cryptic crossword clue structure, since many hunts use cryptic-style clues.", "Practise logic puzzles and grid solves, and learn standard techniques such as elimination and cross-referencing.", "Identify images and data by using reverse image search, maps and trivia search carefully.", "Work with spreadsheets, using filters, sorting and simple formulas to explore big data puzzles."],
+      "drills": ["Solve ten cryptic clues, ten logic grids and five image identification tasks in a single week.", "Use a spreadsheet to sort and filter a dataset of at least fifty rows to find a hidden pattern."],
+      "mastery": "You can solve a puzzle from each of four specialist families, each in under thirty minutes, during a practice session.",
+      "mistakes": ["Skipping a family of puzzles because it feels unfamiliar.", "Using reverse image search without checking for edited images.", "Forgetting to document the spreadsheet steps."]
+    },
+    {
+      "id": "metapuzzle-solving", "name": "Solving Metapuzzles", "tier": 3, "requires": ["extraction-methods", "team-workflow"], "hours": 12,
+      "summary": "Use a partial set of answers to work out the metapuzzle's rule, backsolve missing answers and finish the hunt faster.",
+      "steps": ["Study how metapuzzles use answer sets, such as shared themes, anagram patterns or letters at a certain index.", "Look at the available answers to find patterns before all the puzzles are solved.", "Backsolve by guessing the missing answers from the meta's pattern, then check them against the puzzle.", "Keep a visible table of known answers so the whole team can see the meta's progress."],
+      "drills": ["Solve three archived metapuzzles using only half of the answers, recording your reasoning.", "Backsolve one missing answer from a meta and then verify it by solving the original puzzle."],
+      "mastery": "You can solve an archived metapuzzle with at least 25 percent of answers missing, using backsolving and pattern reasoning.",
+      "mistakes": ["Waiting for every answer before looking at the meta.", "Forcing a backsolve guess without verifying.", "Not recording the answer table for the team."]
+    },
+    {
+      "id": "live-events", "name": "Live and On-Site Events", "tier": 3, "requires": ["team-workflow", "specialist-puzzles"], "hours": 10,
+      "summary": "Compete in real-world events such as city-wide hunts, with maps, physical objects, time pressure and public-space etiquette.",
+      "steps": ["Join a local event such as a city puzzle hunt or Puzzled Pint, and read the safety and etiquette rules beforehand.", "Plan transport, food, water and phone batteries, and keep a map of the area and your route.", "Agree who will carry the packet, who will take photos and who will solve at each stop.", "Respect the public spaces and any businesses the hunt uses, and never trespass or touch anything not meant to be used."],
+      "drills": ["Complete a full on-site event with a team and record how much time each leg took.", "Pre-plan a route for a mock city hunt, including a plan for rain or closed locations."],
+      "mastery": "You can finish a live on-site event with a team, respecting all rules and public space, and give a clear debrief on timing and route.",
+      "mistakes": ["Running through traffic or crossing roads unsafely to save time.", "Touching or moving objects not part of the hunt.", "Not carrying water, a charged phone or a printed backup."]
+    },
+    {
+      "id": "write-a-puzzle", "name": "Writing Your First Puzzles", "tier": 4, "requires": ["specialist-puzzles", "metapuzzle-solving"], "hours": 20,
+      "summary": "Design a fair puzzle with a clear aha, a clean extraction and a unique answer, and test it on solvers who have not seen it.",
+      "steps": ["Start with an idea, such as a wordplay, a data set or a visual trick, and choose an answer that is fun and fits the extraction.", "Write the puzzle so it has a clear first foothold, a middle that rewards the aha and a satisfying extraction.", "Test the puzzle on at least three solvers, watching silently and noting where they stall.", "Add hints or tweak the clues until a motivated solver can finish in about 30 to 60 minutes."],
+      "drills": ["Write and test three puzzles, each with a different mechanism and a different tester set.", "Revise one puzzle after testing and record how the median solve time changes."],
+      "mastery": "You have authored three puzzles, each solved by at least three independent testers within the target time with no unfair step.",
+      "mistakes": ["Making the aha so obscure that nobody can find the first step.", "Testing only on teammates who know your style.", "Forgetting that a puzzle can have an unintended second solution."]
+    },
+    {
+      "id": "run-a-hunt", "name": "Authoring and Running a Hunt", "tier": 4, "requires": ["write-a-puzzle", "live-events"], "hours": 40,
+      "summary": "Create a full hunt with a coherent story, a set of puzzles, a metapuzzle, a hint system and the logistics to run it for other teams.",
+      "steps": ["Choose a theme and plan eight to twelve puzzles, a meta and a flow of unlocks, then assign puzzles to authors if working in a group.", "Build the metapuzzle first so the answers fit its mechanism, then write puzzles to produce those answers.", "Set up the submission and hint system, with clear rules for hint cost and answer checking.", "Test-solve the entire hunt with a fresh team and fix every fairness issue before launch."],
+      "drills": ["Run a full test of the hunt with three teams and record solve times for each puzzle.", "Write the hint ladder for three puzzles, with three increasingly specific hints each."],
+      "mastery": "You have run a complete hunt with at least three external teams finishing, with a documented test round and a working hint system.",
+      "mistakes": ["Writing puzzles before deciding the meta's answers.", "Launching without a full external test solve.", "Giving hints that give away the answer without teaching the mechanism."]
+    },
+    {
+      "id": "hunt-leadership", "name": "Leading Teams and the Community", "tier": 5, "requires": ["run-a-hunt", "metapuzzle-solving"], "hours": 60,
+      "summary": "Captain a team through a major hunt, write for a large event or help run the community, and mentor others in the craft.",
+      "steps": ["Captain a team through a multi-day hunt, setting strategy, managing breaks and balancing puzzle assignments across skill levels.", "Join the writing or testing team for a large hunt, taking responsibility for a puzzle set and a clear editorial review process.", "Mentor two newcomers through their first hunt, teaching them how to read puzzles and share their notes.", "Write up a post-hunt retrospective with data on solve times, hint use and lessons learned for next year."],
+      "drills": ["Run a ninety-minute team training that covers ciphers, extraction and spreadsheet use for new members.", "Write a postmortem for a hunt you ran or played, with at least five concrete changes for next time."],
+      "mastery": "You have captained a team through a major hunt or helped write one, and mentored at least two newcomers who completed their first events.",
+      "mistakes": ["Taking over puzzles instead of teaching teammates to solve.", "Letting a hunt run late into the night without rest breaks.", "Skipping the retrospective, so the same errors repeat."]
+    }
+  ]
+}

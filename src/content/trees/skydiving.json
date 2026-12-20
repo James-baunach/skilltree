@@ -1,0 +1,117 @@
+{
+  "hobby": "skydiving",
+  "nodes": [
+    {
+      "id": "tandem-first-jump", "name": "Tandem First Jump", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Experience freefall and canopy flight safely with an instructor, and decide whether to commit to the sport.",
+      "steps": ["Choose a drop zone affiliated with your national body such as USPA, BPA or the national equivalent, and check its safety record and reviews.", "Listen closely to the ground briefing on harness position, the arch, and the landing posture with legs lifted.", "In freefall keep your head back and legs bent up behind you, then relax once the canopy opens.", "Ask your instructor about the next steps in a student progression before you leave."],
+      "drills": ["Rehearse the arch and landing position 20 times on the ground before boarding the aircraft.", "Write down the questions you want your instructor to answer about the student progression and cost."],
+      "mastery": "You complete a tandem jump, can describe each phase from exit to landing, and have chosen a training path.",
+      "mistakes": ["Choosing a drop zone only for the lowest price.", "Skipping the ground briefing because you are nervous.", "Forgetting to lift your legs on landing."]
+    },
+    {
+      "id": "ground-school", "name": "Student Ground School", "tier": 1, "requires": ["tandem-first-jump"], "hours": 8,
+      "summary": "Learn the theory and emergency procedures that every student must master before the first solo jump.",
+      "steps": ["Study gear components: container, main canopy, reserve, automatic activation device (AAD) and altimeter.", "Memorise the emergency procedure for a malfunction: look, locate, grab, cutaway and pull the reserve.", "Practise canopy flight, flaring and a parachute landing fall (PLF) on a mockup or a low ground rig.", "Read the basic safety requirements for your national body and pass the written test."],
+      "drills": ["Repeat the emergency procedure on a hang rig or ground mockup 30 times until it is automatic.", "Do 10 PLFs in each direction on a soft surface, keeping feet and knees together."],
+      "mastery": "You pass the written exam and perform the full malfunction procedure in under 5 seconds from a standing position.",
+      "mistakes": ["Treating emergency procedures as a formality.", "Mixing up the cutaway and reserve handles.", "Landing with locked legs instead of a PLF."]
+    },
+    {
+      "id": "aff-level-1-2", "name": "AFF Levels 1 and 2: Stable Exit", "tier": 1, "requires": ["ground-school"], "hours": 4,
+      "summary": "Make your first accelerated freefall jumps with two instructors holding you, focusing on a stable arch and altitude awareness.",
+      "steps": ["Rehearse the exit and arch on the ground, then climb out and exit when the instructors signal.", "Hold a symmetrical arch and make eye contact with your instructor in freefall.", "Check your altimeter every 5 seconds and practise the pull sequence at the correct altitude.", "Deploy by about 5,500 feet or the altitude your school sets and fly the canopy to the landing area."],
+      "drills": ["Do 15 arch checks in a mirror or on a creeper, counting 'one thousand' to 5 each time.", "Run a visualisation of each jump 3 times before you board."],
+      "mastery": "You complete AFF levels 1 and 2 with a stable arch, on-time pull and a landing within 100 metres of the target.",
+      "mistakes": ["Flailing arms and legs out of the exit.", "Fixating on the instructor and missing the pull altitude.", "Flaring too early and stalling the canopy high."]
+    },
+    {
+      "id": "canopy-basics", "name": "Canopy Control and Landing Patterns", "tier": 1, "requires": ["aff-level-1-2"], "hours": 4,
+      "summary": "Fly a standard landing pattern, read the wind and land safely in the target area every jump.",
+      "steps": ["Check wind direction on the ground and plan a downwind, base and final leg around it.", "Fly the pattern at set altitudes such as 1,000 feet for downwind and 600 feet for base, and turn into the wind at 300 feet.", "Look for other canopies, give way to lower jumpers and avoid low turns.", "Flare progressively from about 6 feet and land with feet together and weight forward."],
+      "drills": ["Fly 10 jumps in a row landing within 50 metres of a chosen marker.", "Practise holding half-brakes for 30 seconds at altitude to learn the canopy stall point."],
+      "mastery": "You land within 25 metres of the target on 5 consecutive jumps with a correct pattern.",
+      "mistakes": ["Making low turns close to the ground.", "Landing downwind because you did not check the windsock.", "Flaring too hard or too early."]
+    },
+    {
+      "id": "aff-level-3-7", "name": "AFF Levels 3 to 7: Turns, Tracking and Solo", "tier": 2, "requires": ["canopy-basics"], "hours": 10,
+      "summary": "Progress through the student jumps that teach controlled turns, forward movement and recovery from instability.",
+      "steps": ["Practise 90 and 180 degree turns by shifting your shoulders and dropping a hand, keeping your arch steady.", "Add forward movement with a slight leg extension and dive and stop drills.", "Do 360 degree turns and practise a stable back-to-belly recovery without help.", "Clear your airspace by waving off before the pull, then deploy at your set altitude."],
+      "drills": ["Complete 5 solo jumps with a 360 degree turn in each and a deploy altitude within 300 feet of target.", "Review each jump's video with your instructor and list three corrections."],
+      "mastery": "You finish your AFF progression and are cleared for solo with consistent, on-heading turns and deployments at a safe altitude.",
+      "mistakes": ["Turning with the whole body and losing the arch.", "Chasing a skill and forgetting your altitude.", "Skipping the debrief after an imperfect jump."]
+    },
+    {
+      "id": "a-licence", "name": "A Licence and the First 25 Jumps", "tier": 2, "requires": ["aff-level-3-7"], "hours": 8,
+      "summary": "Complete the requirements for your first licence, including a wind limit, 25 jumps and a check dive.",
+      "steps": ["Complete the minimum 25 jumps with logged skills such as turns, tracking, docking with a partner and a night or high-wind briefing.", "Pack your own main parachute under supervision, using a certified rigger to check your first packs.", "Pass the licence checklist covering canopy control, freefall and equipment knowledge.", "Know your local rules, such as minimum cloud clearance and your drop zone's wind limits."],
+      "drills": ["Pack 10 main canopies with a coach checking your pack job each time.", "Fly 5 freefall jumps solving a different task each, such as a 360 turn, a track and a dive."],
+      "mastery": "You earn your A licence and can pack a main parachute that a rigger would approve on three consecutive checks.",
+      "mistakes": ["Packing carelessly and leaving line twists.", "Ignoring the drop zone's weather limits.", "Rushing through the 25 jumps without solving the skills."]
+    },
+    {
+      "id": "tracking-and-freefall-skills", "name": "Tracking and Freefall Control", "tier": 2, "requires": ["aff-level-3-7"], "hours": 8,
+      "summary": "Move horizontally in freefall with a tracking position and learn to maintain heading, essential to separate safely from others.",
+      "steps": ["Form a tracking position with arms swept back and legs straight, with your chest slightly arched.", "Track for 5 to 10 seconds then flare out, aiming to cover a distance away from the exit point.", "Use a heading reference such as a road or cloud edge to track in a straight line.", "Practise tracking away from a group before opening to prevent collisions."],
+      "drills": ["Do 10 tracking jumps on a fixed heading, checking your GPS or video for distance each time.", "Track away from a partner for 5 seconds on 5 jumps and compare separation."],
+      "mastery": "You can track in a stable straight line for 10 seconds and open at least 100 metres away from your exit partner.",
+      "mistakes": ["Tracking with a tense body and losing heading.", "Opening too close to other jumpers.", "Not checking altitude while concentrating on tracking."]
+    },
+    {
+      "id": "belly-fs-two-way", "name": "Belly Flying: Two-Way Formation Skydives", "tier": 2, "requires": ["a-licence"], "hours": 10,
+      "summary": "Fly relative to a partner, approach safely and dock on a grip, the building block of formation skydiving.",
+      "steps": ["Plan the jump with a partner: exit order, who is the base and who is the diver, and the pull altitude.", "Approach level and slowly to dock with the base, controlling speed with your legs and shoulders.", "Hold the grip while flying a stable position then break off and track away.", "Debrief using video and note where the diver was too fast or off level."],
+      "drills": ["Do 10 two-way jumps docking at least once on each.", "Practise a 5 second dock-and-hold on 3 jumps in a row with a coach."],
+      "mastery": "You dock with a partner and hold the grip for 5 seconds on 5 consecutive two-way jumps, breaking off by the planned altitude.",
+      "mistakes": ["Diving at the base too fast.", "Looking only at your partner and missing altitude.", "Skipping the break-off plan."]
+    },
+    {
+      "id": "b-licence-canopy-course", "name": "B Licence and Canopy Piloting Course", "tier": 3, "requires": ["belly-fs-two-way", "tracking-and-freefall-skills"], "hours": 15,
+      "summary": "Earn a 50-jump B licence with a canopy handling course and a wider range of skills, preparing for more advanced disciplines.",
+      "steps": ["Complete at least 50 jumps and pass a canopy handling course that teaches flat turns, braked approaches and rear riser flares.", "Learn to size a canopy by wing loading, staying around 1.0 or lower until you have 200 or more jumps.", "Practise stalls and rear riser landings at a safe altitude over the drop zone.", "Pass the licence jumps, including a group skydive and a night or demo skill if your national body requires it."],
+      "drills": ["Do 10 jumps practising rear riser flares at altitude then on landing approaches.", "Fly 5 hop and pops at around 4,000 feet to rehearse quick canopy pattern setting."],
+      "mastery": "You earn your B licence and can land a canopy within 10 metres of a target on 8 of 10 consecutive jumps.",
+      "mistakes": ["Downsizing a canopy too soon for the ego.", "Doing low hook turns without training.", "Ignoring the canopy course because freefall is more fun."]
+    },
+    {
+      "id": "freefly-basics", "name": "Freefly: Sit, Back and Head Positions", "tier": 3, "requires": ["b-licence-canopy-course"], "hours": 20,
+      "summary": "Learn to fly sit, back and head-down positions with a coach, adding vertical dimensions to your flying.",
+      "steps": ["Start with back flying, using your arms and legs to hold altitude relative to a partner.", "Progress to sit flying with your hips at the lowest point, using your arms as stabilisers.", "Try head down with a coach, starting from a relaxed angle and learning to control speed.", "Stay aware of the high fall rate and plan the break-off higher, often at 6,000 feet."],
+      "drills": ["Do 10 tunnel sessions of 2 minutes or 10 coached jumps practising sit and back transitions.", "Film each jump and compare your head-down angle with a coach's target."],
+      "mastery": "You hold a stable sit and back position for 20 seconds and transition between them on 5 consecutive jumps.",
+      "mistakes": ["Going head down too early without coaching.", "Pulling at the usual altitude despite a faster fall rate.", "Tensing the neck and losing control."]
+    },
+    {
+      "id": "wingsuit", "name": "Wingsuit Flying", "tier": 3, "requires": ["b-licence-canopy-course"], "hours": 15,
+      "summary": "Fly a wingsuit for long glides across the sky, after meeting the experience requirement and coaching.",
+      "steps": ["Meet the common requirement of at least 200 jumps before a first wingsuit jump, and take a first flight course from a certified coach.", "Practise deploying the suit zip, arm wings and leg wings, and check the arm release and handle positions.", "Fly a stable, controlled glide while keeping wings symmetrical and heads-up.", "Plan a deployment at 3,500 feet or higher, since the wingsuit slows your fall rate and shifts the pull timing."],
+      "drills": ["Complete a first-flight course of 5 coached jumps with a logbook sign-off.", "Fly 10 more jumps focusing on a straight line and a stable deploy."],
+      "mastery": "You complete a wingsuit first flight course and then fly 10 solo wingsuit jumps with clean exits, steady glides and a deploy at the planned altitude.",
+      "mistakes": ["Starting wingsuit with too few jumps.", "Skipping pre-jump checks of arm release.", "Opening too low because the descent feels slow."]
+    },
+    {
+      "id": "four-way-fs", "name": "4-Way Formation Skydiving", "tier": 4, "requires": ["belly-fs-two-way", "b-licence-canopy-course"], "hours": 60,
+      "summary": "Train with a team to fly speed formation sequences, using random and block formations as in competition.",
+      "steps": ["Join a team with a coach and a camera flyer, and memorise a draw of random formations and block sequences.", "Rehearse dirt dives on the ground with creepers, walking through each point and exit.", "Fly 30-second working-time jumps, aiming for a set number of points in a round.", "Review video after every jump to find the slowest transition and fix it."],
+      "drills": ["Fly 10 training jumps per weekend on a set of 6 random formations and log your points.", "Do 5 wind tunnel sessions of 30 minutes focused on team transitions."],
+      "mastery": "Your team scores an average of at least 10 points in 35 seconds across 10 jumps in a national-level meet.",
+      "mistakes": ["Skipping the dirt dive and wasting a jump.", "Blaming the video flyer for your team's problems.", "Breaking altitude rules to get one more point."]
+    },
+    {
+      "id": "coach-rating", "name": "Coach and Instructor Ratings", "tier": 4, "requires": ["a-licence", "freefly-basics"], "hours": 80,
+      "summary": "Qualify as a coach or instructor, teaching new skydivers in freefall and on the ground under the national body's rules.",
+      "steps": ["Meet the experience and licence thresholds such as 200 jumps or more for a coach, and take a coach course.", "Learn the national body's student programme, instructor standards and incident reporting.", "Assist AFF or coach jumps under a mentor and give clear verbal and signalled debriefs.", "Pass the ratings exam and a practical jump evaluation."],
+      "drills": ["Run 10 mock ground school sessions using a checklist and record the time for each topic.", "Coach 10 jumps with a mentor reviewing your video debriefs."],
+      "mastery": "You hold a coach rating and have taught at least 20 students through the skills for their licence.",
+      "mistakes": ["Overloading a student with too many corrections.", "Skipping the pre-jump safety checks of a student's gear.", "Letting friendship soften the standards for signing off."]
+    },
+    {
+      "id": "competition-or-load-organising", "name": "Competition, Load Organising and Large Formations", "tier": 5, "requires": ["four-way-fs", "coach-rating"], "hours": 150,
+      "summary": "Compete at national level or organise 20+ person formation skydives and big-way records at boogies.",
+      "steps": ["Qualify for a national championship in a discipline such as 4-way, 8-way or freefly, with a coach and a training budget.", "Study load organising: slot choice, exit separation, break-off altitude and canopy traffic.", "Join a large formation camp such as a 30-way or more and master your slot by dirt diving with a map.", "Record every large load debrief and share lessons learned with the next organiser."],
+      "drills": ["Plan and run 5 load-organised jumps of at least 10 people with written plans and debriefs.", "Train 50 tunnel hours in a season to prepare for a competition."],
+      "mastery": "You compete in a national championship or successfully organise a 20-way or larger formation jump with a documented plan and safe break-off.",
+      "mistakes": ["Planning a big formation without a break-off altitude buffer.", "Ignoring canopy traffic after a large load.", "Burning out from over-training with no recovery."]
+    }
+  ]
+}

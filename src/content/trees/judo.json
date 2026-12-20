@@ -1,0 +1,157 @@
+{
+  "hobby": "judo",
+  "nodes": [
+    {
+      "id": "judo-etiquette", "name": "Dojo Etiquette & Gi Care", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Judo is built on mutual respect and safety. Knowing how to bow, tie your belt and behave in the dojo keeps training smooth and keeps partners safe.",
+      "steps": ["Learn the standing bow (ritsurei) and the seated bow (zarei) and when each is used.", "Tie your belt with a square knot and wear a clean gi, trimmed nails and no jewellery.", "Follow the sensei's signals for starting, stopping and changing partners.", "Always bow before and after working with a partner, and when stepping on or off the mat."],
+      "drills": ["Practise tying your belt 10 times until it is neat, flat and stays tied through a full class.", "Run through 3 complete bow routines at the start of class, standing and kneeling."],
+      "mastery": "You enter, bow, tie your belt and begin class without prompting, and a coach finds nothing to correct.",
+      "mistakes": ["Wearing jewellery or having long nails that can cut a partner.", "Ignoring the instructor's stop signal and continuing to throw.", "Stepping on the mat in outdoor shoes."]
+    },
+    {
+      "id": "ukemi-back", "name": "Back Breakfalls (Ushiro Ukemi)", "tier": 1, "requires": ["judo-etiquette"], "hours": 4,
+      "summary": "Breakfalls let you land safely when thrown. Master them first and every throw you train afterward becomes safer.",
+      "steps": ["Sit, tuck your chin to your chest, roll back and slap the mat at 45 degrees with both arms.", "Progress to a squat, then a standing back fall, keeping your eyes on your belt.", "Keep your head off the mat and exhale sharply on impact so the slap spreads the force.", "Add a partner pushing you back gently so you learn to fall without planning it."],
+      "drills": ["Do 20 back breakfalls each session in 3 stages: 7 sitting, 7 squatting, 6 standing.", "Practise 10 back breakfalls from a walking step, falling backward as you take the step."],
+      "mastery": "You perform 20 standing back breakfalls with a loud slap and no head contact.",
+      "mistakes": ["Letting the head hit the mat, which risks concussion.", "Landing with arms straight beside the body instead of slapping at 45 degrees.", "Holding the breath on impact."]
+    },
+    {
+      "id": "ukemi-side-roll", "name": "Side & Rolling Breakfalls", "tier": 1, "requires": ["ukemi-back"], "hours": 4,
+      "summary": "Side breakfalls and forward rolling falls prepare you for throws that send you sideways, over the shoulder or forward.",
+      "steps": ["Lie on your back and practise a side slap with one arm, the other hand across your chest.", "Progress from kneeling to squatting to standing side falls on both sides.", "Learn the forward roll (mae mawari ukemi) from kneeling, then from standing.", "Roll over the shoulder and across the back diagonally, never over the head or spine."],
+      "drills": ["Do 15 side falls on each side every session, working from kneeling to standing.", "Do 10 forward rolls from standing, alternating shoulders, ending in a slap or standing up."],
+      "mastery": "You roll cleanly over either shoulder 10 times and finish standing without using your hands.",
+      "mistakes": ["Rolling over the head instead of the shoulder.", "Landing flat on the elbow and bruising the joint.", "Rushing the progression before the low falls are automatic."]
+    },
+    {
+      "id": "kumi-kata", "name": "Grips (Kumi Kata)", "tier": 1, "requires": ["judo-etiquette"], "hours": 4,
+      "summary": "The fight starts with the grip. The standard lapel and sleeve hold controls your partner's balance and decides which throws are available.",
+      "steps": ["Take a sleeve grip at the elbow and a lapel grip at the collarbone with a relaxed, hooked hand.", "Move around the mat while holding the grip, keeping your arms bent and elbows low.", "Practise breaking an opponent's grip by stripping the wrist with both hands or turning the body away.", "Switch between left and right grips so you can attack from either side."],
+      "drills": ["Spend 3 rounds of 2 minutes gripping and breaking grips with a resisting partner.", "Practise 20 grip entries each side, getting your preferred grip before the partner takes theirs."],
+      "mastery": "You secure and keep your preferred grip against a resisting partner for 20 seconds.",
+      "mistakes": ["Gripping with straight, stiff arms that tire fast.", "Holding on with tense hands instead of controlling with posture.", "Ignoring the opponent's grips until they have already taken yours."]
+    },
+    {
+      "id": "posture-movement", "name": "Posture, Movement & Kuzushi", "tier": 1, "requires": ["kumi-kata"], "hours": 4,
+      "summary": "Judo is about balance. Kuzushi is breaking your partner's balance before you throw, and it is what makes a throw easy.",
+      "steps": ["Stand in natural posture (shizen hontai) with relaxed knees and the head over the hips.", "Move in tsugi ashi (follow steps), one foot following the other, rather than crossing the feet.", "Pull and push your partner to feel the 8 directions of kuzushi, moving them onto their toes or heels.", "Move with your partner as they step, keeping your own balance while you break theirs."],
+      "drills": ["Do 5 rounds of 1 minute of walking and unbalancing a partner with grips only.", "Do 20 pull and push balance breaks in each of 4 directions while the partner stays relaxed."],
+      "mastery": "You break a partner's balance in 4 of the 8 directions on command, without them stepping.",
+      "mistakes": ["Crossing the feet while moving, which makes you easy to sweep.", "Bending at the waist and leaving your hips behind.", "Pulling with the arms only and not turning the whole body."]
+    },
+    {
+      "id": "osoto-gari", "name": "Osoto Gari (Major Outer Reap)", "tier": 2, "requires": ["posture-movement", "ukemi-back"], "hours": 6,
+      "summary": "A classic rear throw where you reap your partner's leg from the outside while driving them backward. It teaches forward commitment and balance.",
+      "steps": ["Break your partner's balance to the rear right corner with your sleeve and lapel grips.", "Step your support foot beside their right foot, pointing your toes in the direction of the throw.", "Sweep your reaping leg back and up against their leg, with your whole body following.", "Drive your chest down and forward to finish the throw, keeping your sleeve hand to control the fall."],
+      "drills": ["Do 3 sets of 10 uchikomi (entries) each side without throwing, stopping at the reap position.", "Throw a cooperative partner 10 times each side with a held sleeve to control the landing."],
+      "mastery": "You throw a cooperative partner cleanly with osoto gari 10 times each side, holding the sleeve to protect the landing.",
+      "mistakes": ["Reaching with the leg without stepping close first.", "Looking down, which pulls your posture forward and weakens the reap.", "Leaning back instead of driving forward over the partner."]
+    },
+    {
+      "id": "ogoshi", "name": "O Goshi (Major Hip Throw)", "tier": 2, "requires": ["posture-movement", "ukemi-side-roll"], "hours": 6,
+      "summary": "A fundamental hip throw that teaches you to load your partner onto your hips and lift with your legs, not your back.",
+      "steps": ["Pivot in with your feet inside your partner's feet, your back to their chest.", "Wrap your arm around their back and drop your hips below theirs with knees bent.", "Straighten your legs and rotate to throw them over your hips, keeping their sleeve high.", "Maintain control of the sleeve so they land safely on their back."],
+      "drills": ["Do 3 sets of 10 uchikomi each side, getting the hips under before loading.", "Perform 8 full throws on a cooperative partner each side with a controlled landing."],
+      "mastery": "You throw a cooperative partner with o goshi 8 times each side with good control and a safe landing.",
+      "mistakes": ["Bending at the waist rather than getting your hips under.", "Not pulling the partner close to your body.", "Letting go of the sleeve, which drops the partner on the head."]
+    },
+    {
+      "id": "seoi-nage", "name": "Ippon Seoi Nage", "tier": 2, "requires": ["posture-movement", "ukemi-side-roll"], "hours": 7,
+      "summary": "A shoulder throw where you load your partner onto your back and throw them over. It is used at every level of competition.",
+      "steps": ["Pull the partner's sleeve high and step in to turn, with the lapel hand pulling the elbow close.", "Place your arm under their armpit and bend your knees so your back is below their chest.", "Straighten your legs and rotate to throw them over your shoulder.", "Keep their arm controlled until they have landed."],
+      "drills": ["Do 4 sets of 10 uchikomi each side, spinning fully and loading the partner onto your back.", "Throw 10 cooperative partners each side, holding the sleeve through the fall."],
+      "mastery": "You throw a cooperative partner with seoi nage 10 times each side without losing the sleeve grip.",
+      "mistakes": ["Turning in without bending the knees.", "Losing the sleeve grip as you pivot.", "Dropping the elbow low and giving the partner room to escape."]
+    },
+    {
+      "id": "newaza-basics", "name": "Ground Control (Osaekomi)", "tier": 2, "requires": ["ukemi-back"], "hours": 6,
+      "summary": "Pins hold your partner on their back for 20 seconds to score ippon. Kesa gatame and yoko shiho gatame are the basics.",
+      "steps": ["Learn kesa gatame: trap the arm under your armpit and control the head with your other arm.", "Learn yoko shiho gatame, the side four-quarter hold, with your chest across their chest.", "Keep your hips low and heavy, with legs wide for balance.", "Practise escapes by bridging and shrimping to create space."],
+      "drills": ["Hold each pin for 20 seconds, 5 rounds, with the partner resisting 50 percent.", "Do 3 sets of escapes from kesa gatame, bridging toward the trapped arm and turning to your knees."],
+      "mastery": "You hold kesa gatame for 20 seconds against moderate resistance and escape it from the bottom.",
+      "mistakes": ["Sitting too high and losing chest pressure.", "Giving the arm for free.", "Forgetting to control the head."]
+    },
+    {
+      "id": "uchikomi-nagekomi", "name": "Uchikomi & Nagekomi Training", "tier": 2, "requires": ["osoto-gari", "ogoshi"], "hours": 8,
+      "summary": "Repeated entries (uchikomi) and full throws (nagekomi) build the speed and precision that make a throw work against resistance.",
+      "steps": ["Do uchikomi with a partner holding still, stopping at the fitting position each rep.", "Increase speed and add a stepping movement before the entry.", "Perform nagekomi with a gentle throw, completing the fall every time.", "Alternate sides each set to build both left and right."],
+      "drills": ["Do 5 sets of 20 uchikomi per throw, each with kuzushi and a full fitting position.", "Do 10 nagekomi per throw on each side with the partner relaxing but not helping."],
+      "mastery": "You complete 20 uchikomi in 30 seconds with consistent form on each throw.",
+      "mistakes": ["Practising without kuzushi, which builds bad habits.", "Rushing and getting sloppy in the fitting position.", "Only drilling your strong side."]
+    },
+    {
+      "id": "uki-goshi-tai-otoshi", "name": "Tai Otoshi & Harai Goshi", "tier": 3, "requires": ["seoi-nage", "uchikomi-nagekomi"], "hours": 10,
+      "summary": "Two more throws that expand your toolbox: tai otoshi (body drop) and harai goshi (sweeping hip), both strong against different postures.",
+      "steps": ["Learn tai otoshi by blocking the partner's lead leg with your straightened leg and pulling them over it.", "Learn harai goshi by sweeping the leg across your hip while turning in with a high sleeve pull.", "Practise both with uchikomi, stopping at the fitting position to check balance.", "Practise on a cooperative partner, building speed over several sessions."],
+      "drills": ["Do 4 sets of 10 uchikomi on each throw, holding the fitting position for one second.", "Do 10 nagekomi for each throw on each side, aiming for a flat, controlled landing."],
+      "mastery": "You throw a cooperative partner with each throw 8 times with good form and a controlled landing.",
+      "mistakes": ["Sweeping before breaking balance.", "Letting the elbow drift away from the body.", "Falling on the partner after the throw."]
+    },
+    {
+      "id": "combinations", "name": "Combinations & Counters", "tier": 3, "requires": ["uchikomi-nagekomi", "osoto-gari"], "hours": 12,
+      "summary": "Linking two throws and countering an opponent's attack makes you unpredictable and harder to throw.",
+      "steps": ["Practise osoto gari to ouchi gari chains, using the first attack to push the partner onto the heel.", "Link uchi mata to harai goshi, entering the second when the partner blocks the first.", "Learn simple counters such as tai otoshi against osoto gari and ura nage against a forward lean.", "Drill each combination against a moving, resisting partner."],
+      "drills": ["Do 4 sets of 8 chains each side, finishing with a full throw on every fourth rep.", "Do 3 rounds of 3 minutes of randori with the aim to attack at least 5 times per round."],
+      "mastery": "You land a combination throw against a resisting partner in randori at least once per session.",
+      "mistakes": ["Throwing both techniques in the same direction.", "Stalling between attacks and letting the partner reset.", "Telegraphing the first attack with a big step."]
+    },
+    {
+      "id": "shime-kansetsu", "name": "Chokes & Armlocks", "tier": 3, "requires": ["newaza-basics"], "hours": 12,
+      "summary": "Strangles (shime waza) and armlocks (kansetsu waza) end ground fights. Judo allows only elbow locks and choking techniques that act on the arteries.",
+      "steps": ["Learn juji gatame (cross armlock), controlling the elbow and pinning the arm between your thighs.", "Learn okuri eri jime (sliding collar choke), pulling the lapel tight across the neck.", "Always apply slowly and release the instant your partner taps.", "Practise escape defences by turning into the choke and protecting the elbow."],
+      "drills": ["Do 3 sets of 5 armlock setups per side with a fully cooperative partner.", "Drill 10 chokes on a compliant partner, tightening over 3 seconds and releasing on a tap."],
+      "mastery": "You finish a choke and an armlock in light randori and release immediately on a tap.",
+      "mistakes": ["Cranking submissions fast, which can injure the elbow.", "Ignoring the partner's tap or voice.", "Applying chokes to the throat instead of the arteries of the neck."]
+    },
+    {
+      "id": "randori", "name": "Randori (Free Practice)", "tier": 3, "requires": ["combinations", "newaza-basics"], "hours": 15,
+      "summary": "Randori is live sparring where you try your techniques against resistance. It is where timing, balance and grip fighting come together.",
+      "steps": ["Start with light randori and agree the intensity with your partner before you begin.", "Work standing and transition to the ground when a throw lands or a scramble starts.", "Focus on grips, balance and timing, not strength.", "Review each round with your coach and note what to fix."],
+      "drills": ["Do 6 rounds of 4 minutes of randori per week with varied partners.", "Try to land one named throw per round and one escape from a pin."],
+      "mastery": "You stay on your feet and land at least 2 recognised throws in a 5 minute randori round.",
+      "mistakes": ["Muscling instead of using timing.", "Stalling when grips are lost instead of re-gripping.", "Competing with beginners at full speed."]
+    },
+    {
+      "id": "tokui-waza", "name": "Developing a Signature Throw (Tokui Waza)", "tier": 4, "requires": ["randori", "combinations"], "hours": 25,
+      "summary": "Your favourite throw becomes your weapon. Build entries, setups and counters around it so it works against stronger opponents.",
+      "steps": ["Choose your best throw and film your entries from the front and the side.", "Develop 3 setups to it from different grips and against different postures.", "Train its combination with a second throw that follows when the first is blocked.", "Test it in randori against stronger partners and record the success rate."],
+      "drills": ["Do 100 uchikomi of your tokui waza daily for 4 weeks, split into sets of 25.", "Land it in at least 3 randori rounds a week, keeping a tally in a training log."],
+      "mastery": "You score at least 3 clean throws with your tokui waza in 10 randori rounds against varied partners.",
+      "mistakes": ["Only practising it on cooperative partners.", "Neglecting the other side, which makes it predictable.", "Ignoring the counters opponents use against it."]
+    },
+    {
+      "id": "shiai-competition", "name": "Shiai (Competition)", "tier": 4, "requires": ["randori", "shime-kansetsu"], "hours": 30,
+      "summary": "Competing tests rules, tactics and nerves. Know the IJF rules, shido penalties and scoring before you step onto the contest area.",
+      "steps": ["Study the rules for scoring (ippon, waza-ari), shido penalties and legal grips.", "Enter a local tournament in your weight class after your coach agrees you are ready.", "Make weight safely with a coach's help, never with extreme dehydration.", "Review video of each match and list 2 things to improve."],
+      "drills": ["Compete in 2 tournaments in a year, aiming for at least 3 matches each.", "Do 6 simulated matches of 4 minutes in training with a referee and a timer."],
+      "mastery": "You compete in a sanctioned tournament, win at least one match and receive no disqualification.",
+      "mistakes": ["Cutting weight dangerously.", "Fighting passively and collecting shido.", "Ignoring rule changes between seasons."]
+    },
+    {
+      "id": "kata", "name": "Nage no Kata & Katame no Kata", "tier": 4, "requires": ["randori"], "hours": 25,
+      "summary": "Kata are formal demonstrations of technique with a partner. They are required for higher grading in many federations and sharpen the ideal form of each throw.",
+      "steps": ["Learn the first 3 sets of Nage no Kata, covering the hand, hip and foot techniques.", "Study each throw's timing and distance with your partner (uke) and thrower (tori).", "Practise the sequence with a coach and correct the bows, steps and spacing.", "Perform it for a grading panel or club audience."],
+      "drills": ["Rehearse the first set 10 times in a row with correct bows and positions.", "Do the full sequence with a partner 3 times a week for 6 weeks."],
+      "mastery": "You perform the first 3 sets of Nage no Kata fluently with a partner and pass a panel.",
+      "mistakes": ["Rushing the movements and losing the formal rhythm.", "Skipping the preparation steps.", "Forgetting the correct bow."]
+    },
+    {
+      "id": "dan-grade", "name": "Black Belt (Shodan) Preparation", "tier": 5, "requires": ["tokui-waza", "kata", "shiai-competition"], "hours": 60,
+      "summary": "Shodan is the first dan grade, recognising technique, competition results and knowledge. Federations differ, so confirm your own requirements.",
+      "steps": ["Check your federation's requirements for points, kata and written knowledge.", "Compete or win the required points at sanctioned events.", "Practise kata with your partner until it is fluent under pressure.", "Take the grading from a certified examiner."],
+      "drills": ["Do a full mock grading with your coach, including throws, kata and questions.", "Practise your kata weekly in the 2 months before the grading."],
+      "mastery": "You pass a recognised shodan grading with technique, kata and competition requirements met.",
+      "mistakes": ["Ignoring the written or theory section.", "Not collecting competition points on time.", "Skipping kata practice until the last month."]
+    },
+    {
+      "id": "judo-coach", "name": "Coaching & Refereeing", "tier": 5, "requires": ["dan-grade"], "hours": 60,
+      "summary": "Passing on judo means safe coaching and fair refereeing. Both need rule knowledge, safeguarding awareness and patience.",
+      "steps": ["Complete a coaching course including first aid and safeguarding with your national federation.", "Assist a junior class for 3 months and learn to teach breakfalls before throws.", "Learn refereeing hand signals, scoring and penalties.", "Teach a full lesson plan with supervision and gather feedback."],
+      "drills": ["Referee 10 matches in a club event with an experienced referee as mentor.", "Teach 5 classes of 60 minutes, each with a written plan and a short review."],
+      "mastery": "You coach a full class and referee a local tournament under supervision with positive feedback from both.",
+      "mistakes": ["Neglecting safeguarding rules with young athletes.", "Over-training juniors with too much randori.", "Losing patience with beginners."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "pcb-design",
+  "nodes": [
+    {
+      "id": "electronics-fundamentals", "name": "Circuit Fundamentals", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Voltage, current, resistance and the behaviour of resistors, capacitors, LEDs and transistors. You cannot lay out a board for a circuit you do not understand.",
+      "steps": ["Apply Ohm's law to size an LED current-limiting resistor from the supply voltage, LED forward voltage and 10 mA target.", "Learn what decoupling capacitors, pull-up resistors and voltage dividers do, and compute 3 examples by hand.", "Read datasheets for a regulator and a microcontroller, finding absolute maximum ratings and typical application circuits.", "Build a simple circuit on a breadboard and measure voltages with a multimeter to confirm your calculations."],
+      "drills": ["Calculate and build 5 LED circuits at different supply voltages, and measure the current in each.", "Design a voltage divider that turns 5V into 3.3V and check the loaded output."],
+      "mastery": "You can pick resistor values for a given LED or divider circuit and have the measured result land within 10 percent of your calculation.",
+      "mistakes": ["Ignoring absolute maximum ratings in datasheets.", "Forgetting decoupling capacitors near ICs.", "Skipping the multimeter check on a breadboard."]
+    },
+    {
+      "id": "kicad-setup-and-schematic", "name": "KiCad and Your First Schematic", "tier": 1, "requires": ["electronics-fundamentals"], "hours": 6,
+      "summary": "Install KiCad and draw a clean schematic with correct symbols, nets, power flags and labels. The schematic is the source of truth for the whole board.",
+      "steps": ["Install the current stable KiCad, create a project, and learn the layout of the schematic editor, symbol chooser and library tables.", "Draw an LED blinker using a 555 timer, placing power symbols, net labels and a reference designator on every part.", "Run the Electrical Rules Check (ERC) and resolve every warning rather than silencing it.", "Assign a footprint to each symbol and generate a bill of materials."],
+      "drills": ["Draw 3 small schematics from published circuits and clear ERC with zero warnings.", "Redraw one schematic using hierarchical sheets and global labels."],
+      "mastery": "You can capture a 20-part circuit as a tidy schematic with zero ERC errors and every part assigned a correct footprint.",
+      "mistakes": ["Leaving unconnected pins without no-connect flags.", "Choosing footprints after layout has begun.", "Cluttered schematics with crossing wires instead of labels."]
+    },
+    {
+      "id": "footprints-and-packages", "name": "Components, Footprints and Packages", "tier": 1, "requires": ["kicad-setup-and-schematic"], "hours": 5,
+      "summary": "Know the difference between through-hole, 0603, SOIC, QFN and others, and how to make or verify a footprint against the datasheet.",
+      "steps": ["Learn common passive sizes such as 0402, 0603 and 0805, and choose 0603 or larger for hand soldering.", "Compare a library footprint with its datasheet land pattern, checking pad size, pitch and courtyard before using it.", "Create a custom footprint in the footprint editor for a part missing from the library, using the manufacturer's recommended pattern.", "Pick real parts from LCSC or Digi-Key and confirm their stock, package and lifecycle status."],
+      "drills": ["Verify 10 library footprints against datasheets and record any differences.", "Draw 2 custom footprints and print them 1:1 on paper to test-fit against real components."],
+      "mastery": "You can build a correct custom footprint from a datasheet and a printed 1:1 check shows the real part fitting its pads.",
+      "mistakes": ["Trusting a footprint without checking the datasheet.", "Picking tiny packages you cannot hand solder.", "Designing around parts that are out of stock."]
+    },
+    {
+      "id": "board-layout-basics", "name": "Board Layout and Routing Basics", "tier": 2, "requires": ["footprints-and-packages"], "hours": 8,
+      "summary": "Turn the schematic into a physical board: outline, placement, trace routing, vias and silkscreen on a two-layer board.",
+      "steps": ["Draw the board outline on the Edge.Cuts layer, add mounting holes, then place connectors and fixed parts first.", "Group components by function, keep decoupling capacitors within a few millimetres of IC power pins, and shorten critical paths.", "Route traces with sensible widths: 0.25 mm for signals and 0.5 mm or more for power, using 45 degree bends.", "Add silkscreen labels, polarity marks and pin 1 indicators, then run the Design Rules Check (DRC) until clean."],
+      "drills": ["Lay out the same 555 blinker three different ways and compare trace length and tidiness.", "Route a board using only the front layer plus 2 jumpers, then redo it with a back layer."],
+      "mastery": "You can lay out a 30-part two-layer board that passes DRC and that a peer reviewer finds easy to assemble.",
+      "mistakes": ["Routing before finalising placement.", "Acute-angle traces that trap etchant or create weak points.", "Silkscreen text over pads."]
+    },
+    {
+      "id": "power-and-ground-planes", "name": "Power Distribution and Ground Planes", "tier": 2, "requires": ["board-layout-basics"], "hours": 8,
+      "summary": "A solid ground plane and tidy power routing prevent noise, resets and heating. This is where hobby boards often fail.",
+      "steps": ["Pour a ground copper zone on the bottom layer and stitch it to the top with vias near high-speed parts.", "Calculate trace width for a current using the IPC-2221 calculator, with a temperature rise under 10 degrees C.", "Place the regulator, its input and output capacitors close together and route power in a star or tree, not a loop.", "Check the zone for isolated copper islands and connect or remove them."],
+      "drills": ["Calculate trace widths for 3 different current levels, 0.5 A, 1 A and 2 A, and note the results.", "Use KiCad's 3D viewer to check zone fills on 2 boards and fix every island."],
+      "mastery": "You can design a regulated 3.3V supply section with a continuous ground plane and justify every trace width with a calculation.",
+      "mistakes": ["Splitting ground planes for no reason.", "Thin traces on power lines.", "Cutting a ground plane with a long signal slot."]
+    },
+    {
+      "id": "first-fabrication-order", "name": "Ordering and Assembling Your First Boards", "tier": 2, "requires": ["board-layout-basics"], "hours": 8, "partyTrick": 15,
+      "summary": "Generate Gerbers, send them to a fab such as JLCPCB, PCBWay or OSH Park, and solder the boards that arrive.",
+      "steps": ["Plot Gerber and drill files from KiCad using the fab's recommended settings, and inspect them in a Gerber viewer.", "Upload to your chosen fab, check the preview for outline and drill problems, and order 5 to 10 boards.", "Buy parts with a spare of each, then solder lowest profile components first, ending with tall parts and connectors.", "Power up with a current-limited bench supply or a multimeter in continuity mode first, and check for shorts before applying power."],
+      "drills": ["Solder and test 3 boards from one batch, tracking any assembly faults you found.", "Check the Gerbers of 2 different designs and fix any problems the viewer shows."],
+      "mastery": "You receive a board you designed, assemble it, and it works on first power-up or you can find and fix the fault.",
+      "mistakes": ["Applying full power before checking for shorts.", "Ordering without verifying Gerbers.", "Soldering with too much heat and lifting pads."]
+    },
+    {
+      "id": "microcontroller-board-design", "name": "Designing a Microcontroller Board", "tier": 3, "requires": ["power-and-ground-planes", "first-fabrication-order"], "hours": 15, "partyTrick": 20,
+      "summary": "Build a board around an ATmega, RP2040 or ESP32 with proper power, crystal, reset, programming header and USB.",
+      "steps": ["Follow the manufacturer's hardware design guide for decoupling, reset and boot strapping pins on your chosen chip.", "Add a USB-C connector with 5.1k CC resistors, ESD protection and a series-resistor on data lines.", "Place the crystal close to the chip with short matched traces and a ground guard, with load capacitors per the datasheet.", "Add a programming header, test points on power and key signals, and an indicator LED for debugging."],
+      "drills": ["Review 3 open source hardware boards in KiCad and list design decisions you would copy.", "Add test points and a debug LED to a previous design and bring it up with a logic analyser."],
+      "mastery": "You design a microcontroller board that enumerates over USB and runs a blink program on the first spin.",
+      "mistakes": ["Missing the 5.1k pull-downs on USB-C CC lines.", "Placing the crystal far from the chip.", "Forgetting a way to program the chip."]
+    },
+    {
+      "id": "design-for-manufacture-assembly", "name": "Design for Manufacturing and SMT Assembly", "tier": 3, "requires": ["first-fabrication-order"], "hours": 12,
+      "summary": "Use fab design rules, panelisation, solder paste stencils, reflow and pick-and-place services to make boards cheaper and more reliable.",
+      "steps": ["Load the fab's minimum trace, clearance, drill and annular ring values into KiCad's custom design rules.", "Generate BOM and position (CPL) files and order assembly with JLCPCB or PCBWay, matching LCSC part numbers.", "Reflow a board at home with solder paste, a stencil and a hot plate or toaster oven following the paste's temperature profile.", "Add fiducials, tooling holes and panelise small boards with mouse bites or v-scoring."],
+      "drills": ["Reflow 3 boards at home and measure the bridging fault rate.", "Submit an assembly order and compare the pick-and-place orientation with your design for every polarised part."],
+      "mastery": "You can place an assembled order where at least 95 percent of boards work on first power-up and no part is rotated incorrectly.",
+      "mistakes": ["Reflowing in a kitchen oven used for food, without ventilation.", "Ignoring rotation offsets in the CPL file.", "Too little paste on fine-pitch pins."]
+    },
+    {
+      "id": "signal-integrity-and-emc", "name": "Signal Integrity and EMC Awareness", "tier": 3, "requires": ["power-and-ground-planes"], "hours": 14,
+      "summary": "Handle fast signals correctly: impedance control, return paths, differential pairs, and layout choices that pass EMC testing.",
+      "steps": ["Learn that every signal needs a return path, and keep the ground plane under traces unbroken, especially for clocks.", "Route USB data as a 90 ohm differential pair with matched length using KiCad's differential pair tool and your fab's stackup calculator.", "Keep switching regulator loops small, and place the inductor and input capacitor tight against the IC.", "Add series termination resistors, ferrite beads and TVS diodes where interfaces leave the board."],
+      "drills": ["Measure ripple on a buck converter output with a scope on 2 layouts and compare.", "Route 2 differential pairs and check the length mismatch is under 0.2 mm."],
+      "mastery": "You can lay out a USB 2.0 or SPI memory interface with controlled impedance and verify the signal quality on an oscilloscope.",
+      "mistakes": ["Routing over splits in the ground plane.", "Large switching loops that radiate noise.", "Ignoring the fab's stackup when calculating impedance."]
+    },
+    {
+      "id": "mixed-signal-and-high-voltage", "name": "Mixed Signal, RF and Mains Safety", "tier": 4, "requires": ["signal-integrity-and-emc", "microcontroller-board-design"], "hours": 20,
+      "summary": "Separate analogue from digital noise, handle RF traces, and respect creepage and clearance when mains voltage is involved.",
+      "steps": ["Place ADC and sensor circuits away from switching supplies, with a quiet analogue ground reference and star point at a single junction.", "Design a 50 ohm microstrip to an antenna or SMA connector using the stackup calculator, and add a pi-matching network footprint.", "For anything above 50V, apply IEC 60664 or IPC-2221 creepage and clearance tables, and add isolation slots.", "Never power mains designs directly from the wall during testing; use an isolation transformer, fuse and a current-limited source."],
+      "drills": ["Design a 24 bit ADC board and measure the noise floor with shorted inputs.", "Calculate creepage distances for 230V and 120V working voltage at pollution degree 2."],
+      "mastery": "You can complete a mixed signal or mains-connected board design reviewed by an experienced engineer with no safety-critical comments left open.",
+      "mistakes": ["Touching or testing mains boards while powered.", "Mixing high voltage and low voltage traces too closely.", "Routing noisy digital lines near sensitive analogue inputs."]
+    },
+    {
+      "id": "four-layer-and-high-speed", "name": "Four-Layer Boards and High-Speed Design", "tier": 4, "requires": ["signal-integrity-and-emc", "design-for-manufacture-assembly"], "hours": 25,
+      "summary": "Stack up four or six layers for dense boards with DDR memory, HDMI or high-speed USB, using BGA packages and via-in-pad.",
+      "steps": ["Plan a stackup: signal, ground, power, signal, and confirm dielectric thicknesses and impedance with the fab.", "Fan out a BGA or fine-pitch QFN with escape routing, microvias and via-in-pad as the fab's capabilities allow.", "Length-match DDR or similar buses with serpentine tuning, referencing the chip's layout guide.", "Run a pre-layout and post-layout review against the manufacturer's reference design, noting every deviation."],
+      "drills": ["Fan out a 0.8 mm pitch BGA on a practice board and run DRC at the fab's minimum rules.", "Tune a pair of 8 bit buses to within 0.5 mm of each other."],
+      "mastery": "You can lay out a four-layer board with a BGA processor and DDR memory that boots first time, based on a reference design.",
+      "mistakes": ["Choosing a stackup before checking fab capabilities.", "Splitting power planes in a way that breaks return paths.", "Skipping simulation and review on high-speed nets."]
+    },
+    {
+      "id": "published-hardware-and-teaching", "name": "Open Hardware, Products and Teaching", "tier": 5, "requires": ["mixed-signal-and-high-voltage", "four-layer-and-high-speed"], "hours": 60, "partyTrick": 30,
+      "summary": "Release complete, documented hardware others can build, pass certification if you sell it, and teach the craft.",
+      "steps": ["Publish a complete open source hardware project with schematics, Gerbers, BOM, assembly notes and a licence such as CERN-OHL.", "Run a design review with 2 experienced engineers and track every comment to closure before a second spin.", "If you sell a product, learn the pre-compliance process for CE or FCC emissions, RoHS and safety, and test at an accredited lab.", "Teach a workshop or write a tutorial series, and collect and incorporate feedback on the designs."],
+      "drills": ["Produce a second revision of a board, listing every change and the reason in a changelog.", "Teach a 2 hour workshop where 5 participants finish a schematic and layout."],
+      "mastery": "You have shipped a documented design that strangers have built successfully, and you can show a spin-to-spin improvement list and teaching feedback.",
+      "mistakes": ["Selling electronics without checking certification rules.", "Publishing without a bill of materials or assembly notes.", "Not testing a design from your own published files."]
+    }
+  ]
+}

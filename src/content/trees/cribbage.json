@@ -1,0 +1,117 @@
+{
+  "hobby": "cribbage",
+  "nodes": [
+    {
+      "id": "board-and-flow", "name": "Board, Deal & Flow of a Game", "tier": 1, "requires": [], "hours": 1, "partyTrick": 10,
+      "summary": "Learn the board, the 121-point track and the three phases of a hand: discarding to the crib, pegging and the show.",
+      "steps": ["Place two pegs per player on the board and move them along the 121 holes: the lead peg jumps ahead of the rear peg.", "Deal six cards each in a two-player game, and each player discards two face down into the crib, which belongs to the dealer.", "Cut the deck and turn up the starter card; a jack as starter gives the dealer 2 points, called nobs or heels.", "Play the pegging phase first, then count the hands, and the dealer last counts the crib."],
+      "drills": ["Play 5 hands with a friend, naming each phase aloud as you start it.", "Peg out 10 sample scores on the board, counting holes carefully as you move."],
+      "mastery": "You play a whole game to 121 with correct dealing, discarding and peg movements without help.",
+      "mistakes": ["Moving the rear peg instead of jumping it in front.", "Forgetting the crib belongs to the dealer.", "Starting pegging before the starter card is turned."]
+    },
+    {
+      "id": "counting-fifteens-pairs", "name": "Counting Fifteens, Pairs & Runs", "tier": 1, "requires": ["board-and-flow"], "hours": 2,
+      "summary": "Hand scoring is the foundation: fifteens, pairs, runs, flushes and nobs. Fast, accurate counting is the biggest early gain.",
+      "steps": ["Score 2 points for each combination of cards adding to 15, with face cards counting 10 and aces 1.", "Score 2 points for a pair, 6 for three of a kind and 12 for four of a kind.", "Score 1 point per card for a run of three or more cards in sequence, with duplicates multiplying the runs.", "Add 4 points for a four-card flush in hand, 5 with the starter, and 1 for the jack of the starter's suit (nobs)."],
+      "drills": ["Count 30 flash-card hands in under 20 seconds each, then check with a score table.", "Count a hand such as 5-5-5-J-5 (29, the maximum) and 5 other classic hands aloud."],
+      "mastery": "You count 20 random five-card hands correctly in a row, aloud, in the traditional order of fifteens first.",
+      "mistakes": ["Missing a second or third way to make 15.", "Counting a run of three with a pair as 3 instead of 8.", "Forgetting that the crib flush needs all five cards."]
+    },
+    {
+      "id": "pegging-basics", "name": "Pegging Basics", "tier": 1, "requires": ["counting-fifteens-pairs"], "hours": 2,
+      "summary": "In the play, players alternate laying cards towards a count of 31, scoring on the way. It is a small tactical game inside the larger one.",
+      "steps": ["Non-dealer leads a card face up and says its value; each player adds a card and calls the new total.", "Score 2 for making 15 or 31 exactly, 2 for a pair, 6 for three of a kind, and 1 per card for a run.", "Say Go if you cannot play without passing 31; the other player scores 1 for the last card, or 2 for exactly 31.", "Reset the count at 31 or after a Go, and the remaining player leads."],
+      "drills": ["Play 10 pegging rounds with a friend, calling the total aloud after every card.", "Practise 20 sample pegging sequences on paper, marking every score."],
+      "mastery": "You peg a hand without missing any score for a pair, run, 15 or 31 in 5 consecutive hands.",
+      "mistakes": ["Forgetting to take the point for last card.", "Playing a card that takes the count over 31.", "Failing to claim a run when the cards are in a different order."]
+    },
+    {
+      "id": "choosing-discards", "name": "Discarding to the Crib", "tier": 2, "requires": ["pegging-basics"], "hours": 6,
+      "summary": "Which two of six cards you give to the crib decides most of your scoring. Dealer and non-dealer need opposite approaches.",
+      "steps": ["Keep the four cards with the highest expected score for your hand, counting fifteens, pairs and runs together.", "As dealer, give the crib cards that work together, such as 5-5, 7-8 or 6-9, which make fifteens and runs.", "As non-dealer, throw cards that are far apart, such as a king and a 9, to give away fewer points.", "Avoid giving a 5 to your opponent's crib, because any ten-value card then makes 15."],
+      "drills": ["Practise 50 six-card deals with a discard table, checking your choice against it.", "Track the average hand and crib score for 20 games."],
+      "mastery": "You match the best discard from an expected-value chart in 40 of 50 test deals.",
+      "mistakes": ["Keeping a pair you cannot use in pegging while giving away a better set.", "Throwing a 5 into the opponent's crib.", "Using the dealer strategy when you are not the dealer."]
+    },
+    {
+      "id": "pegging-strategy", "name": "Pegging Strategy", "tier": 2, "requires": ["pegging-basics"], "hours": 6,
+      "summary": "Good pegging is about leading safe cards, setting traps and denying your opponent easy points.",
+      "steps": ["Lead from a pair or a low card such as a 4, because it cannot be answered with a ten-card for 15.", "Never lead a 5, since any ten-card gives your opponent 2 points for 15.", "Hold a pair-royal chance by keeping cards that match likely plays, and hold cards that make a run.", "Play cards that push the count to 21, 26 or 27 only when you can get the Go or the 31."],
+      "drills": ["Play 20 games focusing only on how many pegging points you score minus those you give, and log the net.", "Review 10 hands where you lost the pegging to find the better lead."],
+      "mastery": "Across 10 games, you average positive net pegging points compared with your opponent.",
+      "mistakes": ["Leading a 5 or a card that makes a 15 for the reply.", "Playing out all your pairs early.", "Ignoring the count when the opponent has just played a 7 or 8."]
+    },
+    {
+      "id": "pegging-tracking", "name": "Tracking Cards & Board Position", "tier": 2, "requires": ["choosing-discards"], "hours": 5,
+      "summary": "Keep track of the cards played and your opponent's likely hand, and adjust your risk to match the board position.",
+      "steps": ["Remember the cards already seen in the pegging, and which fours or fives remain unseen.", "Infer your opponent's hand from what they discarded and what they led.", "Use the skunk line at hole 91 and the 121 finish, and play differently when you are ahead or behind.", "Know the average values: a hand scores about 8 points, the crib about 4."],
+      "drills": ["Play 10 games noting after each pegging round which cards were still unseen.", "Practise estimating the opponent's hand at the start of 20 pegging rounds."],
+      "mastery": "You correctly name three unplayed cards in the opponent's final hand in 8 of 10 pegging rounds.",
+      "mistakes": ["Forgetting which cards were already played.", "Playing the same way whether ahead or behind.", "Ignoring the opponent's discard clues."]
+    },
+    {
+      "id": "expected-value-discards", "name": "Expected-Value Discarding", "tier": 3, "requires": ["choosing-discards", "pegging-tracking"], "hours": 10,
+      "summary": "Move beyond rules of thumb with discard tables that give the average score for each pair of cards thrown away.",
+      "steps": ["Study a published table of expected crib value for every pair of discards, for dealer and non-dealer.", "Weigh your hand's average score with the starter card against the crib's average and choose the best sum.", "Learn that some hands, like 4-5-6-6, have a high expected value despite few points before the cut.", "Revisit your 20 most-played hands and recheck which discards the table prefers."],
+      "drills": ["Discard on 100 random six-card hands using the table, and score the total expected value.", "Compare your own approach with the table across 20 games and record the average difference."],
+      "mastery": "Your discards match the table in at least 90 of 100 deals.",
+      "mistakes": ["Ignoring the crib value when it belongs to the opponent.", "Over-trusting a single hand with a high points count.", "Treating the table as fixed when the board state changes your risk."]
+    },
+    {
+      "id": "mental-scoring-speed", "name": "Fast Mental Scoring", "tier": 3, "requires": ["counting-fifteens-pairs"], "hours": 8,
+      "summary": "Experienced players see a hand's score at a glance by grouping cards. Speed and accuracy matter in tournament play.",
+      "steps": ["Group cards by their value: tens together, then fives, then pairs, then runs.", "Count the fifteens first by pairing ten-cards with fives, then the others, and then the runs and pairs.", "Memorise the impossible scores: 19, 25, 26 and 27 cannot happen in a hand.", "Practise counting with a timer, aiming for 10 seconds per hand."],
+      "drills": ["Count 100 random hands against a timer, trying to improve the total by 20 percent per week.", "Learn to score double-runs, triple-runs and double-double runs, 5 examples each."],
+      "mastery": "You count any hand correctly in under 10 seconds for 20 hands in a row.",
+      "mistakes": ["Counting the same fifteen twice.", "Forgetting the nobs point.", "Rushing and miscounting the double runs."]
+    },
+    {
+      "id": "match-and-skunks", "name": "Match Strategy & Skunks", "tier": 3, "requires": ["expected-value-discards", "pegging-strategy"], "hours": 8,
+      "summary": "Winning a skunk or avoiding being skunked changes how you play near the end of a game.",
+      "steps": ["Learn that a skunk (loser below 91 at the end) usually counts double in a match or tournament.", "Learn when to play for a fast finish and when to peg defensively to prevent the opponent's last few points.", "Adjust your discards to the position: keep stronger cards when you need points, safer cards when ahead.", "Track the count of hands left in the game using the average per hand."],
+      "drills": ["Play 10 simulated end-of-game positions where each side is 10 to 20 holes from home.", "Review 5 game recordings to find where the lead changed hands."],
+      "mastery": "You avoid being skunked in 20 consecutive games against an equal opponent and win at least 11.",
+      "mistakes": ["Playing the same way when 5 holes from home.", "Not counting the opponent's last hand and crib.", "Taking an easy win and missing an available skunk."]
+    },
+    {
+      "id": "four-player-and-variants", "name": "Variants & Three or Four Players", "tier": 3, "requires": ["pegging-tracking"], "hours": 5,
+      "summary": "Cribbage has three- and four-player versions, plus a five-card game. Knowing them lets you play anywhere.",
+      "steps": ["Learn the four-player partners game, where each player discards one card to the crib from a five-card hand.", "Learn the three-player game with a third peg track, where the crib gets one card from the deck.", "Play five-card cribbage, an older version with the same scoring but a 61-hole game.", "Adjust your strategy to the number of players and cards."],
+      "drills": ["Play 3 games of each variant with friends.", "Write out a rules crib sheet for each variant."],
+      "mastery": "You can teach all three variants to a beginner and run a game with no rules mistakes.",
+      "mistakes": ["Using a six-card strategy in a five-card game.", "Passing the wrong number of cards to the crib.", "Forgetting the partner's score is shared."]
+    },
+    {
+      "id": "advanced-pegging-traps", "name": "Advanced Pegging Traps & Defence", "tier": 4, "requires": ["match-and-skunks", "mental-scoring-speed"], "hours": 15,
+      "summary": "Experts build their discard and lead around pegging tactics: reading the opponent's likely replies and setting up runs and pair-royals.",
+      "steps": ["Lead a 3 or a 4 so a reply of 8 or 7 for the run of three is unlikely to be available to the opponent.", "Hold a card such as a 6 with an 8, so a played 7 gives you a run, and make the opponent unsure.", "Deny your opponent a go by playing a card that leaves them without a legal reply.", "Record each hand's pegging result and study the patterns of your opponent's lead."],
+      "drills": ["Play 30 hands tracking only the pegging margin and review the 5 biggest losses.", "Solve 20 pegging puzzles from a strategy book."],
+      "mastery": "You average at least 1 net pegging point per hand across 30 hands against a strong opponent.",
+      "mistakes": ["Setting a trap that also helps the opponent.", "Over-thinking and forgetting a simple 15 or 31.", "Breaking a pair-royal setup too early."]
+    },
+    {
+      "id": "simulation-and-analysis", "name": "Game Analysis & Simulation", "tier": 4, "requires": ["expected-value-discards"], "hours": 15,
+      "summary": "Use analysis software or your own record to measure and improve discard and pegging choices.",
+      "steps": ["Play on a platform with analysis, such as a cribbage app that records and grades each decision.", "Log 100 hands in a notebook with discard choice, score, crib score and pegging points.", "Find your biggest leaks, such as giving 5s to the crib or keeping low-scoring hands.", "Re-run the same positions after a month to check improvement."],
+      "drills": ["Review 50 logged hands every week and mark each discard as correct or suboptimal.", "Run a 1,000-hand sample on a simulator to confirm which kept hands score highest."],
+      "mastery": "Your logged average hand score rises to the expected level of about 8.5 points as non-dealer over 100 hands.",
+      "mistakes": ["Judging a play by its result instead of its expected value.", "Using too small a sample.", "Ignoring the pegging data."]
+    },
+    {
+      "id": "tournament-cribbage", "name": "Tournament Play", "tier": 5, "requires": ["advanced-pegging-traps", "simulation-and-analysis"], "hours": 30,
+      "summary": "Compete in club leagues and national events such as those of the American Cribbage Congress, with timed boards and formal rules.",
+      "steps": ["Join a club affiliated with the American Cribbage Congress or your national body.", "Learn the tournament rules: muggins, penalties for incorrect pegging and the order of the show.", "Play at least 3 rated events and keep your match record and rating.", "Develop calm routines for long days, such as double-checking every count and peg."],
+      "drills": ["Play 5 club nights and log your win percentage and average margin.", "Practise 20 games with muggins, where the opponent can claim missed points."],
+      "mastery": "You finish in the top third of a sanctioned tournament at least twice.",
+      "mistakes": ["Undercounting your hand under muggins rules.", "Playing faster than your accuracy allows.", "Tilting after a long run of poor cards."]
+    },
+    {
+      "id": "cribbage-teaching", "name": "Teaching & Organising Play", "tier": 5, "requires": ["tournament-cribbage"], "hours": 25,
+      "summary": "The mark of a master is growing the community: teach newcomers, run a club night and write about the game.",
+      "steps": ["Teach 3 beginners through counting, pegging and discards over 4 short sessions.", "Run a monthly club night with a simple rotation and a score sheet.", "Write a short guide covering a discard table and pegging rules of thumb for beginners.", "Referee a local event, applying rules for muggins and misplays."],
+      "drills": ["Teach a complete beginner to play a full game in under 90 minutes.", "Run 3 club nights, tracking attendance and finishing time."],
+      "mastery": "A beginner you taught plays a full game alone and scores their hands accurately after 4 sessions.",
+      "mistakes": ["Teaching discard tables before counting is solid.", "Moving the pegs for a beginner.", "Making the club night too long."]
+    }
+  ]
+}

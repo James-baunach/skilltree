@@ -1,0 +1,149 @@
+{
+  "hobby": "sailing",
+  "nodes": [
+    {
+      "id": "sailing-safety", "name": "Sailing Safety and Kit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Wind and water can change quickly. Safety kit and a few habits keep a day on the water enjoyable.",
+      "steps": ["Wear a correctly fitted buoyancy aid whenever afloat.", "Check the forecast, wind speed and tide before launching.", "Tell someone ashore your plan and expected return time.", "Carry a whistle, a means of calling for help and a way to bail."],
+      "drills": ["Check your buoyancy aid by wearing it in the water in a supervised session.", "Write a pre-sail checklist and tick it off before 3 sessions."],
+      "mastery": "You can complete a pre-sail safety check and explain when to reef or stay ashore.",
+      "mistakes": ["Sailing without a buoyancy aid.", "Ignoring a worsening forecast.", "Going out alone with no shore contact."]
+    },
+    {
+      "id": "boat-parts", "name": "Parts of the Boat and Rigging", "tier": 1, "requires": ["sailing-safety"], "hours": 2,
+      "summary": "Using the correct names for the boat's parts lets you follow instructions quickly and safely.",
+      "steps": ["Learn bow, stern, port, starboard, windward and leeward.", "Name the mast, boom, tiller, rudder and centreboard.", "Identify the mainsheet, jib sheet, halyard and kicker.", "Rig a small dinghy with an instructor."],
+      "drills": ["Label the parts of a dinghy photo from memory.", "Rig and de-rig a dinghy 3 times."],
+      "mastery": "You can rig a dinghy and name 20 parts and lines without help.",
+      "mistakes": ["Mixing up port and starboard.", "Leaving a halyard loose and noisy.", "Not checking the rudder pin."]
+    },
+    {
+      "id": "points-of-sail", "name": "Wind Awareness and Points of Sail", "tier": 1, "requires": ["boat-parts"], "hours": 3,
+      "summary": "A boat cannot sail directly into the wind. Learning the points of sail shows you how to go anywhere.",
+      "steps": ["Find the wind direction using a burgee or a telltale.", "Identify the no-go zone, about 45 degrees on each side of the wind.", "Sail close hauled, beam reach, broad reach and run.", "Trim sails to match each point of sail."],
+      "drills": ["Sail a figure of 8 course with all points of sail.", "Hold close hauled for 3 minutes with the sails just not luffing."],
+      "mastery": "You can name the point of sail at any heading and trim the sails correctly.",
+      "mistakes": ["Sailing in the no-go zone.", "Over-sheeting the sails.", "Ignoring telltales."]
+    },
+    {
+      "id": "steering-balance", "name": "Steering and Boat Balance", "tier": 1, "requires": ["points-of-sail"], "hours": 4,
+      "summary": "Smooth steering and good weight position keep the boat flat and fast. Small movements are better than big ones.",
+      "steps": ["Hold the tiller extension lightly and steer with small movements.", "Move your weight to windward in gusts and in to leeward in lulls.", "Keep the boat flat by easing the mainsheet.", "Look at the sails and the horizon, not the tiller."],
+      "drills": ["Sail a straight line for 5 minutes with no rudder over-correction.", "Balance the boat flat through 10 gusts."],
+      "mastery": "You can keep a dinghy flat and on course for 10 minutes in a force 3 breeze.",
+      "mistakes": ["Sitting on the wrong side of the boat.", "Over-steering the tiller.", "Letting the main out too late in a gust."]
+    },
+    {
+      "id": "tacking", "name": "Tacking", "tier": 1, "requires": ["steering-balance"], "hours": 4,
+      "summary": "A tack turns the bow through the wind to change side. It is the main way to sail upwind.",
+      "steps": ["Check that the area ahead and behind is clear and call 'ready about'.", "Push the tiller gently to leeward and call 'lee-oh'.", "Cross the boat facing forward and change hands on the tiller.", "Settle on the new course and trim the sails."],
+      "drills": ["Do 10 tacks in a row on a light breeze.", "Do 5 tacks, aiming to finish on a close hauled course."],
+      "mastery": "You can tack the boat 10 times in a row without stalling.",
+      "mistakes": ["Not looking before tacking.", "Turning the tiller too hard and stalling.", "Standing up in the boat."]
+    },
+    {
+      "id": "gybing", "name": "Gybing", "tier": 2, "requires": ["tacking", "steering-balance"], "hours": 4,
+      "summary": "A gybe turns the stern through the wind. It is more powerful than a tack and needs care.",
+      "steps": ["Check for hazards and call 'stand by to gybe'.", "Bring the mainsail in as you bear away.", "Turn the stern through the wind and duck under the boom.", "Ease the sheet on the new side."],
+      "drills": ["Practise 10 gybes in light wind.", "Practise 5 gybes with the mainsheet pulled in."],
+      "mastery": "You can gybe cleanly 8 of 10 times in a force 3 breeze, without a capsize.",
+      "mistakes": ["Letting the boom swing across uncontrolled.", "Gybing in strong wind.", "Not ducking under the boom."]
+    },
+    {
+      "id": "capsize-recovery", "name": "Capsize Recovery", "tier": 2, "requires": ["sailing-safety", "tacking"], "hours": 3,
+      "summary": "Dinghies capsize. Knowing how to recover keeps a small incident from becoming a bigger one.",
+      "steps": ["Stay with the boat and check the crew.", "Climb onto the centreboard to right the boat.", "Climb in over the side and sheet out.", "Practise in warm water with a rescue boat."],
+      "drills": ["Do 3 capsize recoveries in a supervised session.", "Practise helping a crew member back on board."],
+      "mastery": "You can recover from a capsize and be sailing again within 3 minutes.",
+      "mistakes": ["Swimming away from the boat.", "Leaving the sheets cleated.", "Panicking and pulling the mast downwards."]
+    },
+    {
+      "id": "knots-lines", "name": "Sailing Knots and Line Handling", "tier": 2, "requires": ["boat-parts"], "hours": 4,
+      "summary": "A handful of knots is all you need. Learn them until you can tie them without looking.",
+      "steps": ["Learn the figure of eight, reef knot, bowline, clove hitch and cleat hitch.", "Coil a line and hang it for use.", "Use a round turn and two half hitches to secure to a ring.", "Tie each knot blind and one-handed."],
+      "drills": ["Tie each of the 5 knots 10 times with eyes closed.", "Tie a bowline in under 10 seconds."],
+      "mastery": "You can tie five core sailing knots in under 15 seconds each.",
+      "mistakes": ["Tying a reef knot where a bowline is needed.", "Leaving lines coiled in a tangle.", "Not checking knots under load."]
+    },
+    {
+      "id": "berthing-mooring", "name": "Launching, Berthing and Mooring", "tier": 2, "requires": ["steering-balance", "knots-lines"], "hours": 5,
+      "summary": "Leaving and returning to a dock is where many mistakes happen. Control your speed and plan your approach.",
+      "steps": ["Approach a mooring or dock into the wind or tide, whichever is stronger.", "Lower the sails at a safe distance or luff and drift in.", "Use a bow line and stern line to secure.", "Practise picking up a buoy."],
+      "drills": ["Practise 6 dock approaches in light wind.", "Practise picking up a mooring buoy 5 times."],
+      "mastery": "You can bring a boat alongside a pontoon at walking pace, 4 times out of 5.",
+      "mistakes": ["Approaching too fast.", "Standing on the bow.", "Using fingers to stop the boat."]
+    },
+    {
+      "id": "sail-trim", "name": "Sail Trim and Close-Hauled Speed", "tier": 3, "requires": ["tacking", "gybing"], "hours": 12,
+      "summary": "Sail trim makes the difference between a slow and a fast boat. Tell-tales, tension and shape all matter.",
+      "steps": ["Use telltales on the luff to find the best angle.", "Adjust the outhaul, cunningham and vang for the wind strength.", "Trim the jib and main as a pair.", "Compare speed between trims on a straight run."],
+      "drills": ["Sail 3 beats of 5 minutes, changing only the trim for each.", "Test the effect of the vang on a reach."],
+      "mastery": "You can sail a mile to windward at a steady course with the telltales streaming.",
+      "mistakes": ["Over-trimming in light wind.", "Ignoring the cunningham in a breeze.", "Leaving sails flogging."]
+    },
+    {
+      "id": "heavy-weather", "name": "Reefing and Heavy Weather", "tier": 3, "requires": ["capsize-recovery", "sail-trim"], "hours": 8,
+      "summary": "Strong wind demands a smaller sail area and sharper judgement. Reefing early is a sign of skill.",
+      "steps": ["Learn the wind strength thresholds for your boat.", "Reef the main before the wind rises, not after.", "Sail with a flatter sail shape and keep the boat upright.", "Know when to head home."],
+      "drills": ["Practise reefing ashore, then afloat in light wind.", "Sail in a force 4 with an instructor."],
+      "mastery": "You can reef a mainsail in under 3 minutes and sail safely in force 4.",
+      "mistakes": ["Waiting until the boat is overpowered.", "Sailing too far from shore.", "Overloading the crew."]
+    },
+    {
+      "id": "tides-navigation", "name": "Tides and Basic Navigation", "tier": 3, "requires": ["berthing-mooring"], "hours": 12,
+      "summary": "Coastal sailors need to read tide tables, charts and buoys. Planning keeps you safe.",
+      "steps": ["Read a tide table and find high and low water.", "Read charts, buoys and cardinal marks.", "Plan a passage with waypoints and times.", "Use a compass and handheld GPS together."],
+      "drills": ["Plan a 10 mile passage with tidal heights.", "Plot a course on a chart and check it on the water."],
+      "mastery": "You can plan and sail a 10 mile coastal passage using tide data and a chart.",
+      "mistakes": ["Ignoring tidal streams.", "Trusting GPS alone.", "Not checking the depth."]
+    },
+    {
+      "id": "racing-basics", "name": "Racing Basics", "tier": 3, "requires": ["sail-trim", "gybing"], "hours": 20,
+      "summary": "Club racing teaches rules and tactics. Sailing rules decide who must keep clear.",
+      "steps": ["Learn the start line, the windward mark and the course.", "Learn the basic right-of-way rules from the Racing Rules of Sailing.", "Time the start with a countdown.", "Race in a club series."],
+      "drills": ["Practise 6 timed starts in an empty area.", "Race 5 club races and note one mistake each time."],
+      "mastery": "You can race a full club race, start well and finish without breaking a rule.",
+      "mistakes": ["Crossing the start line early.", "Not knowing starboard tack has right of way.", "Ignoring the wind shifts."]
+    },
+    {
+      "id": "sail-theory", "name": "Competent Crew and Day Skipper Theory", "tier": 3, "requires": ["tides-navigation"], "hours": 25,
+      "summary": "Recognised qualifications help you charter boats and show your skills. They teach navigation and seamanship.",
+      "steps": ["Take an RYA or US Sailing course.", "Learn collision rules and lights.", "Study weather forecasts and passage planning.", "Practise man-overboard recovery."],
+      "drills": ["Complete a man-overboard drill 5 times.", "Study the collision rules and quiz yourself."],
+      "mastery": "You can pass a recognised theory exam, such as the RYA Day Skipper theory.",
+      "mistakes": ["Skipping the collision rules.", "Never practising MOB recovery.", "Ignoring the weather forecast."]
+    },
+    {
+      "id": "advanced-tactics", "name": "Advanced Racing Tactics", "tier": 4, "requires": ["racing-basics", "heavy-weather"], "hours": 40,
+      "summary": "Winning races requires tactics: wind shifts, lanes of clean air and mark rounding.",
+      "steps": ["Read wind shifts with a compass: note the average heading on each tack and tack when you are headed below that mean.", "Win the start by holding a lane at the favoured end of the line, with room to accelerate at full speed on the gun.", "Round the windward mark wide and exit tight, with the spinnaker or bear-away prepared so you stay ahead of boats behind.", "Practise match racing and protest scenarios with a coach so you know when to take a penalty turn and when to protest."],
+      "drills": ["Sail 10 practice starts against 2 or 3 other boats, logging your position at 30 seconds and at the first mark.", "Sail a windward-leeward course 4 times, recording compass headings on each tack and tacking only on a header of 5 degrees or more."],
+      "mastery": "You can win a club series race and finish in the top third of a regional regatta of at least 20 boats.",
+      "mistakes": ["Chasing every small wind shift and tacking too often.", "Sailing in bad air behind another boat for minutes at a time.", "Ignoring the rules until a protest meeting forces you to read them."]
+    },
+    {
+      "id": "skipper-cruising", "name": "Skipper and Coastal Cruising", "tier": 4, "requires": ["sail-theory", "heavy-weather"], "hours": 60,
+      "summary": "Skippering a cruising yacht means making decisions for the crew and the boat.",
+      "steps": ["Complete a Day Skipper practical course and take a VHF radio licence so you can make a proper Mayday or Pan-Pan call.", "Plan a multi-day coastal cruise: tidal gates, ports of refuge, fuel and water, and a written plan left ashore.", "Practise anchoring with 5 times scope in depth, berthing under engine in a crosswind, and picking up a mooring under sail.", "Keep a logbook of position, course, weather and engine hours every hour, and brief the crew on safety before leaving."],
+      "drills": ["Skipper a day sail with a crew of 4, give a full safety brief, and rotate each person through helm and navigation.", "Anchor and recover 5 times in different depths and wind strengths, checking the anchor holds with a transit bearing."],
+      "mastery": "You can skipper a 40 foot yacht on a 2 day coastal passage with a crew, with a written plan and complete logbook.",
+      "mistakes": ["Overloading a tired crew by planning too long a leg.", "Not checking the engine oil, coolant and fuel before leaving.", "Setting out late in the day and arriving in the dark."]
+    },
+    {
+      "id": "offshore-qualified", "name": "Yachtmaster Offshore", "tier": 5, "requires": ["skipper-cruising", "advanced-tactics"], "hours": 150,
+      "summary": "A Yachtmaster certificate is a recognised measure of seamanship. It needs miles, passages and an exam.",
+      "steps": ["Log at least 50 days at sea, 2,500 nautical miles, 5 passages over 60 miles and 2 as skipper, as the RYA requires.", "Complete an overnight passage with watch systems, night pilotage by lights and a full set of position fixes.", "Hold a first aid certificate, a radio licence and a sea survival course before booking the Yachtmaster practical exam.", "Sit the examiner's practical: berthing, pilotage, passage planning, man overboard under sail and heavy weather judgement."],
+      "drills": ["Plan and sail a 60 mile passage with tidal heights, waypoints, ETAs and a fixed bail-out port for each leg.", "Do a full man-overboard recovery under sail 5 times in a row, each in under 5 minutes, using a quick-stop or Figure of 8 method."],
+      "mastery": "You can hold an RYA Yachtmaster Offshore certificate, or an equivalent such as US Sailing Offshore Passagemaking, gained by examiner assessment.",
+      "mistakes": ["Poor passage planning that ignores tidal gates.", "Not preparing the crew with a briefing on safety gear.", "Underestimating the weather and leaving without a bail-out option."]
+    },
+    {
+      "id": "instructor-race-pro", "name": "Instructor or Race Official", "tier": 5, "requires": ["advanced-tactics", "skipper-cruising"], "hours": 80,
+      "summary": "Passing on your skill means teaching, coaching and judging races.",
+      "steps": ["Take an RYA Dinghy Instructor or equivalent course, with a powerboat certificate so you can manage a rescue boat.", "Coach a club squad using a plan: one technique focus per session, on-water feedback and video debriefs ashore.", "Train as a race officer or judge: set a line with a committee boat and pin, run sequenced starts and score the results.", "Mentor new sailors through their first season and keep a record of their progress against the course syllabus."],
+      "drills": ["Teach a 2 hour beginner lesson with a 10 minute safety brief, a lesson plan and a rescue boat on station.", "Run a club race as the race officer from start sequence to scored results, including at least one recall and one general recall."],
+      "mastery": "You can hold an instructor or race officer qualification and run a session or race with a safe, documented risk assessment.",
+      "mistakes": ["Overloading beginners with too many skills in one lesson.", "Failing to brief for safety, including capsize drill and cut-off times.", "Ignoring weather limits because the group is keen to sail."]
+    }
+  ]
+}

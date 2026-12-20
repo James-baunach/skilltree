@@ -1,0 +1,117 @@
+{
+  "hobby": "herbalism",
+  "nodes": [
+    {
+      "id": "safety-first", "name": "Safety, Interactions and Scope", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Herbs are active substances: knowing what they can interact with and when to stop is the first skill, not an afterthought.",
+      "steps": ["Learn that herbs can interact with prescription drugs, for example St John's wort with antidepressants and contraceptives.", "Check with a doctor or pharmacist before taking any herb if you are pregnant, breastfeeding, on medication or have a health condition.", "Keep a list of herbs and their cautions in a notebook.", "Never treat serious symptoms with home remedies alone, and never give herbs to young children without medical advice."],
+      "drills": ["Look up five common herbs in a reliable reference and write one interaction or caution for each.", "Prepare a one page 'who should not take this' sheet for chamomile, peppermint and ginger."],
+      "mastery": "You can name at least eight herbs with a known caution or interaction and state who should avoid each one without looking it up.",
+      "mistakes": ["Assuming natural means harmless.", "Combining herbs with medication without asking a professional.", "Self-diagnosing and delaying medical care."]
+    },
+    {
+      "id": "kitchen-herbs", "name": "Everyday Culinary Herbs", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Start with herbs you already cook with, such as mint, thyme, sage and rosemary, and learn how they look, smell and taste.",
+      "steps": ["Buy or pick fresh mint, thyme, sage, rosemary, basil and parsley and lay them out side by side.", "Crush a leaf of each and write down the smell and taste in your own words.", "Make a pot of simple fresh mint tea and a thyme and honey infusion and compare them.", "Learn the traditional uses of each, noting that traditional use is not proof."],
+      "drills": ["Identify 8 culinary herbs by smell alone with eyes closed.", "Make three different single-herb teas and rate each from 1 to 5."],
+      "mastery": "You identify 10 culinary herbs by look and smell and give one traditional use and one caution for each.",
+      "mistakes": ["Boiling delicate leaves and losing the aroma.", "Using dried herbs far past their date.", "Mixing too many herbs at once to judge any of them."]
+    },
+    {
+      "id": "grow-herbs", "name": "Growing Your First Herbs", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Growing even a windowsill pot of herbs teaches you how each plant lives and gives you a clean, known supply.",
+      "steps": ["Choose three forgiving herbs such as mint, lemon balm and thyme and pot them in well draining compost.", "Place them in a bright spot and water when the top of the soil is dry.", "Pinch out growing tips to keep plants bushy and delay flowering.", "Keep mint in its own pot because it spreads aggressively."],
+      "drills": ["Keep 3 pots alive for 8 weeks and harvest from each at least twice.", "Take cuttings from one herb and root them in water or compost."],
+      "mastery": "You keep at least four herb species healthy for a full season and harvest from each without killing the plant.",
+      "mistakes": ["Overwatering and rotting the roots.", "Harvesting more than a third of the plant at once.", "Planting mint into a bed with other herbs."]
+    },
+    {
+      "id": "botany-id", "name": "Plant Identification Basics", "tier": 2, "requires": ["safety-first", "grow-herbs"], "hours": 6,
+      "summary": "Reliable identification is the line between safe herbalism and poisoning, and it relies on checking several features rather than one.",
+      "steps": ["Learn leaf arrangement, leaf margin, stem shape and flower structure using a field guide.", "Always use scientific names, since common names vary between regions.", "Confirm each plant with at least two independent sources before using it.", "Learn the look-alikes, such as hemlock water dropwort and wild carrot, and how to tell them apart."],
+      "drills": ["Identify 15 plants in a local park using a key and record the features that confirmed each.", "Create flashcards pairing 6 safe herbs with their dangerous look-alikes."],
+      "mastery": "You correctly identify 20 local plants to species using at least three features each, including three with toxic look-alikes.",
+      "mistakes": ["Identifying from a single photo or a single feature.", "Relying on common names.", "Harvesting near roads, sprayed fields or polluted water."]
+    },
+    {
+      "id": "infusions-decoctions", "name": "Infusions and Decoctions", "tier": 2, "requires": ["kitchen-herbs", "safety-first"], "hours": 5,
+      "summary": "Water extraction is the oldest and safest way to prepare herbs, and two methods cover most cases.",
+      "steps": ["Make an infusion for leaves and flowers: pour near boiling water over 1 to 2 teaspoons dried herb and cover for 10 minutes.", "Make a decoction for roots and bark: simmer gently for 15 to 20 minutes, covered.", "Make a long cold infusion of marshmallow root by steeping in cold water overnight.", "Strain, label and drink the same day or store refrigerated for up to 24 hours."],
+      "drills": ["Prepare an infusion, a decoction and a cold infusion and compare colour, taste and aroma.", "Brew 5 different herbs at different steeping times and note the best time for each."],
+      "mastery": "You prepare three different water extractions with correct ratios and times and explain why each method suits its herb.",
+      "mistakes": ["Leaving the lid off and losing volatile oils.", "Keeping infusions for days at room temperature.", "Using too much herb and making the tea harsh."]
+    },
+    {
+      "id": "drying-storing", "name": "Harvesting, Drying and Storing", "tier": 2, "requires": ["grow-herbs", "botany-id"], "hours": 5,
+      "summary": "Timing and drying method decide how potent and safe your herbs are all year.",
+      "steps": ["Harvest on a dry morning after the dew has gone, before the heat of the day.", "Dry small bundles hung upside down in a warm, dark, ventilated place for 1 to 2 weeks.", "Check that stems snap and leaves crumble before storing in glass jars away from light.", "Label each jar with species, date and harvest location, and discard anything showing mould."],
+      "drills": ["Dry 4 different herbs and compare how long each takes.", "Check jars after 4 weeks for condensation or mould."],
+      "mastery": "You dry and store 6 herbs with no mould, labelled with species and date, and still pass a smell check after 6 months.",
+      "mistakes": ["Storing before they are fully dry.", "Drying in direct sun and losing colour and oils.", "Failing to label jars."]
+    },
+    {
+      "id": "salves-balms", "name": "Infused Oils, Salves and Balms", "tier": 3, "requires": ["drying-storing", "infusions-decoctions"], "hours": 8,
+      "summary": "Oil infusions and beeswax salves are a gentle introduction to making external preparations.",
+      "steps": ["Infuse fully dried calendula or plantain in olive oil using a warm water bath for 2 to 4 hours.", "Strain through muslin and measure the oil.", "Melt beeswax at about 1 part wax to 8 parts oil to make a salve of good consistency.", "Patch test on the inside of the forearm for 24 hours before wider use."],
+      "drills": ["Make one batch of calendula salve and one batch of plantain salve and compare textures.", "Adjust the wax ratio on three small test batches to get a soft, medium and firm salve."],
+      "mastery": "You produce a smooth, labelled salve with no water contamination that stays stable for 6 months and passes a patch test.",
+      "mistakes": ["Using fresh wet herbs, which introduces water and mould.", "Overheating the oil.", "Skipping the patch test."]
+    },
+    {
+      "id": "tinctures", "name": "Making Tinctures", "tier": 3, "requires": ["drying-storing", "infusions-decoctions", "safety-first"], "hours": 8,
+      "summary": "Alcohol extraction captures compounds that water misses and preserves them for years.",
+      "steps": ["Choose a safe, well-known herb and a suitable alcohol percentage, commonly 40 percent for dried herb.", "Fill a jar a third full with dried herb, cover with alcohol and shake daily for 4 to 6 weeks.", "Strain, press the marc and bottle in dark glass with a clear label and date.", "Use dropper doses conservatively and record the ratio, such as 1 to 5."],
+      "drills": ["Make 2 tinctures from different herbs and keep a daily log of colour and smell.", "Calculate herb to alcohol ratios for three different batch sizes."],
+      "mastery": "You produce two properly labelled tinctures with recorded ratios and dates, and can explain who should avoid alcohol-based preparations.",
+      "mistakes": ["Using a weak alcohol that allows spoilage.", "Failing to label ratio and date.", "Giving tinctures to children, people avoiding alcohol or people on interacting medications."]
+    },
+    {
+      "id": "materia-medica", "name": "Building Your Own Materia Medica", "tier": 3, "requires": ["botany-id", "tinctures"], "hours": 10,
+      "summary": "A materia medica is your personal reference, with one page per herb covering identity, actions, preparations, doses and cautions.",
+      "steps": ["Pick 20 herbs and give each a page with Latin name, family, parts used and traditional actions.", "Record safe preparation methods and sources for each claim.", "Include cautions and interactions in a separate box on every page.", "Update the pages as you learn."],
+      "drills": ["Write 10 materia medica pages over 4 weeks, each citing at least two sources.", "Quiz yourself from the pages until you can recall the cautions for each herb."],
+      "mastery": "You hold a 20-herb materia medica with sources and cautions, and recall the Latin name and main caution for each from memory.",
+      "mistakes": ["Copying claims without citations.", "Leaving out cautions.", "Mixing tradition with evidence without labelling which is which."]
+    },
+    {
+      "id": "evidence-reading", "name": "Reading the Evidence", "tier": 4, "requires": ["materia-medica"], "hours": 15,
+      "summary": "Mature herbalists check traditional claims against clinical and pharmacological evidence, and are honest about gaps.",
+      "steps": ["Use sources such as the European Medicines Agency herbal monographs and the Natural Medicines database.", "Read abstracts of randomised trials and note sample size, dose and endpoints.", "Rewrite five of your materia medica entries with evidence ratings and uncertainties.", "Identify well supported uses, such as ginger for nausea and peppermint oil for irritable bowel symptoms."],
+      "drills": ["Review the evidence for 5 herbs and rate each from weak to strong.", "Write a short evidence summary for a friend asking about one common herb."],
+      "mastery": "You can critique a published herbal trial in a page, naming its sample, dose, controls and main limitation, and revise five materia medica entries accordingly.",
+      "mistakes": ["Trusting a single small study.", "Ignoring the dose used in a trial.", "Treating traditional use as clinical proof."]
+    },
+    {
+      "id": "formulation", "name": "Formulating Blends", "tier": 4, "requires": ["materia-medica", "salves-balms"], "hours": 15,
+      "summary": "Blending herbs for flavour, synergy and safety is a craft that needs both judgment and strict record keeping.",
+      "steps": ["Understand roles within a blend: a main herb, supporting herbs and a flavour corrective such as liquorice or mint.", "Limit blends to three to five herbs and check every herb against the sitter's medications.", "Record each batch with weights, ratios and a tasting note.", "Test blends on volunteers with no known contraindications and gather feedback."],
+      "drills": ["Create 3 caffeine free evening tea blends and tasting notes from 5 volunteers.", "Reformulate one blend to remove an interacting herb."],
+      "mastery": "You design, record and refine three blends, each with documented ratios, interaction checks and feedback from at least 5 tasters.",
+      "mistakes": ["Adding too many herbs to one blend.", "Skipping interaction checks for volunteers.", "Not recording what you did, so you cannot repeat it."]
+    },
+    {
+      "id": "sourcing-sustainability", "name": "Ethical Sourcing and Conservation", "tier": 4, "requires": ["botany-id", "drying-storing"], "hours": 10,
+      "summary": "Some popular herbs, like goldenseal and white sage, are at risk from over-harvesting, so sourcing is part of the craft.",
+      "steps": ["Check the United Plant Savers at-risk list and avoid wild harvesting any listed plant.", "Wildcraft only with landowner permission and by the rule of taking less than a tenth of a stand.", "Buy from suppliers who give species, origin and organic or testing information.", "Grow at-risk herbs yourself where possible."],
+      "drills": ["Audit 10 herbs in your cupboard and record the source and sustainability status.", "Plant two at-risk herbs in your garden."],
+      "mastery": "You can show sourcing information for every herb in your pantry and explain the conservation status of five at-risk species.",
+      "mistakes": ["Harvesting from small or isolated stands.", "Buying unlabeled bulk herbs.", "Wild harvesting without permission."]
+    },
+    {
+      "id": "clinical-training", "name": "Professional Training and Practice", "tier": 5, "requires": ["evidence-reading", "formulation"], "hours": 200,
+      "summary": "Practising professionally means formal training, regulation awareness and working alongside doctors and pharmacists.",
+      "steps": ["Research accredited courses and registers in your country, such as the American Herbalists Guild or the UK's National Institute of Medical Herbalists.", "Complete a structured programme with supervised clinical hours.", "Learn consultation skills, case recording and when to refer a client on.", "Arrange professional indemnity insurance and understand local law."],
+      "drills": ["Complete 20 supervised case consultations with written reflections.", "Build a referral list of 5 local clinicians."],
+      "mastery": "You finish an accredited programme with supervised clinical hours and can safely run a consultation including red flag referral decisions.",
+      "mistakes": ["Practising without insurance or awareness of local law.", "Making disease claims.", "Failing to refer a client with warning signs."]
+    },
+    {
+      "id": "teaching-herbalism", "name": "Teaching and Community Work", "tier": 5, "requires": ["clinical-training"], "hours": 60,
+      "summary": "At mastery level you pass on safe, honest herbalism through workshops, writing and community herb gardens.",
+      "steps": ["Plan a beginner workshop covering identification, safety, tea making and interaction warnings.", "Create handouts with Latin names, cautions and sources.", "Run a community herb garden or plant swap with clear labelling.", "Gather feedback and update your materials yearly."],
+      "drills": ["Teach 3 workshops of 10 people and collect written feedback.", "Write a 1500 word guide to safe home herbalism and have a pharmacist review it."],
+      "mastery": "You teach at least three workshops to 10 or more people, with materials reviewed by a qualified professional and rated 4 out of 5 by attendees.",
+      "mistakes": ["Teaching dangerous look-alikes without clear warnings.", "Giving medical advice in a workshop.", "Never updating materials as new evidence appears."]
+    }
+  ]
+}

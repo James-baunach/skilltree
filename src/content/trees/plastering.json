@@ -1,0 +1,101 @@
+{
+  "hobby": "plastering",
+  "nodes": [
+    {
+      "id": "materials-and-safety", "name": "Materials & Safety", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Knowing what you are working with, and protecting your lungs, eyes and skin, comes before any trowel work.",
+      "steps": ["Learn the main materials: joint compound and plasterboard for drywall, and gypsum finishing, bonding and lime plasters for wet plaster.", "Wear a P2 or N95 mask when sanding or mixing, eye protection, and gloves, since plaster and joint dust irritate lungs and skin.", "Check old walls for asbestos, lead paint and artex in buildings built before about 1990, and do not sand or break them until tested.", "Turn off electrics at the board before cutting into walls, and use a stud and cable detector first."],
+      "drills": ["Make a labelled list of 6 plasters and compounds with their uses.", "Test a wall with a cable and stud detector and mark the findings."],
+      "mastery": "You can state what each material is for and describe the safe steps before starting any job.",
+      "mistakes": ["Sanding dust with no mask.", "Disturbing suspect old coatings before testing.", "Cutting into walls without checking for cables and pipes."]
+    },
+    {
+      "id": "tools-and-mixing", "name": "Tools & Mixing", "tier": 1, "requires": ["materials-and-safety"], "hours": 4,
+      "summary": "A good mix is smooth, lump-free and the right stiffness, and the right tools make the difference between struggle and flow.",
+      "steps": ["Learn the kit: hawk, finishing trowel, 6 inch and 12 inch taping knives, mud pan, sanding block or pole, and mixing paddle.", "Always add plaster powder to clean cold water, not water to powder, and mix with a paddle on a slow drill until it looks like thick yoghurt.", "Mix only what you can use in the setting time, typically 20 to 40 minutes for gypsum, and never add fresh powder to a setting batch.", "Wash buckets and tools after each batch, because set plaster ruins the next mix and speeds setting."],
+      "drills": ["Mix 5 batches and check each is lump-free and holds on a hawk upside down for 3 seconds.", "Clean all tools to bare metal at the end of every session for a week."],
+      "mastery": "You mix three batches in a row of the same smooth, correct consistency without lumps.",
+      "mistakes": ["Adding water to powder and getting lumps.", "Reusing dirty buckets.", "Mixing too much and letting it set."]
+    },
+    {
+      "id": "hanging-board", "name": "Hanging Plasterboard", "tier": 1, "requires": ["tools-and-mixing"], "hours": 6,
+      "summary": "A clean board job with tight joints and flush screws is the base layer of every smooth finish.",
+      "steps": ["Cut boards with a sharp knife by scoring the paper, snapping along the line and cutting the back paper, or with a saw for cut-outs.", "Fix boards to studs at about 150 to 200 mm spacing with drywall screws, sinking each just below the paper surface without tearing it.", "Stagger vertical joints between rows, and keep tapered edges together and cut edges out of the main field.", "Leave a small gap of 3 mm at the floor and avoid forcing boards tight to corners."],
+      "drills": ["Hang a 2.4 by 1.2 m test board and check every screw is dimpled, not torn.", "Cut 5 sockets or holes accurately to a template."],
+      "mastery": "You hang a full wall of board with flush screws, tight butt joints and nothing proud by more than 1 mm.",
+      "mistakes": ["Overdriving screws and breaking the paper.", "Lining up all joints in a single column.", "Forcing boards into a gap that is too small."]
+    },
+    {
+      "id": "taping-and-first-coat", "name": "Taping & First Coat", "tier": 2, "requires": ["hanging-board"], "hours": 8,
+      "summary": "Embedding tape in a thin even bed of compound is the key step, and thick coats cause the cracks and sanding misery later.",
+      "steps": ["Apply a thin bed of compound along the joint with a 6 inch knife, then press paper tape into it and wipe flat, squeezing out the excess.", "Fill the screw dimples with one pass each, scraping the knife flat so nothing stands proud.", "For inside corners, fold the tape in half and run it into the corner, and use metal beads on outside corners.", "Let it dry fully, usually 12 to 24 hours, before the next coat, and scrape any ridges off with a knife."],
+      "drills": ["Tape and fill 10 metres of joint on a test wall in a single session.", "Tape one inside and one outside corner and check them with a straight edge."],
+      "mastery": "Your taped joints have no bubbles, no exposed tape and stand under 1 mm proud once dry.",
+      "mistakes": ["Using too little compound under the tape, which gives bubbles.", "Laying on thick coats to save time.", "Starting the next coat while the first is damp."]
+    },
+    {
+      "id": "feathering-and-sanding", "name": "Feathering & Sanding", "tier": 2, "requires": ["taping-and-first-coat"], "hours": 8,
+      "summary": "Wider, thinner coats feathered out beyond the joint make it vanish, and sanding finishes the surface without cutting through the tape.",
+      "steps": ["Apply a second coat with a 10 or 12 inch knife, pulling from the centre outward with firm pressure on the outer edge to feather it.", "Apply a thin third skim coat wider again and let dry fully.", "Sand with 120 to 150 grit on a pole or block using light circular motions, and stop as soon as ridges disappear.", "Check with a raking light from a torch held flat to the wall, and mark and refill any low areas."],
+      "drills": ["Finish 3 joints to three coats and sand, then judge them with a torch.", "Time a full 1.2 m joint in 25 minutes or less for all coats."],
+      "mastery": "A raking light shows no visible joint lines, ridges or sanding scars across a 2.4 m board.",
+      "mistakes": ["Sanding too hard and through the paper.", "Leaving ridges that need heavy sanding.", "Skipping the raking light check."]
+    },
+    {
+      "id": "patching-and-repairs", "name": "Patching Holes & Cracks", "tier": 2, "requires": ["feathering-and-sanding"], "hours": 6,
+      "summary": "Repair work is the most common DIY task, and the right patch for each size of hole keeps repairs invisible and permanent.",
+      "steps": ["For small dents and nail holes, fill with lightweight filler in two thin passes and sand flush.", "For holes up to about 100 mm, use a self-adhesive mesh patch and bed it with compound in three coats.", "For larger holes, cut a clean square, fit a backing board and screw a matching patch to it, then tape and finish.", "Rake out cracks to a V groove, apply flexible filler, and find the cause such as movement or damp."],
+      "drills": ["Repair 5 holes of different sizes on a scrap wall and judge them by touch.", "Cut and fit one 200 mm square patch with a backer."],
+      "mastery": "You repair a hand-sized hole so it is undetectable after paint under side lighting.",
+      "mistakes": ["Filling large holes in one thick pass.", "Painting over a crack without finding the cause.", "Using lightweight filler on a load bearing surface patch."]
+    },
+    {
+      "id": "wet-plaster-prep", "name": "Wet Plaster Preparation", "tier": 3, "requires": ["patching-and-repairs"], "hours": 8,
+      "summary": "Wet plastering on masonry starts with controlling suction, so surface prep decides whether the plaster sticks or falls off.",
+      "steps": ["Check the background: brick, block, or boarded surface, and test suction by splashing water and watching how fast it absorbs.", "Apply PVA bonding coat or a bonding agent to high-suction or smooth surfaces such as old paint or concrete, letting it go tacky.", "Fix beads, stop-ends and screeds to set the thickness and line, using a spirit level and straight edge.", "Dampen very dry backgrounds with a light mist, and protect floors and windows from splashes."],
+      "drills": ["Do a suction test on 3 different wall types and write results.", "Fix a bead and a screed line to within 2 mm of plumb on a test wall."],
+      "mastery": "You prepare a wall with correct bonding and screeds, plumb and straight to within 2 mm over 2 m.",
+      "mistakes": ["Plastering onto dusty or loose surfaces.", "Applying bonding that is already fully dry.", "Misjudging suction and having plaster dry too fast."]
+    },
+    {
+      "id": "skim-coating", "name": "Skim Coating a Wall", "tier": 3, "requires": ["wet-plaster-prep"], "hours": 14,
+      "summary": "The two coat skim with multi-finish plaster is the classic plasterer's skill, and the timing of each pass decides the finish.",
+      "steps": ["Load the hawk with plaster, scoop with the trowel, and lay on a thin 2 mm coat from the bottom up using firm, overlapping strokes.", "Apply a second thin coat straight over the first, covering to a total of about 3 mm.", "Trowel up as the plaster stiffens, first flattening, then repeat with a light mist of water to close the surface.", "Polish with a clean trowel, pressing hard at the last stage until the surface is glassy and no trowel marks remain."],
+      "drills": ["Skim a 2.4 by 1.2 m board in under 40 minutes, three times.", "Practise 20 minutes of trowel closing technique on a scrap board."],
+      "mastery": "You skim a full wall with no cracks, ridges or trowel marks, which passes a raking light check once dry.",
+      "mistakes": ["Overworking plaster that has already begun to set.", "Using too much water and getting a weak, patchy surface.", "Applying coats too thick and getting cracks."]
+    },
+    {
+      "id": "corners-and-ceilings", "name": "Corners & Ceilings", "tier": 3, "requires": ["skim-coating"], "hours": 12,
+      "summary": "Ceilings and internal and external angles are where beginners struggle most, and each needs its own body position and trowel technique.",
+      "steps": ["Plaster ceilings first, working across the shortest span with a mixing stage or platform so you can reach comfortably without stretching.", "Form internal angles with an angle trowel or by running each wall up to the corner with a cut-in pass, and clean them with a damp brush.", "Run external corners to a bead or finish them freehand with a hand float for arrises, keeping them crisp.", "Mist and trowel in the same order each time so patches set evenly."],
+      "drills": ["Skim a 2 by 2 m ceiling in a single continuous session, twice.", "Form 10 internal and 10 external corners on a test frame."],
+      "mastery": "You skim a small ceiling and room corners with straight, crisp angles and no joins visible under side light.",
+      "mistakes": ["Working a ceiling from a ladder rather than a platform.", "Leaving angles rough and fixing them after set.", "Starting a ceiling after it has begun to dry in patches."]
+    },
+    {
+      "id": "advanced-finishes", "name": "Level 5 Finish & Specialist Work", "tier": 4, "requires": ["corners-and-ceilings"], "hours": 20,
+      "summary": "A Level 5 drywall finish and speciality plasters such as lime, venetian and tadelakt show expert-level control of materials and timing.",
+      "steps": ["Skim the entire drywall surface with a thin layer of joint compound, called a Level 5 finish, for walls under strong raking light.", "Learn lime plastering on old buildings, which needs breathable materials, correct slaking and slow curing.", "Practise Venetian plaster by laying on 3 to 5 very thin layers and burnishing with a clean steel trowel.", "Run simple cornices or ceiling roses by using a running mould, and repair historic mouldings by taking casts."],
+      "drills": ["Apply a Level 5 skim to a 3 by 3 m wall and check with a raking lamp.", "Complete one polished plaster sample board of 0.5 by 0.5 m."],
+      "mastery": "You deliver a wall in a Level 5 or Venetian finish that shows no flaws under strong side light.",
+      "mistakes": ["Using cement on soft old lime walls.", "Rushing the drying of lime.", "Applying venetian layers too thick."]
+    },
+    {
+      "id": "estimating-and-business", "name": "Estimating, Planning & Quality Control", "tier": 4, "requires": ["corners-and-ceilings"], "hours": 12,
+      "summary": "Quoting accurately, sequencing the job and checking quality are what make plastering sustainable, whether for yourself or for paid work.",
+      "steps": ["Measure wall and ceiling areas and calculate material by coverage, adding about 10 percent for waste.", "Plan the job sequence: prep and protect, bead, first coat, second coat, polish, and allow for drying times and heating.", "Control room temperature, since plaster should not be applied below about 5 degrees Celsius or on frozen walls.", "Inspect every finished room with a raking light and keep a snag list before sign off."],
+      "drills": ["Quote and plan a full 4 by 4 m room, with materials and hours listed.", "Complete a snag list on one finished room."],
+      "mastery": "You quote a room within 10 percent of actual material and time used, and deliver it with no snags on final inspection.",
+      "mistakes": ["Quoting without allowing for prep and drying time.", "Plastering onto cold or frozen walls.", "Skipping the final inspection."]
+    },
+    {
+      "id": "training-and-certification", "name": "Training, Qualification & Mentoring", "tier": 5, "requires": ["advanced-finishes", "estimating-and-business"], "hours": 40,
+      "summary": "Master plasterers formalise their skills, teach others and take on complex heritage and commercial work.",
+      "steps": ["Pursue a recognised qualification where one exists, such as a plastering NVQ in the UK or an apprenticeship or trade licence elsewhere.", "Work alongside an experienced plasterer on site, learning large scale gang working, speed and finish quality.", "Mentor a beginner through a full room, from mixing to polish, giving feedback on each stage.", "Take on specialist work such as heritage lime repair, fibrous plaster or cornice restoration, with proper insurance and safety assessments."],
+      "drills": ["Mentor one beginner through a 4 week project with a weekly review.", "Complete one heritage or specialist repair with written method notes."],
+      "mastery": "You hold or work toward a recognised qualification and have trained a beginner to a standard they can finish a room alone.",
+      "mistakes": ["Working on heritage buildings without correct materials.", "Teaching without demonstrating each step.", "Working at height without proper access equipment."]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "hobby": "open-source",
+  "nodes": [
+    {
+      "id": "git-fundamentals", "name": "Git Fundamentals", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Git is the shared language of open source. Comfort with commits, branches and history is non-negotiable before you touch anyone else's code.",
+      "steps": ["Install Git, set your name and email, and create a local repository with git init.", "Practise the loop of edit, git add, git commit with clear messages on a throwaway project.", "Create and merge a branch, then deliberately cause and resolve a merge conflict.", "Use git log, git diff and git status until you can read them at a glance."],
+      "drills": ["Make 15 commits across 3 branches in a practice repo and merge them all back to main.", "Resolve 3 deliberately created merge conflicts without looking up the commands."],
+      "mastery": "You can branch, commit, merge, resolve a conflict and undo a commit from the terminal without notes.",
+      "mistakes": ["Committing with vague messages like 'fix'.", "Working directly on main instead of a branch.", "Using force push without understanding what it overwrites."]
+    },
+    {
+      "id": "github-workflow", "name": "GitHub and the Fork Workflow", "tier": 1, "requires": ["git-fundamentals"], "hours": 4,
+      "summary": "Most projects accept contributions through forks and pull requests. Learn the platform's flow before you aim at a real project.",
+      "steps": ["Create a GitHub account with two-factor authentication and set up SSH keys or a credential helper.", "Fork a practice repository, clone your fork and add the original as an upstream remote.", "Push a branch, open a pull request into your own fork and review it yourself.", "Learn to sync your fork with git fetch upstream and a rebase or merge."],
+      "drills": ["Open 3 pull requests against your own practice repo and merge them with squash, merge commit and rebase.", "Sync a fork that is 10 commits behind upstream without losing your branch."],
+      "mastery": "You can fork, branch, push, open a pull request and sync with upstream in under 10 minutes.",
+      "mistakes": ["Pushing to the upstream main by mistake.", "Letting a fork fall months behind, then suffering huge conflicts.", "Committing secrets or API keys into a public repository."]
+    },
+    {
+      "id": "reading-unfamiliar-code", "name": "Reading Unfamiliar Code", "tier": 1, "requires": ["git-fundamentals"], "hours": 6,
+      "summary": "Contributing means working in code someone else wrote. Navigating a new codebase quickly is the skill that most separates contributors from spectators.",
+      "steps": ["Clone a small, well-known project and find its entry point, such as main or an index file.", "Use grep or your editor's search and go-to-definition to trace one feature from input to output.", "Read the tests to learn how the authors expect the code to behave.", "Use git blame and git log on a file to learn why it looks the way it does."],
+      "drills": ["Trace one feature through 5 files and draw a simple call diagram on paper.", "Explain a 100-line function aloud to a friend or rubber duck, then check yourself against the tests."],
+      "mastery": "You can open a new repository and, in 30 minutes, explain how one feature flows through the code.",
+      "mistakes": ["Trying to read every file from top to bottom.", "Ignoring tests and docs that explain intent.", "Judging the design before understanding the constraints."]
+    },
+    {
+      "id": "build-and-run-locally", "name": "Building Projects Locally", "tier": 1, "requires": ["github-workflow"], "hours": 5,
+      "summary": "Before you can fix anything, you need a working dev environment. Reading build docs and solving setup errors is a real contribution skill.",
+      "steps": ["Read the README and CONTRIBUTING file for build prerequisites, then install the required language version.", "Use the project's package manager or container setup to install dependencies in an isolated environment.", "Run the full test suite and note which tests fail before you change anything.", "Record setup problems you hit, which can become your first documentation fix."],
+      "drills": ["Build and run tests for 3 different open source projects in different languages.", "Time yourself from clone to passing tests and shorten it on a second attempt."],
+      "mastery": "You can take a new project from clone to a passing test run in under 30 minutes using only its docs.",
+      "mistakes": ["Installing dependencies globally and polluting your system.", "Ignoring failing baseline tests and later blaming yourself for them.", "Skipping the contributing guide."]
+    },
+    {
+      "id": "finding-good-first-issues", "name": "Finding a Good First Issue", "tier": 2, "requires": ["build-and-run-locally", "reading-unfamiliar-code"], "hours": 4,
+      "summary": "The right first issue is small, clearly described and in a project that welcomes newcomers. Picking well leads to a merged pull request and momentum.",
+      "steps": ["Search GitHub for labels like good first issue and help wanted in projects whose tools you already use.", "Check project health: recent commits, open pull request response times and a friendly tone in discussions.", "Comment on the issue to claim it and ask one clarifying question if the scope is unclear.", "Wait for a maintainer reply before starting a large piece of work."],
+      "drills": ["Shortlist 5 candidate issues and rate each for size, clarity and maintainer activity.", "Read 10 recently merged pull requests in a target project to learn what gets accepted."],
+      "mastery": "You can choose an issue you can finish in under 10 hours in a project that responds within a week.",
+      "mistakes": ["Picking a project that has been silent for a year.", "Starting work without telling anyone, then colliding with another contributor.", "Choosing a huge refactor as a first change."]
+    },
+    {
+      "id": "documentation-contributions", "name": "Documentation and Typo Fixes", "tier": 2, "requires": ["github-workflow", "build-and-run-locally"], "hours": 3,
+      "summary": "Docs are the lowest barrier way into a project and maintainers value them. A good fix proves you can follow the process end to end.",
+      "steps": ["Find unclear install steps, broken links or outdated examples as you set up the project.", "Edit the docs on a new branch and preview them locally if the project builds them.", "Open a pull request that follows the project's template and explains what you fixed and why.", "Respond to feedback politely and update the same pull request."],
+      "drills": ["Submit 2 small documentation improvements to different projects.", "Test every command in a README and note the ones that fail."],
+      "mastery": "You have a merged documentation pull request and have followed a project's review process to completion.",
+      "mistakes": ["Opening a pull request for personal style preferences.", "Not running the docs build to check formatting.", "Taking review comments as personal criticism."]
+    },
+    {
+      "id": "writing-good-issues", "name": "Writing Bug Reports", "tier": 2, "requires": ["reading-unfamiliar-code"], "hours": 3,
+      "summary": "A reproducible report is a gift to maintainers. Clear steps, versions and expected behaviour turn a vague complaint into a fixable task.",
+      "steps": ["Search existing issues first to avoid duplicates and add details there if one exists.", "Write the smallest set of steps that reproduces the problem, with exact versions and operating system.", "State expected and actual behaviour and attach logs or a minimal code sample.", "Follow the project's issue template and respond to follow-up questions promptly."],
+      "drills": ["Reduce a real bug in a project to a 10-line reproduction.", "Rewrite 3 poor bug reports from public trackers into clear ones."],
+      "mastery": "You can file a report that a maintainer reproduces on their first try.",
+      "mistakes": ["Reporting 'it doesn't work' without versions or logs.", "Pasting screenshots of text instead of text.", "Demanding fixes rather than asking politely."]
+    },
+    {
+      "id": "first-code-fix", "name": "Your First Code Pull Request", "tier": 3, "requires": ["finding-good-first-issues", "documentation-contributions"], "hours": 10,
+      "summary": "A small, tested bug fix is the classic first contribution. The change itself matters less than showing you follow the project's style and process.",
+      "steps": ["Reproduce the bug locally and write a failing test that captures it.", "Make the smallest change that fixes the test and matches the surrounding style and linter rules.", "Run the full test suite and any formatter before committing, with a message in the project's convention.", "Open the pull request linking the issue, describing the cause, the fix and how you tested it."],
+      "drills": ["Fix 2 bugs in 2 different projects, each with a regression test.", "Self-review your diff line by line before opening it and remove unrelated edits."],
+      "mastery": "You have a merged code pull request with a test that fails before and passes after.",
+      "mistakes": ["Bundling unrelated changes into one pull request.", "Ignoring the linter or formatter.", "Closing the pull request when the first review asks for changes."]
+    },
+    {
+      "id": "code-review-skills", "name": "Giving and Receiving Code Review", "tier": 3, "requires": ["first-code-fix"], "hours": 8,
+      "summary": "Review is the heart of collaboration. Learning to take feedback gracefully and to give useful comments makes you a trusted contributor.",
+      "steps": ["Respond to each review comment by changing the code or explaining your reasoning without defensiveness.", "Review other open pull requests by running them locally and checking logic, tests and naming.", "Phrase feedback as questions or suggestions, and distinguish blocking issues from nits.", "Learn to use suggestion blocks and the project's review checklist."],
+      "drills": ["Leave useful reviews on 5 pull requests in a project you know, with at least one testable concern each.", "Revise one of your own pull requests through 2 full review rounds."],
+      "mastery": "Maintainers have accepted your reviews on at least 3 pull requests and your own changes merge within 2 review rounds.",
+      "mistakes": ["Approving without running the code.", "Nitpicking style while missing a logic bug.", "Arguing in comments instead of asking a clarifying question."]
+    },
+    {
+      "id": "licenses-and-governance", "name": "Licences and Project Governance", "tier": 3, "requires": ["first-code-fix"], "hours": 6,
+      "summary": "Licences, contributor agreements and codes of conduct shape what you can legally do. Understanding them protects you and the projects you join.",
+      "steps": ["Compare permissive licences like MIT and Apache 2.0 with copyleft ones like GPL and AGPL.", "Check what a contributor licence agreement or Developer Certificate of Origin sign-off requires.", "Read a project's governance file, code of conduct and security policy before contributing.", "Use a tool to scan dependencies for licence compatibility."],
+      "drills": ["Summarise 5 licences in a one-line table of what each allows and requires.", "Read the governance of 2 foundations such as Apache or CNCF and list how maintainers are chosen."],
+      "mastery": "You can say whether a dependency's licence is compatible with a given project and explain why.",
+      "mistakes": ["Copying code from a GPL project into an MIT one.", "Ignoring the sign-off requirement and having to rewrite history.", "Assuming 'no licence' means free to use."]
+    },
+    {
+      "id": "tests-and-ci", "name": "Tests and Continuous Integration", "tier": 3, "requires": ["first-code-fix"], "hours": 10,
+      "summary": "Automated tests and CI pipelines gate every merge. Knowing how to write tests and debug a red build keeps your contributions moving.",
+      "steps": ["Learn the project's test framework and write unit tests that cover edge cases for your change.", "Read the CI configuration, such as GitHub Actions workflows, to see which jobs your pull request triggers.", "Reproduce a CI failure locally using the same versions and commands.", "Add coverage for a previously untested module in a small separate pull request."],
+      "drills": ["Fix 3 red CI builds on your own pull requests by reading logs rather than guessing.", "Add 10 meaningful tests to an under-tested module."],
+      "mastery": "You can diagnose a failing CI job from its log and fix it in under 30 minutes.",
+      "mistakes": ["Pushing repeated blind commits to see if CI passes.", "Writing tests that only mirror the implementation.", "Ignoring flaky tests rather than reporting them."]
+    },
+    {
+      "id": "feature-contribution", "name": "Designing and Landing a Feature", "tier": 4, "requires": ["code-review-skills", "tests-and-ci"], "hours": 25,
+      "summary": "Features need discussion before code. You learn to propose a design, get consensus, and deliver a change that fits the project's direction.",
+      "steps": ["Open an issue or RFC describing the problem, alternatives and the proposed API before writing code.", "Break the work into small, reviewable pull requests that each pass tests on their own.", "Write documentation, changelog entries and migration notes alongside the code.", "Keep backward compatibility, or deprecate carefully with warnings and a stated timeline."],
+      "drills": ["Write a one-page design proposal for a feature and gather feedback from 2 maintainers before coding.", "Land a feature as 3 stacked pull requests of under 300 lines each."],
+      "mastery": "You have landed a feature in a project with an accepted design discussion, tests, docs and a changelog entry.",
+      "mistakes": ["Building a large feature in secret and dropping it on maintainers.", "Breaking public APIs without deprecation.", "Leaving documentation for 'later'."]
+    },
+    {
+      "id": "triage-and-maintenance", "name": "Triage and Maintainer Duties", "tier": 4, "requires": ["code-review-skills", "writing-good-issues"], "hours": 20,
+      "summary": "Open source runs on unglamorous upkeep. Triaging, labelling and keeping dependencies fresh lets you earn commit access.",
+      "steps": ["Offer to triage new issues by asking for reproductions, adding labels and closing duplicates politely.", "Update dependencies in small pull requests, reading changelogs for breaking changes.", "Respond to security reports privately and follow the project's disclosure policy.", "Set boundaries, using saved replies and a clear contributing guide, to avoid burnout."],
+      "drills": ["Triage 30 issues across a month and record how many become actionable.", "Upgrade 5 dependencies with passing tests and a note on risks."],
+      "mastery": "You have been given triage or commit rights on a project and have used them responsibly for 3 months.",
+      "mistakes": ["Closing issues curtly and discouraging newcomers.", "Merging dependency bumps without reading release notes.", "Discussing security vulnerabilities in public issues."]
+    },
+    {
+      "id": "maintaining-your-own-project", "name": "Launching Your Own Project", "tier": 4, "requires": ["licenses-and-governance", "feature-contribution"], "hours": 40,
+      "summary": "Starting a project teaches what maintainers face: onboarding, roadmap, releases and saying no. It also shows you how contributors experience your decisions.",
+      "steps": ["Build a small tool that solves a real problem and pick a licence on day one.", "Write a README, contributing guide, code of conduct and issue templates.", "Set up CI, semantic versioning and automated releases to a package registry.", "Label beginner issues and respond to the first contributors within 48 hours."],
+      "drills": ["Ship 3 tagged releases with changelogs over 2 months.", "Merge pull requests from at least 3 outside contributors."],
+      "mastery": "You maintain a published project with docs, CI, a licence and contributions from at least 3 other people.",
+      "mistakes": ["Launching with no README or licence.", "Accepting every feature request.", "Going silent for months and leaving contributors waiting."]
+    },
+    {
+      "id": "core-maintainer-leadership", "name": "Becoming a Core Maintainer", "tier": 5, "requires": ["triage-and-maintenance", "feature-contribution"], "hours": 100,
+      "summary": "A core maintainer shapes direction, releases and community. The work is as much about people and trust as it is about code.",
+      "steps": ["Own a subsystem, reviewing every change to it and documenting its design decisions.", "Run a release cycle, including freeze, release candidates, notes and a rollback plan.", "Mentor new contributors through their first three pull requests each.", "Help set roadmap priorities and resolve disagreements using the project's governance process."],
+      "drills": ["Cut 4 releases as release manager with no regressions that need a hotfix.", "Mentor 3 new contributors until each has a merged feature."],
+      "mastery": "You are a named maintainer with merge rights in a project with at least 100 contributors and have shipped several releases.",
+      "mistakes": ["Becoming a bottleneck by reviewing everything yourself.", "Overruling the community without discussion.", "Neglecting your own time and burning out."]
+    },
+    {
+      "id": "speaking-and-advocacy", "name": "Speaking and Community Building", "tier": 5, "requires": ["maintaining-your-own-project", "core-maintainer-leadership"], "hours": 30,
+      "summary": "Growing the wider community through talks, mentorship programmes and events spreads the practice and attracts new maintainers.",
+      "steps": ["Submit a talk to a meetup or conference about a project lesson, with a clear takeaway for the audience.", "Mentor in a programme such as Google Summer of Code, Outreachy or Hacktoberfest.", "Organise a contributor sprint or documentation day with prepared starter issues.", "Write a postmortem or retrospective on a project decision and publish it openly."],
+      "drills": ["Give a 20-minute talk and gather written audience feedback from at least 10 attendees.", "Run a 4-hour sprint with 8 participants and track how many pull requests merge."],
+      "mastery": "You have mentored through a recognised programme or given a conference talk and seen mentees continue contributing.",
+      "mistakes": ["Giving a talk that is only a feature list.", "Organising a sprint with no prepared issues.", "Taking credit for community work rather than sharing it."]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hobby": "lampworking",
+  "nodes": [
+    {
+      "id": "studio-safety-setup", "name": "Studio Safety and Torch Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Set up a ventilated bench, fireproof surface and eye protection before you ever light a torch. Lampworking is hot, bright and fume-producing, so safe habits come first.",
+      "steps": ["Put on didymium or similar glasses rated for sodium flare, and keep a fire extinguisher and a metal tray of water within arm's reach of the bench.", "Set up a fireproof bench top with a ventilation hood or window fan that pulls fumes away from your face, never toward it.", "Learn your fuel system: check propane or oxygen hoses and regulators for leaks with soapy water before every session.", "Practise the lighting order from the manufacturer's manual, fuel first and oxygen second, and the shutdown order in reverse."],
+      "drills": ["Run a dry shutdown and relight sequence five times, naming each valve aloud as you touch it.", "Spend ten minutes mapping your bench: where the kiln, rods, tools and exits are, and what you would reach for in an emergency."],
+      "mastery": "You can light, adjust and shut down your torch in the correct order, without notes, and you have leak-tested every connection with soapy water.",
+      "mistakes": ["Skipping eye protection because the flame looks dim through ordinary glasses.", "Working with a window open behind you so fumes blow into your face.", "Leaving hot mandrels or rods lying on a surface that is not fireproof."],
+      "resources": [{ "title": "Corning Museum of Glass", "kind": "site", "by": "Corning Museum of Glass" }]
+    },
+    {
+      "id": "flame-control", "name": "Flame Control and Heating Glass", "tier": 1, "requires": ["studio-safety-setup"], "hours": 4,
+      "summary": "Learn what the oxidising, neutral and reducing zones of the flame do and how to warm glass gradually so it does not crack. Everything else in lampworking depends on this.",
+      "steps": ["Adjust the torch until you have a soft, quiet neutral flame with a defined inner cone and no hissing roar.", "Preheat a soft-glass rod in the cooler outer flame, rotating it constantly, before moving into the hot tip of the flame.", "Melt the end of the rod into a glowing blob and watch how it moves, then pull it out and let it cool a few seconds.", "Practise keeping the rod turning at a steady pace so the molten glass stays centred instead of drooping."],
+      "drills": ["Melt 20 rod tips into round balls without cracking the rod, discarding any that pop.", "Hold a glowing blob for 60 seconds, keeping it centred by turning the rod at a steady speed."],
+      "mastery": "You can melt and hold a rod tip for a full minute without cracking it, and name the flame zone you are using at each moment.",
+      "mistakes": ["Pushing cold glass straight into the hottest part of the flame and shocking it.", "Stopping the rotation, so the glass sags off the rod.", "Running a roaring, overly oxygen-heavy flame that blows glass around."]
+    },
+    {
+      "id": "mandrel-prep", "name": "Mandrel Prep and Bead Release", "tier": 1, "requires": ["studio-safety-setup"], "hours": 3,
+      "summary": "A glass bead forms around a steel mandrel coated in bead release, a clay-like barrier that lets you slide the finished bead off. Clean, even coating prevents most early failures.",
+      "steps": ["Dip a clean steel mandrel into stirred bead release, leaving a smooth coat about three centimetres long with a clean edge.", "Dry the coating slowly above or beside the flame until it turns from wet grey to chalky white, avoiding bubbling.", "Keep a spare dipped batch of mandrels ready so you are never rushed mid-session.", "After annealing, soak beads in water and spin off the release with a gentle twisting motion, then rinse the hole clean."],
+      "drills": ["Dip and dry six mandrels in a row, aiming for an even coat with no drips or cracks.", "Clean the hole of three finished beads with a bead reamer and water, wearing a dust mask when drying."],
+      "mastery": "You can prepare a batch of six mandrels with smooth, crack-free coating and clean them after annealing without chipping any bead holes.",
+      "mistakes": ["Drying the release too fast so it bubbles and flakes during winding.", "Dipping into a thick or old bottle that was never stirred.", "Breathing release dust when reaming holes, instead of working wet."]
+    },
+    {
+      "id": "first-round-bead", "name": "Winding a Round Bead", "tier": 2, "requires": ["flame-control", "mandrel-prep"], "hours": 6,
+      "summary": "Wind molten glass around a mandrel to build a symmetrical round bead with a clean, straight hole. It is the core motion of the craft.",
+      "steps": ["Warm the mandrel in the flame, touch the molten rod tip to it and start winding glass around the release in a steady spiral.", "Build the bead layer by layer, keeping it in the flame so it stays molten and centred on the mandrel.", "Shape it with gravity by turning the mandrel at an even speed and use a marver or graphite paddle for gentle corrections.", "Flame-polish the surface until it is glossy, then move it to a warm kiln or vermiculite to cool."],
+      "drills": ["Make 10 beads of about 12 mm, checking each against a ruler and a caliper for symmetry.", "Do three beads using only a rotation and gravity, without touching any tool."],
+      "mastery": "You can wind a round bead of a target size, within 1 mm, that is symmetrical, well centred on the hole and free of cold folds.",
+      "mistakes": ["Winding with the glass too cool, which traps air and leaves cold lines.", "Letting the bead drift off-centre because rotation speed changed.", "Overheating until the bead droops or the release breaks down."]
+    },
+    {
+      "id": "annealing-basics", "name": "Annealing and Kiln Schedules", "tier": 2, "requires": ["first-round-bead"], "hours": 4,
+      "summary": "Annealing relieves internal stress so beads do not crack hours or weeks later. A kiln schedule matched to your glass is not optional.",
+      "steps": ["Learn the annealing point of your glass, around 510 C for most soft Effetre or Moretti, and set the kiln to hold at that temperature.", "Move each finished bead from flame to kiln within seconds so the surface does not cool and shock.", "Hold the beads at annealing temperature for at least 30 minutes, then cool slowly, about 80 C per hour, down to room temperature.", "Label batches with the glass type and run date so a failed batch can be traced back to a schedule."],
+      "drills": ["Anneal one batch of 10 beads on a full schedule and break-test a sacrificial bead with a gentle tap to check for stress.", "Check your kiln temperature against a separate thermocouple and record the gap."],
+      "mastery": "You can run a documented annealing schedule for a batch and none of your beads crack or show stress strain under a polariscope or after a week of storage.",
+      "mistakes": ["Pulling the kiln door early because you want to see the beads.", "Using a schedule for borosilicate on soft glass or the reverse.", "Letting beads sit in open air for minutes before they reach the kiln."]
+    },
+    {
+      "id": "basic-decoration", "name": "Stringer, Dots and Frit", "tier": 2, "requires": ["first-round-bead"], "hours": 6,
+      "summary": "Add colour with melted stringer lines, raised dots and crushed frit. These simple surface techniques carry you through most of the beginner patterns.",
+      "steps": ["Pull your own stringer by heating a rod and drawing it out into thin, even threads about 1 mm wide.", "Apply evenly spaced dots by touching a molten blob to the bead, then melt them in gently so they stay raised, not flattened.", "Roll a warm base bead in frit on the marver so small pieces stick, then fuse them smoothly with the flame.", "Experiment with colour pairs on a clear base to learn which strike or react and which stay clean."],
+      "drills": ["Make a bead with a ring of 12 evenly spaced dots, then repeat with different colours.", "Pull 20 pieces of stringer at a consistent thickness and store them in a labelled jar."],
+      "mastery": "You can make a bead with a pattern of at least 12 evenly spaced dots and two stringer rings, with every dot raised, round and fused.",
+      "mistakes": ["Applying dots when the bead is too cool, so they pop off during annealing.", "Overheating the pattern so all the detail melts into mush.", "Mixing incompatible glass types, which cracks later in the kiln."]
+    },
+    {
+      "id": "shapes-and-sizes", "name": "Barrel, Disc and Tab Shapes", "tier": 3, "requires": ["basic-decoration", "annealing-basics"], "hours": 10,
+      "summary": "Move beyond round beads by shaping with a marver, graphite paddle and pressing tools. Form control lets you design beads, not just decorate them.",
+      "steps": ["Press a warm round bead flat against a graphite paddle to make a disc, rotating the mandrel to keep it centred.", "Roll a bead on a grooved marver to form a barrel with straight, even ends.", "Add a tab or flange to a bead by pulling out a short, even length of molten glass on the side.", "Match pairs of beads for earrings by recording the diameter and shape of the first one."],
+      "drills": ["Make five matched barrels within 1 mm of each other in width and length.", "Make a set of eight discs of identical thickness, checking each against a template."],
+      "mastery": "You can produce a matched pair of shaped beads, within 1 mm in every dimension, on the first attempt, without trimming or re-melting.",
+      "mistakes": ["Pressing glass that is too cool so it cracks on the paddle.", "Flattening so hard that the hole distorts.", "Judging pairs by eye instead of measuring them."]
+    },
+    {
+      "id": "encasing-and-layering", "name": "Encasing and Layering Colour", "tier": 3, "requires": ["basic-decoration"], "hours": 10,
+      "summary": "Cover a coloured design in clear glass to create depth, then use layers to build floral patterns, swirls and implosions. This is where beads begin to look professional.",
+      "steps": ["Wind a base bead, apply a pattern of dots or stringer, and let it cool slightly so it holds its shape.", "Wind a thin layer of clear over the whole bead in steady, overlapping passes so there are no trapped air gaps.", "Reheat gently and use a pick or pressing tool to drag the pattern into feathers or hearts before it stiffens.", "Study silver glass, ivory and other reactive colours, learning which ones darken or bleed when layered together."],
+      "drills": ["Make three encased dot-and-swirl beads and cut one in half to check for trapped air.", "Do one test bead per week with a new colour pairing, noting the reaction in a notebook."],
+      "mastery": "You can encase a pattern in clear with no visible bubbles, keeping every dot clean and crisp under the clear layer.",
+      "mistakes": ["Winding clear on too cold, trapping air along the pattern.", "Dragging patterns when the glass is too hot, so the design smears.", "Ignoring reactive colours that turn muddy next to each other."]
+    },
+    {
+      "id": "torch-troubleshooting", "name": "Fixing Cracks, Bubbles and Shock", "tier": 3, "requires": ["annealing-basics", "basic-decoration"], "hours": 8,
+      "summary": "Diagnose why beads fail: thermal shock, incompatible glass, trapped gas or bad annealing. Knowing the cause saves materials and builds consistent results.",
+      "steps": ["Keep a log of every failed bead, noting glass, flame setting, shape, and when it cracked, from flame to kiln to weeks later.", "Test glass compatibility by melting rod tips of two colours together and annealing the sample before you use them in a design.", "Trace bubbles to their source: wet or dirty mandrels, heating too fast, or trapped air between layers.", "Rehearse rescue moves like reheating a cracked bead briefly in the flame and gently refusing the crack."],
+      "drills": ["Run a compatibility test on five colour pairs and record which sets stay clear of stress lines.", "Re-make three failed beads, changing one variable each time and noting the result."],
+      "mastery": "You can look at a failed bead and say, with the log to support you, whether the cause was shock, incompatibility, bubbles or annealing, then fix it in the next attempt.",
+      "mistakes": ["Blaming the kiln when the real problem is incompatible glass.", "Changing three variables at once so you never learn which fixed it.", "Keeping failed beads without notes, so the same mistake repeats."]
+    },
+    {
+      "id": "complex-murrini", "name": "Murrini, Cane and Pulled Patterns", "tier": 4, "requires": ["encasing-and-layering", "shapes-and-sizes"], "hours": 20,
+      "summary": "Build patterned canes, slice them into murrini and set the slices onto beads. This is a traditional Venetian-derived technique that demands careful heat control and planning.",
+      "steps": ["Plan a cane by sketching its cross-section, then build a bundle of stringer and rods fused into one thick gather.", "Heat the whole gather evenly and pull it out with a helper or a steady two-handed draw to a uniform 3 to 5 mm diameter.", "Anneal the cane, then cut cross-sections with a tile saw or cane nippers, keeping each slice the same thickness.", "Melt the slices onto a base bead in a placed pattern, flame-polish gently and anneal."],
+      "drills": ["Pull 10 canes in one session, measuring the diameter of each to keep within 0.5 mm.", "Make a bead with a ring of 8 murrini slices, with each pattern fully visible and centred."],
+      "mastery": "You can design, pull and slice a cane with a recognisable pattern at every cut and set the slices into a bead without distortion.",
+      "mistakes": ["Pulling too fast so the pattern stretches unevenly.", "Slicing canes thick, so the pattern flattens when melted in.", "Skipping a plan and discovering the pattern does not line up."]
+    },
+    {
+      "id": "sculptural-and-hollow", "name": "Hollow Beads and Small Sculptures", "tier": 4, "requires": ["encasing-and-layering", "torch-troubleshooting"], "hours": 25,
+      "summary": "Make hollow beads, figurines, flowers and tiny animals. These need careful wall thickness, steady heat and clean joins.",
+      "steps": ["Build a hollow bead by forming a thin-walled bubble over a mandrel, blowing gently through a clean mandrel or tube to expand the shape.", "Attach separate parts like petals, legs or beaks with a gentle touch, heating both surfaces so they fuse without a visible line.", "Plan the shape on paper, listing which parts you will make first and in what order they join.", "Anneal sculptural pieces at the schedule for their thickest section, and rest them on a warm bed in the kiln."],
+      "drills": ["Make three hollow beads and weigh each, aiming for walls under 2 mm and weight within 10 percent of each other.", "Make a small animal figure in under 30 minutes, then repeat with improvements."],
+      "mastery": "You can make a hollow bead or small figure with even walls, clean joins and no stress cracks that survives a week and a gentle drop test onto a soft mat.",
+      "mistakes": ["Building walls that are too thick and cracking in the kiln.", "Joining parts when one is cold, leaving a weak seam.", "Rushing sculptural pieces out of the kiln early."]
+    },
+    {
+      "id": "signature-collection", "name": "Signature Collection and Teaching", "tier": 5, "requires": ["complex-murrini", "sculptural-and-hollow"], "hours": 40,
+      "summary": "Develop an original body of work, price it, show it and teach others the safe fundamentals. This is where craft becomes a voice and a small business.",
+      "steps": ["Design a collection of at least 12 related pieces with a clear idea, such as a palette, motif or form, and make them to a consistent standard.", "Photograph the work in natural light on a plain background, and write short descriptions with materials and sizes.", "Show your work at a craft fair, guild show or online shop, and record what sells and what visitors ask about.", "Teach a beginner workshop with a safety briefing first, a fixed number of seats, and a take-home bead for every student."],
+      "drills": ["Finish a 12-piece series with every piece within a defined size and colour range.", "Run one two-hour class for four beginners, collecting written feedback afterwards."],
+      "mastery": "You have shown a finished collection of 12 or more pieces in public and taught at least one workshop where every student made and annealed a safe, finished bead.",
+      "mistakes": ["Pricing by materials alone and ignoring the hours of practice behind it.", "Teaching without a safety briefing and ventilation plan.", "Making many unrelated pieces instead of a coherent collection."]
+    }
+  ]
+}

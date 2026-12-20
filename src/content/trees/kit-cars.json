@@ -1,0 +1,109 @@
+{
+  "hobby": "kit-cars",
+  "nodes": [
+    {
+      "id": "choose-kit", "name": "Choosing a Kit and Donor", "tier": 1, "requires": [], "hours": 12,
+      "summary": "Pick a kit, donor car and budget that match your skill, garage and local registration rules before you spend any real money.",
+      "steps": ["Read the build manuals and owner forums for three kits and compare their completeness and parts lists.", "Check your local registration rules for kit or specially constructed vehicles before buying anything.", "Choose a donor car whose engine, gearbox, axle and electrics the kit uses, and inspect it for rust and wear.", "Budget the full build, adding 30 percent for fasteners, paint, wiring and surprises."],
+      "drills": ["Make a spreadsheet listing every major component, its source and its cost for one kit.", "Call or email two builders of the same kit and ask what took longest."],
+      "mastery": "You hold a written build plan with total budget, donor source, registration route and a realistic schedule in hours.",
+      "mistakes": ["Buying a kit before checking road registration rules.", "Picking a rusty, cheap donor that costs more to fix than a good one.", "Underestimating the budget for small parts and finishing."]
+    },
+    {
+      "id": "workshop-tools", "name": "Workshop Setup and Safe Lifting", "tier": 1, "requires": ["choose-kit"], "hours": 10,
+      "summary": "Prepare a garage with bench, lighting, storage and the safety kit you need to work under and around a car.",
+      "steps": ["Fit good lighting, a fire extinguisher rated for fuel and electrical fires, and a first aid kit.", "Use rated jack stands on solid floor, never a jack alone, and chock the wheels.", "Gather a quality socket set, torque wrench, spanners, thread gauges and a digital caliper.", "Label shelves and use zip bags and marker pens so every part from the kit stays identified."],
+      "drills": ["Lift and support a car on four stands and check the stability by pushing it firmly from each side.", "Inventory and photograph all kit boxes against the packing list within one weekend."],
+      "mastery": "You can safely raise and support a car, find any part within a minute and have every kit item checked against the packing list.",
+      "mistakes": ["Working under a car held only by a jack.", "Mixing hardware from different bags and losing track of sizes.", "Skipping eye protection while drilling and grinding."]
+    },
+    {
+      "id": "donor-strip", "name": "Stripping and Labelling the Donor", "tier": 1, "requires": ["workshop-tools"], "hours": 25,
+      "summary": "Dismantle the donor car in an orderly way, recording every wire, bracket and bolt so reassembly goes smoothly.",
+      "steps": ["Photograph each system before removal, including wiring routes, brackets and hose positions.", "Drain fuel, coolant, oil and brake fluid into labelled containers and dispose of them at a recycling centre.", "Disconnect the battery first, then remove the engine, gearbox, axles and loom as complete assemblies.", "Bag and tag each fastener group by location and keep a written log."],
+      "drills": ["Strip one subsystem such as the rear axle and rebuild a mock of it on the bench without a gap in the notes.", "Label every connector on the wiring loom with tape and a numbered map."],
+      "mastery": "You have a donor reduced to labelled assemblies and a photo log that lets anyone else find every part.",
+      "mistakes": ["Cutting wires without labelling them.", "Dumping fluids on the ground or down a drain.", "Throwing away small donor parts the kit still needs."]
+    },
+    {
+      "id": "chassis-prep", "name": "Chassis Prep and Mounting Suspension", "tier": 2, "requires": ["donor-strip"], "hours": 40,
+      "summary": "Prepare the chassis, fit the suspension, steering and axles, and torque every fastener to specification.",
+      "steps": ["Inspect the chassis welds and brackets for damage and treat bare metal with primer or powder coat.", "Fit control arms, dampers and anti roll bars following the manual's order and torque values.", "Install steering rack and column and check for free movement over full lock.", "Set ride height roughly, then mark each critical bolt with torque seal paint."],
+      "drills": ["Torque 40 critical fasteners to the manual's figures and mark each with paint as you go.", "Check bushes and spherical joints for play by hand with the car on stands."],
+      "mastery": "You have a rolling chassis with correctly torqued, marked suspension and a steering that moves freely without binding.",
+      "mistakes": ["Fully tightening bushed suspension arms with the wheels off the ground.", "Using damaged or reused critical fasteners without checking.", "Forgetting thread locker or lock nuts on steering joints."]
+    },
+    {
+      "id": "brakes-fuel", "name": "Brake and Fuel Lines", "tier": 2, "requires": ["chassis-prep"], "hours": 25,
+      "summary": "Fit and bleed brake and fuel systems with correct lines, fittings and routing, since mistakes here are the most dangerous on any build.",
+      "steps": ["Route hard lines away from heat and moving parts, secured every 30 cm with rubber lined clips.", "Make flares with a proper double flare tool and test the fittings with a pressure check.", "Bleed the brakes from the wheel furthest from the master cylinder, with fresh fluid.", "Run fuel lines in rated hose or metal, away from the exhaust, with an inertia or safety cut off."],
+      "drills": ["Make and test ten double flares on scrap tube until none leak or crack.", "Perform a full brake bleed and pedal travel check twice on the same day."],
+      "mastery": "You have a leak-free brake system with a firm pedal and a fuel system tested for leaks under pressure.",
+      "mistakes": ["Using single flares on brake pipe.", "Running fuel lines next to hot exhaust parts.", "Skipping a pressure test and trusting a quick visual check."]
+    },
+    {
+      "id": "drivetrain-install", "name": "Fitting Engine and Drivetrain", "tier": 2, "requires": ["chassis-prep", "donor-strip"], "hours": 40,
+      "summary": "Install the engine, gearbox, driveshaft and cooling system, with the right mounts, alignment and clearances.",
+      "steps": ["Use an engine crane and spreader bar and never put any part of your body under a hanging load.", "Fit engine mounts and check the gearbox alignment and driveshaft angles in the manual.", "Install the radiator, hoses, fans and header tank, and bleed air from the cooling system.", "Fit the exhaust with spare clearance from the body, wiring and fuel lines."],
+      "drills": ["Remove and reinstall the engine on a dummy bracket until you can set it within 3 mm of the drawing.", "Fill and pressure test the cooling system at 1 bar and hold for 10 minutes."],
+      "mastery": "You have an engine and gearbox correctly aligned, with the cooling system bled and holding pressure for 10 minutes.",
+      "mistakes": ["Standing under an engine on a crane.", "Ignoring driveshaft angles and getting vibration at speed.", "Leaving air pockets in the cooling system that cause overheating."]
+    },
+    {
+      "id": "wiring-loom", "name": "Wiring the Car", "tier": 3, "requires": ["drivetrain-install", "brakes-fuel"], "hours": 50,
+      "summary": "Make a reliable electrical system from the donor loom or a new one, with correct fuses, relays, earths and legal lights.",
+      "steps": ["Draw or use the kit wiring diagram and decide which donor circuits to keep and which to remove.", "Crimp or solder connectors properly, use heat shrink, and add a fuse near each power source.", "Use relays for headlights and fans and fit proper star earth points on clean bare metal.", "Test each circuit with a multimeter before connecting the battery."],
+      "drills": ["Build and test a six circuit fuse and relay board on the bench before putting it in the car.", "Measure voltage drop on the headlight circuit and keep it under 0.5 V."],
+      "mastery": "You have a fully tested, fused and labelled wiring system where every light, gauge and starter circuit works first time.",
+      "mistakes": ["Using twist and tape joins in place of crimps or solder.", "Relying on a single poor earth for the whole car.", "Connecting the battery before checking for shorts."]
+    },
+    {
+      "id": "bodywork-fit", "name": "Bodywork Fitting and Panel Gaps", "tier": 3, "requires": ["drivetrain-install"], "hours": 60,
+      "summary": "Fit the body shell, panels, doors and glass with even gaps and secure mountings, since fibreglass body fitting is where most builders spend their patience.",
+      "steps": ["Dry fit every panel before drilling, using clamps and tape to mark the final position.", "Drill with a backing block, trim edges with a file and seal cut edges with resin.", "Adjust hinges and latches until door gaps are even to within about 2 mm.", "Wear a respirator, gloves and goggles when cutting or sanding fibreglass."],
+      "drills": ["Set door and bonnet gaps to a consistent 4 mm all round, checked with a feeler gauge.", "Fit a body panel three times, removing and refitting until it needs no force."],
+      "mastery": "You have all body panels mounted with even gaps, solid fixings and no rubbing against moving parts.",
+      "mistakes": ["Drilling panels before a thorough dry fit.", "Sanding fibreglass without a mask or eye protection.", "Over tightening bolts through fibreglass and cracking it."]
+    },
+    {
+      "id": "paint-finish", "name": "Paint, Trim and Interior", "tier": 3, "requires": ["bodywork-fit", "wiring-loom"], "hours": 60,
+      "summary": "Prepare, prime and paint the body and finish the interior with seats, trim, carpets and gauges to a standard you are proud of.",
+      "steps": ["Block sand with 320 then 600 grit until the panels are flat and free of waves under a raking light.", "Prime, then apply base and lacquer coats in a dust free, ventilated space with a proper organic vapour respirator.", "Cut and polish the lacquer after it cures for the time on the datasheet.", "Install seats, harness mounting points and carpets without cutting into structural members."],
+      "drills": ["Paint a test panel and cut and polish it until it has no orange peel.", "Fit and trim an interior panel using a card template before cutting vinyl."],
+      "mastery": "You can produce a painted, polished body panel without runs or dust nibs and a neat interior fitted with secure belt mounts.",
+      "mistakes": ["Skipping the respirator when spraying isocyanate paints.", "Painting in cold or damp air and getting blush.", "Fixing seat belts to non structural panels."]
+    },
+    {
+      "id": "pre-inspection", "name": "Pre-Inspection Safety Audit", "tier": 4, "requires": ["paint-finish", "brakes-fuel"], "hours": 25,
+      "summary": "Go through the car as an inspector would, checking every safety critical system against the rules before booking the official test.",
+      "steps": ["Get the checklist for your country's kit or special vehicle test and read it line by line.", "Re-check every critical fastener with a torque wrench and replace any damaged ones.", "Test lights, indicators, horn, wipers and mirrors, and check the brake balance on a roller or a safe test area.", "Collect receipts, photos and paperwork for donor parts, engine numbers and build history."],
+      "drills": ["Run a full mock inspection with a friend as the inspector and record every fault found.", "Check steering for play and free movement at the wheel and at each joint with the car on stands."],
+      "mastery": "You have a signed off checklist with all faults cleared and complete build paperwork ready for the official inspection.",
+      "mistakes": ["Booking the test before doing a mock inspection.", "Having missing receipts for key components.", "Leaving sharp edges or exposed protrusions that fail the test."]
+    },
+    {
+      "id": "shakedown-tuning", "name": "Shakedown, Alignment and Tuning", "tier": 4, "requires": ["pre-inspection"], "hours": 30,
+      "summary": "Make the first drives, then set alignment, corner weights and engine tune so the car is safe, balanced and reliable.",
+      "steps": ["Do the first drive on a private or quiet road, at low speed, with a helper and the tools to hand.", "Retorque all wheel and suspension fasteners after the first 50 km and check for leaks.", "Set toe, camber and caster using string or a laser jig and then a professional alignment bay.", "Tune fuelling and ignition on a rolling road or with a wideband air fuel meter."],
+      "drills": ["Retorque every critical bolt after 50, 200 and 500 km and log any that moved.", "Measure corner weights with four scales and balance the car within 2 percent side to side."],
+      "mastery": "You have driven the car 500 km with a log of checks, with no fluid leaks, a clean alignment report and a stable tune.",
+      "mistakes": ["Going fast on the first drive before checking everything twice.", "Setting alignment by eye and wearing out tyres quickly.", "Ignoring small leaks and noises found on the shakedown."]
+    },
+    {
+      "id": "registration-road", "name": "Registration and Road Legal Sign-Off", "tier": 5, "requires": ["shakedown-tuning", "pre-inspection"], "hours": 20,
+      "summary": "Take the car through the official inspection or approval and get it registered, insured and legally on the road.",
+      "steps": ["Submit the application with photos, receipts and the build log in the exact format your authority asks.", "Attend the test with the car clean, fuelled and with tools on hand for small adjustments.", "Arrange specialist kit car insurance with an agreed value and mileage terms.", "Record the final weight, emissions and noise results for your own future reference."],
+      "drills": ["Prepare a one page cover sheet that lists every part's source and its serial numbers for the inspector.", "Fix any fail items within one week and resubmit with evidence photos."],
+      "mastery": "You hold the road registration, insurance and a car that passes inspection with a documented and repeatable build record.",
+      "mistakes": ["Arriving at the test with an unfinished or unclean car.", "Driving on the road before registration and insurance are in place.", "Losing the paperwork trail that the inspector requires."]
+    },
+    {
+      "id": "mentor-builders", "name": "Mentoring and Next Build", "tier": 5, "requires": ["registration-road"], "hours": 40,
+      "summary": "Share what you have learned by helping newer builders, documenting your build, and taking on a more demanding project.",
+      "steps": ["Join the owners' club and offer to help a new builder with a hard job such as first start up.", "Write a detailed build blog with photos of mistakes and fixes for others.", "Plan an upgrade or a second build, such as a different kit or a custom designed chassis.", "Enter the car at club days, track days or concours events to receive honest feedback."],
+      "drills": ["Spend two weekends helping another builder through a major stage such as wiring or brakes.", "Document five lessons learned in a one page guide for the next builder of your kit."],
+      "mastery": "You have helped at least one other builder through a stage and have a published build record and a clear plan for your next project.",
+      "mistakes": ["Giving safety advice outside your experience and not recommending a professional.", "Hiding mistakes in your own write up, which helps nobody.", "Starting another project before the first car is fully finished."]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "hobby": "linux",
+  "nodes": [
+    {
+      "id": "install-safely", "name": "Installing Linux Safely", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Get a working Linux system without risking your main computer, using a virtual machine or a spare machine.",
+      "steps": ["Pick a beginner-friendly distribution such as Ubuntu, Fedora or Linux Mint and download the ISO from the official site.", "Verify the download with its SHA256 checksum before using it.", "Install in a virtual machine such as VirtualBox or on a spare machine, never repartitioning your only computer without a backup.", "Take a snapshot of the fresh install so you can roll back after experiments."],
+      "drills": ["Install the same distribution twice from scratch and time the second run.", "Break the system on purpose, for example by removing a package, then restore the snapshot."],
+      "mastery": "You can install a distribution in a virtual machine in under 30 minutes and restore it to a clean snapshot after breaking it.",
+      "mistakes": ["Skipping the checksum on a downloaded ISO.", "Wiping a disk by choosing the wrong drive in the installer.", "Not taking a snapshot before experimenting."]
+    },
+    {
+      "id": "shell-navigation", "name": "Shell Navigation and Files", "tier": 1, "requires": ["install-safely"], "hours": 6,
+      "summary": "Move around the filesystem and manage files from the terminal, the foundation of everything else in Linux.",
+      "steps": ["Learn pwd, ls -la, cd, mkdir, cp, mv and rm, and what the home directory and root directory are.", "Understand absolute versus relative paths, and the shortcuts ., .. and ~.", "Use tab completion and history with the up arrow and Ctrl+R to cut typing.", "Read manual pages with man and the shorter help from the --help flag."],
+      "drills": ["Build a folder tree of 3 levels with 10 files, then reorganise it using only the command line.", "Without a mouse, find and open the manual page for 5 commands you have not used."],
+      "mastery": "You can create, copy, move and remove nested directories and files from the terminal and explain absolute versus relative paths without notes.",
+      "mistakes": ["Running rm -r with a wrong path or glob.", "Forgetting that names are case sensitive.", "Typing every path in full instead of using tab completion."]
+    },
+    {
+      "id": "text-tools", "name": "Reading and Searching Text", "tier": 1, "requires": ["shell-navigation"], "hours": 8,
+      "summary": "Linux treats most things as text. Learn to view, search and slice it with a handful of standard tools.",
+      "steps": ["View files with cat, less, head and tail, including tail -f to follow a growing log.", "Search with grep, using -i, -r, -n and simple regular expressions.", "Count and sort with wc, sort and uniq, and cut columns from delimited text.", "Open a file in nano first, then try the basics of vim: insert, save and quit."],
+      "drills": ["Use grep, sort and uniq -c to find the 10 most common words in a long text file.", "Search /var/log for the word error across all files and list the 5 files with the most hits."],
+      "mastery": "You can answer a question like how many unique IP addresses appear in this log using a one line pipeline.",
+      "mistakes": ["Opening vim with no idea how to quit.", "Forgetting quotes around patterns with spaces or special characters.", "Using cat on a huge file instead of less."]
+    },
+    {
+      "id": "permissions-users", "name": "Users, Groups and Permissions", "tier": 1, "requires": ["shell-navigation"], "hours": 6,
+      "summary": "Understand who can read, write and execute what. This is Linux's core security model and the source of many beginner errors.",
+      "steps": ["Read ls -l output and decode the owner, group and other permission bits such as rwxr-xr--.", "Change modes with chmod in both symbolic form like u+x and octal form like 755.", "Change owners with chown and add users and groups with useradd and usermod.", "Use sudo for single commands rather than staying in a root shell."],
+      "drills": ["Create a shared folder for two test users where one can edit and the other can only read, and prove it by testing.", "Convert 10 octal modes to symbolic and back without a reference."],
+      "mastery": "You can set up a directory that one group can write and another can only read, then demonstrate both behaviours with test users.",
+      "mistakes": ["Fixing every permission error with chmod 777.", "Running everything as root.", "Forgetting that a directory needs execute permission to enter it."]
+    },
+    {
+      "id": "package-management", "name": "Package Management and Updates", "tier": 1, "requires": ["permissions-users"], "hours": 5,
+      "summary": "Install, update and remove software the right way with your distribution's package manager.",
+      "steps": ["Learn your distribution's tool: apt on Debian and Ubuntu, dnf on Fedora, or pacman on Arch.", "Search for, install, inspect and remove a package, and see which files it placed with dpkg -L or rpm -ql.", "Refresh package lists and apply updates regularly, reading what will change before confirming.", "Add third-party repositories only from trusted vendors and verify their signing keys."],
+      "drills": ["Install, use and fully remove 5 packages including their configuration files.", "List all packages installed in the last week and justify each."],
+      "mastery": "You can install, update and cleanly remove software, and explain where a package's files and configuration end up.",
+      "mistakes": ["Piping a random script from the internet into sudo bash.", "Never applying security updates.", "Mixing repositories from different distribution releases."]
+    },
+    {
+      "id": "pipes-redirection", "name": "Pipes, Redirection and Job Control", "tier": 2, "requires": ["text-tools", "permissions-users"], "hours": 8,
+      "summary": "Combine small tools into powerful one-liners and control what runs in the foreground or background.",
+      "steps": ["Redirect output with > and >>, input with <, and errors with 2> or 2>&1.", "Chain commands with pipes and use tee to save intermediate output.", "Use find with -name, -mtime and -exec, and xargs to act on many files at once.", "Manage jobs with &, jobs, fg, bg and Ctrl+Z, and learn ps, top and kill."],
+      "drills": ["Write 10 one-liners that each combine at least 3 commands, such as finding the largest 5 files in a tree.", "Run a long task in the background, suspend it, resume it and end it cleanly."],
+      "mastery": "You can build a pipeline of 4 or more commands to answer a new question about files or logs, and explain each stage.",
+      "mistakes": ["Overwriting an important file with > instead of >>.", "Running find with -exec rm before testing it with -print.", "Using kill -9 as the first option."]
+    },
+    {
+      "id": "bash-scripting", "name": "Shell Scripting", "tier": 2, "requires": ["pipes-redirection"], "hours": 16,
+      "summary": "Automate repetitive work with Bash scripts using variables, conditions, loops and functions.",
+      "steps": ["Start a script with a shebang line, make it executable and run it from a path.", "Use variables, quoting, conditionals with [[ ]], for and while loops, and exit codes.", "Handle arguments with $1 and getopts, and write functions for reusable pieces.", "Add set -euo pipefail and check scripts with ShellCheck."],
+      "drills": ["Write a backup script that archives a folder with a dated name and keeps only the last 7 copies.", "Fix every warning ShellCheck gives on 3 of your scripts."],
+      "mastery": "You can write a 50 line script with arguments, error handling and logging, and it passes ShellCheck with no warnings.",
+      "mistakes": ["Forgetting to quote variables, breaking on filenames with spaces.", "No error handling, so a failed step is ignored.", "Using rm -rf with a variable that might be empty."]
+    },
+    {
+      "id": "processes-services", "name": "Processes, Services and systemd", "tier": 2, "requires": ["pipes-redirection", "package-management"], "hours": 10,
+      "summary": "See what the system is running, start and stop services and read logs when something breaks.",
+      "steps": ["Inspect processes with ps aux, top, htop and lsof, and read load average, memory and CPU.", "Control services with systemctl start, stop, enable and status.", "Read logs with journalctl using -u, -b and -f, and filter by time and priority.", "Write a simple unit file to run your own script as a service, and a timer to schedule it."],
+      "drills": ["Create a systemd service that runs a script at boot and restarts on failure, then kill it to test.", "Use journalctl to find the reason a deliberately broken service failed."],
+      "mastery": "You can turn a script into a systemd service with a timer, and diagnose why it failed using only journalctl and systemctl status.",
+      "mistakes": ["Editing unit files without running systemctl daemon-reload.", "Ignoring the logs and guessing.", "Running a service as root when a dedicated user would do."]
+    },
+    {
+      "id": "disks-filesystems", "name": "Disks, Filesystems and Backups", "tier": 2, "requires": ["permissions-users", "pipes-redirection"], "hours": 10,
+      "summary": "Understand partitions, mounts and filesystems, and keep data safe with tested backups.",
+      "steps": ["Identify disks and partitions with lsblk and df -h, and find large directories with du.", "Mount and unmount drives, and make mounts permanent in /etc/fstab using UUIDs.", "Format a filesystem such as ext4 on a spare virtual disk, and check it with fsck while unmounted.", "Back up with rsync and restore a file to prove the backup works."],
+      "drills": ["Add a virtual disk to your VM, partition, format and mount it permanently, then reboot to confirm.", "Back up a home directory with rsync and restore 3 random files."],
+      "mastery": "You can add a new disk, mount it persistently and restore files from a backup you made, all without a graphical tool.",
+      "mistakes": ["Running mkfs on the wrong device.", "Using device names such as sdb1 in fstab instead of UUIDs.", "Never testing a restore."]
+    },
+    {
+      "id": "networking-ssh", "name": "Networking and SSH", "tier": 2, "requires": ["processes-services"], "hours": 12,
+      "summary": "Inspect network settings, troubleshoot connections and administer remote machines securely over SSH.",
+      "steps": ["Check addresses and routes with ip a and ip r, name resolution with dig, and connectivity with ping and traceroute.", "List open ports with ss -tulpn, and test a service with curl or nc.", "Set up SSH key authentication, then disable password login in sshd_config.", "Use scp, rsync over SSH and port forwarding with -L."],
+      "drills": ["Set up key-only SSH between two VMs and prove password login is rejected.", "Diagnose 3 deliberately broken network settings, such as wrong DNS or gateway, using only command line tools."],
+      "mastery": "You can log into a remote machine with keys only, copy files securely, and trace a connectivity fault from address to DNS to port.",
+      "mistakes": ["Disabling password login before testing your key works.", "Sharing a private key file.", "Opening ports to the internet without checking what listens on them."]
+    },
+    {
+      "id": "firewall-hardening", "name": "Firewalls and Basic Hardening", "tier": 3, "requires": ["networking-ssh", "processes-services"], "hours": 14,
+      "summary": "Reduce attack surface with a default-deny firewall, minimal services, automatic updates and intrusion blocking.",
+      "steps": ["Configure ufw or nftables with a default deny incoming policy and allow only the ports you need.", "Disable root SSH login, restrict allowed users and change nothing else until you have tested a second session.", "Install fail2ban and enable unattended security updates.", "Audit with ss -tulpn, lynis and a review of users with login shells."],
+      "drills": ["Harden a fresh VM following a checklist, then scan it with nmap from another machine and justify every open port.", "Trigger fail2ban with 5 wrong passwords and confirm the ban."],
+      "mastery": "A fresh server you configured shows only the ports you intended in an external nmap scan and scores above 80 on a Lynis audit.",
+      "mistakes": ["Enabling a firewall over SSH without allowing SSH first.", "Applying hardening scripts you have not read.", "Forgetting to keep a second session open while testing SSH changes."]
+    },
+    {
+      "id": "advanced-text-processing", "name": "sed, awk and Regular Expressions", "tier": 3, "requires": ["bash-scripting"], "hours": 12,
+      "summary": "Transform and report on structured text at speed with the classic stream editors and extended regular expressions.",
+      "steps": ["Use sed for substitution, deleting lines and in-place edits with a backup suffix.", "Use awk for column extraction, conditions and sums, with -F to set the delimiter.", "Write extended regular expressions with groups, anchors and character classes, and test them with grep -E.", "Combine them to parse a web server access log into a per-hour request report."],
+      "drills": ["Write 10 sed and awk one-liners on a CSV file, including a group total by column.", "Parse an nginx or Apache log to produce top 10 URLs and status code counts."],
+      "mastery": "You can generate a summary report from a messy 10,000 line log using sed, awk and sort in under 15 minutes.",
+      "mistakes": ["Using sed -i without a backup.", "Greedy regular expressions that match too much.", "Reaching for a full script when one awk line would do."]
+    },
+    {
+      "id": "containers-docker", "name": "Containers and Docker", "tier": 3, "requires": ["processes-services", "networking-ssh"], "hours": 16,
+      "summary": "Package and run applications in isolated containers, the standard way to deploy services on Linux.",
+      "steps": ["Understand namespaces and cgroups at a high level, then run your first container with docker run.", "Write a Dockerfile, build an image, and use volumes and port mappings.", "Orchestrate several containers with Docker Compose and use environment files for configuration.", "Run containers as non-root users and keep images small and updated."],
+      "drills": ["Containerise a small web app and a database with Compose and bring both up with one command.", "Rebuild an image to reduce its size by at least 50 percent using a smaller base."],
+      "mastery": "You can containerise an app with its database using Compose, with persistent volumes and a non-root user, and bring it up from scratch in one command.",
+      "mistakes": ["Running containers as root with the Docker socket mounted.", "Storing data inside the container with no volume.", "Baking secrets into the image."]
+    },
+    {
+      "id": "kernel-boot-recovery", "name": "Boot Process and System Recovery", "tier": 3, "requires": ["disks-filesystems", "processes-services"], "hours": 14,
+      "summary": "Understand how Linux starts, and repair a machine that will not boot using rescue tools.",
+      "steps": ["Learn the boot sequence: firmware, bootloader such as GRUB, kernel, initramfs and systemd.", "Edit boot parameters in GRUB and boot into rescue and emergency targets.", "Use a live USB or ISO to chroot into a broken install and repair it.", "Rebuild the initramfs and reinstall the bootloader on a test VM."],
+      "drills": ["Break a VM's fstab, boot to emergency mode and fix it.", "Reinstall GRUB from a live ISO on a VM whose bootloader you erased."],
+      "mastery": "You can recover a VM with a broken fstab and a missing bootloader using only rescue media, with no reinstall.",
+      "mistakes": ["Practising recovery on a machine with no backup.", "Mixing up the live system's root with the target system's root in chroot.", "Editing GRUB files without regenerating the config."]
+    },
+    {
+      "id": "config-management", "name": "Automation with Ansible and Infrastructure as Code", "tier": 4, "requires": ["bash-scripting", "networking-ssh", "containers-docker"], "hours": 22,
+      "summary": "Describe servers in version-controlled code so you can rebuild or scale them identically.",
+      "steps": ["Write an Ansible inventory and playbooks that install packages, template configs and manage services.", "Make tasks idempotent so rerunning a playbook changes nothing the second time.", "Use roles, variables and Ansible Vault for secrets.", "Test playbooks in a throwaway VM or container before running against real hosts."],
+      "drills": ["Write a playbook that takes a bare VM to a hardened web server and run it twice, confirming the second run reports no changes.", "Destroy the VM and rebuild it from the playbook alone in under 15 minutes."],
+      "mastery": "You can rebuild a configured web server from a bare VM using one playbook in version control, and the second run changes nothing.",
+      "mistakes": ["Using shell commands where a module exists, losing idempotence.", "Committing unencrypted secrets.", "Testing only on production."]
+    },
+    {
+      "id": "performance-troubleshooting", "name": "Performance Analysis and Troubleshooting", "tier": 4, "requires": ["processes-services", "disks-filesystems", "networking-ssh"], "hours": 24,
+      "summary": "Find the real bottleneck in CPU, memory, disk or network using a methodical approach and the right tools.",
+      "steps": ["Use the USE method: check utilisation, saturation and errors for each resource in turn.", "Apply vmstat, iostat, sar, free and pidstat to separate CPU, memory, disk and I/O waits.", "Trace behaviour with strace, ltrace and perf, and read /proc and /sys for raw data.", "Reproduce, change one variable at a time and record what you saw."],
+      "drills": ["Create a CPU hog, a memory leak and a disk thrash on a VM and identify each using only monitoring tools.", "Use strace to find which file a failing program cannot open."],
+      "mastery": "Given three unlabelled faults on a VM, you can identify which resource is saturated and which process is responsible within 20 minutes each.",
+      "mistakes": ["Changing several settings at once.", "Blaming CPU when the process is waiting on disk.", "Rebooting before collecting evidence."]
+    },
+    {
+      "id": "selinux-security-auditing", "name": "Mandatory Access Control and Auditing", "tier": 4, "requires": ["firewall-hardening", "advanced-text-processing"], "hours": 20,
+      "summary": "Go beyond file permissions with SELinux or AppArmor, auditd and log analysis to contain and detect compromise.",
+      "steps": ["Learn SELinux modes and contexts or AppArmor profiles, and keep enforcing mode on.", "Read denials with ausearch and audit2why, and fix with the right boolean or context, not by disabling it.", "Configure auditd rules to watch critical files and logins.", "Ship logs to a central host and write alerts for repeated failures."],
+      "drills": ["Run a web server from a nonstandard directory under SELinux and fix the context properly.", "Add an audit rule on /etc/passwd and confirm that an edit triggers an entry."],
+      "mastery": "You keep a server in enforcing mode while running a custom service, resolving each denial correctly and logging critical file changes.",
+      "mistakes": ["Setting SELinux to permissive and forgetting about it.", "Using chmod 777 to work around a context problem.", "Collecting logs nobody ever reads."]
+    },
+    {
+      "id": "run-production-infra", "name": "Run Production Infrastructure", "tier": 5, "requires": ["config-management", "performance-troubleshooting", "selinux-security-auditing"], "hours": 80, "partyTrick": 5,
+      "summary": "Operate real services with monitoring, backups, patching and incident response, accountable to actual users.",
+      "steps": ["Host a real service for others, such as a team wiki or personal site, with TLS, backups and monitoring.", "Set up Prometheus and Grafana or similar, with alerts that wake you only for real problems.", "Practise patching on a schedule, and run a restore drill every quarter.", "Write runbooks and a post-incident review after every outage."],
+      "drills": ["Run a game day where you break a component on purpose and recover using your runbook.", "Restore the full service from backup onto a new machine and time it."],
+      "mastery": "Your service has run for 3 months with monitoring, tested restores and written runbooks, and you can recover it on new hardware within a target time.",
+      "mistakes": ["Alerts so noisy they are ignored.", "Backups that have never been restored.", "Patching directly on production with no rollback."]
+    },
+    {
+      "id": "certification-mentoring", "name": "Certification, Contribution and Teaching", "tier": 5, "requires": ["run-production-infra"], "hours": 60,
+      "summary": "Validate and share your skill through a recognised certification, upstream contributions and mentoring newcomers.",
+      "steps": ["Prepare for a hands-on exam such as RHCSA, LFCS or Linux+ by working through the published objectives on a lab.", "Contribute a bug report, documentation fix or patch to an open-source project you use.", "Help in forums or a local user group, and run a install-and-first-steps session for beginners.", "Maintain a personal knowledge base of fixes and commands you can hand to learners."],
+      "drills": ["Do two timed full-length practice exams on a fresh VM and review every missed objective.", "Have a beginner follow your install guide unaided and fix every point they hit."],
+      "mastery": "You hold a hands-on Linux certification or equivalent verified work, have an accepted upstream contribution, and have onboarded a beginner who can now administer a VM.",
+      "mistakes": ["Memorising commands for the exam without a lab.", "Submitting patches without reading the project's contribution guide.", "Answering questions with commands but no explanation."]
+    }
+  ]
+}

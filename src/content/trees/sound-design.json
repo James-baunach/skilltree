@@ -1,0 +1,117 @@
+{
+  "hobby": "sound-design",
+  "nodes": [
+    {
+      "id": "critical-listening", "name": "Critical Listening and Sound Vocabulary", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Train your ears to describe sounds precisely by pitch, texture, envelope and space, which is the foundation of every design decision.",
+      "steps": ["Listen to a film scene with your eyes closed and list every sound layer you can identify, from ambience to Foley to music.", "Describe three sounds using terms such as attack, sustain, decay, brightness, roughness and reverb tail.", "Use closed-back headphones or studio monitors in a quiet room at a moderate level and keep volume constant.", "Open a spectrum analyser on a favourite sound and match what you hear to the low, mid and high bands."],
+      "drills": ["Deconstruct three 30 second movie or game clips by writing down every layer you hear.", "Do ten minutes of daily listening to a single environment, writing five descriptive words."],
+      "mastery": "You deconstruct a 30 second scene into at least eight separate layers and a friend confirms most of them on a second listen.",
+      "mistakes": ["Listening at high volume which fatigues your ears quickly.", "Using vague words like cool or big rather than describing the sound.", "Judging a sound on laptop speakers only."]
+    },
+    {
+      "id": "daw-fundamentals", "name": "DAW Fundamentals", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Learn to import, edit, arrange and export audio in a digital audio workstation such as Reaper, Pro Tools or Ableton.",
+      "steps": ["Set the project sample rate to 48 kHz and 24 bit, which is standard for film and games.", "Import audio, trim and fade clips, and create tracks, buses and a master with simple routing.", "Learn key shortcuts for splitting, zooming, ripple editing and looping so edits are fast.", "Export a mixdown as a WAV file and a game-ready file with consistent naming."],
+      "drills": ["Edit a 30 second sound collage from five clips, with clean fades and no clicks.", "Time yourself exporting a project in three formats, aiming for under two minutes."],
+      "mastery": "You build a 10 track session with buses, fades with no clicks and export a correctly named 48 kHz, 24 bit WAV file.",
+      "mistakes": ["Editing in the middle of a waveform rather than at a zero crossing.", "Forgetting fades and hearing clicks at each edit.", "Working in a mixed sample rate project and causing resampling."]
+    },
+    {
+      "id": "recording-fundamentals", "name": "Recording Fundamentals", "tier": 1, "requires": ["critical-listening"], "hours": 8,
+      "summary": "Capture clean source sound with a portable recorder, good microphone placement and healthy gain levels.",
+      "steps": ["Set recorder gain so peaks reach about negative 12 dB, leaving headroom without hiss, and record at 96 kHz for later pitching.", "Place a microphone 10 to 30 cm from the source and compare positions, turning the mic off axis to soften harsh tones.", "Record 30 seconds of room tone in every location for later noise filling.", "Use a windshield outdoors and monitor with closed headphones while recording."],
+      "drills": ["Record the same object, such as a door, at three distances and three angles, and label them.", "Capture five different room tones and note the noise floor of each."],
+      "mastery": "You record ten clean takes of a source with peaks near negative 12 dB, no clipping and a noise floor below negative 60 dB.",
+      "mistakes": ["Setting gain too hot and clipping the loudest hit.", "Not recording room tone and struggling to fill gaps later.", "Handling the mic or cable during takes."]
+    },
+    {
+      "id": "sound-library-management", "name": "Sound Library and Metadata", "tier": 1, "requires": ["daw-fundamentals"], "hours": 4,
+      "summary": "Organise your recordings and effects so you can find the right sound in seconds and reuse it on many projects.",
+      "steps": ["Create a folder structure by category, such as Doors, Impacts, Ambience, Foley and Vehicles.", "Name files with a clear pattern like category_description_variation_96k.wav.", "Embed metadata and tags in a tool such as Soundminer, BaseHead or Reaper's media explorer.", "Back up the library to two locations, one of which is off-site or in the cloud."],
+      "drills": ["Rename and tag 100 sounds with a consistent pattern.", "Time yourself finding a specific metal impact in your library, aiming for under 30 seconds."],
+      "mastery": "You can locate any of 200 tagged sounds within 30 seconds and have a backup of your library in two places.",
+      "mistakes": ["Leaving files named Audio_001 so nothing can be found.", "Keeping the only copy on one drive.", "Mixing different sample rates in one folder without labelling."]
+    },
+    {
+      "id": "layering-and-eq", "name": "Layering, EQ and Dynamics", "tier": 2, "requires": ["daw-fundamentals", "recording-fundamentals"], "hours": 14,
+      "summary": "Build a larger, more convincing sound by layering recordings across the frequency range and shaping each with EQ and compression.",
+      "steps": ["Layer an impact from three parts: a low thump below 150 Hz, a mid body and a high crack above 4 kHz.", "Use EQ to carve each layer into its own range, cutting overlapping frequencies by 3 to 6 dB.", "Apply gentle compression with a slow attack to keep transients and a faster release to add weight.", "Check phase alignment by zooming in on waveforms and nudging layers by a few milliseconds."],
+      "drills": ["Build five different punches or impacts from at least three layers each.", "Flip the polarity of one layer on and off to hear the change in low end."],
+      "mastery": "You layer a hit from three sources that sounds fuller than any single source and holds up when played on a phone and on large speakers.",
+      "mistakes": ["Stacking layers without EQ so they muddy the low mids.", "Ignoring phase and losing bass when layers cancel.", "Over-compressing so the transient disappears."]
+    },
+    {
+      "id": "foley-basics", "name": "Foley Basics", "tier": 2, "requires": ["recording-fundamentals", "layering-and-eq"], "hours": 16, "partyTrick": 20,
+      "summary": "Perform and record everyday sounds in sync with picture, such as footsteps, cloth, props and body movement.",
+      "steps": ["Pick a short silent video clip and list every sound that needs to be performed, in three groups: footsteps, movement and props.", "Record footsteps on the right surface using shoes that match the character, walking in time with the picture.", "Record cloth movement separately from footsteps and props so each can be mixed independently.", "Edit the takes to sync exactly with the picture, nudging by single frames."],
+      "drills": ["Foley a 30 second clip with at least three separate tracks of footsteps, cloth and props.", "Record the same footstep on five surfaces such as gravel, wood, tile, grass and carpet."],
+      "mastery": "You deliver a 30 second silent clip with fully Foleyed footsteps, cloth and props, all in sync and with no audible room mismatch.",
+      "mistakes": ["Recording everything in one pass so nothing can be mixed.", "Performing footsteps with the wrong shoe or surface for the character.", "Leaving sounds slightly late so they feel disconnected from the picture."]
+    },
+    {
+      "id": "field-and-ambience", "name": "Ambiences and Field Recording", "tier": 2, "requires": ["recording-fundamentals"], "hours": 14,
+      "summary": "Capture and build believable environments from interiors to forests, using stereo recording, layers and careful editing.",
+      "steps": ["Record a 3 to 5 minute ambience in stereo using an XY or ORTF pair, at dawn or night when noise is lower.", "Clean the recording by removing planes, cars, talking and handling noise with spectral editing.", "Build an ambience bed by looping and crossfading clean sections, then add spot sounds such as birds or distant doors.", "Make the loop seamless by crossfading the ends over at least two seconds and checking it for repeat patterns."],
+      "drills": ["Record and clean three ambiences from different locations, each at least 3 minutes.", "Build a 60 second seamless loop and listen for any audible repeat."],
+      "mastery": "You build a 60 second seamless ambience loop that listeners cannot identify as a loop, with no intrusive sounds or noise.",
+      "mistakes": ["Leaving a loud one-off sound that makes the loop obvious.", "Recording near wind with no windshield.", "Using a short loop which the ear catches immediately."]
+    },
+    {
+      "id": "music-and-sfx-balance", "name": "Rhythm, Pitch and Musicality in Effects", "tier": 2, "requires": ["layering-and-eq"], "hours": 8,
+      "summary": "Make effects work with music by understanding tempo, key and rhythm, so a hit lands on the beat and a riser fits the harmony.",
+      "steps": ["Find the tempo and key of a music track using a tuner or analysis plugin, and note them on your session.", "Tune impacts and tonal effects to the key of the music by pitching them with a tuner, within about 20 cents.", "Time risers to end on a beat or bar line, aligning the peak with the downbeat of the next section.", "Leave space by cutting effect frequencies that clash with the main instrument in the music."],
+      "drills": ["Tune five impacts to the key of one music track and compare them against untuned versions.", "Time ten risers to land on the downbeat of a 120 BPM track, within 10 milliseconds."],
+      "mastery": "You place ten effects against a music track so that each lands in key and on the beat, confirmed by a visible grid and a blind listening test.",
+      "mistakes": ["Leaving a tonal hit slightly out of key so it sounds wrong.", "Ending risers a little early and weakening the impact.", "Ignoring the music tempo when timing effects."]
+    },
+    {
+      "id": "synthesis-for-sfx", "name": "Synthesis for Sound Effects", "tier": 3, "requires": ["layering-and-eq"], "hours": 20, "partyTrick": 15,
+      "summary": "Generate lasers, risers, engines, UI sounds and sci-fi textures with synthesisers, modulation and pitch envelopes.",
+      "steps": ["Learn oscillators, filters, envelopes and LFOs in a synthesiser such as Vital, Serum or a modular environment.", "Create a laser by applying a fast downward pitch envelope to a saw wave, then add a filter sweep and short delay.", "Design a riser using noise, a rising filter cutoff and rising pitch, with a clear peak where the impact lands.", "Design UI sounds that are short, 50 to 300 milliseconds, with soft attacks and a consistent tonal family."],
+      "drills": ["Create ten distinct laser or weapon sounds in one session, varying only the envelope and filter.", "Design a set of eight UI sounds sharing a key and timbre."],
+      "mastery": "You design a coherent set of ten sci-fi and UI sounds from scratch that a listener can match to the right on-screen action blind.",
+      "mistakes": ["Leaving sounds too long so they overlap in fast action.", "Choosing a random key for each UI sound so they clash.", "Relying on presets without understanding what changed."]
+    },
+    {
+      "id": "creature-and-vocal-design", "name": "Creature and Vocal Design", "tier": 3, "requires": ["layering-and-eq", "field-and-ambience"], "hours": 22,
+      "summary": "Create monsters, robots and otherworldly voices by combining animal sounds, vocal performance and heavy processing.",
+      "steps": ["Record your own voice growls, breaths and screams at several pitches, protecting your throat with water and short takes.", "Layer animal sources such as a big cat, a pig and a seal with your voice for believable organic detail.", "Pitch down by an octave or more with a formant-preserving tool and add distortion for weight.", "Add subtle automation of pitch and formant so the creature breathes and reacts to the action."],
+      "drills": ["Design a monster roar from five layers, then make three variations for a game.", "Create a robot voice using a vocoder or granular tool and test it against dialogue."],
+      "mastery": "You deliver a creature sound set of one idle, one attack and one hurt sound, each with four variations, that feels like a single character.",
+      "mistakes": ["Straining your voice with long growls.", "Pitching down too far and losing all articulation.", "Using the same sound repeatedly with no variation."]
+    },
+    {
+      "id": "sound-to-picture", "name": "Sound for Picture and Mixing", "tier": 3, "requires": ["foley-basics", "field-and-ambience", "synthesis-for-sfx"], "hours": 24,
+      "summary": "Mix dialogue, effects, ambience and music to picture, with clear priorities and target loudness levels.",
+      "steps": ["Lay out tracks in groups for dialogue, Foley, effects, ambience and music, and route each to its own bus.", "Mix dialogue first so it sits clearly, then fit effects and music underneath, cutting frequencies that mask speech.", "Use automation to dip ambience and music under key lines, and dynamic range to keep impacts exciting.", "Master to a target loudness such as negative 23 LUFS for broadcast or negative 16 LUFS for online, and check on three systems."],
+      "drills": ["Mix a 2 minute scene and A/B it against a professional reference at the same loudness.", "Check your mix on studio monitors, a laptop and earbuds, noting at least three changes."],
+      "mastery": "You mix a 2 minute scene to a target loudness within 1 LU, with dialogue clear on all three playback systems.",
+      "mistakes": ["Mixing music so loud it hides dialogue.", "Judging loudness by ear instead of with a meter.", "Mixing only on headphones."]
+    },
+    {
+      "id": "game-audio-implementation", "name": "Game Audio and Middleware", "tier": 4, "requires": ["sound-to-picture", "creature-and-vocal-design"], "hours": 40,
+      "summary": "Implement interactive sound in a game engine using Wwise or FMOD, with variations, parameters and spatial audio.",
+      "steps": ["Learn Wwise or FMOD, creating events, random containers, blend containers and switches for variations.", "Build a footstep system with a surface switch and random pitch and volume offsets, to avoid repetition.", "Use real-time parameters, such as speed or health, to change layers or filter cutoff.", "Set up attenuation curves, reverb zones and occlusion in Unity or Unreal, and profile the memory and CPU cost."],
+      "drills": ["Implement a footstep system with six variations per surface on four surfaces.", "Profile your audio in the engine and reduce memory by 20 percent without audible loss."],
+      "mastery": "You implement a playable game level with footsteps, ambience, weapons and a dynamic music layer, running within your memory budget.",
+      "mistakes": ["Playing the same sample every time so repetition is obvious.", "Using uncompressed files for everything and exceeding the memory budget.", "Ignoring attenuation so distant sounds are too loud."]
+    },
+    {
+      "id": "advanced-processing", "name": "Advanced Processing and Original Sound Language", "tier": 4, "requires": ["synthesis-for-sfx", "creature-and-vocal-design"], "hours": 36,
+      "summary": "Develop an original sonic identity using granular synthesis, convolution, spectral processing, modular and custom tools.",
+      "steps": ["Use granular and spectral tools to transform recorded material into new textures that have no obvious source.", "Capture impulse responses of real spaces and objects, then use them in convolution reverb for unique spaces and resonances.", "Build a custom sound palette for one project, limiting yourself to a defined set of sources and processes.", "Document your processing chain so you can reproduce the sound and create variations at will."],
+      "drills": ["Create 20 textures from a single recorded source using only granular and spectral tools.", "Record and build three convolution impulse responses from objects in your home."],
+      "mastery": "You create a coherent sound palette for a project from a limited set of sources, which a listener identifies as having a distinct identity.",
+      "mistakes": ["Applying heavy processing without keeping the original recording.", "Choosing too many different processes so the palette feels random.", "Failing to document the chain and being unable to recreate a sound."]
+    },
+    {
+      "id": "sound-design-career", "name": "Professional Delivery, Portfolio and Teaching", "tier": 5, "requires": ["game-audio-implementation", "advanced-processing"], "hours": 80,
+      "summary": "Deliver sound for real projects to professional specifications, with a reel that shows your range and the ability to lead and teach others.",
+      "steps": ["Complete full sound design for a real short film, game or trailer, following delivery specs for stems, loudness and metadata.", "Build a reel of 2 minutes with before and after sound breakdowns that show your individual contribution.", "Run a spotting session with a director, taking notes and agreeing a sound concept before design starts.", "Mentor a beginner through one complete project, reviewing their sessions and giving specific written feedback."],
+      "drills": ["Deliver a full stem package for a project, and have a mixer confirm it opens cleanly.", "Record a breakdown video of one scene showing each layer in isolation and combined."],
+      "mastery": "You hold a 2 minute reel and at least two completed, credited projects delivered to spec, and you have mentored another designer through a project.",
+      "mistakes": ["Starting design before agreeing a concept with the director.", "Delivering stems with missing tails, wrong levels or unclear naming.", "Presenting a reel with no breakdown so your contribution is unclear."]
+    }
+  ]
+}

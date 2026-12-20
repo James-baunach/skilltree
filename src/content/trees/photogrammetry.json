@@ -1,0 +1,101 @@
+{
+  "hobby": "photogrammetry",
+  "nodes": [
+    {
+      "id": "how-it-works", "name": "How Photogrammetry Works", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand how overlapping photos become geometry, so you know why each rule of capture exists.",
+      "steps": ["Read how structure from motion finds matching points between images and solves camera positions.", "Learn the pipeline stages: alignment, sparse cloud, dense cloud, mesh and texture.", "Try a free tool such as Meshroom, or a phone app like Polycam, on a small test object.", "Note which stage failed or looked poor in your first result and why."],
+      "drills": ["Run a 30 photo test on a shoe through a free tool and screenshot each pipeline stage.", "Write a one page glossary of tie points, overlap, parallax and baseline in your own words."],
+      "mastery": "You can explain each pipeline stage to a friend and name one cause of failure at each one.",
+      "mistakes": ["Expecting a perfect mesh from a first attempt.", "Thinking more photos always help regardless of quality.", "Not understanding that the software needs parallax."]
+    },
+    {
+      "id": "camera-settings", "name": "Camera Settings for Capture", "tier": 1, "requires": ["how-it-works"], "hours": 4,
+      "summary": "Lock exposure, focus and white balance so every frame matches and the software can align them.",
+      "steps": ["Shoot in manual or aperture priority at f/8 to f/11 so depth of field covers the whole object.", "Keep ISO at 100 to 200 and use a tripod or fast shutter, at least 1/250 s handheld.", "Lock focus and white balance, and shoot RAW so you can fix exposure consistently.", "Use a fixed focal length, such as 35 mm equivalent, without zooming between frames."],
+      "drills": ["Shoot the same object at f/2.8, f/5.6 and f/11, and compare sharpness at 100 percent.", "Capture 20 photos with locked settings and check that exposure varies by less than half a stop."],
+      "mastery": "A set of 50 photos has consistent exposure and sharp detail edge to edge, with no frame blurred.",
+      "mistakes": ["Leaving autofocus and auto white balance on.", "Shooting wide open with shallow depth of field.", "Using zoom and changing focal length between shots."]
+    },
+    {
+      "id": "small-object-capture", "name": "Capturing Small Objects", "tier": 1, "requires": ["camera-settings"], "hours": 6, "partyTrick": 20,
+      "summary": "Photograph a statue, shoe or fruit from all sides with the overlap that software needs for a clean model.",
+      "steps": ["Place the object on a plain, textured surface such as newspaper, away from windows with harsh light.", "Shoot rings at three heights, taking a photo every 10 to 15 degrees for 70 to 80 percent overlap.", "Fill in gaps with close-ups of details, and add a ring from above.", "Check photos for blur before closing the session, and reshoot misses."],
+      "drills": ["Capture one object with 80 to 120 photos in a single session, then process it.", "Repeat on a second object on a turntable and compare the results."],
+      "mastery": "You capture an object that aligns with 100 percent of photos, with no holes in the mesh other than the underside.",
+      "mistakes": ["Moving the object between shots on a static background.", "Shooting too few photos around the sides.", "Photographing glossy or transparent objects without treating them."]
+    },
+    {
+      "id": "lighting-control", "name": "Lighting & Surfaces", "tier": 1, "requires": ["camera-settings"], "hours": 5,
+      "summary": "Control light so shadows and reflections do not confuse the software.",
+      "steps": ["Shoot outdoors on an overcast day or in the shade, which gives soft, even light.", "Use diffuse studio light from two softboxes on either side if you work indoors.", "Spray shiny objects with a removable matte developer or dust with talc so they hold detail.", "Avoid moving shadows by shooting quickly, within a 15 minute window."],
+      "drills": ["Shoot one object in direct sun and under overcast sky, and compare the two meshes.", "Treat a glossy item with matte spray and compare the results to an untreated scan."],
+      "mastery": "You produce a model of a reflective object with surface detail intact and no noisy spikes.",
+      "mistakes": ["Shooting in hard midday sun.", "Scanning chrome or glass without any treatment.", "Letting shadows move during the session."]
+    },
+    {
+      "id": "software-workflow", "name": "Processing in Software", "tier": 2, "requires": ["small-object-capture"], "hours": 12,
+      "summary": "Run the pipeline in RealityCapture, Metashape, Meshroom or similar, choosing sensible settings at each stage.",
+      "steps": ["Import photos and align them at high accuracy, then inspect the sparse cloud for stray cameras.", "Remove poorly aligned photos, and add control points manually if alignment fails.", "Build a dense cloud, mesh and texture, setting quality to match your hardware and RAM.", "Export in OBJ, FBX or PLY with textures for use in other programs."],
+      "drills": ["Process one capture at three quality levels and note the time and detail of each.", "Fix a failed alignment by adding at least 6 manual control points."],
+      "mastery": "You process a 100 photo set from import to textured export in under an hour, with no misaligned cameras.",
+      "mistakes": ["Using ultra quality settings on a weak computer.", "Ignoring misaligned cameras.", "Exporting without textures."]
+    },
+    {
+      "id": "masking-and-cleanup", "name": "Masking & Mesh Cleanup", "tier": 2, "requires": ["software-workflow"], "hours": 10,
+      "summary": "Remove background, floating bits and holes so the model is clean and usable.",
+      "steps": ["Mask the background in photos to stop the software reconstructing the table and floor.", "Select and delete floating fragments, then fill small holes with the mesh tools.", "Decimate dense meshes to 100k to 500k triangles in MeshLab or Blender.", "Smooth noisy areas lightly and keep sharp edges intact."],
+      "drills": ["Clean three raw meshes and bring each to under 300k triangles.", "Mask 50 photos using batch tools and compare the resulting mesh to an unmasked one."],
+      "mastery": "A cleaned model has no floating fragments, closed holes and under 300k triangles while keeping its detail.",
+      "mistakes": ["Over-smoothing, which erases detail.", "Decimating before cleaning.", "Leaving the background in the capture."]
+    },
+    {
+      "id": "turntable-and-rigs", "name": "Turntable & Capture Rigs", "tier": 2, "requires": ["small-object-capture", "lighting-control"], "hours": 14,
+      "summary": "Build a repeatable setup with a turntable, a lightbox and a fixed camera for consistent scans of small objects.",
+      "steps": ["Place the object on a motorised or manual turntable on a plain, patterned backdrop.", "Add scale bars or coded targets next to the object for accurate real-world size.", "Fix the camera on a tripod, rotate the turntable in 10 degree steps and capture a ring at each height.", "Use cross-polarised light, with a polarising filter on lens and lights, to remove reflections."],
+      "drills": ["Capture 3 objects with the rig and record the time for each from setup to export.", "Scan an object with and without cross-polarisation and compare surface noise."],
+      "mastery": "Your rig produces textured scans with a measured scale accurate within 1 mm, on at least three different objects.",
+      "mistakes": ["Using a plain, featureless backdrop that confuses alignment.", "Moving the tripod mid-ring.", "Forgetting to include a scale reference."]
+    },
+    {
+      "id": "large-scale-and-drones", "name": "Large Scale Capture & Drones", "tier": 3, "requires": ["software-workflow", "lighting-control"], "hours": 24,
+      "summary": "Capture statues, facades and buildings with ground photos and aerial images in grid patterns.",
+      "steps": ["Plan a grid or orbit flight path with 75 percent front overlap and 65 percent side overlap.", "Combine ground-level and aerial shots so facades and roofs both register.", "Check local laws, airspace permissions and any permit for drones before flying, and keep the aircraft in sight.", "Use ground control points or RTK GPS for georeferenced, measurable models."],
+      "drills": ["Capture a building with 300 photos in two passes and align both in one project.", "Plan three flight paths on paper and compare their expected overlap."],
+      "mastery": "You produce a model of a building with an aerial and a ground set aligned in one chunk, and legal flight paperwork recorded.",
+      "mistakes": ["Flying without checking local drone rules or permits.", "Capturing only from above.", "Skipping ground control, so scale is unknown."]
+    },
+    {
+      "id": "retopology-and-baking", "name": "Retopology & Texture Baking", "tier": 3, "requires": ["masking-and-cleanup"], "hours": 22,
+      "summary": "Turn heavy scan meshes into light, clean models with baked normal and colour maps for games and real-time use.",
+      "steps": ["Create a low poly version in Blender or ZBrush with clean edge flow and under 20k triangles.", "UV unwrap the low poly with minimal stretching and efficient island packing.", "Bake normal, ambient occlusion and albedo maps from the high poly to the low poly.", "Delight the albedo by removing baked shadows so it relights correctly in an engine."],
+      "drills": ["Retopologise one scanned statue to under 15k triangles and bake a 4k normal map.", "Test the model in a game engine under two different lighting setups."],
+      "mastery": "Your low poly model, with 4k textures, looks nearly identical to the scan in a real-time engine under changing lights.",
+      "mistakes": ["Baking with cage distances too small, causing artefacts.", "Leaving baked shadows in the albedo.", "Making UV islands overlap."]
+    },
+    {
+      "id": "scale-and-accuracy", "name": "Scale, Accuracy & Measurement", "tier": 3, "requires": ["turntable-and-rigs", "software-workflow"], "hours": 16,
+      "summary": "Make scans metrically correct with scale references and control points, so they can be measured and trusted for survey or restoration work.",
+      "steps": ["Place two or more scale bars of known length, or printed coded targets, in every capture.", "Set the known distances in your software, then check the reprojection error and keep it under 1 pixel.", "Measure three distances on the finished model and compare them with a tape or caliper.", "Record the error budget and capture conditions in a short report beside the model."],
+      "drills": ["Scan a box of known size and report the percentage error on each of its three dimensions.", "Repeat the scan with and without scale bars and compare the measured errors."],
+      "mastery": "Measurements taken on your model match real-world distances within 0.5 percent over at least three checks, with a written error report.",
+      "mistakes": ["Trusting the model's size without any scale reference.", "Placing scale bars where they are partly hidden.", "Ignoring reprojection error values."]
+    },
+    {
+      "id": "difficult-subjects", "name": "Difficult Subjects & Fixes", "tier": 4, "requires": ["turntable-and-rigs", "retopology-and-baking"], "hours": 30,
+      "summary": "Tackle reflective, transparent, thin and moving subjects where the standard pipeline breaks down.",
+      "steps": ["Use cross-polarisation, matte spray or temporary dusting for glossy surfaces on valuable items only with owner consent.", "Capture thin items like foliage with extra overlap and a fast shutter to avoid motion blur.", "Combine scans from several chunks and align them with shared markers or ICP.", "Fill holes or fix topology by sculpting, and note which parts are reconstructed rather than captured."],
+      "drills": ["Scan a glossy ceramic using cross-polarisation and compare it to a normal capture.", "Merge two partial scans of one object using at least four shared markers."],
+      "mastery": "You deliver a clean scan of a reflective or thin object that would fail with default settings, and can document the changes that made it work.",
+      "mistakes": ["Spraying valuable or fragile items without permission.", "Letting a subject move mid-capture.", "Passing off sculpted fill as captured detail."]
+    },
+    {
+      "id": "pipeline-and-delivery", "name": "Production Pipeline & Delivery", "tier": 5, "requires": ["difficult-subjects", "large-scale-and-drones"], "hours": 60, "partyTrick": 40,
+      "summary": "Run scanning as a repeatable service or archive project, with consistent standards, metadata and web-ready delivery.",
+      "steps": ["Write a capture standard covering camera settings, overlap, targets and file naming.", "Batch process projects with scripts or a processing queue and log QA checks for each scan.", "Publish models on a viewer such as Sketchfab or a self-hosted glTF viewer with metadata and licences.", "Archive raw photos, project files and exports using a clear folder scheme and checksums."],
+      "drills": ["Scan and publish 10 objects to the same standard, and review each against your QA checklist.", "Have a second person follow your standard and compare their result with yours."],
+      "mastery": "Another person following your written standard produces scans of matching quality, and you have published at least 10 documented models.",
+      "mistakes": ["Skipping documentation, so results can't be repeated.", "Publishing models without licence info.", "Not backing up raw photographs."]
+    }
+  ]
+}

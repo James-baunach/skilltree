@@ -1,0 +1,149 @@
+{
+  "hobby": "deep-work",
+  "nodes": [
+    {
+      "id": "know-your-distractions", "name": "Distraction Audit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Before you can focus, you need to know what pulls you away. A short audit shows how often and why your attention breaks.",
+      "steps": ["For two days, keep a tally on paper each time you switch away from your task, and note the trigger.", "Sort triggers into external ones, such as notifications and colleagues, and internal ones, such as boredom or anxiety.", "Record the time of day for each break so you can spot your weakest hours.", "Pick the top three triggers and write one countermeasure for each."],
+      "drills": ["Tally every interruption during a one-hour work block and total them at the end.", "Repeat the tally two days later after applying one countermeasure and compare counts."],
+      "mastery": "You can name your top three distraction triggers with counts, and show one countermeasure that cut interruptions by at least a third.",
+      "mistakes": ["Guessing at distractions instead of measuring them.", "Blaming only external noise and ignoring internal urges.", "Auditing for one hour and drawing big conclusions."]
+    },
+    {
+      "id": "notification-lockdown", "name": "Notification Lockdown", "tier": 1, "requires": ["know-your-distractions"], "hours": 2,
+      "summary": "Every ping is a tiny context switch. Turning off nearly all notifications is the cheapest improvement you can make to your attention.",
+      "steps": ["Open your phone and computer notification settings and turn off everything except calls from key people.", "Enable Do Not Disturb or Focus mode during work blocks, with a short allow-list.", "Move social and news apps off your home screen or into a folder on the last page.", "Close email and chat tabs completely rather than leaving them open in the background."],
+      "drills": ["Spend one morning with all non-essential notifications off and note how many times you reached for your phone anyway.", "Keep notifications off for a full week and review which ones you genuinely missed."],
+      "mastery": "You can do a 90-minute work block with phone out of sight and no unscheduled app checks.",
+      "mistakes": ["Silencing the phone but leaving it face-up on the desk.", "Keeping email open to 'just glance' at it.", "Turning notifications back on after one missed message."]
+    },
+    {
+      "id": "timer-sprints", "name": "Timed Focus Sprints", "tier": 1, "requires": ["know-your-distractions"], "hours": 3,
+      "summary": "A visible timer gives your brain a clear finish line. Short sprints, such as the Pomodoro, make starting easy and build tolerance.",
+      "steps": ["Pick one task and set a timer for 25 minutes, working on only that task until it rings.", "Take a 5-minute real break away from screens, such as a walk or a stretch.", "After four sprints, take a longer break of 15 to 30 minutes.", "Jot down any stray thought on a pad and return to the task immediately."],
+      "drills": ["Complete four 25-minute sprints in a row on one project and record whether you stayed on task each time.", "Do this on five different days and note your average completed sprints."],
+      "mastery": "You can complete four consecutive 25-minute sprints without checking any other app or leaving the task.",
+      "mistakes": ["Using break time to scroll social media, which tires attention further.", "Stopping the timer to answer a message.", "Choosing a vague task so you don't know what to do when the timer starts."]
+    },
+    {
+      "id": "single-tasking", "name": "Single-Tasking", "tier": 1, "requires": ["notification-lockdown"], "hours": 3,
+      "summary": "Multitasking is mostly rapid switching, and each switch leaves attention residue. Doing one thing at a time makes work faster and better.",
+      "steps": ["Before each block, write the single outcome you want, such as 'draft the first two sections'.", "Close every window, tab and app that is not needed for that outcome.", "Put a sticky note over other tasks; when an urge arises to switch, jot it down and continue.", "Finish or consciously pause the task before starting another, noting where you stopped."],
+      "drills": ["Do one 45-minute block with only a single document open and record how many times you wanted to switch.", "Compare time-to-finish for one task done single-tasked and one done with switching."],
+      "mastery": "You can work 45 minutes on one task with only the necessary window open and no self-initiated switches.",
+      "mistakes": ["Keeping 20 tabs open 'for reference'.", "Switching tasks the moment work gets difficult.", "Forgetting to note where you stopped, making re-entry hard."]
+    },
+    {
+      "id": "workspace-design", "name": "Workspace Design", "tier": 1, "requires": ["single-tasking"], "hours": 2,
+      "summary": "Your environment cues your behaviour. A tidy, dedicated place for focused work makes concentration the default.",
+      "steps": ["Choose one spot used only for focused work, such as a desk corner, library seat or particular chair.", "Clear everything from the surface that is not needed for the current task.", "Use headphones or earplugs, with steady background sound or silence if you find lyrics distracting.", "Set the screen brightness and chair height so you can sit for an hour comfortably."],
+      "drills": ["Reset your workspace to bare essentials before each of five work blocks this week.", "Try two sound conditions, silence and instrumental music, for two sessions each and note which helps."],
+      "mastery": "You can sit at your workspace and begin focused work within two minutes, with nothing on the desk unrelated to the task.",
+      "mistakes": ["Working from bed or sofa and blurring rest and work cues.", "Leaving the phone in reach.", "Over-decorating the desk with items that invite fidgeting."]
+    },
+    {
+      "id": "priority-selection", "name": "Choosing What Deserves Depth", "tier": 2, "requires": ["timer-sprints", "single-tasking"], "hours": 4,
+      "summary": "Deep work is only worth doing on tasks with high value. Distinguish demanding, meaningful work from shallow admin before you schedule it.",
+      "steps": ["List your tasks and mark each as deep (needs concentration, creates value) or shallow (logistics, replies).", "Choose one or two deep outcomes per day and treat them as non-negotiable.", "Estimate how much deep work per day you can realistically manage, often two to four hours at most.", "Batch shallow tasks into a single slot, such as late morning or late afternoon."],
+      "drills": ["For five days, write your top deep-work task the night before and check afterwards whether you did it first.", "Track the split of deep and shallow hours for a week and set a target ratio."],
+      "mastery": "You can state each morning your single most valuable deep task and complete at least 3 of 5 weekdays.",
+      "mistakes": ["Labelling emails and meetings as deep work.", "Planning six hours of deep work and failing.", "Doing shallow tasks first because they feel easy."]
+    },
+    {
+      "id": "time-blocking", "name": "Time Blocking Your Day", "tier": 2, "requires": ["priority-selection"], "hours": 4,
+      "summary": "Assign every hour a job on your calendar. Blocked time turns good intentions into protected appointments.",
+      "steps": ["At the start of each day, divide your hours into blocks for deep work, shallow work, meetings and breaks.", "Place deep work during your peak energy hours, which you found in your audit.", "Add buffers of 15 minutes between blocks and a lunch break you actually take.", "When the plan breaks, redraw the remaining blocks rather than abandoning the plan."],
+      "drills": ["Plan each day on paper or calendar for two weeks and score how closely you followed it.", "Block two 90-minute deep sessions per day on your calendar for one week and mark them 'busy' to others."],
+      "mastery": "You can protect two 90-minute deep work blocks on at least four of five weekdays for two consecutive weeks.",
+      "mistakes": ["Scheduling every minute with no buffer.", "Dropping blocks as soon as one thing slips.", "Booking deep work at your lowest-energy time."]
+    },
+    {
+      "id": "ritual-and-startup", "name": "Start-Up Ritual", "tier": 2, "requires": ["workspace-design", "time-blocking"], "hours": 3,
+      "summary": "A fixed routine before deep work reduces the willpower needed to begin. The ritual tells your brain that focus time has started.",
+      "steps": ["Design a short ritual of three to five steps, such as water, phone in another room, open notes, start timer.", "Do the ritual in the same order and place every time.", "Write the first small action for the block, such as 'open the draft and fix paragraph one'.", "Make the ritual take under five minutes so it never becomes a reason to postpone."],
+      "drills": ["Run your ritual before every deep block for 10 sessions and count how long it takes you to start real work.", "Shorten your ritual by one step and see whether your start time stays the same."],
+      "mastery": "You can move from sitting down to productive work in under five minutes on 8 of 10 sessions.",
+      "mistakes": ["Making the ritual so long it becomes procrastination.", "Skipping the first-action note, so you stare at the screen.", "Changing the ritual each time."]
+    },
+    {
+      "id": "attention-training", "name": "Attention Training", "tier": 2, "requires": ["timer-sprints"], "hours": 6,
+      "summary": "Focus is a trainable capacity. Short daily drills of sustained attention make longer work blocks feel less like effort.",
+      "steps": ["Spend 10 minutes daily reading a hard book or paper with no phone, stopping only when the timer ends.", "Practise a short mindful breathing session to notice and return from wandering.", "Increase your focus block length by about 10 minutes each week, only when the current length feels easy.", "Avoid feeding the brain constant novelty, such as short videos, in the hour before deep work."],
+      "drills": ["Read a difficult text for 20 minutes without a break on three days this week and log wandering episodes.", "Extend one daily focus block from 30 to 50 minutes over four weeks."],
+      "mastery": "You can sustain a single hard task for 60 minutes with fewer than three noticed lapses.",
+      "mistakes": ["Jumping straight to long sessions and burning out.", "Treating every wandering thought as a failure.", "Using entertainment scrolling as a break."]
+    },
+    {
+      "id": "shutdown-routine", "name": "Shutdown Routine", "tier": 2, "requires": ["time-blocking"], "hours": 3,
+      "summary": "Ending the workday cleanly lets your brain rest, which in turn makes the next day's focus better.",
+      "steps": ["Pick a fixed finish time and stop work when it arrives, with only genuine emergencies as exceptions.", "Review open tasks, capture loose ends into your list and glance at tomorrow's calendar.", "Write tomorrow's top deep task on a note so you can start without thinking.", "Close your laptop and say a set phrase such as 'shutdown complete' to mark the boundary."],
+      "drills": ["Do a five-minute shutdown ritual every workday for two weeks and note evening work intrusions.", "Plan tomorrow's first deep task before leaving each day for ten days."],
+      "mastery": "You can end every workday with a written plan for tomorrow and avoid work thoughts for most of the evening.",
+      "mistakes": ["Checking email 'one last time' at night.", "Leaving tasks floating in your head.", "Skipping the ritual on busy days, when it matters most."]
+    },
+    {
+      "id": "deep-work-philosophies", "name": "Choosing a Deep Work Rhythm", "tier": 3, "requires": ["time-blocking", "attention-training"], "hours": 6,
+      "summary": "Cal Newport describes four scheduling styles: monastic, bimodal, rhythmic and journalistic. Choosing the one that fits your life prevents burnout.",
+      "steps": ["Read about the four styles and match each to your job, family demands and energy patterns.", "Try the rhythmic approach first: the same hours every day, tracked with a simple chain on a calendar.", "If your work is seasonal, test a bimodal split with several full days of depth between busy periods.", "Review after four weeks and keep the style that you can actually sustain."],
+      "drills": ["Run a rhythmic schedule of one 2-hour deep block per day for 20 days and mark a calendar chain.", "Try a full day of bimodal deep work once and compare output with a normal day."],
+      "mastery": "You can describe your chosen style, why it fits, and show four weeks of data on deep hours completed.",
+      "mistakes": ["Copying a monk's schedule when you have children and meetings.", "Breaking the chain after one missed day and giving up.", "Never reviewing whether the style works."]
+    },
+    {
+      "id": "email-and-meeting-boundaries", "name": "Email and Meeting Boundaries", "tier": 3, "requires": ["time-blocking", "ritual-and-startup"], "hours": 6,
+      "summary": "Shallow work expands to fill your day unless you set limits. Batch communication and negotiate meeting norms so depth survives.",
+      "steps": ["Check email only at two or three set times, and set an auto-reply or status that states your response windows.", "Decline or shorten meetings without clear agendas and propose a written update instead.", "Cluster meetings on one or two days so others stay meeting-free.", "Tell colleagues your focus hours and how to reach you for a real emergency."],
+      "drills": ["Check email only three times a day for one week and record the time saved.", "Replace two recurring meetings with a written update and measure the minutes recovered."],
+      "mastery": "You can protect at least 10 hours of deep work in a week while colleagues still reach you for emergencies.",
+      "mistakes": ["Leaving email open as a constant background tab.", "Setting boundaries without telling anyone.", "Answering instantly so people expect it."]
+    },
+    {
+      "id": "deliberate-practice-blocks", "name": "Deliberate Practice in Deep Work", "tier": 3, "requires": ["attention-training", "priority-selection"], "hours": 8,
+      "summary": "Depth is not only about hours. Work on the edge of your ability with immediate feedback so each hour actually raises your skill.",
+      "steps": ["Pick a skill that matters to your career or craft and define a stretch task just beyond your comfort zone.", "Set a clear goal for each session, such as 'solve three problems of difficulty 4' or 'draft one section without notes'.", "Get feedback quickly, from answers, a mentor or review, and adjust the next session.", "Keep sessions to 60 to 90 minutes, as deliberate practice is more tiring than ordinary work."],
+      "drills": ["Run five deliberate practice sessions of 60 minutes on one skill and write what changed after each.", "Ask a mentor to review one output and apply their top two comments in the next session."],
+      "mastery": "You can show a measurable improvement, such as faster times or higher quality, after four weeks of deliberate sessions.",
+      "mistakes": ["Repeating comfortable tasks and calling it practice.", "Working without any feedback loop.", "Going past 90 minutes when quality has dropped."]
+    },
+    {
+      "id": "energy-management", "name": "Energy Management", "tier": 4, "requires": ["deep-work-philosophies", "shutdown-routine"], "hours": 8,
+      "summary": "Attention depends on sleep, movement, food and rest. Managing your energy lets you reach focus without relying on willpower.",
+      "steps": ["Track sleep, caffeine, exercise and focus quality in a simple log for three weeks.", "Find patterns, such as which sleep duration or time of exercise gives the best next-morning focus.", "Schedule your hardest task in your personal peak window, and routine tasks when energy dips.", "Add a real rest block, such as a 20-minute walk or short nap, after deep sessions."],
+      "drills": ["Log hours slept and a 1-to-5 focus score each day for 21 days, then plot the relationship.", "Test a 20-minute walk before your hardest block for a week and compare focus scores."],
+      "mastery": "You can identify your personal energy patterns from data and schedule deep work to match them for a full month.",
+      "mistakes": ["Trading sleep for extra work hours.", "Using caffeine late in the day and wrecking sleep.", "Never resting between deep sessions."]
+    },
+    {
+      "id": "extended-retreats", "name": "Deep Work Retreats", "tier": 4, "requires": ["deliberate-practice-blocks", "email-and-meeting-boundaries"], "hours": 12,
+      "summary": "A full day or weekend of undistracted work on one project can produce weeks of progress. Planning is what makes a retreat succeed.",
+      "steps": ["Choose a single large project and define the concrete deliverable you want by the end of the retreat.", "Pick a location with no interruptions, such as a library room or rented space, and arrange food in advance.", "Plan the day in 90-minute deep blocks with proper breaks and a firm end time.", "Tell contacts you will be offline and set up an emergency contact route."],
+      "drills": ["Complete one 6-hour solo deep session split into four blocks and record output against your goal.", "Hold a second retreat a month later and refine your plan based on what drained you."],
+      "mastery": "You can complete a 6-hour retreat with at least 4 hours of true deep work and a finished deliverable.",
+      "mistakes": ["Setting no concrete deliverable, so the day drifts.", "Skipping breaks and crashing by afternoon.", "Retreating with your phone and email still open."]
+    },
+    {
+      "id": "digital-environment-mastery", "name": "Systemising Your Digital Life", "tier": 4, "requires": ["energy-management", "email-and-meeting-boundaries"], "hours": 8,
+      "summary": "A well-set-up digital environment guards focus automatically. Use blockers, separate profiles and tool rules so depth needs no heroics.",
+      "steps": ["Install a website and app blocker and set it to run during your deep blocks by schedule.", "Create a separate browser profile or user account for work with no social logins.", "Adopt a rule for tools, such as one chat app for work and one inbox, and remove the rest.", "Review screen-time reports monthly and cut the top two time sinks."],
+      "drills": ["Run a blocker during every deep block for 20 days and log attempts to bypass it.", "Cut your daily phone screen time by 25 percent over a month through app removals."],
+      "mastery": "You can show a month of data where blocked sites were rarely visited in focus time and deep hours stayed above your target.",
+      "mistakes": ["Relying on willpower instead of blockers.", "Having a bypass password written beside the computer.", "Adding new tools without removing old ones."]
+    },
+    {
+      "id": "team-focus-culture", "name": "Building a Focus Culture", "tier": 5, "requires": ["extended-retreats", "digital-environment-mastery"], "hours": 14,
+      "summary": "Your own depth is limited if the team around you is always interrupting. Leading norms for focus makes everyone better.",
+      "steps": ["Propose a trial of team focus hours, for example 9 to 11 each day with no meetings or chat expectations.", "Agree on response-time norms for different channels, so urgent means phone and the rest can wait.", "Track team output or satisfaction before and after a four-week experiment.", "Share what worked and adjust, keeping the rules few and the reasons clear."],
+      "drills": ["Run a four-week focus-hours experiment with at least three colleagues and survey them at the start and end.", "Write a one-page norms document and revise it once after feedback."],
+      "mastery": "You can show a team trial where measured meeting hours dropped and most participants reported better focus.",
+      "mistakes": ["Imposing rules without explaining the benefit.", "Making norms so strict they ignore real emergencies.", "Not measuring, so no one trusts the result."]
+    },
+    {
+      "id": "sustained-mastery-practice", "name": "Sustained Deep Work Practice", "tier": 5, "requires": ["energy-management", "extended-retreats"], "hours": 25,
+      "summary": "The mature practitioner produces important work reliably over years, adapting to life changes without losing the habit of depth.",
+      "steps": ["Set a yearly goal that needs sustained depth, such as a book, a certification or a major project.", "Track deep hours weekly and aim for a steady average, such as 15 to 20 per week, over 12 months.", "Run a quarterly review of what protects and what threatens your focus, then adjust your systems.", "Mentor someone else in your methods and learn from their obstacles."],
+      "drills": ["Log deep hours every week for a full quarter and keep the average within 20 percent of your target.", "Hold a quarterly review and change at least one rule based on the data."],
+      "mastery": "You can show 12 months of tracked deep work averaging your weekly target and a major finished project produced in that time.",
+      "mistakes": ["Letting a busy season end the habit entirely.", "Chasing hours rather than output.", "Never revisiting systems as your life changes."]
+    }
+  ]
+}

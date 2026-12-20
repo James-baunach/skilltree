@@ -1,0 +1,101 @@
+{
+  "hobby": "cordage",
+  "nodes": [
+    {
+      "id": "fibre-identification", "name": "Finding and Identifying Fibres", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Good cordage starts with good fibre, so learn which plants and barks give long, strong, flexible strands near you.",
+      "steps": ["Learn a few reliable fibre plants for your region, such as stinging nettle, dogbane, milkweed, yucca, cattail or inner bark of willow and lime.", "Use a plant guide or local expert to be sure of identification, since some plants cause skin reactions.", "Test a strand by pulling it and bending it into a loop without cracking.", "Harvest only what you need, from dead stems or abundant plants, and follow local land rules."],
+      "drills": ["Collect and label five fibre candidates and test each for strength and flexibility.", "Strip a nettle stem or willow bark into one long usable strand in under 5 minutes."],
+      "mastery": "You identify three fibre sources in the field and produce a 50 centimetre strand from each that survives a firm pull.",
+      "mistakes": ["Picking a plant without confirming what it is.", "Taking green stems from rare plants.", "Using brittle, dry fibre without softening it."]
+    },
+    {
+      "id": "preparing-fibre", "name": "Preparing and Retting Fibre", "tier": 1, "requires": ["fibre-identification"], "hours": 3,
+      "summary": "Raw stems and bark must be dried, softened, split and cleaned before they twist into usable cord.",
+      "steps": ["Dry stems for several days, then crush them between rollers or with a mallet to break the woody core.", "Scrape and comb out the outer pith to leave long fibre strands.", "Soak bark or fibre in water to soften it, or ret stems in a shallow tub for a week.", "Wear gloves for nettles and dry the fibre fully before storing so it does not mould."],
+      "drills": ["Process a handful of nettle stems into at least 20 grams of clean fibre.", "Soak and split inner bark into strips about 3 millimetres wide."],
+      "mastery": "You prepare 20 grams of clean, evenly sized fibre that can be twisted without crumbling.",
+      "mistakes": ["Skipping the drying step so fibre rots.", "Leaving woody bits that snap the cord.", "Storing damp fibre in a sealed bag."]
+    },
+    {
+      "id": "two-ply-reverse-wrap", "name": "Two-Ply Reverse Wrap", "tier": 2, "requires": ["preparing-fibre"], "hours": 4, "partyTrick": 10,
+      "summary": "The reverse wrap is the classic bushcraft cordage method: twist two strands in one direction and wrap them around each other in the other.",
+      "steps": ["Fold a bundle of fibre in the middle and pinch the fold between your thumb and finger.", "Twist the upper strand away from you, then bring it over the lower strand toward you.", "Swap the strands, keep twisting in the same direction and keep tension even as you go.", "Add new fibre by overlapping it into a strand before the old fibre runs out."],
+      "drills": ["Make a 1 metre length of two-ply cord with no loose ends.", "Make three cords and compare strength by hanging weights."],
+      "mastery": "You make a 1 metre two-ply cord with even twist that holds 5 kilograms without unravelling.",
+      "mistakes": ["Twisting both strands in different directions so the cord unwinds.", "Uneven tension that makes lumpy cord.", "Adding new fibre at the same point in both strands."]
+    },
+    {
+      "id": "splicing-in-fibre", "name": "Splicing and Adding Fibre", "tier": 2, "requires": ["two-ply-reverse-wrap"], "hours": 4,
+      "summary": "To make long cords you must add fibre while twisting, staggering splices so the cord stays strong and even.",
+      "steps": ["Taper the end of the old fibre and overlap a new fibre by at least 5 centimetres.", "Twist the splice into the strand so the join sits inside the cord.", "Alternate which strand you add to so the splices are staggered along the cord.", "Trim ends flush once the cord is complete."],
+      "drills": ["Make a 3 metre cord with at least 10 splices.", "Pull-test a spliced section against an unspliced one."],
+      "mastery": "You make a 3 metre cord with staggered splices that holds 8 kilograms and shows no visible weak spots.",
+      "mistakes": ["Adding fibre at the same spot in both strands.", "Overlapping too little so the splice pulls out.", "Leaving ends sticking out."]
+    },
+    {
+      "id": "three-ply-and-braids", "name": "Three-Ply and Braided Cord", "tier": 3, "requires": ["splicing-in-fibre"], "hours": 8,
+      "summary": "Thicker, stronger rope uses three or more strands, either laid together or braided.",
+      "steps": ["Twist three strands individually in the same direction and lay them together with a counter-twist.", "Use a flat three-strand braid for straps and decorative lanyards.", "Learn a round four-strand braid for strong, rounded cord.", "Whip or knot the ends to stop them unravelling."],
+      "drills": ["Make a 2 metre three-ply rope.", "Make a 1 metre round four-strand braid."],
+      "mastery": "You make a 2 metre three-ply rope that holds 15 kilograms and a round braid of even width.",
+      "mistakes": ["Strands of different thickness.", "Twisting loosely so the rope unravels.", "Forgetting to secure the ends."]
+    },
+    {
+      "id": "cordage-tools", "name": "Cordage Tools and Rope Walks", "tier": 3, "requires": ["two-ply-reverse-wrap"], "hours": 6,
+      "summary": "Spindles, drop spindles and simple rope walks speed up production and give even tension.",
+      "steps": ["Make a simple spindle from a dowel and a weight and spin fibre into thread.", "Build a small rope walk with a hook, a top and a stick so you can lay three strands at once.", "Use a hand drill or crank to twist strands evenly.", "Keep tension steady while laying the rope."],
+      "drills": ["Spin 10 metres of thread on a drop spindle.", "Lay a 3 metre rope using a rope walk."],
+      "mastery": "You lay a 3 metre rope with a rope walk that is even in thickness and holds 20 kilograms.",
+      "mistakes": ["Over-twisting so the thread kinks.", "Using an unbalanced weight.", "Releasing tension and letting strands tangle."]
+    },
+    {
+      "id": "testing-and-knots", "name": "Testing Strength and Knotting", "tier": 3, "requires": ["splicing-in-fibre"], "hours": 5,
+      "summary": "Know the real strength of your cord and which knots suit natural fibre.",
+      "steps": ["Test cord by hanging increasing weights from a sample, recording the load at failure.", "Learn bowline, clove hitch and taut-line hitch and check how they grip natural fibre.", "Apply safety margin and never use homemade cordage for climbing or life safety.", "Record results for different fibres and thicknesses."],
+      "drills": ["Test five samples and log breaking loads.", "Tie 10 bowlines with your own cord."],
+      "mastery": "You keep a log of at least five cord tests and tie the three main knots reliably in homemade rope.",
+      "mistakes": ["Using homemade rope for climbing.", "Not testing after wet or dry cycles.", "Trusting a knot you have not tested."]
+    },
+    {
+      "id": "bark-and-leaf-cordage", "name": "Bark, Root and Leaf Cordage", "tier": 2, "requires": ["preparing-fibre"], "hours": 4,
+      "summary": "Many useful cords come from whole materials, such as spruce root, cedar bark or cattail leaf, that need little processing and suit wet-weather work.",
+      "steps": ["Harvest long, thin roots or inner bark strips, peel them while fresh and keep them in water until you are ready to work.", "Split roots lengthwise into halves and quarters with a knife, always cutting away from your body and hand.", "Twist cattail or yucca leaf strips directly into two-ply cord while they are still damp and flexible.", "Dry finished cord in shade, since direct sun can make some barks brittle."],
+      "drills": ["Make 1 metre of cord from cattail or yucca leaf using the reverse wrap.", "Split a root into six even strips of the same width."],
+      "mastery": "You make 1 metre of cord from whole leaf or bark that holds 5 kilograms and can name two plants that suit this method.",
+      "mistakes": ["Letting the material dry out before working it.", "Cutting toward your hand when splitting roots.", "Stripping bark from a living tree in a way that damages it."]
+    },
+    {
+      "id": "natural-dyes-and-finishing", "name": "Waterproofing and Finishing", "tier": 3, "requires": ["two-ply-reverse-wrap"], "hours": 5,
+      "summary": "Raw plant cord rots and frays, so finishing with oils, resins and careful ends makes it last longer in the field.",
+      "steps": ["Rub finished cord with beeswax or animal fat to slow water absorption and rot.", "Coat cord with pine pitch glue and charcoal for very rough, outdoor use, applying it warm and thin.", "Whip the ends tightly with a spare strand or a small knot to stop them fraying.", "Hang cord to dry in a ventilated place before coiling and storing."],
+      "drills": ["Treat one half of a cord with wax and leave both halves outdoors in rain for a week, then compare them.", "Whip the ends of five cords and check that none unravel after 20 pulls."],
+      "mastery": "A cord treated with wax or pitch keeps at least 80 percent of its strength after one week of outdoor weather, shown by a before-and-after weight test.",
+      "mistakes": ["Storing cord wet in a closed bag.", "Applying hot pitch to skin or near dry tinder.", "Skipping the end whipping."]
+    },
+    {
+      "id": "loop-and-eye-splices", "name": "Eyes, Loops and Rope Splices", "tier": 4, "requires": ["three-ply-and-braids"], "hours": 12,
+      "summary": "A rope splice joins strands back into the cord itself without a knot, giving a smooth, strong eye or join.",
+      "steps": ["Unlay the three strands at the end of a laid rope and tape each strand tip so it does not fray.", "Form a loop, then tuck each strand over and under the standing part in turn against the lay.", "Complete three full tucks, then taper by trimming each strand in half for the last round.", "Roll the splice on a hard surface to even it, and test the load before use."],
+      "drills": ["Make an eye splice on a 12 millimetre laid rope in under 10 minutes.", "Make a short splice that joins two ropes and pull-test it to 20 kilograms."],
+      "mastery": "You make a clean eye splice in laid rope in under 10 minutes that holds a load at least equal to the cord itself.",
+      "mistakes": ["Tucking with the lay instead of against it.", "Stopping after one tuck.", "Not testing the splice before trusting it."]
+    },
+    {
+      "id": "applied-projects", "name": "Applied Projects: Nets, Snares and Lashing", "tier": 4, "requires": ["three-ply-and-braids", "testing-and-knots"], "hours": 20,
+      "summary": "Use your cordage for practical items such as a shelter lashing, a carrying net or a bow drill string.",
+      "steps": ["Make a bow drill string from strong two-ply cord and use it for friction fire.", "Build a small net bag using netting knots and a gauge.", "Practise square and diagonal lashing for a shelter frame.", "Keep local laws in mind and avoid building traps or snares where they are illegal."],
+      "drills": ["Make a bow drill string and light a fire with it.", "Build a net bag that carries 5 kilograms."],
+      "mastery": "You make a bow drill string that produces an ember and a net bag that carries 5 kilograms.",
+      "mistakes": ["Using weak cord on a high-load project.", "Building snares where they are not legal.", "Skipping the strength test."]
+    },
+    {
+      "id": "teaching-and-craft", "name": "Teaching, Craft and Preservation", "tier": 5, "requires": ["applied-projects", "cordage-tools"], "hours": 30,
+      "summary": "Teach others, preserve traditional fibre knowledge and make finished heritage-quality rope.",
+      "steps": ["Run a workshop for beginners covering plant ID, preparation and two-ply cord.", "Study traditional practices from different cultures and respect their origins.", "Make a long rope of 10 metres or more for display or use.", "Document your methods with photos and notes."],
+      "drills": ["Teach a group of three to make two-ply cord in an hour.", "Make a 10 metre rope with even lay."],
+      "mastery": "You teach a beginner group to make working cord and produce a 10 metre rope of even quality.",
+      "mistakes": ["Teaching plant ID without safety warnings.", "Overclaiming traditions you do not know well.", "Skimping on documentation."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "pyrography",
+  "nodes": [
+    {
+      "id": "tools-and-safety", "name": "Tools, Tips & Safe Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understand your pen, its tips and how to set up a safe workspace, because the tool runs at several hundred degrees.",
+      "steps": ["Learn the two pen types: fixed-temperature solid-point irons and variable-temperature wire-nib pens with interchangeable tips.", "Work in a ventilated room with a fan or fume extractor, and wear a respirator rated for organic vapours for long sessions.", "Rest the hot pen in a metal stand, never on the bench, and unplug it when you leave the room.", "Keep a bowl of water and a heat-proof mat nearby, and tie back loose hair and sleeves."],
+      "drills": ["Heat the pen and identify 4 tips by name: universal, shader, writing and skew.", "Set up and pack away your station 3 times, checking every item on a short safety list."],
+      "mastery": "You can set up a ventilated station, name the main tips, and bring the pen up and down to temperature without touching anything hot.",
+      "mistakes": ["Resting a hot pen on the bench or the cord.", "Working in a closed room with no airflow.", "Touching the metal tip to check if it is hot.", "Leaving the pen plugged in while you walk away."]
+    },
+    {
+      "id": "wood-selection-prep", "name": "Choosing & Preparing Wood", "tier": 1, "requires": ["tools-and-safety"], "hours": 2,
+      "summary": "Pick safe, untreated, smooth wood that burns evenly, since the surface decides how much detail you can achieve.",
+      "steps": ["Choose pale, fine-grained woods such as basswood (lime), birch plywood, maple or poplar, which burn evenly and take detail.", "Never burn pressure-treated, painted, varnished or MDF boards, which release toxic fumes when heated.", "Sand the surface through 220 then 320 grit and wipe off the dust with a dry cloth.", "Test a scrap from the same board to learn how the wood responds before starting on the final piece."],
+      "drills": ["Burn a 5 cm square of each of 3 woods at the same setting and compare the colour and line quality.", "Sand 4 boards from 120 to 320 grit, checking the surface for smoothness each time."],
+      "mastery": "You can select safe wood, prepare a smooth surface, and explain why some woods burn blotchy and others burn clean.",
+      "mistakes": ["Burning treated, painted or glued wood such as MDF.", "Skipping sanding, so the pen snags on rough grain.", "Using hard, resinous wood that scorches unevenly.", "Not testing on a scrap from the same board."]
+    },
+    {
+      "id": "line-control", "name": "Line Control & Pen Pressure", "tier": 1, "requires": ["tools-and-safety", "wood-selection-prep"], "hours": 4,
+      "summary": "Learn to draw consistent lines by balancing speed, heat and pressure, the foundation of all pyrography.",
+      "steps": ["Hold the pen like a pencil, resting your hand lightly on the board, and pull the tip toward you rather than pushing.", "Draw straight lines, curves and circles at a steady pace, letting the heat do the work with only light pressure.", "Practise ending a line cleanly by lifting the pen at the same speed, so you avoid a dark dot at the end.", "Vary the speed to learn how a slower pull gives a darker line."],
+      "drills": ["Fill a board with 30 lines at three speeds and compare the darkness.", "Burn 10 concentric circles, keeping the spacing within 2 mm."],
+      "mastery": "You can draw straight lines, smooth curves and evenly spaced circles at a consistent tone from end to end.",
+      "mistakes": ["Pressing hard so the tip digs a groove into the wood.", "Pushing the pen away, causing it to snag on the grain.", "Pausing mid-line and leaving a dark blot.", "Gripping the pen too tightly and tiring the hand."]
+    },
+    {
+      "id": "transfer-design", "name": "Transferring Designs", "tier": 1, "requires": ["wood-selection-prep"], "hours": 2,
+      "summary": "Get a drawing onto the wood accurately so you can focus on the burning without losing your lines.",
+      "steps": ["Draw your design in pencil directly on the board, lightly so it can be erased or burned over.", "Use graphite transfer paper, tracing over a printed design with a ballpoint pen on top of it.", "Align the design with registration marks at the corners, and tape it down so it cannot slip.", "Check the transfer in good light before you burn and erase any extra marks with a soft eraser."],
+      "drills": ["Transfer 3 different designs and compare them with the original for accuracy.", "Trace a 10 cm circle and symmetric leaf on a board using a ruler and compass."],
+      "mastery": "You can transfer a design to wood so that the lines match the original within 1 mm and are not smudged.",
+      "mistakes": ["Pressing so hard that the transfer paper dents the wood.", "Allowing the paper to shift while tracing.", "Using a dark pencil that smears into the burn.", "Skipping the check for missing lines."]
+    },
+    {
+      "id": "shading-techniques", "name": "Shading & Tonal Range", "tier": 2, "requires": ["line-control"], "hours": 5,
+      "summary": "Build smooth gradients from pale gold to deep brown, which give pyrography its sense of depth and form.",
+      "steps": ["Use the shader tip flat on the board and move in small overlapping circles for even, soft tone.", "Build the tone in layers, starting light and going over the same area to darken gradually.", "Create a gradient from white wood to dark brown over a 5 cm strip, keeping the transitions smooth.", "Try stippling with dots, and cross-hatching with lines, as alternatives to smooth shading."],
+      "drills": ["Burn a 10-step value scale from palest to darkest and label each step.", "Shade a sphere with a light source in the top left, then repeat with the light on the right."],
+      "mastery": "You can burn a smooth gradient across at least 8 tonal steps with no visible streaks or blotches.",
+      "mistakes": ["Going for the dark tone in one pass, leaving a scorched patch.", "Shading in straight strokes that leave visible lines.", "Letting the pen sit in one place so it burns a spot.", "Forgetting to leave white highlights."]
+    },
+    {
+      "id": "temperature-grain", "name": "Temperature & Grain Management", "tier": 2, "requires": ["line-control"], "hours": 4,
+      "summary": "Adjust heat to suit the density of the wood and the direction of the grain, so your burn stays even across the board.",
+      "steps": ["Learn that earlywood (soft rings) burns faster than latewood (hard rings), and adjust speed as you cross them.", "Lower the temperature for fine detail and raise it for bold dark lines, testing on a scrap each time.", "Burn along the grain for smooth lines, and across it with a lighter touch to avoid skipping.", "Let the pen reheat for a few seconds after heavy shading before starting detail again."],
+      "drills": ["Burn the same line along and across the grain at 3 temperatures and compare.", "Complete a 10 cm square of even tone on a board with strong grain."],
+      "mastery": "You can keep line and tone even across both soft and hard grain by changing speed and temperature.",
+      "mistakes": ["Using one temperature for every task.", "Ignoring the difference between soft and hard rings.", "Pressing harder to force a line across the grain.", "Starting detail work right after the tip has cooled."]
+    },
+    {
+      "id": "texture-techniques", "name": "Texture: Fur, Feathers & Bark", "tier": 2, "requires": ["shading-techniques"], "hours": 6,
+      "summary": "Mimic real surfaces with small repeated marks, a key skill for animals, plants and landscapes.",
+      "steps": ["Burn fur with short, curved flicks that follow the direction of growth, overlapping them for depth.", "Make feathers with a central shaft and thin angled barbs, darkening the base of each barb.", "Create bark with irregular vertical lines and cracked cross-hatching, varying the pressure.", "Use a skew or writing tip to cut fine lines and a shader to blend tone behind them."],
+      "drills": ["Burn 3 small squares of fur, feather and bark, each about 4 cm.", "Draw the same animal eye, filling it with fine fur lines in 20 minutes."],
+      "mastery": "You can burn three convincing textures, each in a 4 cm square, that others identify without being told.",
+      "mistakes": ["Making all strokes the same length and direction.", "Overworking the area until it is a dark blur.", "Burning fur against its direction of growth.", "Forgetting the lighter areas that give fur its volume."]
+    },
+    {
+      "id": "composition-contrast", "name": "Composition & Contrast", "tier": 3, "requires": ["shading-techniques", "transfer-design"], "hours": 6,
+      "summary": "Plan the layout and light of a piece, deciding where the darkest darks and lightest lights lead the viewer's eye.",
+      "steps": ["Sketch thumbnails of three layouts, using the rule of thirds to place the focal point.", "Mark a value map in pencil, labelling the darkest, mid and lightest areas.", "Burn the background first in a mid-tone so the highlights stand out against it.", "Keep your darkest darks next to the lightest lights to build strong contrast."],
+      "drills": ["Plan and burn 3 small pieces from thumbnails, each with a different focal point.", "Burn the same subject with two backgrounds, one light and one dark, and compare."],
+      "mastery": "You can plan a composition on paper first and burn it so the focal point is the first thing a viewer notices.",
+      "mistakes": ["Starting without a plan and running out of space.", "Making the whole image the same mid-tone.", "Placing the subject in the dead centre without thought.", "Burning dark areas before the lighter structure is set."]
+    },
+    {
+      "id": "portrait-realism", "name": "Realistic Portraits & Animals", "tier": 3, "requires": ["texture-techniques", "composition-contrast"], "hours": 12,
+      "summary": "Use layered shading and fine detail to render likenesses of faces and animals with convincing form.",
+      "steps": ["Start from a good reference photo and grid it onto the board, matching proportions square by square.", "Build the large shapes first with a shader, leaving the eyes and highlights for last.", "Work in many light layers rather than a few heavy ones, checking from arm's length every 15 minutes.", "Finish the eyes with a catchlight left as bare wood, and the darkest pupil as the very last mark."],
+      "drills": ["Burn a pet or portrait at 15 by 20 cm in at least 6 sessions.", "Compare your burn with the photo in greyscale and note 3 areas that need adjusting."],
+      "mastery": "You can burn a recognisable portrait where the likeness is clear to a stranger and the tonal range spans at least 8 steps.",
+      "mistakes": ["Rushing the eyes, which ruins the likeness.", "Using a poor or low-resolution reference.", "Going dark too early and being unable to correct it.", "Burning every hair with equal weight."]
+    },
+    {
+      "id": "other-surfaces", "name": "Burning on Leather, Gourds & Paper", "tier": 3, "requires": ["temperature-grain"], "hours": 6,
+      "summary": "Adapt your technique to other materials, each with its own safe temperature, smell and way of taking a mark.",
+      "steps": ["On vegetable-tanned leather, use a lower heat, dampen the surface slightly and move quickly to avoid blistering.", "On dried gourds, clean the shell, sand it and work in short bursts, as the curved surface changes the pen angle.", "Never burn synthetic or chrome-tanned leather, as the fumes are hazardous.", "On heavy paper or card, use low heat and a fast hand, and test on a corner first."],
+      "drills": ["Burn the same 5 cm pattern on wood, leather and a gourd and compare the line quality.", "Burn a bookmark in leather, using a ruler and a lighter hand than on wood."],
+      "mastery": "You can complete a clean design on three different surfaces, adjusting heat and speed for each.",
+      "mistakes": ["Using wood temperatures on leather and scorching it.", "Burning chrome-tanned or coated leather.", "Not sealing a gourd before decorating.", "Forgetting to ventilate when burning leather."]
+    },
+    {
+      "id": "colour-finishing", "name": "Colour, Sealing & Finishing", "tier": 4, "requires": ["portrait-realism", "other-surfaces"], "hours": 10,
+      "summary": "Add colour and protect the finished piece, so your work survives handling and light for years.",
+      "steps": ["Apply thin washes of watercolour, coloured pencil or alcohol ink over burned lines, letting the burn show through.", "Test every colour on a scrap, since some inks bleed into the grain.", "Seal with a clear spray lacquer, wax or Danish oil in thin coats, in a well-ventilated area, sanding lightly between coats.", "Mount and frame with UV-protective glass if the piece is for display."],
+      "drills": ["Colour 3 burned pieces using three different media and compare the effect.", "Apply 3 thin coats of finish and check that the shading has not been dulled."],
+      "mastery": "You can add colour and a protective finish without muddying the burned detail or letting the finish yellow.",
+      "mistakes": ["Applying wet colour that bleeds along the grain.", "Sealing with a heavy coat that blurs fine lines.", "Spraying finish indoors without ventilation.", "Colouring before testing the finish interaction."]
+    },
+    {
+      "id": "large-scale-projects", "name": "Large-Scale & 3D Projects", "tier": 4, "requires": ["portrait-realism", "other-surfaces"], "hours": 20,
+      "summary": "Tackle panels, furniture, boxes and turned items, where planning, continuity and handling the object all become part of the job.",
+      "steps": ["Plan the full layout on paper at scale, then break it into sections you can burn in a session.", "Burn on curved or turned items such as bowls and boxes by rotating the object and adjusting your hand position.", "Match tone from section to section by recording the temperature and speed that you used.", "Burn before final assembly where you can, and protect finished areas with clean paper while you work."],
+      "drills": ["Burn a 40 by 30 cm panel in 5 sessions and check the tone match between sessions.", "Decorate a small box on all four sides with a single continuing pattern."],
+      "mastery": "You can complete a large or three-dimensional piece with an even look from edge to edge and no visible section joins.",
+      "mistakes": ["Burning without notes so the tone changes between sessions.", "Assembling the piece before the burning is done.", "Smudging finished areas with a sweaty hand.", "Attempting a huge piece before planning the grid."]
+    },
+    {
+      "id": "original-art-voice", "name": "Original Work & Exhibiting", "tier": 5, "requires": ["colour-finishing", "large-scale-projects"], "hours": 30,
+      "summary": "Create a body of original pyrography and show it to the public, whether at a craft fair, gallery or online shop.",
+      "steps": ["Develop a theme and make a series of 8 to 12 pieces that share style, size and finish.", "Photograph each work in even natural light, with a plain background and a scale reference.", "Price by materials plus your hours, and research similar works at fairs or online.", "Apply to an art fair, guild or local gallery, and prepare an artist statement and labels."],
+      "drills": ["Complete a 6-piece series and review it as a set, replacing the weakest piece.", "Present the series at a market or open studio and record what visitors ask about."],
+      "mastery": "You can show or sell a coherent series of original burned works, with professional photos, pricing and a short statement.",
+      "mistakes": ["Selling work copied from other artists' designs without permission.", "Pricing by materials alone and ignoring the hours.", "Mixing too many styles in one show.", "Photographing with glare that hides the burn detail."]
+    },
+    {
+      "id": "teaching-pyrography", "name": "Teaching & Workshops", "tier": 5, "requires": ["colour-finishing", "large-scale-projects"], "hours": 20,
+      "summary": "Guide beginners safely through their first burn, so they leave with a finished piece and good habits.",
+      "steps": ["Prepare a 2-hour lesson with a safety briefing, a line-control exercise and a simple design on pre-sanded basswood.", "Supply pens in stands, fume extraction or open windows, and no more than 6 learners per instructor.", "Demonstrate pressure, speed and shading on a visible board, then walk the room and correct grip.", "Offer a take-home handout on safe woods, ventilation and what never to burn."],
+      "drills": ["Run a trial class for 3 friends and time each stage of the lesson.", "Teach one learner a 5-step shading gradient in 20 minutes and check their result."],
+      "mastery": "You can run a beginner workshop in which every attendee completes a safe, well-burned piece and understands ventilation and wood choice.",
+      "mistakes": ["Skipping the safety briefing for an experienced group.", "Letting learners share one pen without cooling time.", "Running a session in a poorly ventilated hall.", "Demonstrating too fast for beginners to follow."]
+    }
+  ]
+}

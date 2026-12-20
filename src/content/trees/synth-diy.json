@@ -1,0 +1,109 @@
+{
+  "hobby": "synth-diy",
+  "nodes": [
+    {
+      "id": "electronics-fundamentals", "name": "Voltage, Current and Components", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Before building a synth, understand the basic parts: resistors, capacitors, diodes and the way voltage and current behave.",
+      "steps": ["Learn Ohm's law and calculate current for 5 simple resistor circuits, checking each with a multimeter.", "Read resistor colour codes and identify 10 resistors by eye, then confirm them with the meter.", "Build an LED and resistor circuit on breadboard, and see how capacitors charge and discharge with an RC circuit."],
+      "drills": ["Calculate and measure 10 voltage dividers and compare the results.", "Identify 20 mixed components from a parts bag in 10 minutes."],
+      "mastery": "You can read a simple schematic, calculate a resistor for an LED and predict a voltage divider output within 5 percent.",
+      "mistakes": ["Connecting an LED with no current limiting resistor.", "Mixing up electrolytic capacitor polarity.", "Trusting colour bands in poor light without checking with a meter."]
+    },
+    {
+      "id": "soldering-skills", "name": "Soldering Through-Hole Parts", "tier": 1, "requires": ["electronics-fundamentals"], "hours": 4,
+      "summary": "Reliable joints are the base of every synth build. Learn to solder cleanly and safely on through-hole boards.",
+      "steps": ["Set a temperature-controlled iron to 330 C, clean the tip and tin it before each session.", "Solder in order from lowest parts to tallest: resistors, diodes, IC sockets, capacitors, then connectors.", "Use lead-free or leaded solder only with ventilation, and wash your hands after handling leaded solder.", "Inspect each joint for a shiny cone shape and re-flow any dull or cold joints."],
+      "drills": ["Solder a 40 joint practice board and inspect every joint under a magnifier.", "Desolder and replace 5 components without lifting any pads."],
+      "mastery": "You can solder a 100 joint board with no bridges, cold joints or lifted pads on first inspection.",
+      "mistakes": ["Turning the iron up very high, which burns pads.", "Soldering ICs directly instead of using sockets.", "Forgetting to ventilate the room and eye protection."]
+    },
+    {
+      "id": "first-kit", "name": "Your First Synth Kit", "tier": 1, "requires": ["soldering-skills"], "hours": 6, "partyTrick": 20,
+      "summary": "Building a complete kit teaches how a signal flows through a simple synth and gives you an instrument that works.",
+      "steps": ["Choose a simple kit such as a single oscillator drone or a small monosynth with a clear manual.", "Sort and check parts against the bill of materials before you start.", "Build in the order the manual gives, testing the power rails with a multimeter before inserting ICs.", "Power it up and play, tracing any fault with a methodical check from power outwards."],
+      "drills": ["Complete one kit and write a one-page note of every fix you made.", "Compare the kit's voltage readings with the manual's test points."],
+      "mastery": "You have built a working kit synth, tested it to specification and can explain its signal path from oscillator to output.",
+      "mistakes": ["Skipping the check of power rails before inserting chips.", "Installing diodes or ICs backwards.", "Rushing past a manual step that you did not understand."]
+    },
+    {
+      "id": "synth-theory", "name": "Oscillators, Filters and Envelopes", "tier": 2, "requires": ["first-kit"], "hours": 8,
+      "summary": "Learn the building blocks of subtractive synthesis so you know what each part of a circuit does to the sound.",
+      "steps": ["Study how a VCO makes saw, square and triangle waves and how control voltage sets pitch at 1 volt per octave.", "Learn how a VCF removes harmonics, with cutoff and resonance controls.", "Understand ADSR envelopes and a VCA that shapes volume over time.", "Patch each block together in software or on a modular and listen to the effect."],
+      "drills": ["Make 5 sounds (bass, pluck, pad, lead, noise hit) using only the controls on one synth.", "Draw the signal flow of your kit from memory."],
+      "mastery": "You can describe each block of a subtractive synth and reproduce a pluck and a pad from scratch on any synth.",
+      "mistakes": ["Confusing control voltage with audio signals.", "Turning resonance up to maximum and wondering why it squeals.", "Ignoring how envelopes shape the volume."]
+    },
+    {
+      "id": "reading-schematics", "name": "Reading Synth Schematics", "tier": 2, "requires": ["synth-theory"], "hours": 8,
+      "summary": "To build or modify synths you need to read the circuit diagrams and see each stage as part of a signal chain.",
+      "steps": ["Take a simple known design like a classic VCO or a Sallen-Key filter and mark the signal path with a highlighter.", "Identify op amp stages, transistor pairs and the capacitors that set time constants.", "Simulate the circuit in free software like LTspice and change one component at a time.", "Compare your reading to the builder's notes or a trusted write-up."],
+      "drills": ["Annotate 3 schematics with each stage's job.", "Simulate a filter and plot its response with 3 different capacitor values."],
+      "mastery": "You can read an unfamiliar synth schematic and correctly state the function of every main stage.",
+      "mistakes": ["Skipping power and decoupling sections of the schematic.", "Believing simulation matches real parts exactly.", "Confusing component values on different schematic standards."]
+    },
+    {
+      "id": "eurorack-modules", "name": "Building Eurorack Modules", "tier": 2, "requires": ["reading-schematics"], "hours": 10,
+      "summary": "Eurorack is the main hobby format for modular synths, with standard power, panels and 3.5 mm patch cables.",
+      "steps": ["Learn the Eurorack standard: 3U panels, HP width, plus and minus 12 volt rails and a 16-pin ribbon cable with a red stripe on -12V.", "Build a simple module such as a VCA or a mixer from a well-documented kit.", "Mount it in a case, checking the ribbon orientation before powering on.", "Verify with a meter that rails read plus 12 and minus 12 volts at the module."],
+      "drills": ["Build 2 modules and patch them into a basic voice.", "Test a module's output on an oscilloscope or audio interface."],
+      "mastery": "You can safely build, mount and power a Eurorack module and use it in a patch without damaging anything.",
+      "mistakes": ["Plugging the power ribbon in backwards, which can destroy modules.", "Overloading the case power supply.", "Leaving a bare panel with sharp edges unfinished."]
+    },
+    {
+      "id": "fault-finding", "name": "Troubleshooting and Test Gear", "tier": 3, "requires": ["eurorack-modules"], "hours": 10,
+      "summary": "Boards go wrong. Methodical fault finding with proper tools saves hours and saves parts.",
+      "steps": ["Start at the power: check rails, ground and decoupling capacitors before anything else.", "Use a multimeter to check each IC's supply pins and a signal injector or scope to trace the signal stage by stage.", "Inspect solder joints under magnification and reflow any doubtful ones.", "Keep a log of faults and fixes to spot repeating problems."],
+      "drills": ["Fix 3 deliberately faulted boards that a friend prepares.", "Trace a signal through a 5 stage module with a scope."],
+      "mastery": "You can find and fix a typical fault on a dead module in under 45 minutes using a systematic method.",
+      "mistakes": ["Swapping parts at random without testing.", "Probing live boards with a slipping probe that shorts pins.", "Not checking the power supply first."]
+    },
+    {
+      "id": "breadboard-prototyping", "name": "Prototyping Your Own Circuits", "tier": 3, "requires": ["reading-schematics"], "hours": 12, "partyTrick": 30,
+      "summary": "Start designing: breadboard an original oscillator or filter, tune it and learn from what goes wrong before committing to a board.",
+      "steps": ["Build a triangle core VCO or a transistor ladder filter on a breadboard, using decoupling on every IC.", "Add trimmers for tuning and calibrate against a tuner for 1 volt per octave tracking.", "Measure tracking over 3 octaves and note the error in cents.", "Revise values until it stays within 10 cents."],
+      "drills": ["Calibrate one VCO and record its tracking error over 4 octaves.", "Build 2 filter variants and compare their sound."],
+      "mastery": "You can prototype a VCO that tracks within 10 cents over three octaves and describe how you tuned it.",
+      "mistakes": ["Building long, messy breadboard wiring that picks up noise.", "Skipping power supply decoupling.", "Forgetting temperature drift when tuning."]
+    },
+    {
+      "id": "pcb-layout", "name": "PCB Design for Synths", "tier": 4, "requires": ["breadboard-prototyping"], "hours": 20,
+      "summary": "Turn a breadboard into a proper circuit board with a good layout, so your designs are reliable and repeatable.",
+      "steps": ["Learn KiCad: capture the schematic, assign footprints and run the electrical rules check.", "Lay out the board with a solid ground plane, short analogue traces and power traces kept away from audio.", "Place decoupling capacitors close to each IC and separate noisy digital sections.", "Export Gerbers and order a small run from a board house, then build and test the result."],
+      "drills": ["Design and order 1 board and note every error found in the first build.", "Redo the layout to cut noise and compare on a spectrum or by ear."],
+      "mastery": "You can lay out, order and successfully build a working analogue synth board with a low noise floor.",
+      "mistakes": ["Running audio traces beside clock lines.", "Using the wrong footprint size for parts.", "Skipping a design rules check before ordering."]
+    },
+    {
+      "id": "digital-hybrid", "name": "Digital Control and Microcontrollers", "tier": 4, "requires": ["pcb-layout"], "hours": 20,
+      "summary": "Many modern synths combine analogue voices with digital control such as sequencers, MIDI and DACs.",
+      "steps": ["Learn to program an Arduino or Teensy to output control voltage through a 12 bit DAC and a buffer op amp.", "Add MIDI input with an opto-isolator and map notes to 1V/octave voltages.", "Build a 16 step sequencer with gate outputs and a clock input.", "Scale the output accurately and trim it against a tuner."],
+      "drills": ["Make a MIDI to CV converter that is accurate within 5 cents across 5 octaves.", "Play a 3 minute piece driven by your own sequencer."],
+      "mastery": "You can build a MIDI to CV interface that plays in tune with your analogue voices over five octaves.",
+      "mistakes": ["Feeding 5 volt logic into a 12 volt module input.", "Skipping an opto-isolator on MIDI.", "Ignoring DAC output noise."]
+    },
+    {
+      "id": "own-voice-design", "name": "Designing a Complete Voice", "tier": 4, "requires": ["pcb-layout", "fault-finding"], "hours": 25,
+      "summary": "Combine oscillator, filter, envelope and VCA into a characterful voice you designed yourself.",
+      "steps": ["Define the sound goals: for example a fat monosynth bass with a four-pole filter.", "Design and prototype each block, then integrate them with proper gain staging.", "Create a front panel layout that places the most-used controls under your hands.", "Build, calibrate and test the voice, listening for noise, drift and thin sound."],
+      "drills": ["Compare your voice against a commercial synth for 5 sound types.", "Run a 24 hour burn-in test for drift and heat."],
+      "mastery": "You have a complete, original voice in a case that you can play live, with documented schematics and tuning notes.",
+      "mistakes": ["Choosing too many features for a first complete design.", "Poor gain staging that clips or hisses.", "No documentation of calibration steps."]
+    },
+    {
+      "id": "mains-safety", "name": "Power Supplies and Safe Mains Practice", "tier": 4, "requires": ["fault-finding"], "hours": 10,
+      "summary": "Power supplies matter for noise and safety. Use certified supplies unless you are properly trained for mains work.",
+      "steps": ["Prefer a ready-made, certified low voltage supply or wall adapter rather than building from mains.", "Learn linear regulation with 7812 and 7912 parts, heat sinks and reverse protection diodes.", "Never open or work on any mains powered unit; unplug it and wait for capacitors to discharge if you must inspect.", "Add fuses and a power-on indicator, and test for ripple on a scope."],
+      "drills": ["Build a plus and minus 12 volt bench supply from a transformer module and measure its ripple.", "Check each supply rail's load under full power."],
+      "mastery": "You can build a safe low voltage dual rail supply with fusing and measured ripple under 5 mV.",
+      "mistakes": ["Working on live mains wiring.", "Omitting fuses on the supply.", "Undersizing regulators so they overheat."]
+    },
+    {
+      "id": "publish-and-teach", "name": "Releasing and Teaching Designs", "tier": 5, "requires": ["own-voice-design", "digital-hybrid"], "hours": 30,
+      "summary": "Sharing a design well, with files, notes and a clear build guide, marks a master. So does teaching others.",
+      "steps": ["Write a full build guide: BOM, schematic, layout files, calibration steps and troubleshooting.", "Build 3 units from your guide with test builders and fix every unclear step.", "Share it with the DIY synth community and answer questions.", "Teach a workshop that guides beginners through soldering a small kit safely."],
+      "drills": ["Run a build workshop for 6 people and note where each of them struggled.", "Update the guide after each build."],
+      "mastery": "You have released an original synth design that others have built successfully from your documentation alone.",
+      "mistakes": ["Skipping part sourcing information.", "Releasing untested designs.", "Hiding known issues and limitations."]
+    }
+  ]
+}

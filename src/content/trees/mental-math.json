@@ -1,0 +1,149 @@
+{
+  "hobby": "mental-math",
+  "nodes": [
+    {
+      "id": "percentages-and-money", "name": "Percentages, Tips and Everyday Money", "tier": 2, "requires": ["doubling-halving", "rounding-and-compensation"], "hours": 3,
+      "summary": "Discounts, tips and tax are where mental maths pays off daily. Ten percent and halving cover most cases.",
+      "steps": ["Find 10 percent by moving the decimal point one place: 10 percent of 84 is 8.4.", "Build other percentages from it: 15 percent is 10 percent plus half of that.", "Compute a 20 percent tip by doubling 10 percent, and 25 percent by halving twice.", "For discounts, take off the percentage then check the sale price against your estimate."],
+      "drills": ["Work out 15 percent and 20 percent on 20 restaurant bills in 5 seconds each.", "Calculate the sale price on 15 items with discounts of 15, 25 and 30 percent, under 8 seconds each."],
+      "mastery": "You can find any of 10, 15, 20 or 25 percent of a number up to 500 in under 5 seconds, with 9 of 10 correct.",
+      "mistakes": ["Moving the decimal point the wrong way.", "Adding a discount instead of subtracting it.", "Computing 30 percent off twice in a row as if it were 60 percent."]
+    },
+    {
+      "id": "number-facts", "name": "Instant Number Facts", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Fast mental arithmetic stands on automatic recall of addition pairs and times tables up to 12 by 12. Anything slower than a second will slow every later method.",
+      "steps": ["Drill all addition pairs to 20 until each answer appears without counting.", "Learn the times tables through 12 by 12 using flashcards, shuffled, not in sequence.", "Memorise squares to 25 and cubes to 10, as they appear constantly.", "Time yourself on a sheet of 50 random facts and aim to shave seconds each day."],
+      "drills": ["Run 5 minutes of random times table flashcards daily for 14 days, tracking cards per minute.", "Complete a 100 fact sheet, aiming for under 4 minutes with no errors."],
+      "mastery": "You can answer 60 random single-digit multiplication and addition facts in under 2 minutes with at most 1 error.",
+      "mistakes": ["Practising tables only in order so you cannot jump to a random fact.", "Counting on fingers or silently skip-counting instead of recalling.", "Skipping squares, which later methods depend on."]
+    },
+    {
+      "id": "left-to-right", "name": "Working Left to Right", "tier": 1, "requires": ["number-facts"], "hours": 3,
+      "summary": "Paper maths works right to left, but mental maths is faster and easier from the left. You hear the leading digits first and keep a running total.",
+      "steps": ["Add 347 + 286 by adding hundreds first: 300 + 200 = 500, then tens 40 + 80, then ones.", "Say the running total aloud: 500, 620, 633.", "Practise on three-digit additions until you no longer need to look at the numbers twice.", "Extend the approach to subtraction by working in chunks: 600 minus 300 minus 40 minus 7."],
+      "drills": ["Do 20 three-digit additions left to right, speaking each running total, under 2 minutes.", "Do 15 three-digit subtractions the same way and record your error rate."],
+      "mastery": "You can add or subtract any two three-digit numbers mentally in under 6 seconds, with 9 correct out of 10.",
+      "mistakes": ["Starting from the units digit out of school habit.", "Trying to hold both full numbers in your head instead of a running total.", "Rushing the carries and losing the hundreds."]
+    },
+    {
+      "id": "rounding-and-compensation", "name": "Rounding and Compensating", "tier": 1, "requires": ["left-to-right"], "hours": 3,
+      "summary": "Turn awkward numbers into friendly ones, then correct for the change. It makes 49 + 38 or 198 x 5 almost effortless.",
+      "steps": ["Round one number to a tidy value: 49 becomes 50, then 50 + 38 = 88.", "Subtract the amount you added: 88 minus 1 = 87.", "Use the same idea for subtraction: 83 minus 29 is 83 minus 30 plus 1 = 54.", "Apply it to multiplication: 198 x 5 is 200 x 5 minus 2 x 5 = 990."],
+      "drills": ["Solve 25 addition and subtraction problems with numbers near multiples of 10, under 4 seconds each.", "Do 10 multiplications by numbers like 19, 29, 98 and 99 using the compensation rule."],
+      "mastery": "You can compute 10 problems like 67 + 48 and 312 minus 98 in 40 seconds total, all correct.",
+      "mistakes": ["Forgetting to undo the rounding at the end.", "Adjusting in the wrong direction when subtracting.", "Rounding so far that the correction becomes harder than the original sum."]
+    },
+    {
+      "id": "doubling-halving", "name": "Doubling, Halving and Quartering", "tier": 1, "requires": ["number-facts"], "hours": 2,
+      "summary": "Multiplying by 4, 5, 8 and 25 reduces to repeated doubling or halving. These are among the quickest wins in mental maths.",
+      "steps": ["Multiply by 4 by doubling twice: 37 x 4 is 74, then 148.", "Multiply by 5 by halving then adding a zero: 46 x 5 is 23, then 230.", "Multiply by 25 by dividing by 4 and multiplying by 100: 36 x 25 is 9, then 900.", "Divide by 5 by doubling and dividing by 10: 135 divided by 5 is 270 divided by 10 = 27."],
+      "drills": ["Do 20 problems each of times 4, times 5 and times 25 in a session, aiming at 3 seconds each.", "Practise doubling every number from 1 to 100 in order, then halving even numbers to 200."],
+      "mastery": "You can multiply any two-digit number by 4, 5 or 25 in under 4 seconds with 9 of 10 correct.",
+      "mistakes": ["Halving odd numbers without handling the remainder, as in 37 x 5.", "Forgetting the extra zero when multiplying by 5 or 25.", "Doubling twice but slipping on carries."]
+    },
+    {
+      "id": "breaking-apart-products", "name": "Breaking Numbers into Parts", "tier": 2, "requires": ["left-to-right", "doubling-halving"], "hours": 4,
+      "summary": "Split one factor using place value and multiply each part, then add. This distributive method handles any two-digit by one-digit product.",
+      "steps": ["Write 47 x 6 as (40 x 6) + (7 x 6), which is 240 + 42 = 282.", "Say the partial products aloud, largest first, and add as you go.", "Extend to two-digit by two-digit: 23 x 14 as 23 x 10 plus 23 x 4, giving 230 + 92 = 322.", "Choose the easier number to split: split 14 not 23 in the example above."],
+      "drills": ["Solve 25 two-digit by one-digit problems in 3 minutes, working left to right.", "Do 15 two-digit by two-digit problems with one number under 20, under 10 seconds each."],
+      "mastery": "You can multiply any two-digit number by a single digit in 5 seconds, and any two-digit by a number from 11 to 19 in 12 seconds, with 90 percent accuracy.",
+      "mistakes": ["Splitting the factor you cannot multiply easily.", "Losing the first partial product while computing the second.", "Mixing up tens and ones when adding the parts."]
+    },
+    {
+      "id": "multiply-by-11-9", "name": "Shortcuts for 9, 11 and 99", "tier": 2, "requires": ["rounding-and-compensation", "doubling-halving"], "hours": 3,
+      "summary": "Some multipliers have neat tricks. Eleven spreads digit sums, nine is ten minus one, and 99 is 100 minus one.",
+      "steps": ["For 11 times a two-digit number, write the first digit, the sum of the digits, then the last digit: 36 x 11 = 396.", "When the sum exceeds 9, carry: 78 x 11 is 7, 15, 8 which becomes 858.", "For 9 times, multiply by 10 and subtract the number: 47 x 9 = 470 minus 47 = 423.", "For 99, multiply by 100 and subtract the number: 34 x 99 = 3400 minus 34 = 3366."],
+      "drills": ["Do 20 times-11 problems with carries and without, 4 seconds each.", "Run 15 problems each of times 9 and times 99, checking by casting out nines."],
+      "mastery": "You can multiply any two-digit number by 11 in under 3 seconds and by 9 or 99 in under 6 seconds, 18 of 20 correct.",
+      "mistakes": ["Forgetting to carry in the times 11 method.", "Subtracting the wrong number in the times 9 trick.", "Using the 11 rule on three-digit numbers without adding the extra middle sum."]
+    },
+    {
+      "id": "squaring-numbers", "name": "Squaring Any Two-Digit Number", "tier": 2, "requires": ["number-facts", "breaking-apart-products"], "hours": 4,
+      "summary": "The difference of squares and the near-50 or near-100 tricks let you square quickly. Squares appear inside many other methods.",
+      "steps": ["Square a number ending in 5 by multiplying the tens digit by one more and appending 25: 65 squared is 6 x 7 = 42, then 4225.", "For other numbers use (a + b)(a minus b) plus b squared: 47 squared is 50 x 44 + 9 = 2209.", "Square near 50 using 2500 plus or minus 100 times the difference plus the difference squared.", "Memorise squares to 30 so they can be reached without any calculation."],
+      "drills": ["Square 30 random two-digit numbers, aiming for 6 seconds each.", "Do 10 squares ending in 5 and 10 squares near 50 until each takes under 3 seconds."],
+      "mastery": "You can square any number from 11 to 99 in under 8 seconds with at least 18 of 20 correct.",
+      "mistakes": ["Choosing a bad nearby round number so the correction is large.", "Forgetting to add the small square at the end.", "Applying the 5 rule to numbers not ending in 5."]
+    },
+    {
+      "id": "estimation-sanity", "name": "Estimating and Checking Answers", "tier": 2, "requires": ["rounding-and-compensation"], "hours": 3,
+      "summary": "A calculator can be wrong because you pressed a wrong key. Estimation and digit checks catch errors before they matter, and give approximate answers instantly.",
+      "steps": ["Round each number to one significant figure and compute roughly: 683 x 47 is about 700 x 50 = 35,000.", "Compare your estimate with the exact answer to see if it is in the right range.", "Check exact answers with digit sums: casting out nines tests products and sums.", "Estimate everyday numbers: bills with tax, tips, fuel costs and unit prices."],
+      "drills": ["Estimate 20 multi-digit multiplications to within 10 percent, 5 seconds each.", "Use casting out nines to verify 15 completed calculations and find any errors."],
+      "mastery": "You can estimate products and quotients of three-digit numbers to within 10 percent in 6 seconds, in 9 out of 10 attempts.",
+      "mistakes": ["Rounding both numbers in the same direction, which compounds the error.", "Trusting casting out nines as proof, though it misses transposition errors.", "Misplacing the decimal point or the number of zeros."]
+    },
+    {
+      "id": "mental-division", "name": "Mental Division and Fractions", "tier": 3, "requires": ["breaking-apart-products", "estimation-sanity"], "hours": 6,
+      "summary": "Division is the hardest of the four operations to do in the head. Chunking, factor splitting and fraction-decimal fluency make it manageable.",
+      "steps": ["Divide by chunking: 672 divided by 8 is 640 divided by 8 plus 32 divided by 8, giving 80 + 4 = 84.", "Divide by a composite number in stages: divide by 12 as divide by 3, then by 4.", "Learn the decimal equivalents of 1/2 to 1/12 so you can convert quickly.", "Use divisibility rules for 2, 3, 4, 5, 6, 8, 9 and 11 to test factors quickly."],
+      "drills": ["Do 20 divisions of three-digit numbers by single digits, aiming for 6 seconds each.", "Recite the fraction to decimal list for 1/2 to 1/12 until it takes under 30 seconds with no errors."],
+      "mastery": "You can divide a four-digit number by a single digit with a remainder in under 10 seconds, 9 of 10 correct.",
+      "mistakes": ["Starting at the wrong place value in the quotient.", "Dropping the remainder when chunking.", "Forgetting that dividing by 1/2 doubles rather than halves."]
+    },
+    {
+      "id": "three-digit-multiplication", "name": "Three-Digit Multiplication", "tier": 3, "requires": ["breaking-apart-products", "squaring-numbers"], "hours": 8,
+      "summary": "Multiplying a three-digit number by a two-digit number mentally requires a controlled sequence of partial products and a reliable method to hold them in memory.",
+      "steps": ["Split the smaller number and calculate left to right: 347 x 26 is 347 x 20 = 6940, then 347 x 6 = 2082.", "Add the partial products as you produce them: 6940 + 2082 = 9022.", "Use the difference-of-squares trick when two numbers are close: 48 x 52 = 50 squared minus 2 squared.", "Verify by casting out nines or estimating with rounded values."],
+      "drills": ["Solve 10 three-digit by two-digit problems in 25 minutes, aiming to reduce each to 90 seconds.", "Do 10 problems where the numbers are close or symmetric about a round number, using the squares method."],
+      "mastery": "You can multiply a three-digit number by a two-digit number mentally in under 60 seconds with 8 of 10 correct.",
+      "mistakes": ["Not saying partial products aloud, so one slips away.", "Splitting the larger number when splitting the smaller is easier.", "Ignoring the near-round-number trick when it clearly applies."]
+    },
+    {
+      "id": "visualisation-memory-aids", "name": "Visualising and Holding Numbers", "tier": 3, "requires": ["three-digit-multiplication"], "hours": 6,
+      "summary": "Working memory is the limit on mental arithmetic. Techniques such as imagining the written sum, chunking digits and using the major system help hold partial results.",
+      "steps": ["Picture the working on an imaginary blackboard with each partial result written in a fixed place.", "Chunk digits into groups of three and say them as a rhythm: 'nine-oh-two-two'.", "Learn the major system so a number can be turned into a word and stored as an image.", "Practise repeating long numbers back, forwards and backwards, to extend your span."],
+      "drills": ["Memorise and repeat 20 random seven-digit numbers, shown for 5 seconds each.", "Solve five multi-step problems while holding a running total on your mental blackboard, timing each."],
+      "mastery": "You can memorise a 10-digit number in 20 seconds and recite it correctly, while also computing a two-step problem without losing the number.",
+      "mistakes": ["Trying to remember intermediate results by repeating them silently on loop.", "Using a blackboard layout that changes each time.", "Practising only at slow speed, which hides memory failure."]
+    },
+    {
+      "id": "vedic-and-cross-methods", "name": "Cross-Multiplication and Base Methods", "tier": 4, "requires": ["three-digit-multiplication"], "hours": 10,
+      "summary": "Vertically and crosswise multiplication, and the base method near 100 or 1000, give a second set of tools that are sometimes faster than splitting.",
+      "steps": ["Learn crosswise multiplication for two-digit numbers: multiply the units, the cross products, then the tens, carrying as needed.", "Apply the base method for numbers near 100: 97 x 94 is 91 hundreds plus 3 x 6 = 9118.", "Use the Nikhilam method for numbers near 1000 and the doubling method for numbers near 50.", "Practise choosing the best method per problem within one second of seeing the numbers."],
+      "drills": ["Do 30 two-digit products using the crosswise method in 10 minutes.", "Practise 20 base-100 and base-1000 problems and compare your times with the splitting method."],
+      "mastery": "You can choose and apply the quickest method for any two-digit product in 5 seconds or less, 19 out of 20 correct.",
+      "mistakes": ["Applying a base trick to numbers too far from the base.", "Misplacing the carried digit in the crosswise middle term.", "Memorising rules without understanding why they work, which leads to errors."]
+    },
+    {
+      "id": "roots-and-powers", "name": "Mental Roots and Powers", "tier": 4, "requires": ["squaring-numbers", "vedic-and-cross-methods"], "hours": 10,
+      "summary": "Square roots, cube roots and higher powers show an advanced fluency. Perfect roots can be read off from last digits, and imperfect roots approximated by iteration.",
+      "steps": ["Memorise cubes to 20 and the last digit patterns, so a cube root of a perfect cube takes seconds.", "Find the cube root of a six-digit perfect cube by taking the first group to find the tens digit and the last digit to find the units.", "Estimate square roots using the nearest perfect square and linear interpolation: root of 2000 is 44.7.", "Compute powers such as 2 to the 30th from known results and doubling."],
+      "drills": ["Take 20 perfect-cube roots to six digits in under 5 seconds each.", "Estimate 15 non-perfect square roots to two decimal places in 20 seconds each."],
+      "mastery": "You can find the cube root of any six-digit perfect cube in under 5 seconds and the square root of a four-digit number to one decimal place in 20 seconds.",
+      "mistakes": ["Ignoring the last digit pattern for cubes.", "Using the wrong neighbour perfect square when interpolating.", "Mixing up squares and cubes of the same number."]
+    },
+    {
+      "id": "calendar-and-large-numbers", "name": "Calendar Dates and Large Multiplications", "tier": 4, "requires": ["three-digit-multiplication", "visualisation-memory-aids"], "hours": 12,
+      "summary": "Two showpiece applications of the craft: naming the weekday of any date, and multiplying numbers beyond three digits. Both combine memory and arithmetic.",
+      "steps": ["Learn the doomsday method: memorise the anchor day for each century and the doomsday dates in each month.", "Calculate the weekday for a date in under 15 seconds using the year, century and month codes.", "Extend multiplication to four-digit by two-digit and then three-by-three, storing partial results on your mental blackboard.", "Always check large answers by digit sums and by estimating the leading digits."],
+      "drills": ["Name the weekday for 20 random dates between 1800 and 2100, under 15 seconds each.", "Do five 4-digit by 2-digit multiplications, with an answer within 3 minutes, checking each by casting out nines."],
+      "mastery": "You can name the day of the week for any date in under 10 seconds and multiply a four-digit by a two-digit number in under 90 seconds, 8 of 10 correct.",
+      "mistakes": ["Forgetting leap year adjustments in the doomsday method.", "Losing a partial product in the longer multiplications.", "Not checking the final answer."]
+    },
+    {
+      "id": "speed-and-competition", "name": "Competition-Speed Calculation", "tier": 4, "requires": ["vedic-and-cross-methods", "mental-division"], "hours": 15,
+      "summary": "Events such as the Mental Calculation World Cup test calculators on timed sets of multiplications, roots, dates and divisions. Preparing for them demands strategy and stamina.",
+      "steps": ["Study the format and past tasks of the Mental Calculation World Cup or a national event.", "Train each discipline under timed conditions with a fixed number of problems and a maximum time.", "Work on error control: slow the final digit check, not the whole calculation.", "Develop an order of attack for a mixed set: easy first, hard for later, with a time cap per problem.", "Review each practice set and log which problem types are costing most marks."],
+      "drills": ["Do a 10 minute mixed set of 30 problems three times a week, aiming for 80 percent accuracy.", "Practise one timed discipline each day of the week, then run a full mock competition once a month."],
+      "mastery": "You can complete a mock competition of 10 eight-digit by eight-digit style or equivalent tasks within the allowed time with at least 60 percent accuracy, or place in a national-level mental arithmetic event.",
+      "mistakes": ["Practising only your favourite type of problem.", "Rushing the final digits, which costs whole answers.", "Skipping realistic time pressure in training."]
+    },
+    {
+      "id": "teach-mental-maths", "name": "Teaching Mental Maths", "tier": 5, "requires": ["speed-and-competition", "roots-and-powers"], "hours": 15,
+      "summary": "Teaching reveals which tricks genuinely help and why they work. A good tutor builds fluency in stages and shows the number sense beneath each shortcut.",
+      "steps": ["Plan a series of six sessions starting with number facts, then left to right, then compensation, and so on.", "For each trick, show the algebra behind it so learners see why it works.", "Use short timed games and pair work to build speed without anxiety.", "Track each learner's progress with a weekly quiz and adjust the next lesson.", "Collect feedback from learners on which shortcuts they actually use."],
+      "drills": ["Teach one trick, such as squaring numbers ending in 5, to three people and test them 24 hours later.", "Run a six week club for at least 5 learners and measure their average speed gain."],
+      "mastery": "You can teach a group of 8 learners over six sessions so that their average speed on two-digit multiplication doubles.",
+      "mistakes": ["Teaching tricks without the reasoning, so learners forget them.", "Pushing speed before accuracy.", "Using the same method for every learner."]
+    },
+    {
+      "id": "original-methods-and-showcase", "name": "Original Methods and Public Showcase", "tier": 5, "requires": ["calendar-and-large-numbers", "speed-and-competition"], "hours": 20,
+      "summary": "At master level you design your own shortcuts for special cases and present live demonstrations. It is the point where calculation becomes performance.",
+      "steps": ["Analyse your own errors and slow spots, and create a custom shortcut for a recurring pattern.", "Prove each new method algebraically and test it on 50 random examples before using it.", "Build a 10 minute show with audience participation: dates, squares, cube roots and a large multiplication.", "Rehearse the show with a timer, handling a calculation error with confidence and humour.", "Perform at schools, clubs or events and gather feedback."],
+      "drills": ["Invent and validate one new shortcut for a narrow case, such as multiplying numbers near 200, within a month.", "Perform your show three times to different audiences and refine the order after each."],
+      "mastery": "You can deliver a 10 minute live calculation show with at least 90 percent accuracy and demonstrate one original, proven shortcut.",
+      "mistakes": ["Presenting a shortcut without proving it works in all cases.", "Choosing show problems so hard that errors derail the performance.", "Ignoring audience involvement, which is what makes it memorable."]
+    }
+  ]
+}

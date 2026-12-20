@@ -1,0 +1,117 @@
+{
+  "hobby": "blacksmithing",
+  "nodes": [
+    {
+      "id": "forge-safety", "name": "Forge Safety & Workshop Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Set up a safe forging space and understand the hazards of fire, hot steel, noise and fumes before you ever strike a heated bar.",
+      "steps": ["Wear safety glasses, hearing protection, leather boots, a cotton or wool apron and clothing made from natural fibres that do not melt.", "Keep a bucket of water or a quench tank, a fire extinguisher and a first aid kit with burn care within arm's reach.", "Ventilate the forge area, and never run a gas or coal forge in an enclosed space without airflow, as carbon monoxide builds up.", "Clear trip hazards, keep a clean path between forge and anvil, and mark hot steel with chalk so no one picks it up."],
+      "drills": ["Walk through your workshop with a 15-point checklist and fix every item that fails.", "Practise the burn response drill: cool under running water for 10 minutes, then report the injury."],
+      "mastery": "You can set up and shut down a forge area in 10 minutes following a written checklist, and explain the response to a burn.",
+      "mistakes": ["Wearing synthetic clothing that melts onto the skin.", "Forging in a closed garage with no ventilation.", "Leaving hot steel unmarked on the bench.", "Working without glasses because the work seems small."]
+    },
+    {
+      "id": "fire-management", "name": "Fire Management & Heating Steel", "tier": 1, "requires": ["forge-safety"], "hours": 6,
+      "summary": "Learn to light, tend and shut down a forge, and to read colour so you heat steel to the right temperature without burning it.",
+      "steps": ["Light a gas forge by the manual's procedure, or build a coal or charcoal fire with a clear firepot and a bed of coke.", "Place mild steel in the hottest zone and heat it to bright orange to yellow, about 900 to 1100 degrees Celsius.", "Read colour in dim light: dull red is too cold to forge, orange is working heat, yellow is welding approach, sparks mean burning.", "Turn the steel as it heats to avoid overheating one spot, and shut down gas or air properly when finished."],
+      "drills": ["Heat 10 bars to orange and check each against your colour chart.", "Heat a bar to yellow, remove it and record how long it takes to drop back to dull red."],
+      "mastery": "You can bring a 12 mm bar to forging heat in a repeatable time and recognise when it has cooled below the working range.",
+      "mistakes": ["Overheating until the steel sparks and burns away.", "Forging when the steel has gone dull red and cracks.", "Leaving a gas forge on with no one watching.", "Using galvanised or coated steel that gives off toxic fumes."]
+    },
+    {
+      "id": "tools-and-anvil", "name": "Anvil, Hammer & Tong Handling", "tier": 1, "requires": ["forge-safety"], "hours": 6,
+      "summary": "Use the anvil, hammer and tongs with the right stance and grip so each blow lands where you intend and your wrist survives.",
+      "steps": ["Stand with your anvil at knuckle height when your arm is relaxed and hang your hammer arm in a natural arc.", "Hold a 1 to 1.5 kg cross-pein or rounding hammer near the end of the handle, using the elbow and wrist for a controlled swing.", "Fit tongs to the stock so the jaws grip along their length, and lock the reins with a ring or your hand.", "Strike with a flat hammer face, the centre of the anvil face and a clear target."],
+      "drills": ["Hammer 50 blows on a cold bar, aiming for the same spot and checking the dents.", "Draw a 20 cm hot bar to a taper using only the anvil face and 3 heats."],
+      "mastery": "You can place 20 blows in a row inside a coin-sized target and hold a bar firmly in tongs through a full heat.",
+      "mistakes": ["Gripping the hammer by the head and tiring the wrist.", "Using tongs that do not fit the stock so it slips.", "Hitting the anvil's hardened face edge with the hammer.", "Standing too far from the anvil and swinging from the back."]
+    },
+    {
+      "id": "drawing-out", "name": "Drawing Out & Tapering", "tier": 2, "requires": ["fire-management", "tools-and-anvil"], "hours": 8,
+      "summary": "Lengthen and thin steel by hammering it, the most fundamental forging move and the base of every hook and point.",
+      "steps": ["Heat a 10 mm square bar and hammer it on the anvil face, rotating a quarter turn after each blow to keep it square.", "Use the edge of the anvil or the hammer's pein to move metal faster along the bar before flattening.", "Draw out a point 5 cm long by working on four faces equally, then forge the point round and square.", "Straighten the bar as you go by tapping it on its flat and checking by eye along the length."],
+      "drills": ["Draw out 10 square tapers, each 6 cm long to a point of 2 mm, in 3 heats or fewer.", "Draw a 30 cm bar to double its length and measure the result."],
+      "mastery": "You can forge a 6 cm square taper to a fine point, straight and without cold shuts, in two to three heats.",
+      "mistakes": ["Hammering when the steel is too cold, causing cracks.", "Working one face only, so the taper goes flat.", "Letting the point cool in the forge and burning it.", "Folding material over itself, making a cold shut."]
+    },
+    {
+      "id": "bending-scrolls", "name": "Bending, Twisting & Scrolls", "tier": 2, "requires": ["drawing-out"], "hours": 8,
+      "summary": "Shape steel into curves and decorative forms using the horn, scroll tongs and bending forks.",
+      "steps": ["Bend a hot bar over the anvil horn in stages, hammering on the outside of the curve to control the radius.", "Make a scroll by forging a flat taper, then curling it into a spiral over the horn or a scroll jig.", "Twist a square bar by heating a section evenly, then turning it with a wrench or tongs while the ends are held.", "Quench and check, making sure the shape is symmetrical before cooling."],
+      "drills": ["Forge 5 scrolls to matching diameters within 3 mm.", "Twist a 15 cm section of 10 mm square bar to exactly 4 full turns."],
+      "mastery": "You can forge a pair of matching scrolls and a twist with even pitch, in 4 heats or fewer each.",
+      "mistakes": ["Bending a cold section, which makes it kink.", "Twisting an unevenly heated bar so the pitch varies.", "Closing the scroll too tight to open again.", "Ignoring the second side, so scrolls do not match."]
+    },
+    {
+      "id": "upsetting-punching", "name": "Upsetting, Punching & Drifting", "tier": 2, "requires": ["drawing-out"], "hours": 8,
+      "summary": "Thicken stock and make holes in hot steel without drilling, essential for hooks, hinges and tool eyes.",
+      "steps": ["Upset the end of a bar by heating it to yellow and hammering it end-on against the anvil face, keeping it straight.", "Punch a hole using a slitting punch or round punch, driving from one side until the metal shows dark, then flipping over.", "Open the hole with a drift, a tapered tool, until it matches the shape you need.", "Dress the punched face flat, and wipe the punch in oil or water between heats to stop it overheating."],
+      "drills": ["Upset 5 bars by 50 percent of their original thickness, with the end square.", "Punch and drift 5 holes of 8 mm in 6 mm flat bar, spaced 25 mm from the end."],
+      "mastery": "You can punch a clean, round hole in 6 mm flat stock and upset a bar end by half again without bending it.",
+      "mistakes": ["Upsetting too long a section so it bends.", "Punching through the anvil face and ruining the punch.", "Not cooling the punch, so it softens.", "Hitting off-centre and drifting the hole sideways."]
+    },
+    {
+      "id": "making-hooks", "name": "First Projects: Hooks & Hangers", "tier": 2, "requires": ["bending-scrolls", "upsetting-punching"], "hours": 8,
+      "summary": "Combine your basic moves into a useful object, practising planning and sequencing over several heats.",
+      "steps": ["Forge a coat hook: draw a taper on one end, flatten and punch a mounting hole on the other, then scroll the point.", "Plan the heat sequence before you start, and write down the order of the operations.", "Wire-brush the cold hook and finish with beeswax or oil while still warm.", "Make a matching set of 4 to practise consistency."],
+      "drills": ["Make 4 hooks within 5 mm of each other in length and curve.", "Forge a hook in 5 heats or fewer, then try to do it in 4."],
+      "mastery": "You can make a set of 4 matching, finished hooks, each fit for a load of several kilos, in one afternoon.",
+      "mistakes": ["Forgetting to plan the order of operations.", "Making the hook out of too thin a bar.", "Leaving the mounting hole too close to the edge.", "Finishing a hook while it is cold, so the wax does not bond."]
+    },
+    {
+      "id": "forge-welding", "name": "Forge Welding", "tier": 3, "requires": ["upsetting-punching", "making-hooks"], "hours": 12,
+      "summary": "Join two pieces of steel in the fire at welding heat, a classic skill that underpins chain, tools and pattern welding.",
+      "steps": ["Scarf the ends of both pieces to a shallow wedge, then upset them slightly so they stay thick after the weld.", "Heat in a clean, reducing fire with flux (borax or a commercial flux) added at bright orange, to a bright yellow-white sparkle.", "Bring the pieces together quickly with the scarfs overlapping, and tap lightly at first, then harder.", "Return to the fire for a second weld heat, and dress the joint to the original size."],
+      "drills": ["Make 10 test welds and bend each one in a vice to check for failure.", "Weld a link of chain and compare it to a bought link for strength."],
+      "mastery": "You can forge weld two bars so that the joint survives a bend test over the anvil with no visible seam or opening.",
+      "mistakes": ["Welding at too low a heat, giving a cold weld that fails.", "Skipping the flux, so scale gets in the joint.", "Hitting too hard on the first blow and pushing the pieces apart.", "Overheating until the steel burns and sparkles wildly."]
+    },
+    {
+      "id": "heat-treating", "name": "Heat Treating & Tempering", "tier": 3, "requires": ["fire-management", "making-hooks"], "hours": 10,
+      "summary": "Harden and temper high-carbon steel so tools hold an edge without shattering, using colour, a magnet and quenchant.",
+      "steps": ["Identify your steel: 1050, 1084 or 5160 for knives and springs, and 1095 or W1 for tools, and read its data sheet.", "Normalise three times, then heat to non-magnetic temperature (about 800 degrees Celsius) and quench in warm oil, never water, for oil-hardening steels.", "Temper straight away in a kitchen oven at 200 degrees Celsius for 2 hours, twice, checking with a file test for hardness.", "Wear a face shield and keep a lid ready in case the quench oil flashes."],
+      "drills": ["Harden and temper 5 test strips and snap-test them to see the fine grain.", "Temper 3 strips at different temperatures and note colour and hardness."],
+      "mastery": "You can heat treat a small tool so that it is hard enough to hold an edge but tough enough to survive a flex test without cracking.",
+      "mistakes": ["Quenching in water a steel that needs oil, causing cracks.", "Skipping the temper and leaving the steel brittle.", "Quenching in cold oil with no fire safety.", "Overheating the steel and growing coarse grain."]
+    },
+    {
+      "id": "tool-making", "name": "Making Your Own Tools", "tier": 3, "requires": ["forge-welding", "heat-treating"], "hours": 14,
+      "summary": "Forge the hammers, punches, chisels and tongs you use at the anvil, making your shop self-reliant.",
+      "steps": ["Forge a cold chisel from 1/2 inch tool steel, shape the cutting edge to 60 degrees and heat treat it.", "Make a set of flat-jaw tongs from two pieces of 12 mm mild steel, forging the reins, boss and jaws.", "Forge a punch and drift from tool steel, tempering to a blue-purple colour.", "Rivet the tongs so they pivot smoothly and match the stock you want to hold."],
+      "drills": ["Forge a pair of tongs in two sessions and test them on a 10 mm bar.", "Make a chisel and cut through a 6 mm bar while testing the edge."],
+      "mastery": "You can forge a working pair of tongs and a hardened chisel that cuts mild steel without chipping.",
+      "mistakes": ["Using mild steel for tools that need hardening.", "Riveting the tongs too tight to move.", "Quenching tools without tempering them afterwards.", "Overworking the jaw and thinning it too far."]
+    },
+    {
+      "id": "ornamental-ironwork", "name": "Ornamental Ironwork & Design", "tier": 4, "requires": ["tool-making"], "hours": 25,
+      "summary": "Design and build gates, railings, candle holders and sculptural pieces that combine joinery, decoration and structure.",
+      "steps": ["Draw the piece full size on a board or paper and build a jig of nails or clamps to hold parts in place.", "Forge leaves, tendrils and collars, then join them with hot rivets, collars and tenons rather than welding alone.", "Plan for load: a gate hinge or railing must carry weight, so use sections and joints sized to the job.", "Finish by wire brushing, then apply black wax, oil or paint to protect against rust."],
+      "drills": ["Build a 60 cm candle stand with at least 3 scrolls, 2 collars and 1 forged leaf.", "Draw 3 designs for a small gate and test the joint plan on a model."],
+      "mastery": "You can design and complete a structural ornamental piece, such as a garden gate panel, with sound joints and a durable finish.",
+      "mistakes": ["Designing details that cannot be forged.", "Welding where a mechanical joint would be stronger.", "Skipping a full-size drawing and getting proportions wrong.", "Leaving bare steel outdoors without a coating."]
+    },
+    {
+      "id": "damascus-pattern", "name": "Pattern Welding & Advanced Billets", "tier": 4, "requires": ["tool-making", "forge-welding"], "hours": 30,
+      "summary": "Weld layered stacks of different steels into billets that show a pattern when etched, an advanced skill needing excellent fire control.",
+      "steps": ["Stack alternating layers of 1084 and 15N20 steel, clean the faces, tack weld the edges and attach a handle.", "Flux and forge weld the billet at yellow heat, drawing it out then folding, cutting and restacking to double the layer count.", "Grind and heat treat the finished blade, then etch it in ferric chloride to reveal the pattern.", "Neutralise the acid with baking soda and rinse thoroughly, wearing gloves and eye protection."],
+      "drills": ["Weld a 20-layer billet and cut it open to check for delaminations.", "Make a twist pattern from a 6-layer bar and etch a test piece."],
+      "mastery": "You can forge weld a pattern billet of at least 100 layers with no flaws, and produce a blade that shows crisp pattern after etching.",
+      "mistakes": ["Welding without cleaning the layers, which traps scale.", "Using steels that heat treat differently.", "Breathing flux fumes in an enclosed space.", "Etching without gloves and neutralising the acid."]
+    },
+    {
+      "id": "teaching-and-guild", "name": "Teaching & Commission Work", "tier": 5, "requires": ["ornamental-ironwork", "damascus-pattern"], "hours": 40,
+      "summary": "Share the craft through safe instruction and take on commissions, dealing with clients, quotes and deadlines.",
+      "steps": ["Run a beginner day course with no more than 4 learners per forge, a safety briefing and a finished project each.", "Join a blacksmith guild or association, which offers courses, insurance guidance and access to skilled mentors.", "Quote jobs by material, hours, finishing and shop costs, and agree the design in writing before starting.", "Check what insurance, permits and fire-safety rules apply to a commercial forge or to working at a client's site."],
+      "drills": ["Teach two friends to forge a hook from start to finish and note every point they struggled with.", "Write quotes for 3 sample projects and compare them with local makers' prices."],
+      "mastery": "You can run a safe beginner forging session, and complete a paid commission on time and to the agreed design.",
+      "mistakes": ["Teaching without insurance or a safety briefing.", "Quoting only for materials and not your time.", "Starting commissions without a signed design.", "Overcrowding the forge area with learners."]
+    },
+    {
+      "id": "master-showpiece", "name": "Master Showpiece & Exhibition", "tier": 5, "requires": ["ornamental-ironwork", "damascus-pattern"], "hours": 60,
+      "summary": "Complete a major original work to a standard that stands up at a guild exhibition or professional show, demonstrating the full range of your skills.",
+      "steps": ["Design a complex piece, such as a gate, a sculptural form or a set of fine tools, and document the plan in drawings.", "Combine forging, forge welding, heat treatment and joinery in one work, recording the process with photographs.", "Seek critique from experienced smiths, and refine joints, finish and proportion before final assembly.", "Enter an exhibition or a guild jury and prepare a short talk on the design and techniques."],
+      "drills": ["Complete a scale model of the showpiece and test the joinery before building full size.", "Photograph every stage of one project and write a 300-word process note."],
+      "mastery": "You can complete and exhibit an original, technically complex work that passes critique by experienced smiths.",
+      "mistakes": ["Choosing a project that is too large to finish.", "Ignoring feedback from experienced makers.", "Weak joints hidden behind decoration.", "Skipping documentation, so you cannot repeat or explain the work."]
+    }
+  ]
+}

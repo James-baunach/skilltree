@@ -1,0 +1,157 @@
+{
+  "hobby": "web-design",
+  "nodes": [
+    {
+      "id": "how-the-web-works", "name": "How Websites Work", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand what happens between typing an address and seeing a page, so your design choices fit how the web actually delivers content.",
+      "steps": ["Learn the parts: a domain name, hosting, the browser, and the three languages HTML, CSS and JavaScript.", "Open any page and use the browser's 'view source' and developer tools to see the HTML and styles behind what you see.", "Compare a static page with a page built from a template or builder, and note what each makes easy.", "Register a free hosting account or local folder where you can put your own first page."],
+      "drills": ["Inspect three sites and list the fonts, colours and layout approach each one uses.", "Use developer tools to change a headline's text and colour on a live page, then reload to see it reset."],
+      "mastery": "You can explain in your own words what HTML, CSS, hosting and a domain each do, and show them on a live site.",
+      "mistakes": ["Thinking design and code are separate worlds.", "Skipping developer tools, the best free teacher.", "Buying hosting before you know what you need.", "Copying a whole site rather than studying its structure."]
+    },
+    {
+      "id": "html-structure", "name": "HTML Structure & Semantics", "tier": 1, "requires": ["how-the-web-works"], "hours": 6,
+      "summary": "HTML gives a page its meaning and structure. Using the right elements helps readers, search engines and screen readers.",
+      "steps": ["Write a page with a doctype, head, title and body, and use heading levels h1 to h3 in order, with one h1.", "Use semantic elements such as header, nav, main, section, article and footer instead of generic divs.", "Add links, images with alt text, lists and a simple table, and validate the page with the W3C validator.", "Build a complete one-page personal profile using only HTML, with no styling."],
+      "drills": ["Mark up a magazine article with headings, a list, an image and a pull quote in 20 minutes.", "Run the validator on three pages and fix every error."],
+      "mastery": "You can write a valid, semantic HTML page with correct heading order and alt text, without copying from a template.",
+      "mistakes": ["Choosing headings by size rather than meaning.", "Leaving alt text empty on meaningful images.", "Using tables for layout.", "Nesting block elements inside inline ones."]
+    },
+    {
+      "id": "css-basics", "name": "CSS Basics: Selectors & the Box Model", "tier": 1, "requires": ["html-structure"], "hours": 8,
+      "summary": "CSS controls how a page looks. Selectors, specificity and the box model are the core ideas that everything else builds on.",
+      "steps": ["Link an external stylesheet and style elements using type, class and id selectors.", "Learn the box model: content, padding, border and margin, and set box-sizing to border-box.", "Understand the cascade, inheritance and specificity so you can predict which rule wins.", "Style your HTML profile page with colours, spacing, fonts and a simple border treatment."],
+      "drills": ["Recreate a simple card with a border, padding and shadow from a screenshot, pixel by pixel.", "Fix three pages where a rule is being overridden, using the browser's computed styles panel."],
+      "mastery": "You can style a page from scratch with an external stylesheet, and explain why each conflicting rule wins or loses.",
+      "mistakes": ["Fighting specificity with !important.", "Using ids for styling instead of classes.", "Forgetting that padding adds to width without border-box.", "Writing styles inline everywhere."]
+    },
+    {
+      "id": "layout-principles", "name": "Visual Hierarchy & Layout Principles", "tier": 1, "requires": ["how-the-web-works"], "hours": 5,
+      "summary": "Good design guides the eye. Hierarchy, alignment, contrast, proximity and white space turn a pile of content into a clear page.",
+      "steps": ["Study the principles of contrast, repetition, alignment and proximity, then find each in three sites you admire.", "Squint at a page or blur it to see what stands out first, and check that it is the main message.", "Sketch three wireframes for one page on paper, with different focal points, before opening any software.", "Use a consistent spacing scale, such as multiples of 8 pixels, for every gap."],
+      "drills": ["Redesign a cluttered flyer into a clear layout using only black, white and one accent colour.", "Do the squint test on five sites and write which element dominates each."],
+      "mastery": "You can show three wireframes for one page and justify the focal point and reading order of each.",
+      "mistakes": ["Making everything bold so nothing stands out.", "Filling every gap with content.", "Centring all text by default.", "Using random spacing values."]
+    },
+    {
+      "id": "colour-type", "name": "Colour & Typography", "tier": 2, "requires": ["css-basics", "layout-principles"], "hours": 8,
+      "summary": "Colour palettes and type choices set the mood and make text readable. A few good decisions here lift an entire design.",
+      "steps": ["Build a palette with one main colour, one accent and a set of neutrals, and check text contrast meets a ratio of 4.5 to 1.", "Pair at most two typefaces, such as a serif for headings and a sans for body, and set a size scale like 16, 20, 25, 31 pixels.", "Set body text at 16 to 20 pixels with line height 1.4 to 1.6 and line length of 45 to 75 characters.", "Load web fonts carefully, with a fallback stack and font-display swap."],
+      "drills": ["Create three palettes for one brand and test every text and background pair with a contrast checker.", "Set the same article in three font pairings and choose the most readable."],
+      "mastery": "You can present a palette and type scale for a site in which every text pair passes a 4.5 to 1 contrast check.",
+      "mistakes": ["Light grey text on white.", "Using more than two or three typefaces.", "Lines of text that run the full screen width.", "Relying on colour alone to show meaning."]
+    },
+    {
+      "id": "flexbox-grid", "name": "Flexbox & CSS Grid", "tier": 2, "requires": ["css-basics"], "hours": 10,
+      "summary": "Flexbox lays out one dimension, and Grid lays out two. Together they replace the old float and table hacks.",
+      "steps": ["Use flex containers to align a navigation bar, centre a block and space items with justify-content and align-items.", "Build a card layout in CSS Grid with grid-template-columns and gap, and use repeat with auto-fit and minmax for a responsive grid.", "Name grid areas to lay out a page with header, sidebar, content and footer.", "Know when to choose each: flex for rows of items, grid for page-level or two-way layouts."],
+      "drills": ["Build a holy-grail page layout using grid areas and then rebuild it with flexbox only.", "Make a responsive card grid that goes from four columns to one without media queries."],
+      "mastery": "You can build a full page layout in Grid and a navigation bar in Flexbox, from a blank file in under 30 minutes.",
+      "mistakes": ["Using flex for everything, including page layout.", "Forgetting min-width zero on flex children that overflow.", "Fixed pixel widths in grid columns.", "Not using the gap property."]
+    },
+    {
+      "id": "responsive-design", "name": "Responsive & Mobile-First Design", "tier": 2, "requires": ["flexbox-grid"], "hours": 10, "partyTrick": 5,
+      "summary": "Your site must work on a phone, a tablet and a wide monitor. Mobile-first design starts small and adds layout as space allows.",
+      "steps": ["Add the viewport meta tag, and design the small-screen layout first with a single column.", "Use media queries at the points where your content breaks, not at fixed device sizes.", "Use relative units such as rem, percent and clamp, and make images flexible with max-width 100 percent.", "Test in browser device mode and on at least one real phone, including touch target sizes of 44 pixels or more."],
+      "drills": ["Take a fixed-width page and make it work from 320 to 1600 pixels wide with three breakpoints.", "Resize your own page slowly in the browser and note every point where the layout looks wrong."],
+      "mastery": "You have a site that has no horizontal scroll and readable text at 320, 768 and 1440 pixel widths, verified on a real phone.",
+      "mistakes": ["Designing only for your own screen.", "Hiding content on mobile instead of reorganising it.", "Tiny tap targets placed close together.", "Breakpoints based on named devices."]
+    },
+    {
+      "id": "design-tool", "name": "Wireframing & a Design Tool", "tier": 2, "requires": ["layout-principles"], "hours": 8,
+      "summary": "Plan and mock up pages in a design tool such as Figma before you build them, so you can change a layout cheaply.",
+      "steps": ["Learn frames, auto layout, components and constraints in a design tool such as Figma.", "Create a low-fidelity wireframe for each page of a small site, showing content blocks only.", "Turn the wireframes into a high-fidelity mock-up with your colours and type, for desktop and mobile.", "Share a link to a client or friend and gather comments in the tool."],
+      "drills": ["Mock up a three-page website for a made-up cafe in both mobile and desktop frames.", "Build a button component with default, hover and disabled states, and reuse it at least 10 times."],
+      "mastery": "You can deliver a clickable prototype of a three-page site, with reusable components, in a single working session.",
+      "mistakes": ["Going straight to high fidelity before testing the structure.", "Using lorem ipsum for everything.", "Making unique copies instead of components.", "Ignoring the mobile frame."]
+    },
+    {
+      "id": "images-performance", "name": "Images, Icons & Page Speed", "tier": 3, "requires": ["responsive-design"], "hours": 8,
+      "summary": "Heavy images are the main reason pages are slow. Choosing the right format and size keeps your design fast and sharp.",
+      "steps": ["Pick formats: JPEG or WebP for photos, SVG for icons and logos, and PNG only when you need transparency.", "Resize and compress images to the size they are shown at, and use srcset to serve smaller files to smaller screens.", "Lazy-load images below the fold and set width and height to prevent layout shifts.", "Measure with Lighthouse, aiming for a score above 90 on performance and the largest paint under 2.5 seconds."],
+      "drills": ["Reduce a page with 5 MB of images to under 1 MB with no visible loss, and record the Lighthouse score before and after.", "Convert a PNG logo to a clean SVG and inline it."],
+      "mastery": "You can take a slow page and bring its Lighthouse performance score above 90 on mobile by optimising images and fonts.",
+      "mistakes": ["Uploading camera originals.", "Using images of text.", "Missing width and height so the page jumps.", "Lazy-loading the main hero image."]
+    },
+    {
+      "id": "accessibility", "name": "Accessibility (WCAG)", "tier": 3, "requires": ["colour-type", "responsive-design"], "hours": 10,
+      "summary": "An accessible site works for people using screen readers, keyboards, zoom or reduced motion. It is also a legal duty in many places and better design for everyone.",
+      "steps": ["Learn the four WCAG principles: perceivable, operable, understandable and robust, and the AA level targets.", "Test with keyboard only: tab through every link and control, and make sure focus is visible and in a logical order.", "Use labels on form fields, meaningful link text, landmarks and ARIA only where native HTML cannot do the job.", "Test with a screen reader such as NVDA or VoiceOver, and run an automated checker like axe, knowing it finds only part of the issues."],
+      "drills": ["Audit one of your pages against a WCAG AA checklist and fix every failure.", "Complete a contact form using only the keyboard and a screen reader."],
+      "mastery": "You can pass an axe scan with zero issues and complete every task on your site using only a keyboard.",
+      "mistakes": ["Removing the focus outline with no replacement.", "Using 'click here' as link text.", "Adding ARIA that contradicts the HTML.", "Relying on an automated scan alone."]
+    },
+    {
+      "id": "js-interaction", "name": "JavaScript for Interaction", "tier": 3, "requires": ["html-structure", "css-basics"], "hours": 14,
+      "summary": "A little JavaScript adds menus, tabs, form checks and small animations. Designers who can script their own interactions prototype faster.",
+      "steps": ["Select elements with querySelector, add event listeners and toggle classes to show or hide content.", "Build a mobile navigation menu with a button that has aria-expanded updated on each click.", "Validate a form on the client and show clear error messages next to each field.", "Fetch JSON from a public API and render it into cards on the page."],
+      "drills": ["Build an accordion, a tab set and a modal, each in under 40 lines of code and keyboard accessible.", "Write a small script that loads and displays data from a public API with a loading and error state."],
+      "mastery": "You can build a working accessible navigation menu and an API-driven card list from scratch without a library.",
+      "mistakes": ["Reaching for a heavy library for a simple toggle.", "Hiding content with display none so screen readers lose it incorrectly.", "No error state for failed requests.", "Inline onclick attributes everywhere."]
+    },
+    {
+      "id": "design-system", "name": "Design Systems & Tokens", "tier": 3, "requires": ["design-tool", "flexbox-grid"], "hours": 10,
+      "summary": "A design system is a set of reusable decisions: colours, spacing, type and components. It keeps big sites consistent and quick to change.",
+      "steps": ["Define tokens for colour, spacing, radius and type as CSS custom properties on the root element.", "Build a small component library with buttons, inputs, cards and alerts, each with documented states.", "Name things by purpose, such as color-text-muted, rather than by value, so a theme change is easy.", "Add a dark mode by switching tokens with prefers-color-scheme."],
+      "drills": ["Convert a site with hard-coded colours into one that uses a single token file, and change the whole look by editing 6 values.", "Document five components on a one-page style guide."],
+      "mastery": "You can re-theme a whole site, including a dark mode, by changing only token values.",
+      "mistakes": ["Naming tokens by colour, such as blue-500 used for errors.", "Building components with no hover or focus state.", "Too many near-identical variants.", "Never writing the rules down."]
+    },
+    {
+      "id": "cms-builders", "name": "Builders & Content Management", "tier": 3, "requires": ["design-tool", "responsive-design"], "hours": 10,
+      "summary": "Many clients need a site they can edit themselves. Learning a website builder and a CMS lets you deliver real sites quickly.",
+      "steps": ["Build a small site on a visual builder, and compare its output and limits with hand-written code.", "Set up a CMS such as WordPress with a theme, then customise styles with a child theme or the site editor.", "Create custom content types and templates so a client can update pages without breaking the design.", "Install only needed plugins, keep them updated and set up regular backups."],
+      "drills": ["Build the same three-page site once on a builder and once as hand-written static pages, then compare load time and flexibility.", "Set up a CMS site with a custom post type and hand it to a friend to edit."],
+      "mastery": "You can launch a CMS-based site that a non-technical person can update without help, with backups configured.",
+      "mistakes": ["Installing dozens of plugins.", "Editing a theme directly so updates erase it.", "Skipping backups before upgrades.", "Giving clients admin rights they do not need."]
+    },
+    {
+      "id": "ux-research", "name": "UX Research & Usability Testing", "tier": 4, "requires": ["design-system", "accessibility"], "hours": 14,
+      "summary": "Real users reveal what you cannot see. Testing with five people finds most major problems before a launch.",
+      "steps": ["Write user goals and tasks, such as 'find the opening hours and book a table', before any testing.", "Run moderated tests with five people, asking them to think aloud, and note where they hesitate or fail.", "Use tools such as card sorting for navigation labels and tree testing to check findability.", "Prioritise findings by severity and frequency, make changes, and re-test the same tasks."],
+      "drills": ["Test one of your sites with five people on three tasks and write a one-page findings report with the top three fixes.", "Run an open card sort with 8 participants to rework a menu."],
+      "mastery": "You have run a five-person usability test, shipped the top fixes and shown an improved task success rate in a second round.",
+      "mistakes": ["Asking leading questions.", "Testing only friends who know the site.", "Fixing every comment equally.", "Explaining the interface during the test."]
+    },
+    {
+      "id": "frameworks-tooling", "name": "Modern Tooling & Front-End Workflow", "tier": 4, "requires": ["js-interaction", "design-system"], "hours": 16,
+      "summary": "Version control, build tools and component frameworks are how professional teams ship sites. Knowing them lets you work with developers on equal terms.",
+      "steps": ["Use Git to commit your changes, branch for experiments and publish to a host with continuous deployment.", "Use a static site generator or a component framework to build reusable layouts and share partials.", "Add a CSS approach such as utility classes or CSS modules, and know the trade-offs of each.", "Set up linting and a formatter, and run Lighthouse and axe checks automatically on each build."],
+      "drills": ["Deploy a site from a Git repository so that every push to main updates the live version.", "Rebuild a five-page static site with a shared layout and component partials."],
+      "mastery": "You can ship a multi-page site through a Git-based pipeline that runs accessibility and performance checks on every push.",
+      "mistakes": ["Committing secrets or large images.", "Adopting a framework before the project needs one.", "Skipping branches and working on main.", "Ignoring build output size."]
+    },
+    {
+      "id": "motion-microinteractions", "name": "Motion & Microinteractions", "tier": 4, "requires": ["js-interaction", "accessibility"], "hours": 12, "partyTrick": 10,
+      "summary": "Purposeful motion shows relationships and feedback. Done well it feels polished, done badly it distracts or makes people ill.",
+      "steps": ["Use CSS transitions for hover and focus feedback, with durations of 150 to 300 milliseconds and ease-out curves.", "Animate only transform and opacity for smooth, hardware-accelerated results.", "Honour prefers-reduced-motion by turning off or simplifying movement for users who ask.", "Build a scroll-triggered reveal and a loading skeleton, and test frame rate in the performance panel."],
+      "drills": ["Add feedback motion to five controls and then remove any that do not help the user.", "Build one scroll reveal that is disabled with reduced motion on."],
+      "mastery": "You can add motion to a page that holds 60 frames per second and falls back cleanly with reduced motion enabled.",
+      "mistakes": ["Animating width or top, which causes jank.", "Long, slow transitions that block the user.", "Ignoring reduced-motion preferences.", "Using motion with no purpose."]
+    },
+    {
+      "id": "seo-analytics", "name": "SEO, Analytics & Conversion", "tier": 4, "requires": ["images-performance", "cms-builders"], "hours": 12,
+      "summary": "A beautiful site that nobody finds or uses fails its purpose. Search basics and measurement show whether the design works.",
+      "steps": ["Write unique titles and meta descriptions, and use headings, clean URLs and structured data where it fits.", "Submit a sitemap in a search console, and fix any crawl or mobile usability errors.", "Set up privacy-friendly analytics with clear goals such as form submissions or sign-ups.", "Run an A/B test on a single change, like a button label, with enough visits to trust the result."],
+      "drills": ["Audit a five-page site for titles, descriptions, headings and broken links, and fix every issue.", "Define three conversion goals for a site and track them for two weeks."],
+      "mastery": "You can show a before and after report for a site where your changes improved a measured goal such as sign-ups or search clicks.",
+      "mistakes": ["Stuffing keywords.", "Tracking visitors without a privacy notice or consent where required.", "Ending a test after one day.", "Duplicate titles across pages."]
+    },
+    {
+      "id": "client-business", "name": "Client Work & Project Delivery", "tier": 5, "requires": ["ux-research", "seo-analytics", "frameworks-tooling"], "hours": 40,
+      "summary": "Deliver sites for real clients: scope, price, contract, build, launch and support, without burning out or going over budget.",
+      "steps": ["Run a discovery call and write a brief with goals, audience, pages, features and what is out of scope.", "Quote by project or by value, with a written contract that states revisions, payment dates and who owns the work.", "Present designs in stages, with a limit on revision rounds, and get written sign-off before building.", "Launch with a checklist covering redirects, backups, forms, analytics, accessibility and a handover guide, then offer a care plan."],
+      "drills": ["Write a one-page scope and quote for a small business website, with exclusions listed.", "Run a mock launch using a checklist of 30 items on one of your sites."],
+      "mastery": "You have delivered at least three paid or volunteer sites, each with a signed scope, a launch checklist and a happy client reference.",
+      "mistakes": ["Starting without a written scope.", "Unlimited revisions.", "Not owning the right to show the work.", "Forgetting domain and hosting ownership for the client."]
+    },
+    {
+      "id": "portfolio-teaching", "name": "Portfolio, Case Studies & Mentoring", "tier": 5, "requires": ["client-business", "motion-microinteractions"], "hours": 30,
+      "summary": "A strong portfolio tells the story of your decisions, not only the finished look. Teaching others sharpens your own process.",
+      "steps": ["Choose three to five projects, and for each write a case study covering the problem, your role, the process and measured results.", "Build the portfolio site itself to the standard you teach: fast, accessible and distinctive.", "Publish a tutorial or give a talk on one technique, with working code or files to share.", "Mentor a beginner through their first site, giving written design feedback each week."],
+      "drills": ["Write one 600-word case study with before and after screens and one metric.", "Review a beginner's site against a checklist of ten points and deliver written notes."],
+      "mastery": "You have a live portfolio with at least three case studies, and have published a tutorial or mentored someone through a launched site.",
+      "mistakes": ["Showing screens with no story.", "Including every project ever made.", "A portfolio site that scores poorly on its own checks.", "Not asking permission to show client work."]
+    }
+  ]
+}

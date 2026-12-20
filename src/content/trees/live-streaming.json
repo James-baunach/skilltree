@@ -1,0 +1,181 @@
+{
+  "hobby": "live-streaming",
+  "nodes": [
+    {
+      "id": "platform-account-setup", "name": "Platform and Account Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Pick a platform such as Twitch, YouTube or Kick and set up a secure channel. Getting the basics right avoids lockouts and bans later.",
+      "steps": ["Compare Twitch, YouTube Live and Kick on audience type, discovery, monetisation rules and the content they suit before you commit.", "Create the channel, then turn on two-factor authentication and store your stream key somewhere private, never in a screenshot.", "Read the community guidelines and music policy of your chosen platform so you know what gets clips muted or channels struck.", "Fill in your profile, channel name, avatar and a short about panel that says what you stream and when."],
+      "drills": ["Write a two-sentence channel pitch and check that your name, avatar and about text all say the same thing.", "Find three small streamers in your niche and note their schedule, title style and category tags."],
+      "mastery": "You can show a channel with two-factor login on, a finished profile and a written list of the platform rules that affect your content.",
+      "mistakes": ["Leaking the stream key on screen or in a chat message.", "Choosing a channel name that is hard to spell or say aloud.", "Skipping the music and copyright rules until a VOD is muted."]
+    },
+    {
+      "id": "obs-first-scene", "name": "Your First OBS Scene", "tier": 1, "requires": ["platform-account-setup"], "hours": 3,
+      "summary": "OBS Studio is the free standard tool for composing a stream. Learning scenes and sources is the foundation of every later layout.",
+      "steps": ["Install OBS Studio and run the auto-configuration wizard, then check Settings, Video for a 1920x1080 canvas and 30 or 60 fps.", "Create a scene and add a Game Capture or Display Capture source, then resize it by dragging the red handles.", "Add your webcam as a Video Capture Device source and crop it with Alt-drag so it sits in a corner.", "Use Start Recording for a test and watch the file back before you ever go live."],
+      "drills": ["Build one scene with game capture, webcam and a text label, and record a 2 minute test clip.", "Duplicate that scene, rearrange it for a talk-only layout, and switch between the two ten times."],
+      "mastery": "You can build a two-scene setup from scratch in under 10 minutes and record a clean test file with no black screens.",
+      "mistakes": ["Using Display Capture when Game Capture would avoid showing notifications.", "Leaving the canvas at a different size from the output so everything looks blurry.", "Stretching sources unevenly and distorting the webcam."]
+    },
+    {
+      "id": "audio-basics", "name": "Microphone and Audio Basics", "tier": 1, "requires": ["obs-first-scene"], "hours": 4,
+      "summary": "Viewers forgive average video but leave over bad audio. A well placed mic and sensible levels do most of the work.",
+      "steps": ["Place the microphone two to three fingers from your mouth, slightly off axis, and use a pop filter or foam cover if you have one.", "In the OBS Audio Mixer, speak at normal volume and aim for the meter peaking in the yellow zone, never the red.", "Add Noise Suppression and a Compressor filter on the mic source, starting with the default settings and adjusting by ear.", "Record a minute of speech with game sound playing and listen on headphones for hiss, echo and balance."],
+      "drills": ["Record the same 30 second read at three mic distances and pick the clearest one.", "Play a game for 5 minutes while talking and keep your voice clearly louder than the game sound throughout."],
+      "mastery": "You can record 2 minutes of commentary over game audio with your voice peaking in yellow and no clipping or audible room hiss.",
+      "mistakes": ["Sitting too far from the mic so the room echoes.", "Letting the level hit red and distort on every laugh.", "Monitoring through speakers, which causes feedback and echo."]
+    },
+    {
+      "id": "first-stream-checklist", "name": "Going Live the First Time", "tier": 1, "requires": ["audio-basics"], "hours": 3,
+      "summary": "A short, low pressure first broadcast teaches you the whole pipeline: stream key, title, category and chat. Aim to finish it, not to impress anyone.",
+      "steps": ["Paste your stream key into OBS under Settings, Stream, and set bitrate to about 4500 to 6000 kbps for 1080p on Twitch.", "Write a plain title and pick the correct category or game tag before you press Start Streaming.", "Open your chat in a second window or dock so you can see and answer messages while you play.", "Stream for 30 to 60 minutes, then end properly and watch part of the VOD to spot problems."],
+      "drills": ["Run one unlisted or private test stream and verify video, game audio and mic all reach the platform.", "Go live for 45 minutes and say hello aloud to every chat message, even if only your friend is there."],
+      "mastery": "You can go live, run a 45 minute stream with working audio and video, and end it cleanly without dropped-frame warnings.",
+      "mistakes": ["Setting a bitrate above your upload speed and dropping frames.", "Forgetting to check the mic is unmuted in the mixer.", "Ending the stream by closing OBS instead of pressing Stop Streaming."]
+    },
+    {
+      "id": "stream-safety-privacy", "name": "Privacy and Stream Safety", "tier": 1, "requires": ["platform-account-setup"], "hours": 2,
+      "summary": "Live video can leak your address, messages and passwords in one frame. Good habits protect you from doxxing and swatting.",
+      "steps": ["Turn off OS notifications and use Do Not Disturb or Focus mode before every broadcast.", "Check that no mail, address, door number, maps or personal documents are visible in webcam or window captures.", "Set a stream delay of 10 to 30 seconds in OBS if you play competitive games where stream sniping is a risk.", "Hide sensitive windows by capturing a single application rather than the whole desktop whenever you can."],
+      "drills": ["Sweep your webcam background and remove or cover anything that shows a name, address or school or work logo.", "Start a test recording and trigger a fake notification to confirm it does not appear in the capture."],
+      "mastery": "You can show a pre-stream checklist you run every time, covering notifications, background, windows and delay, with no private data visible in a test recording.",
+      "mistakes": ["Opening a browser tab with saved passwords while capturing the display.", "Showing a delivery label or street view on camera.", "Believing nobody is watching a small stream."]
+    },
+    {
+      "id": "scene-switching", "name": "Scenes, Transitions and Hotkeys", "tier": 2, "requires": ["first-stream-checklist"], "hours": 6,
+      "summary": "A stream feels professional when it moves between a starting screen, the main show and a break screen without fumbling. Hotkeys keep your hands on the game.",
+      "steps": ["Create Starting Soon, Main, Be Right Back and Ending scenes, each with a clear text or image so viewers know what is happening.", "Set a Fade or Stinger transition of about 300 milliseconds in the Scene Transitions dock.", "Assign hotkeys under Settings, Hotkeys for each scene, mute and Start Recording, using keys that do not clash with your game.", "Add a looping music or countdown source to the Starting Soon scene with a Media Source set to loop."],
+      "drills": ["Run a full dry-run broadcast from Starting Soon to Ending using only hotkeys, twice in a row.", "Switch scenes 20 times mid-game and note any missed or accidental press."],
+      "mastery": "You can run a 60 minute show through four scenes using hotkeys only, without once looking at the OBS window.",
+      "mistakes": ["Choosing hotkeys that fire inside the game.", "Leaving the mic live on the BRB scene.", "Using long flashy transitions that hide content."]
+    },
+    {
+      "id": "overlays-alerts", "name": "Overlays and Alerts", "tier": 2, "requires": ["scene-switching"], "hours": 6,
+      "summary": "Overlays and alerts show new followers, subs and chat in a way viewers can see. Used lightly, they make a channel feel alive without drowning the content.",
+      "steps": ["Use a browser source in OBS for an alert widget from StreamElements or Streamlabs and set its width and height to 1920x1080.", "Design or download a simple overlay in a canvas tool such as Canva, keeping the game area clear of clutter.", "Add a chat box browser source with a readable font and a transparent or semi-dark background.", "Test every alert with the platform's test button and adjust volume so alerts never drown your voice."],
+      "drills": ["Trigger each alert type five times and time how long the animation blocks the screen; trim any above 6 seconds.", "Check your layout at phone size by viewing your own stream in the mobile app for 5 minutes."],
+      "mastery": "You can show a layout where follower, sub and chat elements all work, text stays readable on a phone, and alerts last under 6 seconds.",
+      "mistakes": ["Covering the game with large panels.", "Setting alert sounds louder than your voice.", "Using tiny fonts that vanish on a phone screen."]
+    },
+    {
+      "id": "chat-moderation", "name": "Chat and Moderation", "tier": 2, "requires": ["first-stream-checklist", "stream-safety-privacy"], "hours": 6,
+      "summary": "A friendly chat is the product. Clear rules, trusted moderators and tools like AutoMod keep it welcoming as it grows.",
+      "steps": ["Write three to five short chat rules and post them in your panels and a pinned message or a !rules command.", "Switch on the platform's AutoMod or blocked terms list at a level that suits your audience.", "Invite one or two trusted regulars as moderators and agree when to timeout, when to ban and when to just ignore.", "Add simple commands such as !schedule, !discord and !socials with a bot like Nightbot or Streamlabs Chatbot."],
+      "drills": ["Write a one-paragraph moderation guide with three example situations and the action for each.", "Read chat out loud for a full 30 minute stream, responding to at least one message every two minutes."],
+      "mastery": "You can show written rules, a working bot with at least three commands and a moderator plan that handles a test spam raid.",
+      "mistakes": ["Arguing with trolls on stream instead of timing them out.", "Having no moderators during a raid.", "Making rules so long that nobody reads them."]
+    },
+    {
+      "id": "engaging-commentary", "name": "Engaging Commentary", "tier": 2, "requires": ["first-stream-checklist"], "hours": 8,
+      "summary": "Talking continuously and naturally is the hardest streamer skill. You narrate thoughts, react to chat and keep energy even when nobody is typing.",
+      "steps": ["Narrate your decisions as you make them, saying what you see, what you plan and why, rather than only reacting after the fact.", "Prepare three or four topics or questions to ask chat during quiet stretches in a session.", "Record a stream, then watch it back at 1.5x speed and count silences longer than ten seconds.", "Practise reading chat names aloud and answering the question before moving on to the next message."],
+      "drills": ["Do a 20 minute solo session where you speak the whole time, then count dead-air gaps in the recording.", "Ask chat one open question every ten minutes for an hour and note which ones draw replies."],
+      "mastery": "You can run a 60 minute stream with fewer than five silent gaps over ten seconds, even with an empty chat.",
+      "mistakes": ["Going silent while concentrating.", "Reading every message verbatim without answering it.", "Apologising for a small audience instead of talking to whoever is there."]
+    },
+    {
+      "id": "schedule-consistency", "name": "Schedule and Titles", "tier": 2, "requires": ["platform-account-setup", "first-stream-checklist"], "hours": 4,
+      "summary": "Viewers come back to what they can predict. A fixed schedule and clear titles help both regulars and platform discovery.",
+      "steps": ["Pick two or three fixed slots a week that you can honestly keep, and publish them on your schedule panel.", "Write titles that name the activity and hook, such as the game and a goal, rather than vague words like 'chill stream'.", "Choose accurate tags and categories so the right viewers find you and nobody feels misled.", "Announce each stream on one social channel 30 minutes before you go live."],
+      "drills": ["Hold your schedule for four weeks and track start time against plan in a simple log.", "Write ten title variants for one game and pick the three that are most specific."],
+      "mastery": "You can show four consecutive weeks of streams starting within 10 minutes of the posted time.",
+      "mistakes": ["Streaming at random hours so regulars never catch you.", "Using clickbait titles that disappoint.", "Promising a daily schedule you cannot sustain."]
+    },
+    {
+      "id": "encoding-bitrate", "name": "Encoding and Bitrate Tuning", "tier": 3, "requires": ["scene-switching"], "hours": 8,
+      "summary": "Encoder choice and bitrate decide how sharp your stream looks and whether it stays smooth. Understanding them lets you fix stutter instead of guessing.",
+      "steps": ["Run a speed test, then set your bitrate to no more than 70 percent of your upload speed to leave headroom.", "Choose NVENC or AMF hardware encoding to spare the CPU, or x264 on a fast preset if your processor can spare it.", "Use CBR rate control with a keyframe interval of 2 seconds, which most platforms require.", "Open Stats in OBS during a stream and watch for dropped frames, skipped frames and encoder overload."],
+      "drills": ["Run three 10 minute test streams at different bitrates and compare dropped frames in the OBS Stats panel.", "Record a fast-motion game scene with NVENC and x264 and compare sharpness frame by frame."],
+      "mastery": "You can stream 60 minutes at your chosen settings with under 0.5 percent dropped frames and no encoder overload warnings.",
+      "mistakes": ["Setting the bitrate equal to your full upload speed.", "Using VBR on platforms that expect CBR.", "Running both a game and x264 encoding on an overloaded CPU."]
+    },
+    {
+      "id": "lighting-camera", "name": "Camera and Lighting", "tier": 3, "requires": ["obs-first-scene"], "hours": 6,
+      "summary": "A webcam with good light looks far better than an expensive camera in a dim room. Light placement and background make you look polished.",
+      "steps": ["Place a soft light source such as a key light or window slightly to one side and above eye level, facing you.", "Add a dimmer fill or a bounce card on the opposite side to soften shadows on your face.", "Lock exposure, white balance and focus in the camera settings so it stops hunting during the stream.", "Frame yourself with eyes about a third from the top and keep your background tidy with a subtle practical light."],
+      "drills": ["Take five test frames at different light angles and choose the one with the softest shadows.", "Record 2 minutes with auto exposure and 2 with manual lock, then compare flicker."],
+      "mastery": "You can show a webcam image with even skin tones, locked exposure and no flicker across a 30 minute test.",
+      "mistakes": ["Sitting with a bright window behind you.", "Leaving auto exposure on so brightness pulses.", "Placing the camera below chin level."]
+    },
+    {
+      "id": "audio-processing", "name": "Voice Processing and Mixing", "tier": 3, "requires": ["audio-basics", "scene-switching"], "hours": 8,
+      "summary": "A proper filter chain makes a voice clear and consistent. Separate audio tracks and balanced sources let you mix live and fix things in post.",
+      "steps": ["Build a mic filter chain in order: noise gate, noise suppression, EQ, compressor and then a limiter.", "Cut low rumble with a high-pass filter around 80 Hz, and tame harsh sibilance with a gentle dip near 6 kHz.", "Route game, music and mic to separate tracks under Advanced Audio Properties so you can edit them later.", "Use a virtual mixer or per-source volume to keep music about 15 decibels below your voice."],
+      "drills": ["Record a 1 minute read with and without your chain, then A/B them on headphones and in a phone speaker.", "Check your levels meter during a loud laugh and adjust the limiter until peaks stay under minus 3 dB."],
+      "mastery": "You can deliver a recording where voice sits near minus 12 dB average, peaks stay below minus 3 dB and the gate does not clip words.",
+      "mistakes": ["Setting the gate so tight that word starts are cut off.", "Stacking compression until your voice sounds crushed.", "Mixing everything to one track so nothing can be fixed later."]
+    },
+    {
+      "id": "multi-source-layouts", "name": "Multi-Source Layouts and Hardware", "tier": 3, "requires": ["overlays-alerts", "encoding-bitrate"], "hours": 8,
+      "summary": "Advanced setups combine console capture, second PCs, multiple cameras and nested scenes. Mastering them opens up IRL, art, music and variety shows.",
+      "steps": ["Add a capture card for console play and set its resolution and fps to match the game output.", "Nest scenes inside other scenes so a single webcam layout can be reused across every scene without rebuilding it.", "Add a second camera or a phone as a webcam and use a scene to cut between angles.", "If CPU load stays high, consider a dedicated streaming PC or the platform's built-in tools, and compare the results."],
+      "drills": ["Build a three camera angle scene set and cut between them ten times with hotkeys.", "Stream a one hour test on your busiest layout and record the CPU and GPU load from the OBS Stats."],
+      "mastery": "You can run a three source layout for 60 minutes with CPU under 70 percent and all feeds in sync.",
+      "mistakes": ["Duplicating a layout per scene instead of nesting it.", "Letting capture card audio drift from the video.", "Adding more sources than the PC can handle."]
+    },
+    {
+      "id": "audience-growth", "name": "Audience Growth and Discovery", "tier": 3, "requires": ["schedule-consistency", "engaging-commentary", "chat-moderation"], "hours": 12,
+      "summary": "Growth comes from being findable and giving a reason to come back. Clips, short videos, collaborations and a clear niche matter more than luck.",
+      "steps": ["Pick a specific angle, such as a game, format or personality, so your channel is easy to describe in one sentence.", "Cut your best moments into vertical clips for YouTube Shorts, TikTok or Reels with a caption and your channel name.", "Join small communities such as Discord servers in your niche and take part honestly before sharing links.", "Review the platform analytics weekly for average viewers, retention and the traffic sources that bring new people."],
+      "drills": ["Publish three clips a week for four weeks and track which one gets the most views.", "Collaborate on a joint stream or raid with two other streamers of similar size."],
+      "mastery": "You can show a month of analytics, a posted clip routine and a written note on which traffic source grew your channel most.",
+      "mistakes": ["Spamming links in other streamers' chats.", "Chasing every trending game and losing a clear identity.", "Judging a stream only by peak viewers instead of retention."]
+    },
+    {
+      "id": "community-building", "name": "Community Building", "tier": 3, "requires": ["audience-growth"], "hours": 10,
+      "summary": "A community lasts when viewers know each other, not just you. Discord, regular events and in-jokes turn an audience into regulars.",
+      "steps": ["Open a Discord server with clear channels, roles and rules, and link it from your panels and chat commands.", "Run a recurring community event such as a viewer game night, a weekly challenge or a movie watch party.", "Welcome new chatters by name, remember what regulars said last time and thank people for raids and subscriptions.", "Choose and train a small moderator team, and give them a private channel for coordination."],
+      "drills": ["Host four weekly viewer game nights and track attendance and return rate.", "Spend one stream giving a shoutout to each of ten regular chatters and recall something personal about each."],
+      "mastery": "You can show a Discord with at least 50 active members, a recurring weekly event and a moderator team that has handled a real incident.",
+      "mistakes": ["Letting the Discord go quiet after the first week.", "Giving a single moderator all the work.", "Treating subscribers as a revenue number rather than people."]
+    },
+    {
+      "id": "tech-troubleshooting", "name": "Live Troubleshooting", "tier": 4, "requires": ["encoding-bitrate", "multi-source-layouts", "audio-processing"], "hours": 12,
+      "summary": "Things fail live: audio drops, frames stall, the internet dies. A prepared streamer diagnoses quickly and keeps the audience informed.",
+      "steps": ["Prepare a backup plan: a spare mic, a mobile hotspot, and a saved OBS profile and scene collection exported to a second drive.", "Learn to read OBS logs and the Stats panel to separate network, encoder and render problems.", "Set up a backup stream or a Reconnect scene so viewers see a message if the source stalls.", "Rehearse failures on purpose: pull the network cable, unplug the mic and time your recovery."],
+      "drills": ["Simulate five failures in a test stream and write down the time to recover each one.", "Export your profile and scene collection, import them on another machine and check that everything loads."],
+      "mastery": "You can recover from a dropped mic, a dropped network and an encoder overload each within 2 minutes, with viewers kept informed.",
+      "mistakes": ["Having no backup of the scene collection.", "Changing settings blindly mid-stream.", "Leaving viewers with no explanation during a failure."]
+    },
+    {
+      "id": "monetisation-business", "name": "Monetisation and Business Basics", "tier": 4, "requires": ["community-building", "audience-growth"], "hours": 12,
+      "summary": "Subscriptions, ads, donations and sponsorships can become income. Handling them honestly and legally keeps the channel and your finances safe.",
+      "steps": ["Learn the partner or affiliate requirements of your platform and track your progress against average viewers and hours.", "Offer clear perks for subscribers and members, and avoid pay-to-win or misleading promises.", "Disclose sponsored content clearly using the platform's paid promotion tool and your local advertising rules such as FTC or ASA guidance.", "Record income and expenses, and learn the tax obligations for self-employment in your country, asking an accountant if unsure."],
+      "drills": ["Draft a one page media kit with your average viewers, demographics and rates.", "Build a monthly income and expense sheet and track it for three months."],
+      "mastery": "You can show a media kit, a clear disclosure routine on every sponsored stream and a financial record for three months.",
+      "mistakes": ["Hiding sponsorships from viewers.", "Ignoring tax on streaming income.", "Chasing donations at the cost of the show."]
+    },
+    {
+      "id": "produced-show-formats", "name": "Produced Show Formats", "tier": 4, "requires": ["multi-source-layouts", "engaging-commentary", "audience-growth"], "hours": 14,
+      "summary": "A planned show with segments, guests and run-of-show feels like television. It lets you stand out from chat-and-play streams.",
+      "steps": ["Plan a rundown with timed segments, such as opener, main content, chat Q and A and a closing, and print it for reference.", "Invite guests with a remote tool such as a VDO.Ninja link or Discord capture, and test their audio before going live.", "Build scenes for solo, guest and screen-share layouts and rehearse the switches with a producer or friend.", "Review every episode with a short written retro covering pacing, audio and what viewers reacted to."],
+      "drills": ["Produce three episodes from a written rundown and measure each segment against its planned time.", "Run a guest interview with a remote guest and keep audio clean through the whole 45 minutes."],
+      "mastery": "You can run a 90 minute scripted show with a remote guest, three segments and a finish within 5 minutes of the plan.",
+      "mistakes": ["Skipping a guest audio test.", "Overfilling the rundown so segments get cut.", "Giving guests no brief before going live."]
+    },
+    {
+      "id": "automation-integrations", "name": "Automation and Integrations", "tier": 4, "requires": ["overlays-alerts", "tech-troubleshooting"], "hours": 10,
+      "summary": "Scripts, bots and device controllers take repetitive work off your hands. Used well, they make a one-person stream run like a small production.",
+      "steps": ["Install a control surface such as a Stream Deck or a free software equivalent and map scenes, sound clips and chat actions to it.", "Use the OBS WebSocket plugin to trigger scene changes and sources from external apps or bots.", "Set up channel point rewards and bot responses that interact with the game or screen in a controlled way.", "Write down every automation and a manual fallback, so a bot failure never stops the show."],
+      "drills": ["Build a controller layout with 12 actions and perform every one live without error across a session.", "Create three channel point rewards, test them for a week and drop any that disrupt the show."],
+      "mastery": "You can run a full stream where a controller handles scenes and audio, and demonstrate a manual fallback for each automation.",
+      "mistakes": ["Adding rewards that are impossible to moderate.", "Depending on a single plugin with no fallback.", "Automating so much that the stream feels robotic."]
+    },
+    {
+      "id": "streaming-mastery-event", "name": "Run a Charity or Marathon Event", "tier": 5, "requires": ["produced-show-formats", "monetisation-business", "community-building"], "hours": 20,
+      "summary": "A planned long-form event such as a charity stream tests every skill at once: production, community, stamina and trust. Done well, it raises money and sets your reputation.",
+      "steps": ["Choose a registered charity and check the platform's tools, such as Tiltify or Twitch Charity, for transparent donation tracking.", "Plan a 8 to 12 hour schedule with segments, guests, breaks, backup streamers and a hydration and sleep plan for you.", "Recruit moderators, guests and a co-host, and run a full technical rehearsal a week before.", "Publish totals and thank donors afterward, and pass funds on through the platform's official route, with a public wrap-up."],
+      "drills": ["Run a 4 hour trial marathon with scheduled breaks and test your fatigue and tech plan.", "Rehearse the incident plan with your moderators for a chat raid and a network failure."],
+      "mastery": "You can run an 8 hour event with a schedule, guests and moderators that stays on plan, and publish a transparent donation total afterward.",
+      "mistakes": ["Planning a marathon with no rest or food plan.", "Choosing a charity you have not verified.", "Skipping the full tech rehearsal."]
+    },
+    {
+      "id": "teach-mentor-streamers", "name": "Mentor Other Streamers", "tier": 5, "requires": ["tech-troubleshooting", "automation-integrations", "produced-show-formats"], "hours": 16,
+      "summary": "Teaching what you know deepens your own skill and builds your network. A good mentor passes on habits, not just settings.",
+      "steps": ["Offer to review a newer streamer's setup, covering audio, scenes, layout and pacing, with a written list of three fixes.", "Create a short written or video guide on one topic you know well, such as audio chains or moderation.", "Run a live teaching session with questions from chat, showing your screen and explaining each choice.", "Follow up after a month to see which changes helped and refine your advice."],
+      "drills": ["Review three small channels and give each one written feedback with specific, ordered fixes.", "Record one 15 minute tutorial and revise it after feedback from two viewers."],
+      "mastery": "You can show three completed channel reviews and one tutorial, with the mentored streamers reporting measurable improvement such as fewer dropped frames or higher retention.",
+      "mistakes": ["Giving feedback without a clear priority order.", "Pushing your style on someone with a different niche.", "Overwhelming a beginner with advanced settings."]
+    }
+  ]
+}

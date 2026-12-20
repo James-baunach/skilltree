@@ -1,0 +1,109 @@
+{
+  "hobby": "bricklaying",
+  "nodes": [
+    {
+      "id": "site-safety-tools", "name": "Site Safety and Tool Kit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn what to wear, what to buy and how to handle bricks, cement and tools without hurting your back, hands or eyes.",
+      "steps": ["Buy a brick trowel that suits your hand, a 1.2 m spirit level, a pointing trowel, a jointer, a bolster chisel and a club hammer.", "Wear safety glasses, gloves and steel-toe boots, and a dust mask whenever you cut or pour dry cement.", "Lift bricks in small stacks of four, bending your knees, and stack pallets on firm level ground.", "Wash wet cement off skin straight away, since it is caustic and causes chemical burns over a few hours."],
+      "drills": ["Set up a clean workspace with a mixing board, a bucket of water and a stacked pallet, then pack it away in 10 minutes.", "Practise a safe lift and carry of 20 bricks in five trips without twisting your back."],
+      "mastery": "You can name every tool in your kit and its job, and set up a safe, tidy work area in under 15 minutes.",
+      "mistakes": ["Skipping eye protection when chipping or cutting bricks, where fragments fly fast.", "Leaving wet mortar on skin or in gloves until it burns.", "Buying a heavy trowel that tires your wrist within the first hour."]
+    },
+    {
+      "id": "brick-anatomy-bonds", "name": "Brick Anatomy and Bonds", "tier": 1, "requires": ["site-safety-tools"], "hours": 2,
+      "summary": "Understand the parts of a brick and the bonding patterns that make a wall strong, since a bond is what ties the wall together.",
+      "steps": ["Learn the terms: header, stretcher, frog, face, bed, perpend, course and bed joint.", "Dry lay a stretcher bond course, then a second course offset by half a brick so no vertical joints line up.", "Dry lay English bond, with alternate header and stretcher courses, and Flemish bond, with headers and stretchers alternating in each course.", "Sketch each bond from above, marking where closers and queen closers would be needed at corners."],
+      "drills": ["Dry lay a 6-course stretcher bond panel 10 bricks long and check no perpends align.", "Dry lay a 4-course English bond corner and photograph it from above."],
+      "mastery": "You can lay out stretcher, English and Flemish bond dry without notes and explain why each course is offset.",
+      "mistakes": ["Stacking bricks with perpends directly above each other, which creates a weak crack line.", "Laying frogs face down or up inconsistently without checking the maker's guidance.", "Forgetting that a 10 mm joint is part of the brick module when planning length."]
+    },
+    {
+      "id": "mortar-mixing", "name": "Mixing Mortar", "tier": 1, "requires": ["site-safety-tools"], "hours": 3,
+      "summary": "Mix a consistent, workable mortar, because mortar that is too wet or too dry ruins every brick you lay.",
+      "steps": ["Measure sharp or building sand and cement by volume, commonly 4 to 5 parts sand to 1 part cement for garden walls, using a clean bucket.", "Mix dry on a board until the colour is even, then make a crater and add water gradually.", "Chop and fold with the shovel until the mortar holds a ridge when you draw the trowel through it and sticks to the trowel.", "Use it within about two hours and never re-temper a mix that has begun to set."],
+      "drills": ["Mix five small batches of 1 bucket each and judge them by the trowel ridge test, keeping notes on water used.", "Mix to a deliberately wet, then a deliberately stiff, consistency and compare how each sits on a brick."],
+      "mastery": "You can mix three consecutive batches with the same consistency, judged by a ridge test that holds its shape and slides cleanly off the trowel.",
+      "mistakes": ["Adding too much water, which weakens the mortar and makes it slump out of the joint.", "Using soft or loamy sand, which gives weak mortar and shrinkage cracks.", "Measuring by shovel counts instead of a repeatable bucket ratio."]
+    },
+    {
+      "id": "spreading-mortar-bed", "name": "Spreading and Laying a Bed", "tier": 2, "requires": ["mortar-mixing", "brick-anatomy-bonds"], "hours": 5,
+      "summary": "Pick up mortar and spread an even bed so every brick sits on a full, consistent 10 mm joint.",
+      "steps": ["Scoop a sausage of mortar along the trowel edge and flick it onto the wall in one smooth sweep.", "Furrow the bed lightly with the trowel point to aid bonding, but do not make a deep trench that leaves voids.", "Butter the end of the next brick with a thin layer of mortar for the perpend, then press it into place.", "Tap each brick down with the trowel handle to a 10 mm bed and scrape off the squeezed-out excess."],
+      "drills": ["Spread 20 beds in a row on a practice board and aim for the same length and thickness each time.", "Lay one course of 10 bricks and measure joint thickness at every brick with a ruler."],
+      "mastery": "You lay a 10-brick course in under 10 minutes with joints within 2 mm of 10 mm all the way along.",
+      "mistakes": ["Spreading too long a bed, so it stiffens before the brick goes on.", "Furrowing too deep so the joint is hollow and lets water in.", "Not filling the perpend, which leaves gaps that weaken the wall and let weather in."]
+    },
+    {
+      "id": "line-and-level", "name": "Using the Line and Level", "tier": 2, "requires": ["spreading-mortar-bed"], "hours": 5,
+      "summary": "Keep courses straight, level and plumb using a line, pins and a spirit level, the core discipline of good bricklaying.",
+      "steps": ["Build a lead of 4 or 5 courses at each end of the wall, checking level, plumb and gauge with the spirit level.", "Fix line pins or blocks at the ends and pull the line taut at the top edge of the course you are laying.", "Lay each brick just touching the line without pushing it, and check the face is flush with the line.", "Check each course with the level across at least 3 bricks and tap high bricks down before the mortar sets."],
+      "drills": ["Build a 1 m long, 6-course wall against a line and check every course for level within 2 mm.", "Check plumb on both ends after every second course and correct before continuing."],
+      "mastery": "You build a straight 1.2 m wall of 8 courses that is plumb and level to within 3 mm when checked with a 1.2 m level.",
+      "mistakes": ["Pressing bricks against the line so it bows and the wall wanders.", "Checking only the top face and ignoring plumb on the front face.", "Moving a brick after the mortar has begun to set, which breaks the bond."]
+    },
+    {
+      "id": "pointing-jointing", "name": "Jointing and Pointing", "tier": 2, "requires": ["spreading-mortar-bed"], "hours": 4,
+      "summary": "Finish mortar joints to a neat, weatherproof profile that sheds water and looks professional.",
+      "steps": ["Wait until the mortar is thumbprint hard, so a thumb leaves a mark but does not push it in.", "Use a jointer or a bucket handle to form a concave or weathered joint, working horizontal joints first.", "Then strike the vertical perpends, and brush lightly with a soft brush to remove crumbs.", "Never use a flush or recessed joint on exposed garden walls where frost can lift the face."],
+      "drills": ["Joint 30 bricks and compare concave, weather-struck and flush profiles on a test panel.", "Practise on a panel left for 1 hour, 2 hours and 3 hours to find your timing window."],
+      "mastery": "You finish a 1 m panel with continuous, consistent concave joints in under 20 minutes, without smears or missing mortar.",
+      "mistakes": ["Jointing too early so the mortar smears across the face, or too late so it cracks.", "Pushing the jointer so hard it bruises the brick edge.", "Leaving mortar splashes on the face that stain the brick once they dry."]
+    },
+    {
+      "id": "corners-and-leads", "name": "Building Corners and Leads", "tier": 3, "requires": ["line-and-level", "pointing-jointing"], "hours": 8,
+      "summary": "Build a square corner with proper bond so the rest of the wall can be run to the line between two accurate leads.",
+      "steps": ["Set out the corner with a builder's square or a 3-4-5 triangle on the foundation and mark it with a string.", "Build up the corner lead racked back in steps, using a gauge rod to keep every course 75 mm high including joints.", "Check each course for square and plumb in both directions as you build.", "Bring in closers or cut bricks to keep the bond correct at the return."],
+      "drills": ["Build two 90 degree corners of 8 courses each and measure diagonals for square.", "Make a gauge rod marked at 75 mm and use it for every course on a practice lead."],
+      "mastery": "You build a 90 degree corner in English bond with diagonals within 3 mm of each other and plumb over 8 courses.",
+      "mistakes": ["Not checking the corner for square before building up.", "Letting course heights drift because no gauge rod is used.", "Cutting bricks with a hammer alone, leaving ragged edges on the visible face."]
+    },
+    {
+      "id": "cutting-bricks", "name": "Cutting and Shaping Bricks", "tier": 3, "requires": ["spreading-mortar-bed", "site-safety-tools"], "hours": 4,
+      "summary": "Cut bricks cleanly by hand or with a saw so closers, half bats and angled cuts fit the bond without gaps.",
+      "steps": ["Mark the cut line on all four faces with a pencil and square.", "Score along the line with a bolster chisel and club hammer, then strike firmly to split the brick.", "For precision or hard engineering bricks, use a wet diamond saw with water feed and full face protection.", "Dress ragged edges with the hammer and keep cut faces on the inside of the wall."],
+      "drills": ["Cut 20 half bricks by chisel and check how many break clean.", "Cut 10 bricks on the diagonal with a wet saw and test fit them in a corner."],
+      "mastery": "You cut 10 half bats with a bolster so that at least 8 have clean, square ends within 2 mm.",
+      "mistakes": ["Striking without scoring first, so the brick splits unpredictably.", "Cutting dry with an angle grinder indoors, filling the air with silica dust.", "Putting cut faces on the outside of a visible wall."]
+    },
+    {
+      "id": "foundations-dpc", "name": "Foundations and Damp Proofing", "tier": 3, "requires": ["line-and-level", "corners-and-leads"], "hours": 8,
+      "summary": "Plan the concrete foundation and damp proof course that decide whether a wall stands for 50 years or cracks in two.",
+      "steps": ["Dig a trench at least 450 mm deep for a garden wall, wider than the wall by two times its thickness, down to firm undisturbed ground below frost depth.", "Pour 100 to 150 mm of concrete, level it with a screed board, and let it cure for at least 3 days.", "Lay a damp proof course (DPC) strip over the first course on top of the concrete foundation, if the wall holds soil or sits on ground, as local rules need.", "Check local rules, since walls above roughly 1 m or near boundaries may need permits or engineering input."],
+      "drills": ["Calculate concrete volume in cubic metres for a 4 m x 450 mm x 150 mm footing.", "Set out and level pegs for a 3 m trench using a string and a spirit level."],
+      "mastery": "You can specify and pour a footing for a 1 m high garden wall, and explain the depth, width and curing time you chose.",
+      "mistakes": ["Building straight off topsoil without a proper footing.", "Skipping the DPC and getting rising damp or efflorescence on the wall.", "Ignoring height limits or permit rules for boundary walls."]
+    },
+    {
+      "id": "garden-wall-project", "name": "Build a Garden Wall", "tier": 3, "requires": ["foundations-dpc", "cutting-bricks"], "hours": 20,
+      "summary": "Pull everything together and build a freestanding 1 m garden wall with piers and coping.",
+      "steps": ["Set out the wall on the footing, build both end leads and pier leads, and run the line between them.", "Fill courses in stretcher bond with a pier every 2 to 3 m, leaving expansion joints in long runs.", "Fix coping stones or brick on edge with a full mortar bed and a slight overhang for drip.", "Brush down after 24 hours and protect the work from rain or frost with plastic sheeting overnight."],
+      "drills": ["Plan a 4 m wall with a pier every 2 m, listing brick counts and mortar volume.", "Photograph and measure the wall at every 4th course to check plumb."],
+      "mastery": "You finish a 4 m wall 1 m high with straight courses, plumb piers and neat coping, in a weekend or two.",
+      "mistakes": ["Underestimating brick numbers and running out with a batch mismatch.", "Building in frost or direct hot sun without protecting the mortar.", "Making a long run with no movement joint."]
+    },
+    {
+      "id": "arches-curves", "name": "Arches and Curved Walls", "tier": 4, "requires": ["garden-wall-project"], "hours": 25,
+      "summary": "Build a segmental arch over an opening and a gently curved wall, which test geometry, cutting and timing.",
+      "steps": ["Draw the arch full size on a board and make a plywood former (centring) that supports the bricks while the mortar sets.", "Lay bricks (voussoirs) from both springing points to the centre, with a keystone brick at the crown, using tapered joints.", "Leave the centring in place for at least 3 days, then strike it with wedges and remove.", "For a curve, lay bricks to a template and check radius frequently with a string and a trammel."],
+      "drills": ["Build a 600 mm span segmental arch on a bench and check it holds without the former.", "Lay out a quarter-circle with a 1.5 m radius using a string and mark the joint positions."],
+      "mastery": "You build a 750 mm span segmental arch with even joints and a centred keystone that stands after the former is removed.",
+      "mistakes": ["Removing the centring before the mortar has gained strength.", "Letting joints taper unevenly so the arch looks lopsided.", "Forgetting that wide openings need a lintel or structural check."]
+    },
+    {
+      "id": "barbecue-planter-build", "name": "Barbecue, Planters and Features", "tier": 4, "requires": ["garden-wall-project", "arches-curves"], "hours": 30,
+      "summary": "Design and build functional garden structures such as a brick barbecue, a raised bed and a pergola pillar.",
+      "steps": ["Choose heat-rated materials: use firebricks and refractory mortar inside a barbecue and keep combustible parts well away.", "Plan dimensions so the cooking height sits at about 900 mm and the work surface is wide enough for utensils.", "Build with weep holes in planter walls for drainage and a bed of gravel behind.", "Test fire a barbecue slowly with small fires over 3 days to cure it and prevent cracking."],
+      "drills": ["Draw a scaled plan with course-by-course brick counts for a 1.2 m barbecue.", "Build a 1 m x 0.6 m raised bed wall with two weep holes per metre."],
+      "mastery": "You build a barbecue or raised bed that is square, level, safe from fire risk and stays crack-free through its first winter.",
+      "mistakes": ["Using ordinary mortar and bricks directly in the fire zone, where they spall and crack.", "Blocking drainage so the raised bed saturates and pushes the wall out.", "Lighting a big fire in a new structure before it has cured."]
+    },
+    {
+      "id": "restoration-repointing", "name": "Restoration and Repointing", "tier": 5, "requires": ["barbecue-planter-build", "pointing-jointing"], "hours": 40,
+      "summary": "Repair old brickwork sympathetically, matching mortar mix, colour and joint style so the repair lasts and does not damage the original.",
+      "steps": ["Identify the original mortar: older buildings often used lime mortar, softer than modern cement mortar, so a hard mix can cause bricks to crumble.", "Rake out joints to about twice their width in depth, using a plugging chisel or a fine tool, without damaging the arris of the bricks.", "Match colour and texture with test patches that you let dry for several days before choosing the final mix.", "Repoint in layers, compress each layer, and cure slowly with damp hessian in warm weather."],
+      "drills": ["Rake out and repoint a 1 m2 test panel and compare the match to the surroundings after a week.", "Mix three trial lime mortars with different sand colours and label them with ratios."],
+      "mastery": "You repoint 2 m2 of old brickwork in a mix matched to the original so the repair is hard to see from 2 metres.",
+      "mistakes": ["Using strong cement mortar on soft old bricks, which damages the bricks instead of the joints.", "Raking out too deeply or with a power tool and chipping the brick edges.", "Pointing in frosty or very hot weather without protection."]
+    }
+  ]
+}

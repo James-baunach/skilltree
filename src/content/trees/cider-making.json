@@ -1,0 +1,117 @@
+{
+  "hobby": "cider-making",
+  "nodes": [
+    {
+      "id": "cider-sanitation", "name": "Sanitation and Setup", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Apple juice is rich in sugar and easy for wild microbes to spoil. Clean, sanitised equipment is the first and most important skill.",
+      "steps": ["Wash fermenters, airlocks and tubing with unscented detergent and rinse well.", "Sanitise with a no-rinse sanitiser at the label strength and let every surface stay wet for the full contact time.", "Set up a clean work area, keeping pets, compost and fruit flies away from open juice.", "Wipe down the press and any buckets with sanitiser before each use."],
+      "drills": ["Sanitise a full kit in under 10 minutes and time yourself on two sessions.", "Check each piece for hidden residue with a torch before use."],
+      "mastery": "You can sanitise all equipment for a batch in 10 minutes and explain contact time and rinse needs for your chosen product.",
+      "mistakes": ["Using scented detergents that taint juice.", "Skipping the press and bucket in sanitation.", "Rinsing off no-rinse sanitiser with tap water."]
+    },
+    {
+      "id": "apple-varieties", "name": "Apple Varieties and Blends", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Cider apples fall into sweet, bittersweet, sharp and bittersharp groups. A balanced blend of sugar, acid and tannin makes better cider than any single dessert apple.",
+      "steps": ["Learn the four traditional groups using examples such as Kingston Black (bittersharp), Dabinett (bittersweet) and Bramley (sharp).", "Taste fruit raw and note sweetness, acidity and astringency, since tannin gives a drying grip.", "Aim for a blend with roughly 40 percent bittersweet, 30 percent sharp and the rest sweet and aromatic fruit.", "Use eating and cooking apples in mixed blends if you lack true cider fruit, adding a few crab apples for tannin."],
+      "drills": ["Taste five varieties side by side and score each for sweetness, acid and tannin on a 1 to 5 scale.", "Create three juice blends in 100 millilitre samples and rank them blind."],
+      "mastery": "You can classify ten apple varieties by group and design a juice blend with a stated sugar, acid and tannin target.",
+      "mistakes": ["Using only dessert apples and getting thin, flat cider.", "Using unripe fruit with starch that can cause haze.", "Ignoring tannin and wondering why the cider tastes empty."]
+    },
+    {
+      "id": "pressing-juice", "name": "Milling and Pressing", "tier": 1, "requires": ["apple-varieties", "cider-sanitation"], "hours": 5,
+      "summary": "Good juice comes from ripe, sweated fruit that is milled to a fine pulp and pressed in layers. A small press and a grinder can handle a day's harvest.",
+      "steps": ["Let apples sit for one to two weeks to ripen and soften, then wash and cut out rotten parts.", "Mill the fruit to a coarse pulp the size of a pea, since too fine a pulp clogs the press.", "Layer pulp in press cloths or a rack-and-cloth stack and press slowly, increasing pressure over 20 minutes.", "Collect juice in a sanitised food-grade bucket and measure the specific gravity right away."],
+      "drills": ["Press 10 kilograms of apples and weigh the juice to calculate yield, aiming for about 60 percent.", "Compare a coarse mill with a fine mill by measuring yield and pressing time."],
+      "mastery": "You can mill and press a 20 kilogram batch in a day with a yield of at least 60 percent and clean, clear juice.",
+      "mistakes": ["Pressing windfalls with mould or rot.", "Milling too fine and jamming the press.", "Pressing in one rush instead of letting juice drain."]
+    },
+    {
+      "id": "first-cider", "name": "First Fermentation", "tier": 1, "requires": ["pressing-juice"], "hours": 4,
+      "summary": "A first cider shows you how fermentation behaves with fresh juice. Controlling temperature and choosing yeast keeps flavours clean.",
+      "steps": ["Fill a sanitised fermenter to about 80 percent and take a starting gravity reading, which is usually 1.045 to 1.060.", "Add a campden tablet per 4.5 litres, wait 24 hours, then pitch a cider or wine yeast such as Safcider or Lalvin 71B.", "Ferment at 14 to 18 degrees for two to four weeks, keeping the airlock on and checking gravity.", "Rack when gravity nears 1.000 and the cider clears."],
+      "drills": ["Ferment a 5 litre batch and record a gravity reading every three days.", "Compare cider yeast to wild fermentation in two small jars and note the aroma."],
+      "mastery": "You can ferment a first batch to dry with a clean aroma and written gravity readings across the whole fermentation.",
+      "mistakes": ["Fermenting hot above 22 degrees and getting harsh fusel flavours.", "Leaving cider on dead yeast for months.", "Forgetting to leave headspace for foam."]
+    },
+    {
+      "id": "juice-correction", "name": "Sugar, Acid and Tannin Adjustment", "tier": 2, "requires": ["first-cider"], "hours": 5,
+      "summary": "Many juices need correcting. Measuring specific gravity, pH and acidity lets you adjust for strength and balance before fermenting.",
+      "steps": ["Measure starting gravity and plan strength, adding sugar or honey to reach 1.060 for about 7 percent ABV if wanted.", "Test pH, aiming for 3.3 to 3.8, and add malic acid or blend with sharp fruit if the juice is flat.", "Add tannin powder or blend in bittersweet fruit when the juice lacks grip.", "Add yeast nutrient if the juice is low in nitrogen, particularly for juice from early dessert apples."],
+      "drills": ["Test pH on five juices and note how each correlates with taste.", "Add three different tannin doses to 100 millilitre samples of finished cider and rank them blind."],
+      "mastery": "You can adjust a must to a target gravity, pH and tannin level and explain the reason for each change.",
+      "mistakes": ["Adding acid by guesswork.", "Chaptalising heavily and making a thin, hot cider.", "Ignoring pH and risking spoilage."]
+    },
+    {
+      "id": "cider-racking-clearing", "name": "Racking, Clearing and Pectin Haze", "tier": 2, "requires": ["first-cider"], "hours": 3,
+      "summary": "Cider can stay hazy from pectin or suspended yeast. Racking and enzymes bring it brilliant and prevent off flavours from dead yeast.",
+      "steps": ["Add pectic enzyme at crush or in the juice before fermentation to break down pectin.", "Rack off the lees as soon as fermentation slows, then again after a month in a full container.", "Cold crash at 2 to 4 degrees for a week to drop remaining sediment.", "Fine with bentonite or isinglass only if clarity is poor, after bench testing."],
+      "drills": ["Run two small batches with and without pectic enzyme and compare haze after four weeks.", "Rack a batch twice and measure the volume of lees left each time."],
+      "mastery": "You can produce a bright, clear cider with no pectin haze and less than 5 percent volume loss in racking.",
+      "mistakes": ["Leaving cider on lees for months.", "Adding pectic enzyme after fermentation when it has less effect.", "Splashing during racking and oxidising the cider."]
+    },
+    {
+      "id": "malolactic-cider", "name": "Malolactic Fermentation in Cider", "tier": 2, "requires": ["cider-racking-clearing"], "hours": 3,
+      "summary": "Traditional cider often undergoes malolactic fermentation, softening sharp malic acid and adding rounder flavour. Knowing when it happens helps you plan.",
+      "steps": ["Understand that MLF often starts by itself in warmer storage after primary fermentation ends.", "Keep sulphite additions low until you know whether you want MLF, and store at 15 to 20 degrees.", "Look for tiny bubbles and a slight haze in sealed cider, then confirm with a paper chromatography kit.", "Once complete, add sulphite and rack to protect against spoilage."],
+      "drills": ["Run paper chromatography on a batch at one, two and three months.", "Taste a cider before and after MLF and describe acidity and body."],
+      "mastery": "You can confirm that MLF is complete with a chromatography test and describe the change in taste.",
+      "mistakes": ["Bottling cider before MLF is complete and getting fizzy bottles.", "Mistaking MLF for spoilage and dumping a good batch.", "Skipping sulphite after MLF."]
+    },
+    {
+      "id": "sweetening-stabilising", "name": "Sweetening and Stabilising", "tier": 3, "requires": ["juice-correction", "cider-racking-clearing"], "hours": 5,
+      "summary": "A dry cider can be balanced with a little sweetness. Stabilising and back-sweetening stop refermentation and give consistent results.",
+      "steps": ["Confirm that the cider has fully fermented with the same gravity reading on three consecutive days.", "Add potassium metabisulphite and potassium sorbate at label rates and wait 48 hours.", "Sweeten with juice, honey or sugar in small doses and taste at each stage.", "Keep the cider cool and check for any new activity after two weeks."],
+      "drills": ["Backsweeten four 200 millilitre samples at different levels and rank them blind.", "Check a stabilised cider in a sealed plastic bottle for pressure after two weeks."],
+      "mastery": "You can stabilise and sweeten a cider so that gravity holds steady for a month in the bottle.",
+      "mistakes": ["Adding sugar without stabilising first.", "Skipping the 48 hour wait after stabilisers.", "Over-sweetening beyond the apple character."]
+    },
+    {
+      "id": "carbonating-bottling", "name": "Carbonating and Bottling", "tier": 3, "requires": ["cider-racking-clearing"], "hours": 5,
+      "summary": "Sparkling cider can be bottle-conditioned or force carbonated. Correct priming and strong bottles prevent dangerous explosions.",
+      "steps": ["Use a priming calculator and add about 4 to 6 grams of sugar per litre for a gently sparkling cider.", "Bottle in beer bottles or champagne bottles rated for pressure, never decorative or thin glass.", "Store bottles at 18 to 22 degrees for two weeks, then chill and test one.", "Alternatively, keg and force carbonate at 8 to 12 psi in the fridge for a week."],
+      "drills": ["Prime and bottle a batch with a clear log of sugar weight and temperature.", "Open test bottles at one, two and three weeks to track carbonation level."],
+      "mastery": "You can bottle a batch to reach a chosen carbonation level, confirmed by tasting several bottles, with no leaks or gushing.",
+      "mistakes": ["Overpriming and creating bottle bombs.", "Using weak bottles that cannot hold pressure.", "Bottling before fermentation has finished."]
+    },
+    {
+      "id": "cider-faults", "name": "Cider Faults and Tasting", "tier": 3, "requires": ["cider-racking-clearing", "malolactic-cider"], "hours": 6,
+      "summary": "Cider can develop acetic, mousey, ropy or sulphur faults. Learning to taste and name them lets you fix or avoid problems early.",
+      "steps": ["Smell and taste a cider daily during fermentation and note any rotten egg or nail polish remover aroma.", "Learn that ropiness, a slimy texture, and mousiness, a stale grain aftertaste, come from bacteria and need sulphite and clean handling.", "Check for acetic acid by smell and by a volatile acidity test if you suspect vinegar spoilage.", "Throw out batches with strong acetic or ropy spoilage rather than risk bottling them."],
+      "drills": ["Taste three commercial ciders and list any faults or positive notes in each.", "Leave a small sample open for a week and track how vinegar aroma develops."],
+      "mastery": "You can name four cider faults by smell or taste and state the prevention for each.",
+      "mistakes": ["Hoping a spoiled cider will improve in the bottle.", "Mistaking natural tannin bitterness for a fault.", "Ignoring early sulphur smells."]
+    },
+    {
+      "id": "keeving", "name": "Keeving and Natural Sweetness", "tier": 4, "requires": ["sweetening-stabilising", "malolactic-cider"], "hours": 10,
+      "summary": "Keeving is a French and Cornish method that uses pectin to strip nutrients from juice, so fermentation stalls naturally with residual sweetness. It is difficult but rewarding.",
+      "steps": ["Choose low-nitrogen, tannic fruit and mill and press it, avoiding added nutrients.", "Add pectin methylesterase and calcium chloride to the juice, as dosed by supplier instructions.", "Wait for a firm brown cap to form on top and rack the clear juice from beneath it into a new vessel.", "Ferment cool at 8 to 12 degrees, and rack again when gravity reaches your target to hold natural sweetness."],
+      "drills": ["Keeve a small 5 litre trial and record cap formation times.", "Compare a keeved cider and a standard cider from the same juice."],
+      "mastery": "You can keeve a batch successfully and finish with a naturally sweet, still or lightly sparkling cider.",
+      "mistakes": ["Using juice with too much nitrogen so the cap never forms.", "Fermenting too warm and fermenting through the sweetness.", "Racking too late and letting the cap collapse."]
+    },
+    {
+      "id": "perry-pears", "name": "Perry and Pear Fermentation", "tier": 4, "requires": ["sweetening-stabilising", "juice-correction"], "hours": 8,
+      "summary": "Perry pears contain sorbitol, which yeast cannot ferment, and extreme tannins. Working with real perry pears is a specialist skill.",
+      "steps": ["Source true perry varieties such as Blakeney Red or Hendre Huffcap, which differ greatly from eating pears.", "Mill and press promptly, as pears brown and turn mushy quickly after ripening.", "Ferment slowly and cool, understanding that sorbitol will leave a sweetness that cannot be ferment out.", "Age for several months, then taste and adjust with tannin or acid if needed."],
+      "drills": ["Press and ferment a small batch of perry pears and keep a daily tasting log.", "Compare cider and perry from the same orchard and describe the differences."],
+      "mastery": "You can produce a balanced perry with a clear pear aroma and residual sorbitol sweetness.",
+      "mistakes": ["Using dessert pears and expecting perry flavour.", "Waiting too long between ripeness and pressing.", "Trying to ferment away sorbitol."]
+    },
+    {
+      "id": "orchard-management", "name": "Orchard Management and Fruit Sourcing", "tier": 4, "requires": ["apple-varieties", "pressing-juice"], "hours": 12,
+      "summary": "Serious cider makers manage or source from orchards. Pruning, grafting and harvest timing have a big effect on juice quality.",
+      "steps": ["Learn to graft cider varieties onto rootstock, such as M111 or MM106, in late winter.", "Prune trees in winter to open the canopy and encourage fruit and airflow.", "Track the ripening dates of each variety and harvest only fruit that falls or is shaken at peak ripeness.", "Keep a vintage log linking weather, yields, juice analysis and cider results."],
+      "drills": ["Graft five scions onto rootstock and record how many take.", "Log harvest dates and juice gravity for three varieties across a season."],
+      "mastery": "You can maintain a small orchard or sourced fruit programme and relate each year's juice analysis to the finished cider.",
+      "mistakes": ["Harvesting early, unripe fruit with starch and little sugar.", "Planting varieties that do not suit local conditions.", "Failing to record vintage data."]
+    },
+    {
+      "id": "cider-judging-teaching", "name": "Competition, Judging and Teaching", "tier": 5, "requires": ["keeving", "perry-pears", "orchard-management"], "hours": 15,
+      "summary": "A master cider maker is recognised through competition, shares knowledge and helps shape the craft locally. Feedback from peers deepens your skill.",
+      "steps": ["Enter a recognised amateur cider and perry competition and submit clean bottles in the correct category.", "Study the criteria for judging, scoring appearance, aroma, flavour, body and finish across many examples.", "Run a community pressing day with a mill and press, teaching safe handling and sanitation.", "Mentor a new maker through a full season from fruit selection to bottle."],
+      "drills": ["Enter two competitions and compile feedback into a list of three improvements.", "Teach a group of five to pick, mill and press apples safely."],
+      "mastery": "You can place in a competition category and lead a full pressing day with beginners.",
+      "mistakes": ["Entering a young cider that has not matured.", "Letting volunteers use the press without safety instructions.", "Ignoring judge comments."]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "hobby": "chiptune",
+  "nodes": [
+    {
+      "id": "tracker-interface", "name": "Tracker Interface Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Trackers such as FamiTracker, Furnace, LSDj and Renoise arrange music as vertical rows of notes. Learning the grid, channels and keys is the base for everything else.",
+      "steps": ["Install a tracker such as Furnace or FamiTracker and open one of the bundled example songs.", "Learn the pattern grid: columns are channels, rows are steps in time, and each cell holds a note, instrument and effect.", "Enter notes with the computer keyboard laid out like a piano, and play the song back from different rows.", "Set the speed and tempo so one row equals a sixteenth note at around 120 bpm."],
+      "drills": ["Enter an 8 bar melody from a simple tune into one channel and loop it.", "Change the speed value and tempo 5 times and note how the playback changes."],
+      "mastery": "You can open a blank module, enter a 16 row melody and bass line across two channels, and play it back at a chosen tempo.",
+      "mistakes": ["Entering notes without setting an instrument number.", "Confusing speed and tempo values.", "Forgetting to save the module as you go."]
+    },
+    {
+      "id": "sound-chip-channels", "name": "Sound Chip Channels", "tier": 1, "requires": ["tracker-interface"], "hours": 5,
+      "summary": "Retro chips give you only a few voices, each with a fixed job. Knowing what each channel can do is how you plan a track within hardware limits.",
+      "steps": ["Pick a chip such as the NES 2A03 and list its channels: two pulse waves, one triangle, one noise and one DPCM sample channel.", "Test each channel by playing a scale and noting its timbre and range.", "Assign roles: lead on pulse 1, harmony on pulse 2, bass on triangle, drums on noise.", "Compare with the Game Boy or Commodore 64 SID to see different channel layouts."],
+      "drills": ["Play the same 4 bar phrase on each channel and write down how it sounds.", "Build a 4 channel arrangement of a simple tune in under 30 minutes."],
+      "mastery": "You can list the channels of two sound chips and sketch which musical role each should play in a four-part arrangement.",
+      "mistakes": ["Putting bass on the pulse channel and losing low end.", "Ignoring the noise channel's limited range.", "Trying to use more voices than the chip has."]
+    },
+    {
+      "id": "duty-cycles-and-waveforms", "name": "Duty Cycles and Waveforms", "tier": 1, "requires": ["sound-chip-channels"], "hours": 4, "partyTrick": 5,
+      "summary": "The pulse wave changes character with its duty cycle: 12.5, 25 or 50 percent. Triangle and noise waves round out the palette.",
+      "steps": ["Create three instruments on a pulse channel, each with a different duty cycle, and play the same note.", "Listen to how 12.5 percent sounds thin and nasal, 25 percent sounds brighter and 50 percent sounds hollow and full.", "Change the duty cycle during a note with an instrument sequence to make a sweeping sound.", "Try the triangle wave for bass and the noise channel with different period settings for percussion."],
+      "drills": ["Make a lead sound at each duty cycle and play the same 8 note melody on all three.", "Build a kick, snare and hi-hat from noise settings in 15 minutes."],
+      "mastery": "You can tell by ear which pulse duty cycle is playing in a short clip and make a kick, snare and hat from the noise channel.",
+      "mistakes": ["Using a single duty cycle for every part.", "Making noise drums too long so they smear.", "Forgetting that the triangle has no volume control on some chips."]
+    },
+    {
+      "id": "volume-envelopes", "name": "Volume Envelopes and Instruments", "tier": 2, "requires": ["duty-cycles-and-waveforms"], "hours": 7,
+      "summary": "A volume envelope shapes each note over time. A fast decay makes a pluck, a sustained curve makes a pad, and a short ramp makes a drum hit.",
+      "steps": ["Open the instrument editor and add a volume sequence, such as 15 14 12 9 6 3 0, to make a plucked note.", "Create a sustained envelope that holds near full volume and fades at the end for a lead.", "Combine volume and duty sequences so the sound changes through the note.", "Save a small library of at least 8 instruments for lead, bass, arpeggio and drums."],
+      "drills": ["Create 8 different instruments, each with a distinct volume sequence, in a single session.", "Rebuild the same melody with 3 different envelope shapes and compare."],
+      "mastery": "You have a saved library of at least 8 distinct instruments and can describe what each envelope does to the sound.",
+      "mistakes": ["Leaving notes at full volume so everything sounds flat.", "Making envelopes so long that notes overlap.", "Not naming instruments, which makes long songs confusing."]
+    },
+    {
+      "id": "arpeggios-and-chords", "name": "Arpeggio Chords", "tier": 2, "requires": ["volume-envelopes"], "hours": 8, "partyTrick": 10,
+      "summary": "With so few channels, chiptune fakes chords by flicking through chord notes very quickly. This arpeggio trick is the signature sound of the genre.",
+      "steps": ["Use the arpeggio effect, such as 0xy in FamiTracker, where x and y are semitone offsets for a major chord, 047.", "Set the speed so each arpeggio step lasts one or two frames, which makes the notes blur into a chord.", "Create arpeggio patterns for major, minor, seventh and suspended chords and save them as macros.", "Write a four-chord progression on one channel and add a bass line on the triangle."],
+      "drills": ["Play a I, V, vi, IV progression with arpeggios on one channel, 5 times at different speeds.", "Build macros for 6 chord types and test each against a sustained root note."],
+      "mastery": "You can play a four-chord progression using arpeggios on a single channel with a clear chord sound at tempo 130 bpm.",
+      "mistakes": ["Setting arpeggios so slow that the notes sound separate.", "Using the same arpeggio shape for every chord quality.", "Forgetting to cut the arpeggio when the chord changes."]
+    },
+    {
+      "id": "basic-percussion", "name": "Percussion on Limited Channels", "tier": 2, "requires": ["volume-envelopes"], "hours": 7,
+      "summary": "Drums on retro chips come from noise bursts, pitch-swept triangle notes and clever channel sharing. A good groove needs few notes and clear timing.",
+      "steps": ["Make a kick by sweeping the triangle channel quickly from a mid note down to a low note over 3 or 4 frames.", "Create a snare with a short noise burst at a high period, and a hat with an even shorter burst.", "Program a basic 16-step beat with kick on 1 and 3, snare on 2 and 4, and hats on the eighths.", "Add small variations, like a ghost kick or a double hat, every fourth bar."],
+      "drills": ["Program 4 different 16-step beats and loop each for 2 minutes.", "Make a one-bar drum fill and place it at the end of every 4 bars."],
+      "mastery": "You can program a four-bar drum loop with kick, snare and hat that grooves at 140 bpm and includes a fill on the last bar.",
+      "mistakes": ["Using the same noise setting for snare and hat.", "Letting the kick use the triangle channel at the same time as the bass.", "Filling every step with hits."]
+    },
+    {
+      "id": "effects-and-macros", "name": "Pitch Effects and Vibrato", "tier": 3, "requires": ["arpeggios-and-chords", "basic-percussion"], "hours": 10,
+      "summary": "Slides, vibrato and pitch bends give chip music its expression. Mastering effect commands allows a lead to sound like it is singing.",
+      "steps": ["Use the slide-up and slide-down effects to glide between notes, and the portamento effect for smooth steps.", "Add vibrato with the 4xy effect, choosing speed and depth that sound natural, not wobbly.", "Delay the vibrato start by a few frames so each note begins steady and then moves.", "Use the note cut and delay effects to create rhythmic gating and staccato lines."],
+      "drills": ["Write a 16 bar lead melody that uses slides, vibrato and note cuts at least once per phrase.", "Make 5 vibrato settings, from subtle to wide, and pick the best for a ballad."],
+      "mastery": "You can write a 16 bar expressive lead line using slides, delayed vibrato and note cuts that sounds smooth and deliberate.",
+      "mistakes": ["Applying wide vibrato to every note.", "Sliding across notes in the wrong direction.", "Forgetting to reset effects on the next note."]
+    },
+    {
+      "id": "song-structure-and-loops", "name": "Song Structure and Loop Points", "tier": 3, "requires": ["arpeggios-and-chords", "basic-percussion"], "hours": 10,
+      "summary": "Game music loops. A track needs a clear intro, a main section and a loop point that flows seamlessly back to the start.",
+      "steps": ["Plan a 32 or 64 bar structure such as intro, A section, B section, A again and loop, writing it on paper first.", "Set a loop point in the order list so the last pattern flows into the first without a pause.", "Use pattern reuse and variation to keep the file small and the music interesting.", "Play the loop for 5 minutes and note if it gets tiring or if the join is clear."],
+      "drills": ["Write a 32 bar looping track in 2 hours and listen to it loop 5 times.", "Take an existing track and change the structure, moving the loop point to the B section."],
+      "mastery": "You can compose a 32 bar looping track in a chosen style with a seamless loop that does not feel repetitive after 5 minutes.",
+      "mistakes": ["Ending the last pattern with a hard stop so the loop clicks.", "Repeating one phrase without variation.", "Making the intro so long that it never loops."]
+    },
+    {
+      "id": "genre-styles", "name": "Genre and Era Styles", "tier": 3, "requires": ["effects-and-macros"], "hours": 12,
+      "summary": "NES adventure, Game Boy pop, SID arpeggio rock and Sega Genesis FM each have a recognisable sound. Writing in each style trains your ear and range.",
+      "steps": ["Listen to music from classic NES games, such as the Mega Man and Castlevania series, and note melody and bass habits.", "Write one track in an NES action style with fast arpeggios and a driving bass.", "Write another in a Game Boy style with a soft duty cycle lead and a bright wave channel.", "Compare your tracks against a reference and adjust the mix."],
+      "drills": ["Write a 1 minute track in each of 3 styles, spending 90 minutes on each.", "Transcribe 8 bars of a game theme by ear into the tracker."],
+      "mastery": "You have finished three 1 minute tracks in three distinct chip styles that a listener could place in the right era.",
+      "mistakes": ["Using the same sounds in every style.", "Copying a theme exactly rather than learning from it.", "Ignoring each chip's real hardware limits."]
+    },
+    {
+      "id": "advanced-tricks", "name": "Advanced Hardware Tricks", "tier": 4, "requires": ["song-structure-and-loops", "genre-styles"], "hours": 20,
+      "summary": "Pro chiptune composers use tricks like fake polyphony, sample playback and bass-note-pitch effects to squeeze more from the chip.",
+      "steps": ["Use rapid channel alternation to fake extra voices, so one pulse plays two notes in quick succession.", "Add DPCM samples for drums or bass, keeping them short so they fit the memory budget.", "Use the hardware's pitch-slide trick to create deep, punchy kicks on the pulse channel.", "Test your tracks on real hardware or an accurate emulator and adjust for volume differences."],
+      "drills": ["Build a 3-voice arrangement on two pulse channels using fast alternation, listening on headphones.", "Create a DPCM kick and snare under 1 KB each and use them in a full track."],
+      "mastery": "You can compose a track that sounds like more channels than the chip has, and verify it on an accurate emulator or hardware.",
+      "mistakes": ["Alternating notes so slowly that the trick is audible.", "Using large DPCM samples that blow the memory budget.", "Only testing in the tracker, not on the target chip."]
+    },
+    {
+      "id": "mixing-and-export", "name": "Mixing, Mastering and Export", "tier": 4, "requires": ["song-structure-and-loops", "genre-styles"], "hours": 14,
+      "summary": "A finished chiptune must sound good on headphones, phones and speakers. Mixing and export choices decide how it reaches an audience.",
+      "steps": ["Export the module to WAV or FLAC at 44.1 kHz and load it into a DAW to check levels.", "Apply gentle EQ, light compression and a limiter, keeping a target of around minus 14 LUFS for streaming.", "Check the mix on two pairs of headphones and a phone speaker, and balance bass and lead.", "Tag and name the files properly and upload to a platform such as Bandcamp or YouTube."],
+      "drills": ["Master 3 of your own tracks, comparing each against a reference in the same style.", "Do an A/B check on 3 devices and write down one fix per device."],
+      "mastery": "You can master a chiptune track so that it sits at a consistent loudness, translates on three playback systems and is ready for release.",
+      "mistakes": ["Over-compressing until the pulse waves distort.", "Boosting bass the phone cannot reproduce.", "Exporting at low quality to save space."]
+    },
+    {
+      "id": "release-and-collaboration", "name": "Release, Collaboration and Community", "tier": 4, "requires": ["advanced-tricks", "mixing-and-export"], "hours": 25,
+      "summary": "The chiptune scene thrives on shared releases, netlabels and compilations. Releasing your own music and working with others builds skill and an audience.",
+      "steps": ["Complete a 4 to 8 track EP, with consistent art and a title that ties it together.", "Submit to a chiptune netlabel or a themed compilation and follow its submission rules.", "Collaborate with a visual artist or game developer to score a short game or demo.", "Perform live at a chip music night using a laptop, Game Boy or a hardware tracker."],
+      "drills": ["Finish and release 1 EP over 3 months, setting a weekly goal of one finished track.", "Play a 15 minute live set and rehearse it 5 times beforehand."],
+      "mastery": "You have released a finished EP of at least 4 tracks and contributed music to an outside project or a live event.",
+      "mistakes": ["Releasing unfinished tracks without mastering.", "Using copyrighted game samples without permission.", "Ignoring the community and releasing alone."]
+    },
+    {
+      "id": "original-hardware-and-teaching", "name": "Hardware, Original Voices and Teaching", "tier": 5, "requires": ["release-and-collaboration"], "hours": 40,
+      "summary": "At master level you push the medium itself: composing for real hardware, creating original sounds and teaching others.",
+      "steps": ["Compose and run a track on a real console or handheld using LSDj, Nanoloop or a hardware cartridge.", "Design a unique set of instruments and effects that define your own recognisable sound.", "Teach a workshop or write a tutorial series on tracker basics, and gather feedback from learners.", "Enter a chiptune competition or perform at a festival, and publish your approach."],
+      "drills": ["Write a 3 minute piece for real hardware over 6 weeks, testing weekly on the device.", "Teach a 90 minute workshop to 5 beginners and revise the material after."],
+      "mastery": "You have performed or released music from real hardware, taught at least one workshop, and your tracks have a recognisable personal sound.",
+      "mistakes": ["Relying on emulators and never checking real hardware.", "Teaching techniques without hearing the student's tracks.", "Copying another composer's instrument set."]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "hobby": "hackathons",
+  "nodes": [
+    {
+      "id": "hackathon-format", "name": "How Hackathons Work", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Hackathons run on a tight clock with judges, tracks and sponsor prizes. Knowing the format lets you plan for the weekend instead of being surprised by it.",
+      "steps": ["Read the event page for the schedule, team size limits, rules on pre-existing code and judging criteria.", "Look at past winners on Devpost to see what scale of project actually wins.", "Note the sponsor tracks and the APIs or hardware they offer.", "Decide whether you are aiming to learn, to network or to win, and choose accordingly."],
+      "drills": ["Study 5 winning projects from past events and write what problem, tech and demo each one used.", "Read one set of judging criteria and score a past project against it yourself."],
+      "mastery": "You can explain an event's timeline, rules and judging criteria and say what your own goal for it is.",
+      "mistakes": ["Arriving without reading the rules on pre-built code.", "Ignoring sponsor tracks that carry the easiest prizes.", "Having no personal goal, so you drift."]
+    },
+    {
+      "id": "rapid-prototyping-stack", "name": "A Fast Prototyping Stack", "tier": 1, "requires": ["hackathon-format"], "hours": 8,
+      "summary": "In 24 to 48 hours you cannot learn a new framework from scratch. A familiar, productive stack is your most valuable preparation.",
+      "steps": ["Choose a web or mobile stack you know well, such as React with a hosted backend or Flask with SQLite.", "Create a starter template with auth, routing, a database and a deploy script so setup takes minutes.", "Learn a hosted service such as Firebase, Supabase or Vercel for instant deployment.", "Keep a list of snippets for common needs like file upload, maps and chat."],
+      "drills": ["Build a working to-do style app in under 2 hours from your template, deployed to a public URL.", "Add one third-party API call to the template and time how long it takes."],
+      "mastery": "You can go from empty folder to a deployed, working app with a database in under 90 minutes.",
+      "mistakes": ["Trying a brand new framework during the event.", "Spending the first six hours on tooling setup.", "Forgetting to deploy until the final hour."]
+    },
+    {
+      "id": "api-integration", "name": "Using APIs and SDKs Quickly", "tier": 1, "requires": ["rapid-prototyping-stack"], "hours": 6,
+      "summary": "Most hackathon projects glue existing services together. Reading API docs fast and handling keys safely lets you borrow power instead of building it.",
+      "steps": ["Pick three common APIs, such as an LLM, maps and speech, and read their quickstart guides.", "Store keys in environment variables and a .env file excluded from version control.", "Test calls with curl or Postman before writing app code.", "Handle rate limits and errors with a simple fallback or cached response."],
+      "drills": ["Integrate 3 different APIs into a single small app and display their results.", "Simulate an API failure and show a graceful message in the interface."],
+      "mastery": "You can integrate a new API into a working app in under 45 minutes with keys kept out of your repository.",
+      "mistakes": ["Pushing API keys to a public repository.", "Not testing the API outside the app first.", "Depending on a service with no free tier at the venue."]
+    },
+    {
+      "id": "idea-generation", "name": "Finding a Winnable Idea", "tier": 2, "requires": ["hackathon-format", "api-integration"], "hours": 4,
+      "summary": "The best ideas solve a clear problem for a specific person and can be demonstrated in two minutes. Scope matters more than novelty.",
+      "steps": ["Spend the first hour brainstorming 10 ideas, each as 'for [person] who [problem], we [solution]'.", "Score each idea on feasibility, impact, demo-ability and fit with a prize track.", "Kill ideas that need data or hardware you do not have by Friday night.", "Pick one and write a single-sentence pitch the whole team can repeat."],
+      "drills": ["Practise brainstorming 10 ideas in 20 minutes on a random theme.", "Score your last 5 side project ideas against a feasibility matrix and see what would have worked."],
+      "mastery": "You can pick an idea within 90 minutes that you can build in the time and explain in one sentence.",
+      "mistakes": ["Choosing an idea that needs a large dataset you do not have.", "Building a technology demo with no clear user.", "Debating ideas for half the event."]
+    },
+    {
+      "id": "team-formation-roles", "name": "Forming and Running a Team", "tier": 2, "requires": ["hackathon-format"], "hours": 4,
+      "summary": "Teams of three or four with complementary skills win more often than solo heroes. Clear roles and short check-ins prevent weekend-ending conflict.",
+      "steps": ["Find teammates through the event Discord, team-matching sessions or classmates, and share skill lists early.", "Assign roles: builder for backend, builder for front end, designer or pitch lead and a floating integrator.", "Agree on a shared repository, branching rules and a 2-hour check-in cadence.", "Set a feature freeze time at least 4 hours before demo."],
+      "drills": ["Run a 30-minute mock planning session with 3 friends and assign roles and a milestone plan.", "Practise a 5-minute stand-up where each person states done, next and blocked."],
+      "mastery": "You can run a team kickoff that ends with named roles, a task list and a feature freeze time.",
+      "mistakes": ["Four backend engineers and no designer or presenter.", "Everyone editing the same files and creating conflicts.", "Never checking in, so blockers sit for hours."]
+    },
+    {
+      "id": "mvp-scoping", "name": "Scoping an MVP", "tier": 2, "requires": ["idea-generation", "team-formation-roles"], "hours": 4,
+      "summary": "The demo, not the codebase, is your product. Cut everything that the two-minute story does not need and stub the rest.",
+      "steps": ["Write the demo script first and list only the screens and actions it shows.", "Split work into must, should and could, and build the musts end to end before polishing.", "Fake what you must with seed data or mocked responses, and say so honestly if asked.", "Create a timeline with hard checkpoints, such as a working core at hour 12 of a 24-hour event."],
+      "drills": ["Take a feature-rich idea and cut it to a 3-screen demo path in 30 minutes.", "Build a timeline for a 36-hour event with sleep, meals and a freeze time included."],
+      "mastery": "You can reduce an idea to a demo path of 3 or fewer screens and a timeline that includes sleep and a code freeze.",
+      "mistakes": ["Building sign-up flows and settings screens the demo never shows.", "Polishing the home page before the core feature works.", "Planning for no sleep and crashing on Sunday."]
+    },
+    {
+      "id": "git-and-integration", "name": "Shared Code Under Pressure", "tier": 2, "requires": ["team-formation-roles", "rapid-prototyping-stack"], "hours": 5,
+      "summary": "Merging four people's work in a few hours is a skill. Small commits and early integration beat last-minute heroics.",
+      "steps": ["Set up the repository in the first hour with a working hello world that everyone can run.", "Use short-lived branches or trunk-based commits and pull before every push.", "Integrate the front end and backend within the first third of the event, not at the end.", "Keep a staging deployment and a known working commit tagged as a fallback."],
+      "drills": ["Run a 2-hour mock sprint with 3 people where the integration must pass at the 1-hour mark.", "Practise resolving 3 merge conflicts under a 10-minute limit."],
+      "mastery": "Your team keeps a deployed, working main branch at every check-in throughout an event.",
+      "mistakes": ["Leaving integration until the last two hours.", "Pushing broken code to main with no tag to fall back on.", "Forgetting to commit design files and assets."]
+    },
+    {
+      "id": "demo-and-pitch", "name": "Pitching and Demoing", "tier": 3, "requires": ["mvp-scoping"], "hours": 8,
+      "summary": "Judges see dozens of projects in a day. A tight story, a smooth live demo and a clear ask turn a decent build into a winner.",
+      "steps": ["Structure the pitch: problem in 20 seconds, live demo in 60, tech and impact in 20 and next steps in 10.", "Script the demo with a single user path and set up seed data so nothing breaks.", "Record a backup video of the demo in case Wi-Fi fails.", "Rehearse out loud with a timer at least 5 times and have one person present while another drives."],
+      "drills": ["Deliver a 2-minute pitch with a timer 5 times, cutting 10 seconds each time.", "Present to a stranger and ask them to restate the problem and solution afterwards."],
+      "mastery": "You can deliver a 2-minute pitch with a live demo that a stranger can summarise correctly, and finish within 5 seconds of the limit.",
+      "mistakes": ["Spending half the pitch on architecture instead of the problem.", "Relying on conference Wi-Fi for the live demo.", "Letting the pitch overrun and getting cut off."]
+    },
+    {
+      "id": "time-and-energy-management", "name": "Sleep, Food and Pace", "tier": 3, "requires": ["mvp-scoping"], "hours": 3,
+      "summary": "A tired team ships bugs. Planned rest and a steady pace give you better work in the final hours than an all-nighter does.",
+      "steps": ["Plan at least 4 to 5 hours of sleep and set an alarm for the freeze time.", "Eat real meals, drink water and take 10-minute walks every 3 hours to reset focus.", "Use timeboxes of 90 minutes for hard tasks and ask for help after 30 minutes stuck.", "Keep a shared bug list and do not start new features after the freeze."],
+      "drills": ["Practise a 6-hour build day with timeboxes and a 10-minute break each 90 minutes.", "Track how many tasks you complete before and after a short walk across two sessions."],
+      "mastery": "You finish an event with a working demo, at least one block of sleep and no new features added after the freeze.",
+      "mistakes": ["Skipping sleep and then introducing bugs in the final hours.", "Living on energy drinks and skipping meals.", "Starting a new feature after the freeze."]
+    },
+    {
+      "id": "design-and-ux-polish", "name": "Fast Design and UX Polish", "tier": 3, "requires": ["mvp-scoping", "git-and-integration"], "hours": 8,
+      "summary": "A clean interface makes a basic project feel finished. A few design rules and a component library deliver most of the effect.",
+      "steps": ["Sketch the screens on paper or in Figma before coding and share it with the team.", "Use a component library like Tailwind with shadcn, Material or Bootstrap for consistent spacing and controls.", "Limit the palette to one accent colour, one font family and generous whitespace.", "Add loading states, empty states and friendly error messages for demo-path actions."],
+      "drills": ["Redesign a rough interface in 90 minutes using only a component library and one accent colour.", "Run a 5-person hallway test and fix the top 3 confusion points."],
+      "mastery": "A first-time user can complete your demo path unaided and your screens look consistent on a projector.",
+      "mistakes": ["Using five fonts and many colours.", "Forgetting the loading and error states during the demo.", "Testing only on your own laptop screen size."]
+    },
+    {
+      "id": "hardware-and-ml-hacks", "name": "Hardware and AI Hacks", "tier": 4, "requires": ["api-integration", "design-and-ux-polish"], "hours": 25,
+      "summary": "Projects with sensors, microcontrollers or trained models stand out, but also fail in dramatic ways. Plan for the risks.",
+      "steps": ["Learn to prototype with an Arduino, ESP32 or Raspberry Pi and borrow the sponsor hardware early.", "Use a pretrained model or hosted inference API rather than training from scratch.", "Test hardware on the demo table with a power supply and a backup device.", "Handle batteries and soldering safely, with ventilation and eye protection."],
+      "drills": ["Build a sensor to web dashboard pipeline in under 6 hours.", "Evaluate a pretrained model on 50 sample inputs and document where it fails."],
+      "mastery": "You have demoed a hardware or AI-driven project that worked live, with a fallback if a component failed.",
+      "mistakes": ["Training a model from scratch in 24 hours.", "Bringing hardware that has never been powered on.", "Having no backup device or recorded demo."]
+    },
+    {
+      "id": "judging-and-sponsor-strategy", "name": "Judging and Sponsor Strategy", "tier": 4, "requires": ["demo-and-pitch", "idea-generation"], "hours": 10,
+      "summary": "Winning is partly craft and partly strategy. Understanding each rubric and tailoring the pitch to sponsor tracks increases your odds.",
+      "steps": ["Map your project to 2 or 3 sponsor tracks and use their API in a meaningful way.", "Talk to sponsor engineers during the event and ask for feedback on your approach.", "Adjust the pitch to emphasise each judging criterion in order of weight.", "Submit a clear Devpost page with screenshots, a video, a repository link and a tech list before the deadline."],
+      "drills": ["Rewrite your pitch for 3 different rubrics.", "Write a Devpost submission and ask two people to find missing information."],
+      "mastery": "You have placed or won a track prize at a hackathon with at least 50 participants.",
+      "mistakes": ["Adding a sponsor API with no real use for the product.", "Submitting a page with no demo video.", "Missing the submission deadline by minutes."]
+    },
+    {
+      "id": "post-event-follow-through", "name": "Turning a Hack into More", "tier": 4, "requires": ["demo-and-pitch", "git-and-integration"], "hours": 15,
+      "summary": "The weekend is the start. Cleaning up, collecting feedback and following up with contacts can turn a hack into a product, portfolio piece or job.",
+      "steps": ["Within a week, tidy the repository, write a proper README and add a licence.", "Message the people you met, including judges and sponsors, with a short thank-you and a link.", "Gather feedback from 10 potential users and decide whether to continue or archive it.", "Write a short post about what you built and what you learned."],
+      "drills": ["Publish a cleaned repository with a README within 7 days of an event.", "Send 5 follow-up messages to contacts, each with a specific reference to a conversation."],
+      "mastery": "You have converted a hackathon project into a public portfolio piece, a pilot with users or a job lead.",
+      "mistakes": ["Leaving the repository in its weekend state forever.", "Sending generic networking messages.", "Treating a prize as the end of the project."]
+    },
+    {
+      "id": "serial-winner-strategy", "name": "Consistent Winning", "tier": 5, "requires": ["judging-and-sponsor-strategy", "hardware-and-ml-hacks"], "hours": 60,
+      "summary": "Experienced hackers win repeatedly by preparing, picking events well and building reusable assets. It is craft, planning and repeatable process.",
+      "steps": ["Keep a library of reusable components, pitch templates and a deploy pipeline tuned over many events.", "Choose events strategically by prize pool, sponsor fit and competitiveness.", "Analyse each result by reading judge feedback and update your playbook.", "Build a long-term team with practised roles and shared tooling."],
+      "drills": ["Enter 4 events across 6 months and keep a log of scores, feedback and lessons.", "Run a post-mortem after each event and change one process each time."],
+      "mastery": "You have won or placed at 3 or more hackathons or one major national or global event.",
+      "mistakes": ["Entering every event and burning out.", "Skipping post-mortems.", "Winning with a team that never improves its process."]
+    },
+    {
+      "id": "organising-and-mentoring", "name": "Organising and Mentoring", "tier": 5, "requires": ["post-event-follow-through", "serial-winner-strategy"], "hours": 60,
+      "summary": "Running an event or mentoring teams gives back to the community and teaches you what makes hackathons work from the other side.",
+      "steps": ["Volunteer as a mentor, helping teams scope their projects and unblock bugs.", "Join an organising team to handle sponsors, logistics, code of conduct and food.", "Design judging rubrics that are fair and transparent and train judges to use them.", "Collect post-event feedback and publish a short report for next year's organisers."],
+      "drills": ["Mentor 5 teams across a weekend and note the biggest scoping issue you see.", "Plan the schedule and budget for a 60-person event."],
+      "mastery": "You have helped run a hackathon of 50 or more participants and received positive feedback from attendees and sponsors.",
+      "mistakes": ["Solving mentees' problems for them.", "Leaving the code of conduct and safety plan to the last week.", "Underestimating food, power and Wi-Fi needs."]
+    }
+  ]
+}

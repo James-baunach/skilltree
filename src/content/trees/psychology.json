@@ -1,0 +1,157 @@
+{
+  "hobby": "psychology",
+  "nodes": [
+    {
+      "id": "what-psychology-studies", "name": "What Psychology Studies", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Get oriented: psychology is the scientific study of behaviour and mental processes, and it differs from pop psychology, self-help and therapy.",
+      "steps": ["Read the first chapter of a good intro text such as Psychology by Daniel Schacter or Myers' Psychology.", "List the main subfields: cognitive, social, developmental, clinical, biological and personality.", "Write one everyday question for each subfield, such as 'Why do I forget names?'", "Note the difference between a psychologist, a psychiatrist and a counsellor."],
+      "drills": ["Sort 12 magazine headlines into subfields in 15 minutes.", "Explain the difference between science and self-help in 3 sentences."],
+      "mastery": "You can describe six subfields with one real example of each, from memory, in under three minutes.",
+      "mistakes": ["Thinking psychology is only about therapy.", "Trusting any claim that starts with 'Psychologists say'.", "Mixing up psychiatrists and psychologists."]
+    },
+    {
+      "id": "scientific-method-psych", "name": "How Psychologists Know", "tier": 1, "requires": ["what-psychology-studies"], "hours": 4,
+      "summary": "Understand experiments, correlation versus causation, control groups, random assignment and why many famous findings need caution.",
+      "steps": ["Learn the vocabulary: independent and dependent variable, control, randomisation, blind and double-blind.", "Read three news stories about studies and find the actual sample size and design.", "Decide for each whether the result shows a cause or only a link.", "Look up the replication crisis and name two classic findings that failed to replicate."],
+      "drills": ["Critique 5 headlines using a checklist of sample, control, effect size and source.", "Design a simple two-group experiment on whether music helps studying."],
+      "mastery": "Given a study summary, you correctly say whether it shows causation and name at least two weaknesses in under 5 minutes.",
+      "mistakes": ["Reading correlation as cause.", "Trusting small samples of 20 undergraduates.", "Believing one study settles a question."]
+    },
+    {
+      "id": "memory-and-forgetting", "name": "Memory and Forgetting", "tier": 1, "requires": ["what-psychology-studies"], "hours": 5,
+      "summary": "Learn how memory encodes, stores and retrieves, why it is reconstructive and what actually helps you remember.",
+      "steps": ["Learn the stages: sensory, short-term or working memory and long-term memory.", "Read about Ebbinghaus's forgetting curve and Loftus's work on misleading questions.", "Test yourself with a 15-item list, then recall after 10 minutes and a day later.", "Try spaced repetition with a flashcard app for one week."],
+      "drills": ["Run the list test on yourself on 3 different days and chart recall.", "Learn 30 flashcards using spacing: day 1, 3, 7."],
+      "mastery": "You explain why eyewitness memory is unreliable and apply spaced retrieval to learn 30 new items with at least 80 per cent recall after a week.",
+      "mistakes": ["Believing memory is like a video recording.", "Re-reading notes instead of testing yourself.", "Cramming in one long session."]
+    },
+    {
+      "id": "emotion-basics", "name": "Emotion Basics", "tier": 1, "requires": ["what-psychology-studies"], "hours": 4,
+      "summary": "Understand what emotions are, how they differ from moods, and how naming and regulating them works.",
+      "steps": ["Read about appraisal theories and the idea that emotions combine bodily arousal and interpretation.", "Keep a mood log for 7 days noting trigger, feeling, body sensation and intensity from 1 to 10.", "Practise labelling emotions with precise words beyond 'good' and 'bad'.", "Try cognitive reappraisal on one stressful event."],
+      "drills": ["Log 3 emotional episodes per day for a week.", "Practise one 5-minute reappraisal exercise a day for 5 days."],
+      "mastery": "You can name emotions with precision, explain appraisal in a minute and show a logged example where reappraisal reduced intensity by at least 2 points.",
+      "mistakes": ["Assuming suppression works as regulation.", "Labelling every feeling as stress.", "Treating a mood log as a diagnosis."]
+    },
+    {
+      "id": "habit-and-motivation", "name": "Habits and Motivation", "tier": 1, "requires": ["scientific-method-psych"], "hours": 5,
+      "summary": "Learn how habits form from cues, routines and rewards, and what research says about intrinsic and extrinsic motivation.",
+      "steps": ["Learn the cue, routine, reward loop and read about implementation intentions ('If X, then I will Y').", "Pick one small habit and attach it to an existing cue, such as 2 minutes of stretching after brushing teeth.", "Track it daily on a calendar for 4 weeks.", "Read about self-determination theory: autonomy, competence and relatedness."],
+      "drills": ["Run a 28-day habit trial and record misses and reasons.", "Write 3 if-then plans for obstacles you expect."],
+      "mastery": "You build one habit that holds for 4 weeks with at least 80 per cent of days completed and explain which psychological principles you used.",
+      "mistakes": ["Starting with too big a habit.", "Relying on motivation rather than cues.", "Using rewards that undermine interest."]
+    },
+    {
+      "id": "cognitive-biases", "name": "Cognitive Biases and Heuristics", "tier": 2, "requires": ["scientific-method-psych", "memory-and-forgetting"], "hours": 8,
+      "summary": "Learn the systematic errors in judgment such as anchoring, confirmation bias and availability, and how to catch them in practice.",
+      "steps": ["Read Kahneman's Thinking, Fast and Slow chapters on System 1 and 2.", "Study 8 biases with a real example each: anchoring, availability, confirmation, sunk cost, framing, hindsight, base rate neglect and overconfidence.", "Run the anchoring test on 5 friends and compare their numeric guesses.", "Keep a decision journal for 2 weeks."],
+      "drills": ["Record 5 decisions, your confidence and the outcome, then compare.", "Spot one bias per day in news or at work for 14 days."],
+      "mastery": "You explain 8 biases with examples and show from your journal a measured calibration gap, such as 80 per cent confidence but 60 per cent correct.",
+      "mistakes": ["Thinking knowing about biases makes you immune.", "Calling every disagreement a bias.", "Ignoring that heuristics are often useful."]
+    },
+    {
+      "id": "social-influence", "name": "Social Influence and Groups", "tier": 2, "requires": ["scientific-method-psych"], "hours": 8,
+      "summary": "Understand conformity, obedience, persuasion and group dynamics through classic and modern studies and their critiques.",
+      "steps": ["Read about Asch's conformity lines and Milgram's obedience studies, plus the criticism of each.", "Learn Cialdini's six principles of influence.", "Identify each principle in 5 real advertisements.", "Reflect on one situation where you went along with a group against your private view."],
+      "drills": ["Analyse 5 ads in 20 minutes with the principle used.", "Write a 300-word critique of the Stanford prison experiment's methods."],
+      "mastery": "You can identify which of Cialdini's principles an unfamiliar sales pitch uses and say how to resist it.",
+      "mistakes": ["Treating classic studies as settled facts.", "Believing you are immune to influence.", "Using persuasion techniques manipulatively."]
+    },
+    {
+      "id": "development-and-attachment", "name": "Development and Attachment", "tier": 2, "requires": ["emotion-basics"], "hours": 8,
+      "summary": "Learn how people change across the lifespan, including attachment styles, Piaget's stages and the nature versus nurture debate.",
+      "steps": ["Read about Bowlby and Ainsworth's attachment theory and the four styles.", "Compare Piaget's stages with Vygotsky's zone of proximal development.", "Read about twin and adoption studies to see how heritability is estimated.", "Apply attachment ideas to one adult relationship pattern, carefully."],
+      "drills": ["Make a one-page timeline of lifespan stages with key tasks.", "Explain heritability in 100 words without saying it is 'genes versus environment'."],
+      "mastery": "You describe the four attachment styles accurately and explain what a heritability of 0.5 does and does not mean.",
+      "mistakes": ["Reading heritability as fixed destiny.", "Treating attachment styles as labels for people.", "Blaming parents for every outcome."]
+    },
+    {
+      "id": "personality-and-traits", "name": "Personality and Individual Differences", "tier": 2, "requires": ["scientific-method-psych"], "hours": 6,
+      "summary": "Understand the Big Five model, how it compares with typologies like MBTI, and what trait measures can and cannot predict.",
+      "steps": ["Learn the Big Five: openness, conscientiousness, extraversion, agreeableness and neuroticism.", "Take a validated free Big Five test and read the percentile results.", "Compare reliability and validity evidence for Big Five and MBTI.", "Think about which traits predict job performance or health."],
+      "drills": ["Retake the Big Five after 2 weeks to see stability.", "Write a one-page comparison of Big Five and MBTI evidence."],
+      "mastery": "You explain the five traits with behavioural examples and justify why psychologists prefer them over four-letter types.",
+      "mistakes": ["Using a trait score to excuse behaviour.", "Treating online quizzes as diagnoses.", "Thinking traits cannot change at all."]
+    },
+    {
+      "id": "stress-sleep-wellbeing", "name": "Stress, Sleep and Wellbeing", "tier": 3, "requires": ["emotion-basics", "habit-and-motivation"], "hours": 10,
+      "summary": "Apply evidence on stress responses, sleep, exercise and positive habits to your own life, and know when to seek professional help.",
+      "steps": ["Learn the stress response, including the role of cortisol, and the difference between acute and chronic stress.", "Read about sleep cycles and keep a 14-day sleep diary of bedtime, waking and quality.", "Try one evidence-based tool: paced breathing, a 10-minute walk or a gratitude note.", "Learn warning signs that warrant a GP or mental health professional."],
+      "drills": ["Run a 2-week sleep diary and adjust one variable at a time.", "Test two stress tools for 5 days each and compare ratings."],
+      "mastery": "You show a before and after record from a 2-week experiment and can name warning signs that require professional help.",
+      "mistakes": ["Changing five variables at once.", "Self-diagnosing serious conditions.", "Treating wellbeing tips as a replacement for treatment."]
+    },
+    {
+      "id": "clinical-basics", "name": "Mental Health and Clinical Basics", "tier": 3, "requires": ["development-and-attachment", "stress-sleep-wellbeing"], "hours": 12,
+      "summary": "Understand common conditions such as anxiety, depression and ADHD at an informed lay level, and how evidence-based therapies like CBT work.",
+      "steps": ["Read reliable lay sources such as NHS or NIMH pages on anxiety, depression and ADHD.", "Learn the CBT model linking thoughts, feelings and behaviour, and try one thought record.", "Study how diagnosis works and why DSM categories are debated.", "Learn how to respond supportively when a friend discloses a struggle."],
+      "drills": ["Complete 5 thought records on real worries.", "Write a short script for supportive listening and practise with a friend."],
+      "mastery": "You describe CBT's core model with a worked example and explain how to point a friend towards professional help.",
+      "mistakes": ["Diagnosing friends or family.", "Treating mental illness as a lack of willpower.", "Offering advice instead of listening."]
+    },
+    {
+      "id": "reading-research-papers", "name": "Reading Research Papers", "tier": 3, "requires": ["scientific-method-psych", "cognitive-biases"], "hours": 12,
+      "summary": "Read primary studies critically: method, sample, statistics, effect size and limitations, rather than relying on press summaries.",
+      "steps": ["Find open-access papers via Google Scholar or PubMed.", "Read the abstract, then methods, then results, and only afterwards the discussion.", "Note sample size, effect size, confidence intervals and the stated limitations.", "Compare the paper with the news headline written about it."],
+      "drills": ["Read one paper a week for 6 weeks with a half-page critique each.", "Learn p-values, effect size and confidence intervals through 10 worked examples."],
+      "mastery": "You critique a new study in 400 words, correctly noting design flaws, effect size and what claims the data support.",
+      "mistakes": ["Reading only the abstract.", "Treating p less than 0.05 as proof.", "Ignoring effect size and sample size."]
+    },
+    {
+      "id": "statistics-for-psychology", "name": "Statistics for Psychology", "tier": 3, "requires": ["reading-research-papers"], "hours": 20,
+      "summary": "Learn the core stats used in psychology, descriptive measures, correlation, t-tests, and basic regression, enough to check a claim yourself.",
+      "steps": ["Learn mean, median, standard deviation and distributions.", "Calculate a correlation and a t-test in a spreadsheet, JASP or R on a public dataset.", "Interpret effect sizes such as Cohen's d and r.", "Study multiple comparisons and why p-hacking inflates false positives."],
+      "drills": ["Analyse 3 open datasets in 3 weeks with a one-page report each.", "Simulate p-hacking by testing 20 random variables and see how many are 'significant'."],
+      "mastery": "You run a t-test and correlation on a dataset, report effect size and confidence interval correctly, and explain what the result does not show.",
+      "mistakes": ["Running many tests and reporting only the significant one.", "Confusing statistical and practical significance.", "Ignoring outliers and assumptions."]
+    },
+    {
+      "id": "run-a-mini-study", "name": "Running a Mini Study", "tier": 4, "requires": ["statistics-for-psychology", "reading-research-papers"], "hours": 25,
+      "summary": "Design, run and analyse a small ethical study such as a survey or simple experiment, with a pre-registered plan.",
+      "steps": ["Choose a narrow hypothesis, such as whether a 10-minute walk improves mood scores.", "Write a plan with sample size, measures, analysis and stopping rule before collecting data; register it on OSF.", "Get informed consent, keep data anonymous and tell participants they can withdraw.", "Collect at least 30 participants, analyse as planned and write a 1,000-word report."],
+      "drills": ["Pilot the procedure with 5 people first and fix problems.", "Write the analysis script before data arrive."],
+      "mastery": "You complete a pre-registered study with at least 30 participants and report results honestly, including any null finding.",
+      "mistakes": ["Skipping consent and anonymity.", "Changing hypotheses after seeing data.", "Hiding null results."]
+    },
+    {
+      "id": "applied-decision-making", "name": "Applying Psychology to Decisions", "tier": 4, "requires": ["cognitive-biases", "stress-sleep-wellbeing"], "hours": 15,
+      "summary": "Build personal and team practices that reduce bias: premortems, base rates, checklists and calibrated forecasting.",
+      "steps": ["Run a premortem on a real project: imagine it failed and list reasons.", "Use reference-class forecasting: find the base rate for similar projects before estimating.", "Join a forecasting platform such as Metaculus or Good Judgment Open and make 30 predictions.", "Calculate your Brier score or calibration chart."],
+      "drills": ["Make 30 probability forecasts and review calibration after resolution.", "Run two premortems with a team and compare risks found."],
+      "mastery": "Your 30 forecasts show calibration within 10 percentage points in the 60 to 90 per cent bins.",
+      "mistakes": ["Giving only 50 or 100 per cent predictions.", "Not recording forecasts so hindsight rewrites them.", "Skipping base rates."]
+    },
+    {
+      "id": "specialised-area-deep-dive", "name": "Deep Dive in One Area", "tier": 4, "requires": ["clinical-basics", "reading-research-papers"], "hours": 30,
+      "summary": "Choose one area, such as cognitive psychology, social psychology or behavioural economics, and read widely in the primary literature.",
+      "steps": ["Pick an area and read a standard textbook chapter by chapter.", "Follow key journals such as Psychological Science or the Journal of Personality and Social Psychology via abstracts.", "Follow a replication debate and note both sides.", "Write a 2,000-word review of one question."],
+      "drills": ["Read 2 papers a week for 8 weeks with summaries.", "Present a 15-minute talk to friends or a local group."],
+      "mastery": "You write a 2,000-word literature review on one question that cites at least 10 sources and notes replication status.",
+      "mistakes": ["Reading only popular books.", "Ignoring failed replications.", "Staying a generalist forever."]
+    },
+    {
+      "id": "teach-and-communicate", "name": "Teaching Psychology to Others", "tier": 4, "requires": ["specialised-area-deep-dive"], "hours": 15,
+      "summary": "Explain findings accurately and engagingly to non-experts, with honest caveats and no hype.",
+      "steps": ["Pick a finding and write a 700-word piece with the claim, evidence and limitations.", "Give a 20-minute talk with one demonstration, such as a memory test.", "Ask for feedback on clarity and whether the audience can restate the key point.", "Correct any errors you find afterwards, publicly."],
+      "drills": ["Deliver 3 talks in 3 months to different audiences.", "Rewrite a press release into an accurate 200-word summary."],
+      "mastery": "An audience of non-experts can restate your main finding and its main caveat after a 20-minute talk.",
+      "mistakes": ["Overselling a single study.", "Using jargon without definitions.", "Giving personal advice as if it were science."]
+    },
+    {
+      "id": "community-or-study-leadership", "name": "Evidence Club Leadership", "tier": 5, "requires": ["teach-and-communicate", "run-a-mini-study"], "hours": 40,
+      "summary": "Lead a reading group or evidence club where members evaluate claims and run small studies together.",
+      "steps": ["Recruit 6 to 10 members and set a monthly paper-reading schedule.", "Rotate a presenter who must give method, results and a critique.", "Run one group study per quarter with shared analysis.", "Publish summaries on a blog or newsletter."],
+      "drills": ["Run 6 monthly meetings and track attendance and quality of discussion.", "Complete one group experiment and publish the result."],
+      "mastery": "Your group runs for six months and completes at least one jointly designed study with a written report.",
+      "mistakes": ["Choosing papers that are too technical.", "Letting loudest members decide conclusions.", "Not recording decisions and data."]
+    },
+    {
+      "id": "advance-formal-learning", "name": "Formal Study and Contribution", "tier": 5, "requires": ["run-a-mini-study", "specialised-area-deep-dive"], "hours": 60,
+      "summary": "Consider extending into formal credentials or contributing to real research, for example as a volunteer participant, research assistant or part-time student.",
+      "steps": ["Complete an introductory university course, such as an open Yale or OpenLearn psychology module, with assignments.", "Contact a local university lab about volunteering or helping with data entry.", "Assist in or replicate a published study with the lab's guidance.", "Evaluate whether a part-time degree or accreditation, such as BPS or APA pathways, fits you."],
+      "drills": ["Finish a full open course with graded quizzes.", "Complete 20 hours of supervised research assistance."],
+      "mastery": "You complete a graded course or supervised lab contribution and receive written feedback from a qualified researcher.",
+      "mistakes": ["Presenting yourself as a qualified psychologist.", "Offering therapy without training.", "Ignoring ethics approval for research."]
+    }
+  ]
+}

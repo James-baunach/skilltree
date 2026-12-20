@@ -1,0 +1,165 @@
+{
+  "hobby": "note-taking",
+  "nodes": [
+    {
+      "id": "capture-habit", "name": "Capture Habit", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A note you never wrote down is a thought you lost. Build the reflex of catching ideas in one trusted place the moment they appear.",
+      "steps": ["Pick one capture tool you always have with you, such as a phone app or a pocket notebook, and use only that.", "Write the idea in a short sentence that you will still understand in a week, not a single cryptic word.", "Capture first and organise later; never stop to file something while the thought is still fresh.", "Keep a quick-add shortcut on your phone home screen so capturing takes under five seconds."],
+      "drills": ["For three days, capture every idea, task or quote that crosses your mind and count how many you caught each evening.", "Read your captures at the end of day 3 and mark which ones you could not understand without context."],
+      "mastery": "You can capture at least 10 items in one day without leaving your tool, and understand every one of them a week later.",
+      "mistakes": ["Using three different capture places so nothing is ever in one spot.", "Writing fragments so short they mean nothing later.", "Trying to sort and tag at the moment of capture."]
+    },
+    {
+      "id": "inbox-processing", "name": "Inbox Processing", "tier": 1, "requires": ["capture-habit"], "hours": 2,
+      "summary": "Captured notes are raw material. A regular sweep turns the pile into decisions: keep, act on, file, or delete.",
+      "steps": ["Set a daily or twice-weekly slot of ten minutes to empty your inbox of raw captures.", "For each item ask: is it actionable, is it worth keeping as reference, or is it junk?", "Move tasks to your task list, reference material to a notes folder, and delete the rest without guilt.", "Process from oldest to newest and finish with the inbox at zero."],
+      "drills": ["Run a ten-minute inbox sweep every day for one week and write down the number of items left at the end.", "Time yourself on one sweep and try to cut the time by a quarter on the next."],
+      "mastery": "You can bring a 20-item inbox to zero in under 10 minutes, with every item either filed, scheduled or deleted.",
+      "mistakes": ["Letting the inbox grow for weeks until it feels impossible.", "Re-reading every note in full instead of making a quick decision.", "Keeping everything just in case."]
+    },
+    {
+      "id": "choosing-a-tool", "name": "Choosing Your Tool", "tier": 1, "requires": ["capture-habit"], "hours": 3,
+      "summary": "Paper, Obsidian, Logseq, Notion, Apple Notes: the best tool is the one that survives a bad week. Pick for portability and speed, not features.",
+      "steps": ["List what you need: search, links between notes, mobile capture, offline access and easy export.", "Trial two candidate tools for one week each, using real notes, not test data.", "Prefer plain-text or Markdown formats so your notes outlive any single app.", "Commit to one tool for at least three months before judging it."],
+      "drills": ["Write the same ten notes in two tools and rate each on speed of capture and ease of finding them again.", "Export your notes from your chosen tool once and open the file in a plain text editor to check portability."],
+      "mastery": "You can name why you chose your tool, export all notes to Markdown or text, and open them elsewhere without losing content.",
+      "mistakes": ["Hopping between apps instead of building notes.", "Spending days tuning plugins and themes before writing anything.", "Locking notes into a proprietary format with no export."]
+    },
+    {
+      "id": "structured-headings", "name": "Clear Titles and Headings", "tier": 1, "requires": ["choosing-a-tool"], "hours": 2,
+      "summary": "A note with a descriptive title and tidy headings can be found and skimmed. Titles that state the idea beat titles that state the topic.",
+      "steps": ["Title each note with a claim or specific subject, such as 'Spaced repetition beats rereading', not 'Learning'.", "Use one level of headings and short bullets so you can scan the note in ten seconds.", "Put the date and the source at the top of every note taken from a book, talk or article.", "Keep each note about one thing; split it when you notice two topics."],
+      "drills": ["Rewrite five old vague notes with sharper titles and one-line summaries at the top.", "Take notes on a ten-minute video using only headings and bullets, then check you can skim the result in under a minute."],
+      "mastery": "You can open any of your notes, chosen at random, and say what it is about from its title alone.",
+      "mistakes": ["Titles like 'Meeting notes' or 'Misc' that say nothing.", "Packing five unrelated ideas into one long note.", "Skipping the source, so you can't trust the note later."]
+    },
+    {
+      "id": "search-and-retrieval", "name": "Search and Retrieval", "tier": 1, "requires": ["structured-headings"], "hours": 2,
+      "summary": "Notes only matter if you can find them again. Learn your tool's search operators and build a habit of searching before you write.",
+      "steps": ["Learn your tool's search syntax: exact phrases, tags, folders, dates and boolean operators.", "Before creating any note, search for existing notes on the topic and extend them instead of duplicating.", "Use consistent words for the same concept so searches succeed; keep a small list of preferred terms.", "Pin or star the handful of notes you open every week."],
+      "drills": ["Pick 10 old notes and time how long it takes to find each; aim for under 20 seconds per note.", "Search for five topics before writing about them this week and note how many duplicates you avoided."],
+      "mastery": "You can retrieve any note you wrote in the last month in under 30 seconds using search alone.",
+      "mistakes": ["Creating duplicate notes because you never search first.", "Using different words for the same idea so search fails.", "Relying on folder hunting rather than search."]
+    },
+    {
+      "id": "cornell-method", "name": "Cornell Method", "tier": 2, "requires": ["structured-headings"], "hours": 4,
+      "summary": "The Cornell layout splits a page into notes, cues and a summary. It forces you to process material instead of copying it.",
+      "steps": ["Divide a page into a wide right column for notes, a narrow left cue column, and a summary box at the bottom.", "During a lecture or reading, write main points in the notes column in your own words.", "Afterwards, write questions or keywords in the cue column that each note answers.", "Write a two-sentence summary in the bottom box, then cover the notes and quiz yourself from the cues."],
+      "drills": ["Take Cornell notes on a 20-minute talk, then answer every cue question aloud with the notes covered.", "Do this for three different sources over a week and track what percentage of cue questions you answered correctly."],
+      "mastery": "You can answer at least 80 percent of your own cue questions correctly a week after taking the notes.",
+      "mistakes": ["Transcribing everything instead of selecting main ideas.", "Filling in the cue column but never testing yourself with it.", "Skipping the summary, which is where understanding is checked."]
+    },
+    {
+      "id": "outline-and-mind-map", "name": "Outlines and Mind Maps", "tier": 2, "requires": ["structured-headings"], "hours": 4,
+      "summary": "Outlines show hierarchy, mind maps show relationships. Knowing both lets you choose the shape that fits the material.",
+      "steps": ["Use a nested outline for material with clear hierarchy, such as a textbook chapter or a talk.", "Use a mind map with the central topic in the middle and branches for subtopics when exploring or brainstorming.", "Limit each branch to a few words so the map stays readable on one page.", "After finishing, convert one map into an outline to see which suits that material."],
+      "drills": ["Make an outline and a mind map of the same article and compare which one helps you retell it better.", "Draw a mind map from memory of a book chapter, then check it against the text for missing branches."],
+      "mastery": "You can summarise a 3,000-word article on one page, in either form, and retell it from that page for two minutes.",
+      "mistakes": ["Writing full sentences on mind map branches.", "Using outlines for messy brainstorming where connections matter more than hierarchy.", "Making maps so large nobody can review them."]
+    },
+    {
+      "id": "highlight-to-notes", "name": "Reading Notes That Work", "tier": 2, "requires": ["inbox-processing", "structured-headings"], "hours": 5,
+      "summary": "Highlighting feels productive but teaches little. Turn highlights into short notes in your own words, with page references.",
+      "steps": ["Read a chapter, marking only passages that surprise you or change your mind.", "After reading, close the book and write down the three biggest ideas from memory.", "Then reopen the book and add quotes or page numbers for the points you want to keep.", "Write one line per idea on how it connects to something you already know."],
+      "drills": ["After each chapter this week, write a five-line note from memory before looking back at the text.", "Reduce a 20-highlight chapter to 5 notes in your own words and count how many you can still explain the next day."],
+      "mastery": "You can produce a one-page note on a chapter from memory, then verify it against the book with at most two errors.",
+      "mistakes": ["Highlighting half the page and learning nothing.", "Copying quotes without paraphrasing them.", "Skipping page numbers and being unable to cite later."]
+    },
+    {
+      "id": "tagging-and-folders", "name": "Tags, Folders and Naming", "tier": 2, "requires": ["search-and-retrieval", "choosing-a-tool"], "hours": 4,
+      "summary": "A light organising scheme stops your notes becoming a swamp. Keep it shallow and organise by how you will use notes, not by subject alone.",
+      "steps": ["Create a few top-level folders by use, such as Projects, Areas, Resources and Archive (the PARA method).", "Use tags sparingly for status or type, like #to-review or #book, not for every possible topic.", "Adopt a naming convention with dates in ISO form, such as 2026-03-14, so files sort correctly.", "Review and prune the tag list monthly, merging near-duplicates."],
+      "drills": ["Sort your last 50 notes into your scheme in one sitting and note which ones were hard to place.", "Reduce your tag list to 15 or fewer by merging synonyms and deleting tags used once."],
+      "mastery": "You can file a new note in under 15 seconds, and your tag list stays under about 20 active tags.",
+      "mistakes": ["Building deep folder trees nobody remembers.", "Creating a new tag for each note.", "Changing the scheme every month."]
+    },
+    {
+      "id": "atomic-notes", "name": "Atomic Notes", "tier": 3, "requires": ["highlight-to-notes", "tagging-and-folders"], "hours": 6,
+      "summary": "An atomic note holds one idea, written so it makes sense by itself. This is the building block of Zettelkasten and of reusable knowledge.",
+      "steps": ["Take one idea from a source and write it as a single note in a few sentences, in your own words.", "Write as though explaining to a stranger, with no reliance on the source being open.", "Give the note a title that states the idea as a short sentence.", "Split any note that grows beyond one screen or covers two claims."],
+      "drills": ["Write 10 atomic notes from one book chapter and test whether each makes sense without the book.", "Pick 5 long notes from your archive and split each into at least two atomic notes."],
+      "mastery": "You can hand any of your atomic notes to a friend and they can state its single idea after reading it once.",
+      "mistakes": ["Copy-pasting passages instead of rewriting.", "Cramming multiple ideas into one note.", "Notes that depend on missing context to be understood."]
+    },
+    {
+      "id": "linking-notes", "name": "Linking Notes", "tier": 3, "requires": ["atomic-notes"], "hours": 6,
+      "summary": "Links turn a pile of notes into a network. Each link should say why two notes belong together, not just that they do.",
+      "steps": ["After writing a note, search for two or three related notes and link them with a sentence explaining the relationship.", "Use wiki-style links in tools such as Obsidian or Logseq so you can follow connections by clicking.", "Create index or 'map of content' notes that list links to the best notes on a subject.", "Check backlinks regularly to find unexpected connections."],
+      "drills": ["Add at least 3 meaningful links to each of 15 notes and write a clause explaining each link.", "Build one map-of-content note for a topic with at least 12 linked notes."],
+      "mastery": "You can start from any note and follow links through at least five others, with each hop making sense.",
+      "mistakes": ["Linking everything to everything without explanation.", "Relying on tags instead of real links.", "Never revisiting old notes to add new links."]
+    },
+    {
+      "id": "zettelkasten-workflow", "name": "Zettelkasten Workflow", "tier": 3, "requires": ["linking-notes"], "hours": 10,
+      "summary": "Niklas Luhmann's slip-box method: fleeting notes, literature notes and permanent notes, connected so that ideas grow in dialogue with each other.",
+      "steps": ["Separate fleeting notes (quick captures), literature notes (source summaries) and permanent notes (your own ideas).", "Each day convert a few fleeting notes into permanent notes, linked to existing ones.", "Assign each permanent note a unique ID, such as a timestamp, so links never break when titles change.", "Add an entry-point index with a handful of hub notes instead of a rigid folder tree."],
+      "drills": ["Write 20 permanent notes over two weeks, each linked to at least two others.", "Take a literature note and write three permanent notes that argue with or extend it."],
+      "mastery": "You can show a working slip-box of at least 50 permanent notes where every note has at least two meaningful links.",
+      "mistakes": ["Collecting literature notes without ever writing permanent notes.", "Treating the system as an archive rather than a thinking partner.", "Over-engineering IDs and templates before having notes."]
+    },
+    {
+      "id": "progressive-summarization", "name": "Progressive Summarization", "tier": 3, "requires": ["highlight-to-notes", "tagging-and-folders"], "hours": 5,
+      "summary": "Tiago Forte's layered technique: bold the best passages, then highlight the best of those, then write an executive summary. Each pass makes the note faster to use later.",
+      "steps": ["Save a source, then on first use bold the key passages.", "On a second pass, highlight only the best of the bolded text, aiming for roughly a tenth of the original.", "On a third pass, write a short summary at the top in your own words.", "Only summarise notes you actually return to, letting unused notes stay untouched."],
+      "drills": ["Take a 2,000-word saved article through three layers and time how long a final skim takes.", "Choose three notes you reuse most and give each a top-of-page summary under 60 words."],
+      "mastery": "You can recover the point of a long saved note in under 30 seconds by reading only its top summary and highlights.",
+      "mistakes": ["Summarising every note on day one, wasting effort on ones you never reuse.", "Highlighting so much that nothing stands out.", "Skipping the in-your-own-words top summary."]
+    },
+    {
+      "id": "spaced-review", "name": "Spaced Review of Notes", "tier": 3, "requires": ["atomic-notes"], "hours": 6,
+      "summary": "Notes you never revisit do not become knowledge. Schedule review so important ideas are retrieved from memory at growing intervals.",
+      "steps": ["Turn key atomic notes into questions or flashcards, with the question on the front and your answer on the back.", "Use a spaced repetition tool such as Anki, or a plugin in your notes app, with daily review.", "Review at expanding intervals, roughly 1, 3, 7, then 21 days, guided by the software.", "Retire cards that no longer matter so your review stays under about 15 minutes a day."],
+      "drills": ["Create 30 cards from your best notes and review them daily for two weeks, recording your retention rate.", "Rewrite any card you fail twice so it asks a simpler, more specific question."],
+      "mastery": "You can keep a daily review of at least 50 active cards under 15 minutes with a retention rate above 85 percent.",
+      "mistakes": ["Making cards that are too long or test several facts at once.", "Adding cards faster than you can review them.", "Reviewing only by rereading instead of recalling."]
+    },
+    {
+      "id": "weekly-review-system", "name": "Weekly Notes Review", "tier": 4, "requires": ["zettelkasten-workflow", "spaced-review"], "hours": 8,
+      "summary": "A weekly maintenance pass keeps the system trustworthy. Without it, every note system quietly decays into clutter.",
+      "steps": ["Block 45 minutes weekly to empty inboxes, process literature notes and promote the best into permanent notes.", "Scan recently edited notes for missing links and add at least five new ones.", "Check orphan notes with no links and either connect, merge or delete each.", "Write a three-line log of what you learned and what changed in your thinking this week."],
+      "drills": ["Run a 45-minute weekly review for six consecutive weeks and track the orphan count each time.", "At the end of week 6, compare note count, link count and orphan count with week 1."],
+      "mastery": "You can show six consecutive weekly reviews with inboxes at zero and fewer than 5 percent of notes left unlinked.",
+      "mistakes": ["Skipping the review when busy, which lets the backlog snowball.", "Using the review only to tidy, not to think.", "Making the review so long you abandon it."]
+    },
+    {
+      "id": "notes-to-writing", "name": "From Notes to Finished Writing", "tier": 4, "requires": ["zettelkasten-workflow", "progressive-summarization"], "hours": 12,
+      "summary": "The point of notes is output. Assemble linked notes into an article, talk or project outline, and fill the gaps instead of starting from a blank page.",
+      "steps": ["Choose a topic with at least 15 related notes and lay out their titles in a rough argument order.", "Build the outline from note titles, then write each section by expanding its notes in your own words.", "Mark gaps where no note supports a claim and go do targeted reading to fill them.", "Draft in one go, then edit; cite your sources from the literature notes you kept."],
+      "drills": ["Produce a 1,500-word draft from your notes in under three hours, without opening a blank document first.", "Repeat for a second topic and record how many new notes the writing process created."],
+      "mastery": "You can publish or deliver a 1,500-word piece built primarily from your own notes, with every claim traceable to a note.",
+      "mistakes": ["Starting to write from a blank page and ignoring your notes.", "Pasting notes together without rewriting for flow.", "Dropping citations because the source note was vague."]
+    },
+    {
+      "id": "workflow-automation", "name": "Automation and Templates", "tier": 4, "requires": ["tagging-and-folders", "linking-notes"], "hours": 8,
+      "summary": "Templates and light automation remove friction from repeated tasks such as meeting notes, book notes and daily logs, without burying you in tooling.",
+      "steps": ["Identify the three note types you create most and build a short template for each.", "Use a quick-capture form, shortcut or email-in address to route items straight into your inbox.", "Add a daily note template with sections for plan, capture and reflection.", "Back up your vault automatically to two locations and test restoring one file."],
+      "drills": ["Create templates for meetings, books and daily notes and use each at least five times before editing it.", "Restore a deleted note from your backup to confirm it actually works."],
+      "mastery": "You can capture, file and template a new note type in under a minute, and recover a lost note from backup within five minutes.",
+      "mistakes": ["Building elaborate automations before you have notes.", "Templates with so many fields you stop filling them in.", "Having backups you have never tested."]
+    },
+    {
+      "id": "knowledge-gardening", "name": "Knowledge Gardening", "tier": 4, "requires": ["weekly-review-system", "workflow-automation"], "hours": 10,
+      "summary": "Mature note systems need pruning, merging and restructuring. Treat your vault like a garden, growing the active areas and composting the dead ones.",
+      "steps": ["Every quarter, rank your topic areas by how often you used them and archive the dormant ones.", "Merge duplicate notes and rewrite out-of-date claims, noting what changed and why.", "Promote frequently-linked notes to hub notes and give them cleaner summaries.", "Review search logs or recent queries to find topics you look for but have weak notes on."],
+      "drills": ["Run a quarterly garden pass: merge or delete at least 20 notes and upgrade at least 5 hub notes.", "Write a short changelog entry for the pass, recording the number of notes before and after."],
+      "mastery": "You can run a full quarterly pruning of a 300-plus note vault in a morning and show a measurable drop in duplicates.",
+      "mistakes": ["Hoarding everything and never pruning.", "Deleting without checking backlinks first.", "Restructuring the whole vault in one dramatic weekend."]
+    },
+    {
+      "id": "teach-your-system", "name": "Teaching Your System", "tier": 5, "requires": ["notes-to-writing", "knowledge-gardening"], "hours": 12,
+      "summary": "Explaining your method to beginners exposes its weaknesses and sharpens your own practice. Teaching is the final test of whether the system is clear.",
+      "steps": ["Write a one-page guide to your system covering capture, processing, linking and review in plain language.", "Walk a friend or colleague through setting up their own minimal vault in a 60-minute session.", "Follow up after two weeks, asking what they actually used and what they dropped.", "Revise your guide with their feedback and strip out anything beginners never needed."],
+      "drills": ["Run a 60-minute workshop for at least three people and collect written feedback after.", "Revise your guide twice and cut at least 20 percent of the words each time."],
+      "mastery": "You can coach someone to a working capture-process-link routine in one session, and they still use it two weeks later.",
+      "mistakes": ["Teaching your elaborate setup instead of a simple starting one.", "Pushing your favourite tool on every learner.", "Never asking beginners what they found confusing."]
+    },
+    {
+      "id": "personal-knowledge-system", "name": "Mature Personal Knowledge System", "tier": 5, "requires": ["knowledge-gardening", "notes-to-writing"], "hours": 20,
+      "summary": "A durable system produces original work year after year. It captures easily, connects deeply, is reviewed on a rhythm and keeps working when you are tired.",
+      "steps": ["Define your system's purpose in one sentence, such as producing one published piece a month or supporting a research project.", "Audit a year of notes and trace which ones led to finished output, then strengthen those habits.", "Document your system in a short README within the vault so future you can resume after a break.", "Stress-test by skipping a week and recovering within one hour, then simplify anything that failed."],
+      "drills": ["Produce three finished outputs in three months, each traceable to linked notes in your vault.", "Take a two-week break and measure how long it takes to return to normal; reduce it next time."],
+      "mastery": "You can show 12 months of consistent use, 500 or more connected notes and at least three finished pieces of original work built on them.",
+      "mistakes": ["Confusing a big vault with a useful one.", "Changing tools or structure each time you feel stuck.", "Measuring success by note count instead of finished output."]
+    }
+  ]
+}

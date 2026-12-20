@@ -1,0 +1,133 @@
+{
+  "hobby": "electronics-repair",
+  "nodes": [
+    {
+      "id": "safe-workspace", "name": "Safe Workspace and Unplugging", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a clean, well-lit bench and learn the habits that keep you and the device safe before you open anything.",
+      "steps": ["Work on a non-conductive, uncluttered surface with a bright lamp, and keep a small tray for screws so nothing gets lost.", "Unplug the device from the wall and remove any battery before the case comes off, every single time.", "Photograph each stage of disassembly so you can put cables and screws back where they came from.", "Learn which items are off limits for beginners: microwaves, CRT screens, mains power supplies and anything with large capacitors."],
+      "drills": ["Take apart a dead remote control, photographing each step, then reassemble it with no screws left over.", "Write a one-page personal rule list for your bench and pin it above your workspace."],
+      "mastery": "You can fully open and reassemble a simple device in under 20 minutes with no leftover parts and a photo trail.",
+      "mistakes": ["Opening a device that is still plugged in.", "Assuming a switched-off device holds no charge.", "Mixing up different screw lengths and forcing them back in."]
+    },
+    {
+      "id": "screwdrivers-and-opening", "name": "Opening Cases Without Breaking Them", "tier": 1, "requires": ["safe-workspace"], "hours": 3,
+      "summary": "Modern gadgets hide screws under stickers and clips under seams. Learning to open them cleanly saves cracked plastic and torn ribbon cables.",
+      "steps": ["Match the bit exactly to the screw head: Phillips, JIS, Torx, tri-wing or Pentalobe, and press firmly while turning slowly.", "Look for hidden screws under rubber feet, labels and battery covers before prying anything.", "Use plastic spudgers or guitar picks to release clips, working gradually around the seam rather than levering at one spot.", "Lift ribbon connectors by flipping the small locking tab first, then sliding the cable straight out."],
+      "drills": ["Open three different dead gadgets, such as a controller, a phone and a mouse, noting which tools each one needed.", "Disconnect and reseat a ribbon cable ten times without damaging the latch."],
+      "mastery": "You open an unfamiliar plastic gadget without cracks, stripped screws or torn ribbons and know every tool you used.",
+      "mistakes": ["Using a bit that is slightly too small and stripping the screw.", "Prying with a metal screwdriver and gouging the case.", "Pulling a ribbon cable without unlocking its latch."]
+    },
+    {
+      "id": "multimeter-basics", "name": "Multimeter Basics", "tier": 1, "requires": ["safe-workspace"], "hours": 4,
+      "summary": "The multimeter is your main diagnostic tool. You use it to measure voltage, resistance and continuity, so you can test instead of guess.",
+      "steps": ["Learn the dial positions and probe sockets: black in COM, red in the V and ohm socket for most measurements.", "Measure a fresh AA battery in DC volts, then a wall adapter's output, noting how it compares with the label.", "Use the continuity beeper to check a fuse, a cable and a switch while everything is unpowered.", "Measure resistance of a few resistors and compare with their colour code bands."],
+      "drills": ["Test 10 batteries and sort them into good and flat, writing down each voltage.", "Check continuity end to end on three cables and find which one is broken."],
+      "mastery": "You correctly identify a dead fuse, a broken cable and a flat battery using only the meter, within 10 minutes.",
+      "mistakes": ["Measuring resistance on a powered circuit.", "Leaving the red probe in the current socket and then measuring voltage, which can blow the meter's fuse.", "Forgetting to switch the dial back to a safe range afterwards."]
+    },
+    {
+      "id": "common-components", "name": "Recognising Components", "tier": 1, "requires": ["multimeter-basics"], "hours": 4,
+      "summary": "Reading a board starts with knowing what you are looking at: resistors, capacitors, diodes, transistors, chips and connectors.",
+      "steps": ["Take a dead board and label each component type with sticky notes using a component reference chart.", "Learn polarity markings: the stripe on a diode, the stripe on an electrolytic capacitor and the notch or dot on a chip.", "Read SMD resistor codes such as 103 for 10k and capacitor values printed on cans.", "Use the diode test mode on your meter to check a diode in both directions."],
+      "drills": ["Identify and name 30 components on a spare power supply board.", "Test five diodes and five resistors out of circuit and record the readings against their markings."],
+      "mastery": "You identify at least 15 different component types on an unknown board and state the polarity of each polarised one.",
+      "mistakes": ["Fitting electrolytic capacitors backwards.", "Trusting a resistor reading taken while it is still soldered into a circuit.", "Confusing a fuse with a small glass diode."]
+    },
+    {
+      "id": "fault-finding-method", "name": "Systematic Fault Finding", "tier": 1, "requires": ["common-components", "screwdrivers-and-opening"], "hours": 4,
+      "summary": "Good repairers do not poke at random. They gather symptoms, check the easy things first and narrow down step by step.",
+      "steps": ["Write down the exact symptom: does it do nothing, power on and off, or misbehave only when warm?", "Check the easy causes first: outlet, cable, fuse, battery, charger and any switches.", "Look for visible damage such as burn marks, bulging capacitors, corrosion and cracked joints under good light and a magnifier.", "Change one thing at a time and record each result in a repair notebook."],
+      "drills": ["Take three faulty gadgets from friends or a charity shop and write a symptom list and a diagnosis plan for each.", "Keep a repair log of 10 entries with symptom, test, finding and outcome."],
+      "mastery": "You diagnose the fault in a simple dead device, such as a lamp or radio, in under 30 minutes using a written plan.",
+      "mistakes": ["Replacing parts before confirming they are faulty.", "Changing several things at once so you never know what fixed it.", "Skipping the plug, fuse and battery checks."]
+    },
+    {
+      "id": "soldering-and-desoldering", "name": "Soldering and Desoldering", "tier": 2, "requires": ["fault-finding-method"], "hours": 8,
+      "summary": "Replacing parts and repairing joints means clean soldering and clean removal. Good technique avoids lifting pads and cooking components.",
+      "steps": ["Set the iron around 320 to 350 degrees C for leaded solder, tin the tip and heat the pad and lead together for 2 to 3 seconds.", "Feed solder into the joint, not the iron tip, and look for a shiny cone-shaped fillet.", "Remove through-hole parts with a desoldering pump or braid, heating first, then clearing the hole.", "Ventilate the room, keep the iron in its stand and never leave it on unattended."],
+      "drills": ["Solder 40 joints on a practice board until at least 36 are shiny and cone-shaped.", "Desolder and resolder 10 through-hole components on a scrap board without lifting a pad."],
+      "mastery": "You swap a through-hole component on a scrap board with no lifted pads and a clean, shiny joint, in under 5 minutes.",
+      "mistakes": ["Holding the iron on too long and lifting the pad.", "Making cold joints by moving the part while the solder sets.", "Using far too much solder and bridging neighbouring pins."]
+    },
+    {
+      "id": "power-supplies-and-batteries", "name": "Power Supplies and Batteries", "tier": 2, "requires": ["fault-finding-method"], "hours": 8,
+      "summary": "A huge share of faults live in the power path: dead adapters, failed capacitors, worn jacks and tired batteries. Learning to test them early saves hours.",
+      "steps": ["Measure a plug-in adapter's output under no load, then under a load resistor, and compare with the label.", "Inspect low-voltage boards for bulging or leaking electrolytic capacitors and replace with equal or higher voltage rated parts.", "Test charging ports for loose or cracked solder joints by gently wiggling the connector while measuring.", "Handle lithium batteries carefully: never puncture, short or charge a swollen cell, and recycle it properly."],
+      "drills": ["Test 5 chargers or adapters and note which are out of tolerance.", "Replace two electrolytic capacitors on a scrap board and confirm the voltage rail afterwards."],
+      "mastery": "You find and fix a dead low-voltage adapter or an equivalent power fault, and confirm the output is within 5 percent of its label.",
+      "mistakes": ["Replacing a capacitor with a lower voltage rating.", "Charging or puncturing a swollen lithium battery.", "Testing a mains-voltage adapter's internals while it is plugged in."]
+    },
+    {
+      "id": "reading-schematics", "name": "Reading Schematics", "tier": 2, "requires": ["common-components"], "hours": 8,
+      "summary": "A schematic tells you what should be on every rail and pin. Reading one lets you predict values and find where a signal stops.",
+      "steps": ["Learn the standard symbols for resistors, capacitors, diodes, transistors, regulators and ground.", "Trace the power path on a simple schematic from the input connector to each voltage rail.", "Match schematic reference designators such as C12 or R45 to the printed labels on the physical board.", "Find service manuals and schematics by model number, and keep copies in a folder."],
+      "drills": ["Trace the 5 V rail on a simple device schematic and list every part it passes through.", "Locate 10 labelled parts on a real board using only the schematic."],
+      "mastery": "You pick any test point on a simple schematic and say what voltage you expect there, then confirm it with your meter within 10 percent.",
+      "mistakes": ["Assuming all grounds on a board are the same node.", "Ignoring the schematic and probing blindly.", "Mistaking the board revision and following the wrong schematic."]
+    },
+    {
+      "id": "connectors-and-cables", "name": "Connectors, Switches and Cables", "tier": 2, "requires": ["soldering-and-desoldering"], "hours": 6,
+      "summary": "Worn jacks, dirty switches and broken cables cause a large share of everyday faults and are usually cheap to repair.",
+      "steps": ["Clean scratchy potentiometers and switches with contact cleaner, working the control back and forth.", "Replace a headphone jack or barrel connector by desoldering it and fitting a matching part.", "Repair a broken audio or power cable at the strain-relief point, using heat shrink to insulate each joint.", "Test every repair by gently flexing the cable while watching for dropouts."],
+      "drills": ["Repair a cut headphone cable and verify left, right and ground continuity.", "Replace a worn DC barrel jack on a spare board and test it under load."],
+      "mastery": "You repair a broken cable or jack so that it survives 30 flex cycles with no dropouts.",
+      "mistakes": ["Leaving cable insulation unprotected so strands short.", "Spraying contact cleaner on plastics that it can damage.", "Swapping the left and right or ground wires on audio plugs."]
+    },
+    {
+      "id": "smd-rework", "name": "Surface Mount Rework", "tier": 3, "requires": ["soldering-and-desoldering", "reading-schematics"], "hours": 14,
+      "summary": "Modern devices use tiny surface mount parts, so hot air, flux and fine tips become essential for most phone, console and laptop repairs.",
+      "steps": ["Practise on scrap boards with a fine conical tip, flux and thin 0.5 mm solder, working under a microscope or loupe.", "Use hot air at moderate airflow, around 350 to 380 degrees C, to lift small chips, keeping nearby plastic shielded.", "Replace 0603 and 0805 passives, then work up to SOIC and QFP packages using drag soldering.", "Clean flux residue with isopropyl alcohol and a brush, then inspect joints under magnification."],
+      "drills": ["Remove and replace 20 small SMD resistors and capacitors on a scrap board.", "Drag-solder a QFP chip onto a practice board and check for bridges with continuity."],
+      "mastery": "You replace a QFP or SOIC chip on a practice board with no bridges or lifted pads, and the board still passes a continuity check.",
+      "mistakes": ["Blasting hot air so hard that parts blow away.", "Skipping flux and ending up with solder bridges.", "Melting nearby connectors and plastic by not shielding them."]
+    },
+    {
+      "id": "oscilloscope-and-signals", "name": "Oscilloscope and Signal Tracing", "tier": 3, "requires": ["reading-schematics", "power-supplies-and-batteries"], "hours": 12,
+      "summary": "A scope shows what a multimeter cannot: ripple, clocks, audio and dying signals. It turns hard intermittent faults into visible ones.",
+      "steps": ["Use the probe's x10 setting, compensate the probe on the scope's test signal and connect the ground clip close to the point being measured.", "Look at DC rail ripple on a power supply and judge whether capacitors are failing.", "Trace an audio signal stage by stage through an amplifier to find where it disappears.", "Learn to trigger on edges so clocks and data lines hold steady on screen."],
+      "drills": ["Measure ripple on three different supplies and record peak to peak values.", "Trace a test tone through an amplifier from input to speaker output and note each stage's level."],
+      "mastery": "You locate the stage where an audio signal dies in a multi-stage amplifier by scope alone, in under 30 minutes.",
+      "mistakes": ["Clipping the ground lead to a live mains-referenced point on a non-isolated supply.", "Leaving the probe uncompensated and misreading edges.", "Relying on auto trigger and misreading the waveform."]
+    },
+    {
+      "id": "audio-gear-repair", "name": "Audio Equipment Repair", "tier": 3, "requires": ["connectors-and-cables", "power-supplies-and-batteries"], "hours": 12,
+      "summary": "Amplifiers, speakers, headphones and turntables have well-known failure patterns, and are a rewarding place to build real repair skill.",
+      "steps": ["Recap an amplifier's blocks: power supply, preamp, power stage and protection relay.", "Diagnose a crackling or one-sided channel by injecting a test tone and tracing it stage by stage.", "Replace dried-out electrolytic capacitors in a classic receiver, noting polarity and voltage on each.", "Re-foam or repair speaker drivers and test with a low-level sweep before full volume."],
+      "drills": ["Recap and replace all electrolytics in one vintage amplifier or receiver.", "Repair a no-sound channel and verify equal output on both channels."],
+      "mastery": "You return a faulty stereo amplifier to full working order, with both channels matching within 1 dB.",
+      "mistakes": ["Touching large power supply capacitors after switch off.", "Leaving a bias adjustment untouched or setting it blindly.", "Testing at full volume with unknown speakers connected."]
+    },
+    {
+      "id": "console-and-pc-repair", "name": "Consoles, Phones and Laptops", "tier": 3, "requires": ["smd-rework", "fault-finding-method"], "hours": 14,
+      "summary": "Consumer consoles, phones and laptops share common faults: worn ports, dead batteries, cracked screens and failed power ICs.",
+      "steps": ["Replace a phone battery or screen following a teardown guide, using adhesive strips and a heated opening tool.", "Fit new HDMI ports or charging ports on game consoles, protecting nearby chips with heat shielding.", "Use a bench power supply with current limiting to see how much current a dead board draws.", "Trace short circuits using a thermal camera or the freeze spray and voltage injection method."],
+      "drills": ["Do three battery or port replacements on different devices and test each for 24 hours of use.", "Find a short circuit on a dead board using current-limited injection."],
+      "mastery": "You carry out a paid-quality port or battery replacement, with the device passing a 24 hour soak test.",
+      "mistakes": ["Puncturing a lithium battery while prying it out.", "Leaving the battery connected during board work.", "Skipping the soak test before handing the device back."]
+    },
+    {
+      "id": "board-level-microsolder", "name": "Board-Level Microsoldering", "tier": 4, "requires": ["console-and-pc-repair", "oscilloscope-and-signals"], "hours": 24,
+      "summary": "At board level you fix dead boards by finding the failed capacitor, power chip or shorted rail and replacing it under a microscope, rather than swapping a whole assembly.",
+      "steps": ["Use a stereo microscope, fine tweezers and low-melt solder to lift tiny 0402 and 0201 parts without damage.", "Find a shorted rail with current-limited voltage injection and a thermal camera, then isolate the part that heats up.", "Reball or replace BGA chips only after practising on scrap boards, with a preheater and proper stencils.", "Rebuild torn pads with jumper wire, solder mask and UV cure, and test the repaired trace for continuity."],
+      "drills": ["Fix 5 shorted-rail faults on scrap or donated boards, noting the faulty part each time.", "Replace a BGA chip on a scrap board and check it with an X-ray or a continuity map."],
+      "mastery": "You repair a board with a shorted power rail and restore normal operation, repeating this on at least 3 different boards.",
+      "mistakes": ["Leaving too much heat on the board and delaminating pads.", "Skipping the preheater and warping the PCB.", "Replacing the first part that gets warm without checking the rail's schematic."]
+    },
+    {
+      "id": "mains-and-high-voltage-awareness", "name": "Mains Equipment and Safety Qualifications", "tier": 4, "requires": ["audio-gear-repair", "power-supplies-and-batteries"], "hours": 16,
+      "summary": "Mains-powered gear has lethal energy. Advanced repairers learn the rules, use isolation transformers and know where to stop and refer the job on.",
+      "steps": ["Use an isolation transformer and a current-limited lamp tester when powering any mains-connected board for the first time.", "Discharge large capacitors through a resistor of suitable wattage and verify with a meter before touching anything.", "Perform insulation and earth continuity checks on repaired appliances following local PAT or equivalent rules.", "Know your legal limits: refuse jobs on microwaves, CRTs and gas appliances unless formally trained."],
+      "drills": ["Practise discharging a large capacitor three times on a scrap supply with a resistor and meter.", "Complete a full earth continuity and insulation test on 5 mains appliances and log the results."],
+      "mastery": "You can describe and carry out a complete safe procedure for powering up a repaired mains unit, including isolation, lamp tester and discharge checks.",
+      "mistakes": ["Working on mains gear without an isolation transformer.", "Using a screwdriver to short a capacitor and discharge it.", "Taking on jobs, such as microwaves, that exceed your training."]
+    },
+    {
+      "id": "repair-community-and-teaching", "name": "Repair Cafe Volunteer and Teaching", "tier": 5, "requires": ["board-level-microsolder", "mains-and-high-voltage-awareness"], "hours": 40,
+      "summary": "Mastery means helping others repair, sharing diagnoses and documenting fixes so that your knowledge spreads beyond your own bench.",
+      "steps": ["Volunteer at a local repair cafe for at least 5 sessions, coaching owners to do the work themselves wherever possible.", "Write up three of your best repairs with photos, schematics and measured values, and publish them for others.", "Build a lending kit of tools and a triage checklist that a new volunteer could use on their first day.", "Teach a beginners' workshop on multimeter use and soldering to a group of at least 6 people."],
+      "drills": ["Run 5 repair cafe sessions and log what was repaired, what failed and why.", "Prepare and deliver a 90 minute workshop with a handout and a practice board for each attendee."],
+      "mastery": "You deliver a workshop where at least 6 beginners each complete a working repair, and you publish at least 3 detailed repair write-ups.",
+      "mistakes": ["Fixing things for people without explaining what was wrong.", "Promising repairs on devices you cannot safely open.", "Not documenting fixes so the same fault takes hours again."]
+    }
+  ]
+}

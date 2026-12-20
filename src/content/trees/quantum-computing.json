@@ -1,0 +1,117 @@
+{
+  "hobby": "quantum-computing",
+  "nodes": [
+    {
+      "id": "complex-numbers-linear-algebra", "name": "Complex Numbers and Vectors", "tier": 1, "requires": [], "hours": 12,
+      "summary": "The maths under every quantum circuit: complex amplitudes, vectors, inner products and matrix multiplication. Without it, gate diagrams stay mysterious.",
+      "steps": ["Review complex numbers: write a + bi, find the modulus and phase, and plot values on the complex plane until polar form feels natural.", "Practise column vectors, dot products and the conjugate transpose, then multiply 2x2 matrices by hand on paper.", "Learn eigenvalues and eigenvectors of a 2x2 matrix, since measurement and gates both lean on them.", "Use NumPy to check every hand calculation, so you build trust in both your arithmetic and the code."],
+      "drills": ["Do 20 hand multiplications of 2x2 complex matrices, then verify each with numpy.matmul.", "Normalise 10 random complex vectors to length 1 and confirm the squared moduli sum to 1."],
+      "mastery": "You can multiply a 2x2 complex matrix by a 2-vector, normalise the result and explain what the squared moduli represent, without a calculator.",
+      "mistakes": ["Forgetting to conjugate when taking inner products.", "Treating matrix multiplication as commutative.", "Skipping the maths and copying circuits blindly."]
+    },
+    {
+      "id": "python-numpy-basics", "name": "Python and NumPy Setup", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Get a working Python environment with NumPy and a notebook so you can simulate small quantum systems yourself before touching any SDK.",
+      "steps": ["Install Python 3.10 or newer and create a virtual environment so quantum SDK versions do not clash with your other projects.", "Install NumPy, Matplotlib and Jupyter, then run a notebook cell that plots a sine wave to prove the toolchain works.", "Learn array creation, reshaping, complex dtype, np.kron and np.linalg.norm, as these are your simulator building blocks.", "Write a function that applies a 2x2 matrix to a 2-element state vector and returns the result."],
+      "drills": ["Rebuild a fresh virtual environment from a requirements file in under 10 minutes.", "Write 5 small functions on complex arrays, each with an assert test that passes."],
+      "mastery": "You can start a notebook from scratch, create a complex state vector, apply a matrix to it and print normalised probabilities in under 10 minutes.",
+      "mistakes": ["Installing packages globally and breaking other projects.", "Using Python lists instead of NumPy arrays for matrices.", "Ignoring floating point error when comparing results."]
+    },
+    {
+      "id": "qubit-state-bloch-sphere", "name": "Qubits and the Bloch Sphere", "tier": 1, "requires": ["complex-numbers-linear-algebra"], "hours": 8, "partyTrick": 10,
+      "summary": "A qubit is a normalised two-component complex vector. The Bloch sphere gives you a picture of every pure single-qubit state and its phase.",
+      "steps": ["Write the states |0> and |1> as vectors, then build superpositions a|0> + b|1> with |a|^2 + |b|^2 = 1.", "Map the angles theta and phi to a point on the Bloch sphere and locate |+>, |-> , |i> and |-i> on its axes.", "Compute measurement probabilities by squaring amplitude moduli, and see why global phase has no observable effect.", "Plot states with Qiskit's plot_bloch_vector or a small Matplotlib sketch to confirm your mental picture."],
+      "drills": ["Place 12 named states on a hand-drawn Bloch sphere without notes.", "Convert 10 theta and phi pairs into amplitude vectors and predicted measurement odds."],
+      "mastery": "You can take any single-qubit state, state its Bloch coordinates and the probability of measuring 0 and 1, and sketch it correctly.",
+      "mistakes": ["Thinking a qubit is just a bit that is secretly both values.", "Confusing relative phase with global phase.", "Reading the Bloch sphere angle as the amplitude angle, missing the half-angle."]
+    },
+    {
+      "id": "single-qubit-gates", "name": "Single-Qubit Gates", "tier": 2, "requires": ["qubit-state-bloch-sphere", "python-numpy-basics"], "hours": 10,
+      "summary": "The X, Y, Z, H, S, T and rotation gates are unitary matrices that move states around the Bloch sphere. They are the vocabulary of every circuit.",
+      "steps": ["Write out the matrices for X, Y, Z, H, S and T and verify each is unitary with NumPy by checking U times its conjugate transpose.", "Predict by hand what H, then Z, then H does to |0>, then confirm numerically that it equals X.", "Learn RX, RY and RZ rotations as arbitrary turns about each Bloch axis, with the angle as a parameter.", "Build your own gate-application function and compare it with Qiskit's Statevector results on 10 random sequences."],
+      "drills": ["Compute 15 two-gate sequences on |0> by hand and verify with code.", "Decompose the T gate and S gate as Z-rotations and confirm the angles."],
+      "mastery": "You can predict the output state of any 4-gate single-qubit sequence on paper and match it to a simulator on 9 of 10 trials.",
+      "mistakes": ["Reading gate sequences left to right when matrices multiply right to left.", "Forgetting H turns Z into X and back.", "Mixing up rotation angle with Bloch sphere half-angle."]
+    },
+    {
+      "id": "first-circuit-qiskit", "name": "Your First Circuits in Qiskit", "tier": 2, "requires": ["single-qubit-gates"], "hours": 8, "partyTrick": 10,
+      "summary": "Build, draw, simulate and measure circuits in Qiskit, the most widely used open-source quantum SDK, and learn to read histograms of shots.",
+      "steps": ["Install Qiskit and Qiskit Aer, create a QuantumCircuit with one qubit and one classical bit, and draw it with circuit.draw('mpl').", "Add H and measure, run 1024 shots on the Aer simulator and plot the counts histogram.", "Compare a statevector simulation against shot-based sampling to see statistical noise shrink as shots grow.", "Make a quantum coin-flip and a biased coin using an RY rotation chosen to give 70 percent heads."],
+      "drills": ["Run the same circuit at 10, 100, 1000 and 10000 shots and record the deviation from ideal.", "Build 6 different one-qubit circuits that each land at a chosen target probability within 2 percent."],
+      "mastery": "You can build a one-qubit circuit that yields a target probability you choose, and show it in a histogram within 2 percent after 4096 shots.",
+      "mistakes": ["Forgetting to add a measurement before sampling counts.", "Misreading Qiskit's little-endian bit order.", "Trusting a 10-shot histogram as proof of anything."]
+    },
+    {
+      "id": "multi-qubit-entanglement", "name": "Multi-Qubit States and Entanglement", "tier": 2, "requires": ["first-circuit-qiskit"], "hours": 12, "partyTrick": 15,
+      "summary": "Tensor products, the CNOT gate and Bell states: this is where quantum computing stops being a fancy coin and gains real power.",
+      "steps": ["Build two-qubit states with the Kronecker product and explain why 2^n amplitudes describe n qubits.", "Create a Bell state with H then CNOT, and run it to see only 00 and 11 outcomes in correlated counts.", "Prove a state is entangled by showing it cannot be factored into a product of two single-qubit states.", "Create all four Bell states and the 3-qubit GHZ state, and verify each by measurement in the Z basis."],
+      "drills": ["Hand-calculate the output of CNOT on 8 different two-qubit basis and superposition inputs.", "Build and run a 4-qubit GHZ circuit and compare its histogram against the expected 50/50 split."],
+      "mastery": "You can build any of the four Bell states from memory, explain why it is entangled, and predict its measurement counts to within 3 percent.",
+      "mistakes": ["Saying entanglement allows faster-than-light messages.", "Mixing up control and target qubits on CNOT.", "Assuming any two-qubit state with correlations is entangled."]
+    },
+    {
+      "id": "measurement-bases-teleportation", "name": "Measurement, Bases and Teleportation", "tier": 3, "requires": ["multi-qubit-entanglement"], "hours": 14, "partyTrick": 20,
+      "summary": "Measure in X and Y bases, use mid-circuit measurement with classical control, and run quantum teleportation end to end.",
+      "steps": ["Rotate before measuring so you can read out X and Y bases, and verify |+> gives 50/50 in Z but certainty in X.", "Study the teleportation protocol: share a Bell pair, entangle the message qubit, measure two bits, apply conditional X and Z.", "Implement it in Qiskit with c_if or if_test conditionals and teleport a state prepared with a known rotation.", "Check fidelity by undoing the preparation on the receiving qubit and confirming a result of 0 in nearly all shots."],
+      "drills": ["Teleport 5 different states and report the success rate of each over 2000 shots.", "Write a short explanation of why no information travels faster than light in the protocol."],
+      "mastery": "You can implement teleportation without a tutorial and show a fidelity above 99 percent on a noiseless simulator.",
+      "mistakes": ["Forgetting that measurement collapses the state.", "Applying correction gates in the wrong order.", "Believing teleportation moves matter instead of state."]
+    },
+    {
+      "id": "deutsch-jozsa-grover", "name": "Oracles, Deutsch-Jozsa and Grover", "tier": 3, "requires": ["measurement-bases-teleportation"], "hours": 16,
+      "summary": "Your first real algorithms: phase kickback with oracles, then Grover's amplitude amplification, which gives a quadratic search speedup.",
+      "steps": ["Learn phase kickback and build a Deutsch-Jozsa oracle for constant and balanced functions on 3 input qubits.", "Understand Grover's diffusion operator as a reflection about the mean amplitude, and compute the amplitudes after each iteration.", "Implement a 3-qubit Grover search marking one item, and apply the optimal number of iterations, about pi/4 times root N.", "Plot success probability against iteration count and observe overshoot when you iterate too many times."],
+      "drills": ["Run Grover on 2, 3 and 4 qubits and tabulate the ideal versus measured success rates.", "Write oracles for 5 different marked states and test each one."],
+      "mastery": "You can build a working 4-qubit Grover search from scratch and explain, with numbers, why the iteration count matters.",
+      "mistakes": ["Running too many Grover iterations and watching success drop.", "Writing an oracle that flips the wrong state's phase.", "Claiming Grover gives exponential speedup when it is quadratic."]
+    },
+    {
+      "id": "qft-phase-estimation", "name": "QFT and Phase Estimation", "tier": 3, "requires": ["deutsch-jozsa-grover"], "hours": 18,
+      "summary": "The quantum Fourier transform and quantum phase estimation are the core subroutines behind Shor's algorithm and many chemistry methods.",
+      "steps": ["Derive the QFT on 3 qubits from controlled phase rotations and swaps, and compare its matrix with the classical DFT.", "Implement QFT and its inverse in Qiskit, then test them by transforming basis states and checking the phases.", "Build phase estimation for a T gate eigenstate with 3 counting qubits and read the binary fraction of the phase.", "Increase counting qubits to 5 and watch the estimated phase get more precise on non-exact angles."],
+      "drills": ["Estimate the phases of 4 different rotation gates and record the error versus counting qubits.", "Verify QFT followed by inverse QFT returns your input state on 10 random inputs."],
+      "mastery": "You can estimate an unknown phase to 5 bits of precision with a circuit you built yourself and explain the role of each register.",
+      "mistakes": ["Forgetting the final swaps in the QFT.", "Reading the counting register in reversed bit order.", "Using an input that is not an eigenstate and expecting a clean answer."]
+    },
+    {
+      "id": "real-hardware-noise", "name": "Running on Real Hardware and Noise", "tier": 3, "requires": ["qft-phase-estimation"], "hours": 14, "partyTrick": 25,
+      "summary": "Submit jobs to cloud quantum devices, read calibration data and see how decoherence and gate errors change your results compared with a simulator.",
+      "steps": ["Create a free IBM Quantum account, store your API token as an environment variable and never paste it into shared notebooks.", "Transpile a Bell circuit for a real backend, inspect its qubit mapping, depth and two-qubit gate count.", "Run on hardware and compare counts with the noiseless simulator, noting the leakage into 01 and 10.", "Build a noise model from backend properties in Aer and see how well it reproduces the hardware histogram."],
+      "drills": ["Run a Bell circuit 5 times on hardware and record the average fidelity of the 00 and 11 outcomes.", "Compare circuit depth after transpilation at optimization levels 0 to 3 for the same algorithm."],
+      "mastery": "You can run a circuit on real hardware, explain the gap from the ideal result using T1, T2 and gate error figures, and reproduce it with a noise model within 5 percent.",
+      "mistakes": ["Leaking API tokens into public repositories.", "Ignoring queue time and wasting job allowances on untested circuits.", "Expecting hardware to match the simulator exactly."]
+    },
+    {
+      "id": "error-mitigation-and-correction", "name": "Error Mitigation and Correction", "tier": 4, "requires": ["real-hardware-noise"], "hours": 25,
+      "summary": "Techniques for making noisy devices usable now (mitigation) and the codes meant to make them fault tolerant later (correction).",
+      "steps": ["Implement readout error mitigation by measuring a calibration matrix for each basis state and inverting it on your counts.", "Try zero-noise extrapolation by folding gates to scale noise by 1x, 3x and 5x, then fit and extrapolate to zero.", "Build the 3-qubit bit-flip repetition code with syndrome measurement and test it with injected X errors.", "Study the Shor 9-qubit code and the surface code conceptually, including what code distance and threshold mean."],
+      "drills": ["Apply readout mitigation to 3 hardware runs and report the improvement in distance to the ideal distribution.", "Inject a random single-qubit X error in 50 repetition-code trials and measure how often decoding recovers the state."],
+      "mastery": "You can show a measurable improvement from at least one mitigation technique on real hardware data, and explain the logical error rate scaling of a distance-d code.",
+      "mistakes": ["Calling mitigation error correction when it only post-processes results.", "Forgetting that correction needs ancillas and added gate error.", "Over-fitting an extrapolation to 2 noisy points."]
+    },
+    {
+      "id": "variational-algorithms-vqe-qaoa", "name": "Variational Algorithms: VQE and QAOA", "tier": 4, "requires": ["real-hardware-noise"], "hours": 30, "partyTrick": 30,
+      "summary": "Hybrid quantum and classical loops suited to near-term devices: VQE for ground-state energies and QAOA for combinatorial optimisation.",
+      "steps": ["Write the H2 molecule Hamiltonian as Pauli terms using Qiskit Nature or PennyLane, and pick a simple ansatz.", "Run VQE with the COBYLA optimiser on a simulator, and track energy per iteration against the exact diagonalisation value.", "Formulate MaxCut on a 5-node graph as a cost Hamiltonian and implement QAOA at depth p equals 1 and 2.", "Examine barren plateaus and optimiser choice, and test how different initial parameters change convergence."],
+      "drills": ["Run VQE from 10 random starting points and report how often each converges to chemical accuracy.", "Compare QAOA approximation ratios at p of 1, 2 and 3 on 3 different graphs."],
+      "mastery": "You can reproduce the H2 ground-state energy within 1.6 milliHartree using VQE and explain every design choice in your ansatz and optimiser.",
+      "mistakes": ["Choosing an ansatz too expressive and hitting barren plateaus.", "Judging VQE on one lucky run.", "Comparing against weak classical baselines and claiming advantage."]
+    },
+    {
+      "id": "shor-and-complexity-theory", "name": "Shor's Algorithm and Complexity", "tier": 4, "requires": ["qft-phase-estimation"], "hours": 28,
+      "summary": "Understand why Shor's algorithm threatens RSA, what BQP means, and where quantum speedups genuinely exist and where they do not.",
+      "steps": ["Work through order finding by hand for factoring 15 with a equals 7, and see how the period gives the factors via gcd.", "Implement the circuit for N equals 15 with modular exponentiation and QFT, then run it on a simulator.", "Read about the complexity classes P, NP, BQP and what is known about their relations, from Nielsen and Chuang or Aaronson's lecture notes.", "Write a one-page note explaining honestly which problems have proven or suspected quantum advantage and which are hype."],
+      "drills": ["Factor 15, 21 and 35 classically via order finding, then compare with your circuit's results for 15.", "Explain the algorithm to a friend in 5 minutes and list their questions."],
+      "mastery": "You can factor 15 with your own circuit, derive why the period reveals the factors, and explain the gap between this demo and breaking 2048-bit RSA.",
+      "mistakes": ["Claiming quantum computers speed up all problems.", "Ignoring the classical pre- and post-processing steps.", "Underestimating the thousands of logical qubits needed for real keys."]
+    },
+    {
+      "id": "original-research-and-teaching", "name": "Original Project, Contribution and Teaching", "tier": 5, "requires": ["variational-algorithms-vqe-qaoa", "error-mitigation-and-correction", "shor-and-complexity-theory"], "hours": 60, "partyTrick": 45,
+      "summary": "Move from consumer to contributor: reproduce a published result, extend it, publish your code, and help others learn.",
+      "steps": ["Pick a recent arXiv quant-ph paper with open code, reproduce its main figure, and document every discrepancy you find.", "Extend it with an original variation, such as a different ansatz, noise model or hardware backend, and benchmark carefully against classical baselines.", "Contribute a fix, tutorial or example to an open-source project such as Qiskit, PennyLane or Cirq via a reviewed pull request.", "Teach a workshop or write a tutorial series, then gather feedback and improve it, perhaps entering a hackathon or the IBM Quantum Challenge."],
+      "drills": ["Publish a public repository with a README, pinned dependencies and a notebook that reruns from scratch.", "Give a 20-minute talk to a local meetup or club and answer at least 5 audience questions."],
+      "mastery": "You have a public, reproducible project or merged pull request in the quantum ecosystem, and learners have completed your tutorial or workshop with positive feedback.",
+      "mistakes": ["Skipping classical baselines and overclaiming advantage.", "Publishing code that only runs on your machine.", "Presenting simulator results as if they were hardware results."]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "hobby": "electronics",
+  "nodes": [
+    {
+      "id": "safety-and-bench", "name": "Bench Setup & Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a tidy, safe workspace and learn the habits that keep you and your parts undamaged, especially around mains power and batteries.",
+      "steps": ["Stay with battery or low-voltage supplies of 12 V or less and never open mains-powered equipment while it is plugged in.", "Set up a bench with good light, an anti-static mat or surface and a labelled parts box.", "Learn which parts are polarity sensitive: electrolytic capacitors, LEDs, diodes and ICs.", "Keep a fire-safe place for lithium cells and never short or puncture them."],
+      "drills": ["Sort a component kit into labelled compartments by type and value.", "Write a short checklist you read before every power-up."],
+      "mastery": "You can show a bench layout and a power-up checklist that covers polarity, supply voltage and a final visual inspection.",
+      "mistakes": ["Working on mains-powered circuits as a beginner.", "Powering a circuit before checking wiring against the diagram.", "Charging lithium batteries unattended."]
+    },
+    {
+      "id": "voltage-current-resistance", "name": "Voltage, Current & Resistance", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Grasp the three core quantities and Ohm's law, the foundation for every circuit you will ever build.",
+      "steps": ["Use the water pipe analogy: voltage is pressure, current is flow and resistance is a narrow pipe.", "Memorise Ohm's law, V = I x R, and rearrange it to find any one value from the other two.", "Calculate power with P = V x I and check resistor wattage ratings against it.", "Learn the units and prefixes: volts, amps, ohms, milli, micro, kilo and mega."],
+      "drills": ["Solve 15 Ohm's law problems with mixed prefixes without a calculator.", "Calculate the power in 5 resistors and decide which need a half-watt rating."],
+      "mastery": "You can solve 10 mixed Ohm's law and power problems in 10 minutes with no errors.",
+      "mistakes": ["Mixing up milliamps and amps in calculations.", "Ignoring resistor power ratings.", "Confusing voltage across a part with current through it."]
+    },
+    {
+      "id": "multimeter-use", "name": "Using a Multimeter", "tier": 1, "requires": ["safety-and-bench"], "hours": 3,
+      "summary": "Measure voltage, resistance and continuity with confidence. The multimeter is your main way of seeing what a circuit is really doing.",
+      "steps": ["Identify the probe sockets and set the dial: red in VΩ for voltage and resistance, and the A socket only for current.", "Measure a battery in DC volts and a resistor in ohms with power off the circuit.", "Use the continuity beep to trace connections and find breaks on a breadboard.", "Measure current by placing the meter in series, starting on the highest range."],
+      "drills": ["Measure 10 resistors and compare each with its colour code value and tolerance.", "Trace 8 connections on a breadboard with continuity mode and mark any that fail."],
+      "mastery": "You can measure voltage, resistance, continuity and current on a live battery circuit and predict each reading before you take it.",
+      "mistakes": ["Leaving probes in the current socket and measuring voltage, which blows a fuse.", "Measuring resistance with the circuit powered.", "Touching both probe tips with your fingers and changing the reading."]
+    },
+    {
+      "id": "breadboard-led", "name": "Breadboard & First LED Circuit", "tier": 1, "requires": ["voltage-current-resistance", "multimeter-use"], "hours": 3,
+      "summary": "Build your first circuit on a solderless breadboard: a battery, a resistor and an LED, with the resistor value calculated rather than guessed.",
+      "steps": ["Learn the breadboard layout: power rails, the central gap and the five-hole rows that connect.", "Calculate the series resistor with R = (supply voltage - LED voltage) / LED current, for example 330 ohms for a red LED at 9 V.", "Build the circuit and check the LED polarity: the longer leg is the anode.", "Measure the LED voltage and current with your multimeter and compare with your calculation."],
+      "drills": ["Light 3 LEDs of different colours, each with its own correctly calculated resistor.", "Wire the same LED with 3 different resistor values and measure brightness against current."],
+      "mastery": "You can build an LED circuit from a schematic, with a calculated resistor and measured current within 20 percent of your prediction.",
+      "mistakes": ["Connecting an LED straight to a battery with no resistor.", "Putting the LED in backwards and thinking it is broken.", "Plugging parts into the power rail strips that are split in the middle."]
+    },
+    {
+      "id": "schematics-reading", "name": "Reading Schematics", "tier": 1, "requires": ["voltage-current-resistance"], "hours": 4,
+      "summary": "Learn the symbols and conventions of circuit diagrams so you can follow anyone's design and draw your own.",
+      "steps": ["Learn the standard symbols for resistors, capacitors, diodes, LEDs, transistors, switches, ground and ICs.", "Follow net connections: dots mean a junction, crossing lines without a dot do not connect.", "Read reference designators such as R1, C2, Q1 and U1 and match them to a parts list.", "Redraw a simple published circuit by hand, then build it from that drawing."],
+      "drills": ["Identify every symbol on 5 beginner schematics from a kit manual or magazine.", "Draw the schematic for your LED circuit with correct designators and values."],
+      "mastery": "You can look at an unfamiliar 10 component schematic and list the parts, the power path and what you expect it to do.",
+      "mistakes": ["Assuming a crossing line is a connection.", "Forgetting that every circuit needs a ground reference.", "Skipping the parts list values."]
+    },
+    {
+      "id": "series-parallel", "name": "Series, Parallel & Voltage Dividers", "tier": 2, "requires": ["breadboard-led", "schematics-reading"], "hours": 6,
+      "summary": "Combine components in series and parallel, and use a voltage divider to produce a lower voltage from a higher one.",
+      "steps": ["Calculate total resistance: add in series, and use 1/R = 1/R1 + 1/R2 in parallel.", "Apply the divider formula Vout = Vin x R2 / (R1 + R2) to build a 9 V to 3 V divider.", "Measure the divider loaded and unloaded to see how the output sags with a load.", "Apply Kirchhoff's current and voltage laws to a circuit with two loops."],
+      "drills": ["Build 5 dividers with different ratios and compare the measured and calculated output.", "Calculate and measure the total resistance of 3 mixed series-parallel networks."],
+      "mastery": "You can design a divider for a target voltage, build it, and have the measured value land within 5 percent of the calculation.",
+      "mistakes": ["Using a divider to power a load that draws significant current.", "Forgetting that parallel resistance is always lower than the smallest branch.", "Choosing resistors so small the divider wastes power."]
+    },
+    {
+      "id": "capacitors-timing", "name": "Capacitors & RC Timing", "tier": 2, "requires": ["series-parallel"], "hours": 6,
+      "summary": "Learn how capacitors store charge, smooth supplies and set time delays when combined with resistors.",
+      "steps": ["Learn the difference between ceramic, electrolytic and film capacitors, and mind electrolytic polarity.", "Calculate the time constant, tau = R x C, and note that a capacitor reaches about 63 percent charge in one tau.", "Build an RC circuit that fades an LED and time the decay with a stopwatch.", "Add a 100 nF decoupling capacitor close to an IC power pin and learn why it helps."],
+      "drills": ["Build 3 RC delays of 1, 5 and 10 seconds and check each against your calculation.", "Measure capacitor charge voltage every 2 seconds and plot the curve on paper."],
+      "mastery": "You can design an RC circuit for a chosen delay and have the measured time within 15 percent of the prediction.",
+      "mistakes": ["Fitting an electrolytic capacitor backwards, which can make it burst.", "Exceeding a capacitor's voltage rating.", "Touching a large charged capacitor after switching off."]
+    },
+    {
+      "id": "diodes-transistors", "name": "Diodes & Transistors", "tier": 2, "requires": ["series-parallel"], "hours": 8,
+      "summary": "Use diodes to steer current and transistors as switches and amplifiers, the building blocks of almost all electronics.",
+      "steps": ["Learn forward voltage drop, around 0.7 V for silicon diodes, and use a 1N4001 for reverse protection.", "Use an NPN transistor such as a 2N2222 or BC547 as a switch, choosing the base resistor from the load current and gain.", "Add a flyback diode across a relay or motor coil to absorb voltage spikes.", "Identify base, collector and emitter from the datasheet pinout before wiring."],
+      "drills": ["Switch an LED with a transistor from a 3 V signal and measure the base current.", "Build a small motor driver with a flyback diode and verify the spike is clamped."],
+      "mastery": "You can design and build a transistor switch driving a 100 mA load, with a calculated base resistor and a protective diode.",
+      "mistakes": ["Leaving out the base resistor and burning out the transistor.", "Omitting a flyback diode on inductive loads.", "Reading the pinout from the wrong side of the package."]
+    },
+    {
+      "id": "datasheets", "name": "Reading Datasheets", "tier": 2, "requires": ["schematics-reading", "diodes-transistors"], "hours": 4,
+      "summary": "Extract the facts that matter from a manufacturer datasheet: ratings, pinouts and typical circuits.",
+      "steps": ["Find the absolute maximum ratings table and keep every design well inside it.", "Distinguish absolute maximum from recommended operating conditions.", "Read the pin descriptions and package diagram before wiring any IC.", "Study the typical application circuit and copy its supporting component values."],
+      "drills": ["Read the datasheets for an LM7805, a 555 timer and a 2N2222 and list five key numbers from each.", "Choose a replacement transistor for a 200 mA load using only datasheet values."],
+      "mastery": "You can pick a suitable part for a given load and supply from datasheets alone, and justify each rating you checked.",
+      "mistakes": ["Running parts at their absolute maximum.", "Using a part before checking its pinout.", "Skipping the recommended capacitors on regulators."]
+    },
+    {
+      "id": "ic-555-opamps", "name": "555 Timer & Op-Amps", "tier": 2, "requires": ["capacitors-timing", "datasheets"], "hours": 10,
+      "summary": "Build oscillators and amplifiers using two of the most useful integrated circuits ever made.",
+      "steps": ["Build a 555 astable circuit, calculate the frequency from R1, R2 and C, and flash an LED at about 2 Hz.", "Wire a 555 monostable to make a one-shot pulse from a button press.", "Build an op-amp non-inverting amplifier with gain set by 1 + Rf/Rin.", "Use an op-amp as a comparator to switch an output when a sensor crosses a threshold."],
+      "drills": ["Build 555 oscillators at 1 Hz, 100 Hz and 1 kHz, and verify each with a multimeter's frequency mode or a scope.", "Make a light-activated switch with an LDR and a comparator."],
+      "mastery": "You can build a 555 oscillator and an op-amp amplifier to specified frequency and gain, both within 10 percent of target.",
+      "mistakes": ["Using an op-amp with a single supply without biasing the input.", "Leaving the 555 reset pin floating.", "Forgetting supply decoupling, which causes odd oscillation."]
+    },
+    {
+      "id": "power-supplies", "name": "Power Supplies & Regulation", "tier": 3, "requires": ["diodes-transistors", "datasheets"], "hours": 12,
+      "summary": "Make clean, stable power from batteries and adapters using linear regulators, buck converters and proper protection.",
+      "steps": ["Build a 5 V supply with an LM7805 and input and output capacitors per the datasheet.", "Calculate regulator heat: power lost = (Vin - Vout) x current, and add a heatsink if it exceeds about 1 W.", "Compare a linear regulator with a buck converter module for efficiency at 12 V to 5 V.", "Add a polyswitch fuse and a reverse polarity diode to protect your project."],
+      "drills": ["Load a regulator with 100, 300 and 500 mA and record the temperature and output voltage.", "Measure the efficiency of a linear regulator and a buck module at the same load."],
+      "mastery": "You can build a protected 5 V supply and show with measurements that it holds regulation and stays cool at its rated load.",
+      "mistakes": ["Dropping a high voltage across a linear regulator with no heatsink.", "Leaving out input and output capacitors.", "Connecting a battery pack the wrong way round with no protection."]
+    },
+    {
+      "id": "logic-digital", "name": "Digital Logic & Counters", "tier": 3, "requires": ["ic-555-opamps"], "hours": 12,
+      "summary": "Understand gates, flip-flops and counters, the binary basis of every computer.",
+      "steps": ["Learn the truth tables for AND, OR, NOT, NAND, NOR and XOR and verify them on a 74HC00 or 74HC08 chip.", "Build an SR latch and a D flip-flop from gates, then compare with a 74HC74.", "Drive a 4-bit counter from a 555 clock and display the count on LEDs.", "Learn pull-up and pull-down resistors and debounce a switch with a capacitor or a latch."],
+      "drills": ["Build a 4-bit binary counter with LED display and count correctly from 0 to 15.", "Make a 2-bit full adder with gates and verify all 8 input combinations."],
+      "mastery": "You can design a small gate-level circuit from a truth table, build it and show all input combinations produce the correct output.",
+      "mistakes": ["Leaving CMOS inputs floating.", "Mixing logic voltage levels without level shifting.", "Using a bouncing switch as a clock and getting random counts."]
+    },
+    {
+      "id": "soldering-pcb", "name": "Soldering & Perfboard Builds", "tier": 3, "requires": ["power-supplies", "safety-and-bench"], "hours": 14,
+      "summary": "Move from breadboard to permanent circuits with clean solder joints on perfboard or a printed circuit board.",
+      "steps": ["Use a temperature controlled iron at around 330 to 350 C with leaded or lead-free solder and good ventilation.", "Heat both pad and lead for 2 to 3 seconds, then feed solder to get a shiny cone-shaped joint.", "Solder a simple kit, starting with resistors and finishing with tall parts and ICs on sockets.", "Inspect with magnification and fix cold joints, bridges and lifted pads using flux and braid."],
+      "drills": ["Solder 50 joints on scrap perfboard and inspect each under magnification.", "Rebuild your 555 oscillator on perfboard and confirm it behaves like the breadboard version."],
+      "mastery": "You can complete a 30 part perfboard circuit with no cold joints or bridges that works on first power-up.",
+      "mistakes": ["Applying solder to the iron tip instead of the joint.", "Holding the iron on too long and lifting pads.", "Soldering without ventilation or washing hands afterwards."]
+    },
+    {
+      "id": "oscilloscope", "name": "Oscilloscope & Fault Finding", "tier": 4, "requires": ["logic-digital", "ic-555-opamps"], "hours": 20,
+      "summary": "Watch signals change over time and use a systematic approach to find faults in circuits that do not work.",
+      "steps": ["Learn time base, volts per division, trigger level and edge, and check your probe's 1x or 10x setting.", "Compensate a 10x probe using the scope's square wave output before any measurement.", "Measure frequency, amplitude, rise time and noise on your 555 and logic circuits.", "Diagnose faults by checking power, then clocks and inputs, then outputs, working from supply to load."],
+      "drills": ["Capture and annotate 10 waveforms from your own circuits, labelling frequency and amplitude.", "Have a friend plant 3 faults in a working circuit and find each within 20 minutes."],
+      "mastery": "You can trigger on a stable signal, take accurate measurements and locate a planted fault in an unfamiliar circuit within 30 minutes.",
+      "mistakes": ["Forgetting probe compensation and misreading amplitude.", "Clipping the ground lead to a live node.", "Poking randomly instead of following a power-first method."]
+    },
+    {
+      "id": "pcb-design", "name": "PCB Design", "tier": 4, "requires": ["soldering-pcb", "datasheets"], "hours": 25,
+      "summary": "Design your own printed circuit board in KiCad, from schematic capture to fabrication files.",
+      "steps": ["Capture a schematic in KiCad, assign footprints and run the electrical rules check.", "Place parts logically, keep decoupling capacitors beside IC pins and route power with wider traces.", "Add a ground plane, run design rules check and review the 3D view.", "Export Gerber files and order a small batch from a fabricator such as JLCPCB or PCBWay."],
+      "drills": ["Design a two-layer board for your 555 or regulator circuit and pass all rule checks.", "Review your layout against 10 common errors, such as wrong footprints and missing mounting holes."],
+      "mastery": "You can send a board to fabrication and receive one that works with no bodge wires, and explain each layout decision.",
+      "mistakes": ["Choosing footprints that do not match the real part.", "Routing sensitive traces next to noisy ones.", "Ordering without printing the layout at 1:1 to check fit."]
+    },
+    {
+      "id": "analog-filters-audio", "name": "Filters & Audio Circuits", "tier": 4, "requires": ["ic-555-opamps", "oscilloscope"], "hours": 25,
+      "summary": "Shape signals with RC and active filters and build a small audio amplifier or preamp.",
+      "steps": ["Calculate the cutoff of an RC low-pass filter with f = 1 / (2 pi R C) and measure it on a scope.", "Build a 2nd order Sallen-Key active filter with an op-amp for steeper rolloff.", "Assemble a small class AB amplifier using an LM386 or TPA series chip and measure its distortion by ear and on a scope.", "Make a microphone preamp and check noise with grounded inputs."],
+      "drills": ["Sweep a low-pass filter from 100 Hz to 20 kHz and plot amplitude every octave.", "Build a guitar-level preamp and record the gain at 1 kHz."],
+      "mastery": "You can design a filter for a chosen cutoff and have a measured -3 dB point within 10 percent of your calculation.",
+      "mistakes": ["Ignoring ground loops that cause hum.", "Driving a speaker beyond the chip's power rating.", "Running audio wires parallel to power lines."]
+    },
+    {
+      "id": "microcontroller-integration", "name": "Microcontroller Integration", "tier": 4, "requires": ["logic-digital", "power-supplies"], "hours": 25,
+      "summary": "Add a microcontroller to your hardware skills so circuits can sense, decide and act on their own.",
+      "steps": ["Wire an Arduino or similar board to read an analogue sensor through a voltage divider and print values.", "Drive a transistor stage from a pin to switch a higher power load safely.", "Add protection for inputs: a series resistor and a clamp diode for signals from the outside world.", "Use an I2C sensor and read its datasheet registers."],
+      "drills": ["Build a thermostat that switches a fan through a transistor above a set temperature.", "Log 1 hour of sensor readings and graph them."],
+      "mastery": "You can build a sensor-to-actuator project that runs for 24 hours without a fault and survive a test with noisy input.",
+      "mistakes": ["Driving motors directly from a microcontroller pin.", "Connecting 5 V signals to 3.3 V only inputs.", "Powering motors and the microcontroller from the same unfiltered line."]
+    },
+    {
+      "id": "switch-mode-design", "name": "Switch-Mode Power Design", "tier": 5, "requires": ["pcb-design", "oscilloscope"], "hours": 40,
+      "summary": "Design an efficient buck or boost converter, balancing inductors, switching frequency, layout and electromagnetic noise.",
+      "steps": ["Choose a controller IC and compute inductor value from ripple current target, usually 20 to 40 percent of the load.", "Select input and output capacitors with low ESR and check ripple with a properly grounded scope probe.", "Lay out the high-current switching loop as small as possible with a solid ground plane.", "Measure efficiency across loads from 10 percent to 100 percent and check thermal rise."],
+      "drills": ["Build a 12 V to 5 V 2 A buck converter and measure efficiency at 5 load points.", "Re-spin the layout to cut output ripple by half and document the change."],
+      "mastery": "You can build a converter exceeding 90 percent efficiency at rated load, with measured ripple under 50 mV and a documented design file.",
+      "mistakes": ["Long switching loops that radiate noise.", "Measuring ripple with a long ground lead and chasing false noise.", "Using an inductor that saturates at the peak current."]
+    },
+    {
+      "id": "original-project-teaching", "name": "Original Design & Teaching", "tier": 5, "requires": ["pcb-design", "microcontroller-integration", "analog-filters-audio"], "hours": 60,
+      "summary": "Design, build, document and share an original electronics product, and teach others how it works.",
+      "steps": ["Define a project with written specifications: supply, size, features and test limits.", "Build prototypes, test against each specification and record failures and fixes in a log.", "Publish schematics, board files, a bill of materials and a build guide in an open repository.", "Teach a workshop or write a tutorial and use attendee questions to improve the documentation."],
+      "drills": ["Run a full test of your design against its spec sheet and record pass or fail for every line.", "Lead one beginner session to build your circuit and note where learners get stuck."],
+      "mastery": "You have published a documented original design that another person has built successfully from your files alone.",
+      "mistakes": ["Skipping written specifications so there is nothing to test against.", "Publishing files without a bill of materials.", "Assuming learners know the basics you take for granted."]
+    }
+  ]
+}

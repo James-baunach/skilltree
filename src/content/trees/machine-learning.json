@@ -1,0 +1,157 @@
+{
+  "hobby": "machine-learning",
+  "nodes": [
+    {
+      "id": "python-numpy", "name": "Python and NumPy Arrays", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Machine learning code is array code. Get fluent with NumPy shapes, slicing and vectorised operations before any model.",
+      "steps": ["Create arrays with arange, zeros and random, and print shape and dtype constantly until the habit sticks.", "Practise slicing, boolean masks and axis arguments such as sum(axis=0) on 2D arrays.", "Learn broadcasting rules and predict the result shape of an operation before running it.", "Replace Python loops with vectorised expressions and time both versions with timeit."],
+      "drills": ["Implement mean, standard deviation and cosine similarity using only NumPy operations, then compare with the library functions.", "Predict the output shape for 15 broadcasting examples, then check each by running it."],
+      "mastery": "You can normalise every column of a 10,000 by 50 matrix and compute all pairwise distances without a single Python loop.",
+      "mistakes": ["Confusing a shape of (n,) with (n, 1) and getting silent broadcasting bugs.", "Looping over rows when a vectorised form exists.", "Forgetting that slices are views and modify the original."]
+    },
+    {
+      "id": "linear-algebra-calculus", "name": "Linear Algebra and Calculus Essentials", "tier": 1, "requires": ["python-numpy"], "hours": 25,
+      "summary": "Vectors, matrices, derivatives and the chain rule are the language of every learning algorithm. Learn only what you will actually use.",
+      "steps": ["Understand dot products, matrix multiplication and transposes geometrically and as shape rules, such as (m,n) times (n,p).", "Learn eigenvectors and the singular value decomposition at an intuitive level and see them in NumPy.", "Take derivatives of simple functions, then partial derivatives and gradients of functions of several variables.", "Apply the chain rule by hand to a two layer function, because backpropagation is exactly this."],
+      "drills": ["Compute the gradient of a mean squared error loss for linear regression by hand, then confirm with a numerical finite-difference check.", "Do 20 matrix shape problems on paper, writing the shape of every intermediate result."],
+      "mastery": "You can derive the gradient of a squared loss with respect to the weights on paper and verify it numerically to 5 decimal places.",
+      "mistakes": ["Memorising formulas without checking shapes.", "Skipping the chain rule, which makes backpropagation look like magic.", "Spending months on proofs before writing any code."]
+    },
+    {
+      "id": "probability-for-ml", "name": "Probability and Statistics for ML", "tier": 1, "requires": ["python-numpy"], "hours": 20,
+      "summary": "Models predict under uncertainty. Learn distributions, expectation, Bayes' rule and maximum likelihood, since many losses come from them.",
+      "steps": ["Learn conditional probability and Bayes' rule, and work a medical test example with base rates.", "Study the Gaussian, Bernoulli and categorical distributions and sample from each with NumPy.", "Understand expectation, variance and independence, and why independent samples matter.", "Derive maximum likelihood for a coin and for a Gaussian, and see that cross-entropy and squared error fall out."],
+      "drills": ["Simulate 10,000 draws to verify Bayes' rule on a rare disease problem with a 1 percent base rate.", "Fit the mean and variance of a Gaussian from 100 samples using the closed-form maximum likelihood formulas."],
+      "mastery": "You can show why minimising cross-entropy equals maximising likelihood for a classifier, and apply Bayes' rule correctly with base rates.",
+      "mistakes": ["Ignoring base rates in conditional probability problems.", "Assuming features are independent when they are not.", "Confusing probability with likelihood."]
+    },
+    {
+      "id": "linear-regression-scratch", "name": "Linear Regression from Scratch", "tier": 1, "requires": ["linear-algebra-calculus"], "hours": 10,
+      "summary": "Fit your first model with gradient descent in plain NumPy, so loss, gradient and learning rate become concrete.",
+      "steps": ["Generate noisy data from a known line, then write the prediction and mean squared error functions.", "Compute gradients and update weights in a loop, plotting loss per iteration.", "Experiment with learning rates of 0.0001, 0.01 and 1.0 and watch divergence and slow convergence.", "Compare your weights with the normal equation and with scikit-learn's LinearRegression."],
+      "drills": ["Train on 3 learning rates for 500 steps each and plot all three loss curves on one chart.", "Add feature standardisation and record how many steps convergence now takes."],
+      "mastery": "Your from-scratch model recovers the true slope and intercept of synthetic data within 2 percent and matches scikit-learn's solution.",
+      "mistakes": ["Using unscaled features so gradient descent crawls or explodes.", "Forgetting the bias term.", "Judging convergence by eye instead of watching the loss."]
+    },
+    {
+      "id": "ml-workflow-basics", "name": "Train, Validation, Test Workflow", "tier": 1, "requires": ["linear-regression-scratch", "probability-for-ml"], "hours": 8,
+      "summary": "Learn the discipline that separates real results from self-deception: splitting data, baselines and overfitting versus underfitting.",
+      "steps": ["Split data into train, validation and test sets with a fixed random seed, and stratify classification splits.", "Always compute a trivial baseline, such as predicting the mean or majority class, before any model.", "Fit polynomials of degree 1, 3 and 15 to the same data and see underfitting and overfitting in the train versus validation gap.", "Use k-fold cross-validation when data is small."],
+      "drills": ["Plot training and validation error against polynomial degree from 1 to 15 and mark the best degree.", "Run 5-fold cross-validation on a small dataset and report the mean and spread of scores."],
+      "mastery": "You can diagnose overfitting from a learning curve and state which action, more data, regularisation or a simpler model, the curve supports.",
+      "mistakes": ["Evaluating on the data you trained on.", "Choosing a model by test score and then reporting that same test score.", "Skipping the baseline, so a score of 90 percent looks impressive when guessing gives 89."]
+    },
+    {
+      "id": "classical-models", "name": "Classical Models: Trees, Logistic Regression and SVMs", "tier": 2, "requires": ["ml-workflow-basics"], "hours": 25,
+      "summary": "Learn the models that still win on tabular data and teach you how bias, variance and decision boundaries behave.",
+      "steps": ["Implement logistic regression with a sigmoid and cross-entropy loss, then compare with scikit-learn.", "Grow decision trees and see how depth controls overfitting, then combine them into random forests.", "Train gradient boosting with XGBoost or LightGBM and learn learning rate, tree depth and early stopping.", "Try k-nearest neighbours and a support vector machine, and plot decision boundaries on 2D data."],
+      "drills": ["Fit 5 model types on one tabular dataset with identical cross-validation folds and rank them.", "Plot decision boundaries for a tree of depth 2, 5 and 20 on a moons dataset."],
+      "mastery": "On a tabular benchmark, you can train a tuned gradient boosting model that beats a logistic baseline and explain why in terms of bias and variance.",
+      "mistakes": ["Letting a decision tree grow with no depth limit.", "Reaching for deep learning on small tabular data.", "Tuning many hyperparameters without early stopping or cross-validation."]
+    },
+    {
+      "id": "regularization-tuning", "name": "Regularisation and Hyperparameter Tuning", "tier": 2, "requires": ["classical-models"], "hours": 14,
+      "summary": "Control model complexity with penalties and tune settings systematically instead of by guesswork.",
+      "steps": ["Add L2 (ridge) and L1 (lasso) penalties and observe how coefficients shrink or hit exactly zero.", "Use GridSearchCV and RandomizedSearchCV with nested cross-validation to avoid optimistic estimates.", "Try Bayesian tuning with Optuna and stop unpromising runs early.", "Log every run's parameters, seed and score in a table."],
+      "drills": ["Sweep the ridge penalty over 10 values on a 100 feature dataset and plot coefficient paths.", "Run random search with 50 trials versus a 5 by 5 grid and compare the best scores and time."],
+      "mastery": "You can report an honest, nested cross-validation score for a tuned model and show how its coefficients change with regularisation strength.",
+      "mistakes": ["Tuning on the same folds used to report the final score.", "Searching a huge grid when random search would do.", "Not logging seeds, so the best run cannot be reproduced."]
+    },
+    {
+      "id": "unsupervised-learning", "name": "Unsupervised Learning and Dimensionality Reduction", "tier": 2, "requires": ["ml-workflow-basics"], "hours": 14,
+      "summary": "Find structure without labels using clustering and projections, and learn to judge results that have no ground truth.",
+      "steps": ["Run k-means, choose k with the elbow and silhouette score, and see where it fails on non-spherical clusters.", "Try DBSCAN and hierarchical clustering on data with different shapes and densities.", "Apply PCA, read the explained variance ratio and reconstruct data from fewer components.", "Visualise with UMAP or t-SNE and learn why distances in those plots are not literal."],
+      "drills": ["Cluster the same dataset with 3 algorithms and compare silhouette scores and plots.", "Use PCA to compress the 64 pixel digits dataset and find how many components keep 90 percent of the variance."],
+      "mastery": "You can pick and justify a clustering method for a new dataset and explain what a t-SNE plot can and cannot tell you.",
+      "mistakes": ["Clustering unscaled features so one column dominates.", "Reading cluster sizes or gaps in a t-SNE plot as real.", "Choosing k purely from the elbow without checking the clusters mean something."]
+    },
+    {
+      "id": "pytorch-tensors-autograd", "name": "PyTorch Tensors and Autograd", "tier": 2, "requires": ["linear-regression-scratch", "python-numpy"], "hours": 12,
+      "summary": "Move from NumPy to PyTorch, where automatic differentiation computes gradients for you and GPUs accelerate the maths.",
+      "steps": ["Create tensors, move them between CPU and GPU and convert to and from NumPy.", "Use requires_grad and backward to compute gradients, and check them against your hand derived ones.", "Write a training loop with an optimiser, a loss function, zero_grad, backward and step in the right order.", "Rebuild your linear regression in PyTorch with torch.nn.Linear."],
+      "drills": ["Reproduce your NumPy gradient descent in PyTorch and confirm identical loss curves to 4 decimals.", "Write the 5 line training loop from memory 3 times without notes."],
+      "mastery": "You can write a full PyTorch training loop from memory, including the correct call order, and explain what each line does.",
+      "mistakes": ["Forgetting zero_grad so gradients accumulate across steps.", "Mixing CPU and GPU tensors.", "Evaluating without torch.no_grad and with the model still in training mode."]
+    },
+    {
+      "id": "neural-nets-backprop", "name": "Neural Networks and Backpropagation", "tier": 3, "requires": ["pytorch-tensors-autograd", "classical-models"], "hours": 25,
+      "summary": "Build multilayer networks, understand how gradients flow backward through them, and train them stably.",
+      "steps": ["Implement a two layer network with ReLU and backpropagation in NumPy on a small dataset, then check gradients numerically.", "Rebuild it with nn.Module and train on MNIST, reaching over 97 percent test accuracy.", "Learn initialisation, batch normalisation, dropout and weight decay, and what each one fixes.", "Choose optimisers such as SGD with momentum and Adam, and use a learning rate schedule."],
+      "drills": ["Overfit a network on 20 samples to 100 percent accuracy as a sanity check for any new model.", "Train MNIST with 3 learning rates and 2 optimisers and tabulate final accuracy."],
+      "mastery": "You can train a multilayer network to over 97 percent on MNIST, and explain vanishing gradients and how initialisation and normalisation help.",
+      "mistakes": ["Skipping the overfit-a-tiny-batch test, so bugs hide.", "Applying softmax before a loss that already includes it.", "Using a learning rate copied from another task without testing it."]
+    },
+    {
+      "id": "convolutional-vision", "name": "Computer Vision with CNNs", "tier": 3, "requires": ["neural-nets-backprop"], "hours": 22,
+      "summary": "Use convolutional networks and transfer learning to classify and analyse images with limited data.",
+      "steps": ["Understand convolution, stride, padding and pooling, and calculate output sizes by hand.", "Train a small CNN on CIFAR-10 with data augmentation such as flips, crops and colour jitter.", "Fine-tune a pretrained ResNet on a small custom dataset, first freezing the backbone and then unfreezing it.", "Inspect errors with a confusion matrix and Grad-CAM heatmaps to see what the model looks at."],
+      "drills": ["Fine-tune a pretrained model on 500 images of your own two or three categories and report accuracy.", "Train on CIFAR-10 with and without augmentation and compare the validation gap."],
+      "mastery": "You can fine-tune a pretrained vision model on a custom dataset to over 90 percent validation accuracy and show Grad-CAM evidence of what it uses.",
+      "mistakes": ["Training from scratch on a tiny dataset instead of fine-tuning.", "Applying augmentation to validation data.", "Not using the same normalisation the pretrained model expects."]
+    },
+    {
+      "id": "sequence-models-transformers", "name": "Sequence Models and Transformers", "tier": 3, "requires": ["neural-nets-backprop"], "hours": 28,
+      "summary": "Understand embeddings, attention and the transformer architecture behind modern language and multimodal models.",
+      "steps": ["Learn embeddings and train a small recurrent or convolutional text classifier as a baseline.", "Implement scaled dot-product attention from scratch, including masking, and check shapes at every step.", "Assemble a small decoder-only transformer and train it on a character-level text corpus.", "Use the Hugging Face libraries to fine-tune a pretrained encoder on a classification task."],
+      "drills": ["Train a character-level model on a single book and sample 5 passages at different temperatures.", "Fine-tune a small pretrained model on a sentiment dataset and compare with a bag-of-words baseline."],
+      "mastery": "You can explain self-attention, positional encoding and causal masking, and show a small transformer you wrote that generates coherent text.",
+      "mistakes": ["Forgetting the causal mask so the model peeks at future tokens.", "Ignoring tokenisation differences between training and inference.", "Fine-tuning with a learning rate large enough to destroy pretrained weights."]
+    },
+    {
+      "id": "reading-papers-reproduction", "name": "Reading and Reproducing Papers", "tier": 3, "requires": ["neural-nets-backprop", "regularization-tuning"], "hours": 25,
+      "summary": "Research literacy lets you learn new methods quickly. Read papers critically and reimplement their key results.",
+      "steps": ["Read a paper in three passes: abstract and figures, method, then details and appendix.", "Identify the claim, the baselines, the datasets and the ablations that support the claim.", "Reimplement one short paper such as a ResNet block or dropout and match a reported number.", "Keep notes on what in the paper was unclear or omitted and how you resolved it."],
+      "drills": ["Summarise 4 papers in one page each, listing claim, evidence and one weakness.", "Reproduce a published table row to within 1 point and write up the gap if you cannot."],
+      "mastery": "You can reimplement a published method from the paper alone and reproduce its headline result within a small, explained margin.",
+      "mistakes": ["Trusting a single reported number without checking seeds and baselines.", "Reading only the abstract.", "Copying official code line by line and learning nothing."]
+    },
+    {
+      "id": "large-scale-training", "name": "Efficient and Large-Scale Training", "tier": 4, "requires": ["sequence-models-transformers", "convolutional-vision"], "hours": 30,
+      "summary": "Train bigger models within real hardware limits using mixed precision, distributed data and careful profiling.",
+      "steps": ["Enable mixed precision with bfloat16 or float16 and gradient scaling, and measure speed and memory change.", "Use gradient accumulation, gradient checkpointing and efficient data loaders to fit larger batches.", "Scale across GPUs with DistributedDataParallel and understand all-reduce and effective batch size.", "Profile with the PyTorch profiler to find whether data loading, compute or communication is the bottleneck."],
+      "drills": ["Profile one training run and cut epoch time by at least 30 percent through data loader and precision changes.", "Run the same model on 1 and 2 GPUs and calculate scaling efficiency."],
+      "mastery": "You can train a model with mixed precision on multiple GPUs, show a profile that identifies the bottleneck, and reach the same quality as the single GPU baseline.",
+      "mistakes": ["Scaling the learning rate incorrectly when the batch size grows.", "Blaming the GPU when the data loader is the bottleneck.", "Skipping checkpoints, then losing a multi-day run to a crash."]
+    },
+    {
+      "id": "fine-tuning-llms", "name": "Fine-Tuning and Evaluating Language Models", "tier": 4, "requires": ["sequence-models-transformers", "model-evaluation-rigor"], "hours": 28,
+      "summary": "Adapt pretrained language models with parameter-efficient methods and evaluate them against realistic task measures.",
+      "steps": ["Prepare a clean instruction dataset, deduplicate it and hold out an evaluation set before training.", "Fine-tune with LoRA or QLoRA on one GPU and compare against prompting and retrieval baselines.", "Evaluate with task-specific metrics, human review and checks for regressions in general ability.", "Document data sources, licences and known failure modes."],
+      "drills": ["Fine-tune a small open model on 1,000 examples and compare it with few-shot prompting on 100 held-out items.", "Build a 50 item evaluation set with a written rubric and score two model versions blind."],
+      "mastery": "You can show with a held-out evaluation that your fine-tuned model beats prompting on a defined task, without losing general capabilities.",
+      "mistakes": ["Training on examples that also appear in the evaluation set.", "Judging quality from a few cherry-picked outputs.", "Ignoring the licence of the data and base model."]
+    },
+    {
+      "id": "model-evaluation-rigor", "name": "Rigorous Evaluation, Robustness and Fairness", "tier": 4, "requires": ["regularization-tuning", "unsupervised-learning"], "hours": 20,
+      "summary": "Go beyond a single score: measure uncertainty, test under distribution shift and check performance across subgroups.",
+      "steps": ["Report confidence intervals over several seeds and bootstrapped test sets, not single runs.", "Test on shifted data such as different time periods or sources, and compare to in-distribution scores.", "Slice metrics by subgroup and check calibration and error rates for disparities.", "Run ablations and error analysis on the 50 worst predictions to find systematic causes."],
+      "drills": ["Train with 5 seeds and report mean and standard deviation, then test whether your improvement exceeds seed noise.", "Slice a classifier's errors across 4 subgroups and write a short fairness note."],
+      "mastery": "You can show that an improvement is larger than seed noise, and present subgroup and shift results for any model you ship.",
+      "mistakes": ["Claiming a 0.3 point gain from one seed.", "Looking only at the average metric.", "Treating a fairness metric as a checkbox without understanding the tradeoffs."]
+    },
+    {
+      "id": "ml-systems-production", "name": "Production ML Systems", "tier": 4, "requires": ["large-scale-training", "model-evaluation-rigor"], "hours": 25,
+      "summary": "Move models from experiments to services that stay correct, fast and observable over months.",
+      "steps": ["Export models with ONNX or TorchScript and optimise latency with quantisation and batching.", "Serve behind an API with tests, load testing and a rollback path.", "Monitor input drift, prediction distributions and delayed ground-truth metrics.", "Set up automated retraining pipelines gated by evaluation checks."],
+      "drills": ["Quantise a model to 8 bits and measure the accuracy and latency tradeoff on 1,000 requests.", "Trigger a simulated drift event and walk through your alert, diagnosis and rollback."],
+      "mastery": "You can run a served model with monitoring and a tested rollback, and show the latency and accuracy tradeoff of its optimisation.",
+      "mistakes": ["Different preprocessing in training and serving.", "Having no ground-truth feedback loop.", "Deploying a new model with no shadow or canary phase."]
+    },
+    {
+      "id": "original-research-project", "name": "Original Research or Product Project", "tier": 5, "requires": ["fine-tuning-llms", "ml-systems-production", "reading-papers-reproduction"], "hours": 120, "partyTrick": 5,
+      "summary": "Produce something new: a method improvement, a dataset, or a deployed system with rigorous evidence behind it.",
+      "steps": ["Identify a gap from the literature or a real user need, and state a falsifiable hypothesis with a metric.", "Run controlled experiments with ablations, multiple seeds and honest baselines.", "Release code, weights or data with documentation, a model card and a reproducible environment.", "Write it up as a paper, workshop submission or detailed technical blog and respond to critique."],
+      "drills": ["Submit your write-up for review by two practitioners and revise from their comments.", "Present the work in a 20 minute talk and field questions."],
+      "mastery": "Your work is public, reproducible and accepted by outside reviewers, a workshop, or real users, with results that withstand independent reruns.",
+      "mistakes": ["Choosing weak baselines to make results look good.", "Releasing code that cannot be run.", "Overstating generality from one dataset."]
+    },
+    {
+      "id": "teaching-ml", "name": "Teaching and Leading ML Work", "tier": 5, "requires": ["original-research-project"], "hours": 50,
+      "summary": "Mastery includes growing others: explaining hard ideas simply, reviewing experiments and setting a team's standards.",
+      "steps": ["Teach a course module, study group or tutorial series on one topic, such as backpropagation, from scratch.", "Run experiment reviews that check leakage, baselines and statistical support before work is accepted.", "Mentor a beginner through their first reproduction project with weekly check-ins.", "Define team practices for experiment tracking, evaluation sets and model documentation."],
+      "drills": ["Teach backpropagation to a newcomer using only a whiteboard and a 2 neuron example, then quiz them a week later.", "Review 3 teammates' experiments with a written checklist."],
+      "mastery": "A learner you mentored independently reproduces a paper result, and your review process measurably catches flawed experiments before release.",
+      "mistakes": ["Teaching the maths with no code, or the code with no maths.", "Approving experiments with no baseline.", "Giving answers instead of questions that help the learner debug."]
+    }
+  ]
+}

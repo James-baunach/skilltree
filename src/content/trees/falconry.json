@@ -1,0 +1,101 @@
+{
+  "hobby": "falconry",
+  "nodes": [
+    {
+      "id": "law-and-ethics", "name": "Law, Licensing and Ethics", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Learn the legal route into falconry, including permits, species restrictions and the ethics of taking a wild raptor into a managed partnership.",
+      "steps": ["Find your country's or state's falconry regulations and the exact licence classes, such as apprentice, general and master in the US.", "Contact a local falconry club or association and ask for a sponsor or mentor, since most regions require one.", "Read about the welfare standards required for facilities, record keeping and the legal sources of birds.", "Visit a licensed falconer and watch a flying session before committing."],
+      "drills": ["Write a list of every permit, exam and inspection your area requires and the dates for each.", "Attend at least 3 club meets or field days and talk to 5 falconers about their experience."],
+      "mastery": "You can describe your region's licensing steps, find a sponsor and explain the welfare duties you will take on.",
+      "mistakes": ["Buying or keeping a raptor before holding a licence.", "Treating falconry as a pet hobby rather than a daily commitment.", "Ignoring species restrictions for beginners."]
+    },
+    {
+      "id": "raptor-biology", "name": "Raptor Biology and Species Selection", "tier": 1, "requires": ["law-and-ethics"], "hours": 8,
+      "summary": "Understand how hawks and falcons hunt, feed and weigh, and choose a species that suits a beginner and your quarry and terrain.",
+      "steps": ["Learn the main groups: Buteos such as red tailed hawks, accipiters, and falcons such as kestrels and peregrines.", "Understand weight, crop, mutes and moult, and what each says about the bird's health and appetite.", "Compare beginner species such as the Harris's hawk and red tailed hawk for temperament and hardiness.", "Study quarry, terrain and weather in your area before picking species and size."],
+      "drills": ["Make a comparison sheet of 3 species covering diet, temperament and flight style.", "Observe wild raptors for 5 sessions and note their hunting methods."],
+      "mastery": "You can describe how weight, crop and mutes indicate condition and justify your choice of species.",
+      "mistakes": ["Starting with a high strung accipiter or large falcon.", "Choosing a species by looks, not by temperament.", "Ignoring the availability of quarry in your area."]
+    },
+    {
+      "id": "mews-equipment", "name": "Mews, Equipment and Furniture", "tier": 1, "requires": ["law-and-ethics"], "hours": 10,
+      "summary": "Build and fit out a secure mews, perches and the traditional furniture such as jesses, bells, swivel and leash.",
+      "steps": ["Build the mews to legal specification: safe from predators and draughts, with proper perches and ventilation.", "Learn to tie the falconer's knot, a one handed knot used to tie the leash to the perch.", "Fit aylmeri or Dutch jesses, a bell and a swivel, and learn to check them for wear before each use.", "Buy a falconer's glove, a digital scale accurate to 1 gram and a bag for kit."],
+      "drills": ["Tie the falconer's knot 50 times one handed until you can do it without looking.", "Inspect and log the condition of all furniture weekly for 8 weeks."],
+      "mastery": "You pass a facility inspection and tie the falconer's knot correctly in under 5 seconds, one handed.",
+      "mistakes": ["Using a poorly secured perch that causes bumbling.", "Using worn jesses that snap during flight.", "Tying a knot that cannot be released quickly."]
+    },
+    {
+      "id": "weight-management", "name": "Weight and Diet Management", "tier": 2, "requires": ["raptor-biology", "mews-equipment"], "hours": 20,
+      "summary": "Use daily weighing and a measured diet to keep a bird fit, keen and healthy, the core skill that underpins every stage of training.",
+      "steps": ["Weigh the bird at the same time each day and log it, aiming to find its flying weight over several weeks.", "Feed quality food such as day old chicks, quail and rabbit, avoiding fatty or poor quality meat.", "Adjust the feed by a few grams at a time and watch response, never by large jumps.", "Learn to check the keel and crop for signs of poor condition, and call a vet at the first sign of illness."],
+      "drills": ["Weigh daily and chart your bird's weight for 8 weeks.", "Record each meal's weight and the bird's response to find its sweet spot."],
+      "mastery": "You keep a bird within 15 grams of its target weight for a month with consistent response and no health problems.",
+      "mistakes": ["Starving a bird to make it keen.", "Feeding fatty or poor quality food.", "Skipping daily weighing."]
+    },
+    {
+      "id": "hooding-travel", "name": "Hooding, Travel and Handling", "tier": 2, "requires": ["mews-equipment"], "hours": 12,
+      "summary": "Learn to hood, carry and transport a bird calmly, so vet trips, field days and weighing never become a source of stress.",
+      "steps": ["Practise hooding a calm bird with a well fitted Dutch or Anglo Indian hood, using the beak first and tightening the braces with your teeth and one hand.", "Carry the bird on the fist with jesses held between your fingers and keep it balanced against your chest.", "Build a travelling box or block perch that is dark, padded and secure in a car, and never leave a bird in a hot vehicle.", "Introduce the bird to people, dogs and traffic gradually, feeding on the glove at each new exposure."],
+      "drills": ["Hood and unhood the bird 10 times per session for 2 weeks until it accepts without bating.", "Take 5 short car trips of 15 minutes and log how calmly the bird travels."],
+      "mastery": "Your bird accepts the hood and a 30 minute car journey without bating, and you can hood it one handed in under 10 seconds.",
+      "mistakes": ["Forcing a hood on a frightened bird.", "Leaving the bird in a hot car even for a few minutes.", "Carrying the bird loosely so it bates off the glove."]
+    },
+    {
+      "id": "manning-lure", "name": "Manning and Lure Training", "tier": 2, "requires": ["weight-management"], "hours": 40, "partyTrick": 30,
+      "summary": "Build trust by manning the bird on your glove, then train it to come to a lure and fly to your fist.",
+      "steps": ["Sit with the bird on your glove for long sessions, offering food until it feeds calmly in your presence.", "Start with a short creance, a long line attached to jesses, and call the bird a few feet to the fist.", "Increase the distance a few feet each day, always rewarding on the glove.", "Introduce a lure, a weighted garnished decoy, and swing it for the bird to chase and catch."],
+      "drills": ["Do 3 sessions per day of 10 minutes to build calm on the glove for 2 weeks.", "Fly the bird 20 metres on a creance, 10 times without a refusal."],
+      "mastery": "Your bird flies 50 metres on a creance to the fist, 10 times in a row, with eagerness and no bating.",
+      "mistakes": ["Moving too fast and causing bating.", "Letting the bird fly free before it is reliable on the creance.", "Rewarding off the ground, which teaches the bird to ignore you."]
+    },
+    {
+      "id": "free-flight", "name": "First Free Flight and Recall", "tier": 3, "requires": ["manning-lure"], "hours": 40,
+      "summary": "Take the bird off the creance for its first free flights, using telemetry and a reliable recall to bring it back.",
+      "steps": ["Fit a radio transmitter to the tail or leg before any free flight, and test your receiver and antenna beforehand.", "Choose a quiet open field, check the wind, and fly the bird to the lure from 30 metres on a good weight.", "Lengthen the distance in steps, calling and rewarding on each return.", "Learn emergency recovery: watch where a bird goes, use telemetry and bring food, never chasing."],
+      "drills": ["Do 20 free flight recalls at increasing distance, noting weight and response.", "Practice telemetry tracking by hiding a transmitter and finding it in 10 minutes."],
+      "mastery": "Your bird returns on the first call from 100 metres in 9 of 10 free flights, in varied weather and terrain.",
+      "mistakes": ["Flying without a working transmitter.", "Flying a bird that is too heavy and unresponsive.", "Chasing a bird, which makes it fly further."]
+    },
+    {
+      "id": "hunting-quarry", "name": "Hunting and Quarry Skills", "tier": 3, "requires": ["free-flight"], "hours": 60,
+      "summary": "Introduce the bird to wild quarry, learn to read the flush and handle the kill, and stay within the law on seasons, species and landowner permission.",
+      "steps": ["Get written permission from landowners and know the season, bag limits and species rules for your area.", "Start with easy quarry such as rabbits or squirrels and let a trained dog or an experienced falconer help with flushes.", "Learn to read the bird's posture and wind to predict a flight, and fly only when the odds are fair.", "Approach the kill quietly, make in, and swap the quarry for a tidbit by crouching and holding the feet."],
+      "drills": ["Spend 30 field days honing the flush, slip and make in routine.", "Keep a hunting log for every flight, with quarry, wind, weight and outcome."],
+      "mastery": "You complete a full season with a documented hunting log, legal kills and a safe, healthy bird at the end.",
+      "mistakes": ["Hunting without landowner permission.", "Slipping the bird at poor odds, risking injury.", "Taking the kill off too quickly."]
+    },
+    {
+      "id": "health-vet-care", "name": "Health, Vet Care and Moulting", "tier": 3, "requires": ["weight-management"], "hours": 25,
+      "summary": "Recognise illness early, manage the annual moult, and build a relationship with an avian vet who knows raptors.",
+      "steps": ["Learn the signs of illness: fluffed feathers, green mutes, a drooping tail, refusal of food and rapid breathing.", "Handle the moult by raising the weight and offering high quality food while the bird is not flown.", "Know about common diseases such as aspergillosis, frounce and bumblefoot and how to prevent them.", "Keep a basic kit with a scale, a coping set, a hood and a vet's phone number."],
+      "drills": ["Do a weekly health check of feet, feathers, eyes and mutes for 12 weeks.", "Draw up an emergency plan and rehearse transport to your vet."],
+      "mastery": "You take a bird through a full moult and back to flying condition with no health issue and a record of every weekly check.",
+      "mistakes": ["Waiting too long to call a vet.", "Flying a moulting bird.", "Ignoring bumblefoot and dirty perches."]
+    },
+    {
+      "id": "second-season", "name": "Second Bird and Advanced Species", "tier": 4, "requires": ["hunting-quarry", "health-vet-care"], "hours": 80,
+      "summary": "Move up to a more demanding species such as a goshawk or falcon, and learn the different training and flying style they need.",
+      "steps": ["Hold at least two years of experience and meet your licence's requirement before applying for a higher class.", "Research the behaviour and flight style of the chosen species, and spend time with owners who fly them.", "Plan a more complex training programme, covering falcon stooping or a goshawk's short, fast pursuit.", "Prepare for the nervous nature of an accipiter or the long range of a falcon."],
+      "drills": ["Spend 20 hours observing an experienced falconer's goshawk or falcon before you start.", "Plan an 8 week training schedule on paper and review it with your mentor."],
+      "mastery": "You train a second, more demanding species to free flight and a full season of hunting with no losses.",
+      "mistakes": ["Moving up before you can read a bird's body language.", "Treating a goshawk like a Harris hawk.", "Flying a falcon in an area with no telemetry cover."]
+    },
+    {
+      "id": "breeding-imprint", "name": "Breeding and Hacking Raptors", "tier": 4, "requires": ["second-season"], "hours": 100,
+      "summary": "Contribute to conservation and the hobby by breeding raptors in captivity or hacking young birds back to the wild under proper licence.",
+      "steps": ["Obtain the breeding permit your region requires and follow the strict record keeping for each pair.", "Set up a breeding chamber with nest sites, quiet and appropriate lighting, and monitor pairs closely.", "Incubate and brood eggs, or leave the pair to rear, and keep a log of each stage.", "Learn the hacking process, releasing young birds from a hack site with food support until they hunt on their own."],
+      "drills": ["Keep a breeding log on a pair through a full season, from courtship to fledging.", "Help at a hack site for at least 2 weeks with a licensed project."],
+      "mastery": "You successfully raise at least one clutch to fledging with full records, or complete a supervised hack release.",
+      "mistakes": ["Breeding without the proper permits.", "Over handling chicks, which leads to imprinting.", "Releasing a bird before it can hunt."]
+    },
+    {
+      "id": "sponsor-master", "name": "Sponsoring and Mastering the Craft", "tier": 5, "requires": ["breeding-imprint"], "hours": 120,
+      "summary": "Reach master level by sponsoring apprentices, managing multiple birds, and representing falconry through education and conservation.",
+      "steps": ["Meet the experience requirements for a master or equivalent licence class in your area.", "Sponsor an apprentice, guiding them through the legal process, equipment and first season.", "Give demonstrations at heritage events and schools, with a calm well conditioned bird and clear safety rules.", "Support raptor conservation through data sharing, rehabilitation work or work with a national association."],
+      "drills": ["Sponsor one apprentice through a full first year with monthly meetings.", "Give 5 public talks per year and collect feedback."],
+      "mastery": "You hold a master level licence or equivalent and have taken at least one apprentice through a full licensed season.",
+      "mistakes": ["Sponsoring an apprentice you cannot supervise.", "Showing birds in poor condition at public events.", "Neglecting paperwork on permits and records."]
+    }
+  ]
+}

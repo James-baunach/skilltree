@@ -1,0 +1,125 @@
+{
+  "hobby": "sim-racing",
+  "nodes": [
+    {
+      "id": "rig-setup", "name": "Wheel, Pedals and Seating Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A wheel that is bolted down and a seat that matches a real car position make everything else easier. Set up the hardware before you chase lap times.",
+      "steps": ["Mount the wheel and pedals on a firm desk or rig so they do not move under heavy braking.", "Set your seat so your elbows are slightly bent at the wheel and your knees stay bent on the pedals.", "Calibrate the wheel, throttle, brake and clutch in the sim and set the rotation to match the car, such as 900 degrees for road cars.", "Set field of view correctly for your screen size and distance, using an online FOV calculator."],
+      "drills": ["Do 10 laps at an easy pace to check that the wheel centres and pedals read 0 to 100 percent.", "Adjust force feedback strength until the wheel is clearly detailed without clipping on kerbs."],
+      "mastery": "Your wheel and pedals stay put under hard braking, calibrate to full range, and you feel comfortable for a 30 minute session.",
+      "mistakes": ["Setting force feedback so high that it clips and hides detail.", "Using a default field of view that makes speed look wrong.", "Leaving the pedals sliding on a carpet."]
+    },
+    {
+      "id": "controls-and-hud", "name": "Basic Controls and Reading the HUD", "tier": 1, "requires": ["rig-setup"], "hours": 4,
+      "summary": "Learn how the car responds to steering, throttle and brake, and read the key information on screen: speed, gear, tyre temperatures and delta time.",
+      "steps": ["Pick an easy road car and drive slowly around a simple track with all driving aids on.", "Practise smooth steering by looking far down the track instead of at the car's nose.", "Use sequential paddle shifters or an H shifter and learn the car's rev range.", "Add a delta timer and tyre temperature display to the HUD so you can see feedback after every lap."],
+      "drills": ["Drive 20 laps focusing on keeping the car on the track without touching the barriers.", "Do 5 laps using only paddle shifts and notice the gear you use at each corner."],
+      "mastery": "You complete 10 consecutive laps of a simple circuit without leaving the track or hitting any barriers.",
+      "mistakes": ["Turning the wheel in sharp jerks.", "Staring at the nose of the car instead of ahead.", "Ignoring tyre temperatures and wondering why grip disappears."]
+    },
+    {
+      "id": "racing-line-basics", "name": "The Racing Line", "tier": 1, "requires": ["controls-and-hud"], "hours": 6,
+      "summary": "The racing line uses the full width of the track to straighten corners: out wide, to the apex, then out wide again. It is the base of every fast lap.",
+      "steps": ["Learn the three points of a corner: turn-in, apex and exit, and where each sits on a track map.", "Drive with the racing line overlay on to see the ideal path, then turn it off once you can follow it.", "Brake in a straight line before the corner and turn in smoothly after braking.", "Open the steering as the car straightens and apply the throttle progressively on exit."],
+      "drills": ["Drive 15 laps on a short circuit hitting each apex within one car width.", "Pick the three slowest corners and run each 10 times with a focus on exit speed."],
+      "mastery": "You can drive 10 consecutive clean laps within 3 percent of the best lap time and hit at least 80 percent of the apexes.",
+      "mistakes": ["Turning in too early and missing the apex.", "Braking while turning, which unsettles the car.", "Using the throttle too early and running wide on exit."]
+    },
+    {
+      "id": "braking-points", "name": "Braking Points and Trail Braking", "tier": 1, "requires": ["racing-line-basics"], "hours": 8,
+      "summary": "Late, firm and repeatable braking saves the most time. Learn to find consistent braking markers and release the brake smoothly into the corner.",
+      "steps": ["Choose a fixed marker for each braking zone, such as a sign, a board or a change in the kerb.", "Apply the brake firmly at first, then release gradually as speed drops, rather than easing on.", "Learn the difference between threshold braking, just below lock-up, and trail braking, which keeps some brake into the turn.", "Watch your tyre lock-up indicators and adjust brake pressure if the wheel locks."],
+      "drills": ["Practise a single braking zone 30 times, noting the point of first brake and the entry speed.", "Do 10 laps with trail braking at one slow corner and compare the time with straight-line braking."],
+      "mastery": "You can brake to within 5 metres of the same point at the same pressure 8 times out of 10 in a chosen corner.",
+      "mistakes": ["Braking too hard at first and locking a wheel.", "Letting go of the brake suddenly, which pitches the car.", "Using different braking marks every lap."]
+    },
+    {
+      "id": "car-control", "name": "Car Control and Slides", "tier": 2, "requires": ["braking-points"], "hours": 12,
+      "summary": "Learn what understeer and oversteer feel like and how to correct them. Control at the limit keeps you fast and on the track.",
+      "steps": ["Drive a rear-wheel-drive car with some traction control on and feel the rear step out under power.", "Practise catching a slide by steering into it and easing off the throttle smoothly.", "Learn the signs of understeer, where the front pushes wide, and the fix of reducing steering and braking.", "Reduce your driver aids step by step as your control improves."],
+      "drills": ["Run a skid pad or an empty track and provoke 20 oversteer slides, then correct them.", "Lower traction control by one level every 5 sessions and keep lap times within 1 percent."],
+      "mastery": "You can catch and recover from an oversteer slide in 9 of 10 attempts without spinning, with minimal driver aids.",
+      "mistakes": ["Lifting off suddenly mid-slide, which makes it worse.", "Over-correcting so the car snaps the other way.", "Turning off all aids too early."]
+    },
+    {
+      "id": "setup-basics", "name": "Basic Car Setup", "tier": 2, "requires": ["car-control"], "hours": 12,
+      "summary": "Small changes to tyre pressures, wings, brake bias and gear ratios change the handling. Learn what each setting does and change one at a time.",
+      "steps": ["Load a baseline or default setup and drive 5 consistent laps as a reference.", "Change one thing, such as front wing angle or brake bias, and drive 5 more laps to compare.", "Learn how tyre pressure affects grip and temperature and aim for the optimum temperature window.", "Keep a log of settings and lap times so you can return to a better configuration."],
+      "drills": ["Test three brake bias settings, running 5 laps each, and record the average times.", "Adjust tyre pressures by 1 psi at a time until tyre temperatures are even across the tread."],
+      "mastery": "You can improve your lap time or consistency by at least 0.3 seconds through setup changes, and explain why each change worked.",
+      "mistakes": ["Changing many settings at once so you cannot tell what helped.", "Copying a setup that suits another driver's style.", "Ignoring tyre temperatures when adjusting."]
+    },
+    {
+      "id": "consistency-laps", "name": "Consistency and Lap Time Analysis", "tier": 2, "requires": ["braking-points"], "hours": 15,
+      "summary": "Speed without consistency does not win races. Use telemetry and lap logs to find where you lose time and to make your pace repeatable.",
+      "steps": ["Run 20 lap stints and note the spread between fastest and slowest laps.", "Use a telemetry tool, such as the sim's own or a free overlay, to compare throttle, brake and speed traces.", "Compare your trace with a faster driver's in the same car and find your biggest time loss.", "Set a goal such as every lap within 0.5 seconds of your best."],
+      "drills": ["Complete a 20 lap stint and record the standard deviation of lap times.", "Overlay your fastest and average laps and identify one corner to improve."],
+      "mastery": "You can complete a 15 lap stint with all laps within 0.7 seconds of your best and no off-track moments.",
+      "mistakes": ["Pushing for one fast lap and ignoring the rest.", "Comparing yourself to times from different setups.", "Looking only at total lap time and not at individual corners."]
+    },
+    {
+      "id": "racecraft", "name": "Racecraft and Overtaking", "tier": 3, "requires": ["consistency-laps"], "hours": 25,
+      "summary": "Racing other cars means defending, overtaking and sharing track space. Clean racing matters more than raw speed in online lobbies.",
+      "steps": ["Start races against AI at a level slightly below your pace and practise passing cleanly.", "Learn to pick a braking zone for an overtake, take the inside line and give the car room.", "Practise defensive lines that block one side only and avoid weaving.", "Learn race starts: clutch bite, wheelspin control and the first corner."],
+      "drills": ["Race 10 AI races and aim for 0 contact incidents while passing at least 3 cars in each.", "Practise 20 standing starts, tracking positions gained or lost on the first lap."],
+      "mastery": "You can finish 10 consecutive races against AI with no contact penalties and with a net gain in positions.",
+      "mistakes": ["Diving in from too far back and taking out another car.", "Defending by moving more than once.", "Assuming the other driver will always give way."]
+    },
+    {
+      "id": "online-leagues", "name": "Online Racing and Etiquette", "tier": 3, "requires": ["racecraft"], "hours": 25,
+      "summary": "Online races use safety ratings, licences and rules about contact. Learn the written and unwritten rules so you stay safe and keep a good rating.",
+      "steps": ["Join a ranked system such as iRacing or a similar licence-based service, or a friendly league.", "Read the sporting code, including rules on blue flags, rejoining safely and contact.", "Use qualifying to start in a clean place, and race the first lap conservatively.", "Review replays of incidents to learn whether you or the other driver was at fault."],
+      "drills": ["Complete 10 ranked races and finish with an incident rate below 4 per race.", "Review the replay of your worst incident in each race and write down what you would change."],
+      "mastery": "You hold a stable licence or safety rating and finish 10 consecutive online races with fewer than 4 incidents each.",
+      "mistakes": ["Joining high-level lobbies far above your pace.", "Retaliating after contact.", "Rejoining the track without checking for traffic."]
+    },
+    {
+      "id": "endurance-and-strategy", "name": "Endurance Racing and Strategy", "tier": 3, "requires": ["setup-basics", "online-leagues"], "hours": 30,
+      "summary": "In long races, fuel, tyre wear and pit stops decide the result. Plan stints, manage resources and work as a team in driver swaps.",
+      "steps": ["Calculate fuel consumption per lap over a test stint, and plan the number of pit stops.", "Practise pit entry, speed limiter use and stopping in your box accurately.", "Learn tyre degradation, so you know when the pace drops and when to pit.", "Share stints in a team race, using a team chat and a clear plan for driver swaps."],
+      "drills": ["Run a 60 minute race, logging fuel use and tyre wear every 10 laps.", "Practise 15 pit stops and stop within half a car length of the box line."],
+      "mastery": "You complete a 2 hour team endurance race with a sound strategy, no pit lane penalties and a clean stint.",
+      "mistakes": ["Starting with too little fuel and getting no benefit.", "Speeding in the pit lane and taking a penalty.", "Pushing hard in the early stints and wearing the tyres."]
+    },
+    {
+      "id": "advanced-driving", "name": "Advanced Techniques and Telemetry", "tier": 4, "requires": ["endurance-and-strategy"], "hours": 60,
+      "summary": "Top drivers read telemetry, adapt to changing grip and refine every corner. Learn to use data to guide changes rather than guesswork.",
+      "steps": ["Use a telemetry tool such as MoTeC to overlay throttle, brake, steering and speed with a faster driver.", "Analyse corner-by-corner minimum speeds and look for earlier throttle or later braking.", "Learn how weather, track temperature and rubber build-up change grip during a race.", "Adapt your driving style to different car classes, from GT3 to open-wheel."],
+      "drills": ["Overlay your best lap with a top driver's lap and fix the three largest differences.", "Drive a car in 3 different weather or temperature conditions and log the changes to your line."],
+      "mastery": "You find at least 0.5 seconds on your best lap through telemetry changes and can explain each correction.",
+      "mistakes": ["Copying a driver's trace without understanding why.", "Ignoring track evolution during a session.", "Chasing top-speed data that does not matter."]
+    },
+    {
+      "id": "setup-engineering", "name": "Setup Engineering", "tier": 4, "requires": ["setup-basics", "advanced-driving"], "hours": 50,
+      "summary": "Fine-tune dampers, anti-roll bars, camber, toe, aero balance and differentials to suit a track and your driving style. A good setup can add several tenths per lap.",
+      "steps": ["Understand the effect of each setting on mechanical grip, aero grip and tyre wear.", "Change a single parameter per run and keep a document of test results.", "Tune for the track: more downforce for twisty circuits, less for long straights.", "Check your setup against a recognised fast baseline and understand why it differs."],
+      "drills": ["Run 5 single-change tests on differentials and record the effect on corner exit.", "Develop a track-specific setup that saves at least 0.3 seconds over the default baseline."],
+      "mastery": "You build a setup from a baseline that beats the default by 0.5 seconds on an unfamiliar circuit and can describe what each change did.",
+      "mistakes": ["Over-tuning for a single lap and losing race pace.", "Not testing in traffic.", "Mixing up front and rear changes when diagnosing balance."]
+    },
+    {
+      "id": "competitive-racing", "name": "Competitive Racing and Esports", "tier": 5, "requires": ["advanced-driving", "setup-engineering"], "hours": 150,
+      "summary": "The top tier is racing in competitive leagues, esports series and team championships, or coaching other drivers to better results.",
+      "steps": ["Enter a competitive series with licences or qualifying, such as an official esports series or a high-level league.", "Work with a team on strategy, setups and driver data sharing.", "Coach a newer driver using telemetry and race replays to give targeted feedback.", "Build a routine of warm-up, focused practice and post-race review for each event."],
+      "drills": ["Race a full 8 round season and track points, incidents and finishing positions.", "Coach a driver for 4 sessions and measure their lap time improvement."],
+      "mastery": "You finish in the top 10 percent of a recognised competitive series or win an organised league race with a clean record.",
+      "mistakes": ["Burning out through overtraining.", "Ignoring race craft and chasing only qualifying pace.", "Giving telemetry feedback without explaining what to change."]
+    },
+    {
+      "id": "telemetry-analysis", "name": "Telemetry Analysis", "tier": 3, "requires": ["consistency-laps", "setup-basics"], "hours": 20,
+      "summary": "Use data traces to find where you lose time against a faster lap, instead of guessing from feel.",
+      "steps": ["Install a telemetry tool such as MoTeC i2 or your sim's built-in overlay and record 5 clean laps on one track.", "Overlay your best lap on a faster reference lap and compare speed, throttle and brake traces corner by corner.", "Find the single corner where the speed trace differs most, then change one thing there, such as a later brake point.", "Check the time delta graph after the change to confirm you gained time and did not just move the loss elsewhere."],
+      "drills": ["Analyse 3 corners per session for 6 sessions and write down one concrete change for each.", "Run 10 laps testing only one change, and compare the averages against your previous 10 laps."],
+      "mastery": "You find a 0.3 second gain on a familiar track using only a telemetry comparison, and then reproduce it over 5 consecutive laps.",
+      "mistakes": ["Changing brake point, line and gear all at once so you cannot tell what worked.", "Comparing against a lap set in a different car setup.", "Chasing one fast lap instead of the consistent average."]
+    },
+    {
+      "id": "coaching-and-teaching", "name": "Coaching Other Drivers", "tier": 4, "requires": ["advanced-driving", "telemetry-analysis"], "hours": 40,
+      "summary": "Turning your own skill into clear advice for newer drivers is the best test that you truly understand the craft.",
+      "steps": ["Watch a newer driver's replay and pick the 3 biggest time losses, rather than listing every small mistake.", "Explain each fix with one visual cue, such as a brake marker, a turn-in point or an apex target in the replay.", "Share your own telemetry overlay so they can see the difference in throttle application, not just the result.", "Set a follow-up session two weeks later and measure their lap time and consistency against the starting point."],
+      "drills": ["Coach 4 different drivers through one track each and record their gain in lap time.", "Write a one-page guide to one difficult corner, with markers and a common mistake list, and test it on 2 people."],
+      "mastery": "A driver you coach cuts at least 1 second from their lap time at a track over 3 sessions, and can explain why in their own words.",
+      "mistakes": ["Overloading a learner with five changes at once.", "Teaching your own setup quirks as if they were universal technique.", "Giving feedback on pace without first checking their consistency."]
+    }
+  ]
+}

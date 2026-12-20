@@ -1,0 +1,117 @@
+{
+  "hobby": "othello",
+  "nodes": [
+    {
+      "id": "rules-and-setup", "name": "Rules and Setup", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn the 8 by 8 board, the four starting discs and the rule that every move must flip at least one opposing disc.",
+      "steps": ["Place four discs in the centre, two black and two white on the diagonals, with Black moving first.", "Place a disc so that it brackets one or more lines of opposing discs between it and another of your discs, horizontally, vertically or diagonally.", "Flip all the bracketed discs to your colour.", "If you have no legal move you pass, and the game ends when neither player can move."],
+      "drills": ["Set the board and list Black's four legal first moves from memory.", "Play three full games and count the final discs aloud."],
+      "mastery": "You set up and play a full legal game, flipping correctly in every direction and counting the winner accurately.",
+      "mistakes": ["Flipping only one line when several are bracketed.", "Placing a disc where nothing is flipped.", "Forgetting to pass when no move exists."]
+    },
+    {
+      "id": "corners-and-edges", "name": "Corners and Edges", "tier": 1, "requires": ["rules-and-setup"], "hours": 2,
+      "summary": "Corner discs can never be flipped, so they anchor stable regions, while the squares next to them are dangerous.",
+      "steps": ["Learn that the four corner squares are permanently stable once taken.", "Avoid the X squares, diagonally adjacent to corners, and the C squares next to the corner on an edge, unless the corner is already taken.", "Take an edge when it does not give your opponent a corner.", "Count how many corners each side can reach in a game."],
+      "drills": ["Play five games where your only goal is to get more corners than your opponent.", "Mark every X and C square on a diagram and recite them from memory."],
+      "mastery": "You take at least two corners in each of five consecutive games against a beginner level opponent.",
+      "mistakes": ["Playing on an X square early, handing over a corner.", "Rushing to flip lots of discs at the start.", "Ignoring edges until late in the game."]
+    },
+    {
+      "id": "mobility-basics", "name": "Mobility: Fewer Discs Early", "tier": 1, "requires": ["rules-and-setup"], "hours": 3,
+      "summary": "Mobility, the number of legal moves you have, matters far more than disc count in the early and middle game.",
+      "steps": ["Count your legal moves and your opponent's before every turn.", "Prefer moves that flip few discs and keep your own pieces in the interior of the position.", "Avoid frontier discs, those next to empty squares, which give the opponent options.", "Play to leave the opponent with few safe moves."],
+      "drills": ["Play three games where you never flip more than four discs before move 20.", "Record your mobility and your opponent's every turn for one game."],
+      "mastery": "You win a game against a beginner while keeping fewer discs than your opponent until move 40.",
+      "mistakes": ["Maximising discs flipped early.", "Making many frontier discs.", "Running out of safe moves."]
+    },
+    {
+      "id": "notation-and-first-moves", "name": "Notation and Opening Moves", "tier": 1, "requires": ["corners-and-edges"], "hours": 3,
+      "summary": "Use standard algebraic notation to record games and learn the four equivalent first moves and the three classic replies.",
+      "steps": ["Label columns a to h and rows 1 to 8, so the first move is written as f5, d3, c4 or e6.", "Learn that all four first moves are symmetrical, and the usual choice is f5.", "Study the three second moves, called diagonal, perpendicular and parallel openings.", "Record your own games on a score sheet to review later."],
+      "drills": ["Write out the first ten moves of five games in notation.", "Name the opening of any position after three moves."],
+      "mastery": "You record a whole game in notation and identify its opening as diagonal, perpendicular or parallel.",
+      "mistakes": ["Mixing up the row and column in notation.", "Forgetting symmetry means the openings are equivalent.", "Not recording passes."]
+    },
+    {
+      "id": "stability-and-frontiers", "name": "Stable Discs and Frontiers", "tier": 2, "requires": ["mobility-basics", "corners-and-edges"], "hours": 6,
+      "summary": "Stable discs cannot be flipped for the rest of the game, and keeping your frontier small hides your options from the opponent.",
+      "steps": ["Identify stable discs by working outward from corners along full edges.", "Count stable and frontier discs after each move in a review game.", "Choose moves that flip interior discs rather than ones facing open space.", "Build a compact wall rather than a long frontier."],
+      "drills": ["Review 10 positions and mark every stable disc.", "Play five games, counting your frontier discs on every fifth move."],
+      "mastery": "You correctly mark all stable discs in 10 midgame positions and win a game with a smaller frontier than your opponent.",
+      "mistakes": ["Counting a disc as stable when it can still be flipped along a diagonal.", "Building a long open wall.", "Chasing disc count over position."]
+    },
+    {
+      "id": "parity-and-regions", "name": "Parity and Regions", "tier": 2, "requires": ["stability-and-frontiers"], "hours": 6,
+      "summary": "Empty squares split into regions, and the player who gets the last move in each region of odd size gains a decisive edge.",
+      "steps": ["Divide the empty squares into separate regions at around move 40.", "Aim to play last in as many regions as possible, especially odd sized ones.", "Count empties and note whose turn it is to see who has parity.", "Use a pass or a forced move to flip parity when you can."],
+      "drills": ["Count regions and parity in 15 late midgame positions.", "Replay three lost games from move 40 and find the parity mistake."],
+      "mastery": "You identify the parity in any position with 20 empties and choose the move that keeps it in your favour in 8 of 10 puzzles.",
+      "mistakes": ["Ignoring the parity until the last 6 moves.", "Playing in a large even region first.", "Miscounting the empties."]
+    },
+    {
+      "id": "edge-play", "name": "Edge Play and Unbalanced Edges", "tier": 2, "requires": ["stability-and-frontiers"], "hours": 6,
+      "summary": "Edges decide many games, so learn which edge patterns are safe, which give away corners and how to fight for tempo along them.",
+      "steps": ["Learn the safe edge formations, such as a full edge with five or six discs for one colour.", "Understand the unbalanced edge, where a wedge lets an opponent take a stable edge.", "Avoid the single disc hanging on an edge that can be wedged.", "Practise sequences in which sacrificing an edge disc wins the corner."],
+      "drills": ["Solve 20 edge puzzles in which you must find the safe move.", "Review five of your games and mark each edge decision."],
+      "mastery": "You pick the correct edge move in 18 of 20 puzzles and recognise a wedge before it happens.",
+      "mistakes": ["Leaving one disc on an edge that can be wedged.", "Taking edges too soon, giving up a corner.", "Overlooking the corner behind an edge."]
+    },
+    {
+      "id": "opening-lines", "name": "Named Opening Lines", "tier": 2, "requires": ["notation-and-first-moves", "mobility-basics"], "hours": 8,
+      "summary": "Learn the main named lines, such as the Tiger, Rose and Buffalo, to reach a balanced middlegame without early mistakes.",
+      "steps": ["Learn the Tiger line, the most popular, and its main continuations to about move 10.", "Pick one line for Black and one for White and study them with an opening book or app.", "Study why each move is played, focusing on the mobility and frontier.", "Test the line in games and write down any deviation."],
+      "drills": ["Play the Tiger line from memory 20 times against an app.", "Create a notebook page for each opening with the main moves and one idea."],
+      "mastery": "You play 10 moves of two named openings from memory in a 10 game test and reach an even position every time.",
+      "mistakes": ["Memorising without the ideas.", "Learning too many lines at once.", "Playing the same line against every opponent without review."]
+    },
+    {
+      "id": "evaporation-and-quiet-moves", "name": "Evaporation and Quiet Moves", "tier": 3, "requires": ["parity-and-regions", "edge-play"], "hours": 12,
+      "summary": "Win by having fewer discs while the opponent runs out of safe moves, and find quiet moves that flip very little but keep control.",
+      "steps": ["Aim to play moves flipping a single interior disc when you can.", "Let the opponent build a wall around you while you keep options inside.", "Identify quiet moves that leave the opponent no good replies.", "Count mobility two plies ahead before each decision."],
+      "drills": ["Play 10 games trying to keep fewer discs than your opponent until move 45.", "Find the quiet move in 20 puzzle positions."],
+      "mastery": "You win three of five games with fewer discs than the opponent after move 40.",
+      "mistakes": ["Taking every available capture.", "Leaving yourself with only one legal move.", "Playing quiet moves that open a corner."]
+    },
+    {
+      "id": "midgame-planning", "name": "Middlegame Planning", "tier": 3, "requires": ["opening-lines", "evaporation-and-quiet-moves"], "hours": 12,
+      "summary": "Form a plan in the middlegame by combining mobility, frontier and parity, and choose between a central or an edge fight.",
+      "steps": ["Before each move, list three candidate moves and score them on mobility, frontier and stability.", "Decide whether to restrict the opponent or to unbalance an edge.", "Anticipate the opponent's best reply and the corner it might offer.", "After each game, find the first move where your plan lost direction."],
+      "drills": ["Annotate five games with the three candidate moves at each critical position.", "Solve 20 midgame puzzles and explain each answer in one sentence."],
+      "mastery": "You beat a mid level engine at a moderate setting in three of ten games using a stated plan.",
+      "mistakes": ["Choosing moves by disc count alone.", "Changing plans every move.", "Not looking at the opponent's replies."]
+    },
+    {
+      "id": "endgame-solving", "name": "Endgame Solving", "tier": 3, "requires": ["parity-and-regions", "edge-play"], "hours": 12,
+      "summary": "Calculate the last 10 to 14 moves exactly, picking the order of moves that maximises your final disc count.",
+      "steps": ["Practise solving positions with 8 empties by brute force on a notepad.", "Move to 10 and then 12 empties and use parity to prune options.", "Learn to choose between moves that win by one disc and moves that lose by two.", "Check your solution with an endgame solver after each attempt."],
+      "drills": ["Solve 50 positions with 8 empties, then 30 positions with 10 empties.", "Time yourself solving 12 empties within 5 minutes."],
+      "mastery": "You solve 10 empty positions perfectly in 8 of 10 attempts, matching the solver's final score.",
+      "mistakes": ["Missing a pass in the calculation.", "Stopping the search at the first good move.", "Misplacing a flip while counting."]
+    },
+    {
+      "id": "engine-analysis", "name": "Engine Analysis and Training", "tier": 4, "requires": ["midgame-planning", "endgame-solving"], "hours": 30,
+      "summary": "Use a strong engine such as Edax to analyse your games, find mistakes and test opening ideas to a deeper level.",
+      "steps": ["Install a free engine such as Edax and import your games in notation.", "Run an analysis at a fixed depth and list moves that lose more than two discs of evaluation.", "Study the engine's top lines to learn why your moves failed.", "Build a mistake log and revisit it every two weeks."],
+      "drills": ["Analyse 20 of your games and tabulate your average error per move.", "Re-solve your five biggest mistakes without the engine a week later."],
+      "mastery": "You analyse 20 games, reduce your average loss per move by a measurable margin over 8 weeks, and explain the five most common error types.",
+      "mistakes": ["Following the engine without understanding.", "Analysing only lost games.", "Using the engine during a rated game."]
+    },
+    {
+      "id": "tournament-othello", "name": "Tournament Play", "tier": 4, "requires": ["midgame-planning", "opening-lines"], "hours": 30,
+      "summary": "Play rated events under the clock, managing time across 30 minute games, preparing openings and recording scores.",
+      "steps": ["Join a national federation such as the World Othello Federation affiliate in your country, and enter a local tournament.", "Practise games with a clock of 30 minutes per side.", "Prepare two openings for each colour and an endgame routine for the last 14 moves.", "Record each game and review it the same day."],
+      "drills": ["Play 15 timed games and track time use per phase.", "Prepare a one page opponent scouting sheet before each round."],
+      "mastery": "You finish a rated tournament of at least 6 rounds with a positive score and no clock losses.",
+      "mistakes": ["Spending too long in the opening.", "Not leaving time for the last 14 moves.", "Skipping the same day review."]
+    },
+    {
+      "id": "mastery-and-coaching", "name": "Original Theory and Coaching", "tier": 5, "requires": ["engine-analysis", "tournament-othello"], "hours": 60,
+      "summary": "Contribute original opening ideas, reach national level competition and coach newcomers through a structured programme.",
+      "steps": ["Develop a repertoire novelty, verify it with an engine and test it in at least 10 tournament games.", "Write an annotated analysis and share it with a national federation or online community.", "Coach three newcomers through eight weekly sessions on corners, mobility, parity and endgames.", "Compete in a national championship or an international event."],
+      "drills": ["Play 30 tournament games testing your novelty, recording results.", "Run a beginner clinic of eight sessions and track each student's improvement."],
+      "mastery": "You publish a verified opening idea, play in a national championship and coach a beginner to win a club tournament game.",
+      "mistakes": ["Trusting a novelty without enough testing.", "Teaching only openings, not principles.", "Burning out from too many events."]
+    }
+  ]
+}

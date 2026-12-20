@@ -1,0 +1,118 @@
+{
+  "hobby": "tea-tasting",
+  "nodes": [
+    {
+      "id": "water-and-temperature", "name": "Water and Temperature", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Tea is mostly water, so learn how water quality and temperature decide whether a leaf tastes sweet, flat or harsh.",
+      "steps": ["Use fresh filtered or spring water with low to moderate minerals, never distilled water, which tastes flat.", "Match temperature to tea: about 80 C for green, 85 C for white, 90 to 95 C for oolong, and 95 to 100 C for black and pu-erh.", "Use a temperature-control kettle, or let boiled water rest for about 3 minutes to reach roughly 85 C.", "Rinse your teaware with hot water before brewing so the tea does not lose heat."],
+      "drills": ["Brew the same green tea at 70 C, 80 C and 95 C and write down how bitterness changes.", "Taste tea made with tap water and filtered water in two cups and note the difference."],
+      "mastery": "You can set the right temperature for green, oolong and black tea without checking a chart, and explain the effect of too-hot water.",
+      "mistakes": ["Pouring boiling water on delicate green tea and making it bitter.", "Reboiling the same kettle repeatedly so oxygen drops and taste goes dull.", "Using hard tap water that leaves a film and dulls aroma.", "Skipping the preheat and brewing in a cold pot."]
+    },
+    {
+      "id": "tea-types-map", "name": "The Six Tea Families", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the six families of true tea, white, green, yellow, oolong, black and dark, and how oxidation and processing shape each one.",
+      "steps": ["Learn that all true tea comes from Camellia sinensis, and that processing creates the families.", "Order the families by oxidation: green barely, white lightly, oolong partly, black fully, dark fermented after production.", "Taste one example of each, such as sencha, Bai Mudan, Tieguanyin, Darjeeling and a ripe pu-erh.", "Write a one-line profile for each tea before you read the label."],
+      "drills": ["Taste six teas in one week, one family per day, and write a single note for each.", "Sort six unlabelled dry leaves into families by sight and smell, aiming for four correct."],
+      "mastery": "You can name the family of any tea from a photo of the leaf and a one-line description of its processing.",
+      "mistakes": ["Calling herbal infusions tea.", "Treating oolong as a type between green and black rather than its own craft.", "Judging a family by one cheap bag.", "Assuming black tea in the West is the same as red tea in China."]
+    },
+    {
+      "id": "western-steeping", "name": "Western-Style Steeping", "tier": 1, "requires": ["water-and-temperature"], "hours": 2, "partyTrick": 5,
+      "summary": "Brew a reliable pot of tea with measured leaf, water and time, which is the baseline for judging any tea.",
+      "steps": ["Use about 2 g of leaf per 100 ml of water, as a starting ratio, and weigh it on a small scale.", "Steep green for 2 minutes, oolong for 3 to 4, black for 3 to 5, and taste every 30 seconds to learn the curve.", "Remove the leaves when time is up so the tea does not keep extracting.", "Pour into a pre-warmed cup and smell the leaves in the pot before you sip."],
+      "drills": ["Brew one black tea at 2, 3, 4 and 5 minutes and mark the point where it turns astringent.", "Repeat the same brew five times with a timer to build consistency."],
+      "mastery": "You can brew the same tea on three different days with identical leaf weight and time, and the cups taste noticeably alike.",
+      "mistakes": ["Leaving leaves in the pot until the tea turns bitter.", "Using a tea bag-sized tablespoon instead of weighing.", "Squeezing the leaves, which releases tannins.", "Brewing with cheap broken leaf and blaming the tea."]
+    },
+    {
+      "id": "sensory-tasting-notes", "name": "Sensory Notes: Aroma, Liquor, Aftertaste", "tier": 1, "requires": ["tea-types-map"], "hours": 3,
+      "summary": "Learn a repeatable way to describe tea, looking at dry leaf, wet leaf, liquor colour, aroma, taste and the aftertaste that follows.",
+      "steps": ["Look at the dry leaf for shape, colour and size, then smell it for dry aroma.", "Smell the wet leaf after the first infusion, noting floral, vegetal, roasted or fruity notes.", "Sip with a slurp, hold the liquor for 3 seconds, then swallow and note body, bitterness and sweetness.", "Count how many seconds the aftertaste lasts, called huigan or return sweetness in Chinese tasting."],
+      "drills": ["Write a five-line note for five teas, using the same format each time.", "Slurp-taste the same tea twice and compare your notes after a day."],
+      "mastery": "You can describe a tea in five sensory categories and a friend can pick it out blind from your notes alone.",
+      "mistakes": ["Describing only the colour of the liquor.", "Skipping the wet leaf smell, which holds most of the aroma.", "Judging a tea on the first sip alone.", "Using the same adjectives for every tea."]
+    },
+    {
+      "id": "gongfu-brewing", "name": "Gongfu Brewing with a Gaiwan", "tier": 2, "requires": ["western-steeping", "sensory-tasting-notes"], "hours": 6, "partyTrick": 10,
+      "summary": "Learn gongfu cha, brewing a lot of leaf in a small vessel for many short infusions, which reveals how a tea changes over time.",
+      "steps": ["Use a gaiwan of about 100 ml and fill it a quarter to a third with oolong leaf, or about 5 to 7 g.", "Rinse the leaves briefly with hot water for 5 seconds and discard it to wake them up.", "Pour the first infusion for 10 to 15 seconds, and add 5 to 10 seconds with each following steep.", "Decant fully into a fairness pitcher, so every cup receives the same strength."],
+      "drills": ["Brew one oolong for eight infusions and write a note for each one.", "Practise holding and pouring from a gaiwan without burning your fingers, 10 pours per session."],
+      "mastery": "You can brew eight steady infusions from one oolong and describe how the flavour changes from the first cup to the last.",
+      "mistakes": ["Using too little leaf and getting a thin result.", "Over-steeping the first few infusions.", "Burning fingers because the gaiwan lid was held wrong.", "Skipping the pitcher and getting uneven cups."],
+      "resources": [{ "title": "The Tea Enthusiast's Handbook", "kind": "book", "by": "Mary Lou Heiss and Robert J. Heiss" }]
+    },
+    {
+      "id": "oolong-and-roast", "name": "Oolong: Roast and Oxidation", "tier": 2, "requires": ["gongfu-brewing"], "hours": 6,
+      "summary": "Explore the widest family of teas, from light, floral Tieguanyin to heavy, charcoal-roasted Da Hong Pao, and learn how roast changes character.",
+      "steps": ["Taste a light Taiwanese high mountain oolong, a Tieguanyin and a rock oolong from Wuyi.", "Smell the dry leaf for roast notes such as toasted grain, caramel or charcoal.", "Brew the roasted tea with fully boiling water and the light tea at about 90 C.", "Rest roasted oolong for a few weeks after buying if the roast smells sharp."],
+      "drills": ["Compare two oolongs of different roast levels in a side-by-side tasting with the same method.", "Rank three oolongs from lightest to most roasted by smell alone."],
+      "mastery": "You can name the likely roast level and region of an oolong blind with at least a 60 percent hit rate across five attempts.",
+      "mistakes": ["Using water that is too cool for roasted oolong.", "Treating all oolongs as floral.", "Storing roasted tea near strong smells.", "Expecting the best flavour from the first infusion."]
+    },
+    {
+      "id": "matcha-prep", "name": "Matcha Preparation", "tier": 2, "requires": ["water-and-temperature", "sensory-tasting-notes"], "hours": 5, "partyTrick": 5,
+      "summary": "Prepare matcha, the stone-ground shade-grown tea whisked into a bowl, aiming for smooth foam and a balanced umami finish.",
+      "steps": ["Sift about 2 g of matcha, one chashaku scoop and a half, into a warmed bowl to remove clumps.", "Add about 70 ml of 80 C water and whisk with a bamboo chasen in a quick M or W motion.", "Aim for a fine foam without large bubbles, then finish with a slow stir to settle it.", "Drink immediately, since matcha separates within minutes, and rinse the chasen gently afterward."],
+      "drills": ["Whisk 10 bowls across three sessions and judge the foam by eye each time.", "Taste ceremonial and culinary grade matcha side by side and note the difference in bitterness."],
+      "mastery": "You can whisk a clump-free bowl of matcha with a fine foam in under one minute, five times in a row.",
+      "mistakes": ["Using boiling water, which burns the powder and makes it bitter.", "Skipping the sifting step.", "Whisking in circles instead of back and forth.", "Leaving the chasen to dry without a rest, so the tines bend."]
+    },
+    {
+      "id": "black-and-darjeeling", "name": "Black Tea and Darjeeling Flushes", "tier": 2, "requires": ["western-steeping", "sensory-tasting-notes"], "hours": 5,
+      "summary": "Taste black tea by region and season, especially the differences between Darjeeling first flush, second flush, Assam and Ceylon.",
+      "steps": ["Taste a Darjeeling first flush, a second flush, an Assam and a Ceylon, one at a time.", "Brew Darjeeling at about 90 C for 3 minutes, and Assam at 95 C for 4 minutes.", "Judge Darjeeling for muscatel notes, a grape-like sweetness that marks good second flush.", "Add milk to the Assam only after you have first tasted it plain."],
+      "drills": ["Do a flush comparison of first and second flush Darjeeling and list three differences.", "Cup four black teas at the same strength and rank them by body."],
+      "mastery": "You can tell first flush from second flush Darjeeling in a blind pair at least four times out of five.",
+      "mistakes": ["Brewing first flush too long and killing its floral notes.", "Adding milk before you have tasted the tea.", "Treating all black tea as breakfast tea.", "Using stale leaf that has lost aroma."]
+    },
+    {
+      "id": "pu-erh-aging", "name": "Pu-erh: Sheng, Shou and Aging", "tier": 3, "requires": ["gongfu-brewing"], "hours": 10,
+      "summary": "Understand pu-erh, the fermented dark tea of Yunnan, including raw sheng and ripe shou, and how storage affects taste over years.",
+      "steps": ["Taste a young sheng and a shou side by side and note the difference in bitterness and earthiness.", "Break a piece from a cake with a pu-erh knife along the layers, not through them, so leaves stay whole.", "Rinse the leaf twice with boiling water, discarding both rinses, then brew with fully boiling water.", "Store cakes away from light, strong smells and extreme humidity, around 20 to 30 C with moderate humidity."],
+      "drills": ["Brew a sheng for 10 infusions and chart how bitterness softens.", "Compare a 2-year and a 10-year sheng and write three differences in aroma and texture."],
+      "mastery": "You can prepare a pu-erh cake correctly and tell sheng from shou blind in at least four of five trials.",
+      "mistakes": ["Using water that is not hot enough.", "Breaking the cake with a knife through the leaves, producing powder.", "Storing pu-erh in a fridge or sealed plastic.", "Confusing mouldy smell with aged character."]
+    },
+    {
+      "id": "terroir-and-harvest", "name": "Terroir, Cultivar and Harvest", "tier": 3, "requires": ["oolong-and-roast", "black-and-darjeeling"], "hours": 10,
+      "summary": "Learn how altitude, soil, cultivar and picking season shape tea, and read a label for what it actually says about the cup.",
+      "steps": ["Compare the same tea from two elevations, such as Alishan against a lowland Taiwanese oolong.", "Learn key cultivars: Longjing 43, Yabukita for sencha, Qing Xin and Camellia sinensis var. assamica.", "Taste a spring harvest and an autumn harvest from one garden and note the difference.", "Read labels for garden, harvest date and grade, and be wary of vague blend names."],
+      "drills": ["Buy two teas from different harvests and brew them in the same session.", "Make a table of five teas listing origin, cultivar, season and flavour."],
+      "mastery": "You can explain the likely taste of an unfamiliar tea from its label alone, and be correct on at least three of five teas.",
+      "mistakes": ["Trusting the word premium instead of harvest date.", "Ignoring harvest year for green tea, which fades in a year.", "Mixing up cultivar with region.", "Buying large quantities before tasting a sample."]
+    },
+    {
+      "id": "storage-and-sourcing", "name": "Storage and Sourcing", "tier": 3, "requires": ["terroir-and-harvest"], "hours": 8,
+      "summary": "Buy and store tea so it keeps, and find reliable sellers who can tell you where and when a tea was grown.",
+      "steps": ["Keep tea in airtight, opaque containers away from heat, light, moisture and strong odours.", "Store green tea in the fridge in sealed bags and let it reach room temperature before opening.", "Buy small samples of 25 to 50 g from specialist vendors that list garden and harvest.", "Keep a tasting log with source, price and score to decide which vendors to trust."],
+      "drills": ["Order samples from three vendors of the same tea type and compare freshness blind.", "Reorganise your tea shelf by family, with dates on every container."],
+      "mastery": "You can keep a 10-tea collection at full freshness for six months and show a log of when each was opened and tasted.",
+      "mistakes": ["Storing tea in clear jars on a sunny shelf.", "Keeping tea next to spices or coffee.", "Buying a kilo before testing a sample.", "Opening cold tea in a humid kitchen, which causes condensation."]
+    },
+    {
+      "id": "blind-tea-evaluation", "name": "Blind Evaluation and Cupping Method", "tier": 4, "requires": ["pu-erh-aging", "storage-and-sourcing"], "hours": 15,
+      "summary": "Evaluate teas the way a trade buyer does, using standardised infusion, blind sets and a scoring sheet to judge quality and value.",
+      "steps": ["Use the standard tasting method of 3 g of leaf in 150 ml of boiling water for 5 minutes in a lidded tasting set.", "Taste at least four teas per round, in coded cups, and score appearance, aroma, liquor, taste and leaf.", "Score on a 100-point scale and write a short paragraph on why each tea earned its score.", "Compare your scores with a tasting partner and explain any gaps of more than 5 points."],
+      "drills": ["Run ten blind rounds of four teas each and track how many you can rank correctly.", "Write a 150-word buyer note on a tea you have never tried before."],
+      "mastery": "You can rank four teas of the same type in a blind round and match a trained taster's order in at least 7 of 10 rounds.",
+      "mistakes": ["Using different brewing methods across the set.", "Letting the label or price colour your scoring.", "Tasting too many strong teas without a break.", "Not recording scores immediately."]
+    },
+    {
+      "id": "tea-host-and-teach", "name": "Hosting and Teaching a Tea Tasting", "tier": 4, "requires": ["gongfu-brewing", "storage-and-sourcing"], "hours": 12,
+      "summary": "Run a tasting for guests, choosing a story-driven flight, pacing the infusions and explaining without lecturing.",
+      "steps": ["Choose a flight of four to five teas with a clear theme, such as oolong roast levels or one-garden seasons.", "Prepare brewing stations with a gaiwan per two guests and a kettle at the right temperature.", "Explain each tea in under a minute and invite guests to compare, not to name correct answers.", "Close with a short feedback round and a take-home note of the teas and their sources."],
+      "drills": ["Practise a 45-minute tasting for three friends and collect feedback on pace.", "Prepare a one-page guide covering each tea, its temperature and its steep times."],
+      "mastery": "You can host a five-tea tasting for eight guests that runs to time and leaves most guests able to describe one difference between teas.",
+      "mistakes": ["Serving too many teas, leaving guests tired.", "Explaining for so long that tea gets cold.", "Using jargon without definitions.", "Forgetting water, snacks or a spittoon for strong teas."]
+    },
+    {
+      "id": "tea-certification", "name": "Professional Tea Sommelier Study", "tier": 5, "requires": ["blind-tea-evaluation", "tea-host-and-teach"], "hours": 80,
+      "summary": "Pursue a recognised tea qualification and build the depth of a professional, covering origins, processing, tasting, service and tea and food pairing.",
+      "steps": ["Choose a recognised programme, such as the Tea Sommelier courses or a tea institute certification, and read its syllabus.", "Study processing of every family and the major tea regions of China, Japan, India, Taiwan and Sri Lanka.", "Complete blind tasting exams, identifying tea type, origin and quality grade from the cup alone.", "Design and deliver a pairing menu of tea with food for a small paying or volunteer group."],
+      "drills": ["Take 20 timed blind tastings, aiming to name type and region correctly in at least 12.", "Write a 1,000-word report on one tea region, covering processing, cultivars and typical flavour."],
+      "mastery": "You can pass a professional blind tasting exam, identifying tea family and likely region for at least 70 percent of samples.",
+      "mistakes": ["Studying only one region and failing cross-origin questions.", "Neglecting service skills and presentation.", "Memorising terms without tasting them.", "Pairing teas with food that overpowers them."]
+    }
+  ]
+}

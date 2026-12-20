@@ -1,0 +1,125 @@
+{
+  "hobby": "ski-touring",
+  "nodes": [
+    {
+      "id": "downhill-skiing-base", "name": "Confident Off-piste Skiing", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Touring assumes you can ski varied snow with control. A solid downhill base keeps you safe when the terrain is steep and the snow is not groomed.",
+      "steps": ["Ski red or black groomed runs with linked parallel turns and controlled speed in any snow.", "Practise skiing crud, powder and crust with a wide stance and a strong, forward-leaning stance.", "Learn to stop quickly on a slope and sideslip a steep section safely.", "Ski on lift-served terrain in a group with a guide to learn how snow changes through the day."],
+      "drills": ["Ski 10 runs of 300 vertical metres off-piste, linking turns without stopping.", "Practise emergency stops on a 25 degree slope, 5 times, within 10 metres."],
+      "mastery": "You can ski a 30 degree off-piste slope in variable snow with linked turns and stop on command.",
+      "mistakes": ["Skiing too fast to control on unfamiliar slopes.", "Leaning back in deep snow.", "Skiing off-piste without learning to read the slope."]
+    },
+    {
+      "id": "touring-gear-setup", "name": "Touring Gear and Bindings", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Touring kit is light and different from resort gear. Knowing how your bindings, skins and boots work saves time and prevents injury.",
+      "steps": ["Learn your binding modes: walk mode frees the heel, and ski mode locks it for descent.", "Fit boots that switch between walk and ski mode, and make sure they are comfortable for long climbs.", "Pack a light backpack with water, food, layers, repair kit, headlamp and first aid.", "Learn the difference between pin bindings and frame bindings, and which release settings suit your weight."],
+      "drills": ["Switch from walk to ski mode 10 times in the garden, aiming for under 45 seconds each.", "Pack and weigh your touring bag, then repack it to save at least 500 grams."],
+      "mastery": "You can switch your bindings and boots between walk and ski mode in under 1 minute, with gloves on.",
+      "mistakes": ["Leaving binding release values incorrectly set.", "Packing a heavy bag with unneeded gear.", "Forgetting a repair kit for bindings and skins."]
+    },
+    {
+      "id": "skinning-and-uphill", "name": "Skinning Uphill", "tier": 1, "requires": ["touring-gear-setup"], "hours": 8,
+      "summary": "Skins grip the snow so you can walk uphill on skis. Efficient technique saves energy on a long climb.",
+      "steps": ["Stick the skins on clean, dry bases and trim them so the edges are exposed for grip on firm snow.", "Slide your skis forward in a smooth glide, with heels free and weight centred.", "Use a steady, low-effort pace so you can talk, and regulate layers to avoid sweating.", "Peel the skins off in a sheltered place and store them stuck together with the glue sides facing each other."],
+      "drills": ["Skin 300 vertical metres on a groomed slope, 3 times, and check your heart rate stays steady.", "Practise stripping and refitting skins in under 2 minutes, 5 times."],
+      "mastery": "You can skin 500 vertical metres on a gentle slope in about 60 to 90 minutes without overheating.",
+      "mistakes": ["Overdressing and sweating, which chills you at the top.", "Letting skins get wet and lose glue.", "Lifting the skis instead of gliding."]
+    },
+    {
+      "id": "avalanche-awareness", "name": "Avalanche Awareness Course", "tier": 1, "requires": ["downhill-skiing-base"], "hours": 16,
+      "summary": "Avalanches are the main killer in backcountry skiing. A formal course is essential before leaving the resort boundary.",
+      "steps": ["Book an AIARE Level 1, CAA Avalanche Skills Training 1 or equivalent course run by qualified guides.", "Learn how slab avalanches form, and which slope angles, aspects and layers matter.", "Read the local avalanche bulletin and understand each danger level.", "Practise rescue basics in the course, using beacons and probes on a buried target."],
+      "drills": ["Read the avalanche bulletin on 10 consecutive days and note what changed.", "Find a buried beacon in under 5 minutes, 5 times, during course practice."],
+      "mastery": "You have completed a recognised avalanche awareness course and can explain danger levels, slope angles and aspects.",
+      "mistakes": ["Going into the backcountry without any training.", "Thinking one course makes you an expert.", "Ignoring the avalanche bulletin."]
+    },
+    {
+      "id": "transceiver-probe-shovel", "name": "Beacon, Probe and Shovel Rescue", "tier": 2, "requires": ["avalanche-awareness"], "hours": 12,
+      "summary": "Companion rescue is the only realistic way to survive a burial. Speed and a practised routine decide the outcome.",
+      "steps": ["Wear your transceiver on your body under a layer, switched to send, every time you go out.", "In a search, switch to receive, follow the signal in the signal, coarse and fine search phases.", "Probe at right angles to the slope in a spiral to find the burial, then strike-profile.", "Dig downstream in a V-shaped conveyor, shovelling from the side to reach the victim fast."],
+      "drills": ["Run a full 3-person rescue drill, aiming for a first strike in 5 minutes.", "Practise multi-burial searching using a marking function, 3 times each season."],
+      "mastery": "You can locate, probe and uncover a buried beacon at 1 metre depth in under 10 minutes, with a partner.",
+      "mistakes": ["Letting the batteries run low.", "Digging straight down on top of the victim.", "Practising only once a year."]
+    },
+    {
+      "id": "kick-turns-and-transitions", "name": "Kick Turns and Transitions", "tier": 2, "requires": ["skinning-and-uphill"], "hours": 8,
+      "summary": "Steep slopes need kick turns to change direction. Smooth transitions between climb and descent save time and keep you warm.",
+      "steps": ["Plant poles uphill, lift the downhill ski, and swing it around to point the other way.", "Bring the other ski around, keeping weight on your poles and your standing ski.", "At the top, remove skins in the shelter of your pack, lock the heel and put on warm layers.", "Aim for a transition under 5 minutes, since slow stops lead to cold and rushed decisions."],
+      "drills": ["Do 20 kick turns on a 20 degree slope, 10 in each direction.", "Time 5 full transitions from climb to descent, aiming to reduce each by 30 seconds."],
+      "mastery": "You can kick turn on a 30 degree slope without losing balance and complete a transition in under 5 minutes.",
+      "mistakes": ["Leaning into the hill and falling backwards on a kick turn.", "Standing on a slope while skinning off.", "Leaving the pack open and losing a glove."]
+    },
+    {
+      "id": "route-planning", "name": "Route Planning and Terrain Choice", "tier": 2, "requires": ["avalanche-awareness"], "hours": 10,
+      "summary": "A good tour starts at home with maps, forecasts and escape options. Choosing the right terrain is the best avalanche safety tool.",
+      "steps": ["Study a topographic map or app showing slope angle shading, and mark slopes over 30 degrees.", "Check the avalanche bulletin, weather forecast, freezing level and recent snow history.", "Plan a route that avoids terrain traps such as gullies, with a clear escape and turnaround time.", "Share your plan with someone, including expected return time and group names."],
+      "drills": ["Plan 5 tours on a map, marking slope angles, aspects and hazards.", "Compare your plan with the actual tour afterward and note what you missed."],
+      "mastery": "You can plan a half-day tour, listing hazards, danger level, slope angle limits and a turnaround time.",
+      "mistakes": ["Planning only for the best-case weather.", "Ignoring terrain traps below a slope.", "Not telling anyone where you are going."]
+    },
+    {
+      "id": "snowpack-assessment", "name": "Snowpack Assessment and Tests", "tier": 3, "requires": ["route-planning", "transceiver-probe-shovel"], "hours": 20,
+      "summary": "Digging a pit and testing the layers shows how stable a slope is. These tests add evidence but never guarantee safety.",
+      "steps": ["Dig a snow profile in a safe place representative of the slope, down to the ground or a firm layer.", "Perform a compression test and extended column test to find weak layers that may fail.", "Record layers, grain types, hardness and test results in a field book.", "Combine results with terrain, weather and group factors, never trusting one test alone."],
+      "drills": ["Dig and describe 10 snow profiles across different aspects and elevations.", "Run 5 extended column tests and compare results with the bulletin."],
+      "mastery": "You can dig a profile, perform a compression and extended column test, and explain the result to your group in 15 minutes.",
+      "mistakes": ["Testing a slope that is not representative.", "Relying on one test to decide.", "Digging a pit in a dangerous place."]
+    },
+    {
+      "id": "decision-making-frameworks", "name": "Group Decision-making", "tier": 3, "requires": ["route-planning", "snowpack-assessment"], "hours": 15,
+      "summary": "Many avalanche accidents involve human factors such as peer pressure and summit fever. Use frameworks to make clear group decisions.",
+      "steps": ["Learn a framework such as the Avaluator, Obvious Clues Method or the Munter Reduction method.", "Hold a pre-tour meeting to agree who leads, roles and the point at which you will turn back.", "Check in at each decision point, such as before the first steep slope, and ask for objections.", "Debrief after each tour, writing down one decision to repeat and one to change."],
+      "drills": ["Use a decision checklist on 5 tours, noting where it changed your plan.", "Practise a 2 minute decision check before every descent for a season."],
+      "mastery": "You can apply a recognised decision framework and name the human factor traps in your group for any tour.",
+      "mistakes": ["Letting the most experienced person decide for everyone.", "Pushing on because the group has come a long way.", "Skipping the debrief after a good day."]
+    },
+    {
+      "id": "steep-and-technical-terrain", "name": "Steep Skiing and Ski Mountaineering", "tier": 3, "requires": ["kick-turns-and-transitions", "decision-making-frameworks"], "hours": 25,
+      "summary": "Steeper slopes and glaciated terrain need crampons, ice axes and rope skills. These tools open up higher objectives.",
+      "steps": ["Learn to boot-pack steep slopes with skis on the pack, kicking solid steps with crampons.", "Practise using an ice axe for self-arrest, falling on a safe slope and stopping within a few metres.", "Learn glacier travel basics, including roped travel, crevasse rescue and probing for bridges.", "Ski steep terrain slowly, one skier at a time, with a clear runout and a safe spot to stop."],
+      "drills": ["Practise self-arrest from 6 different falling positions, 3 times each.", "Set up a crevasse rescue pulley system and haul a weight in under 20 minutes."],
+      "mastery": "You can boot-pack a 40 degree slope, self-arrest in under 5 metres and set up a basic crevasse rescue system.",
+      "mistakes": ["Skiing steep terrain with several skiers above each other.", "Carrying crampons without practising using them.", "Travelling on a glacier without a rope."]
+    },
+    {
+      "id": "navigation-in-poor-visibility", "name": "Navigating in Whiteout", "tier": 4, "requires": ["route-planning", "steep-and-technical-terrain"], "hours": 20,
+      "summary": "Whiteouts remove all visual references. Compass, GPS and pacing let you find your way when you cannot see ahead.",
+      "steps": ["Take a bearing from your map and follow it, sending a partner ahead to stay in line.", "Count paces and time to measure distance travelled, and check the altimeter against contours.", "Use a GPS app with offline maps as a backup, never your only tool.", "Retreat down your ascent track if conditions deteriorate, using the GPS track."],
+      "drills": ["Navigate a 2 km route by compass and timing in whiteout conditions, with a guide present.", "Practise a blindfolded bearing walk of 200 metres on a field, checking error afterward."],
+      "mastery": "You can navigate a 3 km route in poor visibility to within 50 metres of the target, using a compass and altimeter.",
+      "mistakes": ["Relying on a phone that dies in the cold.", "Trusting a feeling of direction.", "Continuing when you cannot see slope angle."]
+    },
+    {
+      "id": "advanced-avalanche-course", "name": "Avalanche Level 2 and Leadership", "tier": 4, "requires": ["snowpack-assessment", "decision-making-frameworks"], "hours": 30,
+      "summary": "Level 2 courses deepen snowpack knowledge, terrain management and leadership. They prepare you to lead tours in complex conditions.",
+      "steps": ["Take AIARE Level 2 or CAA Avalanche Skills Training 2 after at least a season of touring experience.", "Practise detailed snowpack tests and weather analysis, and present a field day plan to instructors.", "Lead a small group through a tour, making and explaining decisions to the group.", "Keep a field notebook of observations and decisions through the whole season."],
+      "drills": ["Lead 5 tours as a trip leader, each with a written plan and debrief.", "Compare 10 of your snowpack observations with the regional bulletin."],
+      "mastery": "You hold a Level 2 avalanche certificate and have led a group on at least 5 tours with documented decisions.",
+      "mistakes": ["Taking Level 2 with no field experience.", "Treating the certificate as a licence to take more risk.", "Failing to keep records."]
+    },
+    {
+      "id": "multi-day-hut-traverse", "name": "Multi-day Hut-to-Hut Traverse", "tier": 4, "requires": ["navigation-in-poor-visibility", "steep-and-technical-terrain"], "hours": 40,
+      "summary": "A multi-day traverse links huts or camps across mountain ranges. It tests fitness, logistics and group management.",
+      "steps": ["Pick a classic route such as the Haute Route or a local hut circuit, and read recent trip reports.", "Book huts early, check the opening dates and plan flexible days for bad weather.", "Pack a lean 8 to 10 kilogram bag, with spare skin glue, binding parts and tape.", "Set daily time limits and turn around points, and keep checking the weather with the hut warden."],
+      "drills": ["Do a 2 day tour with an overnight in a hut, testing your pack and pace.", "Complete a 1000 metre ascent in under 3 hours, with a 6 kilogram pack."],
+      "mastery": "You can plan and complete a 3 to 5 day hut traverse with 1000 metres of climbing per day and a written weather plan.",
+      "mistakes": ["Packing too much and tiring by day two.", "Not planning rest days for bad weather.", "Ignoring early signs of fatigue in the group."]
+    },
+    {
+      "id": "guide-and-expedition", "name": "Guiding and Expedition Skiing", "tier": 5, "requires": ["advanced-avalanche-course", "multi-day-hut-traverse"], "hours": 80,
+      "summary": "At the top level, you plan and lead expeditions in remote ranges, or train for a professional ski guide qualification.",
+      "steps": ["Plan a remote objective with a detailed risk assessment, evacuation plan and satellite communication.", "Train in glacier travel, crevasse rescue and high-altitude skiing before an expedition.", "Consider a national guide training route, such as the IFMGA programme for mountain guides.", "Keep wilderness first aid and avalanche rescue current and teach others on informal trips."],
+      "drills": ["Run a full expedition planning exercise with budget, permit, weather and evacuation plans.", "Complete a 10 day tour with a guide, leading 3 days under supervision."],
+      "mastery": "You have led a multi-day expedition in remote terrain with a documented plan, and hold current first aid and rescue skills.",
+      "mistakes": ["Skipping a written evacuation plan.", "Taking untrained friends into serious terrain.", "Letting rescue practice lapse."]
+    },
+    {
+      "id": "teaching-and-mentoring", "name": "Mentoring New Tourers", "tier": 5, "requires": ["advanced-avalanche-course"], "hours": 30,
+      "summary": "Passing on knowledge makes the whole backcountry community safer. Good mentors teach habits, not just techniques.",
+      "steps": ["Offer to take new tourers on easy terrain, with a clear briefing and beacon check at the trailhead.", "Teach them to read the bulletin, plan a route and make decisions out loud.", "Let them lead small decisions while you watch, and debrief afterward with honest feedback.", "Encourage them to take a formal avalanche course and recommend good local guides."],
+      "drills": ["Mentor 3 new tourers through 5 trips each, using a standard briefing.", "Run a beacon practice session for a group of 6, with 3 scenarios."],
+      "mastery": "You have mentored at least 3 people through their first season, and each can plan and lead a simple tour on their own.",
+      "mistakes": ["Taking beginners onto terrain beyond your own experience.", "Making all the decisions so they never learn.", "Skipping the trailhead beacon check."]
+    }
+  ]
+}

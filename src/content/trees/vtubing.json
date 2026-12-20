@@ -1,0 +1,117 @@
+{
+  "hobby": "vtubing",
+  "nodes": [
+    {
+      "id": "persona-concept", "name": "Persona and Character Concept", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Decide who your avatar is, what they sound like and what they stream, so the character feels consistent from the first stream.",
+      "steps": ["Write a one-page character sheet covering name, age, backstory, three personality traits and one quirk viewers will remember.", "Choose a content niche such as variety gaming, art, singing or chatting, and name three similar channels to learn from.", "Decide whether your voice will be natural, lightly altered or a full character voice you can sustain for hours.", "Collect a mood board of ten reference images for colour, outfit and overall style."],
+      "drills": ["Introduce your character aloud in 60 seconds, three times, recording each take and picking the best.", "Hold the character voice for a 10 minute improvised chat without slipping into your usual voice."],
+      "mastery": "You can describe your persona, niche and voice in under 30 seconds and a friend can repeat it back accurately.",
+      "mistakes": ["Copying a famous VTuber so closely that viewers see only an imitation.", "Choosing a voice you cannot keep up for a three hour stream.", "Building a persona that fits no clear content niche."]
+    },
+    {
+      "id": "avatar-options", "name": "Getting an Avatar Model", "tier": 1, "requires": ["persona-concept"], "hours": 4,
+      "summary": "Understand the options for a Live2D or 3D avatar, from free starter models to commissioned custom work, and pick one that suits your budget.",
+      "steps": ["Compare Live2D 2D models, which use layered artwork, with VRM 3D models, which use a full body mesh.", "Test a free or low cost starter model in VTube Studio or VSeeFace before committing money.", "If you commission, give the artist your character sheet, references and a clear list of required expressions and toggles.", "Check the licence for commercial use, streaming rights and any restrictions before paying the final fee."],
+      "drills": ["Load three different free models into tracking software and rate each on tracking quality and ease of expression.", "Write a one-page commission brief with a budget, deadline and list of ten expressions."],
+      "mastery": "You have a working avatar loaded in tracking software and a written licence confirming you may stream and monetise with it.",
+      "mistakes": ["Paying a deposit before reading the artist's terms and licence.", "Commissioning a model before testing whether you like Live2D or 3D.", "Ordering an overly complex model your computer cannot run smoothly."]
+    },
+    {
+      "id": "face-tracking-setup", "name": "Face Tracking Setup", "tier": 1, "requires": ["avatar-options"], "hours": 4,
+      "summary": "Configure your webcam or phone camera so the avatar mirrors your head, eyes and mouth smoothly and reliably.",
+      "steps": ["Light your face evenly from the front with a lamp or a ring light, and avoid strong backlight from windows.", "Use VTube Studio with a webcam or an iPhone with ARKit, which tracks cheeks, tongue and fine eye movement.", "Calibrate neutral pose, then tune smoothing, mouth open and eye open sensitivity until the avatar does not jitter.", "Map hotkeys for expressions such as blush, anger and sparkle eyes to a keyboard or Stream Deck."],
+      "drills": ["Run a 10 minute talk with tracking on and note every moment the avatar glitches, then adjust one setting for each.", "Test tracking under three lighting setups and keep the best."],
+      "mastery": "You talk for 10 minutes with the avatar tracking smoothly, with no lost face and fewer than three visible glitches.",
+      "mistakes": ["Tracking in a dim room, which causes lost eyes and wobbly heads.", "Setting smoothing so high that lip sync lags behind your voice.", "Sitting too close or too far from the camera so the face goes out of range."]
+    },
+    {
+      "id": "obs-streaming-setup", "name": "Streaming Software and Scenes", "tier": 1, "requires": ["face-tracking-setup"], "hours": 6,
+      "summary": "Bring your avatar into OBS or Streamlabs with a transparent background, game capture, audio levels and a simple scene layout.",
+      "steps": ["Capture the avatar window with a Spout2 or Window Capture source with a transparent background.", "Set up scenes for Starting Soon, Live, Be Right Back and Ending, and switch between them with hotkeys.", "Set audio levels so your voice peaks around negative 6 dB and game audio sits well under it.", "Test a private or unlisted stream, checking a bitrate that suits your upload speed, such as 4500 kbps for 1080p."],
+      "drills": ["Record a 15 minute local test, then review audio balance and scene switching without live viewers.", "Run a 30 minute unlisted stream and monitor dropped frames in OBS stats."],
+      "mastery": "You run a 30 minute test stream with all four scenes, balanced audio and no dropped frames above 1 percent.",
+      "mistakes": ["Leaving the microphone unmonitored and clipping above 0 dB.", "Setting a bitrate above your upload speed and causing dropped frames.", "Forgetting to test scene hotkeys before a live show."]
+    },
+    {
+      "id": "voice-and-mic", "name": "Voice, Microphone and Audio Quality", "tier": 2, "requires": ["persona-concept", "obs-streaming-setup"], "hours": 10,
+      "summary": "Sound clear and warm with a good microphone setup, light processing and a voice you can sustain for hours.",
+      "steps": ["Place a cardioid mic, such as a dynamic, 10 to 15 cm from your mouth with a pop filter and a small offset.", "Add filters in OBS in order: noise suppression, noise gate, compressor and a limiter at negative 1 dB.", "Warm up with lip trills and humming for 5 minutes before each stream to prevent strain.", "Record a short clip and listen on headphones and a phone speaker to check clarity and sibilance."],
+      "drills": ["Record the same 60 second script on three mic positions and choose the clearest one.", "Do a 5 minute vocal warm-up before each of your next five streams."],
+      "mastery": "A listener on phone speakers can follow every word of your stream clearly, with no clipping, hiss or harsh S sounds.",
+      "mistakes": ["Over-compressing until your voice sounds flat and breathy.", "Skipping the noise gate and letting keyboard noise through.", "Straining a high character voice and losing it after one hour."]
+    },
+    {
+      "id": "stream-presence", "name": "On-Stream Presence and Chat Interaction", "tier": 2, "requires": ["voice-and-mic"], "hours": 14,
+      "summary": "Keep chat engaged by talking continuously, reacting to messages and carrying the character through quiet moments.",
+      "steps": ["Narrate your actions aloud while you play so there is never more than a few seconds of silence.", "Greet each new chatter by name and answer at least one message every minute, even when the game is busy.", "Plan three recurring segments such as a daily question, a weekly game and a closing recap.", "Use your avatar expressions to underline jokes and surprises, triggering a hotkey as you speak."],
+      "drills": ["Stream for 60 minutes and note how many chat messages you answered, aiming for at least 30.", "Rehearse five fallback topics you can use when chat is quiet."],
+      "mastery": "You hold a 2 hour stream with your character intact, no silence longer than 10 seconds and every new chatter greeted.",
+      "mistakes": ["Reading only the chatters who are loudest and ignoring newer viewers.", "Falling silent when concentrating on a hard game section.", "Dropping the character voice whenever chat gets rowdy."]
+    },
+    {
+      "id": "branding-overlays", "name": "Branding, Overlays and Emotes", "tier": 2, "requires": ["obs-streaming-setup"], "hours": 12,
+      "summary": "Create a consistent look across your avatar, panels, overlays, emotes and social media so viewers recognise you at a glance.",
+      "steps": ["Choose a palette of three or four colours and two fonts drawn from your avatar and use them everywhere.", "Design a simple overlay with a webcam-less layout, chat box and alert area, in a tool like Photopea or Canva.", "Make 3 to 5 emotes at 112 by 112 pixels with clear silhouettes that still read at 28 pixels.", "Create profile art, banner and channel panels with schedule, rules and social links."],
+      "drills": ["Test each emote at 28 pixels on a dark and light chat background and redo any that become unreadable.", "Build one complete overlay pack and stream with it for one full session."],
+      "mastery": "A stranger can recognise your channel from a small screenshot, and all your emotes read clearly at the smallest chat size.",
+      "mistakes": ["Using too many colours so nothing feels consistent.", "Making emotes with fine detail that disappears at chat size.", "Copying someone else's assets without checking the licence."]
+    },
+    {
+      "id": "safety-and-privacy", "name": "Privacy, Safety and Platform Rules", "tier": 2, "requires": ["persona-concept"], "hours": 4,
+      "summary": "Protect your identity and wellbeing by separating real-life information from your persona and understanding platform terms.",
+      "steps": ["Remove personal information from backgrounds, reflections, file names, window titles and image metadata before streaming.", "Use separate email addresses and accounts for your persona, and turn on two-factor authentication.", "Set chat moderation, blocked terms and a short list of trusted moderators before your first public stream.", "Read the terms of your streaming platform on music, copyright, and age restrictions."],
+      "drills": ["Record a 5 minute test stream and pause it frame by frame, checking for any personal details visible.", "Write five clear chat rules and pin them in your channel."],
+      "mastery": "You pass a review where a friend watches your stream recording and finds no real name, address, voice-identifying detail or personal account.",
+      "mistakes": ["Leaving a real name visible in a browser tab or notification.", "Playing copyrighted music and getting clips or videos muted.", "Starting without moderators and facing harassment alone."]
+    },
+    {
+      "id": "advanced-model-rigging", "name": "Model Customisation and Advanced Rigging", "tier": 3, "requires": ["face-tracking-setup", "branding-overlays"], "hours": 24,
+      "summary": "Go beyond a stock model with extra expressions, outfits, physics and props, using Live2D Cubism or Blender and VRoid.",
+      "steps": ["Learn Live2D Cubism basics: art meshes, deformers and parameters for angle, eye open and mouth shapes.", "Add toggle expressions and outfits using hotkeys, keeping each one on its own parameter.", "Tune physics for hair and clothing so motion looks natural and settles within about a second.", "Test the model in tracking software at several sizes and fix clipping or broken deformations."],
+      "drills": ["Rig a single new expression and toggle, then test it for 10 minutes of continuous movement.", "Adjust the hair physics three times and compare each version in a recording."],
+      "mastery": "You add a new outfit or expression to a model and it works with no clipping across a 10 minute recorded test.",
+      "mistakes": ["Setting physics so bouncy that the hair never settles.", "Putting too many toggles on one parameter so they clash.", "Editing the original file without saving a backup first."]
+    },
+    {
+      "id": "interactive-features", "name": "Interactive Streams, Alerts and Channel Points", "tier": 3, "requires": ["stream-presence", "branding-overlays"], "hours": 20,
+      "summary": "Give viewers ways to affect the stream with alerts, redeems that trigger avatar actions and simple games in chat.",
+      "steps": ["Set up alerts for follows, subscriptions and donations with a short sound and a clear animation.", "Connect channel point redeems to avatar actions through VTube Studio or Streamer.bot, such as changing outfit or throwing items.", "Add a viewer game, poll or prediction that fits into the stream flow without stopping play.", "Review analytics weekly for average viewers, chat messages per hour and the redeems that people use most."],
+      "drills": ["Create five channel point redeems and test each one with a friend to confirm they trigger correctly.", "Stream three times with a poll and compare chat activity against streams without one."],
+      "mastery": "You run a stream where at least five viewer redeems trigger avatar actions reliably with no manual fixes.",
+      "mistakes": ["Setting alerts so loud or long that they drown out the stream.", "Adding too many redeems so the show becomes chaotic.", "Never checking analytics and repeating weak formats."]
+    },
+    {
+      "id": "collabs-and-community", "name": "Collaborations and Community Building", "tier": 3, "requires": ["stream-presence", "safety-and-privacy"], "hours": 24,
+      "summary": "Grow through shared streams, raids and a community space with healthy norms, so viewers return and friends of friends discover you.",
+      "steps": ["Join small VTuber communities and offer to play a game together with a streamer of similar size.", "Plan a collab with agreed topics, roles, privacy limits and clear start and end times.", "Raid a friendly channel at the end of each stream and thank incoming raiders by name.", "Set up a Discord server with clear rules, roles, a schedule channel and two active moderators."],
+      "drills": ["Complete three collabs with different creators within a month and ask each for one piece of feedback.", "Post your schedule on social media at the same time each week for six weeks."],
+      "mastery": "You complete three collaborations and keep an active community channel with at least ten regular members and two moderators.",
+      "mistakes": ["Asking much larger streamers for collabs without building a relationship first.", "Letting the Discord run without rules or moderation.", "Raiding people who did not agree and risking friction."]
+    },
+    {
+      "id": "content-diversification", "name": "Content Diversification and Clips", "tier": 4, "requires": ["interactive-features", "collabs-and-community"], "hours": 40,
+      "summary": "Extend beyond live streams with short clips, edited videos, original songs or events that reach new audiences.",
+      "steps": ["Clip highlights during streams and cut them into 30 to 60 second vertical videos for TikTok, Shorts and Reels.", "Plan a recurring edited video, such as a weekly highlight or a themed series, with a consistent thumbnail style.", "Test one special format, such as a karaoke stream, a cover song or a 12 hour charity stream.", "Review short-form analytics and drop any format that fails to retain 50 percent of viewers beyond three seconds."],
+      "drills": ["Publish 12 short clips in four weeks and track views and retention for each.", "Plan, promote and run one special event stream with a written run sheet."],
+      "mastery": "You run a regular short-form clip schedule for eight weeks and a special event with a written run sheet that finishes on time.",
+      "mistakes": ["Posting uncut stream footage with slow openings.", "Chasing every trend that does not fit the persona.", "Running a long special event with no break plan for your voice."]
+    },
+    {
+      "id": "monetisation-business", "name": "Monetisation, Contracts and Sustainability", "tier": 4, "requires": ["content-diversification"], "hours": 30,
+      "summary": "Build sustainable income and protect yourself legally and personally with clear contracts, taxes, merchandise and health habits.",
+      "steps": ["Understand platform monetisation options such as subscriptions, bits, ads and memberships, and the thresholds for each.", "Read sponsorship and agency contracts carefully, noting exclusivity, ownership of the model and termination clauses.", "Set up merchandise or digital goods with a trusted print service, and price with the real cost of each item.", "Record income and expenses from the start, and plan for tax in your country with an accountant if needed."],
+      "drills": ["Write a one-page budget showing income sources and costs, and update it monthly for three months.", "Read a sample sponsorship contract and list five clauses you would ask to change."],
+      "mastery": "You can show a written budget, signed or reviewed contracts and a tax plan, and you stream on a schedule that avoids burnout.",
+      "mistakes": ["Signing an agency contract that transfers ownership of your avatar.", "Ignoring tax records until the end of the year.", "Scheduling streams so heavily that burnout forces a long break."]
+    },
+    {
+      "id": "established-vtuber-brand", "name": "Established Brand and Mentorship", "tier": 5, "requires": ["monetisation-business", "advanced-model-rigging"], "hours": 80,
+      "summary": "Operate as an established VTuber with a distinct identity, steady community, original works and the ability to mentor others.",
+      "steps": ["Launch an original project such as an original song, a 3D debut, an animated short or a charity concert with a clear plan.", "Maintain a public schedule for at least six months, with stable viewing numbers and a documented growth trend.", "Mentor two newer VTubers by reviewing their setups, streams and branding, and giving specific written notes.", "Present your journey in a talk or panel at an online or convention event, covering lessons and mistakes."],
+      "drills": ["Review the last 10 streams of a mentee and give three specific notes on each.", "Rehearse a 20 minute talk twice before giving it to a live audience."],
+      "mastery": "You hold a six month streaming record, deliver one original project and mentor at least two newer creators through their first 20 streams.",
+      "mistakes": ["Overextending into several big projects at once.", "Mentoring without clear boundaries and burning out.", "Letting the brand drift away from the persona that built the audience."]
+    }
+  ]
+}

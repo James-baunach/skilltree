@@ -1,0 +1,117 @@
+{
+  "hobby": "checkers",
+  "nodes": [
+    {
+      "id": "board-and-moves", "name": "Board, Setup and Basic Moves", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn the board, the starting position and how men move diagonally forward one square at a time.",
+      "steps": ["Place the board so each player has a dark square in the bottom left corner, then set 12 pieces on the dark squares of the first three rows.", "Move a man one square diagonally forward onto an empty dark square.", "Learn the board numbering from 1 to 32 so you can read and record moves.", "Play a short game against a friend or an app just to feel the pace."],
+      "drills": ["Set up the board from memory five times in a row without errors.", "Play three full games at a relaxed pace, saying each move aloud with its numbers."],
+      "mastery": "You set up the board correctly and play a complete legal game, recording every move by square number.",
+      "mistakes": ["Setting the board with the light square in the corner.", "Moving men backward before they are kings.", "Moving sideways or onto a light square."]
+    },
+    {
+      "id": "jumps-and-forced-captures", "name": "Jumps and Forced Captures", "tier": 1, "requires": ["board-and-moves"], "hours": 2,
+      "summary": "Capturing is compulsory in checkers, so understanding jumps, multiple jumps and the forced capture rule drives every tactic.",
+      "steps": ["Jump diagonally over an adjacent opposing piece into the empty square directly behind it, removing that piece.", "Continue jumping with the same piece if another capture is available, as a multiple jump.", "Remember that if any capture is available you must take one, and in many rulesets you may choose among them.", "Practise spotting every available capture at the start of your turn."],
+      "drills": ["Set up ten random positions and list every legal capture in each.", "Play two games where you must announce each forced capture before making it."],
+      "mastery": "You identify every legal and forced capture, including multiple jumps, in any position within 10 seconds.",
+      "mistakes": ["Missing a forced capture and being penalised or losing a piece.", "Stopping a multiple jump partway.", "Capturing sideways or over your own pieces."]
+    },
+    {
+      "id": "kings", "name": "Crowning and Moving Kings", "tier": 1, "requires": ["jumps-and-forced-captures"], "hours": 2,
+      "summary": "A man that reaches the far row becomes a king, which can move and capture both forward and backward.",
+      "steps": ["Advance a man to the last row to crown it by stacking a captured piece on top of it.", "Move a king one square diagonally in any direction in American checkers, or flying along a diagonal in international draughts.", "Note that in American rules a jump ending on the crown row ends the turn.", "Practise trapping and capturing kings, which are much harder to pin down."],
+      "drills": ["Race a single man to the king row against a defender in 10 practice positions.", "Play out five endings with two kings against one king."],
+      "mastery": "You crown a man, keep the king safe and use it to win material in at least three practice endings.",
+      "mistakes": ["Leaving a king where it can be trapped on the edge.", "Forgetting that a crowned piece ends its turn after crowning on a jump.", "Rushing a man forward with no support."]
+    },
+    {
+      "id": "opening-principles", "name": "Opening Principles", "tier": 1, "requires": ["board-and-moves"], "hours": 3,
+      "summary": "Good openings control the centre, develop pieces together and keep the back row guarded against enemy kings.",
+      "steps": ["Aim to occupy the central squares, such as 14, 15, 18 and 19 in standard numbering, with supported men.", "Develop pieces from both flanks and avoid pushing a single man far ahead alone.", "Keep your back row men, especially squares 1 and 3 for Black, as long as possible.", "Review your openings after each game and mark where you lost the centre."],
+      "drills": ["Play ten openings from the standard first move 11-15 and write down the position after eight moves.", "Replay three of your lost games from move one and mark the first loose move."],
+      "mastery": "You play the first eight moves of a game with central control, no loose pieces and your back row intact in five games running.",
+      "mistakes": ["Advancing a lone piece on the edge.", "Clearing the back row too early.", "Ignoring the centre and playing only on one wing."]
+    },
+    {
+      "id": "exchanges-and-tempo", "name": "Exchanges and Tempo", "tier": 2, "requires": ["jumps-and-forced-captures", "opening-principles"], "hours": 6,
+      "summary": "Trade one piece for one piece to simplify when ahead, and count tempo so you know who will run out of safe moves first.",
+      "steps": ["Learn the basic one for one exchange by offering a piece the opponent must capture, then recapturing.", "Count tempo as the total rows your pieces have advanced, to predict who is forced into a bad move.", "Trade down when you are a piece ahead and avoid trades when you are behind.", "Try to keep the move, or opposition, in simple endings."],
+      "drills": ["Practise 20 simple one for one exchange positions until you can find them instantly.", "Count the tempo in ten positions from a book or app and predict who runs out of moves."],
+      "mastery": "You convert a one piece advantage into a win by trading down in at least three of five practice games.",
+      "mistakes": ["Trading pieces when you are behind.", "Ignoring how many safe moves remain.", "Running out of safe moves because every piece is advanced."]
+    },
+    {
+      "id": "two-for-one-shots", "name": "Two for One Shots", "tier": 2, "requires": ["exchanges-and-tempo"], "hours": 8,
+      "summary": "A sacrifice that forces the opponent to jump, followed by your own double jump, is the most common winning tactic in checkers.",
+      "steps": ["Look for positions where an opponent's piece has an empty square behind another piece, ready for a double jump.", "Sacrifice one man so the forced capture drags an enemy piece out of position.", "Recapture two or more pieces with a multiple jump.", "Before sacrificing, verify the forced reply by checking every capture the opponent has."],
+      "drills": ["Solve 30 two for one puzzles from a book or app, spending no more than a minute each.", "Find one shot in each of your next five games, even if you cannot play it."],
+      "mastery": "You solve 20 of 25 shot puzzles correctly, each within 90 seconds.",
+      "mistakes": ["Sacrificing without checking the opponent's alternative captures.", "Missing the opponent's own shot after your sacrifice.", "Seeing only your own shot and not the reply."]
+    },
+    {
+      "id": "defensive-structures", "name": "Solid Formations and Defence", "tier": 2, "requires": ["opening-principles", "exchanges-and-tempo"], "hours": 6,
+      "summary": "Mutually supporting formations, such as the triangle and the bridge, keep your pieces protected against shots.",
+      "steps": ["Learn the bridge formation, with men on squares 1 and 3 guarding the back row against kings.", "Keep pieces in pairs on the diagonal so each is backed up by another.", "Avoid hanging gaps behind your front men that allow a jump.", "Check each position for the three squares around any advanced piece and make sure they are filled."],
+      "drills": ["Play five games where your only goal is to leave no piece unprotected.", "Review 10 positions and mark every unprotected piece in each."],
+      "mastery": "You play a full game without leaving a single piece open to a free capture, and win or draw against a stronger opponent.",
+      "mistakes": ["Leaving gaps behind advanced pieces.", "Abandoning the bridge too early.", "Moving two pieces from the same group at once."]
+    },
+    {
+      "id": "endgame-basics", "name": "Basic Endgames", "tier": 2, "requires": ["kings", "exchanges-and-tempo"], "hours": 8,
+      "summary": "Win with extra kings by driving the lone king off the double corner and trapping it, or hold a draw from a weaker side.",
+      "steps": ["Learn the main diagonal and the double corners, where the defending king can safely oscillate.", "With three kings against one, force the defender off the main diagonal and trap it in the open board.", "Learn that two kings against one king is usually a draw with correct defence.", "Practise the opposition and the key trapping manoeuvres against an app."],
+      "drills": ["Win a three kings against one king ending in under 20 moves, ten times in a row.", "Defend a one king against two kings draw for 40 moves."],
+      "mastery": "You win three kings against one king from any start in under 25 moves, and hold the one against two draw against an app.",
+      "mistakes": ["Letting the defending king hold the main diagonal.", "Wasting moves shuffling and hitting the 40 move rule.", "Walking into a trap near the double corner."]
+    },
+    {
+      "id": "opening-repertoire", "name": "Opening Repertoire", "tier": 3, "requires": ["defensive-structures", "two-for-one-shots"], "hours": 15,
+      "summary": "Build a prepared repertoire of named openings such as the Old Faithful, Double Corner and Single Corner, with one main line for each colour.",
+      "steps": ["Pick one first move for Black, such as 11-15, and learn the five most common replies.", "Study the trap lines in each opening and the standard refutations.", "Record a repertoire notebook with diagrams and the move number where each line becomes critical.", "Test lines against an engine or a stronger friend and update the notebook after each game."],
+      "drills": ["Learn five lines to 12 moves deep and play them from memory 10 times each.", "Review ten of your games and record where you left your book."],
+      "mastery": "You play ten moves of three named openings from memory and avoid every known trap in a 10 game test.",
+      "mistakes": ["Memorising moves with no understanding of the plan.", "Not preparing for the opponent's surprise lines.", "Mixing too many openings at once."]
+    },
+    {
+      "id": "advanced-tactics", "name": "Advanced Combinations", "tier": 3, "requires": ["two-for-one-shots", "endgame-basics"], "hours": 15,
+      "summary": "Master three for three and breakthrough shots, forcing sequences, and positional sacrifices that win by trapping pieces.",
+      "steps": ["Learn the breakthrough shot to open a path to the king row against a locked formation.", "Study three for two and three for three shot patterns and the position of key blockers.", "Practise calculating forced capture sequences at least six plies deep.", "Use puzzle collections and verify solutions by playing them out on a board."],
+      "drills": ["Solve 100 mixed combination puzzles in 10 sessions, tracking your accuracy.", "Calculate three six ply forced lines per day without touching the pieces."],
+      "mastery": "You solve 40 of 50 advanced puzzles, correctly calculating each forced line of at least six plies.",
+      "mistakes": ["Missing a forced capture mid-combination.", "Calculating from a position you did not set up correctly.", "Guessing instead of calculating the whole line."]
+    },
+    {
+      "id": "positional-play", "name": "Positional Strategy", "tier": 3, "requires": ["defensive-structures", "opening-repertoire"], "hours": 12,
+      "summary": "Long term strategy: control the centre and king row, restrict the opponent's mobility and know when to hold the opposition or the move.",
+      "steps": ["Evaluate positions for centre control, back row strength, tempo and mobility.", "Plan to restrict the opponent's safe moves until they must give up material.", "Learn the concept of the cramp and how to break out of one.", "Annotate your own games with plans, not just moves."],
+      "drills": ["Annotate five games with a stated plan at each critical moment.", "Play a ten game match where your aim is to win by cramping rather than tactics."],
+      "mastery": "You win at least four of ten games against a mid rated opponent by reducing their safe moves and forcing a loss of material.",
+      "mistakes": ["Pushing for tactics when strategy is better.", "Trading off your best defenders.", "Ignoring the opponent's cramp until it is too late."]
+    },
+    {
+      "id": "advanced-endgames-and-databases", "name": "Advanced Endgames and Databases", "tier": 4, "requires": ["advanced-tactics", "positional-play"], "hours": 25,
+      "summary": "Study complex endgames, such as the 2 against 1 and 3 against 2 positions, using published endgame databases to learn exact results.",
+      "steps": ["Learn the key drawn and won endings with kings and men using a published endgame reference.", "Use an endgame database in an engine to check your analysis, comparing it with your own conclusions.", "Practise the 3 kings against 2 kings positions until you can hold the draw from the double corner.", "Create a personal catalogue of 30 critical positions with correct play."],
+      "drills": ["Play out 50 endgame database positions against an engine until you hold or win each.", "Add five new positions to your catalogue every week for six weeks."],
+      "mastery": "You reproduce the correct result and best line in 25 of 30 catalogued endgame positions without notes.",
+      "mistakes": ["Trusting the database without understanding why.", "Memorising lines with no pattern knowledge.", "Skipping drawn endings that appear in tournaments."]
+    },
+    {
+      "id": "tournament-play", "name": "Tournament Play and Ratings", "tier": 4, "requires": ["advanced-tactics", "opening-repertoire"], "hours": 30,
+      "summary": "Compete in rated events, managing the clock, notation, tournament rules and the nerves of over the board play.",
+      "steps": ["Join a national federation such as the American Checkers Federation or English Draughts Association and enter a local event.", "Learn the touch move rule, clock handling and how to record moves legibly.", "Prepare a pre game routine and review each game with notes afterwards.", "Track your rating and set a goal for each event."],
+      "drills": ["Play 20 rated games online or over the board and record every result.", "Practise a full game on a clock set to 30 minutes each side."],
+      "mastery": "You complete a rated tournament with at least 5 games, record every score sheet properly and finish with a non losing record.",
+      "mistakes": ["Running out of time while analysing.", "Ignoring the touch move rule.", "Skipping post game review."]
+    },
+    {
+      "id": "coaching-and-opening-analysis", "name": "Original Analysis and Coaching", "tier": 5, "requires": ["advanced-endgames-and-databases", "tournament-play"], "hours": 60,
+      "summary": "Contribute original opening or endgame analysis, publish it, and coach newer players to reach the level of club competence.",
+      "steps": ["Pick an obscure line, analyse it deeply with an engine and by hand, and publish your findings in a club newsletter or online forum.", "Coach at least three students through a structured eight week curriculum covering openings, shots and endings.", "Run a club night or a small tournament as organiser and arbiter.", "Keep a tournament record and aim for a master level title or rating."],
+      "drills": ["Write a 2,000 word analysis of one opening with annotated diagrams and share it for peer review.", "Run an eight week beginner course and measure each student's puzzle score before and after."],
+      "mastery": "You publish an original analysis reviewed by a stronger player and coach a student from beginner to a solid club player.",
+      "mistakes": ["Publishing analysis you have not verified with an engine.", "Teaching memorised lines without the ideas behind them.", "Overloading beginners with too many openings."]
+    }
+  ]
+}

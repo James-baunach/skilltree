@@ -1,0 +1,101 @@
+{
+  "hobby": "radio-astronomy",
+  "nodes": [
+    {
+      "id": "radio-sky-basics", "name": "The Radio Sky", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Radio waves reveal sources invisible to the eye, from hydrogen in the Milky Way to the Sun's bursts and meteor trails.",
+      "steps": ["Learn the electromagnetic spectrum and why the radio window runs from about 10 MHz to 100 GHz at ground level.", "Read about Karl Jansky's discovery of radio emission from the Milky Way in 1932 and the 21 cm hydrogen line at 1420.4 MHz.", "List amateur targets: the Sun, Jupiter's decametric bursts, the hydrogen line, pulsars at the extreme and meteor scatter.", "Pick one starter project, such as detecting the hydrogen line, and write down the equipment needed."],
+      "drills": ["Convert wavelength to frequency for 5 signals, including 21 cm, 2 m and 10 m, using c equals f times wavelength.", "Write a one page plan for your first project, listing target, frequency, antenna and receiver."],
+      "mastery": "You can explain why the hydrogen line is at 1420.4 MHz and name five amateur radio astronomy targets with their frequencies.",
+      "mistakes": ["Expecting pictures like optical astronomy, when most data are spectra and graphs.", "Choosing a hard target such as pulsars as a first project.", "Ignoring local interference sources when planning a site."]
+    },
+    {
+      "id": "sdr-basics", "name": "Software Defined Radio Basics", "tier": 1, "requires": ["radio-sky-basics"], "hours": 6,
+      "summary": "An SDR dongle turns your laptop into a wideband receiver. Learning its settings is the first practical step.",
+      "steps": ["Plug in an RTL-SDR or similar dongle and install drivers and software such as SDR# or GQRX.", "Tune to a known strong signal, such as an FM broadcast at 100 MHz, and see it on the waterfall.", "Learn sample rate, gain and bandwidth, and how they affect the noise floor.", "Calibrate the frequency offset in parts per million using a known station."],
+      "drills": ["Receive and identify 10 different signals between 88 and 1000 MHz, noting each frequency.", "Adjust gain from 0 to maximum in 10 steps and record the noise floor at each setting."],
+      "mastery": "You can set up an SDR, calibrate its frequency error, and choose a gain that avoids overload while keeping a low noise floor.",
+      "mistakes": ["Using maximum gain, which overloads the front end and creates false signals.", "Skipping ppm calibration, leading to frequency errors.", "Running the USB dongle on a long thin cable that adds noise."]
+    },
+    {
+      "id": "antenna-basics", "name": "Antenna and Feedline Basics", "tier": 1, "requires": ["radio-sky-basics"], "hours": 6,
+      "summary": "The antenna defines what you can detect. Understanding gain, beamwidth and polarisation guides every design.",
+      "steps": ["Learn gain in dBi, beamwidth and polarisation, and how a dipole differs from a Yagi or a dish.", "Build a simple dipole for a chosen frequency, cutting each arm to a quarter wavelength.", "Use low-loss coax and keep the run short, since loss at 1.4 GHz is severe on thin cable.", "Test with a spectrum display and note signal strength changes as you rotate the antenna."],
+      "drills": ["Build a dipole for 145 MHz and measure the signal from a nearby transmitter at three orientations.", "Calculate the length of a quarter-wave element for 3 different frequencies."],
+      "mastery": "You can build a working dipole cut to within 2 percent of its design frequency and show how its signal varies with orientation.",
+      "mistakes": ["Cutting elements without allowing for the velocity factor of the wire.", "Using long runs of cheap thin coax at gigahertz frequencies.", "Mounting the antenna near metal roofs that distort its pattern."]
+    },
+    {
+      "id": "meteor-scatter", "name": "Meteor Scatter Detection", "tier": 2, "requires": ["sdr-basics", "antenna-basics"], "hours": 10,
+      "summary": "Meteor trails reflect distant FM or TV transmitters, so you hear brief pings. It is an easy, rewarding first detection project.",
+      "steps": ["Pick a distant transmitter beyond the horizon, such as a TV carrier near 49.75 MHz or a radar at 143 MHz, and tune just off the carrier.", "Point a Yagi or dipole away from the transmitter, towards the sky above the midpoint.", "Record the waterfall continuously and look for short bright streaks, which are meteor echoes.", "Count events per hour and note the rate during major showers such as the Perseids or Geminids."],
+      "drills": ["Record for 2 hours on 5 different days and tabulate echoes per hour.", "Compare the counts on a shower peak night with a quiet night."],
+      "mastery": "You can log a verified meteor echo rate across at least 10 hours of observation and show the rise during a major shower.",
+      "mistakes": ["Tuning exactly on the transmitter instead of just beside it.", "Counting aircraft reflections, which are slow and long, as meteors.", "Using a local transmitter, which gives constant signals and no echoes."]
+    },
+    {
+      "id": "rfi-management", "name": "Managing Radio Interference", "tier": 2, "requires": ["sdr-basics"], "hours": 8,
+      "summary": "Household electronics flood the spectrum with noise. Finding and reducing it is half of any radio astronomy project.",
+      "steps": ["Walk your home with a battery-powered receiver and a small antenna, and listen for noise from chargers, LEDs and routers.", "Switch circuit breakers off one at a time to find sources, and unplug the worst offenders.", "Add ferrite chokes to cables and move the receiver away from noisy power supplies.", "Choose observing times, such as night or early morning, with the lowest noise floor."],
+      "drills": ["Make a noise map of your home and yard, with 10 measurements in dB.", "Record the noise floor every hour for 24 hours and mark the quietest period."],
+      "mastery": "You can reduce your noise floor by at least 6 dB through source hunting, filtering and relocation, with before and after plots.",
+      "mistakes": ["Assuming the noise comes from outside when a nearby charger is the source.", "Using a cheap USB hub that radiates interference.", "Ignoring quiet times and observing at the noisiest hour."]
+    },
+    {
+      "id": "jupiter-bursts", "name": "Jupiter Decametric Bursts", "tier": 3, "requires": ["antenna-basics", "rfi-management"], "hours": 14,
+      "summary": "Jupiter and its moon Io produce strong bursts near 20 MHz that sound like crashing waves. A simple dipole pair can pick them up.",
+      "steps": ["Build a 20.1 MHz dipole pair, each arm about 3.5 metres long, laid out in a north-south line and phased.", "Use a direct sampling SDR or upconverter, since an RTL-SDR does not tune this low without help.", "Check the Radio-Jupiter Pro or similar predictor for times when Io and Jupiter's longitude favour bursts.", "Record audio and spectrogram for the predicted windows, and look for arcs and sharp S-bursts."],
+      "drills": ["Observe during 5 predicted storm windows and log whether a burst appeared.", "Measure local noise at 20 MHz at 3 times of day and choose the quietest."],
+      "mastery": "You can record a Jupiter burst matched to a prediction and distinguish it from lightning and man-made interference.",
+      "mistakes": ["Observing outside prediction windows and finding only noise.", "Confusing shortwave broadcasts with Jupiter bursts.", "Using an antenna too short to work at 20 MHz."]
+    },
+    {
+      "id": "solar-radio", "name": "Radio Observation of the Sun", "tier": 3, "requires": ["meteor-scatter", "rfi-management"], "hours": 14,
+      "summary": "The Sun is a strong radio source whose bursts follow flares. A modest antenna can detect it, and it can be done in daylight.",
+      "steps": ["Aim a small dish or Yagi at the Sun using its shadow, and observe at 1.4 GHz or lower frequencies like 200 MHz.", "Record total power over time and look for sudden rises, which correspond to solar bursts.", "Compare your record with GOES X-ray flare times to see the correlation.", "Calibrate by looking at the sky away from the Sun, noting the difference in dB."],
+      "drills": ["Record 3 hours of solar power on 4 days and plot the data against time.", "Check one recorded burst against a published flare list and note the delay."],
+      "mastery": "You can detect a solar burst and match it to a catalogued flare within a few minutes, with a calibrated plot.",
+      "mistakes": ["Pointing a sensitive receiver at the Sun without checking its input limits.", "Confusing local interference with a solar burst.", "Forgetting to record a reference of empty sky for comparison."]
+    },
+    {
+      "id": "hydrogen-line-setup", "name": "Building a Hydrogen Line Receiver", "tier": 3, "requires": ["antenna-basics", "rfi-management"], "hours": 20,
+      "summary": "The 21 cm hydrogen line is a classic amateur target. You need a low noise amplifier, a filter, and a dish or horn antenna.",
+      "steps": ["Build or buy a horn or dish antenna, such as a 1 metre dish with a feed, for 1420.4 MHz.", "Add a low noise amplifier with noise figure under 1 dB, and a band-pass filter near 1420 MHz.", "Connect to an SDR with bias tee power, using short low-loss coax such as LMR-400 between parts.", "Test with the sky and ground to confirm a rise in noise from the Milky Way over the background."],
+      "drills": ["Measure the noise change between zenith and ground to estimate system temperature.", "Check the LNA is powered correctly and record its gain with a signal source."],
+      "mastery": "You can show a measurable noise increase when the antenna scans the galactic plane versus a cold sky patch.",
+      "mistakes": ["Feeding bias tee power into equipment that cannot take it.", "Placing the LNA after a long cable, losing sensitivity.", "Ignoring the filter and letting strong out-of-band signals overload the SDR."]
+    },
+    {
+      "id": "dish-pointing", "name": "Dish Pointing and Calibration", "tier": 3, "requires": ["hydrogen-line-setup"], "hours": 10,
+      "summary": "A narrow dish beam must be aimed accurately at the galactic plane. Calibrating on the Sun and Cassiopeia A tells you where it truly points.",
+      "steps": ["Mount the dish on an alt-azimuth or equatorial mount with a clear sky view and secure it against wind.", "Scan across the Sun and note the peak in power, giving the beam centre and half-power width.", "Use galactic coordinates in software such as Stellarium to compute azimuth and elevation for each target.", "Record pointing offsets and apply them to future observations."],
+      "drills": ["Do a 5 point scan across the Sun on 3 days and compute the average pointing offset.", "Compute azimuth and elevation for galactic longitudes 30, 60 and 90 degrees at your location and time."],
+      "mastery": "You can point the dish to within half its beamwidth of any galactic target and show your measured beam width.",
+      "mistakes": ["Leaving the dish unsecured in strong wind, which can topple it.", "Trusting a compass bearing without correcting for magnetic declination.", "Skipping calibration and assuming the pointing is accurate."]
+    },
+    {
+      "id": "h-line-detection", "name": "Detecting the Hydrogen Line", "tier": 4, "requires": ["hydrogen-line-setup", "solar-radio"], "hours": 30,
+      "summary": "Averaging many spectra reveals a hydrogen line peak, and its Doppler shift shows how gas moves in our galaxy.",
+      "steps": ["Use software such as Virgo or GNU Radio to average spectra over several minutes pointed at the galactic plane.", "Subtract a baseline spectrum taken from cold sky to flatten the passband.", "Convert the frequency shift of the peak into velocity relative to the local standard of rest.", "Repeat at different galactic longitudes, such as 30, 60 and 90 degrees, and compare."],
+      "drills": ["Take 5 spectra at different longitudes, each averaged for 5 minutes, and list peak velocity.", "Compute the Doppler velocity for a peak at 1420.0 MHz using the formula, and check your result."],
+      "mastery": "You can show a baseline-subtracted hydrogen spectrum with a clear peak and convert its shift into a velocity with an error under 10 km/s.",
+      "mistakes": ["Skipping baseline subtraction and mistaking ripple for a signal.", "Forgetting to correct for Earth's motion around the Sun.", "Averaging for too short a time, so the line stays buried in noise."]
+    },
+    {
+      "id": "rotation-curve", "name": "Mapping the Galactic Rotation Curve", "tier": 4, "requires": ["h-line-detection"], "hours": 40,
+      "summary": "By measuring hydrogen velocities along many galactic longitudes, you can reconstruct the Milky Way's rotation curve, which hints at dark matter.",
+      "steps": ["Observe at a set of longitudes from 10 to 90 degrees, in 10 degree steps, recording the highest-velocity peak at each.", "Apply the tangent point method to turn terminal velocity into orbital speed at radius R0 times sin of longitude.", "Plot orbital speed against galactocentric distance, and compare to Keplerian decline.", "Estimate uncertainties and note where the curve stays flat."],
+      "drills": ["Process 9 longitudes and plot the rotation curve in Python or a spreadsheet.", "Compute the enclosed mass at 8 kpc using v squared times r over G."],
+      "mastery": "You can produce a rotation curve for the Milky Way from your own data that stays roughly flat beyond the Sun's orbit, with error estimates.",
+      "mistakes": ["Using the wrong tangent point geometry for the longitude.", "Ignoring the different velocity corrections between sessions.", "Over-reading a noisy curve instead of stating the uncertainty."]
+    },
+    {
+      "id": "interferometry-and-sharing", "name": "Interferometry, Publishing and Mentoring", "tier": 5, "requires": ["rotation-curve"], "hours": 60,
+      "summary": "Advanced amateurs build interferometers, contribute to networks, and teach others. It is where hobby work meets real science.",
+      "steps": ["Build a two element interferometer with matched antennas and a shared clock, and record fringes from the Sun.", "Join a group such as the Society of Amateur Radio Astronomers and share data, using their formats.", "Present your rotation curve at a club or conference, with a poster showing methods and errors.", "Mentor a beginner through a first detection, such as meteor scatter, in two sessions."],
+      "drills": ["Record solar fringes on 3 days and measure the fringe spacing against baseline.", "Give a 15 minute talk on your results, with a Q and A that covers your error sources."],
+      "mastery": "You can record interferometer fringes from the Sun, share your data with a society, and guide a newcomer to their first detection.",
+      "mistakes": ["Using unmatched cables that shift phase and destroy fringes.", "Sharing data without calibration notes, making it unusable for others.", "Doing everything for a beginner instead of letting them operate the equipment."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "boat-building",
+  "nodes": [
+    {
+      "id": "choosing-design-and-plans", "name": "Choosing a Design and Plans", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Pick a first boat that matches your skills, workshop space and use, and learn to read a set of plans before you buy any wood.",
+      "steps": ["Choose a simple first project, such as a stitch-and-glue canoe or a small pram dinghy, and avoid a large hull for your first build.", "Read the plans and building notes, noting the hull length, beam, weight, materials list and the building time the designer suggests.", "Check the stock list against your budget, and decide between a full plans set, a pre-cut kit or a part kit.", "Plan the workshop: a flat, level building area longer than the boat, a dry space for epoxy and a place to store the wood."],
+      "drills": ["Read the plans for 2 different boats and list the tools and materials for each.", "Draw a layout of your workshop with the boat and the work benches to scale."],
+      "mastery": "You choose a design with a materials list, a cost estimate and a workshop plan, and can explain why the design suits a first-time builder.",
+      "mistakes": ["Choosing a boat that is too big or complex for a first build.", "Buying materials before reading the plans in full.", "Underestimating the space and time needed to finish the boat."]
+    },
+    {
+      "id": "workshop-safety-and-epoxy", "name": "Workshop Safety and Working With Epoxy", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Set up a safe workshop and learn to handle epoxy, the resin that holds most modern wooden boats together.",
+      "steps": ["Work in a ventilated space, wear nitrile gloves, a respirator rated for organic vapours and eye protection when mixing and applying epoxy.", "Mix epoxy with the correct resin to hardener ratio, using calibrated pumps or a scale, and stir for at least 2 minutes.", "Test the mix on scrap wood and learn the pot life and cure time in your temperature, and never mix more than you can use in time.", "Wipe up spills with a dry cloth, never solvent on skin, and dispose of waste resin and cured lumps according to local rules."],
+      "drills": ["Mix and cure 5 test batches of epoxy on scrap wood at different temperatures and note the time to gel.", "Sand and re-coat 3 cured test pieces to learn the amine blush wash and the surface preparation."],
+      "mastery": "You mix epoxy to the correct ratio, apply it to a test joint and cure it without blush or runs, wearing the correct protective gear.",
+      "mistakes": ["Mixing by eye instead of by the exact ratio, leaving the resin soft and tacky.", "Working without a respirator or gloves, risking sensitisation to epoxy.", "Leaving a large mixed pot to heat up and cure in the container."]
+    },
+    {
+      "id": "lofting-and-cutting-panels", "name": "Lofting and Cutting Panels", "tier": 1, "requires": ["choosing-design-and-plans"], "hours": 14,
+      "summary": "Transfer the plans to marine plywood and cut accurate panels, the base on which all later accuracy depends.",
+      "steps": ["Scarf or butt-join plywood sheets if the panels are longer than a single sheet, using a 8:1 scarf and epoxy.", "Transfer the offsets from the plans to the plywood with a flexible batten and nails, and draw a smooth, fair curve through the points.", "Cut the panels with a jigsaw or a fine saw, leaving the line, and plane or sand exactly to the line.", "Label every panel and mark the centreline, the station marks and the stitching holes before you start to assemble."],
+      "drills": ["Loft and cut a full-size set of panels for a small project, then compare each panel against its pair.", "Cut 5 test scarf joints in scrap and break one to check the strength."],
+      "mastery": "You cut a pair of matching hull panels that line up within 1 mm along their full length when laid on top of each other.",
+      "mistakes": ["Cutting on the wrong side of the line and losing the width of the hull.", "Using a batten that has a kink and producing an unfair curve.", "Forgetting to label panels and mixing up port and starboard."]
+    },
+    {
+      "id": "stitch-and-glue-assembly", "name": "Stitch-and-Glue Assembly", "tier": 2, "requires": ["lofting-and-cutting-panels", "workshop-safety-and-epoxy"], "hours": 30,
+      "summary": "Stitch the hull panels together with copper wire or cable ties, then fillet and tape the seams with epoxy to make a strong, light hull.",
+      "steps": ["Drill small holes along the panel edges, then wire or tie the panels together, pulling them into shape without cracking the plywood.", "Check the hull for symmetry with diagonal measurements and a level, adjusting before the epoxy is applied.", "Tack the seams with small drops of thickened epoxy, then remove the stitches and fill the seams with a fillet made from thickened epoxy.", "Apply fibreglass tape over the fillet and wet it out with epoxy, rolling out air bubbles before it cures."],
+      "drills": ["Make a small test box with stitch-and-glue seams and break a seam to check bonding.", "Run 3 practice fillets on scrap using a rounded stick and compare the width and smoothness."],
+      "mastery": "You assemble a hull that is symmetrical within 3 mm on the diagonal measurement and has fully filled and taped seams with no air pockets.",
+      "mistakes": ["Pulling the stitches too tight and cracking or buckling the plywood.", "Applying fillets with too thin an epoxy mix so that it sags.", "Skipping the symmetry check and building a twisted hull."]
+    },
+    {
+      "id": "fairing-sanding-and-sheathing", "name": "Fairing, Sanding and Sheathing", "tier": 2, "requires": ["stitch-and-glue-assembly"], "hours": 40,
+      "summary": "Shape the hull surface smooth and fair, then sheathe it in fibreglass and epoxy for a durable, watertight skin.",
+      "steps": ["Sand the hull with a long board or a sanding block, working diagonally, to remove high spots and expose low areas.", "Fill low areas with epoxy mixed with a fairing filler, then sand again until the surface is smooth when you run a hand along it.", "Lay fibreglass cloth over the hull and wet it out with epoxy, using a squeegee and a roller to remove air and excess resin.", "Apply 2 or 3 further coats of epoxy within the recoat window to fill the weave, then sand to prepare for paint or varnish."],
+      "drills": ["Sheathe a test panel with 6 oz glass and epoxy and check for white spots from trapped air.", "Practise fairing a curved section and check it with a batten held across the surface."],
+      "mastery": "You produce a hull with a smooth finish that shows no ripples when a batten or raking light is held along the length.",
+      "mistakes": ["Sanding through the glass because of heavy pressure in one spot.", "Letting the epoxy cure too far before recoating without a wash and sand.", "Applying too much resin and leaving heavy, brittle layers."]
+    },
+    {
+      "id": "building-frames-and-gunwales", "name": "Building Frames, Gunwales and Thwarts", "tier": 2, "requires": ["stitch-and-glue-assembly"], "hours": 25,
+      "summary": "Add the internal structure of the boat, including frames, gunwales, seats and thwarts that stiffen the hull and make it usable.",
+      "steps": ["Cut the frames or bulkheads to the plans and test-fit them in the hull, adjusting the edges with a plane for a snug fit.", "Glue the frames in place with epoxy fillets, using clamps or temporary screws to hold them square until they cure.", "Shape and fit the gunwales, laminating thin strips if the curve is tight, and bond them to the top edge of the hull.", "Fit the thwarts, seats and any buoyancy chambers, and test the chambers for watertightness with a low pressure check."],
+      "drills": ["Make 3 practice fitted joints in scrap, checking for gaps with a feeler gauge.", "Laminate a gunwale strip with a 6 strip layup around a form and check the curve against the plans."],
+      "mastery": "You fit frames and gunwales with gaps no larger than 1 mm and a hull that is rigid when pressed by hand along its length.",
+      "mistakes": ["Forcing frames in and distorting the hull shape.", "Leaving gaps in a buoyancy chamber that will leak.", "Gluing parts before dry-fitting them and finding they do not fit."]
+    },
+    {
+      "id": "finishing-paint-and-varnish", "name": "Finishing With Paint and Varnish", "tier": 3, "requires": ["fairing-sanding-and-sheathing", "building-frames-and-gunwales"], "hours": 30,
+      "summary": "Protect the epoxy from UV light and water with a marine primer, topcoat and varnish, and finish the boat to a high standard.",
+      "steps": ["Sand the hull with 80 grit then 120 grit and wash with clean water and a scrub pad to remove amine blush before painting.", "Apply 2 coats of marine primer, sanding lightly between coats with 220 grit, and wipe with a tack cloth.", "Apply topcoat with a roller and tip it with a fine brush, using thin coats in warm, dry, dust-free weather.", "Apply at least 3 coats of UV-resistant marine varnish to any bright wood, such as gunwales and thwarts, sanding between coats."],
+      "drills": ["Practise roll and tip on a test board 4 times, aiming for no runs or brush marks.", "Varnish a test piece with 4 coats and inspect it in raking light for dust and bubbles."],
+      "mastery": "You produce a topcoat finish with no runs, sags or brush marks visible at arm's length, and a varnished surface that is smooth to the touch.",
+      "mistakes": ["Painting over unwashed epoxy and having the paint peel.", "Applying thick coats and creating runs.", "Leaving epoxy exposed to sunlight without a UV-protective topcoat or varnish."]
+    },
+    {
+      "id": "fittings-rigging-and-hardware", "name": "Fittings, Rigging and Hardware", "tier": 3, "requires": ["finishing-paint-and-varnish"], "hours": 20,
+      "summary": "Fit the hardware that makes the boat work: rowlocks, rudder and tiller, mast step and rigging, or the deck lines of a canoe.",
+      "steps": ["Plan the hardware position on paper, then mark it on the boat and check the loads with the designer's notes.", "Drill oversize holes for bolts through the hull, fill them with epoxy and redrill to size to keep water out of the plywood core.", "Fit the rudder, tiller and gudgeons, with a rudder that swings freely and stays aligned under load.", "Fit the mast step, shrouds and stays on a sailing boat, and test the rig on the ground before launching."],
+      "drills": ["Fit 10 hardware items with epoxy-sealed holes and check they are watertight.", "Rig and un-rig the boat in your workshop 3 times, timing yourself each time."],
+      "mastery": "You fit all hardware with sealed holes and a rudder that moves freely, and rig the boat in under 15 minutes.",
+      "mistakes": ["Drilling bolt holes in the plywood without sealing them against water.", "Fitting hardware in a spot that cannot take the loads.", "Skipping the ground test of the rig before launch."]
+    },
+    {
+      "id": "launch-and-sea-trial", "name": "Launch and Sea Trial", "tier": 3, "requires": ["fittings-rigging-and-hardware"], "hours": 10,
+      "summary": "Launch your boat for the first time, check it for leaks, balance and handling, and make a list of fixes.",
+      "steps": ["Check the weather, bring life jackets and a tow line, and launch in calm, shallow water with at least one helper.", "Check the hull for leaks after 30 minutes afloat, looking at seams, bolt holes and the buoyancy chambers.", "Test trim and balance with the crew in different positions, and note the way the boat tracks and turns.", "Make a punch list of fixes and adjustments, and complete them before the next trip."],
+      "drills": ["Do 3 test sails or paddles in different wind or water conditions, noting the handling each time.", "Test the capsize recovery in shallow water with a helper standing by."],
+      "mastery": "You launch the boat, complete a 1 hour trial with no leaks and trim the boat for correct balance, with a written list of improvements.",
+      "mistakes": ["Launching alone without life jackets on the first outing.", "Ignoring a small leak that will grow over time.", "Testing the boat in rough weather before knowing how it behaves."]
+    },
+    {
+      "id": "strip-planking-method", "name": "Strip-Planking a Hull", "tier": 4, "requires": ["launch-and-sea-trial"], "hours": 120,
+      "summary": "Build a hull from thin wooden strips edge-glued over moulds, the method used for beautiful canoes, kayaks and small rowing boats.",
+      "steps": ["Set up the strongback and the station moulds, checking that they are level, square and aligned along the centreline.", "Cut cedar strips with bead and cove edges, and glue them to each other and to the moulds with staples and wood glue or epoxy.", "Fit the strips to the curve, use fairing and spiling to deal with the tight areas, and glue in stealers where the strips run out.", "Remove the hull from the moulds, then sand and sheathe both sides with fibreglass and epoxy, and fit the inwale and deck."],
+      "drills": ["Plank a 1 m test section over a mould to practise strip bending and glue-up.", "Fair a strip-planked section with a plane and a long board until a batten sits flat along it."],
+      "mastery": "You build a strip-planked hull that is fair along its length, with sheathed surfaces and no dents, gaps or glue lines visible through the varnish.",
+      "mistakes": ["Forcing strips to bend against their natural curve and breaking the glue joints.", "Neglecting to keep the moulds aligned during the planking.", "Using too much glue and sanding through the hull before the surface is fair."]
+    },
+    {
+      "id": "traditional-lapstrake-and-carvel", "name": "Traditional Lapstrake and Carvel", "tier": 4, "requires": ["strip-planking-method"], "hours": 150,
+      "summary": "Learn the traditional boatbuilding skills of lapstrake and carvel planking, with steam bending, lofting and fastening methods.",
+      "steps": ["Loft the lines of the boat full size on a floor, check them for fairness and take off the moulds and the plank shapes.", "Steam bend the ribs and the stems in oak or ash, using a steam box and a ratio of about 1 hour per inch of thickness.", "Spile and cut the planks and fasten them with copper rivets and roves for lapstrake, or with bronze screws for carvel.", "Caulk the seams of a carvel boat with cotton and a seam compound, and learn to maintain the boat over time."],
+      "drills": ["Steam and bend 5 test ribs and record the failure rate and the cause of any failures.", "Spile 3 planks from a pattern and fit them to a test frame with a gap no greater than 1 mm."],
+      "mastery": "You plank a traditional hull section with correct lapped joints and rivets or screws, and the planks fit within 1 mm without strain.",
+      "mistakes": ["Steaming wood for too long and making it brittle.", "Fastening before the plank is fully seated and fitted to the frame.", "Using a mix of metals that corrode each other when immersed."]
+    },
+    {
+      "id": "original-design-and-teaching", "name": "Original Design, Teaching and Show Boats", "tier": 5, "requires": ["traditional-lapstrake-and-carvel"], "hours": 250,
+      "summary": "Design your own boat, build for others or teach a class, the highest level of the craft where knowledge becomes original work.",
+      "steps": ["Learn the basics of naval architecture, including displacement, stability, the prismatic coefficient and the centre of buoyancy.", "Use free design software or hand drawn lines to create a small boat, and build a 1:5 model to test the shape in water.", "Build the full-size boat and test it with a trained naval architect or experienced builder reviewing the design.", "Teach a beginner's workshop or enter a boat in a wooden boat show, with a build log and a written description."],
+      "drills": ["Draw the lines plan of a 3 m dinghy and calculate the displacement at the design waterline.", "Build and float a 1:5 scale model, testing the stability with weights at different positions."],
+      "mastery": "You complete a boat of your own design that floats at its design waterline within 5 percent, and you teach or exhibit it at a boat show or class.",
+      "mistakes": ["Skipping stability calculations and building a boat that capsizes easily.", "Copying a design without understanding the loads.", "Teaching techniques without a safety briefing on tools and epoxy."]
+    }
+  ]
+}

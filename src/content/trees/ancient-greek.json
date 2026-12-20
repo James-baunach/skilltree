@@ -1,0 +1,102 @@
+{
+  "hobby": "ancient-greek",
+  "nodes": [
+    {
+      "id": "alphabet-pronunciation", "name": "Alphabet and Pronunciation", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn the 24 Greek letters in upper and lower case and a consistent way to pronounce them. Most learners use either the Erasmian or a reconstructed Classical Attic scheme.",
+      "steps": ["Learn the letters in order from alpha to omega, saying each name aloud and writing both cases.", "Pick one pronunciation scheme (Erasmian is common in classrooms) and use it consistently.", "Learn the diphthongs (ai, ei, oi, ou, au, eu) and the special final sigma form.", "Read 20 simple Greek words aloud, copying each one by hand."],
+      "drills": ["Write the alphabet 5 times from memory, upper and lower case, checking against a chart.", "Transliterate 30 English names into Greek letters and back."],
+      "mastery": "You write and read all 24 letters in both cases and sound out any unfamiliar word using your chosen pronunciation.",
+      "mistakes": ["Confusing eta and nu, rho and p, or upsilon and u.", "Switching between pronunciation schemes mid-lesson.", "Forgetting the final sigma form at word ends."]
+    },
+    {
+      "id": "breathings-accents", "name": "Breathings and Accents", "tier": 1, "requires": ["alphabet-pronunciation"], "hours": 6,
+      "summary": "Greek marks initial vowels with rough or smooth breathing and uses three accents. You must read them accurately even if you do not yet know the full rules.",
+      "steps": ["Learn the rough breathing (adds an h sound) and the smooth breathing (silent) on initial vowels.", "Learn acute, grave and circumflex marks and where they sit on words.", "Practise reading accented words aloud with consistent stress.", "Learn the basic accent placement rules for nouns, then add the exceptions slowly."],
+      "drills": ["Mark breathing on 30 initial-vowel words and read them aloud.", "Copy a 4-line passage with all marks, then read it twice."],
+      "mastery": "You correctly read the breathing on 30 initial-vowel words and name the accent type on each of 20 accented words.",
+      "mistakes": ["Dropping the h sound for rough breathing.", "Treating accents as optional decoration.", "Writing the breathing after instead of above the letter."]
+    },
+    {
+      "id": "first-declension-nouns", "name": "First and Second Declension Nouns", "tier": 1, "requires": ["breathings-accents"], "hours": 14,
+      "summary": "Greek nouns change endings by case (nominative, genitive, dative, accusative, vocative) and number. These endings carry meaning that English leaves to word order.",
+      "steps": ["Learn the five cases and what each does: subject, possession, indirect object, direct object, address.", "Memorize the second declension masculine (logos) and neuter (doron) endings.", "Memorize the first declension feminine (chora and time) endings.", "Parse 30 noun forms by naming case, number and gender."],
+      "drills": ["Write out the full paradigm of logos, chora and doron each day for 7 days.", "Decline 10 new nouns from a vocabulary list."],
+      "mastery": "You decline 10 nouns of the first and second declension in all cases from memory and parse 30 forms without errors.",
+      "mistakes": ["Relying on word order as in English.", "Confusing the genitive with the dative endings.", "Skipping the article, which carries case and gender too."]
+    },
+    {
+      "id": "present-verbs-articles", "name": "Present Verbs and the Article", "tier": 1, "requires": ["first-declension-nouns"], "hours": 14, "partyTrick": 5,
+      "summary": "Learn the definite article and the present active indicative of regular omega verbs. This is the first moment you can read complete Greek sentences.",
+      "steps": ["Memorize the article ho, he, to in all cases and numbers.", "Learn the present active endings of luo (I loose): luo, lueis, luei, luomen, luete, luousi.", "Learn the verb eimi (to be) in the present.", "Translate 20 short sentences like ho anthropos luei ton doulon, using endings to find subject and object."],
+      "drills": ["Conjugate 5 verbs in the present active daily for 10 days.", "Translate 15 simple sentences from Greek into English and 10 from English into Greek."],
+      "mastery": "You translate 20 simple Greek sentences into English using the case endings correctly and conjugate 10 verbs in the present.",
+      "mistakes": ["Forgetting the movable nu at the end of third person forms.", "Reading the article only for definiteness, not case.", "Mixing up eimi forms with luo forms."]
+    },
+    {
+      "id": "third-declension-adjectives", "name": "Third Declension and Adjectives", "tier": 2, "requires": ["present-verbs-articles"], "hours": 25,
+      "summary": "The third declension covers many of the most important words, with stem changes you must see through. Adjectives agree with their nouns in case, number and gender.",
+      "steps": ["Learn the third declension endings with consonant stems (phylax, soma) and sigma stems (genos).", "Learn how stem changes show up when the stem meets the endings, with 6 model nouns.", "Learn adjectives of the first and second declension and agree them with 20 noun phrases.", "Add the 3rd declension adjectives such as pas and polys."],
+      "drills": ["Write the paradigms of 6 third declension nouns in the 3 days after learning them, then again a week later.", "Match 25 adjective and noun pairs in the correct case and gender."],
+      "mastery": "You decline 15 third declension nouns correctly and match adjectives to nouns in a 20-item test with no more than 2 errors.",
+      "mistakes": ["Applying first declension endings to third declension stems.", "Ignoring that the nominative does not show the true stem.", "Leaving adjectives unmatched when separated from their noun."]
+    },
+    {
+      "id": "aorist-imperfect", "name": "Imperfect and Aorist Tenses", "tier": 2, "requires": ["present-verbs-articles"], "hours": 30,
+      "summary": "Greek past tenses carry aspect: the imperfect shows ongoing action and the aorist shows a completed or simple event. Both use an augment on the stem.",
+      "steps": ["Learn the augment (epsilon prefix or lengthened vowel) and how it handles vowel-initial verbs.", "Learn the imperfect active endings and conjugate luo in the imperfect.", "Learn the first (sigmatic) aorist and the second aorist for common irregular verbs.", "Read a 6-sentence narrative and mark each tense, explaining the aspect of each."],
+      "drills": ["Conjugate 5 verbs in the aorist active every day for 10 days.", "Identify tense and aspect in 25 verb forms from a text."],
+      "mastery": "You recognize and produce imperfect and aorist forms for 30 common verbs and explain the aspect difference in a sentence each.",
+      "mistakes": ["Treating the aorist as a plain English simple past in all cases.", "Forgetting the augment on compound verbs.", "Confusing first and second aorist endings."]
+    },
+    {
+      "id": "middle-passive-voice", "name": "Middle and Passive Voice", "tier": 3, "requires": ["aorist-imperfect"], "hours": 35,
+      "summary": "Greek has a middle voice for actions done by or for the subject, plus a passive. Many common verbs, such as deponents, appear only in the middle.",
+      "steps": ["Learn the middle and passive endings in the present and imperfect.", "Learn the aorist passive with the theta marker and the aorist middle.", "Learn 20 deponent verbs and note which are middle and which are passive in form.", "Translate 15 sentences, marking agent with hypo plus genitive."],
+      "drills": ["Conjugate 5 verbs in middle, passive and active forms side by side.", "Translate 20 sentences featuring middle and passive verbs and mark the voice."],
+      "mastery": "You identify voice, tense and meaning in 30 verb forms and translate 15 sentences with passive and deponent verbs with at most 2 errors.",
+      "mistakes": ["Assuming a middle form always means passive.", "Translating deponents as passive.", "Missing the agent phrase with hypo."]
+    },
+    {
+      "id": "participles-infinitives", "name": "Participles and Infinitives", "tier": 3, "requires": ["aorist-imperfect", "third-declension-adjectives"], "hours": 45,
+      "summary": "Participles are verbal adjectives that carry much of Greek's complex sentence structure, and infinitives complete many verbs. They appear on every page of real texts.",
+      "steps": ["Learn the present and aorist active participle forms and decline them like adjectives.", "Learn the genitive absolute and the uses of attributive, circumstantial and supplementary participles.", "Learn the infinitive forms and indirect statement with accusative plus infinitive.", "Parse 30 participles in a Xenophon or Plato passage with a commentary."],
+      "drills": ["Parse 10 participles a day for 14 days, naming tense, voice, case, number and gender.", "Translate 12 sentences featuring a genitive absolute."],
+      "mastery": "You parse 30 participles accurately and translate 5 sentences with a genitive absolute into smooth English.",
+      "mistakes": ["Translating every participle as an English -ing form.", "Missing the genitive absolute and treating it as a modifier.", "Forgetting the participle agrees with its noun."]
+    },
+    {
+      "id": "subjunctive-optative", "name": "Subjunctive, Optative and Conditions", "tier": 3, "requires": ["middle-passive-voice"], "hours": 40,
+      "summary": "The subjunctive and optative moods express purpose, wishes, fear and conditions. Together with conditional sentence types, they let you read subtle Greek argument.",
+      "steps": ["Learn the present and aorist subjunctive and their long-vowel endings.", "Learn the optative endings, including aorist and the typical wish and potential uses.", "Study purpose clauses, fear clauses and the six main kinds of conditional sentence.", "Translate and classify 20 conditional sentences."],
+      "drills": ["Conjugate 5 verbs in the subjunctive and optative every day for 7 days.", "Classify 20 conditional sentences by type and explain each in one line."],
+      "mastery": "You translate and classify conditions, purpose and fear clauses in 20 sentences with no more than 3 errors.",
+      "mistakes": ["Mixing up the subjunctive and indicative in -omen forms.", "Treating the optative as always translating 'might'.", "Missing the connector an in general conditions."]
+    },
+    {
+      "id": "reading-prose-authors", "name": "Reading Prose Authors", "tier": 4, "requires": ["participles-infinitives", "subjunctive-optative"], "hours": 80,
+      "summary": "Read continuous passages of Xenophon, Plato, Lysias or the New Testament in the original. This is where grammar turns into real reading skill.",
+      "steps": ["Read a section of Xenophon's Anabasis using an intermediate reader and a lexicon, 20 lines a day.", "Move to Plato's Apology or a short dialogue, with a commentary for tricky constructions.", "Keep a notebook of new words, idioms and syntax with the line reference.", "Reread each passage a week later without the commentary and note what you still miss."],
+      "drills": ["Read 20 lines a day for 30 days and log unknown words, aiming to cut lookups by half.", "Translate a 10-line passage aloud into English from sight, then check it."],
+      "mastery": "You sight-translate a 10-line prose passage from a standard author with fewer than 5 dictionary lookups and a faithful English rendering.",
+      "mistakes": ["Reading only word by word and never in the order of Greek.", "Using a translation as a crutch on every line.", "Skipping particles like men, de, gar, which guide the argument."]
+    },
+    {
+      "id": "homeric-poetry", "name": "Homeric Greek and Meter", "tier": 4, "requires": ["reading-prose-authors"], "hours": 80,
+      "summary": "Homer's Greek is older, with Ionic forms, epithets and dactylic hexameter. Reading it aloud with the meter transforms the experience.",
+      "steps": ["Learn the main Homeric forms, such as -oio genitives, unaugmented past tenses and -phi endings.", "Learn to scan dactylic hexameter with long and short syllables, elision and the caesura.", "Read the first 100 lines of the Iliad with a commentary, scanning each line aloud.", "Memorize and recite 10 lines in Greek with the meter."],
+      "drills": ["Scan 5 lines a day for 20 days, marking long and short syllables.", "Recite 10 lines aloud from memory, then record and check the meter."],
+      "mastery": "You scan 20 hexameter lines without error and read 50 lines of Homer with only occasional lookups, reciting 10 lines from memory.",
+      "mistakes": ["Applying Attic forms to Homeric words.", "Ignoring vowel length in scansion.", "Reading Homer as prose and losing the rhythm."]
+    },
+    {
+      "id": "composition-and-teaching", "name": "Composition, Teaching and Research", "tier": 5, "requires": ["reading-prose-authors", "homeric-poetry"], "hours": 120,
+      "summary": "Write Greek prose, teach beginners and engage with scholarship. Composing in Greek forces you to know the language actively, not just recognize it.",
+      "steps": ["Write 100-word prose compositions in Attic Greek weekly, with a tutor or reader marking each error.", "Tutor a beginner through the alphabet, first declension and present tense over 10 sessions.", "Read a scholarly article or commentary on a passage you know and summarize its argument.", "Prepare a 15-minute presentation on a Greek text, covering grammar, context and your own reading."],
+      "drills": ["Translate 5 English sentences a day into Greek for 30 days and compare with a model answer.", "Prepare one 10-minute lesson per week for a learner and ask for feedback."],
+      "mastery": "You compose a 150-word Greek paragraph with fewer than 5 errors and lead a beginner through a whole chapter of a textbook.",
+      "mistakes": ["Composing in English word order and translating.", "Teaching tables without examples from real sentences.", "Neglecting accents when writing Greek."],
+      "resources": [{ "title": "Athenaze", "kind": "book", "by": "Maurice Balme and Gilbert Lawall" }]
+    }
+  ]
+}

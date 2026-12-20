@@ -1,0 +1,117 @@
+{
+  "hobby": "car-tuning",
+  "nodes": [
+    {
+      "id": "goals-and-baseline", "name": "Set Goals & Record a Baseline", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Decide what you want from the car, and measure its current state so every change can be judged against real numbers.",
+      "steps": ["Write a single goal such as better handling, quicker 0 to 60 or a good daily driver, and rank what matters.", "Record stock figures: tyre pressures, ride height, alignment settings and a few timed runs or laps.", "Log the car's condition, including worn bushes, tyres and fluid state, before any modification.", "Check local law and your insurer's rules on modifications before you buy parts."],
+      "drills": ["Time 5 repeat runs on the same road or track stretch and record the average.", "Make a one-page baseline sheet with all measurements and dates."],
+      "mastery": "You have a written goal and a baseline sheet with figures you can repeat to within a small margin.",
+      "mistakes": ["Buying parts with no goal.", "Skipping a baseline, so you cannot tell if a change helped.", "Ignoring insurance and legal rules."]
+    },
+    {
+      "id": "maintenance-first", "name": "Fix & Maintain Before You Modify", "tier": 1, "requires": ["goals-and-baseline"], "hours": 8,
+      "summary": "A modification will only expose any worn parts, so a healthy car is the base of every good tune.",
+      "steps": ["Change oil, filters, spark plugs and fluids to the manual's schedule.", "Inspect brakes, bushes, drive shafts and ball joints and replace worn parts.", "Fix any leaks, misfires or warning lights before changing anything.", "Check the tyres for age, wear pattern and correct size."],
+      "drills": ["Perform a full service on your own car, ticking off a 20 point inspection list.", "Read the live data on an OBD scanner for 15 minutes and note any odd values."],
+      "mastery": "Your car passes a full inspection with no warning lights, leaks or worn suspension parts.",
+      "mistakes": ["Adding power to a car with worn brakes.", "Ignoring a misfire and hoping a tune fixes it.", "Fitting wide tyres onto tired suspension."]
+    },
+    {
+      "id": "tyres-and-pressures", "name": "Tyres & Pressures", "tier": 1, "requires": ["maintenance-first"], "hours": 6,
+      "summary": "Tyres are the only part touching the road, so the best first upgrade is usually a good set and correct pressures.",
+      "steps": ["Learn to read a tyre sidewall for size, load index, speed rating and manufacturing date.", "Choose a tyre type that suits your use, from summer touring to semi-slick.", "Check pressures cold and adjust in 1 to 2 psi steps, noting grip and feel.", "Rotate and inspect tyres every 5000 miles for uneven wear."],
+      "drills": ["Test a quiet loop at 3 different pressures and rank each for feel and grip.", "Read the wear pattern on your tyres and say what each pattern suggests about alignment."],
+      "mastery": "You can read a tyre's date and rating and set pressures that give even wear across the tread.",
+      "mistakes": ["Running old tyres over 6 years old.", "Mixing tyre types front and rear.", "Setting pressures hot instead of cold."]
+    },
+    {
+      "id": "intake-exhaust-basics", "name": "Intake & Exhaust Basics", "tier": 2, "requires": ["maintenance-first"], "hours": 10,
+      "summary": "Bolt-on intake and exhaust changes can give modest gains and a different sound, but they need to be matched to the car and legal limits.",
+      "steps": ["Understand airflow: filter, intake pipe, throttle body, manifold, catalytic converter and silencer.", "Choose a cat-back exhaust that is within noise and emission limits for your region.", "Fit parts with new gaskets and torque the bolts, then check for leaks with a smoke test or by feel.", "Re-measure with a power run or timed acceleration and compare to the baseline."],
+      "drills": ["Run 3 acceleration tests before and after the change and compare averages.", "Check the exhaust for leaks with the engine idling and a gloved hand near each joint."],
+      "mastery": "You can fit a bolt-on part and show with repeat measurements whether it helped, stayed legal and left no leaks.",
+      "mistakes": ["Fitting a loud exhaust that breaches noise rules.", "Removing the catalytic converter.", "Believing claims of big power gains from a filter alone."]
+    },
+    {
+      "id": "springs-dampers-anti-roll", "name": "Springs, Dampers & Anti-Roll Bars", "tier": 2, "requires": ["tyres-and-pressures", "maintenance-first"], "hours": 14,
+      "summary": "Suspension changes alter how the car leans, pitches and grips, so matched parts matter more than a low ride height.",
+      "steps": ["Learn spring rate, damping, ride height and roll stiffness in simple terms.", "Choose matched springs and dampers from one manufacturer rather than mixing parts.", "Fit with the car on stands, and tighten pivots with the car's weight on the suspension.", "Test over a familiar road and note stiffness, body roll and any bump steer."],
+      "drills": ["Measure ride height at all four corners before and after, and keep within 5 mm side to side.", "Drive the same corner at the same speed and record how much body roll you feel."],
+      "mastery": "You can fit matching suspension parts and the car sits level, handles more crisply and still rides acceptably.",
+      "mistakes": ["Cutting springs, which ruins damper travel.", "Going too low and causing bump steer.", "Fitting a stiff rear bar and getting snap oversteer."]
+    },
+    {
+      "id": "alignment-and-geometry", "name": "Alignment & Geometry", "tier": 2, "requires": ["springs-dampers-anti-roll"], "hours": 10,
+      "summary": "Camber, caster and toe settings control how the tyres sit on the road, and they change both grip and tyre wear.",
+      "steps": ["Learn the effects of negative camber, toe-in and toe-out in simple terms.", "Have a professional alignment done after any suspension change, and ask for a printout.", "Choose a setting that suits your use, such as mild negative front camber for spirited driving.", "Re-check after 500 miles because settings settle."],
+      "drills": ["Compare the printout before and after and note which angles changed.", "Check your tyre wear after 1000 miles for signs of too much camber."],
+      "mastery": "You can read an alignment printout and request settings that balance grip and tyre wear.",
+      "mistakes": ["Setting too much negative camber for a road car.", "Skipping alignment after fitting new springs.", "Adjusting toe by eye."]
+    },
+    {
+      "id": "brake-upgrades", "name": "Brake Upgrades", "tier": 3, "requires": ["springs-dampers-anti-roll"], "hours": 14,
+      "summary": "Better pads, fluid and discs resist fade, and brakes should be upgraded before you add speed.",
+      "steps": ["Start with high-temperature fluid, braided hoses and a pad suited to your use.", "Bed in new pads and discs with a series of moderate stops and a cooling period.", "Bleed the brakes thoroughly, checking for a firm pedal.", "Only consider a big brake kit after you have confirmed that the existing system fades."],
+      "drills": ["Do a bed-in procedure of 10 stops from 60 mph to 20 mph, then cool for 15 minutes.", "Do 5 hard stops in a row on a safe road and note any fade."],
+      "mastery": "You can complete a full brake upgrade and bed it in, and the pedal stays firm over repeated hard stops.",
+      "mistakes": ["Fitting aggressive pads with no warm-up grip.", "Reusing old fluid.", "Skipping bedding-in and glazing the pads."]
+    },
+    {
+      "id": "ecu-basics", "name": "ECU Basics & Data Logging", "tier": 3, "requires": ["intake-exhaust-basics"], "hours": 20,
+      "summary": "Understanding air-fuel ratio, ignition timing and boost lets you read an ECU's logs before you ever change a map.",
+      "steps": ["Learn what the ECU controls: fuel, ignition timing, boost, idle and limiters.", "Buy an OBD interface and logging software compatible with your car.", "Log a full-throttle pull in a safe place, recording air-fuel ratio, knock count and intake temperature.", "Read the log and check for lean mixtures, knock and heat soak."],
+      "drills": ["Log 3 full-throttle pulls and compare the air-fuel ratio across the rev range.", "Learn the safe air-fuel ratio range for your engine type and mark it on the graph."],
+      "mastery": "You can capture and read a log and spot a lean condition or knock event on the chart.",
+      "mistakes": ["Flashing a map without a backup of the original.", "Making large changes at once.", "Ignoring knock because the car feels fast."]
+    },
+    {
+      "id": "road-and-dyno-tuning", "name": "Dyno & Map Tuning", "tier": 4, "requires": ["ecu-basics", "brake-upgrades"], "hours": 40,
+      "summary": "A proper tune on a dynamometer balances power, safety and reliability, with a tuner measuring every change against air-fuel and knock data.",
+      "steps": ["Choose a reputable tuner with experience on your engine and ask to see before and after dyno graphs.", "Make sure all supporting parts such as spark plugs, fuel pump and cooling are healthy before the session.", "Follow the tuner's process, which starts with conservative fuel and timing and builds up in small steps.", "Re-log after the tune on the road, and check for knock, heat and consistent air-fuel ratio."],
+      "drills": ["Compare dyno graphs from 3 runs and note the consistency of the peak figures.", "Log a road pull after the tune and compare the data against the dyno data."],
+      "mastery": "You have a documented tune with a dyno graph, a clean knock log and consistent air-fuel numbers in all conditions.",
+      "mistakes": ["Choosing a tuner by price alone.", "Pushing boost or timing for a few extra horsepower.", "Forgetting to tell the insurer about the tune."]
+    },
+    {
+      "id": "forced-induction-and-fuelling", "name": "Forced Induction & Fuelling", "tier": 4, "requires": ["ecu-basics", "intake-exhaust-basics"], "hours": 40,
+      "summary": "Turbochargers and superchargers raise power sharply, so fuel, cooling and engine strength must all be upgraded to match.",
+      "steps": ["Learn how boost, compression ratio and fuel octane work together to limit knock.", "Check or upgrade injectors, fuel pump and intercooler to suit the new power target.", "Fit a boost gauge and wideband air-fuel gauge to monitor the engine live.", "Have the engine's internals assessed before targeting big figures."],
+      "drills": ["Calculate the injector size needed for a target power figure using a fuel flow calculator.", "Monitor boost and air-fuel ratio on 5 pulls and log any deviation."],
+      "mastery": "You can specify a matched fuel, cooling and boost setup for a power target and monitor it safely with gauges.",
+      "mistakes": ["Raising boost with no extra fuel.", "Ignoring intercooler capacity on hot days.", "Skipping an engine health check before big power."]
+    },
+    {
+      "id": "track-testing", "name": "Track Testing & Setup Iteration", "tier": 4, "requires": ["alignment-and-geometry", "brake-upgrades"], "hours": 30,
+      "summary": "A circuit is the safest place to test how your changes behave at the limit, and a logbook turns each session into data.",
+      "steps": ["Book a track day with a recognised organiser and read the car's technical inspection checklist.", "Take a log of tyre pressures hot and cold, lap times and any understeer or oversteer for each session.", "Change only one variable at a time, such as 2 psi or one click of damper adjustment.", "Review with an instructor and refine the next session's plan."],
+      "drills": ["Do 3 sessions of 20 minutes each with a different pressure, comparing lap times.", "Record on-board video and compare braking points across 5 laps."],
+      "mastery": "You can improve a lap time by a measurable margin through documented, one-at-a-time setup changes.",
+      "mistakes": ["Changing several things at once and not knowing what worked.", "Skipping the inspection of brakes and fluids before a track day.", "Driving beyond your skill to chase a time."]
+    },
+    {
+      "id": "cooling-and-oil", "name": "Cooling & Oil Management", "tier": 2, "requires": ["maintenance-first"], "hours": 8,
+      "summary": "More power means more heat, and healthy cooling and oil systems protect the engine before any tune.",
+      "steps": ["Check the radiator, hoses, thermostat and fan operation, and pressure test the system for leaks.", "Replace coolant with the correct mix and bleed air out of the system carefully.", "Use an oil grade and spec recommended by the manufacturer, and shorten change intervals if you drive hard.", "Add an oil temperature gauge before considering an oil cooler."],
+      "drills": ["Log coolant temperature for 30 minutes of mixed driving and note the peak value.", "Take an oil sample after 3000 miles and read the report from a lab for wear metals."],
+      "mastery": "You can show coolant and oil temperatures stay in a safe range during hard driving, with logged figures.",
+      "mistakes": ["Opening a hot radiator cap.", "Leaving air trapped in the cooling system.", "Using the wrong oil spec for a turbo engine."]
+    },
+    {
+      "id": "weight-and-balance", "name": "Weight, Balance & Corner Weights", "tier": 3, "requires": ["springs-dampers-anti-roll", "alignment-and-geometry"], "hours": 12,
+      "summary": "Reducing weight and balancing it across the car improves everything, and it costs far less than power.",
+      "steps": ["Weigh the car with a full tank on four scales to find the corner weights and cross weights.", "Remove unneeded items such as spare trim, heavy audio and rear seats where legal and safe.", "Adjust spring perches or ride height to balance the cross weights as closely as possible.", "Do not remove safety items such as airbags, crash structure or required equipment."],
+      "drills": ["Weigh the car before and after removing 20 kg and note the corner changes.", "Adjust cross weight to within 1 percent and compare to the baseline lap time."],
+      "mastery": "You can weigh the car, adjust the corner weights to within 1 percent and show a measured handling benefit.",
+      "mistakes": ["Removing safety items.", "Making weight cuts that fail road legal rules.", "Adjusting ride height without re-weighing."]
+    },
+    {
+      "id": "build-and-share", "name": "Plan a Complete Build & Share It", "tier": 5, "requires": ["road-and-dyno-tuning", "forced-induction-and-fuelling", "track-testing"], "hours": 60,
+      "summary": "A mature build is documented, reliable and legal, and others can learn from how you planned, tested and measured it.",
+      "steps": ["Write a build plan with goals, parts list, budget, legal checks and a testing schedule.", "Keep a build log with before and after data for every major change.", "Have the car inspected, and keep the insurance and registration records up to date.", "Present or write up your build for a club or forum, and help newcomers with their own plans."],
+      "drills": ["Write a build log of at least 10 documented changes with measured results.", "Help a newcomer plan their first modification and review their baseline measurements."],
+      "mastery": "You have a legal, reliable car with a documented build log that shows measured improvement from your stock baseline.",
+      "mistakes": ["Modifying without documentation.", "Chasing headline power at the cost of reliability.", "Forgetting to renew insurance and inspection records after changes."]
+    }
+  ]
+}

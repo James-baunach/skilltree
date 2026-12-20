@@ -1,0 +1,149 @@
+{
+  "hobby": "scuba-diving",
+  "nodes": [
+    {
+      "id": "dive-medical-swim", "name": "Medical Fitness and Water Skills", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Diving needs a medical check and good water skills. Some conditions, such as untreated asthma or heart disease, make diving unsafe.",
+      "steps": ["Fill in the agency medical questionnaire honestly and see a diving-aware doctor if any answer is yes.", "Swim 200 metres without aid and float or tread water for 10 minutes.", "Learn to clear water from your snorkel with a sharp blast, not a slow puff.", "Practise relaxed breathing through a snorkel with your face in the water for several minutes."],
+      "drills": ["Swim 200 metres continuously, then tread water for 10 minutes without touching the wall.", "Do 5 snorkel blast clears, then breathe through the snorkel face down for 5 minutes."],
+      "mastery": "You can swim 200 metres and float or tread water for 10 minutes, and you hold a signed medical clearance if one was required.",
+      "mistakes": ["Hiding a health condition from the instructor.", "Skipping the swim test and hoping gear will carry you.", "Ignoring ear or sinus problems before a course."]
+    },
+    {
+      "id": "gear-basics", "name": "Scuba Equipment Basics", "tier": 1, "requires": ["dive-medical-swim"], "hours": 3,
+      "summary": "Knowing each piece of gear helps you use it safely and spot a fault before the dive, when it is still easy to fix.",
+      "steps": ["Learn the BCD, first and second stage regulator, octopus, cylinder, pressure gauge, mask and fins.", "Mount the regulator on the cylinder, open the valve fully, then close it a quarter turn.", "Check the gauge reads full, then breathe from the regulator several times while watching the needle for movement.", "Learn the buddy check, often called BWRAF: BCD, weights, releases, air, final okay."],
+      "drills": ["Assemble and disassemble a full kit 5 times with an instructor, naming each part aloud.", "Run a complete BWRAF buddy check 5 times, including breathing both regulators and testing inflator and dump valves."],
+      "mastery": "You can assemble your kit, confirm a full tank and run a buddy check from memory in under 5 minutes with no prompts.",
+      "mistakes": ["Opening the cylinder valve fully and leaving it, which makes a stuck valve hard to tell from an open one.", "Skipping the buddy check because you are in a hurry.", "Diving with a tight or leaking mask that you did not test first."]
+    },
+    {
+      "id": "equalising", "name": "Equalising and Breathing", "tier": 1, "requires": ["gear-basics"], "hours": 2,
+      "summary": "Pressure on your ears builds fast in the first few metres, so you must equalise early. Never hold your breath while using scuba.",
+      "steps": ["Equalise before you feel pressure and again every metre or so during the first 10 metres of descent.", "Use a gentle Valsalva by pinching the nose and blowing softly, or learn the Frenzel manoeuvre.", "Breathe slowly and continuously, with no pause between inhale and exhale.", "If an ear hurts, stop, ascend 1 or 2 metres, try again, and abort if it does not clear."],
+      "drills": ["Equalise 10 times in a controlled descent from 0 to 3 metres in a pool, using the line.", "Breathe in a 4 second inhale and 6 second exhale pattern for 5 minutes at the pool floor."],
+      "mastery": "You can descend to 5 metres equalising every metre with no ear pain and no breath holding for the full descent.",
+      "mistakes": ["Holding your breath on ascent, which can burst lung tissue.", "Descending with a head cold or congestion.", "Forcing a hard Valsalva instead of backing off and trying again."]
+    },
+    {
+      "id": "mask-regulator-skills", "name": "Mask and Regulator Skills", "tier": 1, "requires": ["equalising"], "hours": 3,
+      "summary": "Core skills such as clearing a flooded mask and recovering a lost regulator build calm and trust in the gear.",
+      "steps": ["Clear a partly flooded mask by pressing the top of the frame and exhaling steadily through your nose.", "Remove the mask, breathe for 30 seconds without it, then replace and clear it fully.", "Recover the regulator with the sweep method, or reach back along the hose to the first stage.", "Share air with a buddy using the alternate air source, with hand on their BCD strap and both of you breathing slowly."],
+      "drills": ["Do 5 mask clears, then 3 full mask removals and replacements at 2 metres.", "Do 5 regulator recoveries and 3 air-share ascents over 10 metres with a buddy."],
+      "mastery": "You can complete a mask clear, mask removal and regulator recovery, 5 times each, with no surfacing and slow bubble-free breathing.",
+      "mistakes": ["Panicking and bolting to the surface instead of finding the regulator.", "Holding your breath during a skill, which defeats the purpose.", "Forgetting to look up and breathe out gently when the regulator is out of your mouth."]
+    },
+    {
+      "id": "buoyancy", "name": "Buoyancy Control", "tier": 1, "requires": ["mask-regulator-skills"], "hours": 6,
+      "summary": "Good buoyancy lets you hover motionless, saves air and protects the reef. It is the defining skill of a good diver.",
+      "steps": ["Do a weight check: with a nearly empty tank and a lung of air you should float at eye level.", "Add air to the BCD in short puffs of 1 or 2 seconds and wait to see its effect.", "Fine tune depth with your lungs: a deep breath rises a little, a full exhale sinks a little.", "Practise horizontal trim with the tank slightly lifted and your fins level, to avoid kicking silt."],
+      "drills": ["Hover at 3 metres for 2 minutes without finning, keeping depth within 0.5 metres.", "Swim 20 metres at a fixed depth along a pool floor line, repeating 4 times with a buddy watching."],
+      "mastery": "You can hover at a chosen depth within 0.5 metres for 2 minutes using breathing alone, with no hands on the floor.",
+      "mistakes": ["Wearing too much lead, which forces you to overinflate the BCD.", "Dumping or adding large amounts of air at once and yo-yoing.", "Touching the bottom or reef with hands or fins."]
+    },
+    {
+      "id": "open-water-certification", "name": "Open Water Dives", "tier": 2, "requires": ["buoyancy"], "hours": 10,
+      "summary": "Open water dives take your pool skills into the sea or a lake and lead to your first certification card.",
+      "steps": ["Complete at least 4 open water dives under a certified instructor, to a maximum of 18 metres.", "Repeat mask clear, regulator recovery and air sharing at depth, then a controlled emergency swimming ascent.", "Learn to read a dive computer and a basic compass before the final dive.", "Pass the written knowledge review on pressure, gas laws, planning and hazards."],
+      "drills": ["Swim a 20 metre compass leg and return, noting where you end up relative to the start.", "Log each dive with depth, bottom time, gas used and one thing to improve next time."],
+      "mastery": "You hold an Open Water certification card and can plan a no-decompression dive with a buddy and carry it out.",
+      "mistakes": ["Descending too fast and skipping equalisation.", "Diving without an agency card or refresher after a long break.", "Straying from your buddy and losing visual contact."]
+    },
+    {
+      "id": "dive-planning", "name": "Dive Planning and Gas Management", "tier": 2, "requires": ["open-water-certification"], "hours": 6,
+      "summary": "Planning keeps a dive inside safe limits. You agree depth, time, gas turn pressure, signals and the exit before you enter the water.",
+      "steps": ["Use a dive computer to track depth, time and no-decompression limit, and always carry a backup like a watch and gauge.", "Plan to begin the ascent at 50 bar remaining, and turn the dive at one third of your usable air when swimming out.", "Brief your buddy on signals, route, maximum depth, turn time and what to do if you separate.", "Check surface conditions, visibility and current, and cancel or change the plan if they are worse than expected."],
+      "drills": ["Write a full plan for 3 different dive sites, including depth, time, turn pressure and exit.", "Calculate your surface air consumption over 3 dives and use it to predict gas use for a 20 metre dive."],
+      "mastery": "You can plan and conduct a dive with a spoken briefing that ends with at least 50 bar remaining and inside the no-decompression limit.",
+      "mistakes": ["Running low on air because you did not check the gauge every 5 minutes.", "Exceeding the no-decompression limit by watching only depth.", "Diving with no plan or briefing."]
+    },
+    {
+      "id": "navigation-underwater", "name": "Underwater Navigation", "tier": 2, "requires": ["open-water-certification"], "hours": 6,
+      "summary": "Natural landmarks and a compass let you find your way back to the exit so you do not surface far from the boat or shore.",
+      "steps": ["Hold the compass level in front of you, lubber line along your body, and finning in a straight line on a set heading.", "Navigate a square pattern of four legs and see how close you finish to the start.", "Read natural clues such as sand ripples, which run parallel to the shore, and reef contours.", "Note the exit point, depth contour and a landmark before leaving, and plan a reciprocal return heading."],
+      "drills": ["Swim a 30 metre square with a compass and finish within 3 metres of the start.", "Navigate an out-and-back route of 100 metres on a reciprocal heading, then repeat using natural references only."],
+      "mastery": "You can swim a 100 metre out-and-back route and arrive within 5 metres of your start point.",
+      "mistakes": ["Holding the compass tilted or too close to a metal gauge.", "Ignoring current that pushes you sideways off the heading.", "Failing to note landmarks on the way out."]
+    },
+    {
+      "id": "ascents-safety-stops", "name": "Controlled Ascents and Safety Stops", "tier": 2, "requires": ["buoyancy"], "hours": 4,
+      "summary": "Slow, controlled ascents let nitrogen leave your body gradually. This is the most important habit for avoiding decompression illness.",
+      "steps": ["Ascend no faster than 9 metres a minute, or your computer's slower rate.", "Make a safety stop of 3 minutes at 5 metres on every dive.", "Keep exhaling gently and never hold your breath going up.", "Look up with one hand raised and check above you before surfacing."],
+      "drills": ["Practise 5 controlled ascents at 9 metres a minute in a pool or shallow site.", "Hold a 3 minute stop at 5 metres, keeping depth within 0.5 metres."],
+      "mastery": "You can ascend at the correct rate and hold a 3 minute safety stop within 0.5 metres of depth.",
+      "mistakes": ["Bolting to the surface when low on air.", "Skipping the safety stop because the dive was shallow.", "Holding your breath on the way up."]
+    },
+    {
+      "id": "advanced-open-water", "name": "Advanced Open Water", "tier": 3, "requires": ["dive-planning", "navigation-underwater"], "hours": 15,
+      "summary": "The advanced course adds deep and navigation dives plus three adventure dives of your choice, so you build supervised experience.",
+      "steps": ["Take an Advanced Open Water course with at least 5 supervised adventure dives, including deep and navigation.", "Complete the deep dive to 30 metres, doing a simple maths or colour test at depth to feel narcosis.", "Pick adventure dives such as night, wreck, drift or peak performance buoyancy.", "Log each dive and review what the instructor corrected."],
+      "drills": ["Do a deep dive to 30 metres with a narcosis check and an ascent with a 3 minute safety stop.", "Complete 5 different dive types and write one lesson from each in your log."],
+      "mastery": "You hold an Advanced certification and can dive safely to 30 metres with a plan, a computer and a buddy.",
+      "mistakes": ["Going deeper than your training allows.", "Ignoring nitrogen narcosis and staying too long at depth.", "Skipping safety stops because the computer shows no obligation."]
+    },
+    {
+      "id": "rescue-diver", "name": "Rescue Diver", "tier": 3, "requires": ["advanced-open-water"], "hours": 25,
+      "summary": "Rescue training shifts your focus from yourself to others and teaches you to prevent and manage diving emergencies.",
+      "steps": ["Take a recognised Rescue Diver course together with current CPR and first aid certification.", "Practise handling a panicked diver at the surface and an unresponsive diver on the bottom.", "Learn to tow, remove equipment in the water and give rescue breaths while moving to safety.", "Run full scenario drills, including a missing diver search and getting a casualty out of the water."],
+      "drills": ["Do 5 tows of 100 metres with a simulated tired diver, giving rescue breaths every 5 seconds for part of it.", "Complete 3 rescue scenarios with a different role each time: victim, rescuer and observer."],
+      "mastery": "You hold a Rescue Diver card and valid CPR certificate and can complete a full unresponsive diver rescue scenario in under 10 minutes.",
+      "mistakes": ["Becoming a second victim by entering the water without a flotation aid.", "Delaying the call for emergency help while trying to fix the situation alone.", "Letting first aid skills lapse after certification."]
+    },
+    {
+      "id": "specialty-skills", "name": "Specialty Diving", "tier": 3, "requires": ["advanced-open-water"], "hours": 20,
+      "summary": "Specialties such as enriched air nitrox, drysuit, wreck and underwater photography extend your range and fine tune key skills.",
+      "steps": ["Take an enriched air nitrox course and learn to analyse your own tank and set your computer.", "Take a drysuit course covering inflation, venting and recovering from an uncontrolled ascent.", "Study wreck diving basics and stay outside overhead spaces unless you hold specific training.", "Practise fine buoyancy and trim for photography without touching the reef."],
+      "drills": ["Complete 4 dives on nitrox, analysing the tank and writing the oxygen percentage in the log each time.", "Do 3 drysuit dives, practising venting and a controlled ascent on each."],
+      "mastery": "You hold two specialty certifications and can analyse a nitrox tank and compute its maximum operating depth.",
+      "mistakes": ["Using nitrox without analysing the tank yourself.", "Overweighting in a drysuit and then struggling with air trapped in the feet.", "Entering overhead environments without training."]
+    },
+    {
+      "id": "night-drift", "name": "Night and Drift Diving", "tier": 3, "requires": ["advanced-open-water"], "hours": 10,
+      "summary": "Night and drift dives need extra planning for lights, signals, surface marker buoys and current.",
+      "steps": ["Carry a primary light and a backup light, and test both on the surface before entering.", "Agree light signals with your buddy, such as a circle for okay and a fast wave for trouble.", "Learn to deploy a surface marker buoy from depth, with a reel, while holding your stop depth.", "In current, stay within arm's reach of your buddy and plan the dive in the direction of drift."],
+      "drills": ["Do 3 night dives, including 1 minute of dive with your lights off to observe bioluminescence.", "Do 3 drift dives with an SMB launched at the safety stop, holding depth within 1 metre."],
+      "mastery": "You can launch an SMB from 5 metres without losing depth control and manage a drift dive with your buddy without separating.",
+      "mistakes": ["Diving at night without a backup light.", "Losing contact with the buddy in current or darkness.", "Ignoring the strength of the current at the surface pickup point."]
+    },
+    {
+      "id": "deep-diving", "name": "Deep and Decompression Awareness", "tier": 4, "requires": ["rescue-diver", "specialty-skills"], "hours": 30,
+      "summary": "Deeper dives raise the risks of decompression sickness, narcosis and rapid gas use, so planning and discipline matter more.",
+      "steps": ["Take a deep diver specialty with dives progressing to 40 metres, the recreational limit.", "Plan gas using the rule of thirds or a reserve of at least 50 bar, with a longer safety stop of 5 minutes.", "Learn the signs of decompression illness such as joint pain, tingling and fatigue, and the emergency response of oxygen and a call to a hyperbaric facility.", "Carry a spare air source, such as a pony bottle or a buddy's octopus, and rehearse gas sharing at depth."],
+      "drills": ["Plan 5 deep dives with a conservative profile and compare the plan to your computer afterwards.", "Practise sharing gas on an ascent from 30 metres with a buddy, stopping at 5 metres for 5 minutes."],
+      "mastery": "You can plan and complete a 40 metre dive with 50 bar in reserve and a safety stop of at least 5 minutes, with no computer warnings.",
+      "mistakes": ["Exceeding the recreational limit of 40 metres.", "Diving deep without enough gas for a safe ascent.", "Ignoring symptoms after diving and not seeking medical help."]
+    },
+    {
+      "id": "divemaster", "name": "Divemaster", "tier": 4, "requires": ["rescue-diver", "specialty-skills"], "hours": 100,
+      "summary": "A Divemaster supervises dives and assists instructors. It is the first professional level and the entry to a dive career.",
+      "steps": ["Enrol in a Divemaster course with an agency and log at least 40 dives, or 60 for some agencies.", "Study dive theory covering physics, physiology, equipment and decompression models, and pass the exams.", "Pass the stamina and rescue assessments, including a 400 metre swim and a 15 minute tread.", "Assist in real training dives, running briefings and managing students under an instructor."],
+      "drills": ["Lead a guided dive for 4 certified divers, including a full briefing and a head count every 10 minutes.", "Demonstrate 5 core skills to a student, such as mask clear, regulator recovery and hovering, with a clear explanation."],
+      "mastery": "You hold a Divemaster certification and can brief and lead a group of 4 divers through a full dive without incident.",
+      "mistakes": ["Losing track of one diver in the group.", "Skipping a proper briefing for the sake of time.", "Ignoring a diver's stated limits or comfort."]
+    },
+    {
+      "id": "tech-diving", "name": "Technical Diving Introduction", "tier": 4, "requires": ["deep-diving"], "hours": 60,
+      "summary": "Technical diving goes beyond recreational limits with multiple gases and planned decompression stops, so you must be extremely well drilled.",
+      "steps": ["Take an entry-level technical course, such as an agency tec 40 or decompression procedures course.", "Learn gas planning with minimum gas, rock bottom and decompression theory, plus oxygen toxicity limits.", "Dive with twin cylinders or a sidemount configuration and practise a valve shutdown drill.", "Rehearse failure drills such as lost gas, lost buddy, and a failed computer, until you can do them blind."],
+      "drills": ["Plan 3 decompression dives on paper, checking them against a second planning tool or table.", "Perform 5 gas failure drills and a full valve shutdown on the surface and underwater, with a buddy timing you."],
+      "mastery": "You hold a technical certification, can plan a decompression dive with rock bottom gas, and complete a valve shutdown within 60 seconds.",
+      "mistakes": ["Skipping the gas reserve calculation.", "Diving beyond your training because the gear allows it.", "Not practising failure drills regularly."]
+    },
+    {
+      "id": "instructor", "name": "Scuba Instructor", "tier": 5, "requires": ["divemaster"], "hours": 150,
+      "summary": "A scuba instructor trains new divers and carries legal and ethical responsibility for them. Courses test teaching, rescue and water skills.",
+      "steps": ["Attend an Instructor Development Course with an agency and complete the standards and procedures exams.", "Pass the Instructor Examination, which assesses classroom, confined water and open water teaching.", "Teach your first students under mentoring, following the agency's skill sequence and sign-off criteria.", "Maintain professional insurance, an annual renewal and current CPR and first aid certificates."],
+      "drills": ["Teach a pool session to 4 students, covering 5 skills in 60 minutes, with feedback from a mentor.", "Run a 30 minute knowledge development session and answer 10 questions from students."],
+      "mastery": "You hold an instructor rating, with insurance and renewals current, and can certify students safely through a full course.",
+      "mistakes": ["Rushing students through skills before they are comfortable.", "Ignoring agency standards to save time.", "Not managing the risk of the site, conditions and student ratio."]
+    },
+    {
+      "id": "cave-wreck-expert", "name": "Advanced Technical and Rebreather", "tier": 5, "requires": ["tech-diving"], "hours": 200,
+      "summary": "Advanced technical divers explore caves, deep wrecks and use rebreathers, with great risk and heavy training.",
+      "steps": ["Take full cave or advanced wreck training with a cavern course first, then an introduction and full cave certification.", "Complete a rebreather certification on your own unit, learning loop checks and bailout planning.", "Follow strict gas rules, such as thirds in a cave, and turn the dive the moment any diver hits their limit.", "Maintain full redundancy: two independent gas sources, a primary and two backup lights and a continuous guideline."],
+      "drills": ["Complete 20 dives under supervision before diving independently, logging each with a mentor's comments.", "Review each dive with a mentor and note one gas or navigation error per dive to fix next time."],
+      "mastery": "You hold a full cave or rebreather certification and can plan and run a team dive with thirds gas, redundant lights and a continuous line.",
+      "mistakes": ["Entering overhead environments without training.", "Ignoring the rule of thirds when the dive is going well.", "Diving a rebreather without a full pre-dive checklist and loop test."]
+    }
+  ]
+}

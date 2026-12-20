@@ -1,0 +1,109 @@
+{
+  "hobby": "memory-sports",
+  "nodes": [
+    {
+      "id": "loci-journeys", "name": "Memory Journeys", "tier": 1, "requires": [], "hours": 4, "partyTrick": 5,
+      "summary": "Build fixed routes through places you know well and park vivid images along them. Every memory athlete's whole game rests on these journeys.",
+      "steps": ["Pick a familiar place, such as your home, and walk it in a fixed order, choosing 10 distinct stops like the door mat, a lamp, a sink.", "Write the route down once, then walk it in your head forwards and backwards until each stop appears instantly.", "Place a ridiculous, moving, multi-sensory image on each stop, such as a giant melting cheese wedge screaming in the sink.", "Recall a list of 10 random objects by walking the journey, then repeat the walk the next day without reviewing."],
+      "drills": ["Memorise 10 random nouns on one journey in under 2 minutes, then recall them in order without errors, 5 sessions.", "Build 3 new journeys of 20 stops each and test that you can recite every stop from memory."],
+      "mastery": "You recall 20 random words in order after one 3 minute study using a journey, with no more than 1 error.",
+      "mistakes": ["Using stops that look alike, such as four identical chairs, so images blur together.", "Making images calm and logical instead of strange, violent or funny.", "Reusing a journey straight away without clearing it, so old images ghost into new ones."]
+    },
+    {
+      "id": "digit-image-table", "name": "Digit Image Table", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Assign a personal image to every two-digit number from 00 to 99 so strings of numbers turn into pictures. This is your base vocabulary for numbers and cards.",
+      "steps": ["Choose a rule you can apply to every pair, such as the Major system or initials of a person, and apply it to 00 to 09 first.", "Write one concrete image per number, a person or object you can picture, not an abstract idea like justice.", "Add 10 new pairs per day to a flashcard deck, saying the image aloud as you flip the card.", "Test yourself in both directions: number to image and image to number, until neither takes a pause."],
+      "drills": ["Flip through all 100 cards three times a day for a week, timing each pass and aiming to drop below 90 seconds.", "Have a friend read 20 random pairs while you say the image, aiming at zero hesitations."],
+      "mastery": "You convert any of the 100 pairs to its image in under 1 second and back again, getting 100 of 100 right in a full run.",
+      "mistakes": ["Picking images that clash, such as two similar animals for adjacent numbers.", "Changing the table halfway through learning it, which wipes out earlier work.", "Using images that are hard to picture or have no motion or character."]
+    },
+    {
+      "id": "training-log-timing", "name": "Training Log and Timing", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Keep a simple log of every session so improvement is measurable and errors are traced to a cause. Memory sports is a scored sport, and the logbook is your coach.",
+      "steps": ["Create a spreadsheet or notebook with columns for date, discipline, study time, score, errors and one note about why you missed.", "Use a stopwatch or a training app and always record the study time before you begin recall.", "After each session, mark every wrong item and write whether it was a weak image, a muddy location or a slip.", "Review the log weekly and pick one weakness to fix in the following seven days."],
+      "drills": ["Log 14 consecutive daily sessions of 10 minutes each, even short ones, with errors categorised.", "Run one timed test of 30 digits every day for 7 days and chart the study time."],
+      "mastery": "You hold a 30 day log with every session scored, and can name your three most common error types from it.",
+      "mistakes": ["Skipping the log on bad days, which hides the pattern you most need to see.", "Recording only the score and not what caused each miss.", "Changing several variables at once, so you cannot tell which change helped."]
+    },
+    {
+      "id": "card-image-system", "name": "Card Image System", "tier": 2, "requires": ["digit-image-table", "loci-journeys"], "hours": 10, "partyTrick": 3,
+      "summary": "Give each of the 52 playing cards its own image so a shuffled deck becomes a string of pictures you can place on a journey.",
+      "steps": ["Map each card to an image, for example by suit initial and rank to a person or object, using your digit table where it fits.", "Write all 52 on cards or a sheet and drill them in random order until each fires without effort.", "Prepare 18 journey stops, then place cards three per stop so each stop holds a small scene with three images.", "Study 10 cards at a time, recall them from the journey, and check against the deck."],
+      "drills": ["Flip through a shuffled deck naming each image aloud and aim at under 2 minutes with no pauses, 10 passes.", "Memorise 18 cards on a journey and recall them, repeating until 3 clean runs in a row."],
+      "mastery": "You identify all 52 card images in under 90 seconds and recall 26 shuffled cards in order after a 3 minute study.",
+      "mistakes": ["Letting two cards share a similar image, so you confuse hearts and diamonds of the same rank.", "Placing cards on stops without scenes that link the images.", "Studying too long on early cards and rushing the last ones."]
+    },
+    {
+      "id": "random-words-linking", "name": "Random Words Linking", "tier": 2, "requires": ["loci-journeys", "training-log-timing"], "hours": 8,
+      "summary": "Memorise lists of unrelated words, the staple event of memory contests, by turning each into a vivid image on a journey and recalling them in order.",
+      "steps": ["Take a list of 20 random nouns, and picture each as a bold concrete image the moment you read it.", "Place each image on a journey stop so the object interacts with the stop, smashing or growing out of it.", "Run recall in order, then check against the list and log every miss by cause.", "Increase to 40 words, then 60, adding more stops once recall is above 95 percent."],
+      "drills": ["Memorise 20 random words in 2 minutes and recall them perfectly 5 times in a row.", "Do 3 sessions per week of 40 words with a 5 minute study limit."],
+      "mastery": "You recall 40 random words in the correct order after 5 minutes of study with at most 2 errors.",
+      "mistakes": ["Trying to find a story link between words instead of using a fixed journey.", "Skipping abstract words or giving them weak images.", "Reading the list twice before placing, which wastes the study time."]
+    },
+    {
+      "id": "number-chunk-drills", "name": "Number Chunk Drills", "tier": 2, "requires": ["digit-image-table", "training-log-timing"], "hours": 12,
+      "summary": "Turn long digit strings into pairs of images using your digit table, then combine the images into scenes on a journey so 100 digits are memorised in minutes.",
+      "steps": ["Read digits in groups of four, mapping two pairs to a single scene with the first image acting on the second.", "Place one scene per stop on a journey of 25 stops so you carry 100 digits across it.", "Recall by walking the journey and checking each digit against a printed list.", "Time each trial and move from 5 minute study to 3 minute study as accuracy stays above 95 percent."],
+      "drills": ["Memorise 60 random digits in 5 minutes, repeated on 10 days, recording accuracy.", "Practise 100 digits in 10 minutes, once per week, with a full error review."],
+      "mastery": "You recall 100 random digits in order after a 10 minute study with at most 4 errors.",
+      "mistakes": ["Using a journey stop twice in a session, which causes interference.", "Hurrying the first images and having nothing left for the last stops.", "Ignoring errors instead of tracing them to a specific pair that needs a better image."]
+    },
+    {
+      "id": "speed-cards-5min", "name": "Five Minute Cards", "tier": 3, "requires": ["card-image-system", "random-words-linking"], "hours": 20,
+      "summary": "Memorise a full shuffled deck in five minutes or less, the standard benchmark between a serious beginner and a competitor.",
+      "steps": ["Use 18 clear journey stops and place three cards per stop, building a short scene from the three images in order.", "Practise the study phase with a timer, moving the deck forward one card at a time with your thumb and not stopping to review.", "Recall by walking the journey and writing the deck, then check each card and log every miss.", "Push the target from 10 minutes to 5 minutes in steps of 30 seconds only after two perfect runs."],
+      "drills": ["Do 5 timed decks per week at your current limit and aim at 4 correct out of 5.", "Run 10 half decks of 26 cards, shaving 5 seconds off each time while staying perfect."],
+      "mastery": "You memorise a complete shuffled deck in under 5 minutes and recall it with zero errors in 3 of 5 attempts.",
+      "mistakes": ["Reviewing cards you have already placed, which wastes the time you need for the end of the deck.", "Rushing when the clock gets tight and making vague images.", "Using the same journeys back to back without a gap."]
+    },
+    {
+      "id": "binary-digits", "name": "Binary Digits", "tier": 3, "requires": ["number-chunk-drills"], "hours": 14,
+      "summary": "Memorise long rows of 0s and 1s by grouping them into triplets and converting each triplet to a single image. It is a fast, high-scoring event worth mastering.",
+      "steps": ["Learn the 8 possible triplets, 000 to 111, and attach a fixed image to each, for example from 0 to 7 as digits in a table.", "Read binary in rows of 30 and chunk each row into 10 triplets, mapping each to its image.", "Place images on a journey, two or three per stop, and recall by reading the images back into binary.", "Train from 100 digits to 500, increasing in 100 steps once the previous size is accurate."],
+      "drills": ["Do 5 sessions of 120 binary digits in 5 minutes, scoring each row for errors.", "Flash 8 triplets at random for 2 minutes daily until conversion is instant."],
+      "mastery": "You recall 360 binary digits in 5 minutes with at least 90 percent accuracy, scoring by row as competitions do.",
+      "mistakes": ["Losing the row position and shifting every later triplet by one.", "Using two nearly identical images for triplets like 010 and 101.", "Practising only in silence and failing in noisy contest halls."]
+    },
+    {
+      "id": "names-and-faces", "name": "Names and Faces", "tier": 3, "requires": ["random-words-linking"], "hours": 12,
+      "summary": "Link a first and last name to a face using a feature and a sound-alike image. Names and faces is a regular discipline and a practical life skill.",
+      "steps": ["Choose one distinctive feature per face, such as a crooked nose or deep dimples, and note it within 2 seconds.", "Turn the name into a sound-alike image, for example Baker as a person kneading dough, and glue it to that feature.", "Run through 20 faces in a row from a printed sheet, spending 5 seconds each, then test with the photos in new order.", "Raise the set to 50 faces and use first names plus surnames from a mixed international list."],
+      "drills": ["Do 3 timed sheets of 20 faces and names per week, recording percentage correct.", "Meet or watch 10 new people each week and test recall of their names a day later."],
+      "mastery": "You recall 30 of 40 face and name pairs after 5 minutes of study, with spelling correct enough to score in a contest.",
+      "mistakes": ["Focusing on the whole face instead of one clear feature.", "Using a weak sound-alike that you cannot decode back to the name.", "Forgetting to practise unusual and foreign names, the ones contests love."]
+    },
+    {
+      "id": "pao-two-card-system", "name": "Person Action Object System", "tier": 4, "requires": ["speed-cards-5min", "number-chunk-drills"], "hours": 40,
+      "summary": "Expand to a Person Action Object system, where a two-card or six-digit chunk becomes one scene. This is the engine behind sub-minute and long-number records.",
+      "steps": ["Create a full Person, Action and Object list for 00 to 99 or for the 52 cards, with clear distinct characters and verbs.", "Combine three pairs into one scene: the first pair is the person, the second the action, the third the object.", "Place one scene per stop, so six cards or digits fit at each stop, halving the journeys you need.", "Rehearse the three lists daily until PAO retrieval is instant, then retest your pace on 52 cards and 200 digits."],
+      "drills": ["Review all 300 images in three passes of 5 minutes each every day for 3 weeks.", "Memorise 26 cards using 9 stops, then 52 cards using 18 stops, tracking the time and the errors."],
+      "mastery": "You memorise a full deck in under 2 minutes 30 seconds with at least 8 clean runs out of 10.",
+      "mistakes": ["Building PAO lists with overlapping characters that scramble into each other.", "Switching to PAO before the base system is fast, which makes both slow.", "Skipping the daily review and letting the infrequent images go stale."]
+    },
+    {
+      "id": "competition-disciplines", "name": "Competition Disciplines", "tier": 4, "requires": ["binary-digits", "names-and-faces", "pao-two-card-system"], "hours": 40,
+      "summary": "Master the full programme of a national or world event: abstract images, historic dates, spoken numbers, random words and long decks, under contest rules and conditions.",
+      "steps": ["Study the rules of the International Association of Memory or the Memory League format and note the scoring for every discipline.", "Train historic dates by linking a year image to a short event image, and abstract images with a fixed colour and shape vocabulary.", "Practise spoken numbers by having a recording or a friend read one digit per second while you place them.", "Rehearse a complete two-day programme with the real timings, including breaks and judging pauses."],
+      "drills": ["Run a full 10 discipline mock event every second week, scoring yourself with the official rules.", "Perform 10 sessions of spoken numbers at 1 digit per second, 40 digits per session."],
+      "mastery": "You complete a full mock competition across all disciplines and score above the published national junior or senior qualifying threshold.",
+      "mistakes": ["Ignoring disciplines you dislike, which costs you in the combined score.", "Training only on screens when the real event uses paper and long hours.", "Never practising under noise, nerves and time pressure."]
+    },
+    {
+      "id": "sub-60-speed-cards", "name": "Sub Sixty Cards", "tier": 5, "requires": ["pao-two-card-system", "competition-disciplines"], "hours": 120,
+      "summary": "Reach the elite tier by memorising a shuffled deck in under 60 seconds, a performance that places you among the best in the world.",
+      "steps": ["Use a two-card per image system so each look takes a single glance, and train hand speed by flipping cards at about two per second.", "Refine placement so each scene takes less than a second to build, dropping all flourishes that do not add speed.", "Run daily sprints of 10 decks, throwing out any attempt where you pause on a card, and reassess your image table weekly.", "Compete in a timed event such as speed cards at an organised championship and study the rankings."],
+      "drills": ["Train 20 speed decks per day for 6 days a week, logging every time.", "Run 10 decks under 90 seconds every session until at least 7 are error free."],
+      "mastery": "You memorise a shuffled deck in under 60 seconds with perfect recall in at least 1 of every 4 attempts, ratified in a contest or on video.",
+      "mistakes": ["Pushing speed before accuracy is solid, which builds sloppy images.", "Ignoring recovery and sleep, which slashes recall quality.", "Neglecting hand speed and card handling, which becomes the real bottleneck."]
+    },
+    {
+      "id": "competition-debut-coaching", "name": "Competition Debut and Coaching", "tier": 5, "requires": ["competition-disciplines"], "hours": 60,
+      "summary": "Enter an organised memory championship, perform under pressure, and teach others the methods you have mastered.",
+      "steps": ["Register for a national, regional or online championship and read the schedule and the equipment rules the week before.", "Plan a warm-up routine, sleep and meal schedule for the contest day, and rehearse it on two training weekends.", "After the contest, write a debrief naming your best score, biggest error and one change for the next event.", "Coach a beginner for 6 sessions, teaching journeys, the digit table and the first deck, and track their improvement."],
+      "drills": ["Run 3 full mock days with timers, judges and an audience before your event.", "Teach one 45 minute class to at least 3 people and gather written feedback."],
+      "mastery": "You complete an official championship, finish with a ranked score in every discipline, and your coached student memorises a deck in under 10 minutes.",
+      "mistakes": ["Peaking in training and burning out before the contest weekend.", "Changing your systems in the last week instead of trusting them.", "Teaching by showing off instead of by building each step from the simplest case."]
+    }
+  ]
+}

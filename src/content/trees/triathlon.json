@@ -1,0 +1,157 @@
+{
+  "hobby": "triathlon",
+  "nodes": [
+    {
+      "id": "swim-technique", "name": "Freestyle Swim Basics", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Swimming is the most technical leg. Efficient freestyle saves energy for the bike and run.",
+      "steps": ["Practise bilateral breathing every 3 strokes in a pool, so you can look at either side in a choppy swim.", "Kick from the hips with loose ankles, keeping the kick small and quick so it steadies the body without tiring the legs.", "Reach long and catch water with a high elbow.", "Rotate the body from the hips and shoulders together."],
+      "drills": ["Swim 8 by 50 metres focusing on a long stroke, with 20 seconds rest.", "Do 6 by 25 metres of catch-up drill, touching hands in front before each pull, with 15 seconds rest."],
+      "mastery": "You can swim 400 metres of continuous freestyle in a pool without stopping.",
+      "mistakes": ["Lifting the head to breathe, which sinks the hips.", "Crossing the hand in front of the head.", "Kicking from the knees."]
+    },
+    {
+      "id": "bike-fit-handling", "name": "Bike Fit and Handling", "tier": 1, "requires": [], "hours": 6,
+      "summary": "A well-fitted bike is comfortable and safe. Basic handling skills keep you upright in traffic and races.",
+      "steps": ["Set the saddle height so your knee has a slight bend at the bottom.", "Learn to shift gears before hills, not on them.", "Practise braking, cornering and riding in a straight line.", "Wear a helmet that meets safety standards on every ride."],
+      "drills": ["Do 5 braking drills from 20 km/h in an empty car park, using both brakes and stopping within 6 metres.", "Ride 20 minutes in an easy gear at 90 revolutions per minute, checking cadence on a computer or by counting."],
+      "mastery": "You can ride 30 minutes on road with correct gearing, steady cadence and safe braking.",
+      "mistakes": ["Setting the saddle too low and straining the knees.", "Grabbing the front brake in corners.", "Riding without a helmet or lights."]
+    },
+    {
+      "id": "run-base", "name": "Running Base", "tier": 1, "requires": [], "hours": 8,
+      "summary": "A running base builds the aerobic engine and tendon strength needed for the final leg.",
+      "steps": ["Alternate 1 minute running with 1 minute walking for 20 minutes.", "Add running time each week by about 10 percent, and repeat a week if anything starts to ache.", "Land softly with a cadence of about 170 to 180 steps a minute.", "Run at a pace where you can talk in full sentences."],
+      "drills": ["Do 3 runs of 20 to 30 minutes a week at conversation pace, on non-consecutive days to protect your legs.", "Run 6 by 20 seconds of relaxed strides on flat ground, walking back for recovery between each one."],
+      "mastery": "You can run 5 kilometres continuously at an easy pace.",
+      "mistakes": ["Running too fast on easy days.", "Increasing mileage too fast.", "Wearing worn out shoes."]
+    },
+    {
+      "id": "open-water-safety", "name": "Open Water Safety", "tier": 1, "requires": ["swim-technique"], "hours": 4,
+      "summary": "Open water has currents, cold, waves and crowds. Safety habits matter more than speed.",
+      "steps": ["Swim in a supervised area or with a buddy, never alone.", "Wear a bright cap and use a tow float if allowed.", "Acclimatise to cold water slowly with a wetsuit and neoprene cap.", "Know how to signal for help by raising an arm and waving."],
+      "drills": ["Do 3 open water sessions of 15 minutes near a lifeguard, entering slowly and exiting if you feel numb or dizzy.", "Practise treading water for 2 minutes, then swim 100 metres lifting your eyes to sight a buoy every 6 strokes."],
+      "mastery": "You can swim 400 metres in open water, sighting every 6 strokes, with a safe return.",
+      "mistakes": ["Swimming alone or without a flotation aid.", "Entering cold water suddenly without acclimatising.", "Ignoring currents and weather."]
+    },
+    {
+      "id": "training-structure", "name": "Weekly Training Structure", "tier": 1, "requires": ["run-base", "bike-fit-handling", "swim-technique"], "hours": 4,
+      "summary": "A balanced weekly plan combines three sports, rest days and gradual progression.",
+      "steps": ["Set a weekly plan with 2 swim, 2 bike and 2 run sessions.", "Add one long session in each sport every 2 weeks.", "Include one full rest day every week.", "Use an easy week every fourth week to recover."],
+      "drills": ["Write a 4 week plan with total hours per week, marking the easy week and the rest day in advance.", "Log every session with duration, effort rating from 1 to 10, and how your legs felt the next morning."],
+      "mastery": "You can follow a 4 week plan with 90 percent of sessions completed.",
+      "mistakes": ["Training every day without a rest day.", "Skipping the swim because it is hard.", "Doing every session at hard effort."]
+    },
+    {
+      "id": "transitions", "name": "Transitions T1 and T2", "tier": 2, "requires": ["training-structure"], "hours": 5,
+      "summary": "The transition is the fourth sport. Practised transitions can save minutes in a race.",
+      "steps": ["Lay out gear in a set order near your bike space.", "Practise removing your wetsuit while running to the rack.", "Mount and dismount the bike at the lines.", "Practise T2 with racing shoes or elastic laces."],
+      "drills": ["Practise 6 transitions on a mock set-up and time each one with a phone, aiming to cut 5 seconds per attempt.", "Practise wetsuit removal 5 times on dry land, pulling it to the waist while running and peeling it off the ankles."],
+      "mastery": "You can complete a T1 in under 90 seconds and a T2 in under 60 seconds in practice.",
+      "mistakes": ["Placing gear in a random order.", "Forgetting to rack the helmet before starting.", "Mounting the bike before the mount line."]
+    },
+    {
+      "id": "brick-sessions", "name": "Brick Sessions", "tier": 2, "requires": ["training-structure"], "hours": 8,
+      "summary": "A brick is a bike followed directly by a run. It prepares your legs for the jelly feeling off the bike.",
+      "steps": ["Ride 30 minutes, then run 10 minutes straight after.", "Keep your cadence high in the last 5 minutes of the ride.", "Start the run at an easy pace for the first 3 minutes.", "Increase the run portion over several weeks."],
+      "drills": ["Do a 40 minute ride followed by a 15 minute run once a week, with the first 3 minutes of the run very easy.", "Do 3 transition runs of 5 minutes straight off the bike, noting how long the heavy legs last each time."],
+      "mastery": "You can complete a 45 minute ride and 20 minute run with an even run pace.",
+      "mistakes": ["Starting the run too fast.", "Not eating or drinking on the bike.", "Skipping brick sessions entirely."]
+    },
+    {
+      "id": "swim-endurance", "name": "Swim Endurance", "tier": 2, "requires": ["swim-technique", "open-water-safety"], "hours": 20,
+      "summary": "Swimming 750 to 1500 metres continuously needs endurance and a steady rhythm.",
+      "steps": ["Swim sets such as 5 by 200 metres with 30 seconds rest.", "Count strokes per length and keep them constant.", "Add a pull buoy for upper body strength.", "Do one open water swim each week in season."],
+      "drills": ["Swim 10 by 100 metres at a steady pace with 15 seconds rest, holding every repeat within 3 seconds of the first.", "Swim 1000 metres without stopping once a week, counting strokes per length to stay consistent when tired."],
+      "mastery": "You can swim 1500 metres continuously in under 35 minutes.",
+      "mistakes": ["Sprinting the first 100 metres.", "Neglecting technique when tired.", "Using a pull buoy for every session."]
+    },
+    {
+      "id": "bike-endurance", "name": "Bike Endurance and Pacing", "tier": 2, "requires": ["bike-fit-handling", "training-structure"], "hours": 25,
+      "summary": "Cycling is the longest leg, so you need steady effort and good nutrition to keep running well afterwards.",
+      "steps": ["Ride longer, easier rides to build aerobic base.", "Use a power meter or heart rate to hold an effort.", "Practise riding in the aero position for short blocks.", "Drink about 500 ml an hour and eat carbohydrates every 30 minutes."],
+      "drills": ["Ride 90 minutes at an easy to moderate effort once a week, eating something small every 30 minutes.", "Do 3 by 10 minutes at race pace with 5 minutes easy spinning between, holding power or heart rate within 5 percent."],
+      "mastery": "You can ride 40 kilometres at an even pace and still run 5 kilometres off the bike.",
+      "mistakes": ["Riding too hard early and fading.", "Not eating or drinking.", "Riding aero in traffic without control."]
+    },
+    {
+      "id": "run-off-bike", "name": "Running Off the Bike", "tier": 2, "requires": ["run-base", "brick-sessions"], "hours": 15,
+      "summary": "Running after cycling feels heavy at first. Training teaches your legs to adapt.",
+      "steps": ["Use short, quick steps for the first kilometre, aiming for about 180 steps a minute to loosen the legs.", "Run the first 1 km at a controlled pace, about 10 to 15 seconds per km slower than your goal pace.", "Raise the pace gradually after 3 minutes.", "Include race-pace running after hard rides."],
+      "drills": ["Do 4 brick sessions with a 10 minute run off the bike, recording how many minutes until your stride feels normal.", "Do 3 by 1 km at race pace after a hard ride, jogging 2 minutes between to check your form."],
+      "mastery": "You can run a 5 km off the bike at within 10 percent of your standalone 5 km pace.",
+      "mistakes": ["Starting the run too fast.", "Overstriding and heel striking, which jars tired legs.", "Never practising race pace."]
+    },
+    {
+      "id": "sprint-race", "name": "First Sprint Triathlon", "tier": 3, "requires": ["transitions", "swim-endurance", "bike-endurance", "run-off-bike"], "hours": 20,
+      "summary": "A sprint triathlon, usually 750 metres, 20 kilometres and 5 kilometres, is the ideal first race.",
+      "steps": ["Register for a local sprint triathlon and read the race brief.", "Rehearse the full course, including both transitions.", "Plan your pacing: steady swim, strong bike, and a controlled run.", "Review your splits afterwards."],
+      "drills": ["Do a full sprint distance rehearsal at 80 percent effort, including both transitions, 2 weeks before the race.", "Check the equipment list the night before: helmet, number belt, tyre pressure, goggles and a spare pair of goggles."],
+      "mastery": "You can finish a sprint triathlon with no stops and legal equipment.",
+      "mistakes": ["Wearing a new kit on race day.", "Starting the swim in the front row.", "Forgetting to rack the bike correctly."]
+    },
+    {
+      "id": "nutrition-race", "name": "Race Nutrition and Hydration", "tier": 3, "requires": ["bike-endurance"], "hours": 10,
+      "summary": "Fuel matters more as the race lengthens. Race nutrition is practised, like any other skill.",
+      "steps": ["Aim for 60 to 90 grams of carbohydrate an hour on long rides.", "Practise with the same gels and drinks used in the race.", "Drink to thirst with electrolytes in hot conditions.", "Avoid new foods the night before."],
+      "drills": ["Test 3 different fuel options on long rides and note stomach comfort.", "Weigh yourself before and after a ride to estimate sweat loss."],
+      "mastery": "You can finish a 3 hour ride with a fuelling plan and no stomach issues.",
+      "mistakes": ["Trying new products on race day.", "Waiting until you are hungry to eat.", "Drinking too much plain water."]
+    },
+    {
+      "id": "threshold-training", "name": "Threshold and Interval Training", "tier": 3, "requires": ["run-off-bike", "swim-endurance", "bike-endurance"], "hours": 30,
+      "summary": "Structured intervals raise your threshold speed, which is the pace you can hold for around an hour.",
+      "steps": ["Find your threshold with a 20 minute time trial in each sport.", "Do intervals of 4 by 8 minutes at threshold with 3 minutes rest.", "Use heart rate or power zones to control effort.", "Add one interval session per sport per week at most."],
+      "drills": ["Do a 20 minute test in bike and run on separate days, logging average power or pace and heart rate.", "Do 4 by 400 metres at 5 km pace with 90 seconds jog, finishing the last rep as fast as the first."],
+      "mastery": "You can improve your 20 minute threshold test by 5 percent over 8 weeks.",
+      "mistakes": ["Doing every session at medium effort.", "Skipping the easy days.", "Testing without rest."]
+    },
+    {
+      "id": "olympic-distance", "name": "Olympic Distance Race", "tier": 3, "requires": ["sprint-race", "nutrition-race", "threshold-training"], "hours": 40,
+      "summary": "The Olympic distance, 1.5 km swim, 40 km bike and 10 km run, requires solid endurance and pacing.",
+      "steps": ["Build up to a 2 hour ride and a 10 km run.", "Practise your race nutrition on long bricks.", "Do a taper over the last week.", "Race with a plan for each leg."],
+      "drills": ["Do a 90 minute ride and 8 km run brick.", "Swim 1500 metres in open water twice."],
+      "mastery": "You can finish an Olympic distance triathlon in under 3 hours 30 minutes.",
+      "mistakes": ["Training volume that is too high before the race.", "Ignoring the taper.", "Starting the bike too hard."]
+    },
+    {
+      "id": "bike-handling-advanced", "name": "Advanced Bike Skills and Drafting", "tier": 4, "requires": ["olympic-distance"], "hours": 15,
+      "summary": "Advanced riders handle packs, corners and descents. Know the draft rules for your race format.",
+      "steps": ["Practise riding in a group with a skilled coach.", "Learn to descend with weight back and eyes ahead.", "Know the legal draft zone for age-group races, usually 12 metres.", "Practise cornering at speed in a safe place."],
+      "drills": ["Ride a group session with 3 rotations of leading.", "Practise 10 cornering reps with a controlled line."],
+      "mastery": "You can ride a group ride safely, holding a wheel gap of 1 metre when drafting is allowed.",
+      "mistakes": ["Overlapping wheels.", "Braking suddenly in a pack.", "Drafting illegally in an age-group race."]
+    },
+    {
+      "id": "half-ironman", "name": "Half Distance (70.3)", "tier": 4, "requires": ["olympic-distance", "nutrition-race"], "hours": 80,
+      "summary": "A 70.3 combines 1.9 km swim, 90 km bike and 21.1 km run. The day demands patience and planning.",
+      "steps": ["Build to 3 hour rides and 18 km long runs.", "Rehearse the race nutrition on long bricks.", "Plan pacing for each segment from your threshold data.", "Taper for 10 days."],
+      "drills": ["Do a 4 hour ride with a 40 minute run off it.", "Complete a long swim of 2.5 km in open water."],
+      "mastery": "You can finish a half distance triathlon in under 6 hours.",
+      "mistakes": ["Underestimating the run.", "Overdoing the bike.", "Neglecting salt and electrolytes."]
+    },
+    {
+      "id": "race-analysis", "name": "Race Analysis and Periodisation", "tier": 4, "requires": ["half-ironman", "threshold-training"], "hours": 20,
+      "summary": "Periodisation builds the right fitness at the right time. Analysis shows where to find time.",
+      "steps": ["Divide the year into base, build, peak and race phases.", "Use training software to track load and recovery.", "Compare split times and power with race goals.", "Adjust each cycle by looking at what limited your last race."],
+      "drills": ["Plot a 16 week plan for a goal race.", "Review your last 3 races and list the top limiter."],
+      "mastery": "You can write a 16 week periodised plan and hit 90 percent of planned sessions.",
+      "mistakes": ["Changing plans too often.", "Ignoring signs of overtraining.", "Never reviewing race data."]
+    },
+    {
+      "id": "full-distance", "name": "Full Distance Triathlon", "tier": 5, "requires": ["half-ironman", "race-analysis"], "hours": 200,
+      "summary": "The full distance is a 3.8 km swim, 180 km bike and 42.2 km run. It is a test of planning and patience.",
+      "steps": ["Train for 20 to 30 weeks with a long build.", "Practise a full bike plus run brick of 5 hours and 10 km.", "Train and test your nutrition for 8 to 12 hours.", "Plan a very conservative first half of the bike and the run."],
+      "drills": ["Do a 6 hour ride and 45 minute run.", "Do a full dress rehearsal of the swim, bike and run kit."],
+      "mastery": "You can finish a full distance triathlon within the 17 hour cut-off, with a controlled run.",
+      "mistakes": ["Starting the bike too fast.", "Skipping nutrition during the run.", "Ignoring signs of heat illness."]
+    },
+    {
+      "id": "coach-qualified", "name": "Triathlon Coach", "tier": 5, "requires": ["race-analysis"], "hours": 60,
+      "summary": "Coaching others needs a recognised qualification and an understanding of all three sports.",
+      "steps": ["Complete a recognised coach course, such as Triathlon England Level 2 or USAT Level 1.", "Work with beginners on safe open water sessions.", "Design training plans for various ability levels.", "Mentor junior or new athletes."],
+      "drills": ["Write a 12 week plan for a beginner sprint triathlete.", "Lead an open water session with safety checks."],
+      "mastery": "You can hold a recognised coaching certificate and run a safe, structured session for 10 athletes.",
+      "mistakes": ["Overloading beginners.", "Skipping a safety briefing in open water.", "Using one plan for all."]
+    }
+  ]
+}

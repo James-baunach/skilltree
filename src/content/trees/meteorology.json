@@ -1,0 +1,117 @@
+{
+  "hobby": "meteorology",
+  "nodes": [
+    {
+      "id": "weather-basics", "name": "How Weather Works", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand the building blocks of weather: temperature, pressure, humidity, wind and how the sun drives them all.",
+      "steps": ["Learn why air rises when warmed and sinks when cooled, and how that creates areas of low and high pressure.", "Read about the water cycle and why rising moist air condenses into cloud and rain.", "Learn the difference between relative humidity and dew point, and why dew point is the more useful number.", "Note the weather each morning for two weeks and write down temperature, wind and sky in a simple log."],
+      "drills": ["Explain to a friend in under two minutes why low pressure usually brings cloud and rain.", "Keep a daily log for 14 days with temperature, wind direction, cloud cover and one line on how the day felt."],
+      "mastery": "You can explain, without notes, how a sea breeze forms and why the air pressure falls ahead of a rainy spell.",
+      "mistakes": ["Thinking cold air holds less water because it is heavy rather than because it saturates sooner.", "Confusing weather with climate when reading forecasts.", "Trusting a single phone app without looking at the sky."]
+    },
+    {
+      "id": "units-and-instruments", "name": "Units and Basic Instruments", "tier": 1, "requires": ["weather-basics"], "hours": 4,
+      "summary": "Learn what each weather instrument measures and the units used, so readings from any source make sense.",
+      "steps": ["Learn hectopascals or millibars for pressure, knots, metres per second and miles per hour for wind, and degrees Celsius and Fahrenheit for temperature.", "Handle a thermometer, barometer, hygrometer and rain gauge and read each one at the same time every day.", "Learn the Beaufort scale and match each force number to what you see in trees and on water.", "Compare your readings against your nearest official station to find your errors."],
+      "drills": ["Estimate the Beaufort force on 10 different days before checking a real wind reading.", "Convert 20 readings between knots, mph and m/s until you can do it in your head within 10 percent."],
+      "mastery": "You can read a barometer, hygrometer and rain gauge correctly and state wind force within one Beaufort number on 8 of 10 days.",
+      "mistakes": ["Placing a thermometer in direct sun or against a warm wall.", "Mixing up millibars with inches of mercury when comparing sources.", "Reading a rain gauge at an angle and misjudging the level."]
+    },
+    {
+      "id": "cloud-recognition", "name": "Cloud Types and What They Mean", "tier": 1, "requires": ["weather-basics"], "hours": 5, "partyTrick": 5,
+      "summary": "Recognise the ten main cloud genera and use them as a free, instant forecast of what is coming.",
+      "steps": ["Learn the three height bands and the ten genera, from cirrus and altocumulus to cumulonimbus and stratus.", "Photograph the sky each day and label every layer you can see.", "Watch how a clear sky turns to cirrus, then altostratus, then nimbostratus ahead of a warm front.", "Learn the signs of a growing cumulonimbus: a hardening anvil top and rapidly rising towers."],
+      "drills": ["Identify and photograph all ten genera across a month and label each from memory before checking a guide.", "Predict the next six hours of weather from the sky alone on 10 occasions and note how often you were right."],
+      "mastery": "You can name at least eight cloud genera correctly in photographs and predict rain within six hours from the sky alone on most attempts.",
+      "mistakes": ["Calling every grey sky stratus without checking the cloud base height.", "Confusing high cirrus with lower altocumulus because of distance.", "Ignoring cloud movement and only looking at its shape."]
+    },
+    {
+      "id": "pressure-and-wind", "name": "Reading Pressure and Wind", "tier": 1, "requires": ["units-and-instruments"], "hours": 5,
+      "summary": "Use pressure trends and wind shifts to see weather changes before they arrive.",
+      "steps": ["Learn that a fall of more than 3 hPa in three hours means a change is coming, and a rapid fall means strong wind or storm risk.", "Use Buys Ballot's law: in the northern hemisphere stand with your back to the wind and low pressure is on your left.", "Record pressure every three hours for a week and plot it on graph paper.", "Note how wind direction backs or veers as systems pass."],
+      "drills": ["Plot pressure every three hours for seven days and mark each change in weather on the graph.", "Find the direction of the low pressure centre using Buys Ballot's law on five windy days and check it against a chart."],
+      "mastery": "You can look at a 24 hour pressure trace and say whether a front has passed, with the right call on at least 4 of 5 examples.",
+      "mistakes": ["Using a barometer without setting it to sea level pressure.", "Looking at a single pressure reading instead of its trend.", "Mixing up veering and backing winds."]
+    },
+    {
+      "id": "home-station", "name": "Set Up a Home Weather Station", "tier": 2, "requires": ["units-and-instruments", "pressure-and-wind"], "hours": 12, "partyTrick": 10,
+      "summary": "Install a proper weather station that records reliable data you can trust and share.",
+      "steps": ["Place the temperature sensor in a radiation shield about 1.5 metres above short grass, away from walls and roofs.", "Mount the anemometer at 10 metres if possible, or as high and open as you can, clear of trees and buildings.", "Level the rain gauge on a firm post away from overhanging branches and calibrate it with a measured 100 ml of water.", "Connect the console to software and upload data to a network such as Weather Underground or the Met Office WOW."],
+      "drills": ["Compare your station against the nearest official site for 14 days and log the temperature and pressure offsets.", "Pour a known volume of water through the rain gauge three times and adjust until readings agree within 5 percent."],
+      "mastery": "Your station runs for a full month with temperature within 1 degree Celsius and pressure within 1 hPa of the nearest official station.",
+      "mistakes": ["Siting the sensor on a sunny wall which gives readings several degrees too high.", "Mounting the anemometer in the lee of a house.", "Forgetting to clean the rain gauge funnel of leaves and insects."]
+    },
+    {
+      "id": "data-logging", "name": "Logging and Analysing Data", "tier": 2, "requires": ["home-station"], "hours": 8,
+      "summary": "Turn raw readings into records, averages and trends you can use for forecasts and local climate notes.",
+      "steps": ["Export your station data to a spreadsheet and compute daily maximum, minimum, mean and rainfall totals.", "Graph monthly temperature and rainfall for your location across a full year.", "Compare your records against the official climate normals for the nearest long term station.", "Record notable events with the date, peak gust, and pressure minimum."],
+      "drills": ["Build a one page monthly summary with maximum, minimum, rainfall total and number of rain days, and complete it for three months.", "Find your five windiest and five wettest days and identify the weather pattern behind each."],
+      "mastery": "You produce a 12 month climate summary for your site and can explain two ways it differs from the regional average.",
+      "mistakes": ["Averaging readings that were taken at uneven times of day.", "Not noting when a sensor was moved or replaced.", "Reading too much into a single hot or cold month."]
+    },
+    {
+      "id": "synoptic-charts", "name": "Reading Synoptic Charts", "tier": 2, "requires": ["pressure-and-wind", "cloud-recognition"], "hours": 10,
+      "summary": "Interpret surface pressure charts with isobars, fronts and pressure centres to understand the weather pattern for the next days.",
+      "steps": ["Learn that closely packed isobars mean strong wind and that wind blows nearly parallel to them.", "Learn the symbols for cold, warm, occluded and stationary fronts and the weather each brings.", "Download the daily surface analysis from your national weather service and annotate it by hand.", "Compare each chart to the real weather that follows in the next 24 hours."],
+      "drills": ["Annotate one surface analysis chart per day for 21 days and note where the strongest wind and rain should be.", "Estimate wind speed from isobar spacing on 10 charts and check your results against reported observations."],
+      "mastery": "You can look at a surface chart and write a correct description of wind, cloud and rain for your area for the next 24 hours on most attempts.",
+      "mistakes": ["Treating the front line as the place where rain starts rather than a zone.", "Forgetting that wind direction is described as where it comes from.", "Ignoring the chart valid time and mixing analysis with forecast charts."]
+    },
+    {
+      "id": "fronts-and-systems", "name": "Fronts, Depressions and Air Masses", "tier": 2, "requires": ["synoptic-charts"], "hours": 10,
+      "summary": "Understand how depressions form along the polar front and how air masses shape the weather they bring.",
+      "steps": ["Learn the Norwegian cyclone model: wave on the polar front, warm sector, occlusion.", "Learn the typical sequence at a warm front and then a cold front in terms of cloud, wind, pressure and temperature.", "Identify maritime polar, continental and tropical air masses and what each brings in your region.", "Track a real depression across a week of charts and log each stage."],
+      "drills": ["Track three depressions from first appearance to decay using daily charts and note the central pressure each day.", "Predict the exact timing of a cold front passage in your location on 5 occasions and compare with your station record."],
+      "mastery": "You can describe the full life cycle of a depression and predict front arrival at your site within three hours on at least 3 of 5 tries.",
+      "mistakes": ["Expecting every front to bring heavy rain.", "Missing the sharp wind veer that marks a cold front passage.", "Ignoring the air mass behind the front."]
+    },
+    {
+      "id": "upper-air", "name": "Upper Air and Skew-T Diagrams", "tier": 3, "requires": ["fronts-and-systems"], "hours": 14,
+      "summary": "Read upper level charts and atmospheric soundings to judge stability, the jet stream and storm potential.",
+      "steps": ["Learn what 500 hPa charts show and how troughs and ridges steer surface systems.", "Locate the jet stream on a 250 hPa wind chart and relate it to depression development.", "Learn the parts of a skew-T log-p diagram: temperature line, dew point line, dry adiabats and moist adiabats.", "Find CAPE, the lifted condensation level and the freezing level on a real sounding."],
+      "drills": ["Read 15 soundings from your nearest balloon station and classify each as stable, conditionally unstable or unstable.", "Compare the 500 hPa trough position to the surface low on 10 days and note the typical offset."],
+      "mastery": "You can read a sounding and correctly state the freezing level, cloud base estimate and whether thunderstorms are likely, on 8 of 10 examples.",
+      "mistakes": ["Confusing the temperature and dew point lines on a skew-T.", "Ignoring the inversion layers which cap convection.", "Treating CAPE as a forecast on its own without a trigger for lift."]
+    },
+    {
+      "id": "model-guidance", "name": "Using Numerical Model Output", "tier": 3, "requires": ["synoptic-charts", "data-logging"], "hours": 12,
+      "summary": "Use global and regional model forecasts wisely, knowing their strengths, biases and when to distrust them.",
+      "steps": ["Learn the main models such as ECMWF, GFS and ICON and how often they run.", "Compare several models for the same date and note where they disagree.", "Learn ensemble spaghetti plots and what a wide spread means for confidence.", "Verify the models against your station for a month and note local biases such as cold bias in valleys."],
+      "drills": ["Compare two models for 20 forecasts at 48 hours and score which was closer for temperature and rainfall.", "Record the ensemble spread for five uncertain forecasts and note how often the outcome fell inside it."],
+      "mastery": "You keep a one month verification log showing model errors for your site and use it to correct your own forecasts.",
+      "mistakes": ["Trusting one deterministic run beyond five days.", "Using raw model rain totals for a single point.", "Ignoring local terrain effects the model grid cannot resolve."]
+    },
+    {
+      "id": "own-forecasts", "name": "Making Your Own Forecasts", "tier": 3, "requires": ["model-guidance", "upper-air"], "hours": 20, "partyTrick": 5,
+      "summary": "Combine observations, charts and models into a written forecast for your area and verify it honestly.",
+      "steps": ["Each morning write a forecast for the next 24 and 72 hours covering wind, cloud, rain and temperature range.", "State probabilities such as 30 percent chance of showers rather than only yes or no.", "Score each forecast against your station record using a simple points system.", "Read the professional forecast discussion from your national service and compare reasoning."],
+      "drills": ["Write 60 daily forecasts in a row and score every one against the observed weather.", "Beat the persistence forecast, which says tomorrow equals today, on at least 60 percent of days."],
+      "mastery": "Across 60 days your 24 hour forecasts for maximum temperature are within 2 degrees Celsius on at least 70 percent of days.",
+      "mistakes": ["Hedging with vague wording so the forecast can never be wrong.", "Changing the forecast after the event when scoring it.", "Ignoring the persistence baseline and fooling yourself about skill."]
+    },
+    {
+      "id": "severe-weather", "name": "Severe Weather Recognition", "tier": 4, "requires": ["upper-air", "own-forecasts"], "hours": 20,
+      "summary": "Recognise the setups for thunderstorms, gales, flooding and winter storms, and know how to stay safe around them.",
+      "steps": ["Study the ingredients for deep convection: moisture, instability, lift and wind shear.", "Learn the signs of a supercell on radar such as a hook echo, and distinguish them from ordinary showers.", "Learn warning levels from your national service and the safe actions for each, such as avoiding open ground and tall trees in thunder.", "Study flood risk from persistent heavy rain on saturated ground and from rapid snowmelt."],
+      "drills": ["Review five past severe weather events, building the chart and sounding set that preceded each one.", "Issue your own written outlook for the next convective day 10 times and score hits, misses and false alarms."],
+      "mastery": "You can explain the full set of ingredients for a severe event and your outlooks reach a probability of detection above 60 percent over 10 cases.",
+      "mistakes": ["Going outdoors to observe a storm instead of staying inside.", "Forgetting that lightning can strike up to 10 miles from the rain.", "Treating a warning as an exaggeration because it did not hit your garden."]
+    },
+    {
+      "id": "specialist-topics", "name": "Specialist Study: Radar, Satellite and Local Effects", "tier": 4, "requires": ["fronts-and-systems", "model-guidance"], "hours": 20,
+      "summary": "Develop expertise in radar and satellite interpretation plus the local effects that make your site different from the regional forecast.",
+      "steps": ["Learn to read radar reflectivity, bright band melting layer and velocity data for rotation and outflow.", "Interpret infrared and water vapour satellite imagery to find dry slots, jet streaks and developing cloud systems.", "Map the local effects at your site such as sea breeze, valley fog, cold air drainage and urban heat.", "Write up each effect with a typical timing and size, backed by your own station records."],
+      "drills": ["Interpret 20 radar and satellite sets and write what changes in the next 3 hours before checking the next frames.", "Measure the typical overnight temperature drop in your valley or garden against the town reading across 30 clear nights."],
+      "mastery": "You publish a local effects guide for your area with at least four documented patterns, each supported by 10 or more recorded cases.",
+      "mistakes": ["Reading radar echoes as rain amounts without allowing for the beam height.", "Mistaking ground clutter or birds for precipitation.", "Assuming one recorded case proves a local pattern."]
+    },
+    {
+      "id": "share-and-certify", "name": "Share, Teach and Certify", "tier": 5, "requires": ["severe-weather", "specialist-topics"], "hours": 40,
+      "summary": "Contribute to the wider community by sharing data, teaching others and earning a recognised qualification.",
+      "steps": ["Join a volunteer observing network such as CoCoRaHS in North America or the WOW network and submit data to national standards.", "Give a talk or run a sky watching walk for a school, scout group or local society.", "Work towards a recognised course such as the Royal Meteorological Society qualifications or a university short course.", "Publish a year long station report or case study of a notable event and ask a professional to review it."],
+      "drills": ["Deliver three public talks or walks and collect written feedback from at least 10 attendees.", "Submit daily observations to a volunteer network for 100 consecutive days with no missed reports."],
+      "mastery": "You hold a recognised meteorology qualification or have published a reviewed year long report, and have taught at least 20 people.",
+      "mistakes": ["Presenting forecasts with more certainty than the data supports.", "Submitting data from an unverified or badly sited station.", "Giving safety advice beyond your training instead of pointing to official warnings."]
+    }
+  ]
+}

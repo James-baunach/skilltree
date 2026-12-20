@@ -1,0 +1,101 @@
+{
+  "hobby": "soroban",
+  "nodes": [
+    {
+      "id": "soroban-anatomy", "name": "Anatomy and Setup", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn the parts of the soroban: the frame, the reckoning bar, the single heaven bead and the four earth beads on each rod. Correct setup avoids bad habits.",
+      "steps": ["Place the soroban flat on the table, with the heaven bead above the reckoning bar, worth 5, and the earth beads below, worth 1 each.", "Clear the board by running a finger along the bottom to push all beads away from the bar, so every rod reads 0.", "Mark the unit rod with the dot or the first marked rod, and learn that each rod to the left is ten times larger.", "Count a bead from the bar as active, and practise setting numbers 1 to 9 on a single rod."],
+      "drills": ["Set the digits 0 to 9 on one rod in random order, 50 times, saying each aloud.", "Set 10 random three-digit numbers across rods and read them back."],
+      "mastery": "You set and read any number up to 9,999 on the soroban in under 3 seconds, 20 of 20 correct.",
+      "mistakes": ["Misreading beads away from the bar as active.", "Leaving the board uncleared between problems.", "Setting a number on the wrong rod for its place value."]
+    },
+    {
+      "id": "finger-technique", "name": "Finger Technique", "tier": 1, "requires": ["soroban-anatomy"], "hours": 3,
+      "summary": "Use the thumb for earth beads going up and the index finger for pushing beads down, with the heaven bead handled by the index finger. Efficient fingering is the foundation for speed.",
+      "steps": ["Hold the pen-like grip with thumb and index finger, keeping other fingers loosely curled.", "Use the thumb to lift earth beads up toward the bar and the index finger to push them down away from it.", "Use the index finger for the heaven bead, down to the bar to add 5 and up away to remove it.", "Practise slow and silent movements, so the beads make little noise, and repeat on every rod."],
+      "drills": ["Add 1 repeatedly on one rod 20 times and then subtract 1 until you reach zero.", "Run a set of 5 minutes of repeated digits 1 to 9 with the correct finger on each rod."],
+      "mastery": "You add the digits 1 to 9 in order on a rod 10 times with the correct fingers and no bead pushed by a wrong finger.",
+      "mistakes": ["Using more than two fingers, which slows movement.", "Lifting the hand off the board between every move.", "Pushing beads with the thumb in the wrong direction."]
+    },
+    {
+      "id": "simple-addition-subtraction", "name": "Simple Addition and Subtraction", "tier": 1, "requires": ["finger-technique"], "hours": 5, "partyTrick": 3,
+      "summary": "Do addition and subtraction that needs no complements: direct moves of beads. It is the base of every other operation.",
+      "steps": ["Add single digits where beads are available, such as 3 plus 4 using earth and heaven beads on a rod.", "Subtract single digits the same way, such as 7 minus 2 by removing two earth beads.", "Progress to multi-digit numbers by working from the left rod to the right.", "Read the answer from the board and check it on paper."],
+      "drills": ["Solve 50 single-rod add and subtract problems with direct moves in 5 minutes.", "Do 10 two-digit direct problems and check each on paper."],
+      "mastery": "You add and subtract two-digit numbers requiring no complements, 20 correct in 3 minutes.",
+      "mistakes": ["Moving beads so hard they hit the frame and bounce.", "Working from right to left, which is wrong for most steps.", "Not clearing between problems."]
+    },
+    {
+      "id": "friend-of-five-ten", "name": "Complements of Five and Ten", "tier": 2, "requires": ["simple-addition-subtraction"], "hours": 8,
+      "summary": "Learn the 'friend' rules: the small friend (5) and the big friend (10) that let you add or subtract when beads run out on a rod.",
+      "steps": ["For adding 4 to 3, add the heaven bead 5 and take away its complement 1, giving 7.", "For adding 7 to 6, carry 10 to the next rod and subtract the complement of 7, which is 3.", "Memorise the complement pairs: 1 and 4 for five, and 1 and 9, 2 and 8, 3 and 7, 4 and 6 for ten.", "Repeat for subtraction by borrowing 10 from the next rod and adding the complement."],
+      "drills": ["Run 100 problems using complements of 5, then 100 using complements of 10.", "Do 5 sets of 20 mixed addition and subtraction problems that need friends, timing each set."],
+      "mastery": "You solve 30 single-rod problems that need complements in under 3 minutes, with at most 1 error.",
+      "mistakes": ["Forgetting to remove the complement after adding the 5 or 10.", "Carrying to the wrong rod.", "Using the complement pairs from memory without thinking, which causes errors."]
+    },
+    {
+      "id": "multi-digit-lists", "name": "Multi-Digit Lists", "tier": 2, "requires": ["friend-of-five-ten"], "hours": 8,
+      "summary": "Add and subtract long lists of numbers, called mitori-zan in Japanese practice, and build the speed and rhythm of continuous calculation.",
+      "steps": ["Start with lists of 10 three-digit numbers, adding each to the board from left to right.", "Read each number as a whole and not digit by digit.", "Add subtraction items to the lists and keep a running total on the board.", "Increase to 5-digit numbers and lists of 20, reading answers on the board."],
+      "drills": ["Do 10 lists of 10 three-digit numbers, timing each list and checking the answer.", "Complete 5 mixed lists of 15 numbers with additions and subtractions."],
+      "mastery": "You add a list of 10 three-digit numbers in 40 seconds with 9 of 10 lists correct.",
+      "mistakes": ["Stopping to look at the board between each number.", "Reading the numbers digit by digit instead of in groups.", "Not checking the answer before moving on."]
+    },
+    {
+      "id": "multiplication-method", "name": "Multiplication on the Soroban", "tier": 2, "requires": ["multi-digit-lists"], "hours": 10,
+      "summary": "Multiply multi-digit numbers using the standard layout, placing the multiplier and multiplicand and working out partial products on the right.",
+      "steps": ["Place the multiplicand on the left of the board and the multiplier two rods to the right.", "Multiply digit by digit, writing the two-digit partial products on the right with correct rod offsets.", "Add partial products on the board, handling carries as they come.", "Check with an estimate, such as rounding both numbers and comparing sizes."],
+      "drills": ["Do 20 two-digit by one-digit problems in 5 minutes, with a check on paper.", "Do 10 three-digit by two-digit problems with a timer."],
+      "mastery": "You multiply a three-digit by a two-digit number in under 45 seconds, with 9 of 10 correct.",
+      "mistakes": ["Misplacing the partial product by one rod.", "Forgetting which multiplier digit has already been used.", "Not clearing the original numbers after use."]
+    },
+    {
+      "id": "division-method", "name": "Division on the Soroban", "tier": 3, "requires": ["multiplication-method"], "hours": 12,
+      "summary": "Divide using the quotient estimation method, subtracting multiples of the divisor from the dividend and building the quotient on the board.",
+      "steps": ["Place the dividend on the right and leave space on the left for the quotient.", "Estimate each quotient digit, subtract the product from the dividend, and record the digit on the left.", "Adjust the estimate if the remainder is negative or at least the divisor.", "Continue to the required decimal place and read the answer."],
+      "drills": ["Do 20 divisions of a three-digit number by a one-digit number, with checks.", "Do 10 divisions of a four-digit by a two-digit number in 10 minutes."],
+      "mastery": "You divide a four-digit number by a two-digit number in under 60 seconds, with 8 of 10 correct.",
+      "mistakes": ["Overestimating the quotient digit and having to undo it.", "Putting the quotient digit on the wrong rod.", "Ignoring the remainder."]
+    },
+    {
+      "id": "grade-exam-prep", "name": "Grade Exam Preparation", "tier": 3, "requires": ["multiplication-method", "multi-digit-lists"], "hours": 15,
+      "summary": "Prepare for formal soroban examinations, such as those run by the Japan Chamber of Commerce and Industry, which grade skill from 10th kyu up to 1st kyu and dan levels.",
+      "steps": ["Find the syllabus of the exam you intend to take and note the time limit and the pass mark for each section.", "Practise past papers with the exact timing for multiplication, division and addition and subtraction lists.", "Analyse errors by type after each paper and repeat the weak section for a week.", "Sit a mock exam under test conditions with a quiet room and a clock."],
+      "drills": ["Complete 5 full past papers over 5 weeks, scoring each section.", "Run 10 timed 5 minute sprints on your weakest section."],
+      "mastery": "You pass a mock exam at 3rd kyu level or better, scoring the required percentage in each section within the time limit.",
+      "mistakes": ["Practising only your favourite section.", "Ignoring the time limit in practice.", "Leaving the exam sheet blanks instead of making a best attempt."]
+    },
+    {
+      "id": "anzan-visualization", "name": "Anzan: Mental Soroban", "tier": 4, "requires": ["grade-exam-prep"], "hours": 40,
+      "summary": "Calculate by imagining the soroban and moving the beads in your mind, moving your fingers without a board. This is the unique skill of the abacus tradition.",
+      "steps": ["Calculate on the real board with your eyes closed, then lift your hands and move fingers in the air as you go.", "Visualise a single rod, then two, then a whole board, setting numbers by picture only.", "Do list addition entirely in your head, with the bead image updating as each number is read.", "Increase to 3 and 4 digit lists, then to multiplication by mental layout."],
+      "drills": ["Do 20 minutes a day of flash anzan with 3-digit numbers of 5 items.", "Use a 1 second per number pace for lists of 10 two-digit numbers."],
+      "mastery": "You add 10 three-digit numbers shown at 1.5 seconds each, in your head, with at least 8 of 10 lists correct.",
+      "mistakes": ["Moving to mental work before the physical board is fast.", "Visualising with the wrong finger, leading to unclear mapping.", "Training for too long in a session and burning out."]
+    },
+    {
+      "id": "flash-anzan-speed", "name": "Flash Anzan Speed", "tier": 4, "requires": ["anzan-visualization"], "hours": 50,
+      "summary": "Add sequences of numbers flashed at high speed on a screen, the signature event of national abacus contests.",
+      "steps": ["Use a flash anzan app or the Japan Abacus Federation style to display numbers at fixed intervals.", "Start with 5 numbers of 3 digits at 1 second each, then increase speed by 0.1 seconds only after 90 percent accuracy.", "Practise rhythmic breathing and a steady gaze at the centre of the screen, not tracking the number.", "Increase the digit count to 4 and the numbers to 10, and log each session."],
+      "drills": ["Do 100 flash sequences a day in four blocks of 25, recording the accuracy.", "Run a weekly test of 15 numbers of 3 digits at 1 second each."],
+      "mastery": "You answer 15 three-digit numbers flashed at 1 second each correctly, 7 of 10 times.",
+      "mistakes": ["Raising speed before the previous speed is accurate.", "Looking away from the centre of the screen.", "Practising when tired, which builds errors into the pattern."]
+    },
+    {
+      "id": "dan-level-competition", "name": "Dan Level and Competition", "tier": 5, "requires": ["flash-anzan-speed", "division-method"], "hours": 100,
+      "summary": "Reach dan level in formal examinations and compete at national events, the highest recognised level of soroban skill.",
+      "steps": ["Enter the dan level examination and study its requirements for each of the sections.", "Train multi-hour mock sessions with physical and mental sections in sequence.", "Enter a regional or national soroban competition, such as those held in Japan, and learn its events and rules.", "Analyse the placement, the scores and the errors, then plan the next season."],
+      "drills": ["Run 10 full mock dan exams over 10 weeks, scoring each section.", "Compete in at least 2 events in a season, recording your rank."],
+      "mastery": "You pass a formal dan grade examination or place in the top third of a recognised competition.",
+      "mistakes": ["Ignoring the physical board while chasing mental speed.", "Entering a competition without a mock run of its format.", "Overtraining the week before the contest."]
+    },
+    {
+      "id": "teaching-soroban", "name": "Teaching Soroban", "tier": 5, "requires": ["anzan-visualization", "division-method"], "hours": 30,
+      "summary": "Teach the soroban to children or adults, with a lesson plan that builds from anatomy to mental calculation.",
+      "steps": ["Plan an 8 week course from the setup, through fingering, to complements and simple lists.", "Teach with a demonstration soroban or large display board, and give each learner a board.", "Set weekly homework drills of 10 minutes and track the progress with a simple chart.", "Review the results at week 8 and adapt the course for the next group."],
+      "drills": ["Teach a class of 5 learners across 8 weeks, collecting the results.", "Run a 4 week mini-course for a school club and note each learner's progress."],
+      "mastery": "Your learners add two-digit lists correctly on the soroban within 8 weeks, with at least 80 percent passing a simple test.",
+      "mistakes": ["Teaching mental work before the physical board is solid.", "Moving the class on before the weakest learner understands.", "Giving long sessions to children, which lowers focus."]
+    }
+  ]
+}

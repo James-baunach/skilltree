@@ -1,0 +1,117 @@
+{
+  "hobby": "comedy-writing",
+  "nodes": [
+    {
+      "id": "study-comedy", "name": "Study How Comedy Works", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Watch and read comedy analytically, asking why each joke lands, so your ear develops before your pen does.",
+      "steps": ["Watch three stand-up specials and pause after each laugh to note what made it funny.", "Read a book of comic essays, such as David Sedaris or Nora Ephron, and mark the funniest sentences.", "Transcribe one minute of a favorite set word for word and underline the setup and punchline.", "Keep a log of 20 jokes with a one-line reason each works."],
+      "drills": ["Transcribe and annotate 5 jokes from different comedians.", "Write down the exact word that triggers the laugh in 10 jokes."],
+      "mastery": "You can break down any joke into setup, misdirection and punchline, and explain which word carries the laugh.",
+      "mistakes": ["Only watching, never analyzing.", "Copying a comedian's persona instead of learning structure.", "Assuming funny is purely instinct."]
+    },
+    {
+      "id": "setup-punchline", "name": "Setup and Punchline", "tier": 1, "requires": ["study-comedy"], "hours": 5,
+      "summary": "The basic joke builds an assumption in the setup and breaks it in the punchline, with as few words as possible.",
+      "steps": ["Write the punchline's surprise first, then build a setup that leads the audience somewhere else.", "Cut the setup to only the facts needed to make the misdirection work.", "Put the funniest word last in the sentence.", "Read it aloud to check the timing of the beat before the end."],
+      "drills": ["Write 10 setup-punchline jokes a day for 5 days.", "Rewrite each by cutting 3 words."],
+      "mastery": "From 50 drafted jokes you have 5 that make at least two of three listeners laugh out loud.",
+      "mistakes": ["Burying the punchline mid-sentence.", "Over-explaining the setup.", "Telling a story with no actual surprise."]
+    },
+    {
+      "id": "joke-notebook", "name": "The Daily Joke Notebook", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Comedy writing is a volume game, so write a set number of ideas daily and keep them even when they are bad.",
+      "steps": ["Pick a fixed quota, such as 10 premises a day, and a fixed time to write them.", "Start from a headline, an annoyance or an object, and ask what is odd or unfair about it.", "Number every page so you can find old material later.", "Once a week, circle the best five and rewrite them."],
+      "drills": ["Hit 10 premises daily for 14 days.", "Take 3 premises from a week ago and develop each into a 30-second bit."],
+      "mastery": "You keep a notebook with 140 premises over two weeks and have developed at least ten into full jokes.",
+      "mistakes": ["Judging ideas while writing them.", "Throwing away old material.", "Only writing when inspired."]
+    },
+    {
+      "id": "rule-of-three", "name": "Rule of Three and Lists", "tier": 2, "requires": ["setup-punchline"], "hours": 5,
+      "summary": "A list of three sets a pattern with two items and breaks it with the third, a reliable comic rhythm.",
+      "steps": ["Write two items that establish a pattern and a third that twists it.", "Make the third item more specific, more absurd or in a different category.", "Try adding a fourth to see why three usually works better.", "Use the form in a sentence, a paragraph and a three-beat sketch."],
+      "drills": ["Write 20 three-item lists on one topic and pick the best 3.", "Convert an existing joke into a rule-of-three version."],
+      "mastery": "You write 10 rule-of-three jokes of which at least 4 get a laugh from a test audience of three people.",
+      "mistakes": ["Making all three items equally funny, with no escalation.", "Making the twist too far out to connect.", "Using lists of five or six."]
+    },
+    {
+      "id": "specificity-voice", "name": "Specificity and Your Comic Voice", "tier": 2, "requires": ["setup-punchline", "joke-notebook"], "hours": 8,
+      "summary": "Specific nouns and a recognisable point of view make jokes feel like yours and not interchangeable.",
+      "steps": ["Replace general words with exact brands, places, numbers and names in 10 old jokes.", "List five things you feel strongly about, and five embarrassing truths about yourself.", "Write jokes from your angle on these, in the words you really use.", "Ask a friend which jokes sound most like you."],
+      "drills": ["Rewrite 10 jokes with specific details.", "Draft 15 jokes from your five strong opinions."],
+      "mastery": "Friends can pick your jokes out of a mixed set of 20 with at least 80 percent accuracy.",
+      "mistakes": ["Using generic observations like airports are annoying.", "Faking an angle you don't hold.", "Hiding behind characters to avoid sounding personal."]
+    },
+    {
+      "id": "callbacks-tags", "name": "Tags, Toppers and Callbacks", "tier": 2, "requires": ["rule-of-three"], "hours": 6,
+      "summary": "A tag adds another laugh to the same setup, and a callback revisits an earlier joke for a bigger payoff.",
+      "steps": ["Take a joke that works and write five tags that extend the same premise.", "Pick the best two and place them right after the laugh.", "In a longer piece, plant a detail early and bring it back near the end.", "Trim any tag that takes longer than the first laugh took."],
+      "drills": ["Add 3 tags to each of 5 jokes.", "Build a 2-minute piece with one planted callback."],
+      "mastery": "A 2-minute written set earns a bigger laugh at its callback than at the original line in a test with three listeners.",
+      "mistakes": ["Tagging jokes that did not work.", "Callbacks to something the audience forgot.", "Waiting too long between a joke and its tag."]
+    },
+    {
+      "id": "sketch-structure", "name": "Sketch Structure: Game and Heightening", "tier": 3, "requires": ["callbacks-tags", "specificity-voice"], "hours": 14,
+      "summary": "A sketch finds one unusual 'game', then heightens it with escalating beats until it ends decisively.",
+      "steps": ["Define the game in one sentence, such as 'a man treats a job interview like a wedding'.", "Write the first unusual moment, then three beats that each raise the absurdity.", "Keep the straight character reacting realistically to make the game funnier.", "End on the biggest beat or a clean button, in 3 to 5 pages."],
+      "drills": ["Write 5 sketches from one-line game statements.", "Cut each to 3 minutes of screen time."],
+      "mastery": "You deliver a 3-page sketch with a one-line game, three clear escalations and a reader laughing at each of them.",
+      "mistakes": ["Switching games midway.", "Heightening by shouting instead of logic.", "Ending with no button, just trailing off."]
+    },
+    {
+      "id": "comic-essay", "name": "The Funny Essay", "tier": 3, "requires": ["specificity-voice", "callbacks-tags"], "hours": 14,
+      "summary": "A comic essay holds a joke every few lines on a spine of real argument, so it reads as both witty and true.",
+      "steps": ["Pick a small topic and a thesis that is slightly absurd but defensible.", "Draft 700 words with a joke or surprising image in every paragraph.", "Cut anything that is only a gag with no link to the point.", "Read it aloud and mark where the humor sags."],
+      "drills": ["Write one 700-word comic essay a week for 3 weeks.", "Trim one to 500 words keeping the best 8 laughs."],
+      "mastery": "You finish a 700-word essay where readers mark at least 6 spots as funny and can state the thesis.",
+      "mistakes": ["Sacrificing sense for jokes.", "Putting the biggest laugh in the opening and coasting.", "Over-long riffs on side details."]
+    },
+    {
+      "id": "punch-up", "name": "Punching Up and Rewriting", "tier": 3, "requires": ["rule-of-three", "specificity-voice"], "hours": 10,
+      "summary": "Professionals improve jokes through repeated rewriting, trading out words, trimming and testing alternate punchlines.",
+      "steps": ["For each joke list five alternate punchline words or phrases and say them aloud.", "Move the setup's clutter out and test where a pause helps.", "Check that the punchline is the last thing in the sentence and that no word after it dilutes the laugh.", "Swap material with a writing partner and punch up each other's work."],
+      "drills": ["Do a 5-alternates pass on 10 jokes.", "Punch up a partner's page with 20 suggested alternatives."],
+      "mastery": "Your revised jokes beat the originals in blind tests with at least three listeners for at least 7 of 10 jokes.",
+      "mistakes": ["Keeping your first version out of attachment.", "Rewriting by adding words.", "Ignoring a joke that dies with a real audience."]
+    },
+    {
+      "id": "character-comedy", "name": "Comic Characters and Dialogue", "tier": 3, "requires": ["rule-of-three", "specificity-voice"], "hours": 10,
+      "summary": "Funny characters have a clear flaw, a strong want and a logic of their own, so their jokes come from who they are.",
+      "steps": ["Invent a comic character with one flaw, such as pride or cowardice, and a want that flaw sabotages.", "Write a 2-page dialogue where the character digs a deeper hole with every line.", "Pair them with a foil who is calm and sensible, so the contrast does the work.", "Give each speaker a distinct rhythm and vocabulary, then check by hiding names."],
+      "drills": ["Create 5 character cards with flaw, want and catchphrase-free voice.", "Write 3 dialogue scenes pairing the same character with different foils."],
+      "mastery": "Readers can tell two comic characters apart by dialogue alone and laugh at least 5 times in a 2-page scene.",
+      "mistakes": ["Relying on a catchphrase instead of a flaw.", "Making every character quirky in the same way.", "Letting characters know they are funny."]
+    },
+    {
+      "id": "performance-testing", "name": "Testing Material in Front of People", "tier": 4, "requires": ["sketch-structure", "punch-up"], "hours": 20,
+      "summary": "Comedy is proven in front of a live audience, so test written material at open mics, readings or sketch nights.",
+      "steps": ["Sign up for an open mic or a reading night and perform or have someone perform 3 minutes of your writing.", "Record the set and count laughs per minute, marking dead spots.", "Rewrite based on the recording and retest within a week.", "Keep a laugh log for each joke across at least 3 performances."],
+      "drills": ["Perform 5 open mic spots with revised material each time.", "Calculate laughs per minute for each of your 3-minute sets."],
+      "mastery": "A 3-minute set you wrote gets sustained laughs, averaging 4 or more per minute, across three different rooms.",
+      "mistakes": ["Reading from notes the whole time.", "Blaming the audience for a dead joke.", "Changing five things at once so you cannot tell which worked."]
+    },
+    {
+      "id": "spec-script-packet", "name": "Spec Script and Writing Samples", "tier": 4, "requires": ["sketch-structure", "comic-essay"], "hours": 40,
+      "summary": "Writers' rooms and publications hire on samples, so build a tight packet of a spec script, sketches and a comic essay.",
+      "steps": ["Write a spec episode of an existing sitcom, using its format, voices and structure of A, B and C stories.", "Collect your best 3 sketches and 2 essays or monologues.", "Edit the packet to 30 pages or fewer and proofread twice.", "Submit to humor sites, sketch groups or fellowships with open calls."],
+      "drills": ["Outline a spec episode with all three storylines in 1 week.", "Get 3 outside readers to mark the 10 funniest and 10 weakest lines."],
+      "mastery": "You hold a polished packet of at least five varied pieces that outside readers rate as consistently funny and distinct in voice.",
+      "mistakes": ["Writing a spec of a show that ended years ago.", "Padding the packet with weaker pieces.", "Ignoring a venue's stated length and format."]
+    },
+    {
+      "id": "monologue-satire", "name": "Topical Satire and Speech Writing", "tier": 4, "requires": ["punch-up", "comic-essay"], "hours": 25,
+      "summary": "Topical writing turns the news into jokes quickly, and humorous speeches need jokes that serve an occasion, not just a mic.",
+      "steps": ["Write 10 joke premises on the day's headlines within an hour, aiming each at a target with power.", "Practise a best-man or toast speech with 3 laughs and one sincere moment.", "Learn libel and taste limits: punch at ideas and institutions, and be careful with private people.", "Edit for the audience by cutting any joke that could hurt someone present."],
+      "drills": ["Write a 10-joke topical monologue daily for a week.", "Write a 4-minute toast and test it on 5 listeners."],
+      "mastery": "You can write a 10-joke topical monologue in under an hour, with at least 4 jokes making a test group laugh.",
+      "mistakes": ["Punching down at vulnerable people.", "Making claims about real people that could be defamatory.", "Telling jokes that need the audience to have read the same article."]
+    },
+    {
+      "id": "head-writer-teach", "name": "Originality, Leadership and Teaching", "tier": 5, "requires": ["performance-testing", "spec-script-packet", "monologue-satire"], "hours": 60,
+      "summary": "A master has a distinct comic worldview, leads a room of writers and teaches the craft to others.",
+      "steps": ["Develop an original project, such as a pilot, a one-person show or a recurring column, in your own voice.", "Run a writers' group where each person pitches and punches up one another's jokes.", "Teach a workshop on one technique, such as heightening, with timed exercises.", "Pitch your project to producers, publishers or festival programmers."],
+      "drills": ["Write a full original pilot or a 30-minute solo show.", "Lead 4 weekly writing sessions with at least 5 participants."],
+      "mastery": "You complete an original long-form comic work, publicly present it, and a group you led produces material that gets laughs at a live showcase.",
+      "mistakes": ["Running a room where only the loudest ideas win.", "Pitching before the material is tested.", "Teaching rules without letting writers find their own voice."]
+    }
+  ]
+}

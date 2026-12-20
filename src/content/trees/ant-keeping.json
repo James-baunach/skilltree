@@ -1,0 +1,101 @@
+{
+  "hobby": "ant-keeping",
+  "nodes": [
+    {
+      "id": "ant-biology", "name": "Ant Biology and Species Choice", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand how a colony works and pick a beginner friendly, legal species, since claustral queens, polygyne colonies and diets vary widely.",
+      "steps": ["Learn the castes: a queen, workers that are all sterile females, and seasonal males and new queens that fly to mate.", "Understand claustral founding, where a queen seals herself in a chamber and raises her first workers without feeding.", "Shortlist hardy beginner species such as Lasius niger, Messor barbarus or Tetramorium, and read local species guides.", "Check local laws, since moving non native species or buying from abroad is often restricted or banned."],
+      "drills": ["Write down the caste, founding type and diet of three candidate species.", "Check your region's rules on ant species and shipping, and note the legal ones."],
+      "mastery": "You can explain claustral founding, name your species' diet and queen type, and confirm it is legal where you live.",
+      "mistakes": ["Buying a species that is invasive or restricted where you live.", "Picking fast growing, stinging or climbing species before you have experience.", "Assuming a lone worker can start a colony."]
+    },
+    {
+      "id": "queen-founding", "name": "Starting a Founding Queen", "tier": 1, "requires": ["ant-biology"], "hours": 4, "partyTrick": 20,
+      "summary": "Give a newly mated queen a dark, quiet test tube setup and leave her alone while she lays and raises her first workers.",
+      "steps": ["Prepare a test tube with about a third filled with water, plugged with cotton so a damp wall is available, and add her.", "Cover the tube with dark cloth or card to mimic an underground nest.", "Keep it at room temperature, between 20 and 25 degrees C, away from vibration and sunlight.", "Check no more than once a week for eggs, then larvae, then pupae, and do not remove the cover for long."],
+      "drills": ["Set up a tube and record observations once a week for 8 weeks.", "Practice checking a tube in under 30 seconds without shaking it."],
+      "mastery": "A founding queen under your care raises her first 5 workers without you disturbing her more than once a week.",
+      "mistakes": ["Opening the tube daily, which stresses the queen and can cause her to eat eggs.", "Putting the tube in direct light or on a warm window sill.", "Feeding a claustral queen during founding."]
+    },
+    {
+      "id": "first-workers", "name": "Feeding the First Workers", "tier": 1, "requires": ["queen-founding"], "hours": 4,
+      "summary": "Once the first workers appear, start a gentle feeding routine of sugar and protein so the young colony can grow.",
+      "steps": ["Offer a drop of sugar water or honey diluted at 1 to 3 on a clean surface and refresh it every other day.", "Add small protein such as a fruit fly, a cricket leg or a bit of mealworm, scaled to the workers' size.", "Remove uneaten food within 24 hours to prevent mould and mites.", "Watch the workers carry food to the queen and brood, and confirm they are eating."],
+      "drills": ["Offer protein twice weekly for 4 weeks and log what was taken.", "Count workers each week and plot the growth."],
+      "mastery": "You grow a colony from the first workers to 20 with regular feeding and no moulding food.",
+      "mistakes": ["Feeding large chunks of protein that rot.", "Using undiluted honey that gums workers' legs.", "Giving food treated with pesticide or salt."]
+    },
+    {
+      "id": "formicarium-choice", "name": "Choosing and Setting Up a Formicarium", "tier": 2, "requires": ["first-workers"], "hours": 6, "partyTrick": 10,
+      "summary": "Move the colony from the founding tube into a purpose built nest, which gives workers room, humidity control and visibility for observation.",
+      "steps": ["Pick a nest type that suits the species: acrylic, ytong or plaster for moisture lovers, or sand and glass for arid species.", "Connect the tube to the nest and an outworld foraging arena, and wait for the colony to move on its own over days or weeks.", "Keep a damp zone at one end of the nest, and fill the water reservoir without flooding the chambers.", "Coat the arena walls with Fluon or a similar barrier, and make sure all lids and joins are tight."],
+      "drills": ["Check nest humidity daily for 2 weeks and record the damp and dry zones.", "Test the barrier by placing a worker in the arena and watching for an hour."],
+      "mastery": "Your colony moves in voluntarily and no worker escapes the setup for 4 weeks.",
+      "mistakes": ["Forcing the colony out of the tube too soon.", "Letting the nest dry out or become flooded.", "Leaving gaps around tubing and hoses."]
+    },
+    {
+      "id": "diet-balance", "name": "Diet Balance and Feeding Schedule", "tier": 2, "requires": ["formicarium-choice"], "hours": 6,
+      "summary": "Develop a feeding routine suited to your species, with the right balance of carbohydrates, protein and seeds or specialist foods.",
+      "steps": ["Feed protein 2 to 3 times a week for growing colonies and cut back in winter when the colony is slower.", "For seed harvesters such as Messor, supply mixed seeds and a dry area, and add insects occasionally.", "Rotate prey such as crickets, mealworms, flies and cooked egg to avoid nutrition gaps.", "Clear uneaten food and dead ants from the outworld at least every 2 days."],
+      "drills": ["Keep a feeding diary for 6 weeks and compare brood output with protein intake.", "Test two different proteins and note which the colony prefers."],
+      "mastery": "You hold a 6 week feeding schedule with colony growth, regular brood and no mould or pests in the outworld.",
+      "mistakes": ["Giving too much protein for a colony with few workers.", "Feeding sweet foods only, which stunts the brood.", "Forgetting to clear rotten food."]
+    },
+    {
+      "id": "hygiene-pests", "name": "Hygiene, Mould and Pest Control", "tier": 2, "requires": ["formicarium-choice"], "hours": 6,
+      "summary": "Keep the nest clean, treat mould and mites early and deal with escapes without harming the colony.",
+      "steps": ["Remove dead ants, old prey and mould with tweezers, and wipe the arena with a damp cloth.", "Add springtails or isopods as a cleanup crew in the outworld when your species tolerates them.", "Learn the signs of mites, fungus gnats and mould, and isolate the affected section if you can.", "If you must use chemicals, never spray near the nest, and wash hands before and after feeding."],
+      "drills": ["Do a weekly 10 minute cleaning routine for 6 weeks.", "Practice using tweezers to remove a dead ant without disturbing live ones."],
+      "mastery": "Your setup stays free of mould and mites for 8 weeks with only routine cleaning.",
+      "mistakes": ["Using household sprays near the nest.", "Cleaning so vigorously that workers panic and move brood.", "Ignoring a single patch of mould until it spreads."]
+    },
+    {
+      "id": "polygyne-colonies", "name": "Multi Queen and Polygyne Colonies", "tier": 3, "requires": ["diet-balance", "hygiene-pests"], "hours": 12,
+      "summary": "Learn which species tolerate several queens and how to introduce or unite colonies safely, since the wrong combination ends in fights.",
+      "steps": ["Research whether your species is monogyne, which accepts only one queen, or polygyne, which accepts several.", "Combine queens only when the species allows, using a neutral nest and a gradual scent mix.", "Introduce new queens at the start of founding, not into an established colony.", "Monitor interactions for 2 hours after the join and have a separation container ready."],
+      "drills": ["Observe a unite attempt for 2 hours and record every aggressive interaction.", "Compare two colonies, one single and one multi queen, over 3 months."],
+      "mastery": "You successfully unite or maintain a multi queen colony for 3 months with no queen deaths from fighting.",
+      "mistakes": ["Combining monogyne queens, which end up killing one another.", "Introducing a queen without scent mixing.", "Leaving a new join unobserved."]
+    },
+    {
+      "id": "hibernation-diapause", "name": "Seasonal Diapause and Climate Control", "tier": 3, "requires": ["diet-balance"], "hours": 12,
+      "summary": "Give temperate species the winter rest they need, because skipping diapause can shorten the queen's life and reduce egg laying.",
+      "steps": ["Find your species' natural diapause period, typically 2 to 4 months at 5 to 10 degrees C.", "Move the colony gradually to a cool, dark space such as a garage or wine fridge and cut feeding.", "Maintain slight moisture and check temperature every week.", "Warm slowly over 2 weeks in spring and resume feeding when workers are active again."],
+      "drills": ["Log temperature in the diapause location every day for 8 weeks.", "Check a diapause colony weekly for 60 seconds with minimal disturbance."],
+      "mastery": "You overwinter a colony with no queen loss and see brood return within 3 weeks of warming.",
+      "mistakes": ["Stopping heat too fast.", "Letting the nest dry out during dormancy.", "Applying diapause to tropical species."]
+    },
+    {
+      "id": "nuptial-flights", "name": "Nuptial Flights and Catching Queens", "tier": 3, "requires": ["queen-founding", "polygyne-colonies"], "hours": 12,
+      "summary": "Understand when and where local species fly, and how to responsibly collect newly mated queens where it is legal.",
+      "steps": ["Learn the flight window for local species, often warm humid days in summer after rain.", "Collect only newly mated, dealated queens walking on the ground, and use a small tube without handling roughly.", "Identify species with a key or an app before you decide to keep the queen.", "Release any queen you cannot keep or identify, and avoid taking from protected sites."],
+      "drills": ["Take 3 field trips during flight season and record weather, date and species seen.", "Identify 5 local species using a hand lens and a key."],
+      "mastery": "You identify 5 local species and legally catch at least one mated queen that goes on to found a colony.",
+      "mistakes": ["Collecting winged, unmated queens, who will not found.", "Taking queens from protected sites.", "Keeping an ant you cannot identify."]
+    },
+    {
+      "id": "large-colony-design", "name": "Designing Large Colonies and Outworlds", "tier": 4, "requires": ["nuptial-flights"], "hours": 20,
+      "summary": "Plan scalable nests and naturalistic outworlds for a colony of thousands, balancing airflow, moisture gradients and escape security.",
+      "steps": ["Build a modular nest from ytong, plaster or 3D printed parts that can be expanded as the colony grows.", "Create a naturalistic outworld with a deep substrate, plants and hides, sealed with a Fluon or talc barrier.", "Add a hydration system with several wet and dry zones so workers can pick their conditions.", "Install a safety layer such as a moat or an oil barrier and a tray under the setup to catch leaks."],
+      "drills": ["Sketch a nest design and test it with a small starter colony for 8 weeks.", "Measure humidity at 5 points in the nest and map a gradient."],
+      "mastery": "You keep a colony of 1000 or more workers in a self designed nest with no escapes and stable humidity for 6 months.",
+      "mistakes": ["Building a nest too small for a growing colony.", "Relying on a single barrier.", "Using sealed lids that trap stale air."]
+    },
+    {
+      "id": "specialist-species", "name": "Specialist Species: Leafcutters, Weavers and Army Ants", "tier": 4, "requires": ["large-colony-design"], "hours": 24,
+      "summary": "Step up to demanding species with specific diets, fungus gardens or large escape risk, where husbandry errors can collapse a colony quickly.",
+      "steps": ["Research the legal status and import permits for species like Atta leafcutters, since many places control them tightly.", "For leafcutters, maintain a fungus garden with fresh leaves, bramble or oak, and control humidity at 70 to 80 percent.", "For weaver ants, provide tall plants and humidity, and handle only with gloves because they bite and spray acid.", "Plan an emergency containment kit with tape, a moat and a freezer in case of escape."],
+      "drills": ["Practice the daily fungus garden routine on a small colony for 6 weeks.", "Run a containment drill: simulate an escape and secure the room in under 5 minutes."],
+      "mastery": "You keep a demanding species legally for 12 months with no escapes and a healthy, growing colony.",
+      "mistakes": ["Buying a species without a permit.", "Feeding fungus gardeners the wrong leaves.", "Treating an escape as minor."]
+    },
+    {
+      "id": "ant-community", "name": "Teaching and Contributing to Myrmecology", "tier": 5, "requires": ["specialist-species"], "hours": 30,
+      "summary": "Document your observations, share findings with the community and contribute to citizen science, mentoring new keepers.",
+      "steps": ["Log your colonies' growth, feeding and behaviour carefully in a public journal or forum so others can learn from them.", "Submit observations of wild ants to platforms such as iNaturalist and record species and location.", "Give a talk to a school, a club or an insect society, and show how to start a colony responsibly.", "Mentor a new keeper through their first queen and first six months."],
+      "drills": ["Publish 10 colony updates with photos, data and lessons learned.", "Mentor one beginner for 3 months with a fortnightly check in."],
+      "mastery": "You publish a documented colony case study and guide at least one beginner to a thriving colony.",
+      "mistakes": ["Sharing unverified species IDs as fact.", "Releasing non native ants into the wild.", "Hiding failures, which hides useful lessons."]
+    }
+  ]
+}

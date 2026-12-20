@@ -1,0 +1,174 @@
+{
+  "hobby": "genealogy",
+  "nodes": [
+    {
+      "id": "home-interviews", "name": "Home Sources & Family Interviews", "tier": 1, "requires": [], "hours": 4, "partyTrick": 10,
+      "summary": "Start with what your family already knows: documents in drawers, photos, Bibles and living relatives. Oral history disappears fast, so this comes first.",
+      "steps": ["Gather certificates, letters, photo backs, funeral cards and old family Bibles from your own home and close relatives, and photograph each one.", "Ask the eldest relatives for a recorded interview, with their permission, using open questions like 'Where did your parents grow up?'", "Write down names, dates and places exactly as told, and mark each as 'told by' with the speaker's name and the date.", "Scan or photograph every item at 300 dpi or higher and give files names like 1923-marriage-smith-jones.jpg."],
+      "drills": ["Interview one relative for 30 minutes and write a one-page summary of the people and places they mentioned.", "Collect and scan 15 home documents and name them all with the same convention."],
+      "mastery": "You hold a labelled folder of at least 15 scanned home sources and one recorded interview, each tagged with who supplied it and when.",
+      "mistakes": ["Starting online and never asking living relatives, who may be gone soon.", "Treating family stories as proven fact without a note that they are unverified.", "Writing on original photos or documents in ink.", "Not recording who told you what."]
+    },
+    {
+      "id": "pedigree-charts", "name": "Pedigree Charts & Family Group Sheets", "tier": 1, "requires": ["home-interviews"], "hours": 3,
+      "summary": "A pedigree chart maps your direct ancestors, and a family group sheet lists one couple and their children. Together they show you where the gaps are.",
+      "steps": ["Fill in a four-generation pedigree chart starting with yourself, using only what you can already document.", "Number ancestors with the Ahnentafel system: you are 1, your father 2, your mother 3, and so on, doubling each generation.", "Write a family group sheet for each couple with all known children, birth, marriage and death details.", "Mark every blank or guessed field in a different colour so gaps become your research to-do list."],
+      "drills": ["Complete a four-generation chart and list the five biggest gaps in priority order.", "Make three family group sheets for different couples, and number them using Ahnentafel."],
+      "mastery": "You can show a four-generation pedigree with every person numbered correctly and every gap clearly marked.",
+      "mistakes": ["Entering guesses as if they were facts.", "Giving married women only their married names.", "Mixing up Ahnentafel numbers between paternal and maternal lines.", "Skipping siblings, who often hold the clues."]
+    },
+    {
+      "id": "software-tree", "name": "Tree Software & Backups", "tier": 1, "requires": ["pedigree-charts"], "hours": 3,
+      "summary": "Choose a place to build your tree, either an online service or desktop software, and make sure your data is exportable and safe.",
+      "steps": ["Pick one platform to start: a subscription site, a free site like FamilySearch, or desktop software that stores data locally.", "Enter your pedigree, attaching each scan to the person and event it supports.", "Learn to export a GEDCOM file, the standard format for sharing trees between programs.", "Set a monthly backup of your GEDCOM and your scans to two places, such as a drive and cloud storage."],
+      "drills": ["Enter 20 people with sources attached and export a GEDCOM, then re-import it into a different program to test it.", "Set a calendar reminder and complete two backups in one month."],
+      "mastery": "You can export your tree as a GEDCOM, open it in a second program and find that all 20 people and their attachments survived.",
+      "mistakes": ["Keeping the only copy of your work on one website.", "Attaching other users' trees as if they were sources.", "Not saving original scans at full size.", "Merging records automatically on a hint."]
+    },
+    {
+      "id": "vital-records", "name": "Civil & Vital Records", "tier": 1, "requires": ["pedigree-charts"], "hours": 4,
+      "summary": "Birth, marriage and death records are the backbone of any tree. Each has different information, and knowing what each offers saves hours.",
+      "steps": ["Find out when civil registration began in the places your ancestors lived, since earlier events will not have certificates.", "Search an index first, then order or download the full certificate, which often names parents, witnesses and occupations.", "Compare the informant on a death certificate with the dead person, since the informant's knowledge of early life is often poor.", "Extract every detail from the record into a transcription before you interpret it."],
+      "drills": ["Locate a birth, a marriage and a death record for three different people and compare the details across them.", "Transcribe two certificates word for word, including spelling mistakes."],
+      "mastery": "You have obtained full certificates for a birth, marriage and death in your own family and can state what each record does and does not prove.",
+      "mistakes": ["Stopping at the index entry without the full record.", "Trusting a death certificate's birth details as primary evidence.", "Assuming civil registration existed everywhere at the same date.", "Ignoring witnesses, who are often relatives."]
+    },
+    {
+      "id": "census-research", "name": "Census Research", "tier": 1, "requires": ["vital-records"], "hours": 5, "partyTrick": 10,
+      "summary": "Censuses place whole households in one place at one moment, giving ages, birthplaces, occupations and neighbours every ten years or so.",
+      "steps": ["Find out which census years survive for your country and what each asked, since details like relationship to head were added later.", "Search for the most recent known ancestor first, then work backwards, matching the household to what you already know.", "Browse the actual page around your family to see neighbours, who are often in-laws or former neighbours from the old village.", "Record age, birthplace and occupation for each person and compare them across censuses."],
+      "drills": ["Follow one family through three consecutive censuses and build a table of how ages and birthplaces changed.", "Find two households where a name was badly transcribed by searching on first name and birth year only."],
+      "mastery": "You can trace one family across at least three censuses and explain every inconsistency in age or birthplace you find.",
+      "mistakes": ["Assuming the age given is accurate to the year.", "Taking the first name match without checking the household.", "Forgetting that census-takers wrote what they heard.", "Not recording the exact piece, folio and page."]
+    },
+    {
+      "id": "source-citation", "name": "Citing Sources & Evidence Quality", "tier": 2, "requires": ["software-tree", "census-research"], "hours": 5,
+      "summary": "A citation says where a fact came from, so you and others can find it again. Good citations separate original sources, derivatives and authored narratives.",
+      "steps": ["Learn the pattern for a citation: who created it, what it is, where it is held, and which item you used.", "Cite every fact in your software as you enter it, and attach an image of the source whenever possible.", "Label each source as original, derivative or authored, and each piece of information as primary, secondary or undetermined.", "Study the format in Evidence Explained and pick one style to use consistently."],
+      "drills": ["Go back and cite 20 existing facts in your tree, using one consistent format.", "Take five facts and label each source type and information quality."],
+      "mastery": "You can open any fact in your tree and a stranger could find its source in under five minutes from your citation alone.",
+      "mistakes": ["Citing the website instead of the record it hosts.", "Leaving citations for later and then forgetting them.", "Treating a printed family history as an original source.", "Using several citation formats in one tree."],
+      "resources": [{ "title": "Evidence Explained", "kind": "book", "by": "Elizabeth Shown Mills" }]
+    },
+    {
+      "id": "parish-church", "name": "Parish & Church Records", "tier": 2, "requires": ["vital-records"], "hours": 6,
+      "summary": "Before civil registration, baptisms, marriages and burials in church registers are often the only record of ordinary people.",
+      "steps": ["Identify the denomination and parish for your ancestor, using a map or a parish finder tool.", "Read baptism entries for sponsors and parents, marriage entries for banns and witnesses, and burial entries for ages.", "Learn the calendar in use: before 1752 in Britain the year began on 25 March, so dates early in the year need double-dating.", "Check bishop's transcripts or duplicate registers to fill gaps or compare against the original."],
+      "drills": ["Read six pages of a register and transcribe every entry for a single surname.", "Convert five dates from the old calendar and write both forms."],
+      "mastery": "You can locate a parish register, identify the right entries for a family and explain how any calendar change affects the dates.",
+      "mistakes": ["Assuming everyone belonged to the established church.", "Ignoring nonconformist or Catholic records.", "Reading baptism dates as birth dates.", "Missing boundary changes between parishes."]
+    },
+    {
+      "id": "search-techniques", "name": "Search Techniques & Name Variants", "tier": 2, "requires": ["census-research"], "hours": 5,
+      "summary": "Indexes are full of errors and spelling variations. Learning to search sideways finds the records that direct searches miss.",
+      "steps": ["List variants of each surname: phonetic, anglicised, abbreviated, and likely mis-transcriptions like Smyth and Smith.", "Use wildcards and Soundex or similar phonetic search, then narrow by birth year, place and a relative's name.", "Search for the whole family together, using a distinctive child's name to locate a lost household.", "Keep a research log of every search you made, including those that found nothing."],
+      "drills": ["Find a 'missing' ancestor in one census by searching only on a spouse or child.", "Build a variant list of 10 spellings for a surname, and test each one in an index."],
+      "mastery": "You have found at least two ancestors who appeared lost by using name variants, wildcards or relatives, and logged every search.",
+      "mistakes": ["Searching only with the exact spelling you know.", "Not recording negative searches, so you repeat them.", "Over-filtering with too many fields.", "Assuming a name wasn't changed after migration."]
+    },
+    {
+      "id": "military-records", "name": "Military & Service Records", "tier": 2, "requires": ["census-research"], "hours": 6,
+      "summary": "Service records, pension files and draft registrations hold descriptions, birthplaces and family details that no other record has.",
+      "steps": ["Work out which wars your ancestors' ages fit, and find the draft or enlistment registers for that period.", "Search the national archive or the relevant national service for the service file, medal index or pension application.", "Pension files can run to many pages of affidavits from neighbours and relatives, so request the full file.", "Learn unit structures and abbreviations so you can read the record and place the man in a battalion."],
+      "drills": ["Identify one ancestor of fighting age in each of two wars and note which records could exist.", "Read a full service file and list every personal detail it reveals."],
+      "mastery": "You have located a service or pension file for one ancestor and used it to confirm or correct a birth, residence or family detail.",
+      "mistakes": ["Assuming records were destroyed because the index is empty.", "Confusing men with the same name in the same unit.", "Skipping widow's pension files.", "Ignoring regimental histories that explain the context."]
+    },
+    {
+      "id": "immigration-migration", "name": "Immigration & Migration Records", "tier": 2, "requires": ["search-techniques"], "hours": 6,
+      "summary": "Passenger lists, naturalisation papers and border crossings link your family across the ocean, and often name the exact home village.",
+      "steps": ["Use census answers on immigration year and naturalisation to estimate when your ancestor arrived.", "Search passenger lists, then check the ship's manifest image for last residence and the person they were joining.", "Look for naturalisation declarations and petitions, which often list the original home town and arrival port.", "Trace chain migration by looking at neighbours and relatives who came before or after."],
+      "drills": ["Find the manifest for one immigrant ancestor and extract the home town, relatives and destination.", "Map one family's route from home village to final settlement."],
+      "mastery": "You can name the exact town of origin for one immigrant ancestor, backed by at least two independent records.",
+      "mistakes": ["Believing the myth that names were changed at Ellis Island.", "Taking the first ship match without checking age and family.", "Skipping the second page of a manifest.", "Overlooking the earlier declaration of intent."]
+    },
+    {
+      "id": "land-probate", "name": "Wills, Probate & Land Records", "tier": 3, "requires": ["parish-church", "source-citation"], "hours": 8,
+      "summary": "Wills, inventories and deeds show relationships, property, status and even handwriting, and often name relatives no other record does.",
+      "steps": ["Search probate indexes for the right court and period, since procedures varied by place and year.", "Read the will for named heirs, in-laws and 'my eldest son' clues, then check witnesses and executors for further kin.", "Use deeds and land grants to follow a person between places and to identify neighbours and sureties.", "Transcribe the will in full, preserving spelling and punctuation, before you interpret it."],
+      "drills": ["Transcribe one will and build a table of every person named with their stated relationship.", "Use a deed index to place one ancestor on a map in two different years."],
+      "mastery": "You have transcribed a will or deed and used it to prove or disprove a relationship in your tree, with a full citation.",
+      "mistakes": ["Assuming a will exists for every ancestor.", "Missing that 'son' can mean son-in-law in older usage.", "Reading only the abstract and not the full document.", "Ignoring intestate administrations."]
+    },
+    {
+      "id": "paleography", "name": "Reading Old Handwriting & Languages", "tier": 3, "requires": ["parish-church"], "hours": 10,
+      "summary": "Older records use unfamiliar scripts, abbreviations and sometimes Latin or another language. Learning to read them unlocks the records that others skip.",
+      "steps": ["Study sample alphabets for the period, noting letters that look alike such as long s, secretary e and the thorn.", "Start with a record you already know the answer to, so you can check each letter against known names.", "Learn the key vocabulary: Latin terms like 'filius', 'uxor' and 'sepultus', or the equivalents in your ancestors' language.", "Transcribe a page letter by letter, mark uncertain words with brackets and compare with the copyist's habits on other pages."],
+      "drills": ["Transcribe one full page and mark every uncertain word, then check against another page by the same clerk.", "Build a glossary of 40 terms in the language of your ancestors' records."],
+      "mastery": "You can read and transcribe a full page of a pre-1800 register or a foreign-language record with fewer than five uncertain words.",
+      "mistakes": ["Guessing letters instead of comparing with the same clerk's other words.", "Relying only on machine transcription.", "Not learning the abbreviations first.", "Giving up after one hard page."]
+    },
+    {
+      "id": "dna-basics", "name": "DNA Testing Basics", "tier": 3, "requires": ["software-tree"], "hours": 8,
+      "summary": "Autosomal DNA tests find cousins on all lines, and the match list becomes a new source of leads. Understanding what the results do and do not say is key.",
+      "steps": ["Choose a testing company based on database size and your goals, and read the privacy and law enforcement policy before ordering.", "Understand centimorgans: the larger the shared amount, the closer the likely relationship, with ranges not exact answers.", "Link your tree to your results and review your closest matches first, looking for shared surnames and places.", "Learn the limits: ethnicity estimates are statistical and change as databases grow."],
+      "drills": ["Sort your top 20 matches by shared cM and identify the likely relationship range of each using a chart.", "Message three matches with a clear, short, polite question about shared ancestors."],
+      "mastery": "You can explain what shared centimorgans mean and identify the likely common ancestor couple for at least three of your DNA matches.",
+      "mistakes": ["Taking ethnicity percentages as precise facts.", "Sharing results without checking privacy settings.", "Expecting a match to answer messages quickly.", "Ignoring matches with small trees."]
+    },
+    {
+      "id": "cluster-research", "name": "Cluster Research & the FAN Club", "tier": 3, "requires": ["search-techniques", "land-probate"], "hours": 8,
+      "summary": "When direct evidence runs out, research the friends, associates and neighbours (the FAN club) around your ancestor. Their records often point to the answer.",
+      "steps": ["List everyone who appears with your ancestor in records: witnesses, sponsors, bondsmen, neighbours and fellow migrants.", "Research those people with the same care, noting repeated names and relationships.", "Map their land and residences to see whether the group moved together.", "Build a timeline for the cluster and look for shared origins or marriages between the families."],
+      "drills": ["Build a table of 10 associates of one ancestor, with the record type where each appears.", "Use a neighbour's record to solve one open question about your ancestor."],
+      "mastery": "You have solved one stuck question, such as a parentage or origin, through records of associates and can explain the reasoning.",
+      "mistakes": ["Researching only your direct ancestor.", "Dismissing a witness as irrelevant.", "Assuming same surname means related.", "Not mapping neighbours."]
+    },
+    {
+      "id": "dna-tools", "name": "Advanced DNA: Shared Matches & Clustering", "tier": 4, "requires": ["dna-basics", "cluster-research"], "hours": 12,
+      "summary": "Use shared matches, chromosome tools and clustering to separate your family lines and find the unknown ancestors that paper records cannot reach.",
+      "steps": ["Group matches by which of your four grandparents' lines they descend from, using known relatives as anchors.", "Use a clustering tool or spreadsheet to colour groups of matches who all match one another.", "Use a chromosome browser to compare segments and confirm that matches share the same segment, not just the same ancestor.", "Test hypotheses with the What Are the Odds tool or similar, and record the reasoning in a report."],
+      "drills": ["Cluster your top 100 matches into at least four groups and label each by likely ancestor line.", "Test one parentage hypothesis using the shared-cM tool and write a one-page summary."],
+      "mastery": "You have separated your matches into the four grandparent lines and used the clusters to name at least one ancestor not previously in your tree.",
+      "mistakes": ["Treating small matches below 20 cM as reliable.", "Ignoring endogamy, which inflates shared amounts.", "Not testing a parent or grandparent for clearer phasing.", "Drawing conclusions from one match."]
+    },
+    {
+      "id": "genealogical-proof", "name": "Genealogical Proof Standard", "tier": 4, "requires": ["source-citation", "cluster-research"], "hours": 12,
+      "summary": "The Genealogical Proof Standard has five elements that turn a guess into a proven conclusion, even when no single record states the answer.",
+      "steps": ["Complete a reasonably exhaustive search of all relevant records for a single question.", "Cite every source and analyse every piece of information for reliability and independence.", "Resolve every conflict between sources, and explain the reasoning behind your choice.", "Write a soundly reasoned conclusion, which tests the argument against all the evidence."],
+      "drills": ["Write a proof summary of 500 words for one parent-child link, with all five elements.", "Find two conflicting records and write how you resolved the conflict."],
+      "mastery": "You can write a proof argument for a difficult relationship that a peer would accept as meeting all five elements of the standard.",
+      "mistakes": ["Counting a majority of records as proof when they all copy one source.", "Ignoring a record that disagrees.", "Stopping the search at the first plausible answer.", "Writing conclusions without the reasoning."]
+    },
+    {
+      "id": "brick-wall", "name": "Breaking Brick Walls", "tier": 4, "requires": ["genealogical-proof", "paleography"], "hours": 15,
+      "summary": "A brick wall is a question that the obvious records cannot answer. Solving one takes a plan, new record types and fresh eyes.",
+      "steps": ["State the problem as a single clear question and list everything known, with citations, on one page.", "List every record type that might exist for the person and place, including those you have never used, such as tax lists or newspapers.", "Check original images for every indexed record, since the index may have left out a crucial detail.", "Ask for feedback in a society or forum with your summary, and be ready to share the evidence."],
+      "drills": ["Write a one-page problem statement for your toughest ancestor and list 10 record types not yet searched.", "Re-examine three original images that you previously only read in an index."],
+      "mastery": "You have solved or substantially advanced one long-standing brick wall, and recorded the steps that led to it.",
+      "mistakes": ["Searching the same indexes again and expecting a different result.", "Assuming records don't exist for the place.", "Ignoring newspapers and local histories.", "Not asking for help."]
+    },
+    {
+      "id": "ethics-privacy", "name": "Ethics, Privacy & Sharing", "tier": 4, "requires": ["dna-tools"], "hours": 6,
+      "summary": "Family history involves living people, adoption, hidden parentage and unexpected DNA results. Handling that responsibly matters as much as the research.",
+      "steps": ["Hide or limit details of living people in any tree you publish or share online.", "Learn to handle an unexpected result, such as a half sibling or an unknown parent, with care and without pressure on the other person.", "Get permission before posting photos, letters or stories that belong to relatives.", "Credit your sources and collaborators when you share, and correct errors you find in your own published work."],
+      "drills": ["Audit your published tree and mark every living person as private, then check as a stranger would see it.", "Write a short, kind first message you would send to a new close DNA match."],
+      "mastery": "You can show that your public tree hides every living person, and you have a written approach for sharing sensitive findings.",
+      "mistakes": ["Publishing details of living relatives.", "Revealing a parentage discovery to a third party first.", "Copying someone's work without credit.", "Treating adoption records as free to share."]
+    },
+    {
+      "id": "write-family-history", "name": "Writing the Family History", "tier": 4, "requires": ["genealogical-proof", "ethics-privacy"], "hours": 20,
+      "summary": "Turn your research into a readable narrative that your family will actually read, with sources, photos and context in a form that lasts.",
+      "steps": ["Choose a structure, such as a single couple, a surname line or a descendant report, and outline chapters or profiles.", "Add historical context for each person, such as wars, epidemics and migrations, so the reader sees their world.", "Include footnotes, a source list and an index of names so the work is useful to later researchers.", "Print and bind copies, and deposit one in a library or archive, along with a digital version."],
+      "drills": ["Write a 1,000-word profile of one ancestor with at least five footnoted facts and historical context.", "Lay out a 20-page family booklet with photos and captions, then proofread it twice."],
+      "mastery": "You have produced a bound or PDF family history of at least 20 pages with footnotes and deposited a copy where relatives can reach it.",
+      "mistakes": ["Listing names and dates without stories.", "Leaving out sources.", "Inventing dialogue as fact.", "Printing without a proofread."]
+    },
+    {
+      "id": "professional-standards", "name": "Professional Research & Credentials", "tier": 5, "requires": ["brick-wall", "write-family-history"], "hours": 40,
+      "summary": "Take your skills to a professional level: research for clients, write reports to a recognised standard and earn a credential.",
+      "steps": ["Study the code of ethics and standards of a professional body such as the Board for Certification of Genealogists or the Association of Professional Genealogists.", "Complete a client-style project: a research plan, a log, and a report with conclusions and recommendations.", "Prepare a portfolio with a kinship determination, a research report and a case study, following the body's published guidelines.", "Seek peer review of the portfolio, and continue your education with institutes, conferences and courses."],
+      "drills": ["Write a full 10-page research report for a mock client, with plan, log, findings and next steps.", "Review a colleague's report using the standards and write a one-page critique."],
+      "mastery": "You have submitted a portfolio for credentialing or completed three client reports that a peer reviewer rated as meeting professional standards.",
+      "mistakes": ["Charging before you have proven your methods.", "Promising results to clients.", "Skipping the research log.", "Not carrying insurance or a contract."]
+    },
+    {
+      "id": "teach-genealogy", "name": "Teaching & Leading a Society", "tier": 5, "requires": ["professional-standards", "dna-tools"], "hours": 30,
+      "summary": "Pass on what you know by speaking, mentoring and contributing to a society, indexing project or local archive.",
+      "steps": ["Prepare a 45-minute talk on one technique, such as census research or DNA clustering, with handouts and worked examples.", "Present it to a local society or library, and ask for written feedback.", "Mentor a beginner through their first tree, reviewing their citations and conclusions.", "Contribute to a volunteer project such as transcribing a register, indexing records or cleaning a cemetery survey."],
+      "drills": ["Deliver one talk to at least 10 people and collect feedback on a short form.", "Help one beginner solve their first brick wall and note what you taught."],
+      "mastery": "You have given at least two public talks and mentored at least one beginner to a properly cited four-generation tree.",
+      "mistakes": ["Packing too much into one talk.", "Giving answers rather than teaching the method.", "Sharing a student's private data.", "Never updating your own methods."]
+    }
+  ]
+}

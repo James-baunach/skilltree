@@ -1,0 +1,149 @@
+{
+  "hobby": "foraging",
+  "nodes": [
+    {
+      "id": "forage-law-ethics", "name": "Laws, Land and Ethics", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Before picking anything, know who owns the land and what you may take. Ethical harvesting keeps wild populations healthy.",
+      "steps": ["Check local rules: parks, nature reserves and private land often ban or limit picking, and some plants are legally protected.", "Get permission from landowners and carry any required permit.", "Follow the rule of taking no more than about a tenth of a patch.", "Never uproot a plant when leaves or fruit will do."],
+      "drills": ["Look up the foraging rules for three local sites and write down what is allowed.", "Visit a patch and estimate how much you could take at 10 percent."],
+      "mastery": "You can state the legal status of foraging at your three nearest sites and the amount you would take from a patch.",
+      "mistakes": ["Assuming public land means free picking.", "Stripping a plant bare.", "Harvesting rare or protected species.", "Foraging next to roads or sprayed fields."]
+    },
+    {
+      "id": "safety-rules-id", "name": "The Safety Rules of ID", "tier": 1, "requires": [], "hours": 2,
+      "summary": "A strict identification routine is the main defence against poisoning. Make certainty a habit from day one.",
+      "steps": ["Use at least two good field guides for your region and cross check every plant.", "Check leaves, stems, flowers, fruit, smell and habitat, not one feature.", "Learn the deadly lookalikes for every plant before you eat it.", "Eat a tiny test portion first and keep a sample if you are unsure."],
+      "drills": ["Identify five common plants using two sources and list one lookalike for each.", "Photograph every part of a plant and write a full ID description."],
+      "mastery": "You can identify five common edible plants and name a dangerous lookalike and distinguishing feature for each.",
+      "mistakes": ["Relying on a single app result.", "Trusting a plant that looks similar.", "Eating a plant because an animal did.", "Skipping the lookalike check."]
+    },
+    {
+      "id": "plant-anatomy", "name": "Plant Anatomy and Keys", "tier": 1, "requires": ["safety-rules-id"], "hours": 3,
+      "summary": "Plant ID depends on vocabulary. Knowing leaf arrangement, margins and flower parts makes field guides usable.",
+      "steps": ["Learn leaf arrangements: alternate, opposite and whorled.", "Learn leaf shapes, margins and compound versus simple leaves.", "Learn flower parts and count petals.", "Use a dichotomous key on three plants."],
+      "drills": ["Describe ten leaves by arrangement, shape and margin.", "Work through a key for five plants in your garden."],
+      "mastery": "You can use a key to identify a plant to family or genus level and describe ten leaves using the right terms.",
+      "mistakes": ["Confusing opposite and alternate leaves.", "Counting petals on damaged flowers.", "Skipping the stem and root.", "Ignoring plant habitat."]
+    },
+    {
+      "id": "easy-greens", "name": "First Safe Plants", "tier": 1, "requires": ["plant-anatomy", "forage-law-ethics"], "hours": 4,
+      "summary": "Start with a few very recognisable plants with no dangerous lookalikes, such as dandelion, blackberry and nettle.",
+      "steps": ["Learn dandelion, plantain, nettle, blackberry and wild garlic with their distinct features.", "Harvest from clean, unsprayed ground away from dog walking areas.", "Wash thoroughly and cook or prepare per plant.", "Wear gloves for nettle."],
+      "drills": ["Collect and prepare a nettle soup or dandelion salad.", "Find and pick one handful of blackberries and record the location."],
+      "mastery": "You can find, identify and cook three beginner plants without help and explain why their lookalikes are not an issue.",
+      "mistakes": ["Picking near roads.", "Not washing greens before cooking or eating.", "Eating raw plants that need cooking.", "Confusing wild garlic with lily of the valley."]
+    },
+    {
+      "id": "seasonal-calendar", "name": "The Seasonal Calendar", "tier": 1, "requires": ["easy-greens"], "hours": 3,
+      "summary": "Foraging follows the year. A calendar helps you plan where and when to look.",
+      "steps": ["Record what is in season each month in your area.", "Note growth stage, flowering time and fruiting time.", "Revisit the same patches each month.", "Log weather and observations in a notebook."],
+      "drills": ["Visit one patch monthly for six months and log changes.", "Create a table of 12 plants and their harvest months."],
+      "mastery": "You can list the harvest month, habitat and part used for 12 local plants without notes.",
+      "mistakes": ["Missing the narrow harvest window.", "Not noting locations.", "Skipping the winter months.", "Relying on memory instead of notes."]
+    },
+    {
+      "id": "spring-greens", "name": "Spring Greens and Shoots", "tier": 2, "requires": ["seasonal-calendar"], "hours": 4,
+      "summary": "Young shoots, leaves and flowers are best in spring. Many have strict timing.",
+      "steps": ["Learn chickweed, sorrel, ramps, hawthorn leaves and elderflower.", "Harvest only young, tender growth.", "Check the lookalike list for each, for example lily of the valley for ramps.", "Cook or preserve soon after picking."],
+      "drills": ["Make elderflower cordial from 20 heads.", "Cook a spring pesto from wild garlic."],
+      "mastery": "You can identify and use five spring plants and name the deadly lookalike for each.",
+      "mistakes": ["Picking too late, when bitter.", "Mixing up arum with wild garlic.", "Taking too many flower heads.", "Storing wet leaves."]
+    },
+    {
+      "id": "berries-fruit", "name": "Berries and Wild Fruit", "tier": 2, "requires": ["seasonal-calendar"], "hours": 4,
+      "summary": "Wild fruit is rewarding, but many berries are poisonous. Know the whole fruit and plant.",
+      "steps": ["Learn blackberry, raspberry, elderberry, sloe, rosehip and crab apple.", "Check leaves and thorns as well as the fruit.", "Cook elderberries and rosehips, since raw they cause upset.", "Remove rosehip hairs."],
+      "drills": ["Pick two kilos of blackberries and make jam.", "Make a rosehip syrup, straining twice to remove hairs."],
+      "mastery": "You can identify six wild fruits and process them safely into jam, syrup or juice.",
+      "mistakes": ["Eating unfamiliar red berries.", "Eating raw elderberries.", "Picking from low spots near traffic or dogs.", "Missing toxic lookalikes."]
+    },
+    {
+      "id": "nuts-seeds", "name": "Nuts and Seeds", "tier": 2, "requires": ["seasonal-calendar"], "hours": 4,
+      "summary": "Autumn nuts are calorie rich and storable. They need correct ID and processing.",
+      "steps": ["Learn hazel, sweet chestnut, walnut and acorn trees by bark, leaf and nut.", "Gather only fallen nuts and discard ones with holes.", "Dry before storing.", "Leach acorn tannins with cold water until bitterness goes."],
+      "drills": ["Gather and roast 500 g of chestnuts.", "Leach a batch of acorns and bake with the flour."],
+      "mastery": "You can identify four nut trees and process acorns into edible flour.",
+      "mistakes": ["Confusing horse chestnuts with sweet chestnuts.", "Skipping tannin leaching.", "Storing nuts damp.", "Taking everything from one tree."]
+    },
+    {
+      "id": "wild-herbs-flavours", "name": "Wild Herbs and Flavourings", "tier": 2, "requires": ["easy-greens"], "hours": 3,
+      "summary": "Wild herbs add strong flavour to everyday cooking. Learn a few that are easy to ID and use sparingly.",
+      "steps": ["Learn wild garlic, ground elder, wood sorrel and wild mint by leaf and smell.", "Crush a leaf to check the scent before picking, since smell confirms many herbs.", "Dry or infuse herbs in oil, vinegar or salt.", "Use small amounts and taste as you go."],
+      "drills": ["Make a wild herb salt from three herbs and let it dry for a week.", "Cook one meal using two foraged herbs as the main flavour."],
+      "mastery": "You can identify four wild herbs by sight and smell and use them in a cooked dish.",
+      "mistakes": ["Using too much of a strong herb.", "Relying on smell alone to confirm an ID.", "Picking from dog walking paths.", "Drying herbs in damp conditions."]
+    },
+    {
+      "id": "roots-tubers", "name": "Roots and Tubers", "tier": 3, "requires": ["spring-greens", "berries-fruit"], "hours": 4,
+      "summary": "Digging roots is legally and ecologically sensitive. It needs certain ID, since many roots look alike.",
+      "steps": ["Check local law first, since uprooting is often restricted.", "Learn burdock and wild carrot, and the deadly hemlock lookalike.", "Dig only from abundant stands, with permission.", "Peel, cook and test a small portion first."],
+      "drills": ["Identify wild carrot from poison hemlock using five features.", "Harvest and cook one burdock root."],
+      "mastery": "You can name five features that separate wild carrot from hemlock and process one root safely.",
+      "mistakes": ["Digging protected plants.", "Eating a root you cannot ID in leaf.", "Skipping the cooking step.", "Not filling the hole."]
+    },
+    {
+      "id": "tree-sap-bark", "name": "Tree Products and Teas", "tier": 3, "requires": ["nuts-seeds", "spring-greens"], "hours": 3,
+      "summary": "Pine needles, birch sap and conifer tips make drinks and flavours. Some species are toxic, so check them.",
+      "steps": ["Identify spruce, pine and birch and rule out yew.", "Tap birch sap only in early spring and plug the hole.", "Make needle tea from spruce or pine in hot, not boiling, water.", "Avoid pregnancy risks and note allergies."],
+      "drills": ["Make spruce tip syrup with 1 cup tips per cup sugar.", "Collect birch sap over 24 hours and record volume."],
+      "mastery": "You can safely identify a conifer and prepare a tea or syrup, naming the toxic species to avoid.",
+      "mistakes": ["Confusing yew with spruce.", "Over tapping birch.", "Boiling needles.", "Not sealing the tap hole."]
+    },
+    {
+      "id": "wild-mushrooms-intro", "name": "Mushroom Awareness", "tier": 3, "requires": ["safety-rules-id", "seasonal-calendar"], "hours": 4,
+      "summary": "Mushrooms are the highest risk in foraging. At this tier you learn the basics and when to bring an expert.",
+      "steps": ["Join a local mycological society foray.", "Learn spore print making and gill, cap and stem features.", "Study deadly species such as death cap and destroying angel.", "Never eat a mushroom without expert confirmation."],
+      "drills": ["Make spore prints from five mushrooms.", "Attend two guided forays and record IDs."],
+      "mastery": "You can make a spore print, describe six features and name the deadliest local mushrooms.",
+      "mistakes": ["Eating based on an app.", "Ignoring the base volva.", "Mixing finds in one basket.", "Trusting folk tests."]
+    },
+    {
+      "id": "preserving-harvest", "name": "Preserving the Harvest", "tier": 3, "requires": ["berries-fruit", "nuts-seeds"], "hours": 5,
+      "summary": "Drying, freezing, jamming and fermenting stretch a short season across the year.",
+      "steps": ["Dry herbs in a warm, airy place or a dehydrator at 40 C.", "Make jam with proper jar sterilisation and set tests.", "Freeze berries on a tray, then bag them.", "Ferment greens in a 2 percent brine."],
+      "drills": ["Make three preserves from one season's harvest.", "Ferment a wild garlic brine for 10 days and taste."],
+      "mastery": "You can preserve three wild foods safely using different methods, with no mould and stable seals.",
+      "mistakes": ["Skipping sterilising jars.", "Not salting brines properly.", "Drying too hot.", "Not labelling dates."]
+    },
+    {
+      "id": "habitat-reading", "name": "Reading Habitat", "tier": 4, "requires": ["roots-tubers", "tree-sap-bark"], "hours": 8,
+      "summary": "Experts predict where plants grow by soil, light, water and neighbours. This saves time and improves safety.",
+      "steps": ["Learn indicator plants for soil pH and moisture, such as nettle for rich nitrogen soil and heather for acid ground.", "Map patches by aspect, shade, slope and nearby trees, noting south-facing banks fruit first.", "Find new sites by habitat matching, using geology and land-use maps to rule in or out wet meadow, woodland edge and hedgerow.", "Record GPS pins and growth each year, and check each site for contamination from runoff, dumping or spraying."],
+      "drills": ["Predict and find three plants in a new site using habitat only, then check your hits against a field guide.", "Map ten patches on a phone map and revisit each in every season, logging yield each time."],
+      "mastery": "You can enter an unfamiliar site, predict which five edible species you will find, and find at least four.",
+      "mistakes": ["Ignoring soil type and moisture when searching.", "Not recording locations, so good patches are lost.", "Overharvesting known patches year after year.", "Skipping contamination checks near roads and farmland."]
+    },
+    {
+      "id": "wild-cooking", "name": "Wild Food Cooking", "tier": 4, "requires": ["preserving-harvest"], "hours": 8,
+      "summary": "Cooking with wild plants means working with bitterness, texture and seasonality. Skilled balance matters.",
+      "steps": ["Blanch bitter greens for 1 to 2 minutes in salted water and balance with fat, salt and acid.", "Pair strong wild flavours with simple bases such as potato, eggs, butter, rice or good bread.", "Build a three course meal from foraged ingredients, planning for contrast of texture and temperature.", "Keep notes on quantities and tasting adjustments so each recipe can be repeated and improved."],
+      "drills": ["Cook a three course meal with at least five wild ingredients and note what worked.", "Create a recipe using only plants you foraged that week, with no more than five ingredients bought."],
+      "mastery": "You can cook a three course wild meal for four with all main flavours from foraged ingredients.",
+      "mistakes": ["Overwhelming dishes with strong herbs.", "Not blanching bitter greens first.", "Overcomplicating recipes and hiding the wild flavour.", "Using too much of one plant in one meal."]
+    },
+    {
+      "id": "medicinal-awareness", "name": "Toxic Plants and Look-alikes", "tier": 4, "requires": ["habitat-reading"], "hours": 8,
+      "summary": "Experts know the dangerous plants as well as the safe ones. Studying poisons builds real safety.",
+      "steps": ["Study the toxic plants in your area: hemlock, foxglove, monkshood, deadly nightshade and lords-and-ladies.", "Learn the symptoms of each poisoning and the number to call, and never induce vomiting without advice.", "Create a side by side photo guide for each edible and its lookalike, marking the one diagnostic feature.", "Save your local poison control number in your phone and carry a sample and photo of anything you ate."],
+      "drills": ["Create a lookalike chart for ten edible plants with a diagnostic feature for each pair.", "Quiz a friend on 20 toxic and edible pairs from photos until you score 100 percent."],
+      "mastery": "You can distinguish ten edible and lookalike pairs with 100 percent accuracy on photos and in the field.",
+      "mistakes": ["Treating lookalikes as a minor issue.", "Handling toxic plants without gloves.", "Not knowing the poison control number.", "Overlooking risks to children and pets."]
+    },
+    {
+      "id": "regional-expertise", "name": "Regional Expertise", "tier": 5, "requires": ["habitat-reading", "wild-cooking", "medicinal-awareness"], "hours": 10,
+      "summary": "Master foragers know a region deeply and use it sustainably. They track populations over years.",
+      "steps": ["Learn 80 or more edible species across all seasons, including their parts, lookalikes and harvest windows.", "Track patch health with annual notes, counts and photos, and rest any patch that shows decline.", "Cultivate or reseed where it is allowed, such as scattering seed from mature wild garlic.", "Hold a clear, personal ethics code covering quantities, rare species and shared sites."],
+      "drills": ["Identify 80 plants in the field across a year, logging each with date and photo.", "Monitor three patches and record yields and health every month for a full year."],
+      "mastery": "You can identify 80 local species and show multi year notes of sustainable harvest.",
+      "mistakes": ["Not recording yields, so decline goes unnoticed.", "Overharvesting favourite spots.", "Mixing up similar species late in the season.", "Ignoring regrowth cycles and taking too soon."]
+    },
+    {
+      "id": "teach-foraging", "name": "Leading a Foraging Walk", "tier": 5, "requires": ["regional-expertise"], "hours": 8, "partyTrick": 30,
+      "summary": "Teaching others to forage safely multiplies your impact and tests your understanding.",
+      "steps": ["Plan a route that passes safe, easy plants and avoids any protected or sensitive habitat.", "Open with safety and law rules, and cover liability, allergies and first aid.", "Show full ID using multiple features and lookalikes, passing samples around before anyone tastes.", "Never let participants eat unconfirmed plants, and have a rule that nothing is eaten until you say so."],
+      "drills": ["Lead a two hour walk for six people and cover ten plants, with a lookalike for each.", "Write a one page handout with photos and lookalikes and test it with a first time participant."],
+      "mastery": "You can lead a safe two hour walk with ten plants identified and no unconfirmed eating.",
+      "mistakes": ["Rushing through species so nobody retains them.", "Letting people taste before ID is confirmed.", "Teaching rare or protected plants.", "Skipping the law and safety briefing."]
+    }
+  ]
+}

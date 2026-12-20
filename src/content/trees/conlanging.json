@@ -1,0 +1,112 @@
+{
+  "hobby": "conlanging",
+  "nodes": [
+    {
+      "id": "language-goals", "name": "Set Your Language's Purpose", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Decide what kind of language you are building and why, because an artlang for a fictional people needs different choices than an auxlang for travellers.",
+      "steps": ["Pick a purpose: artlang for a fictional culture, auxlang for easy communication, engelang for a logic experiment, or a personal cipher-like language.", "Write a one-page brief naming the speakers, their land, their climate and their neighbours.", "Choose a natural language family you like as a loose model, such as Finnic, Bantu or Romance.", "Start a notebook or spreadsheet with sections for sounds, grammar, words and history."],
+      "drills": ["Write three different one-paragraph briefs for three imaginary peoples, then pick the one you most want to speak.", "List ten features of your native language you would change or drop, and why."],
+      "mastery": "You can state your language's purpose, speakers and model family in three sentences and show a notebook with the four sections started.",
+      "mistakes": ["Starting with a huge vocabulary before any sounds or grammar exist.", "Copying English grammar with new words and calling it a language.", "Skipping the speakers, so nothing in the language has a reason to exist."]
+    },
+    {
+      "id": "phonology-basics", "name": "Sound Inventory", "tier": 1, "requires": ["language-goals"], "hours": 3, "partyTrick": 5,
+      "summary": "Choose the consonants and vowels your language uses. A sound inventory gives the language its distinctive flavour before a single word exists.",
+      "steps": ["Open an IPA chart and pick 12 to 22 consonants, mixing stops, fricatives, nasals and at least one liquid.", "Choose a vowel set, for example a five-vowel system like Spanish or a seven-vowel one with length contrasts.", "Say every sound aloud and drop any you cannot produce comfortably in a stream of speech.", "Record yourself reading the sounds in a list and compare against a reference recording of a real language."],
+      "drills": ["Build three different inventories in 15 minutes each and compare how each feels aloud.", "Read your inventory in the IPA ten times until each symbol is automatic."],
+      "mastery": "You can write your full consonant and vowel charts in IPA from memory and pronounce every sound without hesitation.",
+      "mistakes": ["Choosing sounds because they look exotic rather than because you can say them.", "Making the inventory far larger than any natural language needs.", "Forgetting to decide whether sounds like aspirated stops matter."]
+    },
+    {
+      "id": "phonotactics", "name": "Syllable Shapes and Stress", "tier": 1, "requires": ["phonology-basics"], "hours": 3,
+      "summary": "Decide which sounds can sit together in a syllable and where stress falls. This gives words a recognisable rhythm and shape.",
+      "steps": ["Pick a maximum syllable pattern such as CV, CVC or CCVC, written with C for consonant and V for vowel.", "List which consonant clusters are allowed at the start and end of syllables.", "Set a stress rule, for example always on the first syllable or on the penultimate one.", "Generate 30 sample words by hand and cross out any that feel awkward."],
+      "drills": ["Write 20 words that fit your pattern and read them aloud at speed.", "Change one rule, such as banning final clusters, and see how 10 words change."],
+      "mastery": "You can write a short syllable-structure rule set and produce 20 well-formed words that a friend can read aloud consistently.",
+      "mistakes": ["Allowing every cluster, which makes words unpronounceable.", "Leaving stress undecided so every word sounds different each time.", "Ignoring how sounds change at syllable boundaries."]
+    },
+    {
+      "id": "romanization", "name": "Romanization and Spelling", "tier": 1, "requires": ["phonotactics"], "hours": 2,
+      "summary": "Create a consistent way to write your language with the Latin alphabet before any custom script exists. It makes every later example readable.",
+      "steps": ["Map each sound to one letter or digraph, using diacritics only if you can type them.", "Avoid letters that carry strong English habits unless you want that effect.", "Write a pronunciation key table with example words.", "Spell 20 sample words and check each can be read back to the original IPA."],
+      "drills": ["Transcribe 25 words from IPA to your spelling and back with no ambiguity.", "Ask someone to read five of your words cold and fix the rules where they stumble."],
+      "mastery": "A friend reads 10 unseen words in your spelling and pronounces at least 8 correctly using only your key.",
+      "mistakes": ["Using one letter for two sounds.", "Choosing spellings that depend on English quirks.", "Changing the spelling halfway and leaving old notes inconsistent."]
+    },
+    {
+      "id": "word-formation", "name": "Building a Vocabulary", "tier": 2, "requires": ["romanization"], "hours": 8, "partyTrick": 10,
+      "summary": "Create your first 200 words from a core list, using roots and compounding so the lexicon feels organised instead of random.",
+      "steps": ["Take the Swadesh 100 or 207 list as your starting set of meanings.", "Generate roots from your phonotactics, then check no two common words sound alike.", "Build derived words with affixes and compounds, such as 'water-house' for a well.", "Track every word in a spreadsheet with part of speech, meaning and notes on etymology."],
+      "drills": ["Coin 20 words per session for 10 sessions and review them aloud at the end of each.", "Create five compounds and five derived words from your roots, explaining each in a sentence."],
+      "mastery": "You hold a spreadsheet of 200 distinct words, each with a gloss, part of speech and no unintended homophones.",
+      "mistakes": ["Making every word a fresh root with no derivation.", "Creating near-identical words for opposites like 'big' and 'small'.", "Not recording words immediately, so they are forgotten."]
+    },
+    {
+      "id": "morphology", "name": "Morphology and Word Types", "tier": 2, "requires": ["word-formation"], "hours": 8,
+      "summary": "Decide how words change to show number, tense, case or person. This is the heart of how your grammar feels, from isolating to heavily agglutinative.",
+      "steps": ["Choose a morphological type: isolating like Mandarin, agglutinative like Turkish or fusional like Latin.", "Design noun marking for number and at least one case or role marker.", "Design verb marking for tense, aspect and person, keeping the system consistent.", "Write full paradigm tables for one regular noun and one regular verb."],
+      "drills": ["Fill a complete paradigm table for three nouns and three verbs without notes.", "Add one irregular verb with a short history explaining why it is irregular."],
+      "mastery": "You can inflect any word in your lexicon on request using your tables, with zero contradictions in a test of 20 forms.",
+      "mistakes": ["Adding every grammatical category at once.", "Making all forms irregular because it feels natural.", "Mixing two morphology types without a reason."]
+    },
+    {
+      "id": "syntax-word-order", "name": "Syntax and Word Order", "tier": 2, "requires": ["morphology"], "hours": 8,
+      "summary": "Fix how words combine into sentences: basic word order, questions, negation and modifiers. It makes your language usable rather than a list of words.",
+      "steps": ["Pick a basic order such as SOV, SVO or VSO and note whether adjectives come before or after nouns.", "Decide whether you use prepositions or postpositions and keep them consistent.", "Design yes-no questions, content questions and negation patterns.", "Write 30 example sentences with a word-by-word gloss line and a free translation."],
+      "drills": ["Translate 20 simple English sentences with interlinear glossing.", "Write ten sentences with relative clauses and check the order rules hold."],
+      "mastery": "You can translate 15 new sentences, including a question and a negative, with an interlinear gloss that follows your documented grammar.",
+      "mistakes": ["Copying English word order without noticing.", "Forgetting that order interacts with case marking.", "Leaving relative clauses until they are impossible to fit in."]
+    },
+    {
+      "id": "grammar-reference", "name": "Write a Reference Grammar", "tier": 3, "requires": ["syntax-word-order"], "hours": 15,
+      "summary": "Assemble everything into a structured reference document, the way linguists describe real languages. Writing it exposes every gap in your design.",
+      "steps": ["Outline chapters: phonology, morphology, syntax, numerals, pronouns and a short text.", "Write each chapter with tables, rules and at least three examples per rule.", "Use proper glossing conventions, following the Leipzig Glossing Rules.", "Ask a reader to follow your document and note where they get lost or find rules that clash."],
+      "drills": ["Write one grammar chapter per week for six weeks, finishing each with five tested examples.", "Run a consistency pass that checks every example against your tables."],
+      "mastery": "You hold a 20-plus page reference grammar in which a reader can produce 10 correct sentences using only the document.",
+      "mistakes": ["Describing rules without examples.", "Letting the grammar contradict the example sentences.", "Waiting until everything is perfect before writing anything down."],
+      "resources": [{ "title": "The Language Construction Kit", "kind": "book", "by": "Mark Rosenfelder" }, { "title": "Leipzig Glossing Rules", "kind": "site", "by": "Max Planck Institute for Evolutionary Anthropology" }]
+    },
+    {
+      "id": "writing-system", "name": "Design a Writing System", "tier": 3, "requires": ["romanization", "phonotactics"], "hours": 12,
+      "summary": "Create an original script, whether alphabet, abjad, abugida or syllabary, that suits your speakers' materials and history.",
+      "steps": ["Pick a type that fits your syllable structure, for example a syllabary for strict CV languages.", "Sketch 30 candidate glyphs and test how quickly they can be handwritten.", "Decide direction of writing, spacing and punctuation, and consider the tools your culture uses such as a chisel or brush.", "Turn your final glyphs into a font using a free tool like FontForge or Calligraphr."],
+      "drills": ["Write the same 50-word text in your script five times, timing each and smoothing slow strokes.", "Hand-copy a 100-character passage until your glyph shapes stay stable."],
+      "mastery": "You can write a 100-word text in your script by hand at a steady speed, and a friend can decode it with only your chart.",
+      "mistakes": ["Making glyphs so intricate they take ten seconds each.", "Designing a script before the sounds are settled.", "Giving similar sounds nearly identical glyphs."]
+    },
+    {
+      "id": "sound-change", "name": "Historical Sound Change", "tier": 3, "requires": ["word-formation", "morphology"], "hours": 12,
+      "summary": "Evolve your language from an ancestor using regular sound laws, as Latin became French and Spanish. This yields natural irregularities and dialects.",
+      "steps": ["Write a proto-language with a small lexicon and the rules of its sounds.", "Apply a set of ordered sound changes, such as intervocalic lenition or final vowel loss.", "Run a sound change applier like Lexurgy or sca2 on the word list.", "Compare daughter languages and note how changes created irregular verb forms."],
+      "drills": ["Apply 8 ordered changes to a 100-word list by hand, then verify with software.", "Create two dialects from one proto-language using different change sets and compare 20 cognates."],
+      "mastery": "You can derive a daughter language from a proto-language with at least 10 documented ordered sound changes and explain two resulting irregularities.",
+      "mistakes": ["Applying changes in the wrong order and getting impossible words.", "Making changes that affect only a few random words.", "Forgetting that analogy later smooths some irregularities."],
+      "resources": [{ "title": "Lexurgy", "kind": "tool", "by": "Lexurgy sound change applier" }]
+    },
+    {
+      "id": "texts-and-translation", "name": "Texts and Translation", "tier": 4, "requires": ["grammar-reference", "writing-system"], "hours": 20, "partyTrick": 20,
+      "summary": "Prove your language works by translating real passages, such as a fable, a song and a conversation, and finding what is missing.",
+      "steps": ["Translate Babel-17 or the first lines of the Universal Declaration of Human Rights into your language with a gloss.", "Write an original short story of 300 words directly in your language, not translated.", "Record yourself reading it aloud with natural rhythm and stress.", "Add every missing word or construction you invent to your lexicon and grammar immediately."],
+      "drills": ["Translate one new 50-word passage per week for eight weeks and log gaps found.", "Hold a five-minute spoken monologue in your language, then write down what you had to improvise."],
+      "mastery": "You publish a 300-word original text with gloss, translation and audio that follows your grammar with no unexplained exceptions.",
+      "mistakes": ["Translating word for word instead of using native constructions.", "Avoiding hard passages, so the language stays shallow.", "Not updating the grammar when you invent a new pattern."]
+    },
+    {
+      "id": "culture-and-idiom", "name": "Culture, Idiom and Naming", "tier": 4, "requires": ["texts-and-translation", "sound-change"], "hours": 15,
+      "summary": "Ground the language in a living culture with kinship terms, proverbs, honorifics, naming customs and place names that reveal history.",
+      "steps": ["Design a kinship system and a naming convention, such as patronymics or birth-order names.", "Write 20 proverbs that reflect the climate, food and beliefs of your speakers.", "Create place names whose roots show older layers of the language through sound change.", "Add registers such as formal and informal speech with distinct pronouns or endings."],
+      "drills": ["Write ten idioms with their literal and figurative meanings.", "Name 15 places on a hand-drawn map using layered historical roots."],
+      "mastery": "You can show a map and a proverb collection where a reader deduces two cultural facts about your speakers from the language alone.",
+      "mistakes": ["Giving the culture generic fantasy habits that do not match the language.", "Forgetting that idioms rarely translate literally.", "Making every register identical."]
+    },
+    {
+      "id": "community-and-teaching", "name": "Share and Teach Your Language", "tier": 5, "requires": ["culture-and-idiom", "grammar-reference"], "hours": 30, "partyTrick": 30,
+      "summary": "Reach mastery by getting others to learn and use your language, or by producing polished work such as a course, a film script or a published grammar.",
+      "steps": ["Write a beginner course of 10 lessons with vocabulary, exercises and audio.", "Share it on a community such as the Conlang subreddit, CONLANG-L or the Language Creation Society.", "Run a live lesson or a Discord conversation hour and gather feedback.", "Revise the language from real learner mistakes and publish the final grammar and dictionary."],
+      "drills": ["Teach three people a 20-minute starter lesson and note every point of confusion.", "Hold ten conversation sessions of 15 minutes each with one learner."],
+      "mastery": "At least two other people can hold a five-minute basic conversation in your language, and your published grammar and dictionary are complete.",
+      "mistakes": ["Keeping the language private so errors never surface.", "Changing rules constantly after learners have started.", "Treating learner mistakes as insults rather than feedback."],
+      "resources": [{ "title": "Language Creation Society", "kind": "site", "by": "Language Creation Society" }]
+    }
+  ]
+}

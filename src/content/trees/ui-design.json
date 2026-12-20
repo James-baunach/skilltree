@@ -1,0 +1,125 @@
+{
+  "hobby": "ui-design",
+  "nodes": [
+    {
+      "id": "design-tool-basics", "name": "Design Tool Basics", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Get comfortable in a tool such as Figma so frames, shapes, text and layers become second nature.",
+      "steps": ["Create a free Figma account and make a file with a mobile frame of 390 by 844 and a desktop frame of 1440 by 1024.", "Draw rectangles, ellipses and lines, then use align, distribute and the Shift modifier to place them exactly.", "Add text layers, change font, size and weight, and name every layer clearly so the file stays navigable.", "Learn the shortcuts for duplicate, group, frame and zoom, and use components for anything you copy twice."],
+      "drills": ["Recreate a simple login screen from an app you use, pixel by pixel, in under thirty minutes.", "Rename and organise every layer in a messy file, then time how quickly you can find the button text."],
+      "mastery": "You can rebuild a simple screen of at least ten elements in under thirty minutes with tidy layers and exact alignment.",
+      "mistakes": ["Leaving layers named Rectangle 47 so nobody can find anything.", "Nudging elements by eye instead of using alignment tools.", "Drawing everything fresh instead of reusing components."]
+    },
+    {
+      "id": "visual-hierarchy", "name": "Visual Hierarchy and Layout", "tier": 1, "requires": ["design-tool-basics"], "hours": 8,
+      "summary": "Guide the eye with size, weight, colour, contrast and spacing so people see the most important thing first.",
+      "steps": ["Squint at a screen or blur it, and note which element your eye hits first, second and third.", "Apply an 8 point spacing grid so margins and gaps use multiples of 8, such as 8, 16, 24 and 32.", "Use proximity and alignment to group related items, with more space between groups than within them.", "Limit each screen to one primary action and make it clearly stronger than secondary options."],
+      "drills": ["Redesign a cluttered screenshot using only size, weight and spacing, then blur-test it against the original.", "Lay out five screens on an 8 point grid with consistent 16 or 24 pixel margins."],
+      "mastery": "Five people shown a screen for three seconds name the intended primary action at least four out of five times.",
+      "mistakes": ["Making everything bold so nothing stands out.", "Using random spacing values that break the rhythm.", "Burying the main button among equally loud elements."]
+    },
+    {
+      "id": "colour-and-contrast", "name": "Colour and Contrast", "tier": 1, "requires": ["design-tool-basics"], "hours": 6,
+      "summary": "Build a small, accessible palette so colours carry meaning and text stays readable for everybody.",
+      "steps": ["Choose one brand colour, a neutral grey scale of about nine steps, and semantic colours for success, warning and error.", "Check text contrast against the WCAG standard: at least 4.5 to 1 for body text and 3 to 1 for large text.", "Never rely on colour alone to show a state, and add an icon or label for errors and statuses.", "Test your palette with a colour blindness simulator and in greyscale."],
+      "drills": ["Build a palette in Figma styles, and check ten text and background pairs with a contrast checker.", "Redesign an error message so it is understood in greyscale and for protanopia."],
+      "mastery": "You deliver a palette where every text pairing passes WCAG AA and states stay distinguishable in greyscale.",
+      "mistakes": ["Using light grey text on white because it looks elegant.", "Picking too many accent colours.", "Using red and green as the only difference between states."]
+    },
+    {
+      "id": "ux-research-basics", "name": "UX Research Basics", "tier": 2, "requires": ["visual-hierarchy"], "hours": 12,
+      "summary": "Learn who you are designing for and what they need through interviews, observation and simple synthesis.",
+      "steps": ["Write a research question, such as how do people currently book a table, before you speak to anyone.", "Interview five users with open questions like tell me about the last time you did this, and listen more than you talk.", "Write observations on sticky notes and group them into themes with affinity mapping.", "Summarise findings as two or three insight statements and a persona or journey map based on real quotes."],
+      "drills": ["Interview three people about one daily task, transcribe key quotes and cluster at least twenty notes.", "Draw a journey map of one task with stages, actions, feelings and pain points."],
+      "mastery": "You run five user interviews and produce a one page synthesis with three insights each backed by at least two quotes.",
+      "mistakes": ["Asking leading questions like wouldn't you love this feature.", "Interviewing only friends who want to be nice.", "Writing insights that are just restated opinions without evidence."]
+    },
+    {
+      "id": "wireframing-and-flows", "name": "Wireframing and User Flows", "tier": 2, "requires": ["visual-hierarchy"], "hours": 10,
+      "summary": "Sketch structure and navigation in low fidelity first, so you fix the logic before spending time on polish.",
+      "steps": ["Map a user flow as boxes and arrows, from entry point to goal, marking decisions and error paths.", "Sketch screens on paper, three or four variants each, in five to ten minutes using the crazy eights method.", "Build greyscale wireframes in your tool with placeholder text and no colour, focusing on content order.", "Check each screen answers three questions: where am I, what can I do and where can I go next."],
+      "drills": ["Do a crazy eights session on one screen, then pick the best idea and wireframe it digitally.", "Map a full signup flow with at least two error states and one back path."],
+      "mastery": "You can turn a brief into a flow diagram and a set of greyscale wireframes for a five screen task in about three hours.",
+      "mistakes": ["Jumping straight to colour and imagery before structure works.", "Designing only the happy path.", "Using fake content such as lorem ipsum that hides real length problems."]
+    },
+    {
+      "id": "type-and-spacing-systems", "name": "Type and Spacing Systems", "tier": 2, "requires": ["colour-and-contrast", "visual-hierarchy"], "hours": 8,
+      "summary": "Choose a readable type scale and spacing rules so every screen feels consistent without re-deciding each time.",
+      "steps": ["Pick one clean sans serif family, such as Inter or the system font, and limit yourself to two or three weights.", "Define a type scale, for example 12, 14, 16, 20, 24 and 32 pixels, with line heights around 1.4 to 1.6 for body text.", "Keep line length between 45 and 75 characters for reading text.", "Save text styles and spacing tokens so they are applied consistently across the file."],
+      "drills": ["Build a type scale with six text styles and apply them to three existing screens.", "Set a paragraph at three line lengths and judge readability for each."],
+      "mastery": "You build a six step type scale and apply it consistently, with no more than three font sizes on any one screen.",
+      "mistakes": ["Using many different font sizes on a single screen.", "Setting body text at 12 pixels or smaller on mobile.", "Using tight line height that makes paragraphs hard to track."]
+    },
+    {
+      "id": "interactive-prototyping", "name": "Interactive Prototyping", "tier": 2, "requires": ["wireframing-and-flows"], "hours": 10,
+      "summary": "Link screens into clickable prototypes so you can test the flow with real people before anything is built.",
+      "steps": ["Connect frames in Figma prototype mode, using on click triggers and smart animate transitions.", "Add component variants for button states such as default, hover, pressed and disabled.", "Build an overlay for menus and modals, and a scrolling area for long content.", "Test on a phone using the Figma mobile app and fix any dead ends."],
+      "drills": ["Prototype a five screen onboarding flow with at least three animated transitions.", "Make a button component with four state variants and use it on six screens."],
+      "mastery": "You deliver a clickable prototype of a task with no dead ends that a new user completes on the first try.",
+      "mistakes": ["Leaving dead end screens where testers cannot continue.", "Over-animating so transitions slow users down.", "Only previewing on a big monitor and not on a real device."]
+    },
+    {
+      "id": "design-systems-and-components", "name": "Components and Design Systems", "tier": 3, "requires": ["type-and-spacing-systems", "interactive-prototyping"], "hours": 20,
+      "summary": "Package repeated elements into reusable components and tokens so a team can build quickly and consistently.",
+      "steps": ["Audit an existing product and list every unique button, input and card to find inconsistencies.", "Build components with auto layout, constraints and variants, and expose properties such as label, icon and size.", "Define colour, type and spacing tokens as styles or variables, and name them by purpose, such as text-primary.", "Document usage rules, do and do not examples, and states in a short page for each component."],
+      "drills": ["Create a library with ten components, each with at least three variants, and use it in a new three screen design.", "Change a brand colour token and confirm that the whole file updates correctly."],
+      "mastery": "You build a ten component library with documented tokens that a second person uses to design a new screen without asking questions.",
+      "mistakes": ["Naming components by looks, like blue button, instead of purpose.", "Detaching instances and then losing consistency.", "Building a giant system before any product screens exist."]
+    },
+    {
+      "id": "usability-testing", "name": "Usability Testing", "tier": 3, "requires": ["ux-research-basics", "interactive-prototyping"], "hours": 15,
+      "summary": "Watch real people use your prototype, find where they stumble and turn that into prioritised fixes.",
+      "steps": ["Write three realistic task scenarios, such as find and book a one hour slot for next Tuesday, without naming interface labels.", "Recruit five participants, ask them to think aloud and stay silent while they work, observing where they hesitate or err.", "Record success rate, time on task and quotes, and note each problem with its severity.", "Fix the top issues, retest with new participants and compare results."],
+      "drills": ["Run a five person test and produce a table of issues rated by severity from one to four.", "Retest after changes and show the task success rate improving, for example from 60 to 90 percent."],
+      "mastery": "You run a five person usability test and ship a prioritised fix list that raises task success rate by at least 20 percentage points on retest.",
+      "mistakes": ["Helping participants when they struggle, hiding the real issue.", "Testing with colleagues who already know the product.", "Fixing every issue at once rather than the most severe ones."]
+    },
+    {
+      "id": "accessibility-practice", "name": "Accessibility Practice", "tier": 3, "requires": ["colour-and-contrast", "design-systems-and-components"], "hours": 14,
+      "summary": "Design so people with different abilities, devices and situations can use the product, in line with WCAG.",
+      "steps": ["Make touch targets at least 44 by 44 points on mobile, with space between them.", "Define visible focus states and a logical tab order for keyboard and screen reader users.", "Write alt text rules and clear, specific link and button labels, avoiding click here.", "Test with a screen reader such as VoiceOver or NVDA and with text enlarged to 200 percent."],
+      "drills": ["Audit one real app against ten WCAG checks and write up five fixes with screenshots.", "Navigate your own prototype using only the keyboard and fix every point where you get lost."],
+      "mastery": "You deliver a design that passes a WCAG 2.2 AA review checklist, including keyboard and screen reader walk-throughs.",
+      "mistakes": ["Treating accessibility as a final polish step.", "Removing focus outlines for a cleaner look.", "Using placeholder text as the only form label."]
+    },
+    {
+      "id": "responsive-and-platform-design", "name": "Responsive and Platform Design", "tier": 3, "requires": ["design-systems-and-components"], "hours": 14,
+      "summary": "Adapt layouts across screen sizes and follow platform conventions so apps feel at home on iOS, Android and the web.",
+      "steps": ["Design with breakpoints, for example 375, 768 and 1280 pixels, and use auto layout and constraints to resize gracefully.", "Study Apple Human Interface Guidelines and Material Design for navigation, controls and gestures.", "Decide what changes at each size: a navigation bar becomes a menu, columns stack and tables simplify.", "Design empty, loading and error states for every screen."],
+      "drills": ["Take one dashboard design to three breakpoints and describe each layout change in one line.", "Compare the same task flow in iOS and Material patterns and list five differences."],
+      "mastery": "You deliver one product design at three breakpoints with platform appropriate navigation and all empty, loading and error states covered.",
+      "mistakes": ["Scaling the desktop layout down instead of rethinking it.", "Ignoring thumb reach on large phones.", "Forgetting empty and error states until developers ask."]
+    },
+    {
+      "id": "developer-handoff", "name": "Developer Handoff and Collaboration", "tier": 4, "requires": ["design-systems-and-components", "responsive-and-platform-design"], "hours": 15,
+      "summary": "Deliver designs that engineers can build faithfully, and work with them to adjust for real constraints.",
+      "steps": ["Prepare files with clear frames, spec annotations, spacing values and token names matching the code.", "Learn enough HTML, CSS and flexbox to understand what is easy or hard to build.", "Walk the developers through flows and edge cases in a live review and record decisions.", "Review the built result against the design in the browser or device and file precise, prioritised feedback."],
+      "drills": ["Hand off a three screen feature with annotations, then answer developer questions and note which annotations were missing.", "Do a design QA pass on a built page and log ten discrepancies with screenshots and values."],
+      "mastery": "You hand off a feature that ships with fewer than five design discrepancies in the first QA pass, and you can explain the layout in CSS terms.",
+      "mistakes": ["Throwing designs over the wall and disappearing.", "Using values that do not exist in the code tokens.", "Reporting differences as vague notes like looks off."]
+    },
+    {
+      "id": "product-metrics-and-ab-testing", "name": "Metrics and Experimentation", "tier": 4, "requires": ["usability-testing", "developer-handoff"], "hours": 15,
+      "summary": "Tie design decisions to measurable outcomes, using analytics and well designed experiments.",
+      "steps": ["Define a goal metric, such as checkout completion rate, and a supporting metric, such as time to complete.", "Read funnels and heatmaps to find where users drop off and form a testable hypothesis.", "Design an A/B test with one change, a sample size estimate and a fixed run time before launch.", "Analyse results with significance in mind, and combine numbers with qualitative follow-up to learn why."],
+      "drills": ["Write three hypotheses in if, then, because form for one funnel step and choose one metric for each.", "Calculate a sample size for a test expecting a five percent lift using an online calculator."],
+      "mastery": "You plan and read a controlled A/B test, state the result with its confidence level, and decide whether to ship it.",
+      "mistakes": ["Stopping a test early when it looks good.", "Changing several things at once, so nobody knows what worked.", "Chasing clicks that harm long term trust."]
+    },
+    {
+      "id": "design-critique-and-leadership", "name": "Critique and Design Leadership", "tier": 4, "requires": ["developer-handoff", "accessibility-practice"], "hours": 15,
+      "summary": "Give and receive useful critique, present your reasoning and guide a team towards better design decisions.",
+      "steps": ["Run critiques with a clear question, such as does this flow help new users find the search, and keep feedback on goals not taste.", "Present work by stating the problem, the constraints, the options considered and why you chose this one.", "Mentor a junior designer by reviewing their files and giving three specific, actionable notes each session.", "Write decision records so future teammates see why the design looks as it does."],
+      "drills": ["Present one design to a group in ten minutes using a problem, options, decision structure and record questions.", "Give written critique on three peers' designs, with each note linked to a user goal."],
+      "mastery": "You lead a design critique that results in agreed, specific changes, and a peer or mentee confirms your feedback improved their work.",
+      "mistakes": ["Critiquing with I like or I do not like.", "Defending the first idea instead of the problem.", "Giving ten notes at once, so none gets acted on."]
+    },
+    {
+      "id": "end-to-end-case-study", "name": "End to End Product Case Study", "tier": 5, "requires": ["product-metrics-and-ab-testing", "design-critique-and-leadership"], "hours": 60,
+      "summary": "Take a real product from research to shipped design to measured results and document the whole story in a portfolio.",
+      "steps": ["Pick a real problem, from a local business, nonprofit, open source project or your own idea, with real users to talk to.", "Run research, define the problem, ideate, prototype, test, iterate and hand off to a developer, tracking each decision.", "Launch it, even small, and gather metrics and user feedback for at least a month.", "Write a case study with your role, constraints, process, mistakes made, outcomes in numbers and what you would change."],
+      "drills": ["Publish the case study and gather feedback from three working designers, then revise it.", "Present the project in a twenty minute portfolio review and handle five tough questions."],
+      "mastery": "You ship a live product or feature with measured results and publish a case study that experienced designers say shows sound process and judgement.",
+      "mistakes": ["Showing only final screens and none of the thinking.", "Claiming results without any numbers or evidence.", "Choosing a project with no real users so nothing is validated."]
+    }
+  ]
+}

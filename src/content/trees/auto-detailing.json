@@ -1,0 +1,165 @@
+{
+  "hobby": "auto-detailing",
+  "nodes": [
+    {
+      "id": "safe-wash-setup", "name": "Two-Bucket Wash Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a wash station that keeps dirt away from the paint, so washing stops being the main cause of swirl marks.",
+      "steps": ["Fill one bucket with car shampoo solution and one with plain rinse water, and drop a grit guard into each.", "Choose a pH-neutral car shampoo, never washing-up liquid, which strips wax and sealants.", "Work in shade on a cool panel so soap never dries on the paint.", "Gather a plush wash mitt, a separate wheel brush and a pile of clean drying towels."],
+      "drills": ["Set up the full station in under 10 minutes, with every item within arm's reach.", "Wash one panel, then rinse the mitt and check the rinse bucket for visible grit after each panel."],
+      "mastery": "You can set up a two-bucket station with grit guards and wash a whole car without ever putting a dirty mitt back into the soap bucket.",
+      "mistakes": ["Using a single bucket so grit goes straight back onto the paint.", "Washing in direct sun so shampoo dries into spots.", "Using a kitchen sponge or old bath towel that traps grit.", "Using washing-up liquid that strips protection."]
+    },
+    {
+      "id": "wheels-and-tyres", "name": "Wheels, Arches & Tyres", "tier": 1, "requires": ["safe-wash-setup"], "hours": 2,
+      "summary": "Clean the dirtiest parts of the car first with dedicated tools, so brake dust and road grime never reach the paintwork.",
+      "steps": ["Clean wheels first, while they are cool to the touch, using a wheel-safe cleaner matched to your wheel finish.", "Agitate barrels, spokes and lug-nut recesses with soft brushes of different sizes.", "Scrub tyre sidewalls with a stiff brush and an all-purpose cleaner until the foam stays white.", "Rinse thoroughly and keep all wheel tools separate from the ones used on paint."],
+      "drills": ["Clean all four wheels and tyres in 20 minutes, using at least three different brush shapes.", "Photograph a wheel before and after, and check the tyre sidewall for a leftover brown foam."],
+      "mastery": "You can clean four wheels, barrels and tyres so that a white microfibre wiped around the barrel comes away clean.",
+      "mistakes": ["Spraying acidic cleaner on hot brakes or on the wrong wheel finish.", "Using the wheel brush on paint afterwards.", "Letting cleaner dry on the wheel.", "Skipping the inside barrel."]
+    },
+    {
+      "id": "contact-wash-and-dry", "name": "Contact Wash & Safe Drying", "tier": 1, "requires": ["safe-wash-setup"], "hours": 2,
+      "summary": "Wash top to bottom with light pressure, then dry with minimal contact so you do not drag leftover grit across the finish.",
+      "steps": ["Pre-rinse the whole car to knock off loose grit before any mitt touches the paint.", "Wash roof first and lower sills last, in straight lines, never circles.", "Rinse the mitt in the plain water bucket after every panel, then reload with soap.", "Dry with a large twisted-loop or waffle towel, using the pat-and-drag method or an air blower."],
+      "drills": ["Wash and dry a full car in under 60 minutes without letting water dry on any panel.", "Dry a car using only a blower and one towel for the leftovers."],
+      "mastery": "You can wash and dry a car in straight-line passes so that no streaks, water spots or fresh marring appear under daylight.",
+      "mistakes": ["Washing in circles that create obvious swirl marks.", "Dropping the mitt and carrying on without swapping it.", "Using a chamois or squeegee that drags grit.", "Letting the car air dry."]
+    },
+    {
+      "id": "glass-and-trim", "name": "Glass, Plastics & Rubber", "tier": 1, "requires": ["contact-wash-and-dry"], "hours": 1.5,
+      "summary": "Finish a wash with clear glass and neat trim, the details that make a clean car look properly done.",
+      "steps": ["Clean glass with a dedicated glass cleaner and two towels, one to apply and one dry buffing towel.", "Wipe the exterior in vertical strokes and the interior in horizontal strokes, so you can tell which side a streak is on.", "Dress black plastic and rubber sparingly with a water-based trim product, applied to an applicator, not sprayed.", "Clean door jambs and fuel flap before you close up."],
+      "drills": ["Clean all windows with no streaks visible when you look into low sun.", "Treat every trim piece and wipe off excess so nothing feels greasy to touch."],
+      "mastery": "You can leave a car with streak-free glass and even, non-greasy trim that passes a low-sun inspection.",
+      "mistakes": ["Spraying glass cleaner on a hot window.", "Using ammonia cleaners on tinted film.", "Slathering greasy dressing that slings onto paint.", "Forgetting jambs and the fuel flap."]
+    },
+    {
+      "id": "paint-inspection", "name": "Reading Paint Condition", "tier": 1, "requires": ["contact-wash-and-dry"], "hours": 2,
+      "summary": "Learn to see swirls, scratches, etching and failing clear coat, so you pick the right process before you touch a polisher.",
+      "steps": ["Inspect clean, dry paint with a bright, handheld LED or sun gun held at a low angle to reveal swirls.", "Run a fingernail across scratches: if it catches, it is probably too deep for polishing.", "Learn to tell bird-dropping etching, water spots, RIDS and wash marring apart.", "Note the colour: dark paint shows defects far more than white or silver."],
+      "drills": ["Inspect four panels under a bright light and sketch where each defect type sits.", "Check clear-coat health on one door edge, since edges are thinnest and burn through first."],
+      "mastery": "You can inspect a car and correctly list which defects are polishable, which need touch-up paint and which need a bodyshop.",
+      "mistakes": ["Judging paint only under garage fluorescents or in sun glare.", "Assuming every mark is in the clear coat.", "Ignoring thin edges and panel creases.", "Skipping inspection to polish straight away."]
+    },
+    {
+      "id": "chemical-decon", "name": "Iron Fallout & Tar Removal", "tier": 2, "requires": ["paint-inspection", "wheels-and-tyres"], "hours": 2,
+      "summary": "Dissolve embedded iron particles and tar chemically, a safe first step that lifts contamination a wash cannot.",
+      "steps": ["Spray a pH-balanced iron remover on a cool, dry-ish car and watch for the purple bleed as it reacts.", "Keep it wet for the dwell time on the label, never letting it dry, and rinse thoroughly.", "Treat tar spots with a tar remover on a microfibre, then re-wash those areas.", "Wear nitrile gloves and eye protection, and keep spray off hot brakes and unsealed stone or porous trim."],
+      "drills": ["Treat a whole car and count how many panels bleed, noting the worst: lower doors and rear bumper usually.", "Remove 10 tar spots from the sills without scratching."],
+      "mastery": "You can apply iron and tar removers safely and rinse off so that the paint is chemically clean before claying.",
+      "mistakes": ["Letting iron remover dry on the paint.", "Skipping gloves and eye protection.", "Doing this in the sun.", "Not rinsing sills and arches thoroughly."]
+    },
+    {
+      "id": "clay-decontamination", "name": "Clay Bar & Mitt Decon", "tier": 2, "requires": ["chemical-decon"], "hours": 3,
+      "summary": "Physically shear off bonded contamination with clay, leaving paint glass-smooth and ready to polish.",
+      "steps": ["Knead a piece of fine-grade clay flat, spray a generous clay lubricant on a 2 x 2 foot section.", "Glide with light pressure in straight lines until the clay moves freely and the surface feels smooth.", "Fold the clay often to expose a clean face, and discard it at once if it hits the ground.", "Wipe residue, then check by putting a plastic bag over your hand and feeling the paint."],
+      "drills": ["Clay a bonnet and roof, doing the bag test before and after each.", "Clay a car without letting the lubricant dry on any panel."],
+      "mastery": "You can clay a car so that a fingertip inside a thin plastic bag glides across every panel with no grit or roughness.",
+      "mistakes": ["Using too little lubricant so the clay marres the paint.", "Reusing a dropped piece of clay.", "Pressing too hard.", "Forgetting to protect afterwards, because claying strips wax."]
+    },
+    {
+      "id": "interior-clean", "name": "Interior Deep Clean", "tier": 2, "requires": ["glass-and-trim"], "hours": 4,
+      "summary": "Vacuum, brush and wipe every interior surface using the right product for each material.",
+      "steps": ["Remove floor mats and rubbish, then vacuum top to bottom using crevice and brush attachments.", "Agitate dash vents, switchgear and seams with soft detailing brushes and an interior cleaner.", "Clean fabric seats and carpet with an upholstery cleaner and a brush, then extract or blot dry.", "Clean leather with a pH-balanced cleaner and soft brush, then apply a light conditioner."],
+      "drills": ["Do a full interior in 90 minutes, including mats, seat rails and door cards.", "Remove one stain from a fabric seat using blot-and-lift, not scrubbing."],
+      "mastery": "You can return a messy interior to a clean, matte, odour-free finish in a session of about two hours.",
+      "mistakes": ["Over-wetting seats and carpets, causing mildew.", "Using harsh cleaners on leather or Alcantara.", "Spraying liquids directly onto screens and switches.", "Leaving shiny greasy dressings on the dash."]
+    },
+    {
+      "id": "polisher-handling", "name": "Dual-Action Polisher Basics", "tier": 2, "requires": ["clay-decontamination", "paint-inspection"], "hours": 4,
+      "summary": "Get comfortable with a dual-action orbital polisher, the safest machine for beginners, on scrap or test panels first.",
+      "steps": ["Learn the parts: backing plate, pad, speed dial, and always set the machine down only after the pad stops spinning.", "Start with the pad flat on a 2 x 2 foot section, spread the product at low speed (1 to 2).", "Work cross-hatch passes, about 1 inch per second, with light pressure, then raise speed to 4 or 5.", "Keep the cord clear of the paint and wipe the pad with a brush or towel between sections."],
+      "drills": ["Practice on a scrap panel or the boot lid for 30 minutes, keeping the pad flat in every pass.", "Do 10 sections, counting passes and timing each at about 45 seconds."],
+      "mastery": "You can run a DA polisher across a full panel with consistent speed, a flat pad and no pad spin-out or accidental edge contact.",
+      "mistakes": ["Tilting the pad onto its edge and causing uneven cutting.", "Pressing hard and stalling the pad rotation.", "Going near sharp edges and panel creases at speed.", "Using too much product so the pad gets saturated."]
+    },
+    {
+      "id": "paint-protection-basics", "name": "Wax, Sealant & Spray Coatings", "tier": 2, "requires": ["clay-decontamination"], "hours": 3,
+      "summary": "Lock in a clean finish with a layer of protection that repels water and makes the next wash easier.",
+      "steps": ["Wipe panels with an isopropyl alcohol panel-wipe mix to remove oils so the protection bonds.", "Apply a thin, even coat of paste wax, synthetic sealant or a spray ceramic with a foam applicator.", "Follow the cure time on the label, then buff off with a clean, plush microfibre.", "Reapply on schedule, such as wax every 6 to 8 weeks and sealant every 4 to 6 months."],
+      "drills": ["Apply sealant to half a car and wax to the other half, then compare beading after rain or a hose test.", "Buff off a full panel in one minute without leaving high spots."],
+      "mastery": "You can apply a protective layer thinly and evenly so that water beads uniformly and there is no residue or streaking.",
+      "mistakes": ["Applying thick coats that are hard to remove.", "Applying in direct sun or on hot panels.", "Waxing over dirt or old polish residue.", "Using one towel for the whole job and spreading residue."]
+    },
+    {
+      "id": "single-stage-polish", "name": "Single-Step Machine Polish", "tier": 3, "requires": ["polisher-handling", "paint-protection-basics"], "hours": 6,
+      "summary": "Remove light swirls and bring gloss back with a one-step polish and a finishing pad, the most common weekend job.",
+      "steps": ["Tape off rubber seals, badges and sharp edges with detailing tape before starting.", "Do a test spot on a small area with a medium pad and a fine polish, then check results under inspection light.", "Work section by section, 4 to 6 passes each, wiping with a clean microfibre after every section.", "Wipe all panels with an IPA mix to reveal true results before applying protection."],
+      "drills": ["Polish a bonnet in under 40 minutes and compare a taped half-and-half before and after.", "Complete a full car in one weekend, wiping and checking after every panel."],
+      "mastery": "You can polish a full car in a single step and remove at least 60 percent of light swirls with an even, gloss finish and no holograms.",
+      "mistakes": ["Skipping the test spot and going straight in.", "Forgetting to tape edges, burning through clear coat.", "Using a heavy cut when light is enough.", "Not cleaning the pad as it clogs."]
+    },
+    {
+      "id": "pad-and-compound-choice", "name": "Pads, Compounds & Test Spots", "tier": 3, "requires": ["single-stage-polish"], "hours": 4,
+      "summary": "Match foam, microfibre and wool pads to compounds and polishes so you cut only as much as you need.",
+      "steps": ["Learn the pad hierarchy: heavy cutting, medium cutting, polishing and finishing, plus foam versus microfibre.", "Learn the abrasive system: compound cuts, polish refines, and diminishing abrasives break down as you work.", "Always start with the least aggressive combination that works and step up only if needed.", "Log each test spot with pad, product, speed, passes and result in a notebook."],
+      "drills": ["Test three pad and polish combinations on the same hard panel and rank their results.", "Write a log of 10 test spots for different paints, noting which was hard or soft."],
+      "mastery": "You can pick a pad and polish combination from a test spot on a new car and get an even correction within two attempts.",
+      "mistakes": ["Starting with the harshest combination.", "Using a dry or overloaded pad.", "Mixing compounds on one pad.", "Ignoring that soft paints behave differently from hard ones."]
+    },
+    {
+      "id": "paint-depth-gauge", "name": "Paint Thickness & Risk Control", "tier": 3, "requires": ["single-stage-polish"], "hours": 3,
+      "summary": "Measure paint thickness with a gauge so you know how much clear coat you can safely remove and where respray is likely.",
+      "steps": ["Zero a paint-thickness gauge and take readings in a grid across each panel, typically in microns or mils.", "Record the readings, and flag panels reading far above factory, which suggests repaint or filler.", "Treat panels with thin readings, edges and character lines with extra caution or skip aggressive cutting.", "Keep polishing temperatures low by letting the panel cool between passes."],
+      "drills": ["Map a whole car with at least 5 readings per panel and mark suspected repaints.", "Compare readings before and after polishing a test patch to see how much was removed."],
+      "mastery": "You can produce a paint-thickness map for a car and use it to decide which panels are safe to correct.",
+      "mistakes": ["Trusting a single reading.", "Polishing panels that are already thin.", "Measuring on dirty paint or around magnets and body filler without understanding the meter.", "Overheating the panel."]
+    },
+    {
+      "id": "ceramic-coating", "name": "Ceramic Coating Application", "tier": 3, "requires": ["single-stage-polish"], "hours": 6,
+      "summary": "Apply a semi-permanent SiO2 coating that gives chemical resistance, hydrophobic behaviour and easier cleaning for a year or more.",
+      "steps": ["Prepare the paint with a full decon and polish, then do an IPA wipe to remove all polishing oils.", "Work in a clean, well-lit, ventilated garage, wear nitrile gloves, eye protection and a respirator if the label says to.", "Apply a few drops to a suede applicator and wipe in overlapping cross-hatch passes, one panel at a time.", "Level the coating with a clean microfibre after the flash time, then let it cure out of rain for the recommended period."],
+      "drills": ["Coat a test panel and check for high spots under torchlight within the flash window.", "Coat one full panel in under 20 minutes, from application to final wipe."],
+      "mastery": "You can coat a whole car with no high spots, and see uniform water beading afterwards.",
+      "mistakes": ["Skipping paint prep so you lock in defects.", "Leaving the product too long and getting hard high spots.", "Coating in damp or dusty conditions.", "Reusing a saturated applicator."]
+    },
+    {
+      "id": "headlight-and-trim-restoration", "name": "Headlights, Trim & Small Repairs", "tier": 3, "requires": ["polisher-handling"], "hours": 4,
+      "summary": "Restore cloudy headlights, faded plastics and small chips to bring tired cars back to life.",
+      "steps": ["Mask around the lens, then wet-sand a hazed headlight through grits such as 800, 1500 and 3000.", "Machine polish with a compound, then apply a UV-protective clear coat or ceramic lens coating.", "Restore faded black trim with a dye-based restorer or ceramic trim coating after cleaning with IPA.", "Touch up small stone chips with a fine brush and matched paint, building thin layers."],
+      "drills": ["Restore one pair of headlights and take before and after photos in the same light.", "Fill and level 5 small chips on a scrap panel."],
+      "mastery": "You can restore a hazy headlight to clear and sealed finish that lasts at least a year without yellowing.",
+      "mistakes": ["Skipping the UV protection so haze returns in months.", "Sanding the lens dry, which scratches deeply.", "Getting sanding marks on surrounding paint.", "Applying too much touch-up paint in one blob."]
+    },
+    {
+      "id": "multi-step-correction", "name": "Two-Stage Paint Correction", "tier": 4, "requires": ["pad-and-compound-choice", "paint-depth-gauge"], "hours": 12,
+      "summary": "Run a cutting stage and a finishing stage to remove moderate defects, giving a deep, flawless finish.",
+      "steps": ["Plan the job with a thickness map, test spots and a masking plan, then decide the cut stage and the finish stage.", "Cut with a medium pad and compound, working small areas of about 2 x 2 feet and wiping with IPA to check progress.", "Refine with a polishing pad and fine polish, then jewel with a soft finishing pad for maximum clarity.", "Inspect panel by panel in a swirl-finder light, and handle deeper scratches with targeted spot repair."],
+      "drills": ["Correct a whole bonnet and roof, aiming to remove 85 percent of visible defects.", "Time yourself on a panel and aim to cut one in about 25 minutes."],
+      "mastery": "You can correct a full car in two stages and leave it with 90 percent or more of swirls removed and no holograms under direct inspection light.",
+      "mistakes": ["Chasing every deep scratch and removing too much clear.", "Letting heat build on a panel.", "Not wiping the residue before inspecting.", "Rushing the finishing stage."]
+    },
+    {
+      "id": "rotary-and-wetsanding", "name": "Rotary Polishing & Wet Sanding", "tier": 4, "requires": ["multi-step-correction"], "hours": 14,
+      "summary": "Use a rotary polisher and carefully wet-sand to remove deep defects and orange peel on paint with enough clear coat.",
+      "steps": ["Practise with a rotary on scrap panels first, keeping the pad flat, with light pressure and constant motion.", "Sand only on thick, original, well-measured paint, using 2000 to 3000 grit on a flat sanding block with plenty of lubricant.", "Sand lightly until the defect disappears, then immediately remove sanding marks with a wool or microfibre cutting pad.", "Refine through polish and finishing pad and re-check the thickness after the correction."],
+      "drills": ["Rotary-polish a scrap panel for 5 sessions of 20 minutes, without leaving a single hologram.", "Wet-sand and polish a test panel and measure the micron loss each time."],
+      "mastery": "You can remove a deep scratch or orange peel on a test panel with a rotary and sanding, and finish to a hologram-free gloss with no strike-through.",
+      "mistakes": ["Holding a rotary on one spot and burning the paint.", "Sanding thin or repainted panels.", "Using too coarse a grit.", "Skipping measurement before and after."]
+    },
+    {
+      "id": "coating-installer-skills", "name": "Professional Coating Workflow", "tier": 4, "requires": ["ceramic-coating", "multi-step-correction"], "hours": 14,
+      "summary": "Run a repeatable, professional workflow for correction, coating and quality control that customers would pay for.",
+      "steps": ["Write a job sheet that records vehicle condition, readings, photos, agreed scope and signed customer notes.", "Set up lighting with a mix of diffused and direct light to inspect each panel at every stage.", "Layer coatings as the maker specifies, for example base coat then top coat, with correct cure intervals.", "Deliver with an aftercare sheet: wash method, products to avoid, and the first maintenance wash timing."],
+      "drills": ["Run a full mock job on your own car, filling in a job sheet and photographing each stage.", "Time a full coating install and aim to reduce your time by 15 percent over three jobs."],
+      "mastery": "You can complete a full correction and coating job to a documented standard that you would be comfortable guaranteeing.",
+      "mistakes": ["Overpromising results on thin or heavily damaged paint.", "Having no record of the car's condition before starting.", "Skipping curing times.", "Failing to explain aftercare to the owner."]
+    },
+    {
+      "id": "show-finish", "name": "Concours & Show-Level Finish", "tier": 5, "requires": ["rotary-and-wetsanding", "coating-installer-skills"], "hours": 25,
+      "summary": "Prepare a car to show or concours standard, where judges inspect paint, engine bay, interior and underside under bright lights.",
+      "steps": ["Study judging sheets from a car show or concours event, and note how each section is scored.", "Detail the engine bay, undercarriage, wheel wells, exhaust tips and door shuts to the same level as the paint.", "Combine paint correction, a final jeweling polish and a deep wax or coating chosen for look rather than longevity.", "Do a final walk-around under bright and low-angle lights, fixing every fingerprint, streak and dust speck."],
+      "drills": ["Do a mock judging on your car with a friend using a 100-point score sheet and fix every deduction.", "Prepare a car for a show day with a timeline and keep a travel kit of towels, quick detailer and brushes."],
+      "mastery": "You can prepare a car that places in its class at a local concours or show, or earns top marks on a mock-judged sheet.",
+      "mistakes": ["Ignoring the engine bay and underside that judges inspect.", "Over-dressing trim so it looks greasy.", "Arriving without a touch-up kit.", "Polishing so aggressively that you thin original paint for a single show."]
+    },
+    {
+      "id": "teach-and-run-detailing", "name": "Teaching & Running a Detailing Business", "tier": 5, "requires": ["coating-installer-skills"], "hours": 25,
+      "summary": "Teach others, price jobs fairly and run a safe, insured detailing operation that handles chemicals and wastewater properly.",
+      "steps": ["Run a workshop where you teach two or three friends the safe wash and a first machine polish on scrap panels.", "Price jobs by hours, materials and risk, and quote in writing with clear exclusions.", "Learn local rules on wastewater, chemical storage and business insurance, and keep safety data sheets for your products.", "Collect before and after photos and reviews to build a consistent portfolio."],
+      "drills": ["Teach a two-hour class and have each student polish a test panel to a measurable result.", "Write quotes for three different vehicle types and compare against your actual time on each."],
+      "mastery": "You can teach a beginner to wash and polish safely, and you can price, insure and run a detailing job profitably and legally.",
+      "mistakes": ["Underpricing so every job loses money.", "Pouring chemical runoff into storm drains.", "Working without insurance.", "Promising results the paint cannot deliver."]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "hobby": "retro-gaming",
+  "nodes": [
+    {
+      "id": "console-eras-basics", "name": "Console Eras and Terminology", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Knowing the generations, from Atari and NES through SNES, Genesis, N64 and PlayStation, tells you what to collect and how each system works.",
+      "steps": ["Learn the generations: 8-bit (NES, Master System), 16-bit (SNES, Genesis), 32 and 64-bit (PlayStation, Saturn, N64).", "Read about each console's launch year, region variants and signature games to see what defined the era.", "Learn terms like cartridge, CD-ROM, region lock, NTSC and PAL, and what 'complete in box' means.", "Pick one era that appeals to you most as your starting point."],
+      "drills": ["Make a one-page timeline of ten consoles with launch years and one landmark game each.", "Explain to a friend the difference between NTSC and PAL in under a minute."],
+      "mastery": "You can place any classic console from memory into its generation and name two defining games for each of five systems.",
+      "mistakes": ["Buying a console before knowing which games you want to play.", "Mixing up PAL and NTSC hardware and games.", "Assuming all retro consoles are rare or valuable."]
+    },
+    {
+      "id": "first-setup-connections", "name": "Connecting Your First Console", "tier": 1, "requires": ["console-eras-basics"], "hours": 2,
+      "summary": "Old consoles output composite, RF or component video, not HDMI. Getting a clean picture starts with the right cable and display.",
+      "steps": ["Identify your console's video output: RF, composite, S-Video, component or RGB SCART depending on the system.", "Use the best cable that both your console and display support, since composite is better than RF, and component or RGB is best.", "If your TV lacks old inputs, use a scaler or upscaler, which converts retro video to HDMI.", "Check controller ports and power supply, and only use the correct AC adapter for your region."],
+      "drills": ["Hook a console up with composite, then with the best available cable, and compare the image sharpness side by side.", "Test all controller ports with a game that supports multiple players."],
+      "mastery": "You can set up a retro console on a modern display with a clean, stable picture and working controllers in under 15 minutes.",
+      "mistakes": ["Using the wrong power adapter, which can damage the console.", "Plugging old consoles into HDMI inputs with a cheap passive adapter.", "Using RF when composite is available."]
+    },
+    {
+      "id": "playing-original-hardware", "name": "Playing on Original Hardware", "tier": 1, "requires": ["first-setup-connections"], "hours": 8,
+      "summary": "Original consoles with original controllers give the feel the games were built for. It also gives context for era-specific design, such as limited saves and tough difficulty.",
+      "steps": ["Pick three games from your chosen era, including one classic, one hidden gem and one genre you do not usually play.", "Play each for at least two hours and learn the controls, saves and passwords, since many early games use passwords or battery saves.", "Read the manual, which often explains mechanics and has story background.", "Note what the era does differently from modern games, such as lives, continues and no checkpoints."],
+      "drills": ["Finish one 8 to 12 hour game without a walkthrough, using only the manual.", "Play three different genres for two hours each and rate which fits you best."],
+      "mastery": "You can complete a full retro game from start to finish on original hardware without looking up a guide.",
+      "mistakes": ["Giving up early because of difficulty without learning the game's rules.", "Skipping the manual.", "Playing only the most famous games and missing hidden gems."]
+    },
+    {
+      "id": "game-collecting-basics", "name": "Collecting on a Budget", "tier": 1, "requires": ["console-eras-basics"], "hours": 4,
+      "summary": "Retro prices swing widely. A sensible plan helps you build a collection you play instead of overpaying for hype.",
+      "steps": ["Set a budget and decide whether you want to play, complete a set or invest.", "Check sold listings, not asking prices, on auction sites and price trackers like PriceCharting to see real values.", "Buy from local shops, markets, car boot sales and garage sales where loose games are cheapest.", "Inspect cartridges for label damage and rust on pins, and check the game boots before paying."],
+      "drills": ["Compare sold prices for five games across three sources and record the range.", "Visit two local shops or markets and price-check ten items against sold listings."],
+      "mastery": "You can spot a fair price for a loose or complete game by checking sold listings in under two minutes.",
+      "mistakes": ["Paying asking price without checking what games actually sold for.", "Buying a game without testing it.", "Chasing rare titles instead of playable ones."]
+    },
+    {
+      "id": "saving-and-batteries", "name": "Save Batteries and Memory", "tier": 1, "requires": ["playing-original-hardware"], "hours": 2,
+      "summary": "Many cartridges save with a small battery that eventually dies. Knowing how to check and replace it protects your progress.",
+      "steps": ["Learn which games use a battery: many SNES, N64 and Game Boy RPGs like Zelda and Pokemon.", "Test a game's save by saving, powering off and reloading, and always power off from the console, not by pulling out the cartridge.", "Know that battery-backed games typically last 15 to 30 years, and lithium cells such as CR2032 can be swapped.", "Back up saves with a cart reader device before replacing a battery."],
+      "drills": ["Test the save on three battery games, noting whether each loads after power off.", "Practise safely opening a cartridge with a gamebit screwdriver using a cheap game you do not mind losing."],
+      "mastery": "You can tell whether a cartridge uses a battery, test its save and explain how to back it up before a replacement.",
+      "mistakes": ["Pulling a cartridge out while the console is on, risking corrupted saves.", "Replacing the battery without backing up first.", "Using the wrong battery type."]
+    },
+    {
+      "id": "cleaning-and-care", "name": "Cleaning Games and Consoles", "tier": 2, "requires": ["game-collecting-basics", "saving-and-batteries"], "hours": 4,
+      "summary": "Dirty contacts are the top reason a retro game fails to boot. Proper cleaning keeps your library working and safe for years.",
+      "steps": ["Clean cartridge contacts with 90 percent or higher isopropyl alcohol and a cotton swab, then let them dry fully.", "Remove label residue and dust with a soft cloth and, for plastic, a mild solution, avoiding solvents on labels.", "Clean disc games with a lint-free cloth, wiping from centre to edge, never in circles.", "Blow dust out of console slots with air and use a gamebit screwdriver for opening consoles carefully."],
+      "drills": ["Clean ten dirty cartridges and note how many go from not booting to booting.", "Open one cheap console, clean it, and reassemble it with no leftover screws."],
+      "mastery": "You can revive a non-booting cartridge or disc with cleaning alone and explain why each step works.",
+      "mistakes": ["Using bleach, water or abrasive cleaners on contacts.", "Wiping discs in circles, causing scratches along the track.", "Putting a cartridge back in while contacts are still wet."]
+    },
+    {
+      "id": "video-quality-crt", "name": "Picture Quality and CRTs", "tier": 2, "requires": ["first-setup-connections"], "hours": 5,
+      "summary": "A good picture changes the experience. CRTs, scalers and scanline filters make 240p games look the way designers intended.",
+      "steps": ["Understand that many retro games output 240p at 60 hertz, which CRT televisions display naturally.", "Learn why CRTs have no input lag and a soft image that hides pixel edges, which many games relied on.", "Try a scaler such as an OSSC or RetroTINK to bring 240p into modern HDMI displays with minimal lag.", "Handle CRTs safely: they are heavy and hold dangerous charge, so never open one."],
+      "drills": ["Play the same level on a CRT and an HDMI TV, then note differences in clarity and lag.", "Try three scanline or filter settings on a scaler and decide which you prefer."],
+      "mastery": "You can set up a modern display with a scaler to get a lag-free, correctly proportioned picture from a retro console.",
+      "mistakes": ["Stretching 4:3 games to widescreen.", "Opening a CRT, which can hold a lethal charge.", "Using a cheap converter that adds noticeable input lag."]
+    },
+    {
+      "id": "controllers-and-accessories", "name": "Controllers and Accessories", "tier": 2, "requires": ["playing-original-hardware"], "hours": 3,
+      "summary": "Worn pads and stuck buttons ruin play. Maintaining controllers, or choosing good replacements, makes classics feel right again.",
+      "steps": ["Test every button and the D-pad on your controllers, including N64 sticks, which wear out.", "Clean controllers by opening them and wiping contacts and rubber pads with isopropyl alcohol.", "Replace worn parts, like N64 analogue stick modules or rubber contact pads, using inexpensive kits.", "Consider modern replacements from reputable makers for 8BitDo or similar when originals are worn or rare."],
+      "drills": ["Open and clean one controller, comparing button feel before and after.", "Test five controllers from a lot and rate which are usable."],
+      "mastery": "You can diagnose and repair a sticking button or loose stick on a classic controller in under 30 minutes.",
+      "mistakes": ["Buying a controller without testing every input.", "Over-tightening screws in brittle plastic.", "Using spray cleaner inside electronics."]
+    },
+    {
+      "id": "genres-and-history", "name": "Genre and Game History", "tier": 2, "requires": ["playing-original-hardware", "game-collecting-basics"], "hours": 10,
+      "summary": "Retro gaming rewards knowing the story behind the games: the studios, the trends and the evolution of genres from arcades to 3D.",
+      "steps": ["Read about key moments such as the 1983 crash, the NES revival and the 16-bit console wars.", "Explore genres in turn: platformers, shooters, RPGs, fighters and adventure, and play a landmark title from each.", "Learn about key studios and designers like Nintendo, Capcom, Konami and Sega, and what they pioneered.", "Watch or read a retrospective on a favourite system to discover overlooked games."],
+      "drills": ["Play one landmark game in five different genres, noting the design idea each introduced.", "Write a 200-word summary of how one genre changed from 8-bit to 32-bit."],
+      "mastery": "You can explain how at least three genres evolved across generations, citing specific games as examples.",
+      "mistakes": ["Judging old games by modern standards without understanding limits.", "Only playing one genre.", "Treating every classic as untouchable and ignoring flawed but fun titles."]
+    },
+    {
+      "id": "multi-system-library", "name": "Building a Multi-System Library", "tier": 3, "requires": ["cleaning-and-care", "genres-and-history"], "hours": 15,
+      "summary": "A varied, well-kept library across several systems gives you something to play and a basis for deeper collecting.",
+      "steps": ["Add one new system per year or so, buying a console with two controllers and at least five games you want.", "Track your library in a spreadsheet or app with condition, price paid, and whether you completed each game.", "Store games upright in a cool, dry place and keep discs and cartridges away from sunlight.", "Learn to spot reproduction cartridges and fake labels by checking labels, PCB colours and screws."],
+      "drills": ["Catalogue your whole collection with 5 fields per item and total up value and completion rate.", "Compare a real and a reproduction cartridge using online guides and list three differences."],
+      "mastery": "You can maintain a catalogue of 50 or more items and reliably identify a suspect fake cartridge by physical checks.",
+      "mistakes": ["Buying consoles you never play.", "Storing games in damp garages or hot attics.", "Trusting seller photos without checking for reproductions."]
+    },
+    {
+      "id": "region-and-import", "name": "Regions and Imports", "tier": 3, "requires": ["first-setup-connections", "genres-and-history"], "hours": 6,
+      "summary": "Many great games never left Japan or Europe. Importing, region-free adaptors and multi-region hardware open up a bigger library.",
+      "steps": ["Learn which consoles are region-locked, such as SNES and Mega Drive, and which are not.", "Use cartridge adaptors or region-free mods when needed, and check voltage and plug types for imported hardware.", "Understand 50 hertz versus 60 hertz PAL and NTSC speed differences, and how some games run slower on PAL.", "Buy from reputable importers and check shipping, customs and condition."],
+      "drills": ["Run a Japanese game via a region adapter, noting any text or speed issues.", "Compare a game's PAL and NTSC versions by watching speed differences online."],
+      "mastery": "You can play a game from a different region on your hardware and explain any speed, voltage or compatibility differences.",
+      "mistakes": ["Plugging in a console with the wrong voltage.", "Assuming all PAL releases are as good as NTSC.", "Ignoring customs charges on imports."]
+    },
+    {
+      "id": "console-repair-basics", "name": "Repair and Recapping Basics", "tier": 3, "requires": ["cleaning-and-care", "controllers-and-accessories"], "hours": 12,
+      "summary": "Old electronics fail in predictable ways: dead capacitors, bad batteries, worn lasers. Learning basic repair keeps classics alive.",
+      "steps": ["Learn to use a multimeter to test fuses, power supplies and continuity, and unplug devices before opening them.", "Practise soldering on scrap boards, with a temperature-controlled iron in a ventilated space.", "Identify common failures, such as leaking capacitors, dirty cartridge slots and failing disc lasers.", "Replace capacitors on a console that needs recapping, using exact-value parts and correct polarity."],
+      "drills": ["Solder 20 joints on a practice board, then inspect each for shine and a clean cone shape.", "Measure the output voltage of three power supplies against specs."],
+      "mastery": "You can diagnose a no-power console and replace failed capacitors or a fuse, restoring it to normal operation safely.",
+      "mistakes": ["Opening a console while it is plugged in.", "Installing capacitors with the wrong polarity.", "Using an uncontrolled iron that lifts pads."]
+    },
+    {
+      "id": "completion-and-challenges", "name": "Completion and Challenge Runs", "tier": 3, "requires": ["genres-and-history", "playing-original-hardware"], "hours": 20,
+      "summary": "Setting goals, like 100 percent completion, no-death or score chasing, turns old games into long-lasting challenges.",
+      "steps": ["Choose a game and set a goal such as 100 percent completion, a no-damage run or a high score.", "Learn patterns, enemy behaviour and optimal routes using guides and community wikis.", "Use save-states only on emulators or consoles that support them, and keep original-hardware runs honest.", "Record your progress, scores and timings, and compare with leaderboards on sites like Twin Galaxies or Speedrun.com."],
+      "drills": ["Complete one game at 100 percent, logging your hours and which items took longest.", "Beat a game with a self-imposed rule, such as using only one weapon, and note the extra challenge."],
+      "mastery": "You can complete a hard retro game at 100 percent or with a self-imposed challenge rule on original hardware.",
+      "mistakes": ["Picking a goal that is too grindy and getting bored.", "Not recording progress.", "Comparing yourself to top players too early."]
+    },
+    {
+      "id": "speedrunning-intro", "name": "Intro to Speedrunning", "tier": 4, "requires": ["completion-and-challenges", "video-quality-crt"], "hours": 25,
+      "summary": "Speedrunning compresses a game to its fastest route. It demands route knowledge, tricks, consistent execution and clean recording.",
+      "steps": ["Pick a game with an active community and read its rules on Speedrun.com, including categories like any percent.", "Learn the route and key tricks from guides and top runs, practising each trick in isolation until it is consistent.", "Practise full runs with split timers such as LiveSplit and review where time is lost.", "Record on capture hardware or good quality emulation as the rules require, and submit your run with video."],
+      "drills": ["Practise one hard trick 50 times and track the success rate until it exceeds 80 percent.", "Do 20 full attempts of a short game, logging final times and the splits that vary most."],
+      "mastery": "You can submit a verified run to a leaderboard, within 15 percent of the world record for a short game.",
+      "mistakes": ["Skipping the rules and submitting an invalid run.", "Practising full runs rather than isolating hard tricks.", "Resetting at every small mistake without learning how to recover."]
+    },
+    {
+      "id": "preservation-and-archiving", "name": "Preservation and Archiving", "tier": 4, "requires": ["console-repair-basics", "multi-system-library"], "hours": 15,
+      "summary": "Preservation protects games and hardware from loss. It includes dumping your own cartridges, documenting hardware and understanding legal limits.",
+      "steps": ["Learn the legal situation in your country, since ROM copying rules differ and downloading games is often illegal.", "Back up your own save data and cartridge ROMs with a reader such as a Retrode, for personal use where lawful.", "Document your collection with photos, serial numbers, variants and notes on condition.", "Store hardware and media in stable conditions, and check batteries, capacitors and discs yearly."],
+      "drills": ["Back up the saves of 10 battery cartridges and verify they restore correctly.", "Photograph and catalogue 20 items with region, variant and condition notes."],
+      "mastery": "You can safely back up your own saves and document a collection to archival standards, aware of the legal rules in your country.",
+      "mistakes": ["Assuming downloading ROMs is legal just because you own a game.", "Overwriting a save while testing a restore.", "Storing media in heat or humidity."]
+    },
+    {
+      "id": "modding-and-hardware", "name": "Modding and Modern Hardware", "tier": 4, "requires": ["console-repair-basics", "video-quality-crt"], "hours": 20,
+      "summary": "Mods like RGB output, flash carts and FPGA clones improve picture and convenience. Done carefully, they extend a console's life.",
+      "steps": ["Learn the difference between reversible and permanent mods and favour reversible ones on valuable hardware.", "Install a flash cartridge such as an EverDrive to play legally owned backups or homebrew without wearing cartridge slots.", "Try an RGB or component mod on a console with a good guide and the right tools.", "Explore FPGA systems like the Analogue Pocket or MiSTer, which recreate hardware behaviour very accurately."],
+      "drills": ["Install a flash cartridge and load five homebrew games on a console.", "Complete one reversible mod on a cheap console and test picture and sound for faults."],
+      "mastery": "You can complete a mod such as RGB or a drop-in upgrade on a console with no loss of function or shortcuts in safety.",
+      "mistakes": ["Modding a rare console as a first attempt.", "Following an unverified guide with wrong wiring.", "Making permanent cuts or drilling without a backup plan."]
+    },
+    {
+      "id": "community-and-events", "name": "Community and Events", "tier": 4, "requires": ["multi-system-library", "genres-and-history"], "hours": 10,
+      "summary": "Retro gaming thrives on meetups, conventions and forums. Joining them gets you trades, tips and friends who share your enthusiasm.",
+      "steps": ["Find a local retro gaming club, a game store meetup or a convention such as a regional retro expo.", "Join online communities on forums or Discord, and ask for help or advice with specific problems.", "Trade, sell or swap duplicates honestly, describing condition accurately with clear photos.", "Offer to show a newcomer how to set up or clean a console."],
+      "drills": ["Attend one local event or meetup and bring one game to trade or show.", "Post a detailed question or guide on a forum, including photos and the steps you tried."],
+      "mastery": "You can help a newcomer set up a console and pick their first five games, and trade fairly with a fellow collector.",
+      "mistakes": ["Overstating the condition of items for sale.", "Dismissing newcomers' choices of games.", "Attending events only to buy and never to share."]
+    },
+    {
+      "id": "competitive-retro-events", "name": "Competitive Retro and Tournaments", "tier": 5, "requires": ["speedrunning-intro", "community-and-events"], "hours": 40,
+      "summary": "High-level retro play includes tournaments, marathons and world-record attempts. It tests skill, nerves and community standing.",
+      "steps": ["Enter a tournament in a game with an active scene, such as a fighting game, Tetris or Mario Kart.", "Study top players' VODs and analyse their decisions, setups and recovery from mistakes.", "Apply to a speedrunning marathon like Games Done Quick with a polished run and a clear run submission.", "Practise performing under pressure with streamed or audience-facing sessions before the event."],
+      "drills": ["Play 30 ranked or practice matches in a tournament game and review five losses for patterns.", "Do 10 streamed or recorded full runs to get used to performing with an audience."],
+      "mastery": "You can place in the top half of a regional retro tournament or have a run accepted at a charity marathon.",
+      "mistakes": ["Entering a tournament without practising its exact ruleset.", "Not testing your setup before the event.", "Tilting after a mistake and abandoning your plan."]
+    },
+    {
+      "id": "collection-curation-teaching", "name": "Curation and Teaching", "tier": 5, "requires": ["preservation-and-archiving", "modding-and-hardware"], "hours": 30,
+      "summary": "The top of the hobby is sharing: curating exhibits, writing or filming guides, and teaching others to repair and preserve.",
+      "steps": ["Plan an exhibit or a themed display, like one console's history, with playable stations and information cards.", "Create a guide or video on a skill you know well, such as cleaning cartridges or recapping a console.", "Run a workshop for a school, library or club teaching safe console setup and basic repair.", "Collaborate with museums, archives or preservation groups to lend items or contribute documentation."],
+      "drills": ["Produce one 10-minute tutorial video or written guide, then collect feedback from five viewers.", "Run a one-hour workshop for at least five people and ask for written feedback."],
+      "mastery": "You can run a public retro gaming exhibit or workshop that attendees rate as clear, accurate and fun.",
+      "mistakes": ["Letting visitors handle fragile or valuable items unsupervised.", "Publishing repair guides with safety steps missing.", "Giving a workshop without testing every demo console beforehand."]
+    }
+  ]
+}

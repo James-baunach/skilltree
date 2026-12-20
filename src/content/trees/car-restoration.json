@@ -1,0 +1,117 @@
+{
+  "hobby": "car-restoration",
+  "nodes": [
+    {
+      "id": "choose-a-project", "name": "Choose the Right Project Car", "tier": 1, "requires": [], "hours": 10,
+      "summary": "The car you start with decides the cost and difficulty of everything that follows, so assess it before you buy.",
+      "steps": ["Pick a model with good parts supply and a strong owners' club, not just one you like the look of.", "Inspect for rust in sills, floors, chassis rails and strut towers with a magnet and a torch.", "Check for a clear title, matching chassis and engine numbers and any history of accident repair.", "Set a total budget at about twice the purchase price and plan for it to go over."],
+      "drills": ["Inspect 3 candidate cars using a written checklist and score each one.", "Price the parts for a full restoration of your chosen model from three suppliers."],
+      "mastery": "You can inspect a candidate car and produce a written list of its faults with a cost estimate for each one.",
+      "mistakes": ["Buying the cheapest car, which is often the most corroded.", "Ignoring structural rust and focusing on paint.", "Starting without a place to store the car for a long project."]
+    },
+    {
+      "id": "workshop-and-safety", "name": "Workshop Setup & Safety", "tier": 1, "requires": ["choose-a-project"], "hours": 6,
+      "summary": "A safe, dry, well-lit workspace with lifting gear and a fire extinguisher makes a long project possible.",
+      "steps": ["Use rated axle stands on solid ground, never a jack alone, before any work under the car.", "Keep a dry powder fire extinguisher and a fire blanket within reach of the welding area.", "Wear eye protection, a respirator for paint and dust, and gloves for chemicals.", "Disconnect the battery before any electrical work and drain fuel before welding near the tank."],
+      "drills": ["Practise raising and supporting the car on stands, checking it is stable with a firm shove.", "Map your workshop for fire exits, extinguisher and first-aid kit, and walk the route in the dark."],
+      "mastery": "You can lift and support a car safely on stands and name the hazards in your workshop with a plan for each.",
+      "mistakes": ["Working under a car supported only by a jack.", "Welding near fuel lines or a fuel tank.", "Sanding paint or filler without a respirator."]
+    },
+    {
+      "id": "documentation-and-teardown", "name": "Documentation & Careful Teardown", "tier": 1, "requires": ["workshop-and-safety"], "hours": 25,
+      "summary": "Photograph, label and bag every part as it comes off, because reassembly months later depends entirely on what you recorded.",
+      "steps": ["Photograph the car from every angle, then each area before and after each part is removed.", "Bag and label fasteners by area, and keep a spreadsheet of parts, condition and replacement needs.", "Disconnect wiring with a labelled tape tag on each connector.", "Store removed parts on shelves and mark each shelf by system."],
+      "drills": ["Strip the interior of a car in one weekend with every item bagged and tagged.", "Reassemble one sub-assembly such as a door from your photos alone to test the records."],
+      "mastery": "You can reassemble any removed assembly from your records alone, with no leftover or unknown parts.",
+      "mistakes": ["Throwing away fasteners and clips that cannot be bought again.", "Relying on memory instead of photos.", "Cutting wiring instead of unplugging it."]
+    },
+    {
+      "id": "mechanical-basics", "name": "Mechanical Basics & Fasteners", "tier": 1, "requires": ["workshop-and-safety"], "hours": 15,
+      "summary": "Torque, thread types, penetrating oil and the right tool for each fastener are the foundation of every job on an old car.",
+      "steps": ["Learn the difference between metric and imperial threads and use a thread gauge before replacing a bolt.", "Use penetrating oil, heat and the right-sized socket on seized fasteners, rather than a worn spanner.", "Tighten critical fasteners to the specification in the workshop manual with a calibrated torque wrench.", "Clean and lightly grease threads before reassembly, using thread lock only where specified."],
+      "drills": ["Remove and refit 20 seized bolts using heat, oil and the proper tool, without rounding any.", "Torque a wheel and a cylinder head bolt sequence to the manual's values."],
+      "mastery": "You can remove a seized fastener without damage and refit critical bolts to the published torque.",
+      "mistakes": ["Using a spanner that is slightly too big and rounding the head.", "Over-tightening small bolts into aluminium.", "Mixing metric and imperial fasteners."]
+    },
+    {
+      "id": "rust-assessment-removal", "name": "Rust Assessment & Removal", "tier": 2, "requires": ["documentation-and-teardown", "mechanical-basics"], "hours": 40,
+      "summary": "Rust is the main enemy of a restoration, and you must find all of it, cut out what is structural and treat the rest.",
+      "steps": ["Strip paint from suspect areas with a wire wheel or media blasting to see the true extent.", "Tap panels with a small hammer and probe seams with a screwdriver to find thin or perforated metal.", "Remove loose rust with abrasive discs, then convert or remove surface rust with a rust treatment.", "Mark and measure sections to be cut out so replacements fit properly."],
+      "drills": ["Strip and map all rust on one panel and draw a diagram of it.", "Treat and prime 1 square metre of surface rust, then compare to an untreated sample after one month."],
+      "mastery": "You can produce a full rust map of the car and distinguish surface rust from structural rot with a repair plan for each.",
+      "mistakes": ["Covering rust with filler or paint.", "Cutting out too little and leaving rust behind.", "Skipping dust protection when grinding."]
+    },
+    {
+      "id": "welding-basics", "name": "Welding Sheet Metal", "tier": 2, "requires": ["rust-assessment-removal"], "hours": 40,
+      "summary": "MIG welding thin steel without burning through is the key skill for fitting repair panels to old bodywork.",
+      "steps": ["Practise on scrap of the same gauge as car panels, around 0.8 to 1.0 mm.", "Set the machine's voltage and wire speed for thin steel and use short stitch welds, not continuous runs.", "Grind welds flush and check for pinholes and distortion.", "Wear an auto-darkening helmet, leather gloves and non-flammable clothing, and clear flammable items from the area."],
+      "drills": ["Run 50 stitch welds on scrap strips and check each for penetration by bending.", "Weld a butt joint in two 300 mm pieces of 1 mm steel with less than 1 mm of warp."],
+      "mastery": "You can weld a butt joint in car-gauge steel with full penetration and minimal distortion, and no burn-throughs.",
+      "mistakes": ["Welding long continuous beads that warp the panel.", "Welding near fuel, upholstery or sound deadening.", "Leaving pinholes that let moisture in later."]
+    },
+    {
+      "id": "panel-repair-bodywork", "name": "Panel Repair & Bodywork", "tier": 2, "requires": ["welding-basics"], "hours": 60,
+      "summary": "Repair panels, dent work and thin skim filler bring the body back to a straight, smooth shape before paint.",
+      "steps": ["Cut out damaged metal with a small cutting disc and make repair sections that match the original profile.", "Clamp the new section in place, tack weld, check alignment and then complete the welds.", "Hammer and dolly out minor dents, and apply filler only in thin layers on bare, clean steel.", "Block sand with a guide coat to reveal low spots, and repeat until the panel is true."],
+      "drills": ["Make and fit a sill or floor repair section from flat sheet.", "Block sand a panel through three grits until the guide coat shows no low spots."],
+      "mastery": "You can repair a rusted panel with a welded-in patch that needs only a thin skim of filler and is visibly straight.",
+      "mistakes": ["Using thick filler as a structural repair.", "Sanding with too coarse a paper into the panel shape.", "Welding in a new panel without checking door and panel gaps first."]
+    },
+    {
+      "id": "engine-and-drivetrain", "name": "Engine & Drivetrain Rebuild", "tier": 3, "requires": ["mechanical-basics", "documentation-and-teardown"], "hours": 80,
+      "summary": "Restoring an engine, gearbox and axle means measuring wear, replacing parts to specification and assembling to tight tolerances.",
+      "steps": ["Strip the engine on a stand, keeping each piston and bearing cap in order, and clean parts in a parts washer.", "Measure bore, crank journals and clearances with a micrometer and plastigauge against the workshop manual.", "Send the head and block to a machine shop for any boring, honing or resurfacing needed.", "Assemble with assembly lube, new gaskets and seals, torque all bolts in sequence and prime the oil system before first start."],
+      "drills": ["Measure all main and big-end journals and record them against the manual limits.", "Assemble a rebuilt short block and turn it over by hand to check for smooth rotation."],
+      "mastery": "You can rebuild an engine to the manual's tolerances and it starts, runs and holds oil pressure with no leaks.",
+      "mistakes": ["Skipping measurement and just fitting new parts.", "Assembling dry without assembly lube, causing a dry start.", "Missing torque sequences on the cylinder head."]
+    },
+    {
+      "id": "brakes-suspension-steering", "name": "Brakes, Suspension & Steering", "tier": 3, "requires": ["mechanical-basics", "rust-assessment-removal"], "hours": 40,
+      "summary": "Safety critical systems must be rebuilt or replaced to a high standard because they keep the car on the road.",
+      "steps": ["Replace all rubber bushes, ball joints, brake hoses and worn steering parts with quality parts.", "Rebuild or replace calipers, wheel cylinders and the master cylinder, and renew all brake lines if corroded.", "Bleed the brakes thoroughly in the manufacturer's sequence, and check for a firm pedal.", "Have wheel alignment and geometry set by a qualified shop once the car is on its wheels."],
+      "drills": ["Rebuild one full corner of the car and torque it to the manual's specification.", "Bleed the brake system twice, then test for pedal sag after a minute of steady pressure."],
+      "mastery": "You can rebuild a full brake and suspension system and the car passes an independent safety inspection.",
+      "mistakes": ["Reusing old brake hoses.", "Tightening suspension bushes with the car hanging on its springs.", "Skipping professional alignment and tyre wear checks."]
+    },
+    {
+      "id": "wiring-and-electrics", "name": "Wiring & Electrics", "tier": 3, "requires": ["mechanical-basics", "documentation-and-teardown"], "hours": 35,
+      "summary": "Old looms become brittle and unsafe, so you repair or replace them correctly with the right wire, fuses and connectors.",
+      "steps": ["Test the old loom for brittle insulation, burnt connectors and incorrect past repairs.", "Use a wiring diagram and replace wire with the same colour code and a suitable gauge, with proper fuses.", "Crimp and solder connectors properly, and protect joints with heat-shrink.", "Test each circuit with a multimeter before connecting the battery."],
+      "drills": ["Rewire the lighting circuit on a bench using the diagram and test every lamp.", "Trace and fix one deliberate fault on a spare loom using only the diagram and a multimeter."],
+      "mastery": "You can wire a complete lighting and ignition circuit from a diagram, and all circuits are fused and work first time.",
+      "mistakes": ["Using wire that is too thin for the load.", "Skipping fuses on new circuits.", "Using twisted joints covered only with tape."]
+    },
+    {
+      "id": "paint-and-finish", "name": "Paint & Finish", "tier": 4, "requires": ["panel-repair-bodywork"], "hours": 80,
+      "summary": "A durable, glossy paint finish takes patient preparation, correct primer, base and clear application, and careful polishing.",
+      "steps": ["Prepare the body with epoxy primer on bare metal, high-build primer and final block sanding to 400 grit.", "Mask carefully, clean with a wax and grease remover and spray in a ventilated, dust-controlled booth or space.", "Apply base coats in even passes and a clear coat with the correct flash time between coats.", "Wet sand and polish the clear after full cure, avoiding edges and panel creases."],
+      "drills": ["Spray a test panel with primer, base and clear, and inspect for runs, orange peel and dust.", "Wet sand and polish a test panel from 1500 to 3000 grit and finish with compound."],
+      "mastery": "You can paint a panel to a gloss with no runs or contamination, and match its colour to the adjacent panel.",
+      "mistakes": ["Spraying in a dusty space with no respirator.", "Applying clear too thick and getting runs.", "Skipping the curing time before polishing."]
+    },
+    {
+      "id": "trim-and-upholstery", "name": "Interior, Trim & Final Assembly", "tier": 4, "requires": ["paint-and-finish", "wiring-and-electrics"], "hours": 70,
+      "summary": "The final assembly brings glass, seals, chrome, headlining and seats together, and any shortcuts here show.",
+      "steps": ["Fit new door seals and weatherstrips before refitting glass, using the manual's sequence.", "Refit chrome and trim with new clips, protecting fresh paint with masking tape.", "Replace or retrim seats and carpets using templates taken from the originals.", "Check all door, boot and bonnet gaps and adjust hinges and latches before the final polish."],
+      "drills": ["Fit a set of door seals and test for water leaks with a hose.", "Retrim one seat panel using the original as a template."],
+      "mastery": "You can complete the final assembly with even panel gaps, no water leaks and no rattles on a test drive.",
+      "mistakes": ["Fitting trim before the paint has fully cured.", "Reusing old brittle clips that fail.", "Ignoring panel gaps until the paint is done."]
+    },
+    {
+      "id": "fuel-cooling-exhaust", "name": "Fuel, Cooling & Exhaust Systems", "tier": 3, "requires": ["mechanical-basics", "rust-assessment-removal"], "hours": 30,
+      "summary": "Tanks, lines, radiators and exhausts age badly, and renewing them properly prevents fires, overheating and fumes.",
+      "steps": ["Drain and inspect the fuel tank, flush or replace it, and renew all rubber fuel hose with ethanol-resistant hose.", "Replace steel fuel lines that show pitting, and route them clear of heat and sharp edges.", "Flush or recore the radiator, replace hoses and thermostat, and pressure test the cooling system.", "Fit the exhaust with new hangers and gaskets and check for leaks and clearance from fuel lines."],
+      "drills": ["Pressure test the cooling system at the cap rating and watch for any drop over 15 minutes.", "Run the engine for 20 minutes at idle with a temperature gauge and check every fuel joint for weeps."],
+      "mastery": "You can fit and test fuel, cooling and exhaust systems with no leaks and the engine holds a steady temperature.",
+      "mistakes": ["Using old rubber hose that is not rated for modern fuel.", "Welding or grinding near a tank that has not been purged.", "Routing a fuel line next to the exhaust."]
+    },
+    {
+      "id": "concours-or-registration", "name": "Inspection, Registration & Showing", "tier": 5, "requires": ["trim-and-upholstery", "engine-and-drivetrain", "brakes-suspension-steering"], "hours": 40,
+      "summary": "The completion of a restoration includes legal inspection, road testing, and optionally judging at a concours or club show.",
+      "steps": ["Complete a full shakedown of 300 miles or more, rechecking every fastener and fluid level afterwards.", "Submit for roadworthiness inspection, registration and insurance with a full photo record of the build.", "Prepare the car for a concours by cleaning every detail and comparing to the judging criteria.", "Present the car with a build book containing photos and receipts."],
+      "drills": ["Do a 300 mile shakedown in stages, listing every fault or leak found after each.", "Write a build book of at least 30 pages documenting the restoration."],
+      "mastery": "You have registered the restored car for the road and taken it to a show, with a documented build and no outstanding faults.",
+      "mistakes": ["Driving long distances before checking the shakedown list.", "Failing to tell the insurer about changes.", "Skipping documentation that proves originality."]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "hobby": "meta-learning",
+  "nodes": [
+    {
+      "id": "memory-techniques", "name": "Mnemonics and Memory Palaces", "tier": 2, "requires": ["learning-myths"], "hours": 5,
+      "summary": "Vivid imagery and familiar places give arbitrary facts something to hold on to. Mnemonics suit lists, vocabulary and names, while understanding suits everything else.",
+      "steps": ["Pick a familiar route of 10 places in your home and fix their order.", "Turn each item on a list into a bright, odd image and put it at a place.", "Walk the route mentally to recall the list in order.", "Use acronyms and rhymes for short sequences, and keep the palace for longer ones."],
+      "drills": ["Memorise a list of 10 random words with a palace and recall them after 1 hour.", "Learn 10 foreign vocabulary words by image association and test after 2 days."],
+      "mastery": "You can memorise 15 unrelated items in 10 minutes and recall all in order after an hour.",
+      "mistakes": ["Using mnemonics for ideas that should be understood.", "Making images dull and ordinary.", "Reusing one palace without clearing it."]
+    },
+    {
+      "id": "learning-myths", "name": "Dropping Learning Myths", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Many popular habits, such as rereading and highlighting, feel productive but work poorly. Learning how memory really works lets you stop wasting hours.",
+      "steps": ["List how you currently study and mark which methods are rereading, highlighting or cramming.", "Learn that fluency while rereading is an illusion; recognising text is not the same as recalling it.", "Read about the learning-styles myth: no good evidence supports matching teaching to a visual or auditory style.", "Choose one old habit to replace this week with a tested method."],
+      "drills": ["Study a short text by rereading and another by self-testing, then quiz yourself on both a day later.", "Write down 5 study habits and rate their evidence from 1 to 5 after reading a review."],
+      "mastery": "You can explain why rereading and highlighting are weak, and name three methods with strong evidence, in under 2 minutes.",
+      "mistakes": ["Trusting how easy something feels as a sign you have learned it.", "Believing you are a purely visual or auditory learner.", "Changing nothing after learning the evidence."]
+    },
+    {
+      "id": "focused-and-diffuse", "name": "Focused and Diffuse Thinking", "tier": 1, "requires": ["learning-myths"], "hours": 2,
+      "summary": "The brain works in a tight, focused mode and a relaxed, diffuse mode. Hard problems need both, which is why walks and sleep often unlock solutions.",
+      "steps": ["Work on a tough problem for 25 minutes in a focused block with no distractions.", "Take a 5 minute break away from screens: walk, stretch or look out of a window.", "Return and notice whether new ideas appear after the break.", "Notice that solutions often arrive in the shower or on a walk, after focused effort."],
+      "drills": ["Do 4 sessions of 25 minutes work plus 5 minutes rest, on a hard topic, and write down ideas that arrive during rests.", "Try a 15 minute walk after a stuck problem on 3 occasions and note results."],
+      "mastery": "You can complete a 2 hour study session with four focused blocks and deliberate breaks, and list at least 2 insights that came during breaks.",
+      "mistakes": ["Switching to your phone during breaks, which keeps the brain focused.", "Giving up on a hard problem before the diffuse mode has a chance.", "Studying for hours without any break."]
+    },
+    {
+      "id": "pomodoro-and-procrastination", "name": "Starting and Staying on Task", "tier": 1, "requires": ["focused-and-diffuse"], "hours": 2,
+      "summary": "Beating procrastination is about process, not willpower. Short timed blocks make starting easy by focusing on effort rather than outcome.",
+      "steps": ["Set a timer for 25 minutes and commit only to the process, not to finishing.", "Remove cues: put your phone in another room and close unrelated tabs.", "Decide the next task the night before so you start without deciding.", "Reward yourself after the block with something small and enjoyable."],
+      "drills": ["Complete 4 Pomodoros a day for 5 days and log how many you finished.", "Write tomorrow's first task each evening for 7 days and start it within 5 minutes of sitting down."],
+      "mastery": "You can complete at least 4 distraction-free 25 minute blocks a day on 5 days out of 7 for two consecutive weeks.",
+      "mistakes": ["Planning big, vague tasks that are hard to start.", "Checking messages mid-block.", "Skipping the break and burning out by the afternoon."]
+    },
+    {
+      "id": "sleep-and-body", "name": "Sleep, Exercise and Learning", "tier": 1, "requires": ["learning-myths"], "hours": 2,
+      "summary": "Memory consolidates during sleep, and exercise improves attention and mood. Treating these as part of study, not as extras, raises results more than any trick.",
+      "steps": ["Aim for 7 to 9 hours of sleep, especially the night after learning something new.", "Avoid all-night cramming; review before bed and again in the morning.", "Do 20 to 30 minutes of moderate exercise on most days before or after study.", "Limit caffeine late in the day and screens in the hour before sleep."],
+      "drills": ["Track sleep for 14 days and compare quiz scores on well-rested versus short-sleep days.", "Add a 20 minute brisk walk before study on 5 days and rate your focus afterwards."],
+      "mastery": "You can show from your own log that you sleep at least 7 hours on 5 of 7 nights for 4 weeks, and link it to your quiz scores.",
+      "mistakes": ["Cutting sleep before an exam to fit in more study.", "Using caffeine to replace sleep.", "Treating exercise as optional when time is short."]
+    },
+    {
+      "id": "retrieval-practice", "name": "Retrieval Practice", "tier": 2, "requires": ["learning-myths", "pomodoro-and-procrastination"], "hours": 5,
+      "summary": "Pulling information out of memory strengthens it far more than putting it in again. Self-testing is the most reliably useful study habit known.",
+      "steps": ["After reading a page, close the book and write everything you remember.", "Check against the text and mark gaps in a different colour.", "Use flashcards with a question on one side and the answer on the other, and answer aloud first.", "Make practice questions as you read, so you can test yourself later without extra preparation."],
+      "drills": ["Do a blank-page recall after each of 5 chapters and score the percentage recalled.", "Make 20 flashcards from a lecture and test yourself twice over the following two days."],
+      "mastery": "You can recall at least 70 percent of a chapter's key points from a blank page 24 hours after reading it.",
+      "mistakes": ["Peeking at the answer too fast without trying to recall.", "Making cards with too much information.", "Testing only on easy items to feel good."]
+    },
+    {
+      "id": "spaced-repetition", "name": "Spaced Repetition", "tier": 2, "requires": ["retrieval-practice"], "hours": 6,
+      "summary": "Reviewing at growing intervals fights the forgetting curve. A flashcard app that schedules reviews does the planning for you.",
+      "steps": ["Install a spaced-repetition app such as Anki and learn how its decks and ratings work.", "Create atomic cards, each testing one fact or idea in your own words.", "Do your reviews every day, even for 10 minutes, rather than in rare long bursts.", "Rate each card honestly as again, hard, good or easy to tune the schedule.", "Delete or rewrite cards that you keep failing."],
+      "drills": ["Add 10 new cards a day for 14 days and finish all reviews each day.", "Check your retention rate after 30 days and aim for 85 to 90 percent on mature cards."],
+      "mastery": "You can keep a deck of 300 cards with an average retention of at least 85 percent and a daily review habit for 30 days in a row.",
+      "mistakes": ["Adding too many new cards a day, creating a backlog of reviews.", "Making cards that are vague or contain lists to memorise.", "Skipping days, so reviews pile up and the habit collapses."]
+    },
+    {
+      "id": "interleaving-and-variation", "name": "Interleaving and Variation", "tier": 2, "requires": ["retrieval-practice"], "hours": 4,
+      "summary": "Mixing problem types in one session feels harder than practising one type at a time, yet it builds the ability to choose the right method. Variation makes knowledge transfer.",
+      "steps": ["Instead of ten problems of one kind, mix three different types in a random order.", "Before solving each, name which method applies and why.", "Vary conditions: study in different rooms and at different times.", "Return to earlier topics in each session so old material stays alive."],
+      "drills": ["Do a mixed set of 15 problems from 3 topics and compare accuracy with a blocked set after 3 days.", "Alternate two skills in a 30 minute session, switching every 10 minutes."],
+      "mastery": "You can identify the correct method for a randomly ordered set of 15 mixed problems with at least 80 percent accuracy.",
+      "mistakes": ["Giving up on interleaving because it feels slower.", "Mixing topics you have not yet learned individually.", "Practising only the type you like."]
+    },
+    {
+      "id": "note-taking-systems", "name": "Notes That Help You Learn", "tier": 2, "requires": ["retrieval-practice"], "hours": 4,
+      "summary": "Notes are not a record; they are a tool for thinking and recall. Methods such as Cornell notes and question-based notes build in retrieval from the start.",
+      "steps": ["Divide a page into a cue column, a notes area and a summary strip, as in Cornell notes.", "Write notes in your own words, not copied text, and leave room for questions.", "After class, write cue questions in the margin and cover the notes to test yourself.", "Summarise each page in two sentences at the bottom."],
+      "drills": ["Take Cornell-style notes from 3 lectures or chapters and quiz yourself from the cue column the next day.", "Rewrite one set of notes as a one-page concept map and compare which helps recall."],
+      "mastery": "You can answer 8 of 10 cue questions from notes made a week earlier, without looking at the notes column.",
+      "mistakes": ["Transcribing everything word for word.", "Never reviewing notes after writing them.", "Using colourful highlights in place of thinking."]
+    },
+    {
+      "id": "chunking-concepts", "name": "Chunking and Mental Models", "tier": 3, "requires": ["spaced-repetition", "note-taking-systems"], "hours": 6,
+      "summary": "Experts hold large patterns as single chunks. Building chunks through understanding, practice and context frees working memory for harder thinking.",
+      "steps": ["Pick a small piece of a subject and understand it fully, including why it works.", "Practise it until you can do it without thinking, then connect it to related ideas.", "Draw a map linking chunks together into a bigger model of the field.", "Test the chunk by applying it in a new context."],
+      "drills": ["Build a concept map of one topic with at least 15 nodes and explain it aloud in 5 minutes.", "Practise 10 problems on one chunk, then apply it to a different context."],
+      "mastery": "You can explain a topic's main concepts and their links on a blank page, with at least 15 connected ideas, without notes.",
+      "mistakes": ["Memorising steps without understanding.", "Practising a chunk once and assuming it is learnt.", "Keeping topics isolated rather than linking them."]
+    },
+    {
+      "id": "feynman-technique", "name": "The Feynman Technique", "tier": 3, "requires": ["retrieval-practice", "note-taking-systems"], "hours": 4,
+      "summary": "Explaining an idea in plain language exposes exactly what you do not understand. It converts shaky familiarity into real comprehension.",
+      "steps": ["Write the concept's name at the top of a page and explain it as to a 12 year old.", "Mark every place where you hesitate, use jargon or hand-wave.", "Return to your source for those gaps and relearn them.", "Rewrite the explanation with simple words and an example, then say it aloud."],
+      "drills": ["Use the method on 5 concepts, marking at least 3 gaps in each first draft and closing them.", "Explain a topic to a friend in 5 minutes and answer their 3 questions."],
+      "mastery": "You can explain a new concept in plain language in 5 minutes so a non-expert can repeat the main idea correctly.",
+      "mistakes": ["Hiding behind technical vocabulary.", "Skipping the return to source step.", "Explaining only to yourself, which hides gaps."]
+    },
+    {
+      "id": "deliberate-practice", "name": "Deliberate Practice", "tier": 3, "requires": ["chunking-concepts", "interleaving-and-variation"], "hours": 8,
+      "summary": "Effective skill practice targets your weakest sub-skill, uses feedback, and sits slightly beyond your comfort zone. It differs from simply repeating what you already do well.",
+      "steps": ["Break the skill into parts and identify the one part that limits you most.", "Design a drill for just that part with clear success criteria.", "Get immediate feedback from a coach, a recording or a scoring system.", "Practise in short, intense blocks of 20 to 40 minutes and then rest.", "Re-assess weekly and move on when the weak part is no longer the limiter."],
+      "drills": ["Pick one skill and run 5 sessions of 30 minutes focused on one weakness, recording results each time.", "Record yourself or get feedback from an expert at least twice and note changes."],
+      "mastery": "You can show measurable improvement, such as a 20 percent increase in a score or time, in a targeted sub-skill after 4 weeks of deliberate practice.",
+      "mistakes": ["Repeating what you already do well because it feels good.", "Practising with no feedback.", "Practising for hours past the point of focused effort."]
+    },
+    {
+      "id": "learning-plans", "name": "Designing a Learning Plan", "tier": 3, "requires": ["spaced-repetition", "deliberate-practice"], "hours": 6,
+      "summary": "Learning a new subject quickly depends on structure: a goal, a map of sub-skills, the best resources and a schedule. A good plan avoids wandering.",
+      "steps": ["State a specific goal with a date and a test, such as passing a B1 exam by June.", "Decompose the subject into sub-skills and rank them by importance.", "Choose two or three high-quality resources, not twenty.", "Set a weekly schedule with practice, review and a fortnightly checkpoint.", "Adjust the plan after each checkpoint."],
+      "drills": ["Write a 12 week plan for a skill you want, with weekly goals and a final test.", "Run weeks 1 and 2 and revise the plan based on what you learned."],
+      "mastery": "You can produce a 12 week plan with measurable goals, sources and a review schedule, and follow it for 4 weeks with 80 percent of sessions done.",
+      "mistakes": ["Collecting resources instead of using them.", "Setting vague goals with no test.", "Never revising the plan when it stops working."]
+    },
+    {
+      "id": "transfer-and-analogy", "name": "Transfer and Learning Across Fields", "tier": 4, "requires": ["chunking-concepts", "learning-plans"], "hours": 10,
+      "summary": "Experts apply principles from one domain to another. Seeing underlying structure rather than surface features is what makes new subjects quicker each time.",
+      "steps": ["After learning a topic, write the underlying principle in one general sentence.", "Look for the same principle in a different field and write down the parallel.", "Use analogies to explain new ideas through ones you know.", "Test transfer by solving a problem from a new domain with the old principle."],
+      "drills": ["Write 5 principle statements from different fields and find a parallel for each.", "Solve 5 problems in a new area using a principle from an old one and record your success rate."],
+      "mastery": "You can show three examples where a principle from one field helped you solve a problem in another, and explain the shared structure.",
+      "mistakes": ["Matching on surface similarity rather than structure.", "Forcing analogies that do not fit.", "Assuming anything you know applies elsewhere."]
+    },
+    {
+      "id": "learning-projects", "name": "Project-Based and Rapid Skill Acquisition", "tier": 4, "requires": ["learning-plans", "feynman-technique"], "hours": 15,
+      "summary": "Building something real is the fastest way to find gaps. A 20 to 30 hour focused project on a new skill shows what you can truly do.",
+      "steps": ["Pick a small concrete project, such as a short song, a basic web page or a conversation in a new language.", "Learn only the sub-skills needed, then build, break and fix.", "Get feedback at the halfway mark from someone more skilled.", "Present the finished project and write a short review of what worked."],
+      "drills": ["Complete a 20 hour project in a new skill in under 6 weeks, logging hours.", "Present the project to two people and take on at least 3 pieces of feedback."],
+      "mastery": "You can complete a defined 20 to 30 hour project in a new subject and demonstrate it to someone who can judge quality.",
+      "mistakes": ["Choosing a project too big to finish.", "Learning everything first and never starting.", "Skipping the feedback step."]
+    },
+    {
+      "id": "metacognition-review", "name": "Monitoring Your Own Learning", "tier": 4, "requires": ["deliberate-practice", "transfer-and-analogy"], "hours": 8,
+      "summary": "Metacognition means judging accurately what you know and do not know. Calibrating your confidence prevents the overconfidence that ruins exams and projects.",
+      "steps": ["Before each quiz, predict your score and compare it with the result.", "Keep a learning journal with weekly notes on what worked and what did not.", "Track confidence against accuracy on flashcards to find your blind spots.", "Run a monthly review and change one habit based on the data."],
+      "drills": ["Predict your score on 10 quizzes, and compute the average gap between prediction and result.", "Keep a weekly learning journal for 8 weeks and make one change a month."],
+      "mastery": "You can predict your quiz scores to within 10 percentage points on 8 of 10 quizzes.",
+      "mistakes": ["Feeling confident because material feels familiar.", "Keeping no records, so you cannot see patterns.", "Changing many things at once."]
+    },
+    {
+      "id": "teaching-learning-skills", "name": "Teaching Learning Skills", "tier": 5, "requires": ["learning-projects", "metacognition-review"], "hours": 12,
+      "summary": "Coaching others in how to study makes you sharpen your own understanding. A good workshop leaves participants with habits they can keep.",
+      "steps": ["Design a one hour workshop on retrieval practice and spaced repetition, with a hands-on practice.", "Give participants a one-page plan and a 14 day challenge to try it.", "Follow up after two weeks to collect results and obstacles.", "Revise the content based on what participants actually did."],
+      "drills": ["Run the workshop with 5 people and collect their quiz results before and after two weeks.", "Write a clear one-page guide to the method and test it with someone new to the idea."],
+      "mastery": "You can lead a workshop in which at least 70 percent of participants adopt a new learning habit and report better recall after 4 weeks.",
+      "mistakes": ["Lecturing about science without letting people practise.", "Overloading beginners with every technique.", "Never following up."]
+    },
+    {
+      "id": "lifelong-learning-system", "name": "A Personal Learning System", "tier": 5, "requires": ["learning-projects", "teaching-learning-skills"], "hours": 15,
+      "summary": "At the highest level you have an integrated, evidence-based way of picking, learning, reviewing and applying any skill you want. It continues for life and adapts to new goals.",
+      "steps": ["Maintain a long-running spaced-repetition deck covering the knowledge you want to keep.", "Run one learning project each quarter and review the results.", "Keep a skill map of what you know, what you are learning and what you want to learn next.", "Share your methods and results through writing or teaching.", "Re-examine your system yearly against new research."],
+      "drills": ["Complete four learning projects in a year, each with a written review.", "Keep your deck's daily reviews unbroken for 90 days and note retention."],
+      "mastery": "You can show a year of tracked learning, with at least 4 completed projects, a daily review streak and retention above 85 percent.",
+      "mistakes": ["Letting the system become more important than the learning.", "Dropping reviews during busy weeks and losing the habit.", "Never updating methods in light of new evidence."]
+    }
+  ]
+}

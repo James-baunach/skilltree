@@ -1,0 +1,165 @@
+{
+  "hobby": "wilderness-first-aid",
+  "nodes": [
+    {
+      "id": "scene-safety", "name": "Scene Safety & Calling for Help", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Protect yourself first, then decide how to summon help from a remote location.",
+      "steps": ["Scan for hazards such as rockfall, moving water, wildlife, lightning and unstable ground before approaching a casualty.", "Put on gloves and eye protection if available, and keep your group together so you do not create a second patient.", "Send two people for help with a written note of location, grid reference, patient details, treatment given and time.", "Learn how a satellite messenger or personal locator beacon sends an SOS, and the local emergency number."],
+      "drills": ["Run 3 mock scene size-ups in different terrain and name every hazard aloud within 60 seconds.", "Write a runner note for a made-up patient with location, time, injuries and vital signs, in under 3 minutes."],
+      "mastery": "You can size up a scene in 60 seconds, name the hazards and write a complete help-request note with a grid reference.",
+      "mistakes": ["Rushing in without checking for hazards.", "Sending a lone runner who may become lost or hurt.", "Giving vague locations like 'near the lake'."]
+    },
+    {
+      "id": "patient-assessment", "name": "Patient Assessment System", "tier": 1, "requires": ["scene-safety"], "hours": 4,
+      "summary": "A structured sequence ensures you find life threats first and track whether a patient is getting better or worse.",
+      "steps": ["Check responsiveness, airway, breathing and circulation in the primary survey, treating life threats as you find them.", "Control massive bleeding before airway if blood is spurting or pooling, then move on to the rest of the survey.", "Do a head-to-toe exam, then record vital signs: pulse, respiratory rate, skin colour and temperature, and level of consciousness.", "Take a SAMPLE history: signs and symptoms, allergies, medications, past history, last meal, events leading up."],
+      "drills": ["Run 10 full assessments on a partner, logging a set of vital signs each time.", "Time yourself and cut a full primary and secondary survey to under 5 minutes by the tenth run."],
+      "mastery": "You can run a full patient assessment on a role-playing partner in under 5 minutes without missing a step.",
+      "mistakes": ["Skipping vital signs because the patient looks fine.", "Treating the dramatic injury and missing a life threat.", "Not writing down findings, so trends are lost."]
+    },
+    {
+      "id": "bleeding-control", "name": "Bleeding Control", "tier": 1, "requires": ["patient-assessment"], "hours": 2,
+      "summary": "Stop severe bleeding quickly with pressure, dressings and, if needed, a tourniquet.",
+      "steps": ["Apply direct pressure using a clean cloth or gauze and hold firmly for at least 10 minutes without peeking.", "Pack deep wounds with gauze, pushing it into the wound and then holding pressure on top.", "Apply a tourniquet 5 to 8 cm above a limb wound that pressure cannot control, and tighten until bleeding stops.", "Write the time of application on the patient and never loosen a tourniquet in the field."],
+      "drills": ["Apply a tourniquet to a training limb in under 60 seconds, 5 times, one-handed on the last two.", "Pack a wound model with gauze and apply a pressure bandage, 4 times, in under 2 minutes each."],
+      "mastery": "You can stop simulated arterial bleeding on an arm or leg with a tourniquet in under 60 seconds.",
+      "mistakes": ["Lifting the dressing to check, which breaks the clot.", "Placing a tourniquet over a joint.", "Removing a tourniquet because the patient is in pain."]
+    },
+    {
+      "id": "wound-care", "name": "Wound Cleaning & Dressing", "tier": 1, "requires": ["bleeding-control"], "hours": 2,
+      "summary": "Once bleeding stops, clean and dress wounds so infection does not turn a minor injury into an evacuation.",
+      "steps": ["Irrigate the wound with at least 500 ml of clean or treated water using a syringe or punctured bag.", "Remove loose debris with clean tweezers, but leave embedded objects in place and pad around them.", "Cover with a non-stick dressing and secure with tape or a bandage, leaving fingers and toes visible to check circulation.", "Check daily for redness spreading, warmth, pus, red streaks or fever, and plan evacuation if these appear."],
+      "drills": ["Irrigate and dress 5 simulated wounds on a partner, each in under 6 minutes.", "Dress a hand wound so the fingertips are still visible and test capillary refill on all 5 fingers."],
+      "mastery": "You can irrigate, dress and bandage a simulated hand wound in 6 minutes with circulation checked afterwards.",
+      "mistakes": ["Using hydrogen peroxide or strong antiseptic that damages tissue.", "Wrapping a bandage so tight it cuts off circulation.", "Pulling out an embedded object and causing more bleeding."]
+    },
+    {
+      "id": "cpr-airway", "name": "CPR & Airway Management", "tier": 1, "requires": ["patient-assessment"], "hours": 4,
+      "summary": "Start CPR for a cardiac arrest, but know that in the backcountry, prolonged resuscitation has limits.",
+      "steps": ["Open the airway with a head tilt and chin lift, or a jaw thrust if spinal injury is suspected.", "Check for normal breathing for no more than 10 seconds, then begin 30 compressions at 100 to 120 per minute.", "Compress at least 5 cm deep on the lower half of the sternum and allow full chest recoil between compressions.", "Give 2 rescue breaths after each 30 compressions, or compression-only CPR if you are untrained or unwilling."],
+      "drills": ["Do 5 cycles of 30:2 on a manikin, keeping the rate at 110 beats per minute with a metronome app.", "Practise 10 airway positioning repetitions including the jaw thrust, and recovery position transfers."],
+      "mastery": "You can give 2 minutes of CPR on a manikin at 100 to 120 compressions a minute and correct depth.",
+      "mistakes": ["Compressing too shallowly or too slowly.", "Pausing compressions for long periods to give breaths.", "Continuing endlessly without considering exhaustion or hypothermia."]
+    },
+    {
+      "id": "fractures-splinting", "name": "Fractures & Splinting", "tier": 2, "requires": ["patient-assessment", "bleeding-control"], "hours": 4,
+      "summary": "Immobilise broken bones and dislocations to reduce pain and further damage, always checking circulation, sensation and movement.",
+      "steps": ["Check pulse, sensation and movement below the injury before and after any splinting, and record the findings.", "Immobilise the joint above and below the break, padding gaps with clothing or foam.", "Use a sam splint or improvised rigid splint, and secure with bandages that are snug but not tight.", "Elevate the limb and apply cold packs wrapped in cloth for 20 minutes at a time."],
+      "drills": ["Splint a forearm, ankle and wrist on a partner in 5 minutes each, with a full circulation check.", "Practise a sling and swathe for a shoulder injury, then a buddy splint for fingers and toes."],
+      "mastery": "You can splint a simulated forearm or ankle fracture in 5 minutes with circulation checks before and after.",
+      "mistakes": ["Tying bandages too tightly over swelling.", "Forgetting to check circulation after splinting.", "Trying to realign a deformed limb without training."]
+    },
+    {
+      "id": "spinal-injuries", "name": "Spinal Injury Management", "tier": 2, "requires": ["patient-assessment"], "hours": 5,
+      "summary": "Decide when a spinal injury is possible, hold the head and neck still, and use clinical rules to clear the spine when appropriate.",
+      "steps": ["Suspect a spinal injury after a fall from height, a diving injury, a high-speed impact or neck pain with numbness.", "Stabilise the head in line with the body, holding it with both hands, and instruct the patient not to move.", "Apply the wilderness spine assessment: check for distraction injury, intoxication, altered consciousness and midline tenderness.", "If you must move the patient, log roll with at least 4 people, keeping the head, neck and trunk in a straight line."],
+      "drills": ["Practise holding manual in-line stabilisation for 5 minutes while a partner is assessed.", "Do 3 log rolls with a team of 4, aiming to keep alignment while the patient is moved onto a pad."],
+      "mastery": "You can apply manual spine stabilisation and lead a 4 person log roll that keeps the head and trunk in line.",
+      "mistakes": ["Leaving a patient in a risky position alone.", "Asking the patient to turn their head to test movement.", "Clearing the spine when the patient is intoxicated or distracted."]
+    },
+    {
+      "id": "hypothermia-cold", "name": "Hypothermia & Cold Injury", "tier": 2, "requires": ["patient-assessment"], "hours": 4,
+      "summary": "Recognise the stages of hypothermia and frostbite, and rewarm the patient safely while preventing further heat loss.",
+      "steps": ["Spot the umbles: stumbles, mumbles, fumbles and grumbles, then shivering that stops as hypothermia worsens.", "Remove wet clothing, insulate from the ground, and wrap the patient in a vapour barrier with a hot water bottle at the torso.", "Give warm sweet drinks only if the patient is awake and able to swallow.", "Handle severely cold patients gently, since rough movement can trigger cardiac arrhythmia, and plan an early evacuation."],
+      "drills": ["Build a hypothermia wrap with a sleeping pad, sleeping bag, tarp and hot water bottle in under 10 minutes.", "Review 5 case scenarios and classify each as mild, moderate or severe hypothermia with a treatment plan."],
+      "mastery": "You can build a hypothermia wrap in 10 minutes and classify the stage of hypothermia from a case description.",
+      "mistakes": ["Rubbing the limbs vigorously, which can cause damage and shock.", "Giving alcohol, which speeds heat loss.", "Leaving the patient on cold ground without insulation."]
+    },
+    {
+      "id": "heat-illness", "name": "Heat Illness & Dehydration", "tier": 2, "requires": ["patient-assessment"], "hours": 3,
+      "summary": "Recognise heat exhaustion and heatstroke, cool the patient rapidly and manage fluids and electrolytes.",
+      "steps": ["Tell heat exhaustion, with sweaty skin, cramps and nausea, from heatstroke, with confusion, hot skin and collapse.", "Move the patient to shade, remove excess clothing and fan while spraying with water.", "Immerse a heatstroke patient in cold water if possible, or apply ice packs to the neck, armpits and groin.", "Give oral fluids with electrolytes to conscious patients, and evacuate any heatstroke patient immediately."],
+      "drills": ["Practise a cooling plan for a simulated heatstroke patient with limited water, in 5 minutes.", "Calculate hourly fluid needs for a hiker sweating 1 litre an hour on a 6 hour hike."],
+      "mastery": "You can distinguish heat exhaustion from heatstroke in 5 case scenarios and describe the correct cooling steps.",
+      "mistakes": ["Giving only plain water when salts are also lost.", "Failing to treat confusion as an emergency.", "Stopping cooling as soon as the patient says they feel better."]
+    },
+    {
+      "id": "environmental-emergencies", "name": "Bites, Stings & Allergic Reactions", "tier": 2, "requires": ["patient-assessment"], "hours": 4,
+      "summary": "Handle anaphylaxis, snakebite, and insect and tick exposure with treatments that do not make things worse.",
+      "steps": ["Recognise anaphylaxis: hives, swelling of the lips or throat, wheeze, dizziness, and give intramuscular epinephrine to the outer thigh.", "Repeat epinephrine after 5 to 15 minutes if symptoms persist, and give an antihistamine only as a second-line drug.", "Treat a snakebite by keeping the patient calm, immobilising the limb at heart level, and evacuating without cutting or sucking.", "Remove ticks with fine-tipped tweezers close to the skin, and note the date for later symptom checks."],
+      "drills": ["Practise using an epinephrine auto-injector trainer 5 times on a pad, naming the injection site.", "Remove a practice tick with tweezers 3 times, pulling straight upwards without squeezing the body."],
+      "mastery": "You can recognise anaphylaxis from a scenario and use an auto-injector trainer correctly in under 30 seconds.",
+      "mistakes": ["Waiting to see if symptoms improve before using epinephrine.", "Applying a tourniquet or ice to a snakebite.", "Squeezing a tick's body and leaving the head in the skin."]
+    },
+    {
+      "id": "burns-and-lightning", "name": "Burns, Lightning & Altitude", "tier": 3, "requires": ["wound-care", "hypothermia-cold"], "hours": 5,
+      "summary": "Burns, lightning strikes and altitude illness each have specific field treatments and clear rules for descent or evacuation.",
+      "steps": ["Cool burns with cool running water for 10 to 20 minutes, then cover loosely with a non-stick dressing.", "After a lightning strike, move patients to safety and start CPR for those in cardiac arrest, treating the ones who are not breathing first.", "Recognise acute mountain sickness by headache, nausea and fatigue above 2500 metres, and stop ascending.", "Descend at least 300 to 500 metres for worsening altitude symptoms, and treat HACE or HAPE as emergencies requiring immediate descent."],
+      "drills": ["Dress 3 simulated burns of different sizes, estimating body surface area with the rule of palms.", "Work through 4 altitude case scenarios and decide continue, rest or descend for each."],
+      "mastery": "You can estimate burn size using the palm rule and make the correct descent decision in 4 altitude scenarios.",
+      "mistakes": ["Applying ice, butter or toothpaste to a burn.", "Treating the obviously injured lightning victim before those with no pulse.", "Continuing to climb with worsening altitude symptoms."]
+    },
+    {
+      "id": "shock-medical", "name": "Shock & Medical Emergencies", "tier": 3, "requires": ["patient-assessment", "cpr-airway"], "hours": 5,
+      "summary": "Recognise shock, chest pain, stroke, diabetic emergencies and seizures, and decide what you can treat in the field.",
+      "steps": ["Treat shock by laying the patient flat, controlling bleeding, keeping them warm and giving nothing by mouth.", "Use the FAST test for stroke: face drooping, arm weakness, speech difficulty and time, and evacuate fast.", "For suspected low blood sugar in a conscious diabetic, give 15 to 20 grams of sugar and recheck after 15 minutes.", "Protect a seizing patient from injury, never hold them down, and time the seizure, calling for help if it exceeds 5 minutes."],
+      "drills": ["Work through 6 case scenarios, each with a primary assessment, a diagnosis guess and a treatment plan.", "Practise the FAST stroke check and a blood sugar response on a partner, 3 times each."],
+      "mastery": "You can correctly identify and respond to shock, stroke, hypoglycaemia and seizure in 4 out of 5 scenarios.",
+      "mistakes": ["Giving food or drink to an unconscious patient.", "Restraining a seizing patient.", "Waiting hours before calling for help with a suspected stroke."]
+    },
+    {
+      "id": "improvised-gear", "name": "Improvised Splints & Litters", "tier": 3, "requires": ["fractures-splinting"], "hours": 5,
+      "summary": "When the kit runs out, use trekking poles, packs, ropes and clothing to splint and carry a patient.",
+      "steps": ["Build a leg splint from trekking poles, a sleeping pad and straps, padded and tied above and below the injury.", "Make a sling and swathe from a shirt or triangular bandage, tying the knot away from the neck.", "Build a litter from two poles and a jacket or a rope weave, and test it with a load before using it.", "Plan carries with at least 6 people, rotating carriers every 15 minutes and keeping the patient's head higher on slopes."],
+      "drills": ["Build a rope-and-pole litter with a team of 6 in 20 minutes and carry a volunteer 50 metres.", "Make 3 improvised splints from pack parts and trekking poles in 8 minutes each."],
+      "mastery": "You can build a working improvised litter in 20 minutes with a team and carry a 70 kg volunteer 100 metres.",
+      "mistakes": ["Tying the litter without testing it with weight.", "Choosing sharp or unpadded splint materials.", "Not rotating carriers, leading to exhaustion and falls."]
+    },
+    {
+      "id": "evacuation-decisions", "name": "Evacuation Decisions & Planning", "tier": 3, "requires": ["patient-assessment", "scene-safety"], "hours": 6,
+      "summary": "Choosing between staying put, walking out, a litter carry or a helicopter is one of the most important decisions in remote care.",
+      "steps": ["Classify the patient as stay, go slowly or urgent, based on vital signs, mechanism of injury and weather.", "Consider the team's strength, daylight left, terrain and distance to the nearest road or helicopter landing zone.", "Prepare a written evacuation plan with a route, timings, communications check-ins and a fallback plan.", "Send a runner or satellite message with a SAMPLE summary, then reassess the patient every 15 minutes."],
+      "drills": ["Write evacuation plans for 3 scenarios, each with route, timing, personnel and contingency in 15 minutes.", "Practise a radio or satellite SOS call with the key information within 60 seconds."],
+      "mastery": "You can write a clear evacuation plan with a route, timings and contingency, and justify the choice of method.",
+      "mistakes": ["Moving a patient in the dark over dangerous terrain.", "Delaying a call for help until the situation is critical.", "Failing to reassess the patient and update the plan."]
+    },
+    {
+      "id": "long-term-care", "name": "Extended Patient Care", "tier": 4, "requires": ["shock-medical", "evacuation-decisions"], "hours": 10,
+      "summary": "When help is more than a day away, you must feed, hydrate, warm and monitor the patient while keeping the team healthy.",
+      "steps": ["Record vital signs every 15 minutes at first and every hour when stable, using a patient care report form.", "Manage fluids, aiming for clear urine at least every 4 to 6 hours, and offer food to patients who are alert.", "Prevent pressure sores by shifting the patient every 2 hours, and manage toileting with respect for privacy.", "Rotate team members for rest and watch for exhaustion, dehydration and cold in the carers."],
+      "drills": ["Run a 4 hour overnight scenario with hourly vital signs and a patient care report.", "Create a shift roster for 6 rescuers over 24 hours, with sleep, food and rotating tasks."],
+      "mastery": "You can run an 8 hour simulated patient care scenario with complete records and no missed reassessments.",
+      "mistakes": ["Neglecting fluids for the patient and the carers.", "Failing to rotate roles, causing fatigue errors.", "Skipping documentation, which loses the trend."]
+    },
+    {
+      "id": "scenario-leadership", "name": "Leading Rescue Scenarios", "tier": 4, "requires": ["improvised-gear", "evacuation-decisions"], "hours": 10,
+      "summary": "Lead a team through a simulated rescue, assigning roles, communicating clearly and staying calm under pressure.",
+      "steps": ["Take command with a clear statement, assign roles such as scribe, runner and primary carer, and brief the plan.", "Use closed-loop communication: give an order, hear it repeated back, and confirm completion.", "Rehearse a multi-casualty scenario using triage categories of immediate, delayed, minor and expectant.", "Hold a debrief after each scenario, naming what went well and what to change, without blame."],
+      "drills": ["Lead 3 mock rescues with different patients, each ending with a 10 minute debrief.", "Run a triage exercise with 5 casualties, sorting them in under 5 minutes."],
+      "mastery": "You can lead a 6 person team through a mock rescue with clear roles and a documented debrief.",
+      "mistakes": ["Doing hands-on care yourself and losing the overview.", "Giving unclear commands to a vaguely addressed group.", "Skipping the debrief when the scenario goes well."]
+    },
+    {
+      "id": "wfa-certification", "name": "WFA Certification & Recertification", "tier": 4, "requires": ["fractures-splinting", "hypothermia-cold", "cpr-airway"], "hours": 20,
+      "summary": "A 16 to 20 hour course from a recognised provider gives you a certificate that is valid for 2 to 3 years.",
+      "steps": ["Choose a provider such as NOLS Wilderness Medicine, Wilderness Medical Associates, SOLO or a national equivalent.", "Attend the full 2 day course with hands-on scenarios, and pass the written and practical assessments.", "Keep your CPR certification current and note the expiry date of both certificates.", "Recertify before expiry with a refresher course and read updated protocols each year."],
+      "drills": ["Complete 5 practice scenarios from the course manual with a partner, one every week.", "Review the course manual's protocols for 30 minutes a month to prevent skill decay."],
+      "mastery": "You can hold a valid WFA certificate and pass a practical assessment with full marks on the primary survey.",
+      "mistakes": ["Letting the certificate lapse without refreshing skills.", "Choosing an unaccredited provider.", "Treating the certificate as a replacement for regular practice."]
+    },
+    {
+      "id": "wfr-course", "name": "Wilderness First Responder", "tier": 5, "requires": ["wfa-certification", "long-term-care"], "hours": 70,
+      "summary": "The WFR is the 70 to 80 hour industry standard for guides and outdoor leaders, covering advanced assessment and long-term care.",
+      "steps": ["Enrol in an 8 to 10 day WFR course from NOLS, WMA, Wilderness Medicine Institute or a national equivalent.", "Study anatomy, physiology, patient assessment and medical decision making before the course begins.", "Complete the practical scenarios, including night simulations, and pass the written examination.", "Recertify every 2 to 3 years with a WFR refresher or a full course."],
+      "drills": ["Read the pre-course materials and complete 20 practice assessment scenarios before day one.", "Run 10 simulated patient assessments with a partner, filling out a SOAP note each time."],
+      "mastery": "You can hold a current WFR certificate and lead a multi-patient scenario with a complete SOAP note for each patient.",
+      "mistakes": ["Underestimating the study load of a 70 hour course.", "Taking the course without any field experience.", "Treating the certificate as permission to exceed your scope of practice."]
+    },
+    {
+      "id": "teach-wfa", "name": "Teaching Wilderness First Aid", "tier": 5, "requires": ["scenario-leadership", "wfa-certification"], "hours": 30,
+      "summary": "Teach the course to others, design realistic scenarios and keep your own skills sharp as an instructor.",
+      "steps": ["Assist a certified instructor on at least 2 courses, observing how they structure lectures and scenarios.", "Complete an instructor training programme or an accredited teaching assessment from a recognised provider.", "Design 5 moulage scenarios with realistic injuries, mood and environmental stressors for students.", "Collect student feedback and run a post-course review to improve the next class."],
+      "drills": ["Write a one hour lesson plan on bleeding control with 3 stations and 3 assessment points.", "Teach a 30 minute class to 6 friends and record their post-class scores on a quiz."],
+      "mastery": "You can run a full WFA scenario day for 12 students with realistic moulage and a structured debrief.",
+      "mistakes": ["Lecturing for hours without hands-on practice.", "Making scenarios too easy or too chaotic.", "Teaching outdated protocols after guidelines change."]
+    },
+    {
+      "id": "expedition-medical", "name": "Expedition Medical Planning", "tier": 5, "requires": ["long-term-care", "evacuation-decisions", "wfr-course"], "hours": 20,
+      "summary": "Plan the medical side of a remote trip: kit, risk assessment, communications, medical forms and emergency action plans.",
+      "steps": ["Collect medical forms from every participant, covering allergies, conditions and medications, and store them securely.", "Build a medical kit sized to the group, trip length and distance from care, with a checklist of expiry dates.", "Write an emergency action plan with contacts, evacuation routes, nearest hospitals and communications schedules.", "Run a pre-trip briefing that covers risks, roles and the plan if the group is split."],
+      "drills": ["Write a one page emergency action plan for a 7 day trip with 2 evacuation routes.", "Audit a first aid kit against a trip-specific checklist and replace every item that has expired."],
+      "mastery": "You can produce a complete medical plan and kit for a 10 day expedition and brief the group in 15 minutes.",
+      "mistakes": ["Copying a generic kit list without adapting to the trip.", "Not holding participants' medical forms in an accessible place.", "Failing to plan for loss of communications."]
+    }
+  ]
+}

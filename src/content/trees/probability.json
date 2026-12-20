@@ -1,0 +1,117 @@
+{
+  "hobby": "probability",
+  "nodes": [
+    {
+      "id": "probability-scale", "name": "The 0 to 1 Scale", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Probability is a number from 0 to 1, or 0 to 100 percent, that measures how likely something is. Fluency with it is the foundation for everything else.",
+      "steps": ["Convert between fractions, decimals and percentages for common chances like 1 in 6 and 3 in 20.", "Match everyday words such as 'unlikely' or 'almost certain' to number ranges and write your own table.", "Practise saying odds in several ways: 1 in 4, 25 percent, 1 to 3 against.", "Remember that all possible outcomes of one event must add to 100 percent."],
+      "drills": ["Convert 20 chances between fractions, percentages and odds in 10 minutes without a calculator.", "Write numeric ranges for 10 vague words and compare with a friend's for 5 minutes."],
+      "mastery": "You can convert any simple chance between fraction, percent and odds form in under 10 seconds and get 18 of 20 right.",
+      "mistakes": ["Confusing 'odds against' with probability.", "Treating 'possible' as meaning 50 percent.", "Letting outcome probabilities sum to more than 100 percent."]
+    },
+    {
+      "id": "counting-outcomes", "name": "Counting Outcomes", "tier": 1, "requires": ["probability-scale"], "hours": 3,
+      "summary": "For equally likely outcomes, probability is favourable outcomes divided by total outcomes. Careful counting solves dice, cards and many puzzles.",
+      "steps": ["List the full sample space for two dice, which has 36 outcomes, in a grid.", "Count the favourable cells for events such as a sum of 7 and divide by 36.", "Use a tree diagram for sequences like three coin flips, which has 8 branches.", "Check that your outcomes really are equally likely before dividing."],
+      "drills": ["Compute the chance of every sum from 2 to 12 with two dice, 15 minutes, and confirm they total 36 cells.", "Roll two dice 100 times, tally the sums, and compare to your calculated figures."],
+      "mastery": "You can compute the probability of any sum on two dice and any outcome count on three coin flips without hints, getting all correct.",
+      "mistakes": ["Treating a sum of 7 as equally likely as 12.", "Counting (3,4) and (4,3) as one outcome.", "Assuming outcomes are equally likely when they are not."]
+    },
+    {
+      "id": "independence-and-gamblers-fallacy", "name": "Independence and Streaks", "tier": 1, "requires": ["counting-outcomes"], "hours": 3,
+      "summary": "Independent events do not remember each other. Understanding this kills the gambler's fallacy and the hot-hand illusion in simple settings.",
+      "steps": ["Multiply probabilities for independent events, such as five heads in a row at 1 in 32.", "Explain why the next flip is still 50 percent after four heads on a fair coin.", "Learn the difference between a streak happening somewhere and the next trial changing.", "Test with a coin or random-number generator to see long streaks arise by chance."],
+      "drills": ["Flip a coin 100 times, record the longest streak, and predict it beforehand using the rule of thumb of about log base 2 of n.", "Write five real-life cases where people expect a 'due' result and explain why it is wrong."],
+      "mastery": "You can explain, with the numbers, why a streak of 6 heads in 200 flips is unremarkable and why the next flip stays at 50 percent.",
+      "mistakes": ["Believing a miss makes a hit more likely next time.", "Applying independence to situations like drawing cards without replacement.", "Seeing patterns in short random sequences."]
+    },
+    {
+      "id": "expected-value-basics", "name": "Expected Value", "tier": 2, "requires": ["counting-outcomes"], "hours": 4,
+      "summary": "Expected value is the probability-weighted average of outcomes. It tells you whether a bet, game or decision pays off over many repeats.",
+      "steps": ["Multiply each outcome by its probability, then add the results.", "Compute the EV of a 6-sided die, which is 3.5, and of a lottery ticket given its prizes.", "Compare options by EV, then ask how much variance you can afford.", "Remember that EV is a long-run average, not a prediction for one trial."],
+      "drills": ["Compute the EV of 10 simple bets or games in one 30-minute sitting, such as a roulette red bet.", "Find the EV of a real offer, such as an extended warranty, using plausible failure rates."],
+      "mastery": "You can compute EV for a multi-outcome bet in under 2 minutes and say whether you would take it, given variance and bankroll.",
+      "mistakes": ["Ignoring the chance of ruin on a positive-EV bet.", "Forgetting to subtract the stake.", "Treating EV as the likely single result."]
+    },
+    {
+      "id": "addition-and-complement", "name": "Or, And, and Not", "tier": 2, "requires": ["independence-and-gamblers-fallacy"], "hours": 3,
+      "summary": "Rules for combining events: add for exclusive 'or', multiply for independent 'and', and use the complement for 'at least one'.",
+      "steps": ["Add probabilities for mutually exclusive events and subtract the overlap for non-exclusive ones.", "Use 1 minus the chance of none for 'at least one' problems, such as at least one six in four rolls.", "Multiply along tree branches for sequences, such as two aces from a deck without replacement.", "Check each answer lies between 0 and 1 and passes a gut test."],
+      "drills": ["Solve 15 combination problems with dice and cards in 45 minutes and verify five by simulation.", "Compute the chance of at least one failure in a system of five parts that each fail 2 percent of the time."],
+      "mastery": "You can solve 'at least one' problems and card-draw sequences correctly, getting 9 of 10 right in 20 minutes.",
+      "mistakes": ["Adding probabilities of overlapping events and exceeding 1.", "Forgetting the deck shrinks without replacement.", "Doing a long direct count when the complement is one line."]
+    },
+    {
+      "id": "base-rates", "name": "Base Rates", "tier": 2, "requires": ["addition-and-complement"], "hours": 4,
+      "summary": "How common something is before you see the evidence. Ignoring base rates is the most common mistake in medical tests, hiring and risk.",
+      "steps": ["Before judging a case, ask how often that outcome occurs in the general group.", "Make a natural-frequency table: out of 1,000 people, how many have it, and how many test positive?", "Compare the base rate with the case-specific story and weight both.", "Look up real base rates, for example startup survival or the prevalence of a disease."],
+      "drills": ["Work five screening-test puzzles using a 1,000-person table, 10 minutes each.", "Find base rates for three decisions you face this month and record how they shift your estimate."],
+      "mastery": "You can correctly find the chance a person has a condition after a positive test, given prevalence, sensitivity and false-positive rate, in under 5 minutes.",
+      "mistakes": ["Letting a vivid story override the base rate.", "Confusing sensitivity with the chance of having the condition.", "Using the wrong reference class."]
+    },
+    {
+      "id": "conditional-probability", "name": "Conditional Probability", "tier": 3, "requires": ["base-rates", "expected-value-basics"], "hours": 6,
+      "summary": "P(A given B) changes the denominator to the world where B is true. It underlies diagnosis, forecasting and nearly every paradox.",
+      "steps": ["Write P(A|B) as the overlap of A and B divided by B, and draw it as an area diagram.", "Practise reversing: P(A|B) is generally not P(B|A), as with 'most athletes are healthy' versus 'most healthy people are athletes'.", "Solve two-child and Monty Hall puzzles by enumerating cases.", "Test a result by simulating thousands of trials in a spreadsheet or by hand with cards."],
+      "drills": ["Solve 10 conditional problems from a textbook in 60 minutes and simulate two in a spreadsheet with 10,000 trials.", "Explain Monty Hall to someone in under 3 minutes with a diagram and run 30 live trials."],
+      "mastery": "You can solve and explain the Monty Hall and two-children puzzles correctly, and run a simulation that confirms your answers.",
+      "mistakes": ["Swapping P(A|B) and P(B|A).", "Failing to restrict the sample space after learning new information.", "Trusting intuition on puzzles without enumerating cases."]
+    },
+    {
+      "id": "bayes-rule", "name": "Bayes' Rule", "tier": 3, "requires": ["conditional-probability"], "hours": 7,
+      "summary": "Bayes' rule updates a prior belief with new evidence to give a posterior. It is the formal engine of learning from data.",
+      "steps": ["Write the rule: posterior is prior times likelihood, divided by the total probability of the evidence.", "Express it in odds form: prior odds times the likelihood ratio equals posterior odds.", "Work through medical tests, spam filters and forecasts with explicit priors.", "Chain several pieces of evidence by updating one at a time."],
+      "drills": ["Do 12 Bayes problems in odds form over three 30-minute sessions, checking with natural frequencies.", "Update a real forecast, such as an election or project date, through three pieces of news and write each posterior."],
+      "mastery": "You can update a prior through at least three independent pieces of evidence using likelihood ratios and explain each step to a non-expert.",
+      "mistakes": ["Choosing a prior of exactly 0 or 1.", "Treating dependent evidence as independent.", "Double counting evidence already reflected in the prior."]
+    },
+    {
+      "id": "distributions-intuition", "name": "Distributions and Variance", "tier": 3, "requires": ["expected-value-basics", "addition-and-complement"], "hours": 6,
+      "summary": "A single average hides the spread. Knowing the shape of a distribution, such as normal or heavy-tailed, tells you how surprising an outcome is.",
+      "steps": ["Learn the binomial distribution by computing the chance of k successes in n trials.", "Compute mean and standard deviation, and apply the 68-95-99.7 rule for roughly normal data.", "Compare thin-tailed examples, like height, with fat-tailed ones, like wealth or city size.", "Use simulation to see how sample means narrow as n grows."],
+      "drills": ["Simulate 1,000 batches of 100 coin flips and plot the counts of heads in 30 minutes.", "Collect 50 real measurements, such as commute times, and describe their mean, spread and skew."],
+      "mastery": "You can look at a dataset, name its likely distribution type, and state the chance of an outcome two standard deviations out.",
+      "mistakes": ["Assuming everything is normal.", "Reporting an average with no spread.", "Expecting a small sample to look like the full distribution."]
+    },
+    {
+      "id": "regression-and-luck", "name": "Regression to the Mean and Luck", "tier": 3, "requires": ["distributions-intuition", "base-rates"], "hours": 5,
+      "summary": "Extreme results tend to be followed by more average ones. Separating skill from luck stops you crediting the wrong cause.",
+      "steps": ["Take extreme results, such as best-ever quarter, and expect the next to fall back toward the average.", "Estimate how much of an outcome is skill using test-retest correlation.", "Shrink predictions for noisy performers toward the group mean.", "Check whether a claimed improvement after an intervention is only regression."],
+      "drills": ["Use a sports table from two seasons and measure how top teams regress in 30 minutes.", "Evaluate three claimed 'cures' or training programmes and note where regression alone explains the gain."],
+      "mastery": "You can estimate the skill share of a performance measure from year-to-year correlation and shrink a forecast accordingly, with the arithmetic shown.",
+      "mistakes": ["Crediting a coach or a punishment for natural reversion.", "Believing the top performer will repeat exactly.", "Treating small samples as pure skill."]
+    },
+    {
+      "id": "calibration-training", "name": "Calibration and Forecasting", "tier": 4, "requires": ["bayes-rule", "regression-and-luck"], "hours": 15,
+      "summary": "A calibrated forecaster's 70 percent calls come true about 70 percent of the time. Measuring it with scores is how intuition becomes reliable.",
+      "steps": ["Make 100 or more forecasts with explicit percentages on questions that resolve soon.", "Compute a Brier score and plot calibration by confidence bucket.", "Fix systematic over or under-confidence and track change over time.", "Join a forecasting platform or tournament and compare your results to the crowd.", "Write brief rationales so you can check whether your reasoning was sound."],
+      "drills": ["Log 25 forecasts a week for four weeks and compute your Brier score each Sunday.", "Do five rounds of 10 trivia questions with confidence intervals and chart hit rates."],
+      "mastery": "You can show 100 or more resolved forecasts with a Brier score that beats the always-50-percent baseline and buckets within 10 points of ideal.",
+      "mistakes": ["Skipping resolution and never scoring the forecasts.", "Using vague wording that cannot be judged.", "Changing the question after the result."]
+    },
+    {
+      "id": "decision-under-uncertainty", "name": "Decisions Under Uncertainty", "tier": 4, "requires": ["bayes-rule", "distributions-intuition"], "hours": 14,
+      "summary": "Combine probabilities, payoffs and risk limits to choose well: expected value, utility, the Kelly criterion and value of information.",
+      "steps": ["Build a decision tree with probabilities and payoffs, and fold back to find the best branch.", "Use fractional Kelly to size repeated bets with an edge and avoid ruin.", "Estimate the value of information before paying to learn more.", "Include risk of ruin by testing the worst plausible runs by simulation.", "Review decisions by process quality, separating luck from skill."],
+      "drills": ["Build decision trees for three real choices, such as a job offer or an investment, 45 minutes each.", "Simulate 1,000 runs of a bet sequence at full, half and quarter Kelly and compare drawdowns."],
+      "mastery": "You can produce a decision tree and a bet-sizing recommendation with simulation evidence on a new problem, and defend it to a sceptical reviewer.",
+      "mistakes": ["Betting full Kelly with an overestimated edge.", "Ignoring the cost of gathering information.", "Using linear money value for decisions that threaten survival."]
+    },
+    {
+      "id": "stats-in-the-wild", "name": "Critiquing Claims and Studies", "tier": 4, "requires": ["regression-and-luck", "bayes-rule"], "hours": 12,
+      "summary": "Apply probability to news, research and sales pitches: spot p-hacking, selection effects, multiple comparisons and misleading risk statements.",
+      "steps": ["Convert relative risk claims to absolute risk using base rates, such as 50 percent more on a 2 in 1,000 chance.", "Check sample size, selection, controls and whether the result was pre-registered.", "Account for multiple comparisons: test 20 hypotheses and about one passes at 5 percent by chance.", "Ask what a non-result would have looked like and whether it would have been published.", "Write a one-page critique with a corrected estimate."],
+      "drills": ["Critique five published headline claims in 20 minutes each, converting each to absolute numbers.", "Simulate 100 null studies at a 5 percent threshold and count the false positives."],
+      "mastery": "You can write a critique of a real study that identifies at least three specific statistical flaws and recomputes the effect in absolute terms.",
+      "mistakes": ["Accepting relative risk without the baseline.", "Confusing statistical and practical significance.", "Overlooking survivorship in the sample."]
+    },
+    {
+      "id": "teach-probability-and-model", "name": "Teaching and Modelling Probability", "tier": 5, "requires": ["calibration-training", "decision-under-uncertainty", "stats-in-the-wild"], "hours": 25,
+      "summary": "At master level you build simulations and probabilistic models of real systems and can teach the ideas so that others make better choices.",
+      "steps": ["Build a Monte Carlo model of a real problem with at least five uncertain inputs and 10,000 runs.", "Report results as ranges with sensitivity analysis showing which inputs matter most.", "Prepare a one-hour session on Bayes and base rates using natural frequencies and live demos.", "Teach it to a group, gather feedback and fix the points that confused people.", "Maintain a public forecast record that others can audit."],
+      "drills": ["Run three Monte Carlo models over two months, each reported with a sensitivity chart.", "Teach two one-hour sessions and ask learners to solve a fresh Bayes problem unaided, aiming for 70 percent correct."],
+      "mastery": "You can deliver a model with documented assumptions and a taught session after which at least 70 percent of attendees solve an unseen Bayes problem.",
+      "mistakes": ["Presenting model outputs as exact when inputs are guesses.", "Teaching formulas before building intuition with counts.", "Hiding forecasts that turned out wrong."]
+    }
+  ]
+}

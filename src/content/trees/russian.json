@@ -1,0 +1,125 @@
+{
+  "hobby": "russian",
+  "nodes": [
+    {
+      "id": "cyrillic-alphabet", "name": "Cyrillic Alphabet", "tier": 1, "requires": [], "hours": 6, "partyTrick": 5,
+      "summary": "Learn all 33 letters so you can sound out any Russian word. Many letters look familiar but sound different, so this is the foundation of everything else.",
+      "steps": ["Split the letters into three groups: look-alikes (А, К, М, О, Т), false friends (В, Н, Р, С, У, Х) and new shapes (Б, Д, Ж, З, И, Л, П, Ф, Ц, Ч, Ш, Щ, Э, Ю, Я).", "Write each letter by hand in both printed and cursive form, saying its sound aloud every time.", "Read street signs, metro maps and brand names in Cyrillic, such as МЕТРО, РЕСТОРАН and КАФЕ.", "Learn the hard sign Ъ and soft sign Ь as marks that change how the neighbouring consonant sounds."],
+      "drills": ["Do 10 minutes a day of flashcards until you recognise all 33 letters in under 2 seconds each.", "Transliterate 20 English words into Cyrillic and 20 Russian loanwords back into Latin letters."],
+      "mastery": "You can read aloud a 50-word text of simple words at a steady pace, and name every letter within 2 seconds without a chart.",
+      "mistakes": ["Reading В as V-looking B, H as H, and P as P instead of V, N and R.", "Skipping handwriting and never learning the cursive т, д and ш shapes.", "Treating the soft sign as a silent letter instead of a softening mark."]
+    },
+    {
+      "id": "pronunciation-stress", "name": "Sounds, Stress & Reduction", "tier": 1, "requires": ["cyrillic-alphabet"], "hours": 8,
+      "summary": "Russian stress is unpredictable and unstressed vowels shrink, so pronunciation depends on knowing where the stress falls. Good habits here make you far easier to understand.",
+      "steps": ["Learn that stress is not marked in normal text, so always memorise the stressed syllable with each new word, for example молоко́ and хорошо́.", "Practise vowel reduction: unstressed О sounds like a short А, as in the first syllable of молоко.", "Drill the hard and soft consonant pairs, such as т and ть or мат and мать, until you hear the difference.", "Master the ы sound by saying English 'ee' with your tongue pulled back."],
+      "drills": ["Record yourself reading 15 words with stress marks and compare them with a dictionary audio clip.", "Do 5 minutes daily on minimal pairs like мол and моль, был and бил, until you can tell them apart blind."],
+      "mastery": "A native speaker understands a 30-second self-introduction you read aloud, and you can mark stress correctly on 20 new words.",
+      "mistakes": ["Pronouncing every О as a full 'oh' regardless of stress.", "Ignoring palatalisation so мать and мат sound identical.", "Learning words without their stress and being unable to fix it later."]
+    },
+    {
+      "id": "survival-phrases", "name": "Greetings & Survival Phrases", "tier": 1, "requires": ["cyrillic-alphabet"], "hours": 6, "partyTrick": 10,
+      "summary": "A first set of polite fixed phrases lets you greet, thank, ask and apologise from day one. Russian formality rules begin here, with formal вы and informal ты.",
+      "steps": ["Learn greetings by time and formality: здравствуйте, привет, добрый день, до свидания, пока.", "Memorise the core courtesy set: пожалуйста, спасибо, извините, простите, можно?", "Practise introducing yourself with Меня зовут... and Я из..., then asking Как вас зовут?", "Learn когда, где, сколько стоит and как пройти as question openers you can reuse."],
+      "drills": ["Role-play a shop, a cafe order and a street direction request out loud, 3 times each.", "Shadow a 2-minute beginner dialogue recording until you match its rhythm."],
+      "mastery": "You can hold a 2-minute scripted conversation covering greeting, name, origin, ordering and thanks, using вы correctly.",
+      "mistakes": ["Using ты with strangers, older people or staff.", "Saying привет in formal situations.", "Forgetting that Russian has no word for 'a' or 'the' and adding fillers."]
+    },
+    {
+      "id": "present-tense-basics", "name": "Present Tense & Gender", "tier": 1, "requires": ["pronunciation-stress", "survival-phrases"], "hours": 14,
+      "summary": "Nouns have masculine, feminine and neuter gender, and verbs conjugate by person. You build your first real sentences here, with no verb 'to be' in the present.",
+      "steps": ["Learn to guess noun gender from endings: consonant is masculine, -а or -я feminine, -о or -е neuter, and soft sign needs memorising.", "Conjugate first-conjugation verbs like читать and знать, then second-conjugation verbs like говорить and любить.", "Build sentences with no 'to be': Я студент, Она дома, Это книга.", "Add my, your, our with agreeing endings: мой, моя, моё, мои."],
+      "drills": ["Conjugate 5 verbs in all six persons, 3 times, from memory.", "Write 15 sentences describing your day, then correct them against an answer key."],
+      "mastery": "You can describe yourself, your family and your day in 10 correct present-tense sentences with proper gender agreement.",
+      "mistakes": ["Adding a verb for 'is' in the present tense.", "Getting gender wrong on soft-sign nouns like дверь or день.", "Memorising one verb form instead of the whole conjugation pattern."]
+    },
+    {
+      "id": "nominative-accusative-prepositional", "name": "First Three Cases", "tier": 2, "requires": ["present-tense-basics"], "hours": 22,
+      "summary": "Cases mark each noun's role in a sentence by changing its ending. Start with nominative (subject), accusative (direct object) and prepositional (location).",
+      "steps": ["Learn accusative: feminine -а becomes -у, masculine animate nouns take the genitive form, other masculine and neuter stay the same.", "Learn prepositional endings -е, -и and -у after в and на, as in в Москве and на столе.", "Practise в versus на with places: в школе but на работе, на почте, на улице.", "Rewrite simple sentences by swapping the object noun and tracking its ending."],
+      "drills": ["Do 40 fill-in-the-ending sentences a day for 5 days, mixing all three cases.", "Describe the contents of your room using prepositional, 15 sentences."],
+      "mastery": "You score at least 90 percent on a 40-sentence ending test covering nominative, accusative and prepositional singular nouns and adjectives.",
+      "mistakes": ["Forgetting the animate accusative rule for masculine people and animals.", "Using в where Russian requires на.", "Learning endings as a table instead of in short phrases."]
+    },
+    {
+      "id": "genitive-dative-instrumental", "name": "Genitive, Dative & Instrumental", "tier": 2, "requires": ["nominative-accusative-prepositional"], "hours": 28,
+      "summary": "The three remaining cases express possession and absence, giving and need, and means or accompaniment. Together with the first three they complete the full case system.",
+      "steps": ["Use genitive for possession, quantities, absence and after numbers: у меня нет времени, пять книг, стакан воды.", "Use dative for the recipient and for feelings or necessity: мне нужно, ей нравится, дать другу.", "Use instrumental after с (with), for professions and as the means: с другом, работать врачом, писать ручкой.", "Learn plural endings for each case, including the genitive plural zero ending and irregulars like друзья."],
+      "drills": ["Run a 20-minute daily case-cloze exercise for 10 days.", "Translate 30 English sentences about possession, giving and tools into Russian and check them."],
+      "mastery": "You choose the correct case for 45 of 50 mixed sentences and can explain why each case was used.",
+      "mistakes": ["Using nominative after нет instead of genitive.", "Mixing dative мне нравится with a subject-verb structure from English.", "Forgetting that numbers 2 to 4 take genitive singular and 5 and up take genitive plural."]
+    },
+    {
+      "id": "past-future-tense", "name": "Past & Future Tenses", "tier": 2, "requires": ["present-tense-basics"], "hours": 14,
+      "summary": "The Russian past tense agrees in gender, not person, and the future comes in two forms. Telling stories becomes possible once you have both.",
+      "steps": ["Form the past by removing -ть and adding -л, -ла, -ло or -ли: читал, читала, читало, читали.", "Learn the compound future with буду plus an imperfective infinitive: я буду читать.", "Add time words: вчера, сегодня, завтра, на прошлой неделе, через два дня.", "Meet irregular pasts such as шёл, шла, мог, помог."],
+      "drills": ["Narrate yesterday and tomorrow aloud for 3 minutes each, 5 days running.", "Convert 20 present-tense sentences into past and future in writing."],
+      "mastery": "You can tell a 90-second story about last weekend and next weekend with correct past and future forms and gendered endings.",
+      "mistakes": ["Matching past endings to the person instead of the gender.", "Using буду with a perfective infinitive.", "Dropping the stress shift in verbs like жить and быть."]
+    },
+    {
+      "id": "adjectives-numbers-time", "name": "Adjectives, Numbers & Time", "tier": 2, "requires": ["nominative-accusative-prepositional"], "hours": 14,
+      "summary": "Adjectives must match the noun in gender, number and case, and numbers also govern case. These two systems let you describe, count and tell time.",
+      "steps": ["Learn hard-stem adjective endings (-ый, -ая, -ое, -ые) and soft or mixed variants such as синий and хороший.", "Memorise numbers 1 to 100 and practise reading prices, phone numbers and dates.", "Tell time using the 24-hour clock formally and половина or без пятнадцати informally.", "Learn ordinal numbers for dates with genitive: первое января, пятого мая."],
+      "drills": ["Describe 10 objects around you with an adjective and noun in each of the three cases you know.", "Say 20 random prices and times aloud, then check with a recording."],
+      "mastery": "You can read out a train timetable of 10 departures with times and dates correctly, and describe a person in 8 agreeing sentences.",
+      "mistakes": ["Leaving adjectives in dictionary form regardless of case.", "Using cardinal numbers for dates.", "Forgetting that один has gender and два has masculine and feminine forms."]
+    },
+    {
+      "id": "verbal-aspect", "name": "Verbal Aspect", "tier": 3, "requires": ["past-future-tense", "genitive-dative-instrumental"], "hours": 28,
+      "summary": "Nearly every Russian verb has an imperfective and a perfective partner. Aspect decides whether an action is ongoing or repeated versus complete, and it shapes every tense.",
+      "steps": ["Learn the meaning split: imperfective for process, habit or a general fact, perfective for a completed single result.", "Memorise common pairs like писать and написать, делать and сделать, покупать and купить.", "Note aspect triggers: всегда, часто, каждый день favour imperfective, while вдруг, уже and за час favour perfective.", "Practise future with perfective: я напишу means 'I will write it and finish'."],
+      "drills": ["Do 30 aspect-choice sentences a day for 7 days, giving a reason for each.", "Retell a short news article twice, once focusing on process and once on results."],
+      "mastery": "You choose the correct aspect in 45 of 50 sentences in a blind test and can justify each choice in Russian or English.",
+      "mistakes": ["Treating aspect as a tense instead of a view of the action.", "Using imperfective for single finished events.", "Learning perfective verbs without their imperfective partner."]
+    },
+    {
+      "id": "motion-verbs", "name": "Verbs of Motion", "tier": 3, "requires": ["past-future-tense", "genitive-dative-instrumental"], "hours": 24,
+      "summary": "Russian splits 'go' into walking, riding, flying and more, each with a one-way and a round-trip or repeated form. Prefixes then add direction and meaning.",
+      "steps": ["Learn the pairs идти and ходить, ехать and ездить, then лететь, плыть, нести and везти.", "Match the form: идти for one direction now, ходить for habitual, round-trip or general ability.", "Add prefixes with their meanings: при- arrive, у- leave, в- enter, вы- exit, пере- cross.", "Combine prefixes with the right prepositions, such as прийти в, уйти из, выйти из."],
+      "drills": ["Describe your commute with 10 sentences using both unprefixed and prefixed verbs.", "Complete 25 gap-fill sentences choosing between идти and ходить, ехать and ездить."],
+      "mastery": "You describe a full day of travel in 12 sentences with correct one-way, round-trip and prefixed motion verbs.",
+      "mistakes": ["Using ходить for a single trip happening now.", "Dropping the preposition required by the prefix.", "Forgetting that perfective prefixed forms of идти become -йти."]
+    },
+    {
+      "id": "complex-sentences", "name": "Complex Sentences & Participles", "tier": 3, "requires": ["verbal-aspect"], "hours": 28,
+      "summary": "Move beyond short sentences with conjunctions, relative clauses, conditionals and participles. Written Russian relies on these to sound natural and precise.",
+      "steps": ["Use что, потому что, чтобы, если, когда and хотя to connect clauses, noting that чтобы takes the past form.", "Build relative clauses with который, agreeing in gender and number with the noun and taking its own case.", "Form conditionals with если бы and subjunctive with бы: Если бы я знал, я бы помог.", "Learn active participles (читающий, прочитавший) and passive ones, plus verbal adverbs ending in -я or -в."],
+      "drills": ["Combine 30 pairs of short sentences into one using который, чтобы or если бы.", "Rewrite a 150-word article paragraph replacing relative clauses with participles."],
+      "mastery": "You write a 200-word opinion paragraph with at least 6 different subordinate clause types and no case errors in the relative clauses.",
+      "mistakes": ["Choosing the case of который from the noun it refers to instead of its role in its own clause.", "Using the future after чтобы.", "Overusing participles in speech, where they sound bookish."]
+    },
+    {
+      "id": "listening-conversation", "name": "Fluent Conversation & Listening", "tier": 4, "requires": ["motion-verbs", "complex-sentences"], "hours": 60,
+      "summary": "Practise real-time speech and understanding native speakers at normal speed, including fillers, slang and fast reduced forms. Regular conversation with tutors or exchange partners is the core method.",
+      "steps": ["Book at least 2 weekly 45-minute sessions with a tutor or language partner and prepare 5 topic questions each time.", "Learn discourse fillers like ну, значит, в общем, то есть, так сказать, and use them to buy thinking time.", "Listen to podcasts, YouTube interviews and films with Russian subtitles, then shadow short sections.", "Keep a mistakes log and review it before each session, targeting the three most frequent errors."],
+      "drills": ["Hold three 20-minute conversations a week for 8 weeks without switching to English.", "Summarise a 5-minute podcast out loud in 90 seconds and have a partner rate accuracy."],
+      "mastery": "You hold a 30-minute unscripted conversation on daily life, work and opinions with a native speaker, needing English no more than twice.",
+      "mistakes": ["Waiting until you feel ready before speaking.", "Learning only textbook Russian and freezing at fast native speech.", "Not recording sessions to review errors afterwards."]
+    },
+    {
+      "id": "reading-literature", "name": "Reading Russian Literature", "tier": 4, "requires": ["complex-sentences"], "hours": 80,
+      "summary": "Read short stories, then novels, by Chekhov, Pushkin, Tolstoy and Dostoevsky in the original. Literary vocabulary, long sentences and patronymics are the new challenges.",
+      "steps": ["Start with graded readers and Chekhov short stories such as Каштанка, then move to Pushkin prose and Tolstoy's short works.", "Learn naming conventions: first name, patronymic and surname, with diminutives that signal intimacy, such as Саша for Александр.", "Read with a dictionary app and note 10 new words per chapter, using spaced repetition review.", "Reread each chapter after finishing it, then summarise it aloud in Russian."],
+      "drills": ["Read 20 pages a week for 12 weeks and log new vocabulary.", "Translate one paragraph per week into English and back-translate it into Russian."],
+      "mastery": "You finish a 150-page Russian novel or story collection with a dictionary used fewer than 10 times per chapter, and summarise the plot in Russian for 5 minutes.",
+      "mistakes": ["Choosing War and Peace first and quitting.", "Looking up every word and losing the story.", "Ignoring patronymics so characters seem to multiply."]
+    },
+    {
+      "id": "register-slang-idioms", "name": "Register, Slang & Idioms", "tier": 4, "requires": ["listening-conversation"], "hours": 40,
+      "summary": "Native-like Russian shifts register between formal, neutral and colloquial speech. Idioms, proverbs and humour show real cultural fluency.",
+      "steps": ["Learn the formal, neutral and colloquial forms of 30 common phrases, for example Здравствуйте, Привет, Здорово.", "Collect proverbs such as Не имей сто рублей, а имей сто друзей and understand when to quote them.", "Study conversational particles like же, ведь, -то, ну and как and how they colour a statement.", "Watch Soviet comedies and modern series, noting jokes that depend on wordplay."],
+      "drills": ["Rewrite 15 formal emails as casual chat messages and back.", "Learn 5 idioms a week for 8 weeks and use each in a sentence out loud."],
+      "mastery": "You can convert any 5-sentence passage between formal and colloquial register and explain 20 idioms without a dictionary.",
+      "mistakes": ["Using strong slang or profanity in the wrong setting.", "Translating English idioms word for word.", "Skipping particles that make speech sound natural."]
+    },
+    {
+      "id": "torfl-certification", "name": "TORFL Certification & Teaching", "tier": 5, "requires": ["reading-literature", "register-slang-idioms"], "hours": 120,
+      "summary": "Prove and deepen your level with the TORFL exam, which grades Russian from A1 up to C2, and by tutoring other learners. Teaching exposes gaps you did not know you had.",
+      "steps": ["Take a practice paper at B2 (TORFL-II) and identify your weakest of the five sections: vocabulary and grammar, reading, writing, listening, speaking.", "Study past papers and write timed essays of 150 words in 40 minutes, then have a tutor correct them.", "Register for the exam at an authorised centre and sit the full test.", "Tutor a beginner for 10 sessions or write a short Russian blog, correcting your own recurring errors."],
+      "drills": ["Do one full timed past paper every 2 weeks for 8 weeks.", "Write one 250-word essay a week on a formal topic and get it marked."],
+      "mastery": "You pass TORFL B2 or higher with at least 66 percent in every section and teach a beginner through 10 lessons.",
+      "mistakes": ["Training only reading and neglecting the timed speaking section.", "Not checking which level the certificate centre actually offers.", "Teaching grammar rules you cannot apply yourself."]
+    }
+  ]
+}

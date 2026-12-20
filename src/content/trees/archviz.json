@@ -1,0 +1,101 @@
+{
+  "hobby": "archviz",
+  "nodes": [
+    {
+      "id": "reading-plans", "name": "Reading Plans & Scale", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Understand floor plans, sections and elevations so you can model a building correctly. Every convincing render starts from accurate dimensions.",
+      "steps": ["Study a simple house plan and identify walls, doors, windows and the scale bar, then measure a room in real units.", "Match each elevation to the plan and find where heights, sill levels and ceiling levels are given.", "Redraw one room by hand on graph paper at 1:50 so that you must work out every dimension.", "Learn standard sizes: doors around 2.1 metres high, kitchen worktops 0.9 metres, stair risers about 0.17 metres."],
+      "drills": ["Annotate three sample plans with every wall thickness and opening width you can find.", "Measure your own flat and sketch it at scale in one 90 minute session."],
+      "mastery": "You read an unfamiliar plan and list the room sizes, ceiling height and window positions correctly within 5 percent of the drawn values.",
+      "mistakes": ["Trusting the drawing scale without checking the printed dimensions.", "Mixing millimetres, centimetres and metres in one model.", "Ignoring sections, so ceilings and stairs come out wrong."]
+    },
+    {
+      "id": "modelling-interiors", "name": "Modelling a Room", "tier": 1, "requires": ["reading-plans"], "hours": 10,
+      "summary": "Build walls, floors, windows and doors in 3D software such as Blender, SketchUp or 3ds Max from a real plan, using clean geometry.",
+      "steps": ["Set the scene units to metric and import the plan as a flat reference image at the correct scale.", "Extrude walls to the stated thickness and cut openings for doors and windows at their drawn positions.", "Add skirting boards, window frames and a ceiling so the room has believable edge detail.", "Check the model from three views for gaps, overlapping faces or walls that do not meet."],
+      "drills": ["Model a simple living room from a plan in under 2 hours.", "Rebuild the same room with every window offset by 10 cm and check nothing breaks."],
+      "mastery": "You model a complete room with openings, trim and ceiling from a plan, matching the drawn dimensions to within 1 cm.",
+      "mistakes": ["Modelling razor-thin walls with no thickness.", "Leaving duplicate faces that cause render flicker.", "Building at the wrong scale and then fixing lights and cameras later."]
+    },
+    {
+      "id": "cameras-and-composition", "name": "Cameras & Composition", "tier": 1, "requires": ["modelling-interiors"], "hours": 6,
+      "summary": "Place a virtual camera the way an architectural photographer would, with believable lens choices and straight vertical lines.",
+      "steps": ["Set a full-frame equivalent focal length between 18 and 24 mm for interiors and keep the camera at about 1.2 metres high.", "Enable vertical shift or two-point perspective correction so wall edges stay vertical.", "Frame each shot with a clear foreground, middle ground and background, and keep the horizon level.", "Render five views of the same room and pick the best using a thirds grid overlay."],
+      "drills": ["Produce 10 test camera angles of one room and rank them with a friend.", "Copy the composition of three architecture magazine photos in your own model."],
+      "mastery": "You deliver a set of four interior views with straight verticals, consistent lens and clear composition, and no distorted edges.",
+      "mistakes": ["Using ultra-wide lenses that stretch the room edges.", "Tilting the camera so verticals converge.", "Placing the camera at eye level inside a wall or too low."]
+    },
+    {
+      "id": "materials-and-pbr", "name": "Materials & PBR", "tier": 2, "requires": ["modelling-interiors"], "hours": 12,
+      "summary": "Create physically based materials such as wood, concrete, glass and fabric with correct roughness, reflection and scale. Materials sell realism faster than almost anything else.",
+      "steps": ["Download a free PBR texture set and plug albedo, roughness, normal and height maps into the correct shader inputs.", "Set the real-world size of each texture, such as a 60 by 60 cm tile, so patterns look correctly scaled.", "Add subtle roughness variation and edge bevels so surfaces catch light like real materials do.", "Build a glass material with a correct index of refraction around 1.5 and a tint that matches window glass."],
+      "drills": ["Build 8 materials, wood, tile, concrete, brushed metal, glass, leather, plaster and carpet, in one weekend.", "Render a sphere with each material under the same light and compare to photos."],
+      "mastery": "You apply a material set to a room where textures are at true scale, edges are bevelled and nothing looks plastic or tiled obviously.",
+      "mistakes": ["Leaving every surface at default roughness.", "Letting textures repeat visibly across a large floor.", "Using perfectly sharp 90 degree edges that never exist in reality."]
+    },
+    {
+      "id": "lighting-interiors", "name": "Daylight & Interior Lighting", "tier": 2, "requires": ["cameras-and-composition", "materials-and-pbr"], "hours": 14,
+      "summary": "Light scenes with a sun and sky system plus artificial lights, matching real colour temperatures and exposure.",
+      "steps": ["Use a physical sun and sky with the correct compass orientation, date and time, such as 10 am in June.", "Set camera exposure like a real camera, using ISO, shutter and aperture rather than adjusting light strength.", "Add IES profile lights for spotlights and pendants, using about 2700 K for warm lamps and 5600 K for daylight.", "Use portal lights in windows so interior sampling is cleaner and noise falls."],
+      "drills": ["Render one room at three times of day, morning, noon and dusk, and compare mood.", "Light the same room with only artificial lights at 2700 K, then 4000 K, and compare."],
+      "mastery": "You light a daytime interior so that exposure is balanced, window views are not blown out and shadows look natural.",
+      "mistakes": ["Cranking light intensity instead of setting exposure.", "Mixing warm and cool lights with no intent.", "Skipping window portals and fighting noise with huge sample counts."]
+    },
+    {
+      "id": "render-settings-and-denoising", "name": "Render Settings & Denoising", "tier": 2, "requires": ["lighting-interiors"], "hours": 8,
+      "summary": "Control render quality, time and noise, from sampling limits to denoisers and render passes. Efficient settings mean more iterations in less time.",
+      "steps": ["Learn what samples, bounces and noise threshold do, and render the same view at 64, 256 and 1024 samples.", "Enable an AI denoiser and compare fine texture detail against the undenoised version.", "Render passes such as depth, ambient occlusion and light mix for later adjustment.", "Set a time budget, for example 20 minutes a frame, and tune settings to fit it."],
+      "drills": ["Render one scene at five sample counts and record the time and noise level in a table.", "Use a region render to test a shadow area in under 2 minutes."],
+      "mastery": "You hit a clean 3000 pixel wide interior frame in under 25 minutes on your own computer with no visible noise or fireflies.",
+      "mistakes": ["Rendering at maximum quality for every test.", "Over-denoising until textures turn waxy.", "Ignoring fireflies instead of clamping or fixing the bright light source."]
+    },
+    {
+      "id": "furnishing-and-styling", "name": "Furnishing & Styling", "tier": 3, "requires": ["materials-and-pbr", "lighting-interiors"], "hours": 14,
+      "summary": "Fill spaces with believable furniture, props and imperfections so a room feels lived in. Styling is what separates a model from a scene.",
+      "steps": ["Pick a furniture library with clean, correctly sized models and check each piece's real dimensions.", "Arrange furniture using real circulation rules, such as 90 cm walkways and a sofa about 45 cm from the coffee table.", "Add small props like books, plants, cushions and a throw, grouped in odd numbers for a natural look.", "Introduce gentle imperfections, such as a wrinkled cushion or slightly open door, to break up symmetry."],
+      "drills": ["Style one empty room in three moods, minimalist, cosy and luxury, in separate sessions.", "Recreate the layout of an interior photo you admire and compare side by side."],
+      "mastery": "You style a room so that a viewer cannot tell which props were placed first, with correct scale and no floating or intersecting objects.",
+      "mistakes": ["Placing perfectly aligned furniture that looks like a showroom.", "Overstuffing with clutter that hides the architecture.", "Using models with wrong scale, such as oversized chairs."]
+    },
+    {
+      "id": "exteriors-and-landscaping", "name": "Exteriors & Landscaping", "tier": 3, "requires": ["furnishing-and-styling"], "hours": 16,
+      "summary": "Place buildings in context with terrain, trees, people, cars and sky. Exteriors have their own scale and lighting challenges.",
+      "steps": ["Model or import site terrain and place the building at the correct orientation to the sun.", "Scatter grass, shrubs and trees using a particle or scattering tool, with random scale and rotation.", "Add a high-resolution HDRI sky matching the time of day and the cloud look you want.", "Place people, cars and street furniture at believable scale and in plausible groups."],
+      "drills": ["Build a front-garden scene with at least three plant species and a paved path in a day.", "Render the same house at golden hour and overcast noon and compare."],
+      "mastery": "You deliver an exterior render with context, scattered vegetation and sky, where the building sits convincingly on the ground without floating or hard edges.",
+      "mistakes": ["Using identical tree copies in a repeating pattern.", "Making lawns too perfectly green and flat.", "Putting scale figures at the wrong height beside doors."]
+    },
+    {
+      "id": "post-production", "name": "Post-Production", "tier": 3, "requires": ["render-settings-and-denoising"], "hours": 10,
+      "summary": "Finish renders in an image editor with exposure, colour balance, contrast and subtle glare, as a photographer would in post.",
+      "steps": ["Open the render in a RAW-style editor or Photoshop, then adjust exposure and white balance first.", "Use light mix or render passes to brighten individual lamps without re-rendering the scene.", "Add subtle vignette, glare and lens effects at low strength, no more than 10 to 15 percent.", "Compare the result with a reference photo and match contrast and colour."],
+      "drills": ["Edit one render into three looks, warm, cool and neutral, in under 30 minutes each.", "Export the final to sRGB at 2 resolutions and view on two screens."],
+      "mastery": "You finish a render so that, shown beside a photograph, viewers struggle to tell which is the image from software.",
+      "mistakes": ["Over-saturating colours until everything looks fake.", "Adding heavy bloom that hides fine detail.", "Editing on a screen that is not calibrated."]
+    },
+    {
+      "id": "real-time-and-vr", "name": "Real-Time & VR Walkthroughs", "tier": 4, "requires": ["exteriors-and-landscaping", "post-production"], "hours": 25,
+      "summary": "Move from still images to interactive walkthroughs in Unreal Engine or Twinmotion, so clients explore a design live or in VR.",
+      "steps": ["Export your model to Unreal Engine or Twinmotion and rebuild its materials using real-time shaders.", "Bake or place lighting with Lumen or similar, then tune performance to reach 60 frames per second.", "Set up a walkthrough path, a camera sequence and a simple UI to switch between design options.", "Test the experience on a VR headset and fix motion comfort problems such as fast camera moves."],
+      "drills": ["Convert one finished still scene into a real-time walkthrough over a weekend.", "Record a 60 second flythrough at 1080p, 30 frames per second, and review each cut."],
+      "mastery": "You deliver a client-ready real-time walkthrough at 60 frames per second with at least two switchable design options and no visible loading glitches.",
+      "mistakes": ["Importing heavy models with no optimisation.", "Moving the camera too fast for VR users.", "Ignoring lighting rebuilds, leaving blotchy shadows."]
+    },
+    {
+      "id": "client-workflow", "name": "Client Workflow & Revisions", "tier": 4, "requires": ["post-production", "furnishing-and-styling"], "hours": 12,
+      "summary": "Manage a commercial project from brief to final delivery, including quotes, drafts, feedback rounds and contracts.",
+      "steps": ["Write a brief checklist that captures views, resolution, deadline, plans supplied and the number of revision rounds.", "Send a grey-clay draft with lighting only first, so layout changes are cheap to make.", "Give clients a clear sign-off at each stage, and keep versioned files named with dates.", "Quote by the image, based on your hours, hardware time and a 20 percent buffer for changes."],
+      "drills": ["Write a sample quote for three different jobs and compare your hourly rates.", "Run a pretend project with a friend as the client through all 3 draft stages."],
+      "mastery": "You complete a paid or mock project on time with documented sign-offs at each stage, and finish within one revision round past the plan.",
+      "mistakes": ["Starting full renders before approving the layout.", "Accepting unlimited changes with no extra fee.", "Losing track of file versions and delivering the wrong one."]
+    },
+    {
+      "id": "portfolio-and-teaching", "name": "Portfolio & Mastery", "tier": 5, "requires": ["real-time-and-vr", "client-workflow"], "hours": 30,
+      "summary": "Build a standout portfolio, compete in visualisation contests and teach others. This is where you earn a recognised name in the field.",
+      "steps": ["Curate a portfolio of eight to ten images that show range, interior, exterior, night and a real-time piece.", "Enter one international visualisation competition or a monthly community challenge and study the winners.", "Write a breakdown of one image from model to post, and publish it with wireframe and pass images.", "Mentor a beginner for six weeks, reviewing their work every week with specific feedback."],
+      "drills": ["Create one portfolio-quality image every month for six months, each in a new lighting scenario.", "Record and publish a 20 minute tutorial on one stage of your pipeline."],
+      "mastery": "You win or place in a visualisation competition, or deliver three paid projects, and have mentored at least one learner to a portfolio.",
+      "mistakes": ["Showing 30 mixed-quality images instead of your best 8.", "Never publishing breakdowns, so employers cannot judge your process.", "Copying competition winners without a distinct voice."]
+    }
+  ]
+}

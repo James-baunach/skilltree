@@ -1,0 +1,117 @@
+{
+  "hobby": "keyboard-building",
+  "nodes": [
+    {
+      "id": "layouts-and-sizes", "name": "Layouts and Form Factors", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Keyboards come in sizes from full 100 percent down to 40 percent. Choosing a layout that suits your hands and desk shapes every later decision.",
+      "steps": ["Learn the common sizes: full size, TKL, 75 percent, 65 percent, 60 percent and 40 percent, and what keys each drops.", "Understand ANSI and ISO layouts and check which one your local keycaps and language need.", "Learn how layers and function keys let small boards reach the missing keys.", "Try a friend's or shop's boards to feel the size difference before buying."],
+      "drills": ["List the keys you used most in a week of work and decide which size covers them.", "Mark up a layout image to show where your layer keys would go on a 60 percent board."],
+      "mastery": "You can choose a layout and explain which keys you lose and how you regain them via layers.",
+      "mistakes": ["Buying a 60 percent board without checking arrow key needs.", "Ignoring ISO or ANSI differences when ordering keycaps.", "Choosing a size based on looks alone."]
+    },
+    {
+      "id": "switch-types", "name": "Switch Types and Feel", "tier": 1, "requires": ["layouts-and-sizes"], "hours": 3,
+      "summary": "Switches decide how the keyboard feels and sounds. Linear, tactile and clicky switches each suit different people and rooms.",
+      "steps": ["Learn the three families: linear, tactile and clicky, and what actuation force means, such as 45 g versus 62 g.", "Order a switch tester and try at least 8 different switches, noting force, travel and sound.", "Learn the difference between MX-style switches and low profile or Hall effect ones.", "Check for 3-pin or 5-pin compatibility with the board you plan to buy."],
+      "drills": ["Rate 8 switches from 1 to 10 on feel and sound in a tasting table.", "Type for 10 minutes on each of your three favourite switches and choose one."],
+      "mastery": "You pick a switch type with reasons based on your testing, and can describe its force and travel numbers.",
+      "mistakes": ["Buying a bulk pack of switches without testing.", "Choosing clicky switches for a shared office.", "Mixing 3-pin and 5-pin without checking the board."]
+    },
+    {
+      "id": "keycaps-and-profiles", "name": "Keycaps, Materials and Profiles", "tier": 1, "requires": ["layouts-and-sizes"], "hours": 3,
+      "summary": "Keycap material and profile change sound, wear and typing comfort as much as the switches do.",
+      "steps": ["Compare ABS and PBT plastics: ABS gets shiny with wear while PBT resists it and sounds deeper.", "Learn profiles such as Cherry, OEM, SA and MT3, and how each shapes typing feel.", "Learn legend methods: doubleshot, dye-sublimation and laser etching, and how long each lasts.", "Check the kit covers your layout, including the spacebar, modifiers and any split keys."],
+      "drills": ["Compare two keycap sets on the same board and note the sound and feel.", "Check three keycap kits against your layout and list any missing keys."],
+      "mastery": "You can read a keycap listing and tell whether it fits your layout, its material and its profile.",
+      "mistakes": ["Buying a set that lacks the right bottom row sizes.", "Assuming all keycaps fit all switches.", "Ignoring profile height for ergonomics."]
+    },
+    {
+      "id": "first-build-hotswap", "name": "Your First Hot-Swap Build", "tier": 1, "requires": ["switch-types", "keycaps-and-profiles"], "hours": 3,
+      "summary": "A hot-swap kit lets you build with no soldering, so you learn the parts and get a working board quickly.",
+      "steps": ["Lay out the kit: case, PCB, plate, stabilisers, switches and keycaps, and check nothing is missing.", "Install stabilisers on the PCB for long keys, either clip-in or screw-in.", "Fit the plate, then push each switch straight in, keeping the pins aligned and not bent.", "Plug in the board, test every switch with an online key tester, and add keycaps."],
+      "drills": ["Build a 65 percent hot-swap board from start to finish in under 90 minutes.", "Test all keys with a web tester and replace any switch with a bent pin."],
+      "mastery": "You assemble a fully working hot-swap keyboard with every key registering and no rattling stabilisers.",
+      "mistakes": ["Forcing bent switch pins into sockets.", "Skipping the key test until after the keycaps are on.", "Forgetting to install stabilisers before the plate."]
+    },
+    {
+      "id": "firmware-basics", "name": "Firmware, QMK and VIA", "tier": 2, "requires": ["first-build-hotswap"], "hours": 6,
+      "summary": "Firmware decides what each key does. Layers, macros and remaps make a small board powerful.",
+      "steps": ["Use VIA or Vial to remap keys in a browser without compiling anything.", "Build a function layer with arrow keys, media controls and screen brightness on a 60 percent board.", "Learn the basics of QMK: keymap.c, layers and the QMK Configurator for a compiled file.", "Flash firmware by putting the board into bootloader mode, and keep a backup of your original."],
+      "drills": ["Create a 3 layer keymap and use it for a full workday.", "Flash a compiled QMK firmware onto a board and restore the default, twice."],
+      "mastery": "You build, flash and test a custom keymap with at least 3 layers, and recover the board from the default firmware if needed.",
+      "mistakes": ["Flashing the wrong firmware onto a board.", "Not saving a backup of the original layout.", "Making layers so complicated you forget them."]
+    },
+    {
+      "id": "stabiliser-tuning", "name": "Stabiliser Tuning", "tier": 2, "requires": ["first-build-hotswap"], "hours": 5,
+      "summary": "Rattly stabilisers ruin an otherwise good board. Clipping, lubing and balancing wires makes large keys smooth and quiet.",
+      "steps": ["Remove the stabiliser housings and clip the feet to cut the plastic rattle against the PCB.", "Apply a thin coat of dielectric grease to the wire ends and a small amount to the stem sides.", "Bend the wire straight on a flat surface so both sides press at once.", "Add a thin foam or band-aid mod under the housings to reduce the bottom out sound."],
+      "drills": ["Tune 4 stabilisers and test each large key by pressing the left and right ends separately.", "Compare tuned and untuned spacebars by recording your typing sound."],
+      "mastery": "You tune stabilisers so a spacebar and Enter key press with no rattle at either end.",
+      "mistakes": ["Over-lubing so keys feel sluggish.", "Using the wrong grease that attacks plastic.", "Leaving a bent wire unfixed."]
+    },
+    {
+      "id": "soldering-switches", "name": "Soldering a PCB", "tier": 2, "requires": ["first-build-hotswap"], "hours": 8,
+      "summary": "Soldered builds are sturdier and more flexible. Clean soldering also means you can fix your own boards and diodes.",
+      "steps": ["Set a temperature around 330 to 350 degrees C with leaded solder, and ventilate your space.", "Fit a few switches to the plate first, snug and straight, then solder two corners before the rest.", "Solder each pin for 2 to 3 seconds and check each joint is shiny and cone shaped.", "Desolder a bad switch with a pump or braid without lifting the pad."],
+      "drills": ["Solder 30 switches on a practice PCB and check each with a tester.", "Desolder and resolder 5 switches without damaging a pad."],
+      "mastery": "You solder a complete board with all keys registering the first time and no bridged joints.",
+      "mistakes": ["Soldering switches that are not seated flat.", "Overheating and lifting the pad.", "Using lead-free solder at a temperature that is too low."]
+    },
+    {
+      "id": "lubing-switches", "name": "Switch Lubing and Filming", "tier": 3, "requires": ["soldering-switches", "stabiliser-tuning"], "hours": 10,
+      "summary": "Lubing switches smooths the stroke and cuts scratch. It takes patience, but changes the feel more than anything but the switch itself.",
+      "steps": ["Open each switch with a switch opener and separate the top, bottom, stem and spring.", "Apply a thin coat of a suitable lube, such as Krytox 205g0 or a lighter oil, to the stem rails and slider with a fine brush.", "Lightly coat springs, or use a bag method, to reduce spring ping.", "Add switch films between the housings if wobble is a problem, then reassemble and test."],
+      "drills": ["Lube a set of 10 linear switches and compare them blind against 10 unlubed ones.", "Lube 70 switches in a single session with a consistent amount on each."],
+      "mastery": "You lube a full set of switches so that a blind comparison with untouched ones shows clear smoothness and no sluggish or dry switches.",
+      "mistakes": ["Applying too much lube so switches feel mushy.", "Using the wrong lube on tactile bumps.", "Losing small springs or mixing parts between switch types."]
+    },
+    {
+      "id": "case-and-plate-acoustics", "name": "Case, Plate and Acoustic Tuning", "tier": 3, "requires": ["soldering-switches", "keycaps-and-profiles"], "hours": 10,
+      "summary": "Foam, plate material and mounting style change the sound from clacky to thocky. Tuning the whole stack is where the hobby gets creative.",
+      "steps": ["Compare plate materials: aluminium for a firm sound, brass for a heavy sound, polycarbonate for a soft feel and FR4 for a middle ground.", "Understand mounting styles: tray, top, gasket and burger mount, and how each flexes.", "Add case foam, plate foam or a layer of Poron under the PCB and listen to the change.", "Record your typing at a fixed distance and compare the spectrum, not just the loudness."],
+      "drills": ["Test the same board with and without case foam and note how it sounds in a written log.", "Swap three plates in one gasket mount board and write down the differences."],
+      "mastery": "You tune a board to a sound target you set in advance and demonstrate it with before and after recordings.",
+      "mistakes": ["Stuffing too much foam so the sound becomes dead.", "Changing multiple things at once.", "Judging sound only through laptop speakers."]
+    },
+    {
+      "id": "custom-pcb-and-wiring", "name": "Custom Wiring and Diagnosing Dead Keys", "tier": 3, "requires": ["firmware-basics", "soldering-switches"], "hours": 10,
+      "summary": "Understanding the key matrix, diodes and microcontroller lets you diagnose faults and build handwired or custom boards.",
+      "steps": ["Learn how rows, columns and diodes make a matrix so each key reports uniquely.", "Check diodes with a multimeter and find a dead key by testing the switch, diode and trace.", "Handwire a small 4 key macro pad with a Pro Micro, wire and diodes.", "Write the matrix into QMK and test every key."],
+      "drills": ["Handwire a 12 key pad and test each key with a matrix scanner.", "Repair a deliberately broken diode on a practice board."],
+      "mastery": "You build a working handwired macro pad from scratch with all keys correct and a clean layout in QMK.",
+      "mistakes": ["Fitting diodes in the wrong direction.", "Bridging row and column wires.", "Skipping a test before closing the case."]
+    },
+    {
+      "id": "spring-and-weight-swaps", "name": "Springs, Weights and Switch Modding", "tier": 3, "requires": ["lubing-switches"], "hours": 8,
+      "summary": "Swapping springs, adding weighted stems or changing housings lets you tune force curve, bottom-out and wobble to your own taste.",
+      "steps": ["Measure bottom-out force of your switches with a small digital scale or the spec sheet, and choose springs around 5 to 10 g heavier or lighter.", "Swap springs one at a time in an opened switch and note how the actuation point and return speed change.", "Try long-pole stems, tape on the housing or a gasket to adjust sound without altering feel too much.", "Reassemble a few test switches into a board and type on them for a full day before doing the rest."],
+      "drills": ["Make 10 switches with three different spring weights and rank them blind.", "Mod 20 switches in one session and test each for scratch or wobble."],
+      "mastery": "You mod a set of switches to a target force and can show by blind test that someone can feel the difference.",
+      "mistakes": ["Fitting a spring that is too heavy so fingers tire.", "Modding all switches before testing a few.", "Mixing springs from different batches and ending up with uneven keys."]
+    },
+    {
+      "id": "split-and-ergonomic", "name": "Split, Ortholinear and Ergonomic Boards", "tier": 4, "requires": ["custom-pcb-and-wiring", "firmware-basics"], "hours": 20,
+      "summary": "Split and ortho layouts reduce wrist strain and bring thumbs into play. They need a new layout and a patient relearning period.",
+      "steps": ["Build or buy a split board such as a Corne or Lily58 and set up the halves with a TRRS or USB link.", "Plan a layout with home row mods and thumb clusters to reduce stretching.", "Use tenting and negative tilt to reduce wrist twist, and measure the effect on comfort.", "Track speed in words per minute on a typing test each week until you match your old speed."],
+      "drills": ["Practise on the new layout for 20 minutes a day for 3 weeks and chart your words per minute.", "Create three layer variants and choose the one you like after a week of use."],
+      "mastery": "You type at 90 percent or more of your previous speed on a split ortho layout and have a layout you built yourself.",
+      "mistakes": ["Giving up in the first week of the speed dip.", "Using too many home row mods without tuning the timing.", "Ignoring posture while using the new board."]
+    },
+    {
+      "id": "custom-pcb-design", "name": "Designing Your Own PCB", "tier": 4, "requires": ["custom-pcb-and-wiring"], "hours": 30,
+      "summary": "Designing your own PCB in KiCad lets you decide the layout, the lighting and the features you want to ship.",
+      "steps": ["Learn KiCad's schematic and layout tools, and use a keyboard footprint library for switches and diodes.", "Draw the key matrix and place switches on a 19.05 mm grid, then route rows and columns.", "Add a microcontroller, a USB-C connector, ESD protection and a reset button, following a reference design.", "Run design rule checks, order a small batch from a PCB fabricator and test the first board."],
+      "drills": ["Design and order a 12 key macro pad PCB and assemble 2 of them.", "Review your design against a published open source keyboard design for errors."],
+      "mastery": "You design, order and assemble a PCB that passes a full key test on the first board, and fix any revision issues in version two.",
+      "mistakes": ["Skipping the design rule check.", "Wrong footprint spacing.", "Missing the reset or boot pins."]
+    },
+    {
+      "id": "group-buy-and-community", "name": "Community, Group Buys and Teaching", "tier": 5, "requires": ["split-and-ergonomic", "custom-pcb-design"], "hours": 40,
+      "summary": "At the top of the hobby you design, share and help others build. You also learn how group buys and vendor trust work.",
+      "steps": ["Share your build logs, files and sound tests on a forum or a repository so others can copy them.", "Take part in a group buy as a buyer first, and learn the risks of long lead times and deposits.", "Run a hands-on workshop to teach 6 people to build, lube and flash a board.", "Open source your PCB and firmware, with a clear README and build guide."],
+      "drills": ["Publish a complete build guide with photos for one of your boards.", "Run a workshop for 6 beginners and gather feedback in a short survey."],
+      "mastery": "You publish an open source board design with a build guide, and at least 3 other people build it successfully.",
+      "mistakes": ["Pre-paying deposits to unknown vendors.", "Publishing files with no licence or notes.", "Teaching without a spare board for mistakes."]
+    }
+  ]
+}

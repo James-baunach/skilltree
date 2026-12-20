@@ -1,0 +1,101 @@
+{
+  "hobby": "systems-thinking",
+  "nodes": [
+    {
+      "id": "seeing-parts-and-wholes", "name": "Seeing Parts, Wholes and Boundaries", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn to look at a thing as a system: parts, connections and a purpose, bounded by a line you choose on purpose.",
+      "steps": ["Pick a familiar system such as a coffee shop and list its elements, the relationships between them and what it seems to be for.", "Draw a boundary around it and note what you left outside, such as suppliers or regulations.", "Ask what the system actually does versus what it claims to do, since its real purpose shows in its behaviour.", "Repeat with two more systems, one human and one natural, such as a school and a pond."],
+      "drills": ["Sketch element, connection and purpose lists for 5 different systems in 10 minutes each.", "Redraw one system with a wider boundary and write down what new influences appear."],
+      "mastery": "You describe any everyday system in a one page sketch with elements, relationships, purpose and a justified boundary, and a friend can find no major omissions.",
+      "mistakes": ["Listing only the visible parts and forgetting the relationships between them.", "Taking the stated purpose at face value instead of watching what the system produces.", "Drawing the boundary so tightly that the real causes sit outside it."]
+    },
+    {
+      "id": "stocks-and-flows", "name": "Stocks and Flows", "tier": 1, "requires": ["seeing-parts-and-wholes"], "hours": 3,
+      "summary": "Separate things that accumulate, like water in a bathtub or money in a bank, from the rates that fill and drain them.",
+      "steps": ["Learn the bathtub model: a stock changes only through its inflows and outflows, never instantly.", "Draw stock and flow diagrams for savings, population, inventory and your own energy over a day.", "Calculate how the stock changes over 10 time steps when the inflow exceeds the outflow by a fixed amount.", "Spot the delays: stocks take time to change, which is why systems feel sluggish."],
+      "drills": ["Draw 6 stock and flow diagrams, one for each of: bank balance, a lake, a to do list, stock in a warehouse, trust in a team and carbon in the atmosphere.", "Compute a simple spreadsheet of a stock over 20 steps with a constant inflow and a proportional outflow."],
+      "mastery": "You correctly predict the shape of a stock over time for 5 of 6 inflow and outflow scenarios and explain why it cannot jump.",
+      "mistakes": ["Confusing a stock with a flow, such as treating 'income' as money in the bank.", "Expecting a stock to react immediately when you change its flow.", "Ignoring outflows when thinking about growth, like leaks in a customer base."]
+    },
+    {
+      "id": "feedback-loops", "name": "Reinforcing and Balancing Loops", "tier": 1, "requires": ["stocks-and-flows"], "hours": 4,
+      "summary": "Learn the two engines of system behaviour: reinforcing loops that amplify change and balancing loops that resist it.",
+      "steps": ["Study examples: compound interest and viral growth as reinforcing, a thermostat and hunger as balancing.", "Draw causal loop diagrams with arrows marked plus for same direction and minus for opposite direction.", "Count the minus signs around a loop: an even count is reinforcing, an odd count is balancing.", "Find 10 loops in the news this week and label each one."],
+      "drills": ["Draw causal loop diagrams for 8 everyday situations and label each loop R or B.", "Take one loop from your own life, such as sleep and stress, and annotate where the delays sit."],
+      "mastery": "You identify the type of loop in 9 of 10 unfamiliar causal diagrams within 30 seconds each and sketch the time behaviour it would produce.",
+      "mistakes": ["Using plus and minus to mean good and bad rather than same or opposite direction.", "Assuming reinforcing loops are always vicious circles or always virtuous.", "Drawing long chains of arrows without checking each link is really causal."]
+    },
+    {
+      "id": "delays-and-oscillation", "name": "Delays and Oscillation", "tier": 2, "requires": ["feedback-loops"], "hours": 5,
+      "summary": "See why delays in a balancing loop produce overshoot, oscillation and boom and bust, like a shower that swings between too hot and too cold.",
+      "steps": ["Model a shower or a thermostat with a delay and watch the temperature overshoot and wobble around the target.", "Study the beer game or a similar supply chain story to see how small demand changes cause swings upstream.", "Mark delays on causal loop diagrams with a double line across the arrow.", "Learn the remedies: reduce the delay, make smaller corrections or anticipate."],
+      "drills": ["Simulate a balancing loop in a spreadsheet with delays of 0, 1, 3 and 5 time steps and compare the graphs.", "Play a supply chain simulation or the beer game online with a friend and write down what you over ordered and why."],
+      "mastery": "You explain and graph the behaviour of a balancing loop with a delay and show how halving the correction size removes the oscillation.",
+      "mistakes": ["Correcting hard again and again before the previous correction has had time to show.", "Blaming individuals for oscillations that are built into the structure.", "Leaving delays off diagrams and so predicting instant stability."]
+    },
+    {
+      "id": "causal-loop-diagrams", "name": "Causal Loop Diagrams", "tier": 2, "requires": ["feedback-loops"], "hours": 6,
+      "summary": "Build clear, readable diagrams of a real problem that show how its variables push on one another and which loops dominate.",
+      "steps": ["Choose a problem you care about and brainstorm 15 to 20 variables, phrased as nouns that can go up or down.", "Connect variables with signed arrows, then find and label every closed loop with its type and a short story name.", "Remove or merge variables until the diagram fits on one page and every arrow can be defended.", "Show it to someone else and revise where they disagree about a link."],
+      "drills": ["Produce three complete diagrams of different problems, such as burnout at work, traffic congestion and a failing product launch, one per week.", "Redraw one old diagram with half the variables and compare which insights survive."],
+      "mastery": "You produce a one page causal loop diagram with at least 3 labelled loops that a colleague reads without your help and uses to point out a policy leverage point.",
+      "mistakes": ["Including every variable you can think of until the diagram is unreadable.", "Using vague verbs or events like 'meeting happened' as variables.", "Never testing a link with the question 'if A rises, does B really rise or fall?'."]
+    },
+    {
+      "id": "system-archetypes", "name": "System Archetypes", "tier": 2, "requires": ["causal-loop-diagrams", "delays-and-oscillation"], "hours": 6,
+      "summary": "Recognise the recurring patterns of structure, such as fixes that fail, shifting the burden and limits to growth, that explain why smart people keep getting the same bad result.",
+      "steps": ["Learn the core archetypes: limits to growth, fixes that fail, shifting the burden, tragedy of the commons and escalation.", "Draw the loop structure of each from memory and attach one real world story to it.", "Look through your own workplace or community for current examples and sketch the archetype that fits.", "For each found archetype, write down the structural cause and the conventional response that makes it worse."],
+      "drills": ["Draw each of the 5 core archetypes from memory three times over a week.", "Collect 10 news stories and label each with the archetype that best explains it."],
+      "mastery": "You correctly name the archetype in 8 of 10 case studies you have not seen and sketch its causal loop diagram in under 5 minutes.",
+      "mistakes": ["Forcing every story into an archetype instead of admitting when none fit.", "Learning the names without being able to draw the loops.", "Stopping at diagnosis and offering no intervention."]
+    },
+    {
+      "id": "leverage-points", "name": "Leverage Points", "tier": 3, "requires": ["system-archetypes"], "hours": 8,
+      "summary": "Learn where small changes can shift a whole system, following the idea that rules, information flows and goals matter far more than adjusting numbers.",
+      "steps": ["Read Donella Meadows's list of places to intervene in a system and learn the order from parameters up to paradigms.", "Take a system you drew earlier and propose one intervention at each of 4 different levels.", "Estimate for each the cost, the delay before an effect and the chance of resistance.", "Study a case where a change in information flow or rules, like a visible energy meter, beat a subsidy."],
+      "drills": ["For three systems, list 6 interventions each ranked by leverage and defend your ranking in writing.", "Find 3 historical changes of rules or goals that reshaped a system and describe the feedback they changed."],
+      "mastery": "You present a ranked list of interventions for a real system with predicted side effects and a clear argument for which has the highest leverage, and an expert finds no major hole.",
+      "mistakes": ["Reaching for parameter tweaks like budgets and quotas because they are easy to explain.", "Pushing on a leverage point in the wrong direction and making the problem worse.", "Ignoring the people who profit from the current rules."]
+    },
+    {
+      "id": "mental-models-and-boundaries", "name": "Mental Models and Bias in Systems", "tier": 3, "requires": ["system-archetypes"], "hours": 6,
+      "summary": "Notice how your own assumptions, simplifications and blind spots shape the system you think you see, and how to test them.",
+      "steps": ["Write out your assumptions about how a system works as explicit statements and mark which you have evidence for.", "Use the iceberg model to separate events, patterns, structures and mental models in a single situation.", "Interview two people with different roles in the same system and compare their diagrams.", "Learn the ladder of inference and practise stepping down from conclusions to the data underneath."],
+      "drills": ["Run three interviews of 30 minutes each and draw a separate map from each, then merge them.", "Write 10 assumptions behind a decision and design a simple test or search for disconfirming data for 4 of them."],
+      "mastery": "You merge conflicting views of a system from at least three stakeholders into one diagram and name two assumptions that all of them shared without noticing.",
+      "mistakes": ["Treating your own diagram as reality instead of one model among others.", "Interviewing only people who agree with you.", "Confusing a pattern you noticed with a structure you have shown to cause it."]
+    },
+    {
+      "id": "simulation-modelling", "name": "System Dynamics Simulation", "tier": 3, "requires": ["stocks-and-flows", "delays-and-oscillation", "causal-loop-diagrams"], "hours": 15,
+      "summary": "Turn diagrams into running models with software so you can test behaviour over time instead of arguing about it.",
+      "steps": ["Pick a tool such as Vensim PLE, Stella, InsightMaker or a plain spreadsheet and learn to enter stocks, flows and auxiliary variables.", "Rebuild a classic model, for example a population with births and deaths or an epidemic with susceptible, infected and recovered groups.", "Run the model, compare the curves with your expectations and check units on every equation.", "Test sensitivity by changing each parameter by 10 percent and noting which ones change the behaviour mode."],
+      "drills": ["Build and run 4 models of increasing size, from 1 stock to 6 stocks, over a month.", "Perform a sensitivity table for one model with 5 parameters and report which two matter most."],
+      "mastery": "You build a working model with at least 4 stocks from a blank page, reproduce a published result and explain every equation to another modeller.",
+      "mistakes": ["Fitting parameters until the curve looks right without any structural reason.", "Mixing units, such as per year and per month, across equations.", "Adding detail to a model before testing whether the simple version already explains the behaviour."]
+    },
+    {
+      "id": "facilitating-systems-workshops", "name": "Facilitating Systems Workshops", "tier": 4, "requires": ["leverage-points", "mental-models-and-boundaries"], "hours": 25,
+      "summary": "Guide groups of non specialists through building a shared picture of their problem and agreeing on interventions.",
+      "steps": ["Design a 3 hour workshop with a clear question, a boundary, time for individual brainstorming and time for group diagramming.", "Practise live drawing of causal loop diagrams on a whiteboard while participants call out links.", "Learn to handle dominant voices, conflicting views and the urge to jump to solutions too early.", "Close with a short list of agreed leverage points, owners and ways to monitor whether the system is responding."],
+      "drills": ["Facilitate 3 workshops of 90 minutes with volunteers or colleagues and collect written feedback after each.", "Rehearse the opening 10 minutes of a workshop five times, recording yourself and cutting jargon."],
+      "mastery": "You run a 3 hour workshop for a group of at least 8 people that leaves them with a diagram they endorse and a rated list of actions, confirmed by feedback scores of 4 out of 5 or better.",
+      "mistakes": ["Drawing the diagram yourself without letting the group own it.", "Using jargon like 'archetype' and 'stock' with a room of newcomers.", "Ending with insights but no concrete owners or follow up."]
+    },
+    {
+      "id": "complex-system-case-studies", "name": "Analysing Complex Real Systems", "tier": 4, "requires": ["simulation-modelling", "leverage-points"], "hours": 40,
+      "summary": "Take on a large messy problem, such as urban housing, a health system or a supply chain, and produce a credible model and recommendations.",
+      "steps": ["Define the question, the time horizon and the audience, then gather data and interviews from at least 5 sources.", "Build a causal loop diagram, then a quantified simulation calibrated against historical data of 10 or more years where possible.", "Test policy options and look for unintended consequences, delays and policy resistance.", "Write a 10 page report with the model equations in an appendix and a one page summary for decision makers."],
+      "drills": ["Calibrate your model against two historical time series and report the error in each.", "Present your findings to a critical audience of 3 or more people and log every objection with your answer."],
+      "mastery": "You deliver a calibrated model and a written report that a domain expert reviews and agrees is a fair account of the system with at least one policy insight that surprised them.",
+      "mistakes": ["Modelling everything instead of the problem you were asked about.", "Presenting simulation output as a forecast when it only shows behaviour modes.", "Skipping validation against real data and relying on how plausible the curves look."]
+    },
+    {
+      "id": "teaching-and-practising-systems-thinking", "name": "Teaching and Leading in Systems Thinking", "tier": 5, "requires": ["facilitating-systems-workshops", "complex-system-case-studies"], "hours": 80,
+      "summary": "Reach mastery by publishing, teaching and applying systems work that changes decisions in organisations or communities.",
+      "steps": ["Design and teach a multi session course, for example 6 evenings, with exercises, readings and a final group modelling project.", "Publish a case study or tutorial, such as a blog series or a conference paper, that shows a complete modelling workflow.", "Mentor two newer practitioners through a real project and review their models in detail.", "Take part in a recognised community such as the System Dynamics Society or a local chapter and present your work for peer critique."],
+      "drills": ["Teach 6 sessions of 2 hours each and revise the course after each from participant feedback.", "Write and submit one case study of 3000 words or more to a conference or a publication."],
+      "mastery": "You have taught a full course, had a peer reviewed or publicly shared case accepted, and seen a client or community change a real decision because of your system analysis.",
+      "mistakes": ["Teaching the vocabulary but never getting students to model a real problem.", "Overclaiming certainty about interventions in complex systems.", "Working alone and never exposing your models to expert critique."]
+    }
+  ]
+}

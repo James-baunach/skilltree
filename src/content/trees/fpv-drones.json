@@ -1,0 +1,117 @@
+{
+  "hobby": "fpv-drones",
+  "nodes": [
+    {
+      "id": "rules-and-registration", "name": "Rules, Registration and Safe Sites", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the legal limits and safe flying habits before you ever arm a drone, so your hobby stays legal and nobody gets hurt.",
+      "steps": ["Look up your national aviation authority rules for drones, including registration, remote ID, any licence or exam, and the need for a visual spotter.", "Register yourself and your aircraft if required, and label each drone with your registration number.", "Pick a flying site away from people, roads, airports and power lines, ideally a club field or open park with permission.", "Write a short pre-flight checklist: props tight, battery strapped, failsafe set, frequency clear, people behind you."],
+      "drills": ["Fill in your own pre-flight checklist on paper and run through it out loud 5 times until it takes under 2 minutes.", "Map three legal flying locations near you and note the nearest airfield and its controlled airspace boundary."],
+      "mastery": "You can name the registration, spotter and altitude rules for your country and show your registered aircraft and a written checklist.",
+      "mistakes": ["Flying before checking whether FPV needs a spotter or a licence where you live.", "Testing on a driveway or in a garden with people nearby.", "Skipping the checklist because the battery is already plugged in."]
+    },
+    {
+      "id": "simulator-basics", "name": "Simulator Hover and Basic Control", "tier": 1, "requires": ["rules-and-registration"], "hours": 10,
+      "summary": "Learn stick control in a simulator where crashes cost nothing, building the muscle memory that real FPV flying demands.",
+      "steps": ["Plug your real radio into a simulator such as Liftoff, VelociDrone or Uncrashed and calibrate the sticks and switches.", "Fly in Angle mode first, hovering at head height in a large open map for 10 minutes without touching the ground.", "Practise gentle forward flight, turns and landings, using small stick movements rather than full deflection.", "Learn which stick is throttle, yaw, pitch and roll, and say it out loud as you move each one."],
+      "drills": ["Hover in a 2 metre box for 60 seconds, 5 times, without a crash.", "Fly 10 slow laps around one tree in Angle mode keeping altitude within 2 metres.", "Land on a marked pad 10 times in a row."],
+      "mastery": "You can take off, hover, fly a rectangle at constant height and land on a pad in simulator Angle mode 10 times in a row without a crash.",
+      "mistakes": ["Pushing sticks to the end of travel and over-correcting every wobble.", "Practising in short bursts of crashing instead of calm 20 minute sessions.", "Using a keyboard or a different radio than the one you will fly with."]
+    },
+    {
+      "id": "drone-anatomy", "name": "Drone Anatomy and Battery Safety", "tier": 1, "requires": ["rules-and-registration"], "hours": 4,
+      "summary": "Understand every part of a quad and how to handle LiPo batteries, because fires and loose propellers hurt more than any crash.",
+      "steps": ["Identify the frame, motors, ESC, flight controller, receiver, VTX, camera and antennas on your drone and what each does.", "Learn LiPo basics: cell count, C rating, storage voltage near 3.8 V per cell, and never charging unattended.", "Charge only in a LiPo safe bag on a non flammable surface and balance charge every pack.", "Check props are the right direction, tight, and undamaged before every flight, and always remove props when working at a bench."],
+      "drills": ["Label a photo of your drone with all 8 main parts from memory, then check your answer.", "Measure each pack cell voltage after a flight and log the results for 5 packs.", "Inspect 4 props with a light and bin any that are bent or nicked."],
+      "mastery": "You can explain what each component does, state your battery storage voltage, and charge, check and store a LiPo safely without help.",
+      "mistakes": ["Flying a puffed or damaged LiPo, or one with a clipped or dented lead.", "Plugging in a battery with props on while working on the bench.", "Running packs flat so cells drop below 3.3 V."]
+    },
+    {
+      "id": "first-real-flight", "name": "First Real Flights in Angle Mode", "tier": 1, "requires": ["simulator-basics", "drone-anatomy"], "hours": 6,
+      "summary": "Move from the simulator to a real drone in a safe field, building trust between your thumbs, the goggles and the aircraft.",
+      "steps": ["Set a failsafe so the drone disarms or lands when the signal drops, and test it with props off.", "Bind your radio, check motor direction and arm switch logic, and set an arm switch you cannot hit by accident.", "Start with line of sight hovers at 1 to 2 metres in Angle mode, then put on the goggles with a spotter.", "Fly gentle laps and landings for 3 packs, keeping the drone upwind and away from everyone."],
+      "drills": ["Hover for 30 seconds, then land on a hula hoop, 5 times in a row.", "Fly 3 packs in goggles doing only slow figure eights at 3 metres.", "Practise arming, disarming and a turtle mode flip over 10 times."],
+      "mastery": "You can complete a whole 4 minute pack in goggles in Angle mode, fly a figure eight and land on target 5 times without a crash.",
+      "mistakes": ["Flying on a windy day on your first pack.", "Forgetting that the throttle drop in goggles seems much faster than in the sim.", "Not checking motor direction and prop orientation before the first arm."]
+    },
+    {
+      "id": "acro-mode", "name": "Acro Mode Fundamentals", "tier": 2, "requires": ["first-real-flight"], "hours": 20,
+      "summary": "Acro (rate) mode gives you full control with no self levelling, and it is the foundation of all freestyle and racing flying.",
+      "steps": ["Switch to Acro in the simulator first, in an open field, and hold a hover for 30 seconds at a time.", "Learn to level out by feeling the stick centring, rather than relying on the aircraft to do it for you.", "Fly forward, backward and sideways in a controlled box, then add yaw to carve circles.", "Move to the real drone only after 10 clean sim sessions, and start over an open grassy field."],
+      "drills": ["Hold an Acro hover in the sim for 60 seconds, 5 times in a row.", "Fly 20 clean rectangle laps at 5 metres without losing altitude by more than 2 metres.", "Do 10 slow banked turns left and 10 right keeping nose forward."],
+      "mastery": "You can take off, fly a 4 minute Acro pack with turns, speed changes and a controlled landing without ever switching back to Angle.",
+      "mistakes": ["Chopping the throttle during turns, causing the quad to drop.", "Staring at the drone in the sim instead of the camera view.", "Trying flips before the hover is rock steady."]
+    },
+    {
+      "id": "throttle-and-turns", "name": "Throttle Control and Coordinated Turns", "tier": 2, "requires": ["acro-mode"], "hours": 15,
+      "summary": "Smooth throttle management and coordinated yaw plus roll turns are what make flying look clean and keep your battery alive.",
+      "steps": ["Learn to blend roll and yaw so the nose follows the turn instead of skidding sideways.", "Practise punch outs and drops by sweeping throttle smoothly rather than snapping it.", "Fly a 3 gate course in the sim and keep altitude steady through each turn.", "Watch your OSD battery voltage and plan to land at 3.5 V per cell under load, not at the last second."],
+      "drills": ["Fly 30 laps around a single gate, switching direction every 5 laps.", "Do 10 punch outs to full speed and 10 slow descents back to a 1 metre hover.", "Fly 3 full packs landing at no lower than 3.5 V per cell."],
+      "mastery": "You can fly a 6 gate sim track at a steady pace for 5 clean laps, with smooth throttle and less than 3 gate hits.",
+      "mistakes": ["Using roll only so the drone drifts sideways through turns.", "Slamming the throttle to zero and then wondering why the drone flips.", "Ignoring battery voltage until the quad falls out of the sky."]
+    },
+    {
+      "id": "tuning-and-betaflight", "name": "Betaflight Setup, Rates and Tuning", "tier": 2, "requires": ["acro-mode"], "hours": 10,
+      "summary": "Learn to configure your flight controller, so the quad flies the way you want and the rates match your thumb speed.",
+      "steps": ["Install Betaflight Configurator, back up your diff all settings, and learn the Ports, Receiver, Modes and Motors tabs.", "Set rates (Actual, Betaflight or Quickrates) so full stick gives a rotation you can control, and slow it down if flips are scary.", "Set Dshot, a reliable RPM filter and a sensible PID profile, and run a blackbox test on a clean flight.", "Change one setting at a time and log what you changed, so you can undo it if flying feels worse."],
+      "drills": ["Back up the config, change one rate value, fly one pack and write down how it felt.", "Tune the arm and turtle mode switches until you hit them without looking, 10 times in a row.", "Record a blackbox log and look for prop wash oscillation in the gyro trace."],
+      "mastery": "You can build a clean config from scratch, save a backup and explain what rates, filters and PID gains each change in the flight.",
+      "mistakes": ["Flashing firmware without saving a backup first.", "Changing five settings at once so nothing can be diagnosed.", "Copying a pro's PIDs without checking they suit your motors, props and weight."]
+    },
+    {
+      "id": "line-of-sight-to-fpv", "name": "Gates, Flags and Race Lines", "tier": 2, "requires": ["throttle-and-turns"], "hours": 15,
+      "summary": "Fly through gates and around flags in the correct order with a consistent line, the heart of race and freestyle precision.",
+      "steps": ["Set up 4 gates or hoops and one flag in a big field, with a safe fly zone clear of everyone.", "Fly a racing line that cuts the shortest path without clipping the gates, and learn the apex idea from motor sports.", "Practise split S and power loops in the sim, then try them over a soft field at 5 metres.", "Time yourself on a lap and use a stopwatch or the sim lap timer to track improvement."],
+      "drills": ["Fly 20 laps on a 4 gate track and note your best and median lap time.", "Do 10 split S and 10 power loops in the sim at 5 metres altitude.", "Fly a 3 minute pack trying to hit 80 percent of gates cleanly."],
+      "mastery": "You can fly 5 consecutive laps of a 6 gate track in the sim with times within 1 second of your best and no crashes.",
+      "mistakes": ["Flying wide turns to avoid every gate.", "Looking at the gate you just passed instead of the next one.", "Going faster before your line is consistent."]
+    },
+    {
+      "id": "freestyle-basics", "name": "Freestyle Flips, Rolls and Dives", "tier": 3, "requires": ["tuning-and-betaflight", "line-of-sight-to-fpv"], "hours": 25,
+      "summary": "Freestyle is flying for style: flips, rolls, power loops and dives, all strung together into flowing lines over interesting terrain.",
+      "steps": ["Master the flip and the roll on a high, wide field in the sim first, aiming to finish on the same heading each time.", "Learn the power loop and the split S, using throttle at the top of the loop to keep momentum.", "Plan a line of three tricks, then fly it three times in a row at the same spot, adding one new trick every session.", "Find a safe, open location with permission, and avoid flying over roads, people or livestock."],
+      "drills": ["Do 20 flips and 20 rolls in a row at 10 metres altitude, landing level each time.", "Chain a power loop into a split S into a dive, 10 attempts per session for 5 sessions.", "Film one 2 minute pack and pick the two worst moments to fix next session."],
+      "mastery": "You can fly a 3 minute pack of continuous freestyle, including at least 5 different tricks, with no crash and a smooth, flowing line.",
+      "mistakes": ["Trying a new trick at low altitude with no room to recover.", "Cutting throttle at the bottom of a dive.", "Flying freestyle near people or roads."]
+    },
+    {
+      "id": "proximity-and-gaps", "name": "Proximity Flying and Gaps", "tier": 3, "requires": ["freestyle-basics"], "hours": 25,
+      "summary": "Fly close to trees, structures and obstacles, and thread tight gaps, using your goggles and a feel for the drone's size.",
+      "steps": ["Pick a location where you have permission, such as a quarry, farmyard or disused building, and walk it before flying.", "Fly it at slow speed first, learning wind gusts, sun glare and where the signal fades.", "Practise gap dives and bando lines over 5 repeat runs, adding speed only when each run is clean.", "Carry a spare prop set, a battery strap and a first aid kit, and never fly alone."],
+      "drills": ["Fly a tight gap at 30 percent speed 15 times, then at 60 percent speed 15 times.", "Fly under 5 different obstacles in a single pack without touching anything.", "Do 3 sessions of flying a single line until you can do it 5 times in a row."],
+      "mastery": "You can fly a 2 minute proximity line through at least 3 gaps or obstacles at moderate speed on 3 consecutive passes with no contact.",
+      "mistakes": ["Entering a gap at full speed on the first attempt.", "Not checking for wires, fences and branches before flying.", "Flying alone at a site where a crash needs retrieving."]
+    },
+    {
+      "id": "build-and-repair", "name": "Building and Repairing Your Own Quad", "tier": 3, "requires": ["tuning-and-betaflight"], "hours": 25,
+      "summary": "Soldering, wiring and diagnosing faults lets you keep flying when parts break, and unlocks custom builds that fly exactly as you want.",
+      "steps": ["Learn to solder: tin the iron, make bright shiny joints on motor and power wires at about 350 degrees, and avoid cold joints.", "Choose a frame, motors, flight controller stack, VTX and camera that are compatible in voltage, mounting and firmware.", "Build on the bench with props off and a smoke stopper in the battery lead for the first power up.", "Test one thing at a time: power, receiver, motor direction and video, before anything is mounted on the frame."],
+      "drills": ["Solder 10 practice joints on scrap wire and check each one with a gentle tug.", "Replace a motor and an ESC on a spare frame and test it with props off.", "Complete a full build on paper first, listing every part, voltage and connector."],
+      "mastery": "You can build a working 5 inch quad from parts, tune it, and fly a full pack without a failure on its maiden flight.",
+      "mistakes": ["Powering up without a smoke stopper and frying the board.", "Reversing motor wires and assuming Betaflight will fix it.", "Skipping strain relief so wires break after a few crashes."]
+    },
+    {
+      "id": "cinematic-fpv", "name": "Cinematic FPV and Filming", "tier": 4, "requires": ["proximity-and-gaps", "build-and-repair"], "hours": 40,
+      "summary": "Use FPV to capture sweeping, one-take shots around cars, buildings and landscapes, with smooth lines and clean exposure that a normal drone could never match.",
+      "steps": ["Mount an action camera with ND filters, set a 180 degree shutter rule, and lock in a flat or D log profile for grading.", "Plan each shot with a storyboard, marking start, path, key moment and landing, and walk the route on foot.", "Fly slow, deliberate lines with smooth stick input, and use a spotter and a safe launch and recovery area.", "Review footage on a laptop, grade it, and pick only the best 5 to 10 seconds from each pass."],
+      "drills": ["Fly the same line 10 times and pick the smoothest take, comparing exposure and horizon level.", "Film a 60 second sequence with 4 shots, each one at least 8 seconds long.", "Cut an edit with stabilisation turned off and note where your own flying causes jitter."],
+      "mastery": "You can deliver a 90 second edited FPV film with at least 5 distinct shots, smooth stick work, correct exposure and no visible crashes.",
+      "mistakes": ["Flying too fast, so shots are blurry and hard to watch.", "Leaving the camera on auto exposure so brightness pumps in a shot.", "Filming near people or private property without permission."]
+    },
+    {
+      "id": "racing-competition", "name": "Competitive Racing", "tier": 4, "requires": ["line-of-sight-to-fpv", "build-and-repair"], "hours": 40,
+      "summary": "Compete in club and national races to test your lines, nerves and race craft against other pilots under time pressure.",
+      "steps": ["Join a local club, learn the race format, frequency management and the official rules, including channel plans and how a heat is run.", "Build a spec quad that meets class limits for weight, prop size and battery, and keep a spare for every key part.", "Practise the race track in the sim and, on the day, walk the course and plan your lines before your first lap.", "Review your race video and your lap times after each event to find the slowest corner and fix it."],
+      "drills": ["Fly 20 laps of a practice track and cut your median lap time by 5 percent over 4 weeks.", "Race 3 mock heats with a mate, with starts, gates and a frequency call before each one.", "Do 5 start sprints and aim for a clean first gate every time."],
+      "mastery": "You can complete a full club race day, finishing every heat, with a reliable race quad, and place in the top half of your class at least once.",
+      "mistakes": ["Turning on the VTX before checking channel with the race director.", "Going flat out on lap 1 and crashing at the first gate.", "Not carrying spares so one crash ends your whole day."]
+    },
+    {
+      "id": "long-range-and-teaching", "name": "Long Range, Mentoring and Event Safety", "tier": 5, "requires": ["cinematic-fpv", "racing-competition"], "hours": 60,
+      "summary": "At the highest level you fly responsibly at long range, plan risk, and pass skills on, helping new pilots reach safe, confident flying.",
+      "steps": ["Plan a long range flight with a written risk assessment, checking airspace, weather, return to home, battery reserve and legal limits.", "Set up GPS rescue, a reliable long range link and a safe return altitude, and test them at short range first.", "Run a beginner session at your club: teach the checklist, the simulator and 3 safe first flights.", "Volunteer as a spotter, safety officer or race director at an event, and write up a short safety debrief afterwards."],
+      "drills": ["Test GPS rescue 5 times at 100 metres, then 5 times at 300 metres, in a safe open field.", "Teach two beginners through 3 full sim sessions and track their progress.", "Plan and fly a 2 km route with at least 30 percent battery remaining on landing."],
+      "mastery": "You can plan and fly a legal, documented long range flight, and have taught at least 2 pilots to fly their first safe real flights.",
+      "mistakes": ["Flying beyond your tested signal range without a rescue plan.", "Teaching bad habits such as skipping the checklist.", "Ignoring local rules for long range or beyond line of sight flights."]
+    }
+  ]
+}

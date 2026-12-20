@@ -1,0 +1,149 @@
+{
+  "hobby": "sous-vide",
+  "nodes": [
+    {
+      "id": "how-sous-vide-works", "name": "How Sous Vide Works", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Sous vide cooks food in a water bath held at an exact temperature, so the centre can never overshoot your target.",
+      "steps": ["Learn that temperature sets doneness: for example 54 C gives medium-rare beef and 63 C gives a soft egg.", "Understand that time mainly sets tenderness and pasteurisation, while temperature sets the texture.", "Read the instructions for your circulator, and note its minimum water level and maximum safe temperature.", "Set the unit on a stable surface near an outlet, away from water splashes at the plug."],
+      "drills": ["Heat a pot of water to 60 C and watch how the circulator holds it within 0.1 degrees for 10 minutes.", "Check the water temperature with a separate thermometer to see whether your circulator reads accurately."],
+      "mastery": "You can explain why a steak at 54 C is evenly medium-rare edge to edge, and set up the bath without help.",
+      "mistakes": ["Letting the water level fall below the minimum line during a long cook.", "Trusting the unit without checking it against a thermometer.", "Plugging in with wet hands or a cord hanging into the water."]
+    },
+    {
+      "id": "bagging-sealing", "name": "Bagging and Sealing", "tier": 1, "requires": ["how-sous-vide-works"], "hours": 2,
+      "summary": "A good seal keeps water out and food in contact with the heat, and the right bag keeps the cook safe.",
+      "steps": ["Use food-safe, heat-rated bags such as vacuum pouches or BPA-free zip bags rated for cooking temperatures.", "Arrange food in a single layer without overlap so heat reaches every piece evenly.", "Use the water displacement method with a zip bag: lower it slowly into water so the pressure pushes the air out, then seal.", "Clip the bag to the pot edge so it stays submerged and does not float."],
+      "drills": ["Seal 6 bags with zip-lock and displacement, then check each for floating after 30 minutes.", "Practise on a chamber or edge vacuum sealer, noting how liquids need a gentler setting."],
+      "mastery": "You can seal 5 bags in a row that all stay fully submerged for a 2-hour cook with no leaks.",
+      "mistakes": ["Leaving air pockets, which float the bag and cause uneven cooking.", "Using ordinary thin freezer bags that melt or leak.", "Overfilling the bag so the food touches and overlaps."]
+    },
+    {
+      "id": "food-safety-sv", "name": "Food Safety and Pasteurisation", "tier": 1, "requires": ["how-sous-vide-works"], "hours": 2,
+      "summary": "Low temperatures held for long times can sit in the danger zone, so you need to know the safe time and temperature combinations.",
+      "steps": ["Know the danger zone, roughly 4 C to 54 C, where bacteria multiply, and avoid holding food there for over 4 hours.", "Use a time and temperature table that shows how long it takes to pasteurise each thickness at your chosen temperature.", "Cook at 54 C or higher for long cooks, and never do multi-hour cooks below 54 C.", "Chill food quickly in an ice bath for at least 15 minutes if you are not eating it at once, then refrigerate or freeze."],
+      "drills": ["Look up the pasteurisation time for a 3 cm thick chicken breast at 63 C and write it down.", "Practise an ice bath chill: cool a bagged portion to below 5 C within 1 hour, and check it with a thermometer."],
+      "mastery": "You can state the safe time and temperature for chicken, pork and beef at your chosen doneness, and how to chill leftovers safely.",
+      "mistakes": ["Holding food at 40 to 50 C for many hours.", "Cooling in the open air instead of an ice bath.", "Ignoring thickness, since time depends on how thick the food is."]
+    },
+    {
+      "id": "perfect-eggs", "name": "Perfect Eggs", "tier": 1, "requires": ["how-sous-vide-works"], "hours": 2, "partyTrick": 10,
+      "summary": "Eggs are the easiest and most dramatic sous vide win, with textures you cannot get from boiling water.",
+      "steps": ["Cook eggs in their shells at 63 C for 45 to 60 minutes for a silky, custard-like white and soft, runny yolk.", "Try 64.5 C for a jammy yolk that is thick but still spoonable and a firmer white.", "Use 75 C for a fully set but tender egg, ideal for salads and ramen.", "Cool briefly in cold water and crack the egg gently onto a plate or into a bowl of soup."],
+      "drills": ["Cook one batch of 6 eggs at 63 C and one at 64.5 C, and compare the yolks side by side.", "Make 4 eggs at 75 C and peel them, noting how much easier they peel than boiled ones."],
+      "mastery": "You can reliably produce soft eggs with a set white and a runny yolk at will, at your chosen temperature.",
+      "mistakes": ["Cooking too hot, which makes a rubbery white.", "Not drying the shells before cracking so the white slides.", "Not trying different temperatures to find your preferred texture."]
+    },
+    {
+      "id": "steak-basics", "name": "Steak Sous Vide", "tier": 1, "requires": ["bagging-sealing", "food-safety-sv"], "hours": 3, "partyTrick": 20,
+      "summary": "A steak cooked sous vide is evenly pink from edge to edge, and a hard final sear gives it the crust.",
+      "steps": ["Season the steak, bag it with a sprig of thyme and a pat of butter, and seal it.", "Cook at 54 C for medium-rare, 57 C for medium or 60 C for medium-well, for 1 to 2 hours depending on thickness.", "Remove the steak, pat it very dry with paper towel, and rest it for 5 minutes.", "Sear in a very hot cast iron pan or with a torch for 45 to 60 seconds per side, no longer."],
+      "drills": ["Cook 3 steaks at 52, 54 and 57 C and compare doneness and juiciness.", "Compare a steak patted dry before searing and a steak seared wet, timing the crust."],
+      "mastery": "You can deliver a 3 cm steak that is the same colour from edge to edge with a deep brown crust and almost no grey band.",
+      "mistakes": ["Searing a wet steak so it steams.", "Searing for too long, which creates a grey band and ruins the point.", "Adding fresh garlic to the bag for a very long cook, which can taste bitter and sulphurous."]
+    },
+    {
+      "id": "chicken-pork-fish", "name": "Chicken, Pork and Fish", "tier": 2, "requires": ["steak-basics"], "hours": 5,
+      "summary": "Lean proteins benefit most from precise temperatures, because they dry out in a pan within seconds of overshooting.",
+      "steps": ["Cook chicken breast at 63 C for 1.5 to 3 hours for a juicy, safe and tender result.", "Cook pork chops at 60 C for 1 to 4 hours for a blush-pink, juicy centre.", "Cook salmon at 50 C for 30 to 45 minutes for a silky, translucent texture, and sear skin-side down in a hot pan.", "Brine lean pork and chicken for 1 hour in 5 percent salt solution first to improve moisture and flavour."],
+      "drills": ["Cook the same chicken breast at 60 C, 63 C and 68 C, and compare juiciness.", "Cook 3 salmon fillets at 46, 50 and 54 C and record the texture changes."],
+      "mastery": "You can cook chicken breast so it is juicy and sliceable with no pink fear, and salmon so it flakes silkily.",
+      "mistakes": ["Skipping the pasteurisation times for chicken.", "Cooking fish too long so it turns mushy.", "Using the same time for thick and thin cuts."]
+    },
+    {
+      "id": "vegetables-sv", "name": "Vegetables and Fruit", "tier": 2, "requires": ["bagging-sealing"], "hours": 4,
+      "summary": "Vegetables need higher temperatures than meat to soften, and sous vide keeps their flavour in the bag instead of in the water.",
+      "steps": ["Cook carrots and beets at 85 C for 1 to 2 hours so the pectin breaks down and they turn tender but sweet.", "Cook asparagus and green beans at 85 C for 10 to 15 minutes, then shock in ice water to keep colour.", "Cook potatoes at 85 C for 90 minutes, then crisp them in a hot oven or pan.", "Infuse fruit such as pears at 85 C with spices and syrup for 30 to 45 minutes."],
+      "drills": ["Cook carrots at 85 C and at 90 C and compare softness and flavour.", "Make potatoes sous vide then crisp them, and compare their texture against plain roasted ones."],
+      "mastery": "You can cook carrots so they are tender and concentrated in flavour with a firm bite, not mush.",
+      "mistakes": ["Cooking vegetables at meat temperatures, which never softens them.", "Using too much liquid in the bag.", "Skipping the ice shock on green vegetables."]
+    },
+    {
+      "id": "tough-cuts-long-cooks", "name": "Tough Cuts and Long Cooks", "tier": 2, "requires": ["steak-basics"], "hours": 6,
+      "summary": "Cheap, collagen-rich cuts become tender when held at moderate temperatures for 24 to 72 hours, with a texture a braise cannot match.",
+      "steps": ["Cook beef short ribs at 57 C for 48 hours for a steak-like, pink, tender result, or 74 C for 24 hours for fall-apart tender.", "Cook pork shoulder at 74 C for 24 hours for pulled pork that remains juicy.", "Cook chuck roast at 55 C for 24 to 36 hours for roast-beef style slices.", "Keep the lid on and use a cover or plastic balls to reduce evaporation during long cooks."],
+      "drills": ["Cook one cut at two temperatures for the same time, and compare the texture of each.", "Top up the water at least twice during a 48-hour cook so the level never drops under the minimum line."],
+      "mastery": "You can cook a short rib for 48 hours safely and deliver a tender, sliceable, pink result.",
+      "mistakes": ["Letting water evaporate during a long cook.", "Cooking below 54 C for very long periods.", "Not chilling and searing properly after the cook."]
+    },
+    {
+      "id": "searing-finishing", "name": "Searing and Finishing", "tier": 2, "requires": ["steak-basics"], "hours": 4,
+      "summary": "Because the interior is already cooked, the finish needs to brown the surface fast without overcooking the inside.",
+      "steps": ["Chill the bagged food briefly in an ice bath before searing to give the surface time to brown before the middle warms.", "Dry the surface thoroughly and use a high smoke-point oil such as avocado or grapeseed.", "Use a blowtorch or a cast iron pan preheated for 5 minutes until the oil shimmers.", "Baste with butter, thyme and garlic for the last 20 seconds for flavour, and ventilate the kitchen."],
+      "drills": ["Sear 4 steaks, using the ice-bath method on two, and measure the grey band on each.", "Practise torch searing on 3 chicken thighs until the skin is blistered but the meat still juicy."],
+      "mastery": "You can sear a 2.5 cm steak in under 90 seconds with a thin grey band, under 3 mm.",
+      "mistakes": ["Using a pan that is not hot enough.", "Skipping the pat dry.", "Letting the bag juices go to waste instead of using them in a sauce."]
+    },
+    {
+      "id": "sauces-from-bag", "name": "Sauces and Infusions", "tier": 3, "requires": ["chicken-pork-fish", "searing-finishing"], "hours": 4,
+      "summary": "The juices in the bag are concentrated flavour, and the water bath also makes perfect hollandaise and infused oils.",
+      "steps": ["Strain bag juices into a pan, reduce by half, and mount with a knob of cold butter for a quick pan sauce.", "Make hollandaise in a jar at 75 C for 20 minutes, then blend, for a stable, smooth sauce.", "Infuse alcohol with fruit or herbs at 55 C for 2 hours for fast cocktails.", "Make confit garlic or herb oil at 80 C for 2 hours, and chill the oil promptly and store it refrigerated."],
+      "drills": ["Make a pan sauce from the juices of three different bagged proteins and compare the flavour.", "Make hollandaise in a jar and blend it, checking whether it stays smooth for 30 minutes at 60 C."],
+      "mastery": "You can turn the bag juices into a glossy pan sauce and make a stable hollandaise sous vide.",
+      "mistakes": ["Storing garlic or herb oils at room temperature, which risks botulism.", "Over-reducing so the sauce is too salty.", "Adding the butter while the sauce is boiling, which breaks it."]
+    },
+    {
+      "id": "desserts-custards", "name": "Custards and Desserts", "tier": 3, "requires": ["perfect-eggs", "sauces-from-bag"], "hours": 5,
+      "summary": "The gentle, exact heat makes custards, creme brulee and cheesecakes silky and free of curdling.",
+      "steps": ["Pour crème brûlée base into small jars and cook at 82 C for 1.5 hours, then chill for 4 hours before torching.", "Make a pot de crème or lemon curd in a jar at 82 C for 30 to 45 minutes.", "Cook cheesecake in jars at 80 C for 2 hours for a smooth, crack-free texture.", "Leave a little space at the top of each jar and tighten the lids only to fingertip tightness."],
+      "drills": ["Make 6 jars of crème brûlée and check each for a smooth, wobbly centre.", "Compare a sous vide lemon curd with one made on the stovetop, checking for smoothness and flavour."],
+      "mastery": "You can serve six creme brulee jars with identical silky set and a crisp sugar crust.",
+      "mistakes": ["Tightening jar lids fully, which can crack the jar.", "Skipping the chill, which gives a runny result.", "Torching too long and melting the custard."]
+    },
+    {
+      "id": "batch-prep-chill", "name": "Batch Cooking and Meal Prep", "tier": 3, "requires": ["food-safety-sv", "chicken-pork-fish"], "hours": 4,
+      "summary": "Sous vide is ideal for cooking a week's proteins in one go, if you chill and reheat them safely.",
+      "steps": ["Cook 8 to 10 portions in a single bath, labelling each bag with the date and contents.", "Chill in an ice bath for 20 to 30 minutes until the core is below 5 C, then refrigerate at 4 C or below.", "Keep refrigerated portions for up to 5 days, or freeze for up to 3 months.", "Reheat at the original cooking temperature for 30 to 45 minutes, then finish in the pan."],
+      "drills": ["Cook and chill 8 chicken breasts, then reheat one on day 1, one on day 3 and one on day 5.", "Time your ice bath and measure core temperature with a probe, aiming for under 5 C in 30 minutes."],
+      "mastery": "You can cook, chill and reheat a week of meals safely with each bag labelled and checked.",
+      "mistakes": ["Leaving bags to cool on the counter.", "Reheating at a higher temperature than the original cook.", "Not labelling, so food stays too long."]
+    },
+    {
+      "id": "equipment-calibration", "name": "Equipment, Calibration and Troubleshooting", "tier": 3, "requires": ["how-sous-vide-works", "tough-cuts-long-cooks"], "hours": 3,
+      "summary": "Knowing your gear lets you trust results and fix problems like floating bags, drifting temperatures and sealer failure.",
+      "steps": ["Calibrate your circulator against a reference thermometer in a 60 C bath, and note any offset.", "Choose a container that fits the food, with an insulated lid and ball or sheet covers to reduce evaporation.", "Descale the circulator every few months with citric acid or vinegar to protect the heater.", "Diagnose problems systematically, for example a floating bag is trapped air, and uneven cooking is overlap."],
+      "drills": ["Calibrate your circulator at 55 C and 65 C and log the offset against a probe thermometer.", "Descale the unit and run a test cook to check that the temperature holds."],
+      "mastery": "You can verify your circulator is accurate to within 0.5 C and name three fixes for common problems.",
+      "mistakes": ["Never descaling, which makes the heater work harder.", "Using a deep container for a small cook, wasting power.", "Ignoring a drifting temperature."]
+    },
+    {
+      "id": "precision-textures", "name": "Precision Texture Design", "tier": 4, "requires": ["tough-cuts-long-cooks", "desserts-custards"], "hours": 8,
+      "summary": "At expert level you choose temperature and time to design texture on purpose, from firm to silky, for each ingredient.",
+      "steps": ["Map protein behaviour: myosin sets around 50 C, collagen softens above 70 C over time, and actin firms above 66 C.", "Run a series of the same cut at 1 degree intervals to find your ideal texture for each ingredient.", "Record every cook in a log with temperature, time, thickness and the result.", "Use these results to choose settings for new cuts such as duck breast, lamb rack and octopus."],
+      "drills": ["Cook 5 identical egg yolks at 62, 64, 66, 68 and 70 C and photograph and rate each.", "Cook pork belly at 70 C for 12, 24 and 36 hours and compare tenderness and fat."],
+      "mastery": "You can predict the texture you will get from a given time and temperature, and your log proves it across at least 20 cooks.",
+      "mistakes": ["Changing time and temperature together so you cannot learn from the result.", "Not keeping records.", "Chasing extremes instead of what tastes good."]
+    },
+    {
+      "id": "advanced-ingredients", "name": "Advanced Ingredients: Duck, Lamb, Seafood", "tier": 4, "requires": ["chicken-pork-fish", "precision-textures"], "hours": 8,
+      "summary": "Delicate and high-value ingredients such as duck breast, lobster, scallops and octopus reward precise control more than any others.",
+      "steps": ["Cook duck breast at 57 C for 90 minutes, then render the skin in a cold pan to crisp it.", "Cook lobster tail at 54 C for 40 minutes with butter for a tender, translucent result.", "Cook octopus at 77 C for 5 hours until it is tender but still slightly springy.", "Rack of lamb at 54 C for 1 hour, then sear it with a herb crust."],
+      "drills": ["Cook 2 duck breasts and compare one with the skin rendered cold and one hot.", "Cook octopus tentacles for 3, 5 and 7 hours at 77 C and find the texture you prefer."],
+      "mastery": "You can serve duck breast with an evenly rosy centre and fully crisp skin, and a tender octopus.",
+      "mistakes": ["Overcooking shellfish so it goes rubbery.", "Searing duck skin in a hot pan so it burns before the fat renders.", "Skipping the pat dry."]
+    },
+    {
+      "id": "menu-tasting-sv", "name": "Designing a Sous Vide Dinner Service", "tier": 4, "requires": ["batch-prep-chill", "sauces-from-bag", "advanced-ingredients"], "hours": 8,
+      "summary": "Sous vide lets you run a full dinner for guests with little last-minute stress, because everything is held at serving temperature.",
+      "steps": ["Plan a 4-course menu where each course has a clear cooking temperature and a holding time.", "Cook items in advance, chill them, and reheat them in staggered baths so each finishes at the right time.", "Write a minute-by-minute timeline from 4 hours before service to the final plate.", "Rehearse the menu with a small group first and note every timing slip."],
+      "drills": ["Serve a 4-course dinner for 6 where only searing and sauces happen after guests arrive.", "Cook two baths at different temperatures on the same evening, labelling each with timers."],
+      "mastery": "You can serve a 4-course sous vide dinner for 6 guests with all components at the right temperature and on time.",
+      "mistakes": ["Holding food past safe times.", "Having only one circulator for a menu with different temperatures.", "No written timeline."]
+    },
+    {
+      "id": "cook-chill-commercial", "name": "Commercial Practice and Food Safety Systems", "tier": 5, "requires": ["menu-tasting-sv", "equipment-calibration"], "hours": 12,
+      "summary": "Professional sous vide follows documented food safety systems such as HACCP, with logged temperatures and traceable batches.",
+      "steps": ["Write a HACCP plan identifying critical control points: cooking temperature, chilling time and storage.", "Log core temperature with a calibrated probe for each batch, and keep records for each cook and chill.", "Use blast chilling to take food from 57 C to 5 C within 90 minutes where required.", "Check your local regulations for vacuum packing and reduced-oxygen packaging, which often need approval."],
+      "drills": ["Run a full documented batch, with logs for cook temperature, chill time and storage, and check it against your plan.", "Test your blast chill method with a probe in 3 different bag sizes and record the time to 5 C."],
+      "mastery": "You can show a written HACCP plan and logs for three batches that meet local cook and chill limits.",
+      "mistakes": ["Skipping the records.", "Assuming home methods meet commercial rules.", "Never calibrating the probe."]
+    },
+    {
+      "id": "teaching-sous-vide", "name": "Teaching and Recipe Development", "tier": 5, "requires": ["precision-textures", "menu-tasting-sv"], "hours": 10,
+      "summary": "Writing and teaching tested recipes shows that you understand time, temperature and safety deeply enough to guide others.",
+      "steps": ["Write recipes with a time and temperature range, thickness notes and a safety note, tested at least three times.", "Teach a class on the five fundamentals: temperature, time, thickness, chilling and searing.", "Build a reference chart for your favourite 20 ingredients with your tested temperatures.", "Collect feedback from learners and revise recipes that were unclear or inconsistent."],
+      "drills": ["Teach a 90 minute class to 4 beginners and have each cook a steak and an egg.", "Publish a chart of 10 tested time and temperature settings, and check them against another cook's results."],
+      "mastery": "You can teach a beginner to cook safe, accurate sous vide meals in one session and supply a tested chart.",
+      "mistakes": ["Giving only one temperature without explaining the effect.", "Leaving out food safety.", "Not testing recipes with other people."]
+    }
+  ]
+}

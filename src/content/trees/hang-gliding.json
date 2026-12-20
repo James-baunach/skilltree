@@ -1,0 +1,101 @@
+{
+  "hobby": "hang-gliding",
+  "nodes": [
+    {
+      "id": "school-and-medical", "name": "Choosing a School and Getting Cleared", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Hang gliding is learned from a certified instructor, so your first job is to pick a recognised school and make sure you are fit to fly.",
+      "steps": ["Find a school affiliated with your national association, such as the USHPA in the United States or the BHPA in the UK, and ask about instructor ratings.", "Ask about the school's training hill, tow system, glider fleet and student-to-instructor ratio before paying for a course.", "Check your health, fitness and any medical conditions with a doctor, and tell the instructor about anything affecting balance or grip.", "Book an introductory day to see the sport and the weather limits for training."],
+      "drills": ["Visit two schools and compare them using a checklist covering instructor ratings, hill, gear, fleet and insurance.", "Do 10 push-ups, 20 squats and a 30 second plank, to test baseline fitness for ground handling."],
+      "mastery": "You have enrolled with an association-affiliated school, cleared your health with a doctor and can explain what the course covers.",
+      "mistakes": ["Buying a glider before taking lessons.", "Learning from a friend rather than a certified instructor.", "Hiding a medical condition from the instructor."]
+    },
+    {
+      "id": "weather-basics", "name": "Weather and Wind Fundamentals", "tier": 1, "requires": ["school-and-medical"], "hours": 6,
+      "summary": "Wind speed, direction and stability decide whether a flight is safe, so you learn to read the sky before you ever clip in.",
+      "steps": ["Learn to read a wind meter and the Beaufort scale, and understand that training flights usually need light, steady wind of about 5 to 12 mph.", "Study how thermals, rotor, turbulence and wind gradients form, using simple diagrams and local site guides.", "Read a forecast, a skew-T chart and a local site report, noting wind speed at different altitudes.", "Watch the sky and ground for clues such as cloud type, dust devils and wind sock behaviour."],
+      "drills": ["Read three forecasts for your site over a week and compare them with what you actually see, noting differences.", "Spend 30 minutes at a site watching a windsock and logging direction and speed every 2 minutes."],
+      "mastery": "You can read a forecast and a windsock, and explain whether conditions suit a student flight and why.",
+      "mistakes": ["Trusting a general forecast for a specific site.", "Ignoring gusts and focusing only on average wind speed.", "Flying near rotor behind a ridge or building."]
+    },
+    {
+      "id": "ground-handling", "name": "Ground Handling the Glider", "tier": 1, "requires": ["school-and-medical"], "hours": 8,
+      "summary": "Carrying, rigging and balancing a glider on foot teaches wing control without leaving the ground and avoids early mistakes in the air.",
+      "steps": ["Learn the pre-flight inspection of the frame, cables, nuts, pins and sail, following the school's checklist on every flight.", "Practise carrying the wing on your shoulders and lifting it into the wind, feeling the pitch and roll against your hands.", "Hold the nose slightly up and keep the wings level as you walk into the wind, with an instructor coaching on radio.", "Practise running with the wing in a light wind on flat ground, letting go if control is lost."],
+      "drills": ["Do 15 ground-handling runs of 30 metres, keeping the wings level and nose steady.", "Complete a pre-flight inspection of a glider 5 times using a checklist, with the instructor verifying each."],
+      "mastery": "You perform a full pre-flight check from memory and run 30 metres with a level wing in light wind, 8 times out of 10.",
+      "mistakes": ["Skipping the pre-flight check when in a hurry.", "Holding the control bar too tight.", "Running with the nose too high or low."]
+    },
+    {
+      "id": "training-hill-runs", "name": "Low Training Hill Flights", "tier": 2, "requires": ["ground-handling", "weather-basics"], "hours": 10,
+      "summary": "Short flights from a gentle slope teach you to launch, hold a straight glide and land on your feet while the ground is still very close.",
+      "steps": ["Launch with your instructor's signal, running smoothly and keeping the nose steady until the glider lifts you.", "Fly straight down the slope at a few feet, holding a gentle glide with light pressure on the control bar.", "Flare for landing by pushing out on the bar at the right moment, then run out the landing on your feet.", "Review each flight with your instructor on radio and debrief mistakes before the next run."],
+      "drills": ["Do 10 low-hill flights and land on your feet within a marked 20 metre zone, 7 of 10 times.", "Do 5 flights focusing only on a smooth launch run, with a coach filming for review."],
+      "mastery": "You launch, glide straight and land on your feet from a training hill, 8 flights out of 10, with instructor approval.",
+      "mistakes": ["Pulling in too hard on launch and stalling.", "Flaring too early or too late.", "Landing with a wing low and catching a tip."]
+    },
+    {
+      "id": "turns-and-control", "name": "Weight-Shift Turns and Speed Control", "tier": 2, "requires": ["training-hill-runs"], "hours": 12,
+      "summary": "A hang glider steers by shifting your body weight, and pitch and speed are controlled by pushing and pulling on the control bar.",
+      "steps": ["Learn that weight left or right banks the glider, and practise smooth, gentle turns on higher training flights.", "Push out to slow down and pull in to speed up, finding a comfortable trim speed for each glider.", "Keep a constant bank angle in turns and look where you want to go, not at the ground.", "Practise S-turns over open flat terrain with an instructor on radio."],
+      "drills": ["Fly 6 gentle S-turns down a training hill and land within a 30 metre zone, 5 of 6 flights.", "Practise a timed speed change, 3 pushes and 3 pulls on a single flight, keeping the glider level."],
+      "mastery": "You fly controlled S-turns with steady speed and a stable bank, and land in a marked zone on 80 percent of flights.",
+      "mistakes": ["Over-controlling and getting pilot-induced oscillations.", "Pushing out too hard and stalling.", "Looking down at the ground instead of ahead."]
+    },
+    {
+      "id": "emergency-procedures", "name": "Emergency Procedures and Reserves", "tier": 2, "requires": ["training-hill-runs"], "hours": 6,
+      "summary": "Knowing what to do when things go wrong is as important as flying well, because most incidents are caused by poor decisions rather than equipment failure.",
+      "steps": ["Learn how to recognise a stall, tumble or wing drop, and the immediate recovery actions your instructor teaches.", "Practise deploying a ballistic reserve parachute from a harness on the ground until it takes under 3 seconds.", "Study landing options for power lines, trees and water, and learn that you should aim for a safe area early.", "Review accident reports from your association to learn common causes."],
+      "drills": ["Practise a reserve throw 10 times from a hanging harness on the ground, in under 3 seconds each.", "Run a mock emergency on the ground, naming the correct action for 6 scenarios correctly in a quiz."],
+      "mastery": "You can describe and demonstrate the correct response to a stall, tumble, power line and water landing, and deploy a reserve quickly.",
+      "mistakes": ["Hesitating to throw the reserve at low altitude.", "Wearing a harness with reserve handle in the wrong place.", "Flying beyond your ability to recover."]
+    },
+    {
+      "id": "tow-and-altitude", "name": "Tow Launch and Higher Flights", "tier": 3, "requires": ["turns-and-control", "emergency-procedures"], "hours": 15,
+      "summary": "Towing to altitude behind a ground winch or aerotow gives you longer flights and the first taste of real soaring.",
+      "steps": ["Learn the tow system in a pre-flight briefing, including release procedures, signals and abort scenarios.", "Practise keeping the glider level and in line behind the tow vehicle, with a light touch on the bar.", "Release at the correct altitude and fly a standard pattern: downwind, base, final and flare for landing.", "Fly tows in light, stable conditions before attempting more windy days."],
+      "drills": ["Complete 8 tows with a release at 300 metres, then fly a standard pattern and land in a marked spot.", "Practise release procedure on the ground 10 times, calling out each step aloud."],
+      "mastery": "You fly a full tow, release, pattern and landing in a controlled manner on 8 flights in a row with an instructor's approval.",
+      "mistakes": ["Pulling the bar in on tow and causing a pitch oscillation.", "Releasing late and drifting into a bad landing area.", "Ignoring tow abort signals."]
+    },
+    {
+      "id": "ridge-soaring", "name": "Ridge Soaring and Right of Way", "tier": 3, "requires": ["tow-and-altitude"], "hours": 20,
+      "summary": "Soaring along a ridge in rising air lets you stay aloft for an hour or more, but demands tight discipline around other pilots and terrain.",
+      "steps": ["Learn the ridge rules: pilots with the ridge on their right have right of way, and pass on the outside, never between a glider and the hill.", "Fly figure-of-eight patterns along the ridge, turning away from the hill and keeping a safe distance and height.", "Monitor your speed, angle of attack and the lift band, and leave if you are sinking or the wind changes.", "Keep out of the rotor zone behind the ridge and avoid flying too close to the slope."],
+      "drills": ["Fly 5 ridge flights of 20 minutes each, staying in lift and keeping a minimum safe distance from the hill.", "Practise a landing approach from ridge height to a marked field 5 times, with a spot landing in 30 metres."],
+      "mastery": "You soar a ridge for 30 minutes, following right-of-way rules and landing precisely in a designated field.",
+      "mistakes": ["Turning towards the hill and getting trapped.", "Flying below other pilots without clearance.", "Overstaying in dying lift."]
+    },
+    {
+      "id": "site-and-airspace", "name": "Site Rules, Airspace and Landing Fields", "tier": 3, "requires": ["tow-and-altitude"], "hours": 6,
+      "summary": "Every site has its own hazards, landowner rules and nearby airspace, and learning them is part of flying responsibly.",
+      "steps": ["Read the site guide from your club for launch direction, wind limits, rotor zones and known power lines.", "Study aviation charts to find controlled airspace and restricted areas, and follow the rules for your country.", "Walk each landing field before flying, noting wires, fences, crops and livestock, and the landowner's permission.", "Record local conditions in a site log and share updates with your club."],
+      "drills": ["Plan three landing fields for each of two sites, marking hazards on a map and checking the permission for each.", "Check airspace for a planned flight on a chart and write down the altitude limits along your route."],
+      "mastery": "You can brief another pilot on a site's wind limits, rotor, power lines, landing fields and airspace without notes.",
+      "mistakes": ["Landing in unscouted fields with wires.", "Entering controlled airspace without clearance.", "Ignoring landowner rules and closing access for the club."]
+    },
+    {
+      "id": "thermalling", "name": "Thermalling and Cross-Country Basics", "tier": 4, "requires": ["ridge-soaring"], "hours": 40,
+      "summary": "Using thermals to climb and glide from one to the next lets you travel tens of kilometres, which is the heart of the sport.",
+      "steps": ["Learn to identify thermals by cloud, birds, terrain and the feel of lifting air and surging variometer tone.", "Centre a thermal with a consistent bank angle of 30 to 45 degrees, moving the circle toward the stronger lift.", "Glide to the next thermal using the speed to fly, and plan landing options throughout.", "Fly with a mentor or in a group, sharing thermals and learning gaggle etiquette."],
+      "drills": ["Fly 10 thermalling flights, logging climb rates and altitude gains with a variometer or GPS.", "Complete a 10 kilometre triangle task with a mentor, with a landing in a pre-planned field."],
+      "mastery": "You gain 600 metres in a thermal and complete a 15 kilometre cross-country flight with planned landing options.",
+      "mistakes": ["Circling too tightly and stalling.", "Leaving a thermal too early.", "Flying away from landing options."]
+    },
+    {
+      "id": "advanced-rating", "name": "Advanced Rating and Mentoring", "tier": 4, "requires": ["thermalling"], "hours": 30,
+      "summary": "Association ratings recognise your skill and judgement, and teaching others cements your own habits.",
+      "steps": ["Log all your flights and hours, with signoffs from instructors for each skill level in your association.", "Prepare for the advanced or intermediate rating exams by studying meteorology, air law and flight theory.", "Complete the required number of flights and the practical tests with an examiner.", "Mentor newer pilots at your club by sharing site knowledge and weather briefs."],
+      "drills": ["Take 3 practice written exams on meteorology and air law, scoring over 85 percent on each.", "Run a site briefing for new pilots at your club, covering hazards, landing fields and wind limits."],
+      "mastery": "You hold an intermediate or advanced rating from your association and have briefed at least 3 newer pilots on a site safely.",
+      "mistakes": ["Skipping flight logs and signoffs.", "Mentoring beyond your own experience.", "Letting rating confidence outrun real conditions."]
+    },
+    {
+      "id": "competition-flying", "name": "Competition and Long Distance Flying", "tier": 5, "requires": ["advanced-rating"], "hours": 80,
+      "summary": "Competitions and record flights test your tactics, weather judgement and discipline across 100 kilometres or more.",
+      "steps": ["Join a local competition and fly a set task, using a GPS flight instrument and a pre-planned route with turnpoints.", "Study team tactics, gaggle flying, and decisions at the start gate, to improve your speed and safety.", "Aim for a 100 kilometre flight, planning around a strong forecast, reliable launch and a retrieve crew.", "Debrief your tracklogs after each event to find where you lost time or took avoidable risks."],
+      "drills": ["Fly 3 competition tasks of 30 to 60 kilometres, reviewing your tracklog after each one.", "Plan a 100 kilometre task with a retrieve crew and a backup landing map, rehearsing the radio plan."],
+      "mastery": "You complete a 100 kilometre cross-country flight or place in the finishers of a sanctioned competition task.",
+      "mistakes": ["Chasing the leaders into poor conditions.", "Flying without a retrieve plan.", "Taking a risk to save a few minutes in a task."]
+    }
+  ]
+}

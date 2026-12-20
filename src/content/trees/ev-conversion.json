@@ -1,0 +1,101 @@
+{
+  "hobby": "ev-conversion",
+  "nodes": [
+    {
+      "id": "ev-fundamentals", "name": "EV Fundamentals and Planning", "tier": 1, "requires": [], "hours": 15,
+      "summary": "Learn how motors, controllers, batteries and chargers fit together and set realistic targets for range, weight and budget.",
+      "steps": ["Learn the terms: voltage, amp hours, kilowatt hours, peak and continuous power and watt hours per kilometre.", "Estimate energy use for your car's weight, usually 150 to 250 Wh per km for a small converted car.", "Compare AC induction, permanent magnet and DC motor systems for cost, efficiency and availability.", "Choose a donor car that is light, rust free and has room for the pack, with a manual gearbox."],
+      "drills": ["Calculate the pack size needed for 120 km range for three different donor cars and compare the results.", "Draw a block diagram of motor, controller, DC to DC converter, charger, pack and contactors."],
+      "mastery": "You hold a written spec with target range, motor power, pack voltage and capacity, and total weight, backed by your own calculations.",
+      "mistakes": ["Choosing a heavy donor and then needing a huge, costly battery.", "Chasing range numbers without calculating the added battery weight.", "Skipping the plan and buying parts that do not match in voltage."]
+    },
+    {
+      "id": "hv-safety", "name": "High-Voltage Safety", "tier": 1, "requires": ["ev-fundamentals"], "hours": 10,
+      "summary": "Understand why a 100 V or higher pack can kill, and build the working habits, kit and procedures that keep you safe.",
+      "steps": ["Take a high voltage safety or EV technician awareness course, and learn the lockout and tagout method.", "Buy Class 0 insulated gloves, an insulated tool set and a CAT III multimeter rated above your pack voltage.", "Never work alone on a live pack, use a service disconnect and test for zero volts before touching anything.", "Keep a fire extinguisher suitable for lithium and electrical fires nearby and know the emergency plan."],
+      "drills": ["Practise the lockout, test and verify routine ten times on a low voltage dummy rig until it is automatic.", "Inspect and air test your gloves before every session and log the result."],
+      "mastery": "You can describe and carry out a complete safe isolation routine, including verifying zero volts, without referring to notes.",
+      "mistakes": ["Working on live cables with one hand in a pocket and no gloves.", "Using a multimeter not rated for the pack's voltage.", "Skipping the lockout because you are just doing a quick check."]
+    },
+    {
+      "id": "donor-prep", "name": "Donor Preparation and Weighing", "tier": 1, "requires": ["ev-fundamentals"], "hours": 25,
+      "summary": "Remove the engine, fuel system and exhaust, and weigh the car so your design is based on real numbers.",
+      "steps": ["Weigh the car on four scales before and after strip out to get corner weights and axle split.", "Drain and dispose of fuel, oil and coolant responsibly and remove the tank safely.", "Remove the engine and keep the gearbox, clutch and driveshafts if your design uses them.", "Clean and inspect the floor, subframes and mounts and repair any rust before installing heavy parts."],
+      "drills": ["Record corner weights before and after strip out and calculate the front to rear weight balance.", "Photograph and label every system you remove, in case you need to reinstall the heater or brakes."],
+      "mastery": "You have a clean, empty bay, a record of weights and a clear map of free space for the motor, controller and battery boxes.",
+      "mistakes": ["Leaving fuel vapours in the tank area and welding near it.", "Guessing weight rather than weighing, and overloading the rear axle.", "Removing power steering or vacuum brake parts you still need."]
+    },
+    {
+      "id": "motor-adapter", "name": "Motor Mounting and Drivetrain Coupling", "tier": 2, "requires": ["donor-prep"], "hours": 40,
+      "summary": "Couple the electric motor to the gearbox with a properly machined adapter plate and coupler, and mount it with correct alignment.",
+      "steps": ["Order or design an adapter plate and clutch coupler that match your motor and bell housing, and check runout.", "Mount the motor with brackets and rubber mounts that handle the torque reaction.", "Align the motor shaft and gearbox input within 0.1 mm and check for end float.", "Test rotate the system by hand and then at low voltage on the bench before putting it in the car."],
+      "drills": ["Measure the runout of the coupler with a dial gauge and bring it under 0.1 mm.", "Cycle test the mounts by flexing the motor with a pry bar and check for movement and rubbing."],
+      "mastery": "You have a motor firmly mounted to the gearbox with measured alignment and no movement or rubbing under torque.",
+      "mistakes": ["Skipping alignment checks and breaking couplers under load.", "Mounting the motor too stiffly so vibration travels into the cabin.", "Using under rated bolts on the adapter plate."]
+    },
+    {
+      "id": "battery-design", "name": "Battery Pack Design and Mounting", "tier": 2, "requires": ["donor-prep", "hv-safety"], "hours": 50,
+      "summary": "Design the pack layout, choose cells or modules, and make sturdy, vented, crash safe enclosures with a battery management system.",
+      "steps": ["Pick used OEM modules or new cells and match capacity, voltage and discharge rate to the motor.", "Fit a BMS with cell level monitoring, balancing and over and under voltage cut off.", "Build metal or composite battery boxes bolted to the chassis and spread the weight to keep balance.", "Add fuses, a service disconnect and an isolation monitor, and keep cables away from sharp edges."],
+      "drills": ["Charge and discharge a single module on the bench and log the cell voltage and temperature curves.", "Calculate the pack's fuse rating and check it against the cable ratings."],
+      "mastery": "You have a pack with BMS, fuses and disconnect in secure boxes, tested at low load without a cell out of balance by more than 0.05 V.",
+      "mistakes": ["Mixing cells of different ages or capacities.", "Skipping fuses or placing them where they cannot be reached.", "Mounting battery boxes with weak brackets that fail in a crash."]
+    },
+    {
+      "id": "controller-wiring", "name": "Controller, Contactors and HV Wiring", "tier": 3, "requires": ["motor-adapter", "battery-design"], "hours": 40,
+      "summary": "Wire the high voltage loop with orange rated cable, a precharge circuit, contactors and a controller, with proper fusing.",
+      "steps": ["Use orange HV cable rated above your pack voltage and amps and crimp lugs with a hydraulic crimper.", "Install a precharge resistor and relay so the controller capacitors charge before the main contactor closes.", "Wire an emergency stop, a pedal safety interlock and a crash inertia switch into the contactor circuit.", "Check insulation resistance with a megger at the pack voltage and fix any leakage before the first power up."],
+      "drills": ["Test the precharge circuit and confirm the controller reaches 95 percent of pack voltage before the contactor closes.", "Measure insulation resistance on the HV bus and aim for more than 500 ohms per volt."],
+      "mastery": "You have a full HV loop with precharge, interlocks and fuses that powers up safely and passes an insulation test.",
+      "mistakes": ["Closing the main contactor without precharge and welding the contacts.", "Using lugs crimped with pliers that heat up under load.", "Skipping an emergency stop or inertia switch."]
+    },
+    {
+      "id": "lv-systems", "name": "12 V Systems, DC-DC and Ancillaries", "tier": 3, "requires": ["controller-wiring"], "hours": 30,
+      "summary": "Replace what the engine used to drive: a DC to DC converter for the 12 V system, an electric vacuum pump, power steering and a heater.",
+      "steps": ["Fit a DC to DC converter sized for lights, wipers and pumps and an auxiliary 12 V battery.", "Install an electric vacuum pump with a switch or a pressure sensor to feed the brake servo.", "Convert power steering to electric hydraulic or electric assist and test for failsafe operation.", "Add an electric heater, such as a PTC heater with proper relay and fuse protection."],
+      "drills": ["Measure the 12 V load with all accessories on and confirm the DC to DC converter has 30 percent spare.", "Test the brake servo by pumping the pedal with the pump off and confirm the assist drops as expected."],
+      "mastery": "You have all accessories running from the DC to DC converter and braking assist that works with the system started and shut down.",
+      "mistakes": ["Undersizing the DC to DC converter so the 12 V battery drains.", "Losing brake assist from a weak vacuum pump.", "Fitting a heater with no thermal cut off."]
+    },
+    {
+      "id": "charging-system", "name": "Charging System and Inlet", "tier": 3, "requires": ["controller-wiring"], "hours": 30,
+      "summary": "Fit an onboard charger and a standard inlet so the car charges safely from home or public points.",
+      "steps": ["Choose an onboard charger matched to your pack voltage and your supply, such as 3.3 kW or 7 kW.", "Install a Type 2 or J1772 inlet and a pilot signal circuit so a standard charge point will energise.", "Use a protective earth connection and a residual current device on the supply side.", "Connect charger enable to the BMS so it stops charging at any cell limit."],
+      "drills": ["Run three full charge cycles and log charge current, pack temperature and the finishing voltage.", "Test that the BMS cuts the charger when one cell is deliberately set to over voltage on the bench."],
+      "mastery": "You can complete a full charge from a public or home point with the BMS in control and the charger switching off on its own.",
+      "mistakes": ["Connecting the charger without a proper earth.", "Allowing charge to continue after a BMS fault.", "Installing the inlet where water can run in."]
+    },
+    {
+      "id": "commissioning", "name": "First Power-Up and Commissioning", "tier": 4, "requires": ["lv-systems", "charging-system"], "hours": 30,
+      "summary": "Power the system up in stages, configure controller limits, and prove it works on the bench and on stands before it moves under its own power.",
+      "steps": ["Start with the wheels off the ground, supported on stands, and with a second person on hand with the emergency stop.", "Configure controller current limits, regen strength, throttle map and motor temperature cutoffs.", "Power up the LV side first, then the HV side, and watch for fault codes and strange noises.", "Check for any rotation direction issues, torque ramp problems or unwanted creep."],
+      "drills": ["Run the motor on stands at five throttle steps for two minutes each and record motor temperature and current.", "Trigger each safety interlock deliberately and confirm that the contactor drops out every time."],
+      "mastery": "You have a documented commissioning log in which the car drives under power on stands and every safety interlock is proven to work.",
+      "mistakes": ["Powering up with the wheels on the ground and the handbrake off.", "Leaving controller current limits at default and overheating the motor.", "Skipping the test of interlocks until something goes wrong."]
+    },
+    {
+      "id": "road-testing", "name": "Road Testing and Tuning", "tier": 4, "requires": ["commissioning"], "hours": 40,
+      "summary": "Take the car for gradual road tests, tune regen and throttle response, and measure actual range, efficiency and temperatures.",
+      "steps": ["Begin on a private or empty road, at low speed, and increase gradually while watching temperatures.", "Tune regen so it feels smooth and avoids rear wheel lockup in the wet.", "Log watt hours per km, pack temperature and motor temperature on 50 and 100 km drives.", "Check brakes, suspension and tyres, as the added weight changes the car's behaviour."],
+      "drills": ["Run three 50 km drives at constant speed and compare logged range against your calculation.", "Perform an emergency stop from 50 km per h and verify the car stays straight with the brakes and regen together."],
+      "mastery": "You have 500 km of logged test driving with measured range within 10 percent of your calculation and no thermal alarms.",
+      "mistakes": ["Setting strong regen that locks the rear wheels in the rain.", "Ignoring brake wear from the extra mass.", "Flat out acceleration tests before checking temperatures."]
+    },
+    {
+      "id": "certification", "name": "Inspection, Insurance and Legal Approval", "tier": 5, "requires": ["road-testing"], "hours": 25,
+      "summary": "Take the conversion through your country's conversion approval, high voltage inspection and insurance process.",
+      "steps": ["Find your authority's rules for converted vehicles and the required HV documentation, weight and brake tests.", "Compile wiring diagrams, cable ratings, fuse sizes, BMS specs and insulation test results into a technical file.", "Book an approved inspection and have an independent HV specialist check the install.", "Arrange insurance with a specialist who understands conversions and agree the recorded value and use."],
+      "drills": ["Create a one page diagram of the HV system with fuse ratings and cable sizes for the inspector.", "Run a pre-inspection check with an EV technician and fix every note before the real test."],
+      "mastery": "Your conversion passes inspection, is registered as an electric vehicle and is insured with all documents complete.",
+      "mistakes": ["Driving on the public road before approval.", "Having no wiring documentation to show the inspector.", "Underinsuring the car and leaving out the battery pack."]
+    },
+    {
+      "id": "share-knowledge", "name": "Documenting and Helping Others Convert", "tier": 5, "requires": ["certification"], "hours": 40,
+      "summary": "Pass on your experience by documenting the build, mentoring newcomers and refining a repeatable conversion kit or process.",
+      "steps": ["Publish a full build log with parts list, wiring diagrams, costs and mistakes made.", "Mentor a newcomer through HV safety and planning, and review their design before they buy parts.", "Join an EV conversion association or forum and share your logged data.", "Plan an improved second build, such as a lighter pack, higher voltage or a different donor."],
+      "drills": ["Write a one page safe isolation checklist and have a beginner use it without help.", "Review and comment on three other builders' wiring plans and note the risks you spot."],
+      "mastery": "You have a published build record and have guided at least one other person to a safe, working conversion.",
+      "mistakes": ["Giving HV advice to beginners without stressing training and safety kit.", "Leaving out failures from your own build log.", "Offering to convert cars for others without insurance or qualification."]
+    }
+  ]
+}

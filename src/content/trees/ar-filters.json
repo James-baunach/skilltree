@@ -1,0 +1,101 @@
+{
+  "hobby": "ar-filters",
+  "nodes": [
+    {
+      "id": "creator-tool-tour", "name": "Creator Tool Tour", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Install a free AR creator tool such as Meta Spark, Lens Studio or Effect House and learn its panels, so you can navigate without getting lost.",
+      "steps": ["Install one free creator tool and open its sample project, then identify the scene tree, viewport, inspector and preview panels.", "Send the sample effect to your phone through the tool's companion app and test it with the front camera.", "Change one property at a time, such as colour or scale, and watch how the preview responds in real time.", "Save a copy of the project before each experiment so you can always return to a working version."],
+      "drills": ["Rebuild the sample project from an empty scene in 20 minutes, adding every object yourself.", "Name and organise 10 scene objects into folders, then reopen the project next day and find each one in under 10 seconds."],
+      "mastery": "You create a blank project, add a face tracker and a plane, and preview it live on your own phone in under 10 minutes.",
+      "mistakes": ["Switching between three tools in one week and mastering none of them.", "Leaving objects with default names like Plane 14, which makes later debugging painful.", "Testing only in the desktop simulator and never on a real phone."]
+    },
+    {
+      "id": "face-tracking-basics", "name": "Face Tracking Basics", "tier": 1, "requires": ["creator-tool-tour"], "hours": 4,
+      "summary": "Attach objects to a tracked face so they follow your head, eyes and nose as you move. This is the foundation of almost every filter.",
+      "steps": ["Add a face tracker and parent a simple shape to the nose anchor, then turn your head to check it follows.", "Attach separate objects to the forehead, chin and ears using the tool's face landmark anchors.", "Scale each object relative to the face mesh so it fits different face sizes, not only yours.", "Test the effect with at least three friends or family members and note where tracking slips."],
+      "drills": ["Build a pair of floating glasses, a hat and a moustache, each in its own 15-minute session.", "Test each effect at three distances from the camera, arm's length, half arm and close, and record any jitter."],
+      "mastery": "You build a three-object face accessory effect that stays locked to the face through fast head turns on two different people.",
+      "mistakes": ["Sizing objects only for your own face, so they float off others.", "Placing anchors in world space instead of parenting to the face.", "Ignoring tracking loss when the head turns past about 45 degrees."]
+    },
+    {
+      "id": "textures-and-materials", "name": "Textures & Materials", "tier": 1, "requires": ["creator-tool-tour"], "hours": 4,
+      "summary": "Apply images and simple materials to surfaces so your effects look designed rather than flat. Transparency and alpha are the key ideas.",
+      "steps": ["Create a 1024 by 1024 transparent PNG in a free image editor and apply it to a plane as a texture.", "Adjust the material blend mode between normal, add and multiply to see how each lightens or darkens the camera feed.", "Set opacity and alpha so only the painted parts of your texture show over the face.", "Export textures at powers of two to keep file sizes small and avoid compression artefacts."],
+      "drills": ["Make five different lip colours as textures and swap them on a face mesh in one session.", "Compress one texture to three sizes and compare quality against file size in the tool's stats panel."],
+      "mastery": "You paint a face-mesh makeup texture with soft edges that blends naturally without visible seams on a moving face.",
+      "mistakes": ["Using huge 4096 pixel textures that blow past the file size limit.", "Forgetting the alpha channel so a black box covers the face.", "Painting hard edges that look like a sticker instead of skin."]
+    },
+    {
+      "id": "triggers-and-interaction", "name": "Triggers & Interaction", "tier": 2, "requires": ["face-tracking-basics"], "hours": 6,
+      "summary": "Make your effect respond to the user: opening the mouth, raising eyebrows, blinking or tapping the screen. Interaction turns a decoration into something playful.",
+      "steps": ["Use the mouth open and eyebrows raised face events to show or hide an object on the face.", "Add a tap trigger that cycles through three variants of the same effect, such as three hat colours.", "Smooth the trigger with a short delay or fade so the change does not flicker on and off.", "Prompt the user with a short on-screen hint, like 'Open your mouth', that disappears after the first success."],
+      "drills": ["Build a mouth-open effect that releases confetti, and test it 20 times for false triggers.", "Add three tap-cycled variants to an existing effect and time how long a new user needs to discover them."],
+      "mastery": "You ship an effect with two face triggers and one tap interaction that fires correctly at least 18 of 20 attempts without false positives.",
+      "mistakes": ["Wiring triggers with no hysteresis, so effects flicker when the mouth is half open.", "Hiding the interaction with no on-screen prompt.", "Using too many triggers so users cannot tell what caused what."]
+    },
+    {
+      "id": "face-deformation-and-mesh", "name": "Face Mesh & Deformation", "tier": 2, "requires": ["textures-and-materials", "face-tracking-basics"], "hours": 7,
+      "summary": "Work with the tracked face mesh itself to apply makeup, paint, or morph features like enlarged eyes. Mesh work is what makes filters feel truly attached to the face.",
+      "steps": ["Add a face mesh object and assign a material so your painted texture follows the contours of the cheeks and lips.", "Use the UV layout template from the tool to paint blush, freckles or face paint in the correct places.", "Apply a face stretch or warp modifier to enlarge the eyes by a small amount, around 10 to 20 percent.", "Review the result on a close-up and a far shot to confirm the distortion looks believable and not uncanny."],
+      "drills": ["Paint three face-paint designs over the UV template and test each on two people.", "Create a subtle eye enlarge and slim-jaw effect and compare 3 strength settings with a friend's opinion."],
+      "mastery": "You build a makeup effect where texture, warp and edges hold up through a smile, a wink and a head turn with no stretching artefacts.",
+      "mistakes": ["Over-warping features until faces look distorted and unflattering.", "Painting outside the UV template so colour lands on the wrong area.", "Ignoring skin tone differences when picking blend modes."]
+    },
+    {
+      "id": "3d-assets-and-animation", "name": "3D Assets & Animation", "tier": 2, "requires": ["textures-and-materials"], "hours": 8,
+      "summary": "Import simple 3D models and animate them, from a spinning crown to a bouncing mascot. Keeping polygon counts low is essential on phones.",
+      "steps": ["Download or model a low-poly asset under 5,000 triangles and export it as FBX or glTF for your tool.", "Import the asset, fix its scale and pivot so it sits correctly on the head or in the world.", "Create a looping animation, such as a gentle bob or spin, using the tool's animation sequencer or keyframes.", "Check the file size indicator and trim textures or meshes until the effect sits well under the platform limit."],
+      "drills": ["Import three different models and fix their scale and pivot problems in under 15 minutes each.", "Build a 2 second looping animation and refine its easing three times until it looks smooth."],
+      "mastery": "You deliver an animated 3D accessory under 4 MB that loops seamlessly and keeps a steady frame rate on a mid-range phone.",
+      "mistakes": ["Importing high-poly models straight from sculpting software.", "Leaving pivots at the model's corner so rotation looks wrong.", "Animating with linear motion that feels robotic."]
+    },
+    {
+      "id": "world-tracking-effects", "name": "World Tracking Effects", "tier": 3, "requires": ["3d-assets-and-animation", "triggers-and-interaction"], "hours": 10,
+      "summary": "Place objects on floors, tables and walls using the rear camera, so they stay anchored in the real room. World AR has different problems from face AR.",
+      "steps": ["Use the plane or surface tracking feature to place a 3D object on a floor when the user taps the screen.", "Add scale and rotate gestures so users can resize and turn the object with two fingers.", "Add a soft shadow plane under the object so it feels grounded on the surface.", "Test in dim, bright and cluttered rooms and note where surface detection fails or drifts."],
+      "drills": ["Place the same object in 5 different rooms and write down how long tracking takes to lock each time.", "Add a shadow and compare before and after screenshots against a plain placement."],
+      "mastery": "You publish a world effect where a model sits on a surface, holds position while you walk a full circle around it and looks grounded.",
+      "mistakes": ["Skipping instruction text so users never scan the floor.", "Making objects life-size when they should be table-top scale.", "Forgetting a shadow, which makes objects look pasted on."]
+    },
+    {
+      "id": "scripting-logic", "name": "Scripting & Logic", "tier": 3, "requires": ["triggers-and-interaction", "3d-assets-and-animation"], "hours": 12,
+      "summary": "Use visual patches or JavaScript and TypeScript to add scoring, randomness, timers and state. Scripting is what lets you build games and personality-quiz effects.",
+      "steps": ["Learn your tool's patch editor or script API by building a counter that increases on each tap.", "Add a random number generator that picks one of five outcomes, such as a fortune or a character result.", "Store state in variables so the effect remembers whether the user has already played a round.", "Log values to the tool's console while testing, and fix one bug at a time by changing a single node or line."],
+      "drills": ["Build a 30 second tap-counting game with a score display and a restart, in three sessions.", "Create a random-outcome effect with five results and run it 50 times to check the spread feels fair."],
+      "mastery": "You build a complete mini-game effect with start, score, timer and end screen, with no logic bugs across 10 consecutive plays.",
+      "mistakes": ["Building giant patch graphs with no grouping or labels.", "Hard-coding values instead of exposing them as tweakable parameters.", "Not resetting state, so the second play behaves differently from the first."]
+    },
+    {
+      "id": "performance-and-optimisation", "name": "Performance & Optimisation", "tier": 3, "requires": ["world-tracking-effects"], "hours": 8,
+      "summary": "Make effects run smoothly on older phones and stay within platform size limits. A beautiful filter that stutters or fails review reaches nobody.",
+      "steps": ["Open the tool's performance or profiler panel and record frame time and memory on a real older phone.", "Reduce texture resolution, merge materials and lower triangle counts until the effect holds 30 frames per second.", "Remove unused assets from the project, then re-export and compare the file size to the limit.", "Test on one low-end Android and one older iPhone before every submission."],
+      "drills": ["Take a heavy effect and cut its package size by 40 percent without visible quality loss.", "Profile three effects and rank the biggest cost in each, textures, meshes or scripts."],
+      "mastery": "You deliver an effect that stays at a steady 30 frames per second on a phone at least four years old and passes the platform's size check first time.",
+      "mistakes": ["Testing only on a new flagship phone.", "Keeping unused imported assets that quietly inflate file size.", "Stacking many transparent layers, which is costly on mobile GPUs."]
+    },
+    {
+      "id": "design-and-trend-craft", "name": "Design & Trend Craft", "tier": 4, "requires": ["scripting-logic", "face-deformation-and-mesh"], "hours": 15,
+      "summary": "Develop a recognisable style and a sense of what makes an effect shareable. Great creators study trends but add a clear personal twist.",
+      "steps": ["Collect 20 popular effects in your niche and write down what hook makes each one fun in the first two seconds.", "Sketch three concepts on paper, pick the one with the clearest single idea and storyboard its 15 second use.", "Build a polished version, then record screen captures that show the effect at its best, with good lighting.", "Ask five strangers to try it unprompted, and watch where they hesitate or laugh to refine it."],
+      "drills": ["Produce one concept-to-publish effect each week for four weeks, each with a different hook.", "Redesign an old effect of yours using what you have learned and compare engagement with the original."],
+      "mastery": "You release four effects with a consistent signature style, and one of them passes 10,000 uses or is featured in the platform's gallery.",
+      "mistakes": ["Copying a trend exactly so your effect is lost among clones.", "Cramming several ideas into one filter.", "Filming the preview in poor light so the effect looks dull."]
+    },
+    {
+      "id": "publishing-and-platforms", "name": "Publishing & Platforms", "tier": 4, "requires": ["performance-and-optimisation", "design-and-trend-craft"], "hours": 10,
+      "summary": "Submit effects to Instagram, TikTok or Snapchat and pass their review process. Each platform has its own rules, icons, thumbnails and policies.",
+      "steps": ["Read the current review guidelines of your target platform and list the rules most often broken, such as copyrighted music.", "Prepare the required icon, demo video and description, with accurate tags that help people find it.", "Submit, record any rejection reason and fix it, then resubmit with notes on what changed.", "Port one effect to a second platform and note which features need rebuilding."],
+      "drills": ["Submit three effects and keep a log of review time and outcome for each.", "Write a short checklist of your own pre-submission checks and use it on the next five uploads."],
+      "mastery": "You get three effects approved on at least two platforms, with a personal checklist that avoids repeat rejections.",
+      "mistakes": ["Using copyrighted logos or music that triggers rejection.", "Writing vague descriptions so nobody finds the effect.", "Giving up after the first rejection instead of reading the reason."]
+    },
+    {
+      "id": "pro-ar-studio", "name": "Professional AR Practice", "tier": 5, "requires": ["publishing-and-platforms"], "hours": 25,
+      "summary": "Work with brands or communities as a trusted AR creator, from client brief to analytics. Master creators also teach and share reusable systems.",
+      "steps": ["Build a portfolio site with five of your best effects, each with a short case study of the problem and result.", "Practise a client workflow: gather the brief, deliver a mock-up in two days, then revise on up to two feedback rounds.", "Read the platform analytics for your effects, such as captures, shares and open rate, and write what to change next.", "Teach a 60 minute workshop or tutorial on one technique, and collect written feedback from attendees."],
+      "drills": ["Quote and complete one paid or volunteer project from brief to delivery within 14 days.", "Write and publish one tutorial per month for three months on a technique you have mastered."],
+      "mastery": "You complete a paid client effect on brief and budget, with analytics showing at least 50,000 impressions, and you have taught your method to others.",
+      "mistakes": ["Agreeing to unlimited revisions with no written scope.", "Ignoring analytics and repeating the same style.", "Hoarding techniques instead of teaching, which limits your reputation."]
+    }
+  ]
+}
