@@ -1,0 +1,109 @@
+{
+  "hobby": "telescope-making",
+  "nodes": [
+    {
+      "id": "optics-basics", "name": "Mirror Optics Basics", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn how a concave mirror focuses light, and what focal length, focal ratio and aperture mean for the scope you will build.",
+      "steps": ["Read how a Newtonian reflector works: a parabolic primary mirror, a flat diagonal and an eyepiece at the side of the tube.", "Learn that focal ratio is focal length divided by aperture, so a 150 mm mirror with 1200 mm focal length is f/8.", "Compare f/8 against f/5: shorter ratios are more compact but harder to grind and more demanding on eyepieces.", "Choose a first project, such as a 150 mm (6 inch) f/8 mirror, which is forgiving and still shows Saturn's rings."],
+      "drills": ["Calculate magnification for three eyepieces (25 mm, 10 mm, 6 mm) on a 1200 mm focal length scope.", "Sketch a light-path diagram of a Newtonian from memory, labelling primary, diagonal, focuser and focal plane."],
+      "mastery": "You can explain focal ratio, magnification and the useful magnification limit of 2x aperture in mm, and justify your chosen mirror size and focal length.",
+      "mistakes": ["Picking a fast f/4 mirror as a first project, which demands far more precise figuring.", "Confusing aperture with magnification when judging a telescope.", "Buying blanks and kits before understanding what finished size you can mount and carry."]
+    },
+    {
+      "id": "workshop-setup", "name": "Grinding Station Setup", "tier": 1, "requires": ["optics-basics"], "hours": 4,
+      "summary": "A sturdy, waterproof grinding station keeps your strokes consistent and keeps abrasive grit from contaminating later stages.",
+      "steps": ["Fix a barrel or heavy stand to the floor at waist height, so you can walk around it while grinding.", "Gather a glass mirror blank and a glass or ceramic tool disc of the same diameter, plus grits from 80 up to 25 micron.", "Set up a sink or bucket and cleaning cloths, and wear eye protection and gloves when handling loose carborundum.", "Keep a separate sealed container per grit and wash hands, tool and blank fully between every grit stage."],
+      "drills": ["Practise mounting the tool on the barrel and holding the blank in position for 10 minutes without grinding.", "Do one full clean-down of tool, blank, bench and hands in under 10 minutes, as you will after every grit."],
+      "mastery": "You can set up and clean down a complete grinding station in 15 minutes, with each grit stored apart and no stray coarse grit on the bench.",
+      "mistakes": ["Skipping a wash between grits, so a single coarse grain scratches the blank deeply.", "Working at a wobbly, wrongly sized stand that makes strokes uneven.", "Handling glass dust and blank edges without eye protection or gloves."]
+    },
+    {
+      "id": "rough-grinding", "name": "Rough Grinding the Curve", "tier": 1, "requires": ["workshop-setup"], "hours": 10,
+      "summary": "With coarse 80 grit you hog out the hollow in the mirror until it reaches the sagitta your chosen focal length demands.",
+      "steps": ["Wet the tool with a spoonful of 80 grit slurry and grind with the mirror on top, using straight forward-and-back strokes about a third of the diameter.", "Walk around the barrel one step every few strokes and rotate the mirror a little each pass, so wear stays even.", "Measure the depth of the curve regularly with a straightedge and feeler gauge or a spherometer.", "Stop when the sagitta matches your calculation, such as about 0.94 mm for a 150 mm f/8 mirror."],
+      "drills": ["Do 40 minutes of grinding in 3 sessions, measuring sagitta after each and logging the change.", "Grind with the mirror on top for one session and on the bottom for another, noting how the edge turns down or up."],
+      "mastery": "You can reach the target sagitta within 0.03 mm and produce an evenly ground surface with no flat spots or lopsided edges.",
+      "mistakes": ["Pushing hard on the glass, which chips edges and gives wild strokes.", "Letting the slurry dry out, which scratches the surfaces.", "Forgetting to rotate and walk the barrel, which makes the curve non-spherical."]
+    },
+    {
+      "id": "fine-grinding", "name": "Fine Grinding Through the Grits", "tier": 2, "requires": ["rough-grinding"], "hours": 12,
+      "summary": "Stepping through 120, 220, 320, 500 and finer grits removes the damage from each previous stage and prepares a smooth, even surface.",
+      "steps": ["Work through each grit with fresh slurry added every few minutes, and grind until the pits from the previous grit are gone.", "Check by inspecting the wet surface with a bright light and magnifier, looking for lingering large pits.", "Wash the blank, tool, hands and bench completely before opening the next grit.", "Finish with 25 micron or finer and test whether the surface is ready for pitch polishing with a quick shine test."],
+      "drills": ["Grind 20 minutes per grit stage and inspect under a 10x loupe, logging the pit size at each step.", "Practise a full fine-grind washdown ritual twice before attempting the final grit."],
+      "mastery": "You can reach the finest grit with a uniformly matte surface, with no visible large pits under a 10x loupe, in a measured sequence of stages.",
+      "mistakes": ["Rushing to the next grit while old pits remain, which leaves deep scratches in the polish.", "Contaminating the next grit with a speck of the previous one.", "Skipping the inspection and trusting that time alone has removed the damage."]
+    },
+    {
+      "id": "pitch-lap", "name": "Making a Pitch Lap", "tier": 2, "requires": ["fine-grinding"], "hours": 6,
+      "summary": "The pitch lap is a soft resin tool that carries polishing compound against glass. Its hardness and channel pattern control how the mirror polishes.",
+      "steps": ["Melt pitch gently in a double boiler away from open flame, wearing gloves and ensuring ventilation.", "Pour it onto a warmed tool and press the lap against the wet mirror to take the curve.", "Cut square channels with a knife so that pitch can flow and the lap contacts the glass in facets.", "Test hardness with a fingernail and adjust with rosin to soften or tar to harden as needed."],
+      "drills": ["Make one lap and press it against the mirror 3 times, 15 minutes each, then check that the facets are all in contact.", "Test pitch hardness by pressing a fingernail and measuring the mark after 10 seconds."],
+      "mastery": "You can build a lap with even facets and correct hardness, producing a uniform contact pattern when pressed against the mirror.",
+      "mistakes": ["Overheating pitch, which can ignite or release fumes.", "Making the lap too hard so it will not take the curve, or too soft so it flows into the channels.", "Skipping the cold-press step and polishing on a poorly matched lap."]
+    },
+    {
+      "id": "polishing", "name": "Polishing with Cerium Oxide", "tier": 2, "requires": ["pitch-lap"], "hours": 14,
+      "summary": "Polishing removes the matte grind pits to give a clear reflective surface. It takes many hours and rewards patient, regular strokes.",
+      "steps": ["Apply cerium oxide slurry to the lap and polish with short strokes of about a third the diameter, keeping the lap moist.", "Add a few drops of water every 5 minutes so the pitch stays slightly tacky but does not drag.", "Check progress by wiping the mirror and examining it against a bright light for remaining grey pits.", "Continue until the surface is fully polished with no pits, even at the edge."],
+      "drills": ["Polish in 30 minute sessions, wiping and inspecting after each, and record how many pits remain.", "Finish three consecutive polishing sessions without letting the lap dry or stick."],
+      "mastery": "You can fully polish a mirror so that no pits are visible under a 10x loupe, and the surface still holds a spherical curve.",
+      "mistakes": ["Polishing too aggressively and letting the mirror stick to the lap, which can crack the glass.", "Letting cerium dry on the lap, which scratches.", "Stopping early while pits remain in the zone near the edge."]
+    },
+    {
+      "id": "foucault-test", "name": "Foucault Knife-Edge Testing", "tier": 3, "requires": ["polishing"], "hours": 12,
+      "summary": "The Foucault tester reveals tiny surface errors by showing shadows on the mirror. It is the classic way to learn what your mirror actually looks like.",
+      "steps": ["Build or buy a Foucault tester with a point light source and a knife edge on a movable stage.", "Place it at the centre of curvature and cut the beam with the knife to see the shadow pattern on the mirror.", "Read the shadows: a flat grey means a sphere, while a donut, turned edge or hill signals a specific error.", "Measure zonal readings with a mask at several radii, then compare to the theoretical parabola."],
+      "drills": ["Take three full sets of zonal readings over a week and graph the results to compare against theory.", "Photograph the shadowgram at each test to learn how it changes after a figuring session."],
+      "mastery": "You can read a Foucault shadowgram and identify turned edge, hill or zone errors, and record readings reproducible to within 0.02 mm.",
+      "mistakes": ["Testing while the mirror is still warm, which causes thermal currents and false readings.", "Moving the knife edge unevenly so readings are inconsistent.", "Trusting a single reading without repeating it."]
+    },
+    {
+      "id": "parabolizing", "name": "Parabolizing the Figure", "tier": 3, "requires": ["foucault-test"], "hours": 20,
+      "summary": "A sphere focuses poorly at f/8, so you deepen the centre slightly to form a paraboloid. The correction is a tiny few millionths of a metre of glass.",
+      "steps": ["Calculate the theoretical zonal readings for your mirror's focal length and aperture, using a published formula.", "Polish with longer strokes over the centre or use a smaller tool to deepen it, testing after each short session.", "Re-test and compare to the target, adjusting stroke length, overhang and pressure.", "Repeat until the zonal readings fall within tolerance of the parabola, usually within 1/8 wave."],
+      "drills": ["Do ten 10 minute figuring sessions, testing after every one, and chart the reading change.", "Practise correcting a turned edge by polishing with a small tool for 15 minutes and re-testing."],
+      "mastery": "You can bring a mirror to a measured parabola within 1/8 wave surface accuracy, supported by repeated zonal tests.",
+      "mistakes": ["Figuring for too long between tests and overshooting the target.", "Chasing small errors in the noise of the measurement.", "Allowing the pitch to harden or the lap to warm, which changes how the mirror polishes."]
+    },
+    {
+      "id": "mirror-coating", "name": "Cleaning and Coating the Mirror", "tier": 3, "requires": ["parabolizing"], "hours": 6,
+      "summary": "A bare glass mirror reflects only about 4 percent of light, so it needs a thin reflective aluminium coating before it will be useful.",
+      "steps": ["Wash the finished mirror with detergent, rinse in distilled water and dry with alcohol, handling only by the edges.", "Choose a commercial vacuum coating service and send the mirror with careful, padded packing.", "Specify protected aluminium or enhanced aluminium for higher reflectivity and durability.", "On return, store the mirror in a dry cell with its cover on and never touch the surface."],
+      "drills": ["Practise the washing routine on a spare blank and inspect for streaks under a bright light.", "Pack a dummy mirror and check the padding survives a 1 metre drop test onto a soft surface."],
+      "mastery": "You can prepare, ship and receive a mirror with a clean, uniform coating and no scratches, and store it correctly.",
+      "mistakes": ["Wiping a dusty mirror with a dry cloth, which scratches the surface.", "Sending an unclean mirror and getting a coating with spots.", "Leaving the finished mirror uncovered, so dust and moisture degrade it."]
+    },
+    {
+      "id": "tube-and-mount", "name": "Building the Tube and Dobsonian Mount", "tier": 4, "requires": ["mirror-coating"], "hours": 25,
+      "summary": "A Dobsonian mount with a plywood rocker box gives a stable, simple platform. The tube holds the optics in alignment and blocks stray light.",
+      "steps": ["Cut the rocker box, ground board and altitude bearings from plywood, using accurate templates and smooth Teflon pads on the bearings.", "Build the tube from sonotube or plywood, flocked inside with black material to reduce stray light.", "Mount the primary in a cell with three-point support and a diagonal on a spider with thin vanes.", "Balance the tube with the eyepiece and finder attached, adjusting so it stays put at any altitude."],
+      "drills": ["Test the bearings by moving the scope 20 times smoothly through altitude and azimuth with no stick-slip.", "Balance the assembled tube with each of three different eyepieces and shift the counterweights until it holds."],
+      "mastery": "You can finish a Dobsonian that tracks smoothly, holds balance with different eyepieces and keeps collimation through transport.",
+      "mistakes": ["Over-tightening mirror clips, which pinch the glass and distort the image.", "Ignoring tube flexure and using a flimsy tube that shifts collimation.", "Cutting wood without eye and hearing protection, or without clamping the work."]
+    },
+    {
+      "id": "collimation-star-test", "name": "Collimation and Star Testing", "tier": 4, "requires": ["tube-and-mount"], "hours": 10,
+      "summary": "Precise alignment of the optics and a star test confirm that the whole system performs, and reveal any remaining errors in the figure.",
+      "steps": ["Collimate with a Cheshire eyepiece and laser, aligning the diagonal, then the primary, until all reflections are concentric.", "Fine-tune with a defocused star at high power, adjusting the primary tilt until the diffraction rings are symmetric.", "Compare intra-focal and extra-focal star images at 300x and watch for astigmatism, zones or rough edges.", "Log seeing and temperature so you know whether blur is from the atmosphere or the optics."],
+      "drills": ["Collimate the scope on three consecutive nights and record how long the alignment holds.", "Star test on a night of steady seeing, sketching the ring pattern inside and outside focus."],
+      "mastery": "You can collimate in under 5 minutes and read a star test well enough to judge whether the mirror meets a 1/8 wave target.",
+      "mistakes": ["Judging optics in poor seeing and blaming the mirror.", "Collimating the primary before the diagonal is centred.", "Using too little magnification for a meaningful star test."]
+    },
+    {
+      "id": "advanced-testing", "name": "Interferometry and Ronchi Verification", "tier": 5, "requires": ["collimation-star-test"], "hours": 25,
+      "summary": "Advanced testing gives quantified proof of mirror quality, from Ronchi bands to a bath interferometer or software analysis such as Dale Eppelbaum's methods.",
+      "steps": ["Build or borrow a Ronchi grating and examine the bands to confirm the parabola, comparing to a computed pattern.", "Perform a Bath interferometer test if possible and photograph the fringes at the centre of curvature.", "Use fringe analysis software to compute surface RMS, Strehl ratio and a wavefront map.", "Use the results to decide whether further figuring is worth it, aiming for 1/10 wave or better."],
+      "drills": ["Record three independent interferograms, rotating the mirror 120 degrees between them, and compare the maps.", "Compare Foucault, Ronchi and interferometer results on one mirror and write a one page note on agreement."],
+      "mastery": "You can document a mirror with a wavefront map, RMS and Strehl figures above 0.9, and defend the numbers in a club talk.",
+      "mistakes": ["Ignoring the effect of vibration and air currents on the interferogram.", "Over-trusting software results without cross-checking with simpler tests.", "Skipping rotation checks and mistaking support-induced astigmatism for figure error."]
+    },
+    {
+      "id": "teach-and-advanced-build", "name": "Teaching and Advanced Builds", "tier": 5, "requires": ["advanced-testing"], "hours": 40,
+      "summary": "Mastery means helping others finish their first mirror, and taking on a bigger or more demanding build, such as a 300 mm f/5 or a lightweight truss scope.",
+      "steps": ["Volunteer at a local astronomy club or mirror-making class, guiding two or three beginners through the early grinding stages.", "Design a truss-tube Dobsonian with a 30 cm or larger mirror, computing mass, balance and flexure before building.", "Set up an 18 point floatation mirror cell and verify that edge support avoids astigmatism.", "Document the build with photos, test data and lessons learned for others to follow."],
+      "drills": ["Run two beginner workshop sessions of 3 hours each, and have each student finish one grit stage correctly.", "Plan the mass budget for a 30 cm truss scope and check that it can be carried by one person in two pieces."],
+      "mastery": "You can guide a beginner through a complete mirror and finish a large, well-tested truss scope that holds its collimation across a full observing night.",
+      "mistakes": ["Taking over beginners' work instead of letting them learn, which leaves them dependent.", "Choosing a very fast, large mirror without the testing equipment to match.", "Underestimating weight, and risking back injury while lifting a heavy mirror or tube."]
+    }
+  ]
+}

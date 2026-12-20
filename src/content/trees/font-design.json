@@ -1,0 +1,109 @@
+{
+  "hobby": "font-design",
+  "nodes": [
+    {
+      "id": "letter-anatomy", "name": "Letter Anatomy", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn the vocabulary of letterforms so you can see what makes a typeface tick before you draw one.",
+      "steps": ["Print a specimen of a typeface you like and label baseline, x-height, cap height, ascender and descender with a ruler.", "Identify stems, bowls, counters, serifs, terminals, spurs and apertures on ten different letters.", "Compare a humanist sans, a geometric sans and an old-style serif, noting stroke contrast and axis.", "Trace the lowercase letters 'a', 'g' and 'e' in each face to feel how construction differs."],
+      "drills": ["Label every anatomical part on a printed alphabet of one font, then check your labels against a type glossary.", "Spend 20 minutes sorting 15 typefaces into serif, sans, slab, script and display families."],
+      "mastery": "You can name at least 20 anatomical parts and correctly classify 10 unseen typefaces by style and construction.",
+      "mistakes": ["Calling every font a 'font' without separating typeface, style and weight.", "Ignoring the x-height when comparing faces.", "Judging a typeface from one word instead of a full alphabet."]
+    },
+    {
+      "id": "sketching-letters", "name": "Sketching Letters", "tier": 1, "requires": ["letter-anatomy"], "hours": 8,
+      "summary": "Draw letterforms by hand on paper to explore a concept before touching software.",
+      "steps": ["Rule guidelines for baseline, x-height and cap height on grid paper, with a consistent height for every sketch.", "Draw the word 'hamburgefonstiv' in pencil, since its letters set the proportions for most of the alphabet.", "Draw a skeleton single-line version first, then add weight around it with a broad nib or marker.", "Photograph the page at an even angle so it can be traced in your font editor later."],
+      "drills": ["Draw 'hamburgefonstiv' five times, each with a different mood such as friendly, formal or condensed.", "Fill one page with 26 lowercase letters in one skeleton style, and circle the three weakest."],
+      "mastery": "You produce a sketched lowercase alphabet where stroke weight, slant and x-height look consistent when viewed from two metres away.",
+      "mistakes": ["Drawing each letter in isolation instead of in words.", "Letting stroke thickness drift from page start to page end.", "Skipping paper and jumping straight to vector shapes."]
+    },
+    {
+      "id": "font-editor-basics", "name": "Font Editor Basics", "tier": 1, "requires": ["letter-anatomy"], "hours": 6,
+      "summary": "Get comfortable in a font editor such as Glyphs, FontForge, Fontself or Birdfont, with glyphs, masters and metrics.",
+      "steps": ["Create a new font file and set units per em to 1000, with ascender, descender and cap height values.", "Draw an uppercase 'H' and 'O' with the pen tool, using as few points as possible.", "Place points on the extremes of curves and use smooth connections for round shapes.", "Export a test font and install it to type with it in a text editor."],
+      "drills": ["Redraw a 'o' ten times, aiming for only four on-curve points and clean horizontal and vertical handles.", "Export and install your test font three times, each after adding at least two new glyphs."],
+      "mastery": "You can draw, export and install a working font with at least 10 glyphs and no stray points or open paths.",
+      "mistakes": ["Adding too many points to make a curve look right.", "Leaving handles at diagonal angles on extremes.", "Forgetting to set the baseline and em size before drawing."]
+    },
+    {
+      "id": "first-alphabet", "name": "Drawing a Full Alphabet", "tier": 1, "requires": ["sketching-letters", "font-editor-basics"], "hours": 14, "partyTrick": 20,
+      "summary": "Digitise your sketches into a complete A to Z so you can type a real sentence in your own letters.",
+      "steps": ["Import your sketch scan as a background layer and trace the key letters 'n', 'o', 'H', 'O' first.", "Reuse shapes: build 'b', 'd', 'p', 'q' from the same bowl and stem so they stay consistent.", "Check that rounded letters overshoot flat ones slightly at the baseline and x-height.", "Print a proof of the full alphabet at 12 pt and 72 pt to spot weak shapes."],
+      "drills": ["Draw all 26 lowercase glyphs in one sitting and then print them at three sizes.", "Type 'Pack my box with five dozen liquor jugs' and mark each glyph that looks off."],
+      "mastery": "You type a full pangram in your own font where no single letter jumps out as heavier, taller or wider than its neighbours.",
+      "mistakes": ["Drawing each glyph from scratch rather than building from shared parts.", "Forgetting optical overshoot, so round letters look short.", "Proofing only on screen at large size."]
+    },
+    {
+      "id": "spacing-sidebearings", "name": "Spacing & Sidebearings", "tier": 2, "requires": ["first-alphabet"], "hours": 14,
+      "summary": "Set the space around each glyph so text reads in an even rhythm, the quiet skill that separates amateur fonts from professional ones.",
+      "steps": ["Space the straight letters 'n' and 'o' first, then use 'nnnn' and 'oooo' strings to fix the rhythm.", "Set other letters relative to those references, using words like 'nonnonon' and 'ononoono'.", "Test spacing with real words rotated upside down to hide meaning and reveal gaps.", "Check text at 9, 14 and 48 pt, loosening for small sizes and tightening for display."],
+      "drills": ["Space a lowercase alphabet in 90 minutes using only 'n' and 'o' reference strings.", "Print three paragraphs, mark the five most uneven gaps in each, and fix them."],
+      "mastery": "In a blind test, two other designers see no obvious gaps or tight clumps in a 100-word paragraph set in your font.",
+      "mistakes": ["Spacing letters by their outlines instead of the white area between them.", "Matching gaps only at one size.", "Making gaps equal in width when optical balance needs them to differ."]
+    },
+    {
+      "id": "consistent-weights", "name": "Stroke Contrast & Weight Consistency", "tier": 2, "requires": ["first-alphabet"], "hours": 12,
+      "summary": "Control stem, hairline and joint thickness across the whole set so the face feels designed, not assembled.",
+      "steps": ["Choose a stem width, such as 80 units on a 1000 em, and a horizontal thickness slightly thinner for optical balance.", "Compensate at joins where strokes meet, such as 'm', 'n' and 'k', by notching or trimming ink traps.", "Compare diagonal strokes in 'v', 'w', 'x' and 'k', which usually need slightly more weight.", "Overlay your letters at 50 percent opacity and check that equal parts line up."],
+      "drills": ["Measure the stems of ten letters and write down the variation, aiming for under 4 units of difference.", "Redraw three problem letters where joins look too dark and check them at 10 pt."],
+      "mastery": "You can show a measurement sheet where stems, hairlines and crossbars follow set values within a 4 unit tolerance across all 26 lowercase letters.",
+      "mistakes": ["Equal numerical weight for vertical and horizontal strokes, which makes horizontals look heavy.", "Ignoring dark spots where strokes join.", "Changing stem width mid-project without redrawing."]
+    },
+    {
+      "id": "extending-character-set", "name": "Extending the Character Set", "tier": 2, "requires": ["first-alphabet"], "hours": 18,
+      "summary": "Add capitals, numerals, punctuation and accented letters so your font works for real writing.",
+      "steps": ["Draw uppercase A to Z using the same stem and contrast rules as your lowercase.", "Add figures 0 to 9, deciding between lining and old-style numbers, with consistent widths for tabular use.", "Draw punctuation such as period, comma, quotes, hyphen and ampersand, and size them to match the colour of the text.", "Build accents with composite glyphs so a dieresis or acute is reused rather than redrawn."],
+      "drills": ["Draw all 10 figures and test them in a price list at three sizes.", "Make a set of 20 accented letters using components in under an hour."],
+      "mastery": "Your font covers Basic Latin plus 20 accented letters, and a full paragraph in French or German sets without missing glyphs.",
+      "mistakes": ["Drawing accents separately for every letter.", "Using lowercase proportions for uppercase.", "Forgetting the apostrophe and quote marks, which show up in every sentence."]
+    },
+    {
+      "id": "kerning-pairs", "name": "Kerning Pairs", "tier": 3, "requires": ["spacing-sidebearings", "extending-character-set"], "hours": 20,
+      "summary": "Fine tune the space between specific letter pairs such as AV, To and Ty that sidebearings alone cannot fix.",
+      "steps": ["List the problem pairs with capital letters against round or diagonal shapes, such as AV, LT, P. and r,.", "Kern in the editor's kerning window at display size, then verify with real words at text size.", "Group letters with similar shapes into kerning classes so one value covers 'A', 'Á', 'Â' and others.", "Use a kerning proof with words like 'Tavern', 'Voyage' and 'Wyoming' and check unusual combinations."],
+      "drills": ["Kern 40 key pairs, then print three paragraphs to check that no pair needs further adjustment.", "Rebuild your class kerning to cover 15 accented capitals in 30 minutes."],
+      "mastery": "A paragraph with 30 hard pairs, such as 'AVATAR To Ty', reads evenly at 12 pt and 60 pt with kerning classes working across accented letters.",
+      "mistakes": ["Kerning before sidebearings are right, which hides the real problem.", "Overcorrecting pairs until they touch.", "Forgetting kerning classes so accents have no kerning."]
+    },
+    {
+      "id": "weights-and-italics", "name": "Weights & Italics", "tier": 3, "requires": ["consistent-weights", "extending-character-set"], "hours": 24,
+      "summary": "Build additional styles, such as bold and italic, so your single face becomes a flexible family.",
+      "steps": ["Draw a bold master and interpolate regular and bold to get a medium, checking for point compatibility.", "Make sure every glyph has the same number of points in the same order in both masters.", "Design a true italic with changes to 'a', 'e' and 'f', not a simple slant of the roman.", "Review interpolated instances for distortions and fix by adding intermediate masters if needed."],
+      "drills": ["Interpolate three weights from two masters and fix every glyph that breaks compatibility.", "Slant and redraw 10 lowercase letters to produce a convincing italic sample."],
+      "mastery": "You deliver a family of at least three weights whose glyphs interpolate without kinks and whose italic changes at least five letterforms.",
+      "mistakes": ["Slanting the roman and calling it italic.", "Different point counts between masters.", "Scaling bold from regular, which makes thin strokes too thick."]
+    },
+    {
+      "id": "opentype-features", "name": "OpenType Features", "tier": 3, "requires": ["kerning-pairs"], "hours": 22,
+      "summary": "Program ligatures, alternates, small caps and figure styles with feature code so the font behaves intelligently.",
+      "steps": ["Learn the feature file syntax for 'liga', 'calt', 'smcp', 'onum' and 'ss01' stylistic sets.", "Draw 'fi', 'fl' and 'ff' ligatures and write the substitution rules in the features panel.", "Write a contextual alternates rule that swaps a letter at the end of a word.", "Test in a browser and in a design app, since each engine handles features differently."],
+      "drills": ["Add three ligatures and one stylistic set, then verify each in at least two applications.", "Write a feature that turns on oldstyle figures with the 'onum' tag, then test it in a layout app."],
+      "mastery": "Your font ships with at least five working OpenType features that toggle correctly in a browser and a layout application.",
+      "mistakes": ["Naming glyphs inconsistently so substitutions fail.", "Testing only in one application.", "Adding ligatures that clash with kerning."]
+    },
+    {
+      "id": "hinting-and-export", "name": "Quality Control & Export", "tier": 4, "requires": ["opentype-features", "weights-and-italics"], "hours": 24,
+      "summary": "Audit your font for outline errors and metrics issues, then export correct OTF, TTF and WOFF2 files for any platform.",
+      "steps": ["Run overlap removal, check for open paths, extreme points and wrong path direction using the editor's audit tool.", "Set vertical metrics, such as hhea and typo ascender and descender, so lines do not clip on Windows or Mac.", "Add name table data, license, version and designer, and set the correct unique ID.", "Export OTF, TTF with autohinting and WOFF2, then test each in a browser, Word and a mobile device."],
+      "drills": ["Run a validator such as Font Bakery or the editor's check on three exported fonts and clear every fail.", "Install the family on two operating systems and check that line spacing is the same."],
+      "mastery": "Your family passes a standard font validation with no failures, installs on Windows and macOS, and renders cleanly in a browser as WOFF2.",
+      "mistakes": ["Exporting without removing overlaps.", "Ignoring vertical metrics, so text is clipped on one platform.", "Leaving a default or duplicate name in the font metadata."]
+    },
+    {
+      "id": "supporting-scripts", "name": "Extending to Other Scripts", "tier": 4, "requires": ["opentype-features", "extending-character-set"], "hours": 40,
+      "summary": "Design matching Cyrillic, Greek or extended Latin so your typeface serves more readers, often the hardest step to do well.",
+      "steps": ["Study how native Cyrillic and Greek designers shape letters, instead of copying Latin forms.", "Draw Cyrillic with attention to italic forms, which differ strongly from the upright.", "Check alignment of shared glyphs, such as 'A', 'B' and 'E', across scripts and test mixed text.", "Ask a native reader to review proofs and note letters that look foreign or awkward."],
+      "drills": ["Draw the 33 Russian lowercase letters in a style that matches your Latin, then proof them with real text.", "Write a short review brief and send your Cyrillic proofs to a native reader for feedback."],
+      "mastery": "A native reader confirms your extended script set reads naturally in running text, and you apply at least two of their corrections.",
+      "mistakes": ["Copying Latin shapes into other scripts without research.", "Skipping native feedback.", "Not matching colour and weight across scripts."]
+    },
+    {
+      "id": "release-and-publish", "name": "Releasing a Typeface", "tier": 5, "requires": ["hinting-and-export", "supporting-scripts"], "hours": 60, "partyTrick": 60,
+      "summary": "Release your typeface to the world with a specimen, a licence and a distribution plan, and respond to real users.",
+      "steps": ["Write a licence, such as the SIL Open Font License, or a commercial EULA, and document it in the font file.", "Design a specimen page and a type tester that shows weights, features and language support.", "Publish through a foundry, Google Fonts submission or your own store, following their technical rules.", "Collect bug reports from users, fix issues and publish versioned updates with a changelog."],
+      "drills": ["Produce a four page specimen PDF and have three designers critique it.", "Release version 1.1 after fixing at least five reported bugs and document the changes."],
+      "mastery": "Your family is publicly available, has been used by at least 10 people outside your circle in real projects, and you have shipped at least one update from user feedback.",
+      "mistakes": ["Releasing with no licence, leaving users unsure of what is allowed.", "Ignoring user bug reports.", "Skipping a specimen so nobody sees what the font can do."]
+    }
+  ]
+}

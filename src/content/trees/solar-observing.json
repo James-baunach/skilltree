@@ -1,0 +1,101 @@
+{
+  "hobby": "solar-observing",
+  "nodes": [
+    {
+      "id": "solar-safety", "name": "Solar Safety Rules", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Concentrated sunlight blinds in a fraction of a second and without pain. A strict, repeatable safety routine is the foundation of the hobby.",
+      "steps": ["Learn that only filters designed for solar use are safe, and never use sunglasses, smoked glass or exposed film.", "Always fit a full-aperture filter to the front of the telescope, not to the eyepiece end.", "Cover or remove the finder scope, or fit a filter to it, since it also focuses sunlight.", "Never leave a telescope uncapped and unattended, especially around children and pets."],
+      "drills": ["Write a personal safety checklist and read it aloud before each session for 5 sessions.", "Practise capping and uncapping the telescope and finder without pointing the tube near the Sun."],
+      "mastery": "You can state the five key solar safety rules from memory and show your filter, finder and cap checks before each session.",
+      "mistakes": ["Using a filter that screws into the eyepiece, which can crack from heat.", "Forgetting that the finder scope also burns your eye or skin.", "Looking through an unfiltered scope even for a quick glance."]
+    },
+    {
+      "id": "filter-choice", "name": "Choosing a Solar Filter", "tier": 1, "requires": ["solar-safety"], "hours": 3,
+      "summary": "White-light filters show sunspots, while hydrogen-alpha instruments show prominences. Picking the right one for your budget and goals matters.",
+      "steps": ["Learn the two main white-light types: baader AstroSolar film at ND 5 and glass filters with a metal coating.", "Check the filter for pinholes by holding it up to a bright light, and never use damaged material.", "Fit it securely with tape or a tight cell so a gust of wind cannot blow it off.", "Compare white light with hydrogen-alpha scopes such as Lunt or Coronado, noting their higher price."],
+      "drills": ["Test your filter for pinholes in strong light and record the result before each of the first 5 sessions.", "Build a cardboard filter cell and check that it holds firm when you tap the tube."],
+      "mastery": "You can assess a filter for safety and fit, and justify a choice between white light and hydrogen-alpha for your goals.",
+      "mistakes": ["Buying an unbranded filter with no safety certification.", "Using a loose filter that can be blown off by wind.", "Believing a solar wedge or Herschel prism is the same as a simple filter and needs no extra care."]
+    },
+    {
+      "id": "first-sunspots", "name": "Your First Sunspots", "tier": 1, "requires": ["filter-choice"], "hours": 4,
+      "summary": "A small filtered telescope at low power reveals sunspots with dark umbrae and lighter penumbrae. Seeing them change is thrilling.",
+      "steps": ["Point the telescope by watching its shadow on the ground, so the tube shadow is smallest when aligned with the Sun.", "Start with a 25 mm eyepiece at about 40x and focus on the edge of the solar disc.", "Look for dark umbra and grey penumbra in sunspot groups, and note their position on the disc.", "Look again the next day and see how they have moved, grown or shrunk."],
+      "drills": ["Observe the Sun for 10 minutes on 5 days and note the number of spots each time.", "Sketch one sunspot group each day for 3 days with a pencil on a 10 cm circle."],
+      "mastery": "You can find the Sun safely, focus it, and identify the umbra, penumbra and group of any large spot.",
+      "mistakes": ["Using high power too early so the image wobbles in poor seeing.", "Sweeping the tube across the sky to find the Sun, risking an accidental glance.", "Observing in the hottest part of the afternoon when turbulence is worst."]
+    },
+    {
+      "id": "sunspot-sketching", "name": "Sunspot Sketching and Counting", "tier": 2, "requires": ["first-sunspots"], "hours": 8,
+      "summary": "Drawing sunspots trains your eye and builds a record. Counting groups and spots lets you follow solar activity as professionals do.",
+      "steps": ["Use a pre-printed 10 cm circle and mark north and the direction of drift using the tracking method.", "Count groups and individual spots, using the Wolf number formula of 10 times groups plus spots.", "Note the date, time, seeing and equipment on every sketch.", "Compare your count with the daily value from SILSO to see how your results differ."],
+      "drills": ["Make 15 sketches over 3 weeks, recording the count each time.", "Repeat your count on one day with a different eyepiece and compare results."],
+      "mastery": "You can produce a labelled sunspot sketch and a Wolf number within 15 percent of the official daily value.",
+      "mistakes": ["Skipping the date and time, which makes the sketch useless as a record.", "Miscounting a single group as several spots.", "Drawing from memory after leaving the eyepiece instead of at the telescope."]
+    },
+    {
+      "id": "solar-rotation", "name": "Tracking Solar Rotation", "tier": 2, "requires": ["sunspot-sketching"], "hours": 8,
+      "summary": "The Sun rotates about once every 27 days at its equator. Watching spots cross the disc shows that rotation directly.",
+      "steps": ["Pick a prominent sunspot group and sketch its position every day for up to 10 days.", "Note how it moves east to west, and how foreshortening squeezes it near the limb.", "Estimate rotation speed by measuring how long a group takes to cross the central meridian.", "Compare your estimate to the known sidereal rotation period of about 25 days at the equator."],
+      "drills": ["Track one group for 7 consecutive clear days and plot its position on a graph.", "Calculate the number of days between meridian crossings for two groups."],
+      "mastery": "You can derive an estimate of the solar rotation period within 3 days of the accepted value from your own sketches.",
+      "mistakes": ["Missing days and then guessing how far a spot moved.", "Ignoring foreshortening near the limb, which distorts position estimates.", "Mistaking the Sun's tilt for a measuring error."]
+    },
+    {
+      "id": "white-light-details", "name": "White-Light Details: Granulation and Faculae", "tier": 3, "requires": ["sunspot-sketching"], "hours": 12,
+      "summary": "Under steady skies the photosphere shows granulation, while bright faculae appear near the limb. They tell you about convection and magnetism.",
+      "steps": ["Use 100x to 150x magnification on a steady morning, when the air is calm, and let the tube cool first.", "Look at the limb for faculae, bright patches around active regions that appear near the edge.", "Try to see granulation as a fine rice-grain mottle, which needs good seeing and optics.", "Use a green or neutral density filter to boost contrast on the photosphere."],
+      "drills": ["Observe at sunrise plus 2 hours on 5 mornings, and log the seeing from 1 to 5 each time.", "Draw a limb region with faculae on 3 separate days."],
+      "mastery": "You can reliably see faculae near the limb and, in steady seeing, resolve granulation, recording seeing conditions each time.",
+      "mistakes": ["Pushing to high power in poor seeing and seeing only blur.", "Observing before the telescope has cooled to ambient temperature.", "Using a bright filter with poor contrast and missing faint detail."]
+    },
+    {
+      "id": "solar-imaging", "name": "Imaging the Sun", "tier": 3, "requires": ["first-sunspots"], "hours": 14,
+      "summary": "A planetary camera and stacking software can capture sunspot detail beyond what the eye sees. It is safe only with a full-aperture filter.",
+      "steps": ["Attach a monochrome or colour planetary camera, with the full-aperture filter still on the front of the telescope.", "Capture 1000 frames of video at a short exposure such as 1/1000 s to freeze seeing.", "Stack the best 10 to 20 percent in AutoStakkert, then sharpen wavelets in RegiStax.", "Calibrate exposure with the histogram, aiming for about 70 percent of full scale."],
+      "drills": ["Capture and stack three separate sunspot images over a week, and compare detail.", "Do a test run changing exposure and gain, and note the cleanest combination."],
+      "mastery": "You can produce a stacked white-light image of a sunspot group showing umbra, penumbra and fine filaments, with the date and seeing noted.",
+      "mistakes": ["Removing the front filter and relying on the camera to protect the optics, which can destroy it and burn you.", "Using long exposures and getting blurred images.", "Over-sharpening so noise looks like detail."]
+    },
+    {
+      "id": "projection-and-seeing", "name": "Cooling, Seeing and Site Choice", "tier": 2, "requires": ["first-sunspots"], "hours": 6,
+      "summary": "Heat rising from roofs and pavement ruins solar images. Choosing a cool, grassy site and letting the telescope settle often matters more than extra aperture.",
+      "steps": ["Set up on grass or soil rather than concrete, and keep clear of roofs and walls that radiate heat.", "Uncap the tube with the filter fitted 20 minutes before observing so the mirror or lens reaches ambient temperature.", "Rate seeing from 1 to 5 using how sharply the limb and sunspot edges hold, and log it every session.", "Observe in the morning, within 3 hours of sunrise, when ground heating is lowest."],
+      "drills": ["Observe the same spot in morning, noon and late afternoon on 3 days and compare seeing scores.", "Compare grass and driveway sites on one day, logging the seeing at each."],
+      "mastery": "You can pick the best time and site for steady solar images and record seeing scores that agree with the sharpness you see.",
+      "mistakes": ["Observing over a hot driveway and blaming the telescope for the blur.", "Starting immediately after carrying the scope from a warm room.", "Judging seeing by the wrong target, such as the glare near the limb."]
+    },
+    {
+      "id": "limb-and-eclipse-prep", "name": "Solar Events: Transits and Eclipses", "tier": 3, "requires": ["sunspot-sketching"], "hours": 8,
+      "summary": "Mercury transits and partial or annular eclipses give rare chances to use your filtered scope on dramatic events. Planning ahead is key.",
+      "steps": ["Use a free almanac to find the contact times for the next transit or eclipse at your location.", "Choose 60x to 100x magnification so Mercury's 10 arcsecond disc shows clearly against the Sun.", "Fit and test the full-aperture filter in advance, and keep an eclipse viewer for naked-eye looks.", "Time each contact to the second, using a phone synced to network time."],
+      "drills": ["Practise your contact-timing routine on sunspot crossings of the meridian, recording to the nearest second.", "Rehearse the full setup in 10 minutes, including filter check and finder cap."],
+      "mastery": "You can set up, align and time contacts for a solar event within 5 seconds of the predicted times, using a filter you have tested.",
+      "mistakes": ["Removing the filter for annular eclipse phases because the Sun looks dimmer.", "Setting up too close to the event start and rushing the safety checks.", "Using too much magnification so Mercury drifts out of the field."]
+    },
+    {
+      "id": "h-alpha-basics", "name": "Hydrogen-Alpha Observing", "tier": 4, "requires": ["white-light-details"], "hours": 25,
+      "summary": "A hydrogen-alpha scope reveals prominences, filaments, plage and spicules in the chromosphere. It is a new world compared to white light.",
+      "steps": ["Use a dedicated H-alpha telescope or a certified etalon system, tuning the pressure or tilt to get best contrast.", "Look at the limb for prominences, which show as red flame-like arches against the dark sky.", "Look on the disc for dark filaments, which are the same structures seen from above, and bright plage near active regions.", "Keep a log of prominence heights and shapes, noting change over minutes and hours."],
+      "drills": ["Sketch the same prominence at 10 minute intervals for 1 hour, and note how it changes.", "Log the prominences visible on the limb on 5 different days with their position angle."],
+      "mastery": "You can tune an H-alpha scope to best contrast and identify prominences, filaments and plage, with a log showing changes over time.",
+      "mistakes": ["Leaving the front filter off a double-stack etalon, risking heat damage.", "Misusing the tuning knob so the contrast drops and detail vanishes.", "Confusing filaments and prominences, which are the same feature seen differently."]
+    },
+    {
+      "id": "h-alpha-imaging", "name": "Hydrogen-Alpha Imaging and Processing", "tier": 4, "requires": ["h-alpha-basics", "solar-imaging"], "hours": 30,
+      "summary": "Imaging in H-alpha produces dramatic detail, from fine surface texture to towering prominences. Processing combines discs and limbs in one image.",
+      "steps": ["Capture separate exposures for the disc and the prominences, using a monochrome camera and a longer exposure for the limb.", "Stack each set and sharpen, then combine them using a layer mask in Photoshop or similar software.", "Use an inverted or false-colour palette to emphasise detail, noting that colours are artistic.", "Create a time-lapse of an evolving prominence from images taken at 1 minute intervals."],
+      "drills": ["Produce one combined disc and prominence image, then compare it with a published image from the same day.", "Capture 30 frames at 1 minute spacing and assemble a time-lapse of an evolving prominence."],
+      "mastery": "You can produce a combined H-alpha disc and prominence image with visible filaments, plage and a prominence of at least 20 arcseconds.",
+      "mistakes": ["Overstretching the disc image and creating artificial texture.", "Not aligning disc and prominence layers properly, leaving a visible seam.", "Capturing with drifting focus because the scope warms up during the session."]
+    },
+    {
+      "id": "solar-science-contrib", "name": "Contributing to Solar Science", "tier": 5, "requires": ["h-alpha-imaging", "solar-rotation"], "hours": 40,
+      "summary": "Serious amateurs submit sunspot counts and flare observations, and teach others, giving real value to the professional community.",
+      "steps": ["Submit regular sunspot counts to a programme such as the AAVSO Solar Section or SILSO's contributor network, using their format.", "Calibrate your personal k factor against official values over at least 6 months of observations.", "Run a public solar session at a school or club, with filtered telescopes and safety briefings for every visitor.", "Write a short report on a flare or notable active region, with images, times and equipment details."],
+      "drills": ["Submit 20 daily counts over two months, and compute your k factor.", "Run a 45 minute outreach session with at least 15 people, using a safety checklist at each telescope."],
+      "mastery": "You can supply a consistent, calibrated long-term sunspot count to an official programme and lead a public solar session safely.",
+      "mistakes": ["Changing equipment or method partway through a series, which breaks the data consistency.", "Letting visitors look through the telescope without supervision and a safety check.", "Submitting data without date, time and seeing details."]
+    }
+  ]
+}

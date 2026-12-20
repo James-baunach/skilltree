@@ -1,0 +1,101 @@
+{
+  "hobby": "level-design",
+  "nodes": [
+    {
+      "id": "editor-basics", "name": "Learn Your Editor", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Get comfortable with one level editor, such as Unreal, Unity, Godot, Source Hammer or Dreams, so tools never slow your ideas.",
+      "steps": ["Pick one engine and follow its official first-level tutorial from empty scene to playable room.", "Learn to place, rotate and snap geometry to a grid, and keep dimensions in consistent metric units.", "Test the level in play mode after every few changes, not only at the end.", "Save versions daily, using source control or numbered backups."],
+      "drills": ["Rebuild the tutorial room from memory in under 30 minutes, three times.", "Build five different rooms using only basic boxes, ramps and doors."],
+      "mastery": "You can open your editor and block out a playable room with a door, stairs and a spawn point in under 15 minutes.",
+      "mistakes": ["Switching engines every week and never going deep.", "Building with arbitrary sizes that do not match the player character.", "Never testing in play mode until the level is huge."]
+    },
+    {
+      "id": "player-metrics", "name": "Player Metrics and Scale", "tier": 1, "requires": ["editor-basics"], "hours": 4,
+      "summary": "Measure what your player can do, such as jump height, run speed and doorway width, so every space fits the character.",
+      "steps": ["Write down your character's height, run speed, jump height and distance, and crouch height.", "Build a test room with gaps and walls at multiples of those values to find what is possible.", "Set standard sizes for doors, corridors, cover and stairs, and keep them in a reference sheet.", "Add a safety margin of 10 to 20 percent so jumps feel fair rather than frame-perfect."],
+      "drills": ["Build a metrics room with 10 gap widths and test each jump by playing.", "Measure three levels from a published game and compare their door and corridor sizes with your own."],
+      "mastery": "You publish a metrics sheet for your game and every space in a new level obeys it without playtest fixes.",
+      "mistakes": ["Guessing sizes by eye and building gaps that are almost impossible.", "Making corridors so narrow the camera clips walls.", "Changing player speed late and breaking every jump."]
+    },
+    {
+      "id": "blockout-greybox", "name": "Greyboxing and Blockout", "tier": 1, "requires": ["editor-basics", "player-metrics"], "hours": 8,
+      "summary": "Build levels as simple grey shapes first, so you can test layout and flow before spending time on art.",
+      "steps": ["Sketch the level on paper as a top-down plan with start, goal and two or three key encounters.", "Block it out with plain boxes in the engine, using no textures beyond a grid material.", "Play it end to end, and cut or move anything that confuses you.", "Only move to art when three people can finish the blockout without help."],
+      "drills": ["Greybox three small levels of five rooms each, finishing each in a single evening.", "Redo one blockout after a playtest and track how many changes you made."],
+      "mastery": "You build a complete greybox level of five or more rooms that a stranger can finish without any instructions.",
+      "mistakes": ["Decorating before the layout works.", "Making everything the same size so the level has no rhythm.", "Falling in love with a room that blocks the flow."]
+    },
+    {
+      "id": "flow-and-guidance", "name": "Flow, Sightlines and Landmarks", "tier": 2, "requires": ["blockout-greybox"], "hours": 10,
+      "summary": "Guide players without arrows by using light, shape, colour, sightlines and landmarks that make the next goal obvious.",
+      "steps": ["Place a tall, distinct landmark visible from many spots so players orient themselves.", "Use leading lines, light pools and colour contrast to pull the eye toward the intended route.", "Design thresholds, such as doorways and narrow tunnels, to reveal new spaces with a small surprise.", "Test by watching a player in silence and noting every moment they hesitate."],
+      "drills": ["Remove all UI hints from a level and ask three testers to find the exit, timing each run.", "Mark every hesitation on a map and fix the top three worst spots."],
+      "mastery": "Five of five new testers reach the goal of a medium level within twice your own completion time, without hints.",
+      "mistakes": ["Relying on a minimap to cover for poor layout.", "Making important paths dark and dead ends bright.", "Too many competing landmarks that dilute orientation."]
+    },
+    {
+      "id": "pacing-rhythm", "name": "Pacing and Encounter Rhythm", "tier": 2, "requires": ["blockout-greybox"], "hours": 10,
+      "summary": "Alternate tension and rest, challenge and reward, so a level has a rhythm players feel rather than a flat difficulty.",
+      "steps": ["Chart the level as a graph of intensity from 1 to 10 over time and shape peaks and valleys deliberately.", "Place safe rooms, pickups and vistas after hard encounters to let players recover.", "Introduce each mechanic in a safe space first, then test it, then twist it.", "Cut any section that repeats the same challenge for more than three beats."],
+      "drills": ["Chart three levels from games you love and note the length of each peak and valley.", "Rebalance one of your levels using the chart and compare completion times before and after."],
+      "mastery": "Your intensity chart matches testers' reported excitement at each point within one or two points of difference.",
+      "mistakes": ["Constant combat with no breathing room.", "Introducing a mechanic and demanding mastery in the same room.", "Leaving the hardest fight right at the start."]
+    },
+    {
+      "id": "teaching-mechanics", "name": "Teaching Mechanics Without Words", "tier": 2, "requires": ["flow-and-guidance"], "hours": 8,
+      "summary": "Design safe tutorial spaces that let players discover and master a mechanic through play, the way the first level of Super Mario Bros does.",
+      "steps": ["Create a safe space where the new mechanic is the only way forward and failure costs nothing.", "Escalate in four beats: introduce, practise, combine, and twist with a new condition.", "Use environmental cues, such as a visible switch and door, so the solution is readable.", "Cut text prompts that players ignore, and rely on level geometry."],
+      "drills": ["Design a four-room teaching sequence for one mechanic and test it with three new players.", "Record how many failed attempts each tester makes in each beat and smooth the spikes."],
+      "mastery": "Three of three testers learn and correctly use a new mechanic from your level alone, with fewer than two failures each.",
+      "mistakes": ["Burying the lesson in a wall of text.", "Letting the player die while learning.", "Making the first use of a mechanic harder than the last."]
+    },
+    {
+      "id": "environmental-storytelling", "name": "Environmental Storytelling", "tier": 3, "requires": ["flow-and-guidance", "pacing-rhythm"], "hours": 12,
+      "summary": "Tell stories through the arrangement of props, damage and space so players piece events together without cutscenes.",
+      "steps": ["Decide what happened in the space before the player arrived, in one paragraph of backstory.", "Place props, bloodstains, notes and wear to imply that history without stating it.", "Use contrast, such as a cheerful nursery in a ruined building, to give emotional punch.", "Keep key story clues on the main path, and optional ones in side rooms."],
+      "drills": ["Dress one room to tell a story in 10 props, and ask three testers to describe what happened.", "Compare their stories to yours and adjust until two of three match."],
+      "mastery": "Testers correctly describe the backstory of one of your rooms in their own words without any text.",
+      "mistakes": ["Scattering random props that tell no story.", "Putting critical clues in places players will not look.", "Using text logs to explain what the space should show."]
+    },
+    {
+      "id": "combat-spaces", "name": "Combat and Encounter Spaces", "tier": 3, "requires": ["pacing-rhythm", "teaching-mechanics"], "hours": 12,
+      "summary": "Shape arenas with cover, verticality and flanking routes so fights are readable, fair and varied.",
+      "steps": ["Define the intended combat style, such as cover shooting or melee, and size the arena to match.", "Add cover at varied heights, flanking paths and at least two ways in or out.", "Place enemy spawns and sightlines so players can read threats from the entry point.", "Playtest the arena with different weapons and record deaths on a heat map."],
+      "drills": ["Build three arena variants for the same enemy set and compare average fight durations.", "Review a death heat map and move cover until no spot is responsible for more than 25 percent of deaths."],
+      "mastery": "An arena of your design keeps 80 percent of testers alive through the fight with varied approaches used by at least three of them.",
+      "mistakes": ["Open arenas with no cover that reward only one tactic.", "Spawning enemies behind the player.", "Cover so uniform that every fight plays identically."]
+    },
+    {
+      "id": "lighting-audio-polish", "name": "Lighting, Audio and Visual Polish", "tier": 3, "requires": ["environmental-storytelling"], "hours": 12,
+      "summary": "Use light, colour and sound to set mood and guide attention after the blockout works.",
+      "steps": ["Light key paths and goals more strongly than side areas, and keep one dominant light source per space.", "Choose a colour palette per area so players recognise where they are.", "Add ambient audio layers and distinct footstep surfaces to reinforce space and material.", "Check performance on a low-end machine and bake or optimise lighting."],
+      "drills": ["Light the same room three ways, bright, dim and coloured, and ask testers which mood each gives.", "Replace placeholder audio in one level with layered ambience and compare tester feedback."],
+      "mastery": "Players describe the intended mood of your level correctly, and the level holds a steady 60 frames per second on target hardware.",
+      "mistakes": ["Lighting everything evenly and flattening the space.", "Adding art that blocks the sightlines you tested.", "Ignoring performance until the end."]
+    },
+    {
+      "id": "playtesting-iteration", "name": "Playtesting and Iteration", "tier": 4, "requires": ["combat-spaces", "lighting-audio-polish"], "hours": 20,
+      "summary": "Run structured playtests, gather evidence and iterate without being defensive, which is the daily work of a professional level designer.",
+      "steps": ["Write a test plan with specific questions, such as where players get lost, and observe silently.", "Record sessions and mark confusion, deaths and time per section on a map.", "Collect post-test surveys with a few targeted questions and look for patterns across at least five testers.", "Rank issues by frequency and severity, fix the top few and retest."],
+      "drills": ["Run three playtest rounds of five testers each and track completion time and failure points.", "Write a one page changelog of what you changed and why, showing each metric before and after."],
+      "mastery": "Over three iteration rounds your median completion time and death count settle within 10 percent of your design targets.",
+      "mistakes": ["Explaining the level to testers while they play.", "Changing everything after one tester's comment.", "Testing only with friends who already know the game."]
+    },
+    {
+      "id": "advanced-systems-levels", "name": "Systemic and Non-linear Levels", "tier": 4, "requires": ["combat-spaces", "playtesting-iteration"], "hours": 25,
+      "summary": "Design hub spaces and open levels where multiple approaches, such as stealth, combat and traversal, all work and the systems create emergent play.",
+      "steps": ["Map multiple routes to one objective, giving each a different skill and risk profile.", "Use AI and physics systems that react to the player so the same space produces different stories.", "Gate progress with abilities or keys while keeping loops that return the player to a hub.", "Test each route separately for balance and make sure none is strictly dominant."],
+      "drills": ["Design a hub with four routes to one goal, and record which route each of 10 testers picks.", "Adjust risk and reward until no route is chosen by more than 40 percent of testers."],
+      "mastery": "A level of yours supports at least three distinct approaches and testers solve it in different ways without hints.",
+      "mistakes": ["Providing alternate routes that are secretly much easier.", "Gating with obscure keys that players miss.", "Overbuilding systems before the base loop is fun."]
+    },
+    {
+      "id": "portfolio-release", "name": "Portfolio, Release and Mentoring", "tier": 5, "requires": ["advanced-systems-levels"], "hours": 40,
+      "summary": "Ship a polished level or pack to the public, document your process and help others, the marks of a professional-level designer.",
+      "steps": ["Release a finished level as a mod, Steam Workshop map, itch.io download or hosted web build.", "Write a design breakdown covering layout diagrams, intensity charts, playtest findings and what you changed.", "Present your portfolio with a short video, annotated maps and a link to the playable level.", "Mentor a beginner or run a level design jam, giving written feedback on at least three submissions."],
+      "drills": ["Publish a level and collect at least 50 plays and 10 written comments.", "Complete a 48 hour game jam level and write a postmortem of what worked."],
+      "mastery": "You publish a polished public level with a design breakdown, and have given structured feedback to at least three other designers.",
+      "mistakes": ["Showing only screenshots with no playable build.", "Releasing without crash testing on a clean machine.", "Writing a breakdown that praises the level without showing evidence or failed ideas."]
+    }
+  ]
+}

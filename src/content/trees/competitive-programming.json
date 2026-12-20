@@ -1,0 +1,104 @@
+{
+  "hobby": "competitive-programming",
+  "nodes": [
+    {
+      "id": "fast-io-setup", "name": "Language, Templates and Fast IO", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Pick one contest language, usually C++, Java or Python, and build a template so input, output and common includes are automatic.",
+      "steps": ["Choose one language and stay with it, ideally C++ with the standard library for speed.", "Write a template with fast input such as ios::sync_with_stdio(false) and cin.tie(nullptr), typedefs and a main function.", "Solve five easy Codeforces or AtCoder problems and read the verdicts: Wrong Answer, Time Limit Exceeded and Runtime Error.", "Learn to test locally against the sample cases before every submission."],
+      "drills": ["Solve 20 easy problems rated 800 on Codeforces, reading every verdict.", "Write the template from memory three times, checking it compiles."],
+      "mastery": "You solve 20 problems rated 800 on Codeforces or the equivalent with no compile errors from your template and no time limit failures from slow IO.",
+      "mistakes": ["Using slow input like scanf in a loop of a million lines without sync off.", "Switching language every contest.", "Not testing the sample cases before submitting."]
+    },
+    {
+      "id": "complexity-analysis", "name": "Complexity and Constraints", "tier": 1, "requires": ["fast-io-setup"], "hours": 8,
+      "summary": "Read the constraints and decide which algorithms fit, because a correct answer that is too slow still fails.",
+      "steps": ["Learn Big O for loops, nested loops, sorting and recursion, and memorise the usual limit of about 10^8 simple operations per second.", "Match input sizes to complexity: n up to 10^5 needs about O(n log n), n up to 20 allows exponential.", "Estimate memory use of arrays, for example an int array of 10^7 uses about 40 MB.", "Before coding, write the expected complexity next to the problem constraints."],
+      "drills": ["For 30 problem statements, write only the target complexity from the constraints, then check editorials.", "Rewrite one O(n^2) solution to O(n log n) using sorting and a two pointer pass."],
+      "mastery": "From constraints alone you pick a feasible complexity correctly on 25 of 30 mixed problems.",
+      "mistakes": ["Ignoring constraints and writing brute force by default.", "Forgetting that the hidden constant matters for 10^8 operations.", "Using 32-bit int for sums that overflow."]
+    },
+    {
+      "id": "stl-data-structures", "name": "Standard Library and Core Structures", "tier": 1, "requires": ["fast-io-setup"], "hours": 12,
+      "summary": "Know the vector, map, set, priority queue, stack and deque inside out so you never reimplement them in a contest.",
+      "steps": ["Learn sort with custom comparators, lower_bound, upper_bound and unique on vectors.", "Use map and set for ordered data and unordered_map with a custom hash to avoid anti-hash tests.", "Use priority_queue for greedy problems and learn min-heap syntax with greater.", "Implement a stack and queue approach to bracket matching and sliding window problems."],
+      "drills": ["Solve 25 easy and medium problems tagged with sortings, data structures or implementation.", "Write a custom comparator and a min-heap from memory five times."],
+      "mastery": "You solve a typical 1000 rated Codeforces problem using the standard library in under 20 minutes.",
+      "mistakes": ["Using unordered_map without protection and getting hacked in contests.", "Erasing from a vector inside a loop and shifting indices.", "Forgetting that map operator[] creates entries."]
+    },
+    {
+      "id": "greedy-binary-search", "name": "Greedy, Sorting and Binary Search", "tier": 2, "requires": ["complexity-analysis", "stl-data-structures"], "hours": 20,
+      "summary": "Master the two most common problem patterns of early contests: greedy choices proved by exchange arguments, and binary search on the answer.",
+      "steps": ["Practise greedy by sorting and choosing the earliest deadline or smallest ending interval, then proving why it works with an exchange argument.", "Implement binary search on a sorted array carefully, deciding the invariant for lo and hi.", "Apply binary search on the answer to problems such as minimising the maximum, with a monotone check function.", "Use two pointers and prefix sums for subarray problems."],
+      "drills": ["Solve 30 problems rated 1000 to 1400 tagged greedy or binary search.", "For five greedy solutions, write a brute force and random test generator to check the claim."],
+      "mastery": "You reach Codeforces rating 1200 (Pupil) and solve at least 70 percent of Div. 2 A and B problems in contest time.",
+      "mistakes": ["Trusting a greedy that was never proven or stress tested.", "Off-by-one loops in binary search that hang forever.", "Forgetting the check function must be monotone."]
+    },
+    {
+      "id": "graph-basics", "name": "Graphs: BFS, DFS and Shortest Paths", "tier": 2, "requires": ["stl-data-structures"], "hours": 25,
+      "summary": "Represent graphs as adjacency lists and use BFS, DFS, Dijkstra and union-find on grids, trees and general graphs.",
+      "steps": ["Build adjacency lists and run BFS for unweighted shortest paths and connected components.", "Implement iterative DFS or increase stack safely, then use it for cycle detection and topological sort.", "Write Dijkstra with a priority queue and understand why negative edges break it.", "Implement a disjoint set union with path compression and union by size."],
+      "drills": ["Solve 25 problems tagged graphs rated 1200 to 1600, including grid BFS.", "Implement Dijkstra and DSU from memory three times, timing each at under 10 minutes."],
+      "mastery": "You solve a medium shortest path or components problem rated about 1600 within 30 minutes during a virtual contest.",
+      "mistakes": ["Recursion depth crashes on a 10^5 chain graph.", "Using an adjacency matrix when n is 10^5.", "Forgetting that Dijkstra needs non-negative weights."]
+    },
+    {
+      "id": "dp-fundamentals", "name": "Dynamic Programming Fundamentals", "tier": 2, "requires": ["greedy-binary-search"], "hours": 30,
+      "summary": "Define states and transitions for knapsack, longest increasing subsequence and grid problems so you can recognise when dynamic programming applies.",
+      "steps": ["For each problem, state precisely what dp[i] means in a single sentence before writing code.", "Solve classic 1D problems such as coin change, longest increasing subsequence in O(n log n) and knapsack.", "Move to 2D states, such as edit distance and grid paths, and optimise memory with rolling arrays.", "Practise top-down memoisation to find the recurrence, then convert to bottom-up."],
+      "drills": ["Solve the 25 problems of the AtCoder Educational DP Contest across three weeks.", "Write the state definition and transition for 10 problems on paper before opening code."],
+      "mastery": "You reach Codeforces rating 1400 (Specialist) and solve at least 20 of the 26 AtCoder Educational DP problems.",
+      "mistakes": ["Starting to code without a precise state meaning.", "Forgetting base cases and modulo operations.", "Using 2D memory that exceeds the limit."],
+      "resources": [{ "title": "AtCoder Educational DP Contest", "kind": "site", "by": "AtCoder" }]
+    },
+    {
+      "id": "number-theory-combinatorics", "name": "Number Theory and Combinatorics", "tier": 3, "requires": ["dp-fundamentals"], "hours": 30,
+      "summary": "Use modular arithmetic, sieves, gcd, binomial coefficients and inclusion-exclusion, which appear in a large fraction of mid-level problems.",
+      "steps": ["Implement modular exponentiation and modular inverse using Fermat's little theorem for prime 998244353 or 1e9+7.", "Build a sieve of Eratosthenes and compute prime factorisations with smallest prime factors.", "Precompute factorials and inverse factorials for fast binomial coefficients.", "Apply inclusion-exclusion and the stars and bars technique to counting problems."],
+      "drills": ["Solve 25 problems tagged math or number theory rated 1400 to 1900.", "Write modpow, sieve and nCr from memory in under 10 minutes total."],
+      "mastery": "You reach Codeforces rating 1600 (Expert) and count combinatorial structures modulo a prime reliably.",
+      "mistakes": ["Overflowing multiplication before taking the modulus.", "Forgetting the modulus when subtracting, giving negatives.", "Using floating point for exact integer problems."]
+    },
+    {
+      "id": "advanced-trees", "name": "Trees, Segment Trees and Fenwick Trees", "tier": 3, "requires": ["graph-basics", "dp-fundamentals"], "hours": 35,
+      "summary": "Answer range queries and updates in O(log n) with Fenwick and segment trees, and use tree techniques such as LCA and tree dp.",
+      "steps": ["Implement a Fenwick tree for prefix sums with point updates.", "Build a segment tree with lazy propagation for range add and range sum queries.", "Compute LCA by binary lifting and use Euler tour to flatten subtree queries.", "Practise rerooting and tree dp for problems that ask for answers per root."],
+      "drills": ["Solve 20 problems from the CSES Range Queries and Tree Algorithms sections.", "Write a lazy segment tree from scratch in under 25 minutes, twice."],
+      "mastery": "You reach Codeforces rating 1800 and solve a range-update, range-query problem with lazy propagation without debugging for more than 20 minutes.",
+      "mistakes": ["Off-by-one indexing between 0 and 1 based trees.", "Forgetting to push lazy tags before recursing.", "Allocating too small an array of 4n nodes."],
+      "resources": [{ "title": "CSES Problem Set", "kind": "site", "by": "Antti Laaksonen" }]
+    },
+    {
+      "id": "contest-strategy", "name": "Contest Strategy and Debugging", "tier": 3, "requires": ["graph-basics", "greedy-binary-search"], "hours": 25,
+      "summary": "Improve your rating by reading problems quickly, ordering them well, debugging systematically and managing the penalty clock.",
+      "steps": ["Read all problems at the start, and solve the easiest first, rather than being stuck on one.", "When you get Wrong Answer, write a brute force and a random generator and compare outputs on tiny inputs.", "Check edge cases such as n equals 1, all equal elements, and maximum values before submitting.", "Do a short upsolving session after every contest, reading editorials for problems you missed."],
+      "drills": ["Take part in 10 live Codeforces or AtCoder rounds and upsolve at least one unsolved problem each time.", "Write a stress test harness once and reuse it on five different bugs."],
+      "mastery": "Over 10 rated contests you solve at least three problems in most and gain at least 150 rating points.",
+      "mistakes": ["Submitting without testing edge cases and eating penalty.", "Staring at a bug instead of writing a brute force.", "Skipping upsolving, which is where most improvement happens."]
+    },
+    {
+      "id": "advanced-graphs-strings", "name": "Advanced Graphs and Strings", "tier": 4, "requires": ["advanced-trees", "number-theory-combinatorics"], "hours": 60,
+      "summary": "Handle strongly connected components, max flow, minimum spanning trees, hashing, KMP, Z-function and suffix structures.",
+      "steps": ["Implement Tarjan or Kosaraju for strongly connected components and use the condensation graph for dp.", "Write Dinic max flow and reduce bipartite matching and min cut problems to it.", "Implement KMP, the Z-function and polynomial hashing with a randomised base to avoid collisions.", "Learn suffix arrays or suffix automata for counting distinct substrings."],
+      "drills": ["Solve 30 problems rated 1900 to 2300 across flow, SCC and string tags.", "Write Dinic and KMP from memory in under 30 minutes combined, twice."],
+      "mastery": "You reach Codeforces rating 2000 (Candidate Master) or a comparable level on AtCoder.",
+      "mistakes": ["Hashing with a fixed base that anti-hash tests break.", "Building a flow network with wrong capacities for matching.", "Memorising code without understanding the underlying proof."]
+    },
+    {
+      "id": "olympiad-level", "name": "Olympiad and Elite Contests", "tier": 4, "requires": ["advanced-graphs-strings", "contest-strategy"], "hours": 80,
+      "summary": "Prepare for national olympiads, ICPC regionals or Google Kick Start style rounds by training with teams and harder techniques.",
+      "steps": ["Learn techniques such as divide and conquer dp, Mo's algorithm, centroid decomposition and bitmask dp over subsets.", "For ICPC, practise as a team of three with one computer, dividing problems and handing over the keyboard.", "Solve past IOI, USACO Platinum or ICPC regional problems under timed conditions.", "Read the editorial for each problem you fail and re-solve it a week later from scratch."],
+      "drills": ["Complete 20 past IOI or USACO Gold and Platinum problems under a 5 hour timer.", "Do 5 team practice contests of 5 hours with a team of three and review the communication."],
+      "mastery": "You qualify for a national olympiad final, an ICPC regional or reach Codeforces rating 2200 (Master).",
+      "mistakes": ["Only solving problems below your level for comfort.", "Not practising on one shared keyboard in team contests.", "Forgetting to rest, then performing badly in a five hour contest."]
+    },
+    {
+      "id": "problem-setting-coaching", "name": "Problem Setting and Coaching", "tier": 5, "requires": ["olympiad-level"], "hours": 100,
+      "summary": "Create original problems with proofs, tests and checkers, and coach others, completing the cycle from solver to contributor.",
+      "steps": ["Invent a problem, write a clear statement, a reference solution, a brute force and an author's proof of correctness.", "Build test sets in Polygon covering random, maximal, adversarial and edge cases, plus a checker for multiple valid answers.", "Run a testing round with at least two testers, fixing statement ambiguity and weak tests.", "Coach beginners with a curated problem ladder and review their code weekly."],
+      "drills": ["Prepare three original problems in Polygon with full test sets and testers' feedback.", "Coach two students for 10 weeks and track their rating changes."],
+      "mastery": "A problem you authored is used in a public contest or school training, and a student you coached reaches rating 1400.",
+      "mistakes": ["Weak tests that let wrong solutions pass.", "Ambiguous statements that cost solvers penalty time.", "Copying known problems without checking they are original."],
+      "resources": [{ "title": "Competitive Programmer's Handbook", "kind": "book", "by": "Antti Laaksonen" }]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "interactive-fiction",
+  "nodes": [
+    {
+      "id": "play-the-classics", "name": "Playing Interactive Fiction", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Before you write any, you play a mix of choice-based and parser-based stories to feel how each form tells a tale.",
+      "steps": ["Play a short Twine story from the IFDB or itch.io listings and note where choices change the path.", "Play a parser game such as Adventure or a beginner friendly Inform piece, typing commands like look and take lamp.", "Keep a notebook of what delighted you and what frustrated you in each game.", "Enter the annual IFComp site and read reviews to learn what players value."],
+      "drills": ["Play 5 short stories in a week, each for 20 to 30 minutes, and write 3 lines of notes on each.", "Map one parser game on paper, marking every room and exit."],
+      "mastery": "You can explain the difference between choice-based and parser-based fiction and name three works you played of each.",
+      "mistakes": ["Reading only one form of interactive fiction.", "Not taking notes on what worked.", "Giving up on parser games after the first confusing command."]
+    },
+    {
+      "id": "first-twine", "name": "Your First Twine Story", "tier": 1, "requires": ["play-the-classics"], "hours": 4,
+      "summary": "Twine lets you link passages with a few characters of markup, and you build a tiny working story in an afternoon.",
+      "steps": ["Open Twine in your browser, create a new story and make a start passage with a short scene.", "Link to a new passage by writing the destination name in double square brackets.", "Use the story map to see how passages connect, and rename passages clearly.", "Publish to a single HTML file and test it in a browser, then send it to a friend."],
+      "drills": ["Write a 10 passage story with 2 endings and play through every path.", "Rewrite the same scene three times with different link text and see which reads best."],
+      "mastery": "You publish a working Twine story with at least 10 passages and 2 endings that a friend plays to completion.",
+      "mistakes": ["Typos in link names that create broken passages.", "Writing long text walls on each page.", "Not testing every path before sharing."]
+    },
+    {
+      "id": "choice-design", "name": "Designing Meaningful Choices", "tier": 1, "requires": ["first-twine"], "hours": 5,
+      "summary": "A choice is only interesting if the options are distinct and the player can guess what they might mean.",
+      "steps": ["Write choices as verbs that hint at consequence, such as: confront her, slip away, or ask about the letter.", "Avoid fake choices where all options lead to the same text with no acknowledgement.", "Show a small reflection of the choice in the next passage, even if the paths later merge.", "Test each choice with a friend and ask what they expected to happen."],
+      "drills": ["Rewrite 10 weak choices such as left or right into specific actions with clear stakes.", "Playtest a 5 minute story with one friend and note every choice they hesitated over."],
+      "mastery": "In a playtest of your story, three of three players say their choices felt different and mattered at least once.",
+      "mistakes": ["Offering identical options in disguise.", "Hiding crucial information so choices are blind guesses.", "Punishing choices with sudden unexplained deaths."]
+    },
+    {
+      "id": "variables-state", "name": "Variables and Story State", "tier": 2, "requires": ["choice-design"], "hours": 8,
+      "summary": "Variables let the story remember what happened, so later passages can change based on what the player did or found.",
+      "steps": ["Pick a story format such as Harlowe or SugarCube and read its manual on variables.", "Set a variable such as the key being held and check it in a later passage with an if statement.", "Add a simple counter, such as trust with another character, and show different text at different values.", "Draw a state chart on paper listing every variable and where it is set and read."],
+      "drills": ["Add 3 variables to an existing story and write 6 conditional lines that depend on them.", "Debug a story by displaying all variable values on a test page and walking each route."],
+      "mastery": "You build a story with at least 4 variables that produce visibly different text on 3 separate playthroughs.",
+      "mistakes": ["Forgetting to initialise variables at the start.", "Creating too many variables to track.", "Mixing story format syntax from different versions."]
+    },
+    {
+      "id": "structure-patterns", "name": "Story Structure Patterns", "tier": 2, "requires": ["choice-design"], "hours": 8,
+      "summary": "Branching grows out of control quickly, so writers use patterns like the bottleneck, the hub and the time loop to keep it manageable.",
+      "steps": ["Sketch a bottleneck structure where branches split and then rejoin at key scenes.", "Build a hub with several rooms or topics the player can visit in any order before moving on.", "Try a gauntlet, where each choice leads to a short branch that returns to the main line.", "Draw your plan on paper or in Twine's map before writing the prose."],
+      "drills": ["Plan three different 12 passage structures for one premise and compare how much text each needs.", "Convert a fully branching sketch of 20 passages into a bottleneck plan with 12 passages."],
+      "mastery": "You deliver a 30 passage story with a clear hub and two bottlenecks that you wrote in under 10 hours.",
+      "mistakes": ["Letting every choice branch forever.", "Writing prose before planning the structure.", "Rejoining paths without acknowledging earlier choices."]
+    },
+    {
+      "id": "prose-voice", "name": "Prose and Voice for Short Passages", "tier": 2, "requires": ["first-twine"], "hours": 6,
+      "summary": "Each passage must hook the reader fast and end on a clear choice, so tight and vivid prose with a distinct voice matters.",
+      "steps": ["Write in second person present tense for immediacy, or choose first person if your story needs closeness.", "Aim for 80 to 200 words per passage and cut every line that does not move the scene.", "Use one concrete sensory detail per passage instead of a list of descriptions.", "Read each passage aloud to catch clumsy phrasing."],
+      "drills": ["Rewrite 5 passages to half their length and compare which read better.", "Write the same scene in two different narrative voices and ask a friend which they prefer."],
+      "mastery": "You write 10 consecutive passages in a consistent voice, each under 200 words, that a reader finds easy to follow.",
+      "mistakes": ["Over-describing every room.", "Switching voice between passages.", "Ending passages without a clear next action."]
+    },
+    {
+      "id": "inform-basics", "name": "Parser Games with Inform 7", "tier": 3, "requires": ["variables-state"], "hours": 14,
+      "summary": "Inform 7 lets you write a parser game in near-English rules, so you create rooms, objects and actions that respond to typed commands.",
+      "steps": ["Install Inform and work through the first chapters of Writing with Inform to build a small house with three rooms.", "Define things with kinds, properties and descriptions, such as a brass key that is a thing in the hall.", "Write rules such as instead of taking the vase when the guard is watching, say a message.", "Run the built in tests with the test command and the skein to replay your sessions."],
+      "drills": ["Build a 5 room map with 8 objects and 3 custom actions in about 3 sessions of 2 hours.", "Write 10 transcript tests that check every important command response."],
+      "mastery": "You release a small parser game with 6 rooms and 3 puzzles that a tester can finish without hints.",
+      "mistakes": ["Not handling common synonyms for objects.", "Using default error messages everywhere.", "Skipping testing of unusual commands like examine or wait."]
+    },
+    {
+      "id": "puzzles-pacing", "name": "Puzzles, Pacing and Hints", "tier": 3, "requires": ["structure-patterns", "variables-state"], "hours": 12,
+      "summary": "Good puzzles are fair, clued and satisfying, and pacing keeps the story from stalling when the player is stuck.",
+      "steps": ["Design each puzzle with a clear clue in the world, a reasonable solution and a feedback message for near misses.", "Add an in-game hint system that reveals clues in graduated steps from nudge to answer.", "Vary puzzles with story beats so the player does not face three similar locks in a row.", "Run blind playtests and record where the tester stalls for more than 5 minutes."],
+      "drills": ["Design 5 puzzles on paper, each with 3 hint levels, in about 3 hours.", "Observe 3 testers on one puzzle sequence and revise the clues after each."],
+      "mastery": "All three of your playtesters finish a 45 minute section with at most 2 hint requests each.",
+      "mistakes": ["Relying on guess-the-verb puzzles.", "Hiding essential clues in unlikely places.", "Ignoring tester frustration signs."]
+    },
+    {
+      "id": "playtest-iterate", "name": "Beta Testing and Revision", "tier": 3, "requires": ["prose-voice", "puzzles-pacing"], "hours": 12,
+      "summary": "Watching real people play shows you problems that you cannot see yourself, and iterating on feedback separates good works from rough drafts.",
+      "steps": ["Recruit at least five testers and ask them to send transcripts or record their first playthrough.", "Collect feedback in a spreadsheet, tagging bugs, confusing prose and pacing issues.", "Fix bugs first, then prose, then structure, and re-test after each wave.", "Thank testers in your credits and offer them a final copy."],
+      "drills": ["Run a test round with 5 players and group their comments into 3 categories.", "Make a revision pass that fixes the top 10 issues and re-test with 2 new players."],
+      "mastery": "Your final build gets no crash or dead-end reports from five fresh testers.",
+      "mistakes": ["Defending your work to testers.", "Testing only with friends who already know the story.", "Making changes without retesting."]
+    },
+    {
+      "id": "advanced-systems", "name": "Advanced Systems and Tools", "tier": 4, "requires": ["inform-basics", "playtest-iterate"], "hours": 20,
+      "summary": "Expert authors build custom systems such as conversation menus, simulated characters, quality-based narrative and use tools like Ink, ChoiceScript or TADS.",
+      "steps": ["Learn a second system such as Ink and write a short story that uses its knots, stitches and variables.", "Build a conversation system where topics unlock based on what the player knows.", "Model an NPC with moods and goals so their reactions vary across playthroughs.", "Use source control such as git to manage versions and write code comments for your future self."],
+      "drills": ["Build a 15 topic conversation tree with unlock conditions across 2 weeks of evenings.", "Port one existing story from Twine to Ink to compare workflows."],
+      "mastery": "You ship a 20,000 word story using a custom system, such as quality-based state or a conversation engine, with no known bugs.",
+      "mistakes": ["Building complex tools before the story needs them.", "Skipping version control.", "Letting systems overshadow the writing."]
+    },
+    {
+      "id": "release-compete", "name": "Releasing and Entering Competitions", "tier": 4, "requires": ["playtest-iterate"], "hours": 14,
+      "summary": "Publishing on itch.io and the IFDB and entering events like IFComp or Spring Thing gets real readers and honest reviews.",
+      "steps": ["Read the rules of IFComp or a jam, including word limits, licences and the entry deadline.", "Prepare a cover image, blurb, content warnings and clear play instructions.", "Release on itch.io and list on the IFDB with a proper description and tags.", "Respond graciously to reviews and note lessons for your next work."],
+      "drills": ["Write 3 different blurbs of under 80 words and choose the best after feedback from 3 readers.", "Enter a 2 week jam with a small story and submit before the deadline."],
+      "mastery": "You release a polished work in an official competition with content warnings, a cover and at least 10 public reviews or ratings.",
+      "mistakes": ["Missing the content warning step.", "Submitting without final testing.", "Taking harsh reviews personally."]
+    },
+    {
+      "id": "original-longform", "name": "Original Long-form Work", "tier": 5, "requires": ["advanced-systems", "release-compete"], "hours": 60,
+      "summary": "Mastery is a substantial original work, with a distinctive form and theme, and often a contribution back to the community.",
+      "steps": ["Outline a novella length piece of 40,000 words or more with a clear theme that only the interactive form can express.", "Draft in stages, locking structure first, then prose, and then polishing in several passes.", "Seek a developmental edit from an experienced author and plan for at least three test rounds.", "Share your tools or write a postmortem so others can learn from your techniques."],
+      "drills": ["Write 500 words a day for 60 days toward the long draft.", "Write a 1,500 word postmortem on your design choices and publish it."],
+      "mastery": "You finish and release a 40,000 word interactive work that gets reviews from respected community reviewers and places in a major event.",
+      "mistakes": ["Starting without a finished outline.", "Never finishing because of endless polishing.", "Ignoring the need for editing."]
+    }
+  ]
+}

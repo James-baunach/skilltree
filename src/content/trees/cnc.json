@@ -1,0 +1,101 @@
+{
+  "hobby": "cnc",
+  "nodes": [
+    {
+      "id": "cnc-safety", "name": "Machine Safety and Anatomy", "tier": 1, "requires": [], "hours": 3,
+      "summary": "A CNC router is a powerful, fast machine. Learn its parts and the safety habits that keep your hands and eyes intact.",
+      "steps": ["Identify the gantry, spindle, collet, bed, limit switches and the emergency stop on your machine.", "Wear safety glasses and hearing protection, tie back loose hair and sleeves, and never wear gloves near the spindle.", "Locate the emergency stop and test it, and keep your hand near it on every run.", "Use dust extraction and a dust mask when cutting MDF or hardwood."],
+      "drills": ["Do a 10 point pre-run checklist before each of your first 5 jobs.", "Practise hitting the e-stop during an air cut."],
+      "mastery": "You can run a pre-flight safety check from memory and say what each machine part does.",
+      "mistakes": ["Reaching near a spinning bit to clear chips.", "Walking away from a running job.", "Wearing gloves or loose sleeves near the spindle."]
+    },
+    {
+      "id": "cad-basics", "name": "2D and 3D Design Basics", "tier": 1, "requires": ["cnc-safety"], "hours": 8,
+      "summary": "CNC starts with a drawing. Learn to model simple parts accurately in CAD software.",
+      "steps": ["Pick a beginner tool such as Fusion 360, Onshape or Inkscape for 2D, and learn sketches and dimensions.", "Draw a 100 by 60 mm plate with 4 corner holes and a rounded edge, fully dimensioned.", "Set your units to millimetres or inches and keep them consistent.", "Export it as DXF, SVG or STEP for CAM."],
+      "drills": ["Draw 5 simple parts with exact dimensions and check them against a ruler.", "Design a coaster set and an organiser tray."],
+      "mastery": "You can model a simple part with correct dimensions and export it in a format ready for CAM.",
+      "mistakes": ["Mixing millimetres and inches.", "Drawing open or duplicated lines that confuse CAM.", "Ignoring the diameter of your cutter when designing small internal corners."]
+    },
+    {
+      "id": "tools-and-materials", "name": "Bits, Feeds and Speeds", "tier": 1, "requires": ["cnc-safety"], "hours": 5,
+      "summary": "Choosing the right bit and cutting speed is the difference between a clean cut and a broken tool.",
+      "steps": ["Learn bit types: upcut, downcut, compression, ball nose and V-bit, and what each does to the edge.", "Use a feeds and speeds calculator with chip load per tooth, flutes, and spindle RPM to get a feed rate.", "Start with a 6 mm two flute upcut in plywood at a conservative chip load.", "Listen and look: a screaming sound or burnt smell means speed or feed is wrong."],
+      "drills": ["Cut 5 test slots at different feed rates and compare edge quality.", "Make a chart of your own good settings for 3 materials."],
+      "mastery": "You can pick a bit and calculate a safe feed and speed for plywood, MDF and softwood, and justify each choice.",
+      "mistakes": ["Feeding too slowly, which burns the bit and wood.", "Using a dull bit.", "Taking too deep a cut in one pass."]
+    },
+    {
+      "id": "workholding-zeroing", "name": "Workholding and Zeroing", "tier": 2, "requires": ["tools-and-materials", "cad-basics"], "hours": 6,
+      "summary": "A piece that moves mid-cut ruins the job and can be dangerous. Hold work firmly and set your zero point accurately.",
+      "steps": ["Clamp the material with clamps placed outside the toolpath, or use a spoilboard with screws or double-sided tape.", "Set X and Y zero at a corner, then set Z zero using a touch probe or paper method on the surface of the stock.", "Check that clamps clear the gantry by running the outline in the air first.", "Measure stock thickness with callipers and record it."],
+      "drills": ["Set zero on 10 pieces and verify each with an air run.", "Cut a test square and measure it against the programmed size."],
+      "mastery": "You can secure and zero a workpiece so the finished cut is within 0.2 mm of the programmed size.",
+      "mistakes": ["Placing a clamp where the bit will hit it.", "Setting Z zero on a warped surface.", "Using weak tape on large pieces."]
+    },
+    {
+      "id": "cam-toolpaths", "name": "CAM and Basic Toolpaths", "tier": 2, "requires": ["workholding-zeroing"], "hours": 10, "partyTrick": 30,
+      "summary": "CAM turns your drawing into the instructions (G-code) the machine follows. Learn profile, pocket and drill operations.",
+      "steps": ["Import your design into CAM such as Fusion 360, Vectric or Carbide Create, and set stock size and zero.", "Create a pocket, a profile cut outside the line, and a drilling operation, choosing the correct tool for each.", "Set depth per pass to no more than half the bit diameter, and add tabs to hold parts in place.", "Simulate the job and read the preview closely before posting G-code."],
+      "drills": ["Make a 3 operation job (pocket, drill, profile) and simulate it.", "Cut a name sign in plywood and check against the drawing."],
+      "mastery": "You can take a design from CAD to CAM to a clean cut part with correct inside and outside profiles and tabs.",
+      "mistakes": ["Cutting a profile on the wrong side of the line.", "No tabs, so the part flies free.", "Not simulating the toolpath before running it."]
+    },
+    {
+      "id": "first-cuts-wood", "name": "Running Your First Jobs", "tier": 2, "requires": ["cam-toolpaths"], "hours": 8,
+      "summary": "Time to cut real parts. Learn how to run a job, watch it and tune it on the fly.",
+      "steps": ["Load the G-code in your controller, air-cut the job a few millimetres above the surface to check the path.", "Run for real with your hand near the stop, watching the first 2 minutes for chatter or burning.", "Use the feed override to adjust up or down by 10 percent and listen for the best sound.", "Vacuum chips and inspect the part and bit afterwards."],
+      "drills": ["Cut 5 parts in plywood and rate each one for edge quality.", "Make the same part with 2 different bits and compare."],
+      "mastery": "You can run a job start to finish and produce a part with clean edges and no burning in plywood.",
+      "mistakes": ["Skipping the air cut.", "Leaving the machine running unattended.", "Ignoring chatter that signals a loose workpiece."]
+    },
+    {
+      "id": "advanced-2-5d", "name": "V-Carving, Inlays and Joinery", "tier": 3, "requires": ["first-cuts-wood"], "hours": 14, "partyTrick": 45,
+      "summary": "Go beyond plain pockets with V-carved lettering, inlays and precise joints that fit together.",
+      "steps": ["V-carve text with a 60 or 90 degree V-bit, setting flat depth and max depth in your CAM.", "Make a pocket and plug inlay with a tiny gap tolerance, then press-fit using glue.", "Cut finger joints and dados with a clearance of 0.1 to 0.2 mm tuned to your material.", "Test-fit parts before cutting the full project."],
+      "drills": ["Cut an inlay and adjust the fit until plug and pocket press together.", "Make a box with finger joints that fit by hand."],
+      "mastery": "You can cut a V-carved sign and a box with joints that fit snugly without gaps greater than 0.2 mm.",
+      "mistakes": ["Using a dull V-bit that tears the wood.", "Forgetting to compensate for the cutter radius.", "Not testing the joint tolerances on scrap."]
+    },
+    {
+      "id": "3d-carving", "name": "3D Surfacing and Finishing", "tier": 3, "requires": ["advanced-2-5d"], "hours": 14,
+      "summary": "Carve sculpted shapes with roughing and finishing passes using ball nose bits.",
+      "steps": ["Model or import a 3D relief, then set a roughing pass with a flat end mill leaving 0.5 mm stock.", "Add a finishing pass with a ball nose bit and a stepover of 5 to 10 percent of its diameter.", "Estimate run time first, which can be hours for fine detail.", "Sand and finish the carved surface, starting at 120 grit."],
+      "drills": ["Carve a small relief with 2 different stepovers and compare the surface.", "Time and log your roughing and finishing passes."],
+      "mastery": "You can carve a 3D relief with a smooth finishing pass needing only light sanding.",
+      "mistakes": ["Choosing too large a stepover, leaving ridges.", "Skipping the roughing pass.", "Stock too small for the model."]
+    },
+    {
+      "id": "plastics-aluminium", "name": "Cutting Plastics and Aluminium", "tier": 4, "requires": ["3d-carving", "tools-and-materials"], "hours": 16,
+      "summary": "Harder materials need slower, more careful cuts with specialist bits, cooling and chip clearing.",
+      "steps": ["Use a single-flute bit made for plastics or aluminium, with a high RPM and light chip load.", "Apply mist coolant or lubricant such as a cutting fluid spray to stop chips welding to the bit on aluminium.", "Use small depths per pass and clamp the stock with extra rigidity.", "Wear eye protection, as hot chips fly further, and handle sharp aluminium edges with care."],
+      "drills": ["Cut 3 aluminium plates and examine the edge for chip welding.", "Make an acrylic part with a clean, unmelted edge."],
+      "mastery": "You can cut acrylic without melting and aluminium plate with a clean finish and no broken bits.",
+      "mistakes": ["Running aluminium dry.", "Taking a heavy cut that snaps a small bit.", "Failing to clear chips, causing recutting."]
+    },
+    {
+      "id": "fixtures-and-tolerance", "name": "Fixturing, Two-Sided Jobs and Tolerance", "tier": 4, "requires": ["plastics-aluminium"], "hours": 16,
+      "summary": "Precise parts often need two-sided machining, custom fixtures and calibration for tolerances of 0.1 mm.",
+      "steps": ["Add alignment pins or dowel holes so a part can be flipped and re-registered.", "Machine a fixture or soft jaws that hold odd-shaped parts safely.", "Calibrate steps per mm and square the gantry, then measure test cuts with callipers.", "Compensate for bit deflection and tool wear in your CAM."],
+      "drills": ["Make a two-sided part that aligns within 0.1 mm.", "Cut 10 identical parts and measure the variation."],
+      "mastery": "You can produce a two-sided part with front and back features aligned within 0.1 mm and repeat it 10 times.",
+      "mistakes": ["Assuming machine accuracy without measuring.", "Fixtures that block the bit path.", "Ignoring tool wear on long runs."]
+    },
+    {
+      "id": "machine-maintenance", "name": "Maintenance, Upgrades and Troubleshooting", "tier": 4, "requires": ["fixtures-and-tolerance"], "hours": 12,
+      "summary": "A well-kept machine cuts well. Know how to maintain, tune and fix your router.",
+      "steps": ["Clean and lubricate rails and lead screws on a schedule, and check belts and coupler screws for looseness.", "Square the gantry and check backlash with a dial indicator.", "Diagnose lost steps, chatter and stalled motors by checking wiring, current settings and feed rates.", "Switch off and unplug before touching the electronics, and keep the spindle's mains wiring covered."],
+      "drills": ["Run a monthly maintenance routine and log the results.", "Fix a planted fault such as a loose coupler."],
+      "mastery": "You can run a full maintenance routine and diagnose a lost-steps fault in under 30 minutes.",
+      "mistakes": ["Greasing dust-caked rails.", "Working on wiring with the machine powered.", "Ignoring unusual noises."]
+    },
+    {
+      "id": "production-and-business", "name": "Small Production and Teaching", "tier": 5, "requires": ["machine-maintenance", "fixtures-and-tolerance"], "hours": 40,
+      "summary": "At the top level you design products, produce small batches reliably and teach others to use CNC safely.",
+      "steps": ["Design a product with CAD, nest parts to reduce material waste, and cut a batch of 20.", "Measure and log quality, reject rate and cycle time for each batch.", "Price work including material, machine time, bit wear and finishing.", "Lead a safety induction and teach a beginner to complete a first job."],
+      "drills": ["Produce a batch of 20 identical parts with fewer than 2 rejects.", "Teach 3 beginners to cut a sign safely."],
+      "mastery": "You can produce a batch of 20 parts to tolerance, price it and train a beginner to run the machine safely.",
+      "mistakes": ["Underpricing and ignoring bit wear.", "Skipping an induction for new users.", "Leaving the dust extractor off on long runs."]
+    }
+  ]
+}

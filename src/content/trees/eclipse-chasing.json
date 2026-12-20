@@ -1,0 +1,101 @@
+{
+  "hobby": "eclipse-chasing",
+  "nodes": [
+    {
+      "id": "eclipse-types", "name": "Types of Solar Eclipse", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Total, annular, partial and hybrid eclipses look very different, and only totality is safe to view without a filter for a short time.",
+      "steps": ["Learn that a total eclipse needs the Moon to fully cover the Sun, which only happens inside a narrow path of totality.", "Learn that an annular eclipse leaves a bright ring of sunlight, so it needs a filter from start to finish.", "Read the four contacts: C1 partial begins, C2 totality starts, C3 totality ends, C4 partial ends.", "Compare the durations: totality ranges from seconds to a maximum near 7.5 minutes."],
+      "drills": ["Draw a diagram of the four contacts and label what you will see at each.", "Look up three upcoming eclipses and note the type and maximum duration for each."],
+      "mastery": "You can explain the difference between total, annular, partial and hybrid eclipses and say which stages are safe to view unfiltered.",
+      "mistakes": ["Assuming an annular eclipse is safe to view without a filter.", "Confusing the partial eclipse seen far from the path with a total one.", "Thinking totality lasts many minutes everywhere in the path."]
+    },
+    {
+      "id": "eye-safety", "name": "Eclipse Eye Safety", "tier": 1, "requires": ["eclipse-types"], "hours": 2,
+      "summary": "Looking at the Sun can burn your retina in seconds and without pain. Safe viewing habits are the most important skill of the hobby.",
+      "steps": ["Buy glasses or viewers marked ISO 12312-2, from a reputable vendor listed by the American Astronomical Society.", "Inspect them for scratches or holes by holding them up to a bright light, and discard damaged ones.", "Wear them for every partial stage, and remove them only during the full duration of totality.", "Put them back on the instant the first bright bead of sunlight returns."],
+      "drills": ["Practise putting on and taking off your glasses without looking at the Sun, ten times.", "Make a pinhole projector from a card and watch the crescent on the ground."],
+      "mastery": "You can verify your glasses meet ISO 12312-2 and brief a group on exactly when to wear and remove them.",
+      "mistakes": ["Using regular sunglasses, which do not block enough light.", "Looking at the Sun through a camera, binoculars or telescope without a proper filter.", "Taking glasses off too early at the end of totality when the diamond ring flashes."]
+    },
+    {
+      "id": "eclipse-research", "name": "Finding and Researching an Eclipse", "tier": 1, "requires": ["eclipse-types"], "hours": 4,
+      "summary": "Good research tells you where the path falls, how long totality lasts and how likely clear skies are, so you can choose the best site.",
+      "steps": ["Use eclipse path maps, such as those from NASA or Xavier Jubier, to see the centre line and duration at a location.", "Check climatology for cloud cover at your target dates, using satellite records for several years.", "Compare a site close to the centre line with one at the edge, and note duration differences.", "List a primary site and two backup sites, in different weather zones."],
+      "drills": ["Pick one upcoming total eclipse and draw up a table of three sites with duration, cloud odds and travel time.", "Find the exact times for C1 to C4 at your primary site, in local time."],
+      "mastery": "You can choose an eclipse site with a written comparison of duration, cloud climatology and access, and name two backup locations.",
+      "mistakes": ["Choosing a site only by the longest totality, ignoring local cloud odds.", "Relying on a single forecast days away.", "Booking too late, when hotels and rentals near the path sell out months ahead."]
+    },
+    {
+      "id": "trip-planning", "name": "Trip Planning and Logistics", "tier": 2, "requires": ["eclipse-research", "eye-safety"], "hours": 6,
+      "summary": "Eclipse day brings huge crowds and traffic. Planning lodging, routes and food in advance keeps the trip from falling apart.",
+      "steps": ["Book lodging and transport early, ideally 6 to 12 months ahead, and choose refundable options.", "Plan to arrive a day or two early to scout your viewing spot and allow for delays.", "Pack water, food, sun protection, a chair, a charged phone and a paper map in case of poor signal.", "Choose a viewing spot with a clear view of the sun's position and away from roads and crowds."],
+      "drills": ["Write a day-by-day schedule for the eclipse weekend, with travel times padded by 50 percent.", "Scout a viewing site in daylight and check horizon obstructions with a compass app."],
+      "mastery": "You can produce a full eclipse trip plan with lodging, routes, a primary and backup viewing site, and a contingency for cloud.",
+      "mistakes": ["Driving on eclipse day without a buffer, and being stuck in traffic during totality.", "Choosing a spot with trees or buildings blocking the Sun's elevation.", "Running low on fuel, water or phone battery in a crowded rural area."]
+    },
+    {
+      "id": "partial-phase-viewing", "name": "Observing the Partial Phases", "tier": 2, "requires": ["eye-safety"], "hours": 4,
+      "summary": "The hour of partial phases before totality is full of subtle effects, from crescent shadows under trees to a changing quality of light.",
+      "steps": ["Watch the Moon take its first bite out of the Sun through your glasses at C1.", "Look for crescent-shaped dapples of light under leaves and through a colander as a pinhole projector.", "Notice the temperature drop and the sharpening of shadows as the Sun becomes thin.", "Use a thermometer and a notebook to record temperature and light changes every 10 minutes."],
+      "drills": ["Observe a partial solar event with a pinhole projector and log the time the crescent is half covered.", "Record the temperature every 10 minutes for the whole of one partial phase."],
+      "mastery": "You can safely observe and describe a full partial phase, including at least three physical changes in light, temperature and shadows.",
+      "mistakes": ["Lowering glasses early because the Sun looks dim, when it is still harmful.", "Staring at the Sun and missing the sky and landscape changes.", "Not writing anything down, then forgetting the sequence."]
+    },
+    {
+      "id": "totality-experience", "name": "Experiencing Totality", "tier": 2, "requires": ["partial-phase-viewing", "trip-planning"], "hours": 3,
+      "summary": "Totality is brief and astonishing, so a rehearsed plan lets you take it in without fumbling. You see the corona, Baily's beads and prominences.",
+      "steps": ["As C2 approaches, watch the shadow bands and the final bead of sunlight, then remove glasses only once the Sun is fully covered.", "Look for the corona's streamers, pink prominences at the limb and bright planets in the dark sky.", "Time yourself with a countdown so you know when to put glasses back on before C3.", "Spend most of totality just looking rather than operating a camera."],
+      "drills": ["Rehearse the full routine in your yard using a recorded countdown, from C2 to C3.", "Practise naming 5 features visible during totality from a photo and spotting each quickly."],
+      "mastery": "You can run your own totality script, removing and replacing glasses on time, and report what you saw in the corona and the sky.",
+      "mistakes": ["Spending the entire totality fiddling with camera settings.", "Forgetting to put glasses back on before the first sunlight returns.", "Not checking whether your location is truly inside the path of totality."]
+    },
+    {
+      "id": "eclipse-photography", "name": "Eclipse Photography Basics", "tier": 3, "requires": ["totality-experience"], "hours": 12,
+      "summary": "Photographing an eclipse needs a filter for partial phases and carefully bracketed exposures for the corona. Practice beforehand is essential.",
+      "steps": ["Fit a certified solar filter to the front of your lens or telescope for all partial phases, and remove it only during totality.", "Practise on the full Moon and the Sun to find focus, using a tripod and remote release.", "Bracket totality exposures from 1/1000 to 1 second at ISO 200 to capture prominences through outer corona.", "Create a printed script of exposures with times so you don't think during totality."],
+      "drills": ["Photograph the Sun with a filter on three days and tune focus and exposure in each.", "Run a full dry-run of your bracketing sequence in under 2 minutes, twice."],
+      "mastery": "You can capture a sharp filtered partial phase image and execute a rehearsed bracketing script covering at least 10 exposures during a practice run.",
+      "mistakes": ["Pointing an unfiltered camera at the partial Sun, which can damage sensor and eyes.", "Taking only one exposure and losing the faint outer corona or the bright prominences.", "Trying new equipment for the first time on eclipse day."]
+    },
+    {
+      "id": "weather-strategy", "name": "Weather Forecasting and Mobility", "tier": 3, "requires": ["trip-planning"], "hours": 10,
+      "summary": "Clouds are the greatest enemy of the eclipse chaser. Reading models and staying mobile lets you relocate to clear sky on the day itself.",
+      "steps": ["Learn to read satellite loops, cloud cover forecasts and models such as the GFS and ECMWF for the 3 days before.", "Identify the cloud layers, such as high cirrus versus low stratus, and which will block totality.", "Decide a cut-off time for moving, and pre-plan roads that let you shift 100 km along the path.", "Keep fuel high, maps downloaded, and a co-driver or tablet for live forecasts."],
+      "drills": ["Compare model forecasts with actual satellite imagery for 5 days and note which model verified best.", "Plan two alternate routes from your primary site, with drive times at 1 hour and 2 hours."],
+      "mastery": "You can produce a go-or-move decision from model and satellite data at 24 and 6 hours before totality, and back it up with a pre-planned route.",
+      "mistakes": ["Staying put out of loyalty to the original site when clear sky is an hour away.", "Moving at the last minute onto crowded roads and missing totality.", "Trusting a single weather app instead of looking at models and satellites."]
+    },
+    {
+      "id": "shadow-bands-and-sky", "name": "Shadow Bands and Sky Effects", "tier": 3, "requires": ["totality-experience"], "hours": 6,
+      "summary": "Just before and after totality, faint wavy shadow bands race across light surfaces, and the horizon glows with a 360 degree sunset. They are easy to miss without preparation.",
+      "steps": ["Lay a white sheet or light-coloured board flat on the ground about 10 minutes before C2 to catch shadow bands.", "Watch the sheet 1 to 2 minutes before and after totality, where bands move a few metres per second.", "Face away from the Sun during totality to look at the orange horizon glow and any visible planets.", "Note the time of each effect from a phone clock, and photograph the sheet with a video clip."],
+      "drills": ["Rehearse laying out the sheet and starting a video clip in under 60 seconds, 5 times.", "Practise locating Venus and Jupiter with a planetarium app so you can find them in a dark daytime sky."],
+      "mastery": "You can set up a shadow band recorder in under a minute and report the direction and speed of bands plus at least two sky effects.",
+      "mistakes": ["Setting up the sheet so late that you miss the bands before C2.", "Looking only at the Sun and missing the horizon glow and planets.", "Using a glossy surface that reflects light instead of showing the bands."]
+    },
+    {
+      "id": "international-expedition", "name": "International Expedition Planning", "tier": 4, "requires": ["weather-strategy", "totality-experience"], "hours": 25,
+      "summary": "Many eclipses fall over oceans or remote countries, so chasing them means managing visas, health, insurance and tour options safely.",
+      "steps": ["Check passport validity, visa rules and any vaccination or malaria advice for the destination well in advance.", "Decide between an organised eclipse tour with a leader and an independent trip, comparing risk and cost.", "Buy travel insurance that covers cancellation, medical evacuation and trip interruption.", "Prepare local backup: spare glasses, offline maps, local SIM and emergency contacts."],
+      "drills": ["Build a complete budget and risk checklist for a hypothetical eclipse in a country you have not visited.", "Plan a 7 day itinerary with a contingency day and two alternate sites."],
+      "mastery": "You can plan a full overseas eclipse expedition with documented visa, health, insurance and weather contingencies, and a detailed budget.",
+      "mistakes": ["Skipping insurance and then facing a large unplanned cost.", "Underestimating remote-travel risks such as road quality, fuel and local security.", "Relying on a single flight with no slack in the schedule."]
+    },
+    {
+      "id": "corona-imaging", "name": "Advanced Corona Imaging", "tier": 4, "requires": ["eclipse-photography"], "hours": 30,
+      "summary": "Combining many exposures reveals the corona's fine structure out to several solar radii, which the eye cannot see. It is the technical peak of eclipse photography.",
+      "steps": ["Use a tracking mount polar aligned precisely, with a telescope of 400 to 800 mm focal length.", "Capture a sequence of 15 to 20 exposures covering a 12 stop range, from prominences to the outer corona.", "Align and combine the frames with HDR or radial gradient processing in software such as PixInsight or Photoshop.", "Use a radial filter to compress contrast and reveal streamers, plumes and helmet shapes."],
+      "drills": ["Practise polar alignment and tracking for 30 minutes on a clear night, aiming for under 1 arcminute drift.", "Combine a test sequence of 12 exposures of the Moon to rehearse the stacking workflow."],
+      "mastery": "You can produce a processed corona image showing structure at 2 solar radii or beyond, from a single totality's data.",
+      "mistakes": ["Over-processing the corona so it looks artificial and loses real structure.", "Poor polar alignment causing trailed stars and blurred detail.", "Not checking focus on a bright star before the eclipse."]
+    },
+    {
+      "id": "eclipse-citizen-science", "name": "Citizen Science and Outreach", "tier": 5, "requires": ["corona-imaging", "international-expedition"], "hours": 40,
+      "summary": "Experienced chasers share what they know, contribute to research and help communities watch eclipses safely, turning a hobby into a lasting contribution.",
+      "steps": ["Join a citizen science project such as the Citizen CATE or Eclipse Megamovie style programs and follow their capture protocols.", "Record precise timing and position data with a GPS clock for contact times and shadow band observations.", "Run a safe public viewing event with certified glasses and a short briefing on how to watch.", "Write up your observations and share images with a local club or an eclipse-chasing forum."],
+      "drills": ["Run a 30 minute safety briefing for a group of 20 people, covering glasses, timing and a Q and A.", "Log contact times at your site to within 1 second, using a GPS-synchronised clock."],
+      "mastery": "You can contribute timed data to a science programme and lead a public eclipse event with safe viewing for at least 20 people.",
+      "mistakes": ["Handing out uncertified glasses at a public event, which risks eye injury.", "Recording contact times with an unsynchronised clock, which makes the data unusable.", "Overpromising what you can offer and neglecting to follow the project's protocol."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "reverse-engineering",
+  "nodes": [
+    {
+      "id": "legal-ethics-and-lab", "name": "Legal Ground Rules and a Safe Lab", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Before opening any binary, know what is lawful and build a disposable environment so unknown code cannot harm your real machine.",
+      "steps": ["Read the licence terms and the law in your country on interoperability, DMCA-style anti-circumvention and security research exemptions.", "Install VirtualBox or VMware and create a clean Linux or Windows virtual machine, then snapshot it before running anything unknown.", "Disable shared folders and clipboard sharing for the malware or crackme VM, and use host-only networking.", "Start with legal targets only: your own code, open crackmes from sites like crackmes.one, and devices you own."],
+      "drills": ["Restore your VM snapshot 3 times and confirm the system returns to a clean state each time.", "Write a one-page personal rules list covering what you will and will not analyse."],
+      "mastery": "You can show a snapshot-ready isolated VM with no shared folders, and explain in your own words which targets are legal for you to analyse.",
+      "mistakes": ["Running unknown executables on your main machine.", "Assuming personal use makes circumventing protection legal.", "Leaving the VM on bridged networking."]
+    },
+    {
+      "id": "c-and-memory-fundamentals", "name": "C, Memory and the Stack", "tier": 1, "requires": [], "hours": 20,
+      "summary": "To read compiled code you must know how it was made. Learn C pointers, structs, arrays, and how the stack and heap hold data.",
+      "steps": ["Write small C programs with pointers, arrays, structs and function calls, and compile them with gcc using -O0 and -g flags.", "Print variable addresses and sizes to see how locals sit on the stack and how malloc places data on the heap.", "Learn how a function call pushes a return address and saved base pointer, and draw the stack frame on paper.", "Debug your programs in gdb, setting breakpoints and examining memory with x/16xb and info registers."],
+      "drills": ["Write 10 tiny programs, each exercising one concept, and draw the stack layout for 5 of them.", "Use gdb to read the value of every local variable from raw memory in 3 programs."],
+      "mastery": "You can draw the exact stack frame for a C function with three locals and two arguments, and confirm it in gdb.",
+      "mistakes": ["Compiling with optimisation on before understanding the plain output.", "Mixing up bytes, words and addresses when reading memory.", "Ignoring endianness when reading multi-byte values."]
+    },
+    {
+      "id": "assembly-x86-basics", "name": "x86-64 Assembly Basics", "tier": 1, "requires": ["c-and-memory-fundamentals"], "hours": 25,
+      "summary": "Read the assembly your compiler produces: registers, mov, lea, arithmetic, jumps, compares and the standard calling conventions.",
+      "steps": ["Learn the general purpose registers rax to r15, the flags register and how cmp and test set flags for conditional jumps.", "Compile small C functions to assembly with gcc -S -masm=intel, and annotate each line in your own comments.", "Memorise the System V and Microsoft x64 calling conventions: which registers carry the first arguments and the return value.", "Hand-translate simple loops and if statements into assembly and then compare with compiler output."],
+      "drills": ["Annotate 15 compiled functions line by line, then recompile and check your guesses.", "Write a function in assembly that sums an array and call it from C."],
+      "mastery": "You can read a 30-line unoptimised function in assembly and write the equivalent C within 10 minutes with no references.",
+      "mistakes": ["Mixing Intel and AT&T operand order.", "Forgetting lea is address arithmetic and not a memory load.", "Ignoring which flags an instruction changes."]
+    },
+    {
+      "id": "static-analysis-ghidra", "name": "Static Analysis with Ghidra", "tier": 2, "requires": ["assembly-x86-basics", "legal-ethics-and-lab"], "hours": 20,
+      "summary": "Load a binary into Ghidra, let it analyse, then navigate functions, strings, cross-references and decompiler output to understand what a program does.",
+      "steps": ["Install Ghidra and a JDK, create a project, import an ELF or PE crackme, and accept the default analysers.", "Use the Symbol Tree, Defined Strings and cross-references (X) to jump from a message like 'Wrong password' back to the check.", "Rename functions and variables, retype arguments and add comments in the decompiler so the pseudo-C reads cleanly.", "Compare the decompiler output with the disassembly to find where it is wrong or misleading."],
+      "drills": ["Solve 5 beginner crackmes using static analysis only and write a short note for each.", "Take one function and annotate it until a stranger could follow the logic."],
+      "mastery": "You can open an unknown 50-function binary and, within 60 minutes, identify the password check and explain how it validates input.",
+      "mistakes": ["Trusting decompiler output as ground truth.", "Never renaming symbols and keeping everything as FUN_00401000.", "Reading every function instead of following strings and imports."]
+    },
+    {
+      "id": "dynamic-analysis-debugging", "name": "Dynamic Analysis and Debuggers", "tier": 2, "requires": ["static-analysis-ghidra"], "hours": 20,
+      "summary": "Watch a program run: set breakpoints, step through code, inspect registers and memory, and patch values live to confirm what you read statically.",
+      "steps": ["Learn gdb with pwndbg or GEF, and on Windows x64dbg: breakpoints, stepping into and over, watch points and register views.", "Set a breakpoint on a comparison from your static analysis and read the expected value straight from memory.", "Trace system calls with strace or ltrace on Linux and API calls with API Monitor or Process Monitor on Windows.", "Patch a conditional jump or a register value to alter flow, and record each change you made."],
+      "drills": ["Solve 5 crackmes by extracting the correct input from memory at a breakpoint.", "Trace the files and network calls of 3 small known programs and list them."],
+      "mastery": "You can combine static and dynamic analysis to recover a hidden key or flag from a crackme you have never seen, in under 45 minutes.",
+      "mistakes": ["Running samples with network access on.", "Stepping instruction by instruction through library code.", "Forgetting to note original bytes before patching."]
+    },
+    {
+      "id": "file-formats-and-structures", "name": "File Formats and Data Structures", "tier": 2, "requires": ["static-analysis-ghidra"], "hours": 15,
+      "summary": "Binaries and data files have structure: ELF and PE headers, sections, imports, and custom formats you will dissect with a hex editor.",
+      "steps": ["Parse ELF and PE headers by hand with a hex editor such as ImHex and confirm your reading with readelf or PE-bear.", "Learn sections, the import address table, relocations and entry points, and why packers modify them.", "Reverse a small custom file format, such as a game save, by changing single bytes and observing effects.", "Write a Python parser using the struct module and test it on several samples."],
+      "drills": ["Document the layout of 3 unknown file formats in a table of offset, size and meaning.", "Write a parser that extracts all strings and imports from a PE file without a library."],
+      "mastery": "You can reverse engineer an undocumented file format from samples and write a parser that reads 10 out of 10 test files correctly.",
+      "mistakes": ["Assuming fixed field sizes without checking endianness.", "Editing one byte at a time without a backup.", "Ignoring checksums that make edits fail."]
+    },
+    {
+      "id": "common-patterns-and-crypto", "name": "Recognising Compiler Patterns and Crypto", "tier": 3, "requires": ["dynamic-analysis-debugging", "file-formats-and-structures"], "hours": 25,
+      "summary": "Spot switch tables, vtables, string handling, optimisation artefacts and well-known cryptographic constants quickly.",
+      "steps": ["Identify jump tables, C++ virtual tables, inlined memcpy, loop unrolling and tail calls in optimised output across O1 to O3.", "Learn common constants such as the AES S-box, SHA-256 initial values and CRC tables, and use Ghidra's FindCrypt style scripts.", "Reverse a simple XOR or RC4 string obfuscation, then write a small script to decode all strings automatically.", "Use FLIRT signatures or Ghidra's function ID database to name statically linked library functions."],
+      "drills": ["Recognise and label 10 compiler idioms in unseen code.", "Decrypt the strings of 3 binaries using scripts you wrote, and compare with the debugger output."],
+      "mastery": "You can identify the cryptographic routine in an unknown binary from its constants, and write code that reproduces the algorithm.",
+      "mistakes": ["Reimplementing a library function you could have identified.", "Assuming custom crypto when it is standard crypto with a twist.", "Overlooking compiler optimisations that change code shape."]
+    },
+    {
+      "id": "scripting-and-automation", "name": "Scripting Ghidra, GDB and Frida", "tier": 3, "requires": ["dynamic-analysis-debugging"], "hours": 20,
+      "summary": "Automation scales your analysis: scripts that rename, search, emulate and hook code save hours on every binary.",
+      "steps": ["Write Ghidra Python or Java scripts that iterate all functions, list those calling a given API and bulk rename them.", "Use Frida to hook functions in a running process on desktop or Android, log arguments and modify return values.", "Script gdb with Python to dump memory regions and automate repeated breakpoints with commands.", "Use Unicorn or angr to emulate a function or solve a constraint on a crackme without running the whole program."],
+      "drills": ["Write 5 Ghidra scripts that solve a real annoyance, such as decoding strings or tagging allocation calls.", "Hook one function with Frida in 3 different apps and log every call for 5 minutes."],
+      "mastery": "You can automate a repeating analysis task with a script that works on at least three different binaries.",
+      "mistakes": ["Hooking apps you do not have permission to analyse.", "Writing one-off scripts without saving them.", "Treating angr as magic instead of understanding symbolic constraints."]
+    },
+    {
+      "id": "anti-analysis-and-packers", "name": "Anti-Debugging, Packers and Obfuscation", "tier": 4, "requires": ["common-patterns-and-crypto", "scripting-and-automation"], "hours": 40,
+      "summary": "Real-world software fights analysis. Learn to detect and defeat debugger checks, unpack compressed code and untangle obfuscated control flow.",
+      "steps": ["Study anti-debug tricks: IsDebuggerPresent, PEB flags, timing checks, ptrace self-attach, and bypass each in a debugger.", "Unpack UPX and then custom packers by finding the original entry point, dumping memory and fixing imports with Scylla.", "Analyse control-flow flattening and opaque predicates, and use symbolic execution or scripts to simplify them.", "Handle virtual machine based obfuscation by identifying the dispatcher loop and mapping the bytecode handlers."],
+      "drills": ["Unpack 5 different packed samples from a legal practice set and rebuild working executables.", "Defeat 8 distinct anti-debug checks in a purpose-built challenge binary."],
+      "mastery": "You can take an unknown packed and obfuscated crackme at expert difficulty, unpack it and recover the logic with written notes in a single weekend.",
+      "mistakes": ["Running unknown packed samples outside the isolated VM.", "Dumping memory too early before decryption finishes.", "Fixing every obfuscation instead of just the path you need."]
+    },
+    {
+      "id": "firmware-and-hardware-re", "name": "Firmware and Hardware Reverse Engineering", "tier": 4, "requires": ["file-formats-and-structures", "scripting-and-automation"], "hours": 40,
+      "summary": "Extend into embedded devices you own: dump firmware, find debug interfaces, and analyse ARM or MIPS code.",
+      "steps": ["Open your own device, identify the SoC and flash chip, and locate UART or JTAG pads with a multimeter and logic analyser.", "Connect via a USB serial adapter at the correct voltage and baud rate, and capture the boot log.", "Extract firmware with binwalk or a flash programmer such as a CH341A with clip, then unpack the filesystem.", "Load ARM or MIPS binaries in Ghidra with the right language and base address, and audit services for hard-coded secrets."],
+      "drills": ["Identify the UART pins and baud rate on 2 different devices you own, and log a boot sequence.", "Unpack firmware from 3 images and write down every service started at boot."],
+      "mastery": "You can obtain a shell or full firmware dump from a device you own, and document a finding in a clear write-up.",
+      "mistakes": ["Applying 5V to a 3.3V UART and damaging the board.", "Soldering without checking power rails first.", "Testing devices you do not own."]
+    },
+    {
+      "id": "vulnerability-research-and-disclosure", "name": "Vulnerability Research and Responsible Disclosure", "tier": 4, "requires": ["anti-analysis-and-packers"], "hours": 40,
+      "summary": "Turn reverse engineering into finding bugs: fuzzing, crash triage and exploit reasoning, followed by coordinated disclosure.",
+      "steps": ["Fuzz a parser with AFL++ or libFuzzer on a program you built, and triage crashes with AddressSanitizer and gdb.", "Classify each crash as a stack overflow, use-after-free or integer overflow and determine exploitability.", "Reverse a patch by diffing the old and new versions with Diaphora or BinDiff to find the underlying flaw.", "Follow responsible disclosure: contact the vendor privately, agree on a timeline, request a CVE and publish only after a fix."],
+      "drills": ["Run a fuzzer for 24 hours on 2 open source targets in a lab and triage every unique crash.", "Diff 3 historical security patches and write up the root cause of each."],
+      "mastery": "You have found and responsibly reported at least one real vulnerability, or reproduced three public CVEs from patch diffs with written root-cause analyses.",
+      "mistakes": ["Testing live systems without written permission.", "Reporting duplicates without checking known issues.", "Publicly disclosing before the vendor has had time to patch."]
+    },
+    {
+      "id": "advanced-research-and-teaching", "name": "Expert Practice: Write-ups, Competitions and Teaching", "tier": 5, "requires": ["firmware-and-hardware-re", "vulnerability-research-and-disclosure"], "hours": 80, "partyTrick": 30,
+      "summary": "Master level means producing original, public analysis of hard targets, competing, and growing other reversers.",
+      "steps": ["Compete in CTF reverse engineering tracks, DEF CON Qualifiers or Flare-On, and write public solutions for every challenge you solve.", "Analyse a large real target, such as a complex malware family or a proprietary protocol, and publish a full technical report.", "Build and release an open-source tool, such as a Ghidra plugin or deobfuscation script, and maintain it with issue tracking.", "Mentor beginners, run a crackme workshop at a local security group and consider certifications like GREM or OSED."],
+      "drills": ["Complete the Flare-On challenge or an equivalent annual contest and publish your write-up.", "Teach a 90-minute workshop and have at least 5 attendees solve a crackme by the end."],
+      "mastery": "You have published original analysis or tooling used by others, placed in a recognised competition or earned a relevant certification, and taught at least one group.",
+      "mistakes": ["Hoarding techniques and never writing them up.", "Competing without reading earlier years' write-ups.", "Publishing live exploit details for unpatched bugs."]
+    }
+  ]
+}

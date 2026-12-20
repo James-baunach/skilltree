@@ -1,0 +1,109 @@
+{
+  "hobby": "bat-detecting",
+  "nodes": [
+    {
+      "id": "bat-basics", "name": "Know Your Bats", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Learn how bats use echolocation, which species live near you and when they fly, so your first evening out is not a blind guess.",
+      "steps": ["Look up the bat species recorded in your country or region and note the three or four most common ones near you.", "Learn the basics of echolocation: bats emit ultrasound pulses and listen for the echoes to find insects and obstacles.", "Check sunset times and the season, because most bats emerge 10 to 40 minutes after sunset and hibernate in winter.", "Read your local bat group's guidance on law and ethics, since bats and their roosts are legally protected in many countries."],
+      "drills": ["Write a one page cheat sheet listing 4 local species with size, flight style and typical call frequency.", "Find 3 nearby habitats such as a river, a woodland edge and a churchyard, and mark them on a map."],
+      "mastery": "You can name 4 local bat species and explain in two sentences how echolocation works and why bats are protected.",
+      "mistakes": ["Going out in cold, windy or rainy weather when bats stay in.", "Assuming every flitting shape at dusk is a bat when swifts and swallows fly then too.", "Ignoring the legal protection of roosts."]
+    },
+    {
+      "id": "choose-detector", "name": "Choose and Test a Detector", "tier": 1, "requires": ["bat-basics"], "hours": 1,
+      "summary": "Understand heterodyne, frequency division and time expansion detectors, then pick and test one that suits your budget and goals.",
+      "steps": ["Compare detector types: heterodyne is cheap and easy, frequency division shows broad calls, full spectrum records everything for later analysis.", "Check the detector's frequency range covers about 15 to 120 kHz so it can hear both loud and quiet species.", "Fit fresh batteries and test it by jingling keys or rubbing your fingers close to the microphone to check it is working.", "Practise tuning the dial slowly across the range in a quiet room so you know what the controls do."],
+      "drills": ["Tune through the whole frequency range three times and note where your keys register strongest.", "Rub your thumb and finger near the microphone at 3 different settings to learn how the sound changes."],
+      "mastery": "You can set your detector up in under a minute and confirm it is working by sound alone.",
+      "mistakes": ["Buying a detector without checking its frequency range.", "Forgetting spare batteries, then losing the session at dusk.", "Handling the microphone roughly and rustling it against clothing, which creates false clicks."]
+    },
+    {
+      "id": "first-walk", "name": "Your First Dusk Walk", "tier": 1, "requires": ["choose-detector"], "hours": 2, "partyTrick": 10,
+      "summary": "Head out at dusk to a good spot and hear your first bats on the detector, which is the moment the hobby clicks.",
+      "steps": ["Choose a spot near water, trees or a hedgerow and arrive 20 minutes before sunset so you are settled when bats emerge.", "Start with the detector tuned near 45 kHz, a frequency used by common pipistrelle type bats, and listen quietly.", "When you hear clicks or a wet slapping rhythm, turn slowly towards the sound and follow the bat's flight with your eyes.", "Use a dim red torch only when needed and keep your body still so you do not disturb feeding bats."],
+      "drills": ["Do three dusk sessions of 45 minutes each and log how many bat passes you hear.", "Hold your tuning at 45 kHz for 10 minutes, then try 25 kHz for another 10 and compare what you hear."],
+      "mastery": "You detect bats on at least two separate evenings and can say roughly what frequency each was loudest at.",
+      "mistakes": ["Wandering around loudly, which scares insects and bats away.", "Shining a bright white torch at the sky.", "Giving up after one quiet evening instead of trying a better habitat."]
+    },
+    {
+      "id": "call-types", "name": "Call Types and Frequencies", "tier": 2, "requires": ["first-walk"], "hours": 4,
+      "summary": "Learn the difference between search calls, feeding buzzes and social calls, and how loud frequency peaks separate groups of species.",
+      "steps": ["Learn the three main call shapes: frequency modulated sweeps, constant frequency tones and quasi constant frequency calls that flatten at the end.", "Recognise feeding buzzes, a rapid trill that speeds up as a bat closes in on a moth, and treat them as a sign of good foraging habitat.", "Note the frequency of peak loudness for each bat you hear, because it is the first clue to the species group.", "Compare your recordings or notes to published call charts from your national bat group."],
+      "drills": ["Spend 5 sessions tuning to a different frequency each time and describe the sound in your notebook.", "Count feeding buzzes for 10 minutes at a pond and compare with 10 minutes in an open field."],
+      "mastery": "You can tell a feeding buzz from a normal search call by ear and match a peak frequency to a likely species group.",
+      "mistakes": ["Mixing up the loudest frequency with the highest frequency in a call.", "Treating a single noisy pass as enough to name the species.", "Ignoring social calls, which carry down into the audible range."]
+    },
+    {
+      "id": "habitat-reading", "name": "Reading Habitat and Timing", "tier": 2, "requires": ["first-walk"], "hours": 3,
+      "summary": "Predict where and when bats will be active by reading water, vegetation and weather, which saves wasted evenings.",
+      "steps": ["Look for linear features such as hedges, tree lines and canals that bats use as flight corridors.", "Check the forecast for mild, dry nights above 10 degrees Celsius, when insects and bats are most active.", "Visit a site at both dusk and an hour later to see how activity patterns change over the evening.", "Note street lights, which attract insects and some species but are avoided by light sensitive bats."],
+      "drills": ["Survey three habitat types over three evenings and rank them by bat passes per 15 minutes.", "Compare a warm night with a cool one at the same spot and record the difference."],
+      "mastery": "You can choose a site and time that gives you at least 10 bat passes in 30 minutes on most good evenings.",
+      "mistakes": ["Choosing open fields with no cover.", "Surveying the same spot every time without testing alternatives.", "Ignoring wind, which suppresses insects and drowns the detector."]
+    },
+    {
+      "id": "visual-id", "name": "Flight Style and Visual ID", "tier": 2, "requires": ["call-types"], "hours": 3,
+      "summary": "Combine what you hear with what you see, using size, wing shape and flight pattern to back up your call based identifications.",
+      "steps": ["Learn the flight styles: small jerky pipistrelles, larger direct noctules high in the sky, slow fluttering long eared bats and water skimming Daubenton's bats.", "Use dusk light against the sky to see silhouette size and wing shape.", "Follow a bat for 30 seconds noting height, speed and whether it patrols a fixed beat.", "Link every sighting to the heard frequency in your notes."],
+      "drills": ["Watch 5 bats and write down height, speed and flight path for each.", "Look for Daubenton's style hunting over calm water on 2 evenings and note how it differs from woodland species."],
+      "mastery": "You can identify the commonest 3 species around you by sight and sound combined, with at least 80 percent agreement against an experienced friend or local group leader.",
+      "mistakes": ["Relying on size alone, which is hard to judge at dusk.", "Mistaking birds for bats before full dark.", "Following one bat for so long that you miss the other species overhead."]
+    },
+    {
+      "id": "recording", "name": "Recording Calls", "tier": 3, "requires": ["call-types"], "hours": 6,
+      "summary": "Capture calls on a time expansion or full spectrum recorder so you can analyse them later at your desk.",
+      "steps": ["Use a full spectrum detector or a recorder with high sample rate, ideally 192 kHz or 384 kHz, so the calls are preserved.", "Record 3 to 5 seconds before and after each pass, and speak the time, location and what you saw into the recording.", "Save files with a clear naming scheme including date, place and recorder number.", "Back up files every week, since a lost memory card means lost data."],
+      "drills": ["Record 20 bat passes across 4 evenings and label each file with your own guess.", "Test microphone angles at 3 positions to learn which gives the cleanest calls without wind noise."],
+      "mastery": "You hold a library of at least 20 clean, labelled recordings with notes on date, habitat and visual sighting.",
+      "mistakes": ["Recording at too low a sample rate and losing the high frequencies.", "Forgetting to log location and weather.", "Letting the microphone be hit by rain or wind."]
+    },
+    {
+      "id": "spectrograms", "name": "Reading Spectrograms", "tier": 3, "requires": ["recording"], "hours": 8,
+      "summary": "Open your recordings in analysis software and read the shape of each call in the spectrogram to separate similar species.",
+      "steps": ["Open recordings in free software such as Audacity or Kaleidoscope Lite or the free BatSound alternatives and display a spectrogram.", "Measure the start frequency, end frequency, frequency of maximum energy and call duration.", "Compare your measurements with reference ranges from a recognised guide, noting species that overlap.", "Mark calls as confident, probable or unidentifiable instead of forcing every call into a name."],
+      "drills": ["Measure the peak frequency on 15 calls and put them in a table.", "Compare 5 calls from the same bat in different flight situations to see how much they vary."],
+      "mastery": "You can measure and describe 15 calls and correctly separate a common pipistrelle from a soprano pipistrelle using peak frequency.",
+      "mistakes": ["Trusting a single call when bats change calls near obstacles.", "Reading harmonics as the main frequency.", "Forcing a species name onto a short or faint call."]
+    },
+    {
+      "id": "difficult-species", "name": "Tricky Species Groups", "tier": 3, "requires": ["spectrograms", "visual-id"], "hours": 8,
+      "summary": "Tackle the groups that are hard to separate by sound alone, such as Myotis bats, long eared bats and the horseshoe bats.",
+      "steps": ["Study the Myotis group and learn why many calls are labelled to genus level only.", "Learn the constant frequency calls of horseshoe bats, which can be identified accurately by their frequency, around 83 kHz for lesser and 110 kHz for greater.", "Remember that long eared bats call very quietly and may need a detector held close to their roost entrance.", "Join a local guided walk to hear these species with experts."],
+      "drills": ["Attend 2 guided walks and compare your notes with the leader's identifications.", "Sort 10 recordings into confirmed, probable and genus only categories."],
+      "mastery": "You can identify horseshoe and common Myotis calls and correctly label at least 8 of 10 test recordings as species or genus level.",
+      "mistakes": ["Giving a species name to every Myotis call.", "Missing quiet species because the detector gain was set too low.", "Not learning which species are actually present in your region."]
+    },
+    {
+      "id": "survey-design", "name": "Designing a Bat Survey", "tier": 4, "requires": ["difficult-species", "habitat-reading"], "hours": 10,
+      "summary": "Plan a repeatable transect or static detector survey so your results are good enough to contribute to national monitoring.",
+      "steps": ["Choose a fixed transect route of 1 to 2 kilometres and walk it at the same pace and start time each visit.", "Use a static recorder in one place for a full night to compare with your walked data.", "Repeat the survey at least once in each season and note temperature, wind and cloud for every visit.", "Submit your data to your national bat monitoring scheme so it counts."],
+      "drills": ["Run the same 1 kilometre transect on 6 evenings across 6 weeks and compute average passes per km.", "Leave a static detector for 3 nights and compare totals between nights with different weather."],
+      "mastery": "You submit at least 6 standardised survey visits to a recognised monitoring scheme with complete metadata.",
+      "mistakes": ["Changing the route or timing so results cannot be compared.", "Leaving detectors where they can be stolen or damaged.", "Entering data without weather or equipment details."]
+    },
+    {
+      "id": "roost-ethics", "name": "Roost Counts and Legal Ethics", "tier": 4, "requires": ["survey-design"], "hours": 8,
+      "summary": "Count emerging bats from a known roost using accepted methods while staying within the law and never disturbing the animals.",
+      "steps": ["Never enter a roost or handle bats unless you hold a licence, and call a bat group for any injured or grounded bat.", "Use dusk emergence counts from a distance of 5 to 10 metres with a detector and a spotter at each exit.", "Count only from outside and stop immediately if bats seem disturbed or hesitate to leave.", "Ask the building owner's permission and share the results with them and your local bat group."],
+      "drills": ["Do 3 emergence counts at the same roost and compare numbers across the three visits.", "Practise counting by playing a video of emerging bats and checking your tally against a friend's."],
+      "mastery": "You carry out a legal, non disturbing emergence count with a counting error of under 10 percent compared with a second counter.",
+      "mistakes": ["Touching or shining lights directly at the roost exit.", "Handling a grounded bat with bare hands.", "Counting alone at a large roost with several exits and missing bats."]
+    },
+    {
+      "id": "pass-on", "name": "Lead Walks and Share Data", "tier": 4, "requires": ["survey-design", "visual-id"], "hours": 6,
+      "summary": "Help others begin by leading a short bat walk and sharing your recordings and findings with groups and recorders.",
+      "steps": ["Plan a 90 minute walk with a safe route, handouts and spare detectors for newcomers.", "Brief the group on quiet behaviour, torch use and the rules about not touching bats.", "Explain what each sound means in plain language as you walk, and let people tune the detector themselves.", "Upload your records to the local biological records centre after the event."],
+      "drills": ["Lead a mock walk for 2 friends and ask for feedback on clarity.", "Prepare a 5 minute spoken intro covering species, calls and rules."],
+      "mastery": "You run a real bat walk for at least 5 people, answer their questions accurately and submit the records afterwards.",
+      "mistakes": ["Talking too much when bats are overhead.", "Taking children or guests near hazards in the dark.", "Giving confident identifications that you cannot back up."]
+    },
+    {
+      "id": "bat-expert", "name": "Independent Bat Recorder", "tier": 5, "requires": ["roost-ethics", "pass-on"], "hours": 25,
+      "summary": "Operate at the level of a trusted volunteer recorder, with verified identifications, long term datasets and possibly training towards a licence.",
+      "steps": ["Build a multi year dataset from your transects and static recorders, and compare year on year trends.", "Have a sample of your difficult calls verified by an expert or by recognised analysis software and note your accuracy.", "Take a recognised training course from a national bat group, which is the usual route to a handling or survey licence.", "Write a short report of your findings for your local group or a county bird and wildlife journal."],
+      "drills": ["Review 50 recordings from your archive and reclassify them blind, then compare with your first labels.", "Write and submit a 500 word survey summary with at least 3 charts."],
+      "mastery": "You hold a multi season dataset, have your identifications verified at 90 percent or better, and are accepted as a trusted recorder by a bat group.",
+      "mistakes": ["Applying for licences without logged survey hours.", "Using software output without checking by ear and eye.", "Neglecting safe working in the dark when working alone."]
+    }
+  ]
+}

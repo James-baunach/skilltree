@@ -1,0 +1,109 @@
+{
+  "hobby": "sdr",
+  "nodes": [
+    {
+      "id": "dongle-setup", "name": "Dongle and Driver Setup", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Get an RTL-SDR dongle talking to your computer so you can see live radio signals for the first time.",
+      "steps": ["Plug the dongle into a USB port, using a short extension cable to keep it away from computer noise.", "Install the RTL-SDR drivers, using the Zadig tool on Windows to swap in the WinUSB driver.", "Install SDR++ or SDR# and select the RTL-SDR as the source device.", "Tune to the FM broadcast band around 88 to 108 MHz and confirm you can hear a station."],
+      "drills": ["Tune to five local FM stations and note the signal strength of each on the waterfall.", "Reinstall the driver once from scratch so you know the process when something breaks."],
+      "mastery": "You can start your SDR software, tune to a local FM station and hear clear audio within two minutes of plugging in.",
+      "mistakes": ["Using the wrong driver so the software cannot find the device.", "Plugging straight into a noisy USB port with no extension cable.", "Forgetting to attach the antenna before wondering why nothing is heard."]
+    },
+    {
+      "id": "spectrum-basics", "name": "Reading the Spectrum and Waterfall", "tier": 1, "requires": ["dongle-setup"], "hours": 3,
+      "summary": "Learn what frequency, bandwidth, gain and the waterfall display mean so you can recognise signals by sight.",
+      "steps": ["Set the sample rate to around 2.4 MS/s and note how it sets the width of spectrum you see at once.", "Raise and lower the gain slider and watch how the noise floor and strong signals change.", "Identify a narrow carrier, a wide FM broadcast signal and a short burst on the waterfall.", "Practise switching between AM, NFM, WFM and USB demodulation modes."],
+      "drills": ["Sweep 24 to 1700 MHz in 10 MHz chunks and write down the five strongest signals you find.", "Set gain too high on purpose until ghost signals appear, then lower it until they vanish."],
+      "mastery": "You can explain gain, bandwidth and sample rate in your own words and pick the right demodulation mode for an AM, FM and SSB signal.",
+      "mistakes": ["Turning gain to maximum, which overloads the receiver and creates phantom signals.", "Using the wrong demodulation mode and concluding the signal is silent.", "Ignoring the mirror image signals caused by DC spike and overload."]
+    },
+    {
+      "id": "antenna-basics", "name": "Antenna Basics and Placement", "tier": 1, "requires": ["dongle-setup"], "hours": 4,
+      "summary": "The antenna matters more than any other part of the setup, and a dipole cut to the right length beats the stock whip.",
+      "steps": ["Learn that a half-wave dipole length in centimetres is roughly 7125 divided by the frequency in MHz.", "Set up a telescopic dipole kit with the two arms horizontal or vertical to match the signal you want.", "Move the antenna near a window or outdoors and compare signal strength on the waterfall.", "Keep coax short and add a ferrite choke near the dongle to reduce noise from the computer."],
+      "drills": ["Measure the signal level of one steady station from three different antenna positions and record the numbers.", "Cut the dipole to the airband and then to 137 MHz and compare reception of each."],
+      "mastery": "You can build or adjust a dipole for a chosen band and show a measurable improvement in signal strength over the stock antenna.",
+      "mistakes": ["Leaving the antenna indoors behind walls and then blaming the dongle.", "Using the wrong polarisation, such as horizontal for vertical signals.", "Running long cheap coax that loses more signal than the antenna gains."]
+    },
+    {
+      "id": "aircraft-adsb", "name": "Tracking Aircraft with ADS-B", "tier": 2, "requires": ["spectrum-basics", "antenna-basics"], "hours": 6, "partyTrick": 10,
+      "summary": "Decode the 1090 MHz transponder signals that aircraft broadcast and watch live planes appear on a map.",
+      "steps": ["Tune a 1090 MHz antenna, ideally a quarter-wave ground plane about 6.9 cm long, and mount it as high as you can.", "Install dump1090 or readsb and run it with the dongle as its source.", "Open the local web map and watch aircraft appear with callsign, altitude and speed.", "Compare your range with a feed site and tune gain to extend it."],
+      "drills": ["Log the farthest aircraft you receive each day for a week and note which antenna height gave the best range.", "Identify five aircraft types from their ICAO hex codes using an online database."],
+      "mastery": "You can run a stable ADS-B receiver that tracks planes at 150 km or more and explain what the message fields mean.",
+      "mistakes": ["Mounting the antenna indoors and limiting range to a few kilometres.", "Using a long coax run on 1090 MHz where losses are large.", "Posting live positions of sensitive flights without checking the rules of your country."]
+    },
+    {
+      "id": "airband-voice", "name": "Listening to Air Band and VHF/UHF Voice", "tier": 2, "requires": ["spectrum-basics", "antenna-basics"], "hours": 5,
+      "summary": "Tune to AM airband, marine VHF, weather radio and local services to hear real voice traffic.",
+      "steps": ["Tune AM between 118 and 137 MHz and find a nearby airport tower or approach frequency.", "Set the squelch just above the noise floor so the audio only opens on real transmissions.", "Use a frequency database for your country to find marine, rail and public service channels.", "Learn the phonetic alphabet and common air traffic phrases to follow a conversation."],
+      "drills": ["Follow a full arrival from approach to tower handoff and write down the exchange.", "Find and log ten active voice channels with their mode and bandwidth."],
+      "mastery": "You can find an active frequency from a database, set the right mode and squelch, and follow a short voice exchange from start to finish.",
+      "mistakes": ["Using narrow FM on an AM aircraft channel and hearing only distortion.", "Setting the squelch so low that noise opens it constantly.", "Ignoring local laws that restrict listening to or sharing certain communications."]
+    },
+    {
+      "id": "weather-satellites", "name": "Receiving Weather Satellite Images", "tier": 2, "requires": ["antenna-basics", "spectrum-basics"], "hours": 8, "partyTrick": 15,
+      "summary": "Pull real images of Earth straight from NOAA and Meteor satellites as they pass overhead.",
+      "steps": ["Build a V-dipole or quadrifilar helix antenna for 137 MHz and put it outside with a clear sky view.", "Use a pass predictor such as Gpredict to find passes above 30 degrees of elevation.", "Record the pass in SDR++ with a wide FM bandwidth, then decode with SatDump or WXtoImg.", "Process the image with enhancement and map overlays."],
+      "drills": ["Capture and decode four passes in one week and compare their quality against maximum elevation.", "Add a 137 MHz bandpass filter and LNA and note how the image noise changes."],
+      "mastery": "You can schedule, record and decode a satellite pass into a clean image with a map overlay, without help.",
+      "mistakes": ["Recording low passes under 20 degrees and getting noisy, streaky images.", "Setting the wrong bandwidth so the signal is clipped.", "Placing the antenna behind trees or buildings that block the sky."]
+    },
+    {
+      "id": "digital-modes", "name": "Decoding Digital Signals", "tier": 3, "requires": ["airband-voice", "aircraft-adsb"], "hours": 12,
+      "summary": "Decode pagers, weather sensors, ACARS, trunked radio and other digital transmissions that carry data instead of voice.",
+      "steps": ["Route audio between SDR software and a decoder using a virtual audio cable such as VB-Cable or PulseAudio loopback.", "Run rtl_433 to decode nearby wireless weather stations and sensors on 433 MHz.", "Decode ACARS aircraft messages with acarsdec and POCSAG or FLEX pager traffic with multimon-ng.", "Learn to recognise a mode by its sound and waterfall shape before choosing a decoder."],
+      "drills": ["Decode 100 ACARS messages and group them by message type.", "Identify five different sensor models from your own street using rtl_433 output."],
+      "mastery": "You can look at an unknown signal, guess its mode from the waterfall and sound, and get a working decoder to produce readable output.",
+      "mistakes": ["Sending audio at the wrong sample rate and wondering why the decoder shows nothing.", "Decoding private data without checking whether it is legal where you live.", "Assuming every strange signal is encoded when it is just poorly tuned."]
+    },
+    {
+      "id": "gain-and-noise", "name": "Filters, LNAs and Noise Control", "tier": 3, "requires": ["antenna-basics", "spectrum-basics"], "hours": 10,
+      "summary": "Improve weak signal reception with bandpass filters, low noise amplifiers and sensible noise hunting at home.",
+      "steps": ["Add an FM broadcast notch filter and see overload artefacts disappear from the airband and VHF.", "Place an LNA close to the antenna, powered through a bias tee, rather than near the dongle.", "Walk the house with a battery radio to find noisy chargers, LED lamps and switch mode supplies.", "Compare noise floor readings in dBFS before and after each change."],
+      "drills": ["Record the noise floor before and after unplugging five household devices and note the worst offender.", "Test one signal with and without an LNA and filter, then document the difference in dB."],
+      "mastery": "You can identify the source of a local noise problem and show a measured improvement of at least 6 dB in a target band.",
+      "mistakes": ["Putting the LNA at the dongle end of a long cable where it amplifies the loss.", "Using a bias tee without checking that the antenna or filter can take DC.", "Adding gain everywhere and raising the noise floor along with the signal."]
+    },
+    {
+      "id": "hf-direct-sampling", "name": "HF Reception and Upconverters", "tier": 3, "requires": ["gain-and-noise", "digital-modes"], "hours": 14,
+      "summary": "Reach shortwave and amateur HF bands using direct sampling mode or an upconverter, and learn how skywave propagation works.",
+      "steps": ["Enable direct sampling on an RTL-SDR v3 or add an upconverter that shifts HF up past 24 MHz.", "Build or buy a long wire antenna with a 9:1 unun and a common mode choke to tame noise.", "Listen to shortwave broadcasters, then amateur SSB on 20 and 40 metres at the right times of day.", "Use grayline and propagation charts to predict which bands will be open."],
+      "drills": ["Log ten shortwave stations from three continents over a week and note the band and time for each.", "Decode FT8 for 30 minutes and count how many different countries you hear."],
+      "mastery": "You can predict an HF band opening with a propagation chart, receive stations on another continent and decode a digital mode like FT8.",
+      "mistakes": ["Expecting good HF results from the stock whip antenna.", "Ignoring local noise, which hits HF much harder than VHF.", "Tuning SSB on the wrong sideband so voice sounds like a duck."]
+    },
+    {
+      "id": "scripting-gnuradio", "name": "GNU Radio and Signal Processing", "tier": 4, "requires": ["digital-modes", "gain-and-noise"], "hours": 25,
+      "summary": "Build your own receivers and decoders in GNU Radio and understand the maths behind demodulation, filtering and sampling.",
+      "steps": ["Install GNU Radio Companion and build a flowgraph with an RTL-SDR source, a low pass filter and an audio sink.", "Study I/Q samples, decimation and the Nyquist limit using a small flowgraph with a frequency sink.", "Write a simple FM demodulator, then an AM envelope detector, to see how each recovers audio.", "Capture raw I/Q to a file and process it offline with Python and NumPy."],
+      "drills": ["Rebuild a broadcast FM receiver from blocks with a working de-emphasis filter.", "Record 30 seconds of I/Q from a pager burst and plot its spectrogram in Python."],
+      "mastery": "You can build a working receiver from raw I/Q blocks without a template and explain each block's role.",
+      "mistakes": ["Mismatching sample rates between blocks and getting garbled audio.", "Skipping the basics of I/Q and copying flowgraphs without understanding them.", "Letting the CPU choke by using excessive sample rates for a narrow signal."]
+    },
+    {
+      "id": "unknown-signals", "name": "Identifying Unknown Signals", "tier": 4, "requires": ["scripting-gnuradio", "hf-direct-sampling"], "hours": 25,
+      "summary": "Analyse unfamiliar transmissions by measuring bandwidth, modulation and symbol rate, then match them to known standards.",
+      "steps": ["Record the signal as I/Q and measure bandwidth, centre frequency offset and burst timing in Inspectrum or Audacity.", "Check the Signal Identification Wiki and sigidwiki.com for waveform matches.", "Estimate modulation type from the constellation or the spectrum shape using Universal Radio Hacker.", "Test your guess by building a decoder and checking that the recovered bits show structure."],
+      "drills": ["Identify five unknown signals from your area and write a short one-page note on each with evidence.", "Recover a bit stream from an unknown ASK or FSK remote and find its repeating preamble."],
+      "mastery": "You can take an unknown signal and produce a documented analysis of its modulation, symbol rate and framing that another hobbyist can reproduce.",
+      "mistakes": ["Guessing the modulation from sound alone without measuring bandwidth.", "Recording at too low a sample rate and losing the signal's edges.", "Trying to reverse engineer encrypted traffic, which is often illegal and unproductive."]
+    },
+    {
+      "id": "build-station", "name": "Building a Remote or Fixed Receiving Station", "tier": 4, "requires": ["hf-direct-sampling", "gain-and-noise"], "hours": 30,
+      "summary": "Design a reliable always-on station with a proper antenna, lightning protection and a networked SDR server you can use from anywhere.",
+      "steps": ["Choose a roof or mast location, route low loss coax and add a lightning arrestor and proper earth.", "Run an SDR on a Raspberry Pi with rtl_tcp, SoapySDR or OpenWebRX so you can reach it over the network.", "Add a bandpass filter and LNA at the mast, and a bias tee for remote power.", "Set up scheduled recordings and a health check that alerts you when the signal goes missing."],
+      "drills": ["Run the station for 30 days and log uptime and the number of satellite passes captured automatically.", "Compare the noise floor of the roof antenna against the indoor one on five bands."],
+      "mastery": "You operate a self-healing receiving station that records scheduled passes unattended for a month with over 95 percent uptime.",
+      "mistakes": ["Skipping lightning protection and grounding on an outdoor antenna.", "Mounting near power lines or in a spot with no safe access.", "Leaving the server open to the internet without a password."]
+    },
+    {
+      "id": "share-teach", "name": "Contributing and Teaching", "tier": 5, "requires": ["unknown-signals", "build-station"], "hours": 40,
+      "summary": "Give back by publishing your findings, feeding networks, running workshops and helping new hobbyists get started.",
+      "steps": ["Feed data to community networks such as an ADS-B aggregator, SatNOGS or a shared WebSDR receiver.", "Write up one signal analysis or build guide with captures and a clear method, and publish it for others.", "Run a hands-on workshop for a local club or library using cheap dongles and live demos.", "Contribute fixes or docs to an open source SDR project."],
+      "drills": ["Teach three complete beginners to receive their first weather satellite image in a two-hour session.", "Publish one tutorial and respond to every question it receives within a week."],
+      "mastery": "You have published at least one reproducible technical guide and taught others who then decode a signal on their own.",
+      "mistakes": ["Sharing recordings or decoded messages without checking local privacy laws.", "Writing guides that skip the setup details a beginner needs.", "Overpromising what a cheap dongle can do and putting newcomers off."]
+    }
+  ]
+}

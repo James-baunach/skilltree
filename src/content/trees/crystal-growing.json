@@ -1,0 +1,101 @@
+{
+  "hobby": "crystal-growing",
+  "nodes": [
+    {
+      "id": "crystal-safety", "name": "Safety & Setup", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Set up a safe space and learn which salts are friendly and which are toxic before you start.",
+      "steps": ["Use a dedicated set of jars, spoons and a thermometer that never touch food again.", "Learn that alum, sugar and salt are mild, while copper sulfate and potassium dichromate are toxic.", "Wear gloves and eye protection when dissolving anything beyond kitchen salts.", "Label every jar with contents and date, and store them out of reach of children and pets."],
+      "drills": ["Write a labelled list of 6 crystals and the hazard level of each.", "Set up a working tray with paper towels, gloves and a lid for spills."],
+      "mastery": "You can name the hazards of each chemical you plan to use and keep your crystal area separate from food.",
+      "mistakes": ["Reusing food containers for toxic salts.", "Pouring waste solution down the sink without checking local rules.", "Leaving jars where pets can drink from them."]
+    },
+    {
+      "id": "saturated-solution", "name": "Making a Saturated Solution", "tier": 1, "requires": ["crystal-safety"], "hours": 2,
+      "summary": "Dissolve as much salt as possible in hot water, because a saturated solution is the starting point for every crystal.",
+      "steps": ["Heat distilled water to about 60 degrees Celsius, not boiling.", "Stir in alum a spoon at a time until no more dissolves and a little remains at the bottom.", "Pour the clear solution into a clean jar, leaving the undissolved solids behind.", "Cover the jar with a paper towel to keep out dust and let it cool slowly."],
+      "drills": ["Make 3 solutions and record grams of salt per 100 ml of water for each.", "Make a solution and check it is clear with no cloudiness after 1 hour."],
+      "mastery": "You make a clear saturated solution that grows small crystals within 24 hours at room temperature.",
+      "mistakes": ["Using tap water that adds cloudy minerals.", "Adding salt after the water has cooled.", "Pouring in the undissolved solid with the clear liquid."]
+    },
+    {
+      "id": "seed-crystals", "name": "Growing Seed Crystals", "tier": 1, "requires": ["saturated-solution"], "hours": 4,
+      "summary": "Grow small, clear, well-shaped crystals to use as seeds for larger growth.",
+      "steps": ["Pour a little saturated solution into a shallow dish and let it evaporate for a day or two.", "Pick the clearest, most regular crystals using tweezers.", "Dry them and store them in a labelled container.", "Reject any seeds that are cloudy, twinned or chipped."],
+      "drills": ["Grow 10 seed crystals and choose the best 3 by shape and clarity.", "Compare seeds from a fast and a slow evaporation dish."],
+      "mastery": "You have at least 3 clear seed crystals that are 3 mm or larger with flat faces.",
+      "mistakes": ["Choosing seeds that look interesting but are cracked.", "Cooling the dish too fast, giving a mass of tiny crystals.", "Touching seeds with oily fingers."]
+    },
+    {
+      "id": "hanging-growth", "name": "Hanging a Seed to Grow", "tier": 2, "requires": ["seed-crystals"], "hours": 10,
+      "summary": "Suspend a seed in fresh saturated solution and grow it over days into a large single crystal.",
+      "steps": ["Tie the seed with fine nylon thread, since crystals do not grow well on cotton.", "Suspend it in the middle of the solution, away from the walls and the bottom.", "Cover the jar loosely and keep it in a place with a steady temperature.", "Remove any small crystals that start growing on the thread or sides."],
+      "drills": ["Grow a seed for 7 days and measure its length each day.", "Run two jars side by side, one in a cool spot and one near a window, and compare."],
+      "mastery": "You grow one crystal to at least 3 cm with clear flat faces and no cloudy inclusions.",
+      "mistakes": ["Letting the seed touch the bottom and fuse to a crust.", "Putting the jar in a sunny spot with big temperature swings.", "Leaving the old solution until it is full of tiny crystals."]
+    },
+    {
+      "id": "temperature-control", "name": "Temperature Control", "tier": 2, "requires": ["hanging-growth"], "hours": 12,
+      "summary": "Control cooling and evaporation so crystals grow steadily instead of crashing out.",
+      "steps": ["Place the jar in an insulated box such as a polystyrene cooler to cool slowly.", "Keep a thermometer reading and note the daily temperature range.", "Learn that a drop of 1 to 2 degrees per day gives the clearest growth.", "Refresh the solution with a warmed saturated top-up every few days."],
+      "drills": ["Run 2 growth tests with different cooling rates and compare clarity.", "Log solution temperature twice a day for 10 days."],
+      "mastery": "You grow a 4 cm crystal with a measured temperature log showing less than 3 degrees of daily swing.",
+      "mistakes": ["Moving the jar often and shocking the solution.", "Topping up with cold solution.", "Ignoring a heater or draught near the jar."]
+    },
+    {
+      "id": "crystal-habits", "name": "Crystal Systems & Habits", "tier": 2, "requires": ["seed-crystals"], "hours": 6,
+      "summary": "Learn that different salts make different shapes and what causes them.",
+      "steps": ["Learn the seven crystal systems: cubic, tetragonal, orthorhombic, hexagonal, trigonal, monoclinic and triclinic.", "Compare alum octahedra, salt cubes and sugar monoclinic crystals.", "Understand that impurities and growth speed change the habit.", "Match your own crystals to the correct system using a reference chart."],
+      "drills": ["Grow 4 salts and photograph each, writing down which system each belongs to.", "Draw the unit shape of cubic, hexagonal and monoclinic crystals."],
+      "mastery": "You can identify the crystal system of 6 different grown crystals and explain the angles that tell them apart.",
+      "mistakes": ["Assuming all crystals of a salt look the same.", "Judging shape from a single photo angle.", "Confusing a polycrystal mass with a single crystal."]
+    },
+    {
+      "id": "colour-doping", "name": "Colour & Doping", "tier": 3, "requires": ["temperature-control", "crystal-habits"], "hours": 20,
+      "summary": "Add colour with dyes or by growing overgrowth layers, such as chrome alum on clear alum.",
+      "steps": ["Grow a clear alum seed, then place it in a violet chrome alum solution to form a coloured shell.", "Use food dye in small amounts, noting that many dyes get excluded and give pale results.", "Alternate clear and coloured layers for banded crystals.", "Handle chrome alum with gloves and wash hands after."],
+      "drills": ["Grow 3 layered crystals using 3 different colour sequences.", "Test 4 dye concentrations and record which are absorbed."],
+      "mastery": "You grow a layered crystal with sharp, clean boundaries between clear and coloured zones.",
+      "mistakes": ["Adding too much dye so the crystal clouds.", "Moving a crystal between solutions that are at different temperatures.", "Putting a coloured crystal back in clear solution too hot, which dissolves the surface."]
+    },
+    {
+      "id": "other-salts", "name": "Copper Sulfate & Other Salts", "tier": 3, "requires": ["temperature-control", "crystal-safety"], "hours": 20,
+      "summary": "Grow striking crystals from other salts with the correct safety care: blue copper sulfate, Rochelle salt, and potassium ferricyanide alternatives.",
+      "steps": ["Wear gloves and goggles and keep copper sulfate away from food, kids and pets at all times.", "Grow copper sulfate as blue triclinic crystals using the same seed and suspension method.", "Try Rochelle salt for large crystals and mono ammonium phosphate for long needles.", "Dispose of leftover solutions at a hazardous waste site rather than the drain."],
+      "drills": ["Grow one copper sulfate crystal of 3 cm and note its safety steps in a log.", "Grow 3 other salts and compare their solubility curves from a reference."],
+      "mastery": "You grow 3 different salts with no cross-contamination and a written safety and disposal log.",
+      "mistakes": ["Skipping gloves with copper sulfate.", "Mixing waste solutions from different salts.", "Licking or tasting a crystal to see what it is."]
+    },
+    {
+      "id": "kitchen-crystals", "name": "Sugar, Salt & Epsom Experiments", "tier": 3, "requires": ["temperature-control", "crystal-habits"], "hours": 10,
+      "summary": "Grow safe household crystals such as rock candy, Epsom needles and salt cubes, and compare how each behaves.",
+      "steps": ["Grow rock candy by hanging a string coated in sugar in a hot sugar solution for 5 to 7 days.", "Make Epsom salt needles by cooling a saturated solution in a shallow dish in a refrigerator.", "Grow salt cubes by slow evaporation in a wide dish for 1 to 2 weeks.", "Compare speed, shape and clarity, and record the solubility of each at room temperature."],
+      "drills": ["Grow all three crystals at the same time and photograph them every 2 days.", "Repeat rock candy with 3 sugar ratios and compare crystal size."],
+      "mastery": "You grow three different safe crystals and explain why each has a different shape and growth speed.",
+      "mistakes": ["Leaving hot sugar syrup where children can reach it.", "Stirring the jar while crystals are forming.", "Using too little sugar so nothing grows."]
+    },
+    {
+      "id": "large-single", "name": "Large Single Crystals", "tier": 4, "requires": ["colour-doping", "other-salts"], "hours": 40,
+      "summary": "Grow a flawless, large single crystal over weeks with constant monitoring and careful top-ups.",
+      "steps": ["Start with a perfectly clear, defect-free seed and mount it on a thin nylon thread.", "Use a constant temperature water bath or a stable cool room for growth.", "Top up with filtered saturated solution slowly every 2 to 3 days.", "Filter the solution through a coffee filter to remove stray crystals and dust."],
+      "drills": ["Grow one alum crystal over 4 weeks with a daily log of weight and size.", "Run 2 crystals in parallel and compare their growth rate and clarity."],
+      "mastery": "You grow a single crystal of at least 8 cm in its longest dimension with no cracks and clean faces.",
+      "mistakes": ["Letting the room warm up and dissolve the crystal.", "Ignoring tiny crystals forming on the wall.", "Changing too many variables at once."]
+    },
+    {
+      "id": "crystal-display", "name": "Preserving & Displaying", "tier": 4, "requires": ["large-single"], "hours": 15,
+      "summary": "Protect finished crystals from humidity and dust so they last for years and look their best.",
+      "steps": ["Dry crystals gently with a soft cloth and store them in sealed cases with silica gel for water-sensitive salts.", "Coat alum crystals with a thin layer of clear acrylic lacquer to slow weathering.", "Mount them on a dark background and light from the side to show faces.", "Photograph with macro and polarised light."],
+      "drills": ["Coat 3 crystals and leave them for 30 days, comparing them with 3 uncoated ones.", "Photograph one crystal in 5 different lighting setups."],
+      "mastery": "You keep a collection of at least 6 crystals that look unchanged after 6 months.",
+      "mistakes": ["Storing crystals in humid rooms.", "Putting a thick coat that clouds the surface.", "Handling crystals with damp hands."]
+    },
+    {
+      "id": "crystal-research", "name": "Experiments & Teaching", "tier": 5, "requires": ["large-single", "crystal-display"], "hours": 40,
+      "summary": "Run controlled experiments on growth and teach others, turning the hobby into real investigation.",
+      "steps": ["Design an experiment that changes only one variable, such as cooling rate, and measure final crystal size.", "Record at least 5 repeats per condition and present the averages with a chart.", "Run a hands-on workshop for a school or club teaching safe growth with alum.", "Compare your growth results with published solubility data."],
+      "drills": ["Run a 3 condition cooling rate experiment with 5 repeats each.", "Deliver one 45 minute workshop and collect feedback from attendees."],
+      "mastery": "You complete a controlled experiment with repeats and a written conclusion, and teach a workshop where every participant grows a crystal.",
+      "mistakes": ["Changing more than one variable at once.", "Drawing conclusions from one crystal.", "Teaching with toxic salts and no supervision."]
+    }
+  ]
+}

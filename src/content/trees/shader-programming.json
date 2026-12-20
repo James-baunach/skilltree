@@ -1,0 +1,103 @@
+{
+  "hobby": "shader-programming",
+  "nodes": [
+    {
+      "id": "gpu-mental-model", "name": "The Fragment Shader Mental Model", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand that a fragment shader is a function run once per pixel in parallel, taking coordinates and time and returning a colour.",
+      "steps": ["Open Shadertoy and read the default shader, identifying fragCoord, iResolution, iTime and the output fragColor.", "Normalise coordinates with fragCoord / iResolution.xy so your code works at any size.", "Return solid colours, then gradients using uv.x and uv.y.", "Remember there is no memory between pixels, each pixel computes independently."],
+      "drills": ["Make five different gradients, horizontal, vertical, radial, diagonal and checker, in one hour.", "Animate a colour change over time with sin(iTime) and keep the output in the 0 to 1 range."],
+      "mastery": "You write a shader from a blank page that shows an animated gradient using normalised, resolution-independent coordinates.",
+      "mistakes": ["Using raw pixel coordinates so the image changes with window size.", "Expecting variables to persist between pixels.", "Forgetting the output colour range is 0 to 1, not 0 to 255."],
+      "resources": [{ "title": "The Book of Shaders", "kind": "book", "by": "Patricio Gonzalez Vivo and Jen Lowe" }]
+    },
+    {
+      "id": "glsl-syntax-vectors", "name": "GLSL Syntax and Vector Math", "tier": 1, "requires": ["gpu-mental-model"], "hours": 6,
+      "summary": "Get fluent with vec2, vec3, vec4, swizzling and the built-in functions that make shader code short.",
+      "steps": ["Learn swizzling such as col.rgb, uv.yx and v.xxy, and constructors like vec3(uv, 0.0).", "Use mix, clamp, step, smoothstep, fract, floor, mod and abs until each is automatic.", "Write small helper functions and mind that floats need a decimal point, as in 1.0 and not 1.", "Read compiler error messages line by line and fix one at a time."],
+      "drills": ["Rewrite five expressions using swizzles and built-ins, aiming for half as many lines each.", "Plot step and smoothstep curves using colour and compare the results visually."],
+      "mastery": "You write a 20 line shader using vectors, swizzling and at least five built-in functions with no compile errors on the first run.",
+      "mistakes": ["Writing integer literals like 1 where floats are required.", "Confusing mod with the percent operator.", "Dividing by zero and getting black or NaN pixels."]
+    },
+    {
+      "id": "shapes-sdf2d", "name": "2D Shapes and Distance Fields", "tier": 1, "requires": ["glsl-syntax-vectors"], "hours": 8, "partyTrick": 10,
+      "summary": "Draw circles, boxes and lines using signed distance functions, the foundation of nearly all advanced shader work.",
+      "steps": ["Centre the coordinates with uv = (fragCoord - 0.5 * iResolution.xy) / iResolution.y so the origin is at the middle.", "Write a circle as length(uv) - r and a box using abs(p) - b, then convert to colour with smoothstep.", "Combine shapes with min for union, max for intersection and max(a, -b) for subtraction.", "Add outlines and soft glows by using the distance value directly."],
+      "drills": ["Draw a face from three circles, two boxes and an arc using only SDFs, within 45 minutes.", "Build a smooth union of two moving circles using a polynomial smooth min."],
+      "mastery": "You draw a recognisable animated scene of at least five combined SDF shapes with anti-aliased edges.",
+      "mistakes": ["Forgetting to correct for aspect ratio so circles become ovals.", "Using step so that edges are jagged.", "Not centring coordinates before scaling."]
+    },
+    {
+      "id": "patterns-noise", "name": "Patterns, Repetition and Noise", "tier": 2, "requires": ["shapes-sdf2d"], "hours": 10,
+      "summary": "Tile space with fract, rotate and scale coordinates and generate organic variation with hash, value noise and fractal Brownian motion.",
+      "steps": ["Repeat patterns using fract(uv * n) and give each cell an id with floor to randomise it.", "Write a hash function from sin and dot and use it for cell random values.", "Implement value noise by interpolating hashed grid corners, then gradient noise for smoother results.", "Layer octaves in fBm with a lacunarity of 2 and gain of 0.5 for clouds and terrain."],
+      "drills": ["Make a tiling pattern of 10 by 10 randomly coloured, rotated shapes.", "Build a cloud animation from five fBm octaves and compare the look at one, three and six octaves."],
+      "mastery": "You produce a seamless animated cloud or marble texture from your own noise function, without using texture lookups.",
+      "mistakes": ["Using a hash with visible repeating bands.", "Too many octaves causing slowdown for little detail.", "Forgetting the cell id when tiling so every tile is identical."]
+    },
+    {
+      "id": "colour-palettes", "name": "Colour, Palettes and Compositing", "tier": 2, "requires": ["shapes-sdf2d"], "hours": 6,
+      "summary": "Make shaders look beautiful using cosine palettes, gradients, gamma and alpha blending instead of garish raw RGB.",
+      "steps": ["Use the cosine palette formula a + b * cos(6.28318 * (c * t + d)) to get smooth colour ramps.", "Apply gamma correction with pow(col, vec3(1.0 / 2.2)) at the end for correct brightness.", "Blend layers with mix and alpha, and add vignette and subtle grain for polish.", "Convert HSV to RGB for hue-based effects."],
+      "drills": ["Create five different cosine palettes and apply each to the same noise field.", "Add gamma, vignette and tone mapping to one shader and compare before and after."],
+      "mastery": "You deliver a shader whose colours, contrast and finishing touches get positive feedback from three viewers on Shadertoy or Discord.",
+      "mistakes": ["Skipping gamma, so everything looks dark and muddy.", "Using pure saturated primary colours everywhere.", "Clipping bright values rather than tone mapping."]
+    },
+    {
+      "id": "transforms-animation", "name": "Transforms and Animation", "tier": 2, "requires": ["patterns-noise"], "hours": 8,
+      "summary": "Rotate, scale, warp and animate with matrices, easing and domain warping so scenes move with intent.",
+      "steps": ["Write a 2D rotation matrix with mat2(cos(a), -sin(a), sin(a), cos(a)) and apply it around the origin.", "Use easing curves such as smoothstep and pow for natural-feeling motion.", "Warp space by adding sin offsets to uv, then domain warp noise with noise to get flowing patterns.", "Loop animations seamlessly by using sin or fract over a fixed period."],
+      "drills": ["Make a perfect 6 second looping animation with a rotating, scaling pattern.", "Domain warp a noise field with itself twice and compare each step."],
+      "mastery": "You make a seamless looping shader of at least 5 seconds with eased motion and no visible jump at the loop point.",
+      "mistakes": ["Rotating around the corner instead of the centre.", "Linear motion that feels robotic.", "A loop that pops at the end because the period does not match."]
+    },
+    {
+      "id": "raymarching-basics", "name": "Raymarching 3D Scenes", "tier": 3, "requires": ["transforms-animation"], "hours": 15, "partyTrick": 15,
+      "summary": "Render 3D shapes with no meshes by marching a ray through a signed distance field and shading the hit point.",
+      "steps": ["Build a camera by creating a ray origin and a direction from uv with a focal length.", "Write a sphere tracing loop that steps by the scene distance until it hits at under 0.001 or exceeds a max distance.", "Calculate normals by sampling the distance field at small offsets and apply diffuse lighting.", "Add soft shadows and ambient occlusion by marching extra rays toward the light."],
+      "drills": ["Raymarch a sphere, plane and box with diffuse light and shadows in under 90 minutes.", "Set the max step count to 32, 64 and 128 and compare the artefacts and speed."],
+      "mastery": "You raymarch a lit 3D scene with at least four objects, soft shadows and a moving camera at 60 frames per second on a mid-range GPU.",
+      "mistakes": ["A step size that overshoots thin objects.", "Normals computed with too large an epsilon.", "Unbounded loops that freeze the GPU or the browser tab."],
+      "resources": [{ "title": "Inigo Quilez articles on distance functions", "kind": "site", "by": "Inigo Quilez" }]
+    },
+    {
+      "id": "lighting-materials", "name": "Lighting, Materials and Reflections", "tier": 3, "requires": ["raymarching-basics", "colour-palettes"], "hours": 15,
+      "summary": "Move beyond diffuse shading with specular highlights, Fresnel, reflections and physically inspired materials.",
+      "steps": ["Add Blinn-Phong specular and Fresnel rim light, controlling shininess per material.", "Trace reflection rays by marching again from the hit point in the reflected direction.", "Add ambient occlusion and a sky gradient for image-based light, and fog by distance.", "Assign material ids in the distance function so each object has its own colour and roughness."],
+      "drills": ["Render a scene with three materials, matte, metal and glass-like, and compare the highlights.", "Add fog and a sky gradient, and compare the scene with and without at the same camera angle."],
+      "mastery": "Your scene shows correct reflections, specular highlights and fog, and viewers can identify at least three distinct material types.",
+      "mistakes": ["Reflection rays starting inside the surface and hitting themselves.", "Specular without Fresnel looks plastic.", "Forgetting to normalise vectors before dot products."]
+    },
+    {
+      "id": "performance-optimisation", "name": "Performance and Debugging", "tier": 3, "requires": ["raymarching-basics"], "hours": 12,
+      "summary": "Profile and optimise shaders and debug black or NaN pixels by visualising intermediate values as colours.",
+      "steps": ["Debug by outputting normals, step counts and distances as colours instead of lighting.", "Reduce cost with bounding volumes, early exits and lower max steps in distant regions.", "Avoid dynamic branching where possible, and use cheap approximations for pow, normalize and sqrt.", "Measure with the Shadertoy frame time or a GPU profiler such as RenderDoc, on a lower-end device as well."],
+      "drills": ["Take a slow scene at 20 frames per second and optimise it to 60 frames per second.", "Visualise step counts as a heat map and trim the areas with the most steps."],
+      "mastery": "You double the frame rate of a heavy raymarched shader without a visible change in quality.",
+      "mistakes": ["Optimising before you have measured.", "Deep nested loops inside loops with large counts.", "Debugging by guessing instead of visualising values."]
+    },
+    {
+      "id": "engine-pipeline", "name": "Shaders in Engines and Pipelines", "tier": 4, "requires": ["lighting-materials", "performance-optimisation"], "hours": 40,
+      "summary": "Write vertex, fragment and compute shaders in a real engine, such as Unity, Unreal, Godot or WebGL and WebGPU, with textures, uniforms and buffers.",
+      "steps": ["Write a vertex shader that displaces meshes, and pass varyings, such as normals and UVs, to the fragment stage.", "Handle uniforms, textures, samplers and mipmaps, and build post-processing effects such as bloom and blur using render targets.", "Write compute shaders for particles or simulation, with workgroup sizes and storage buffers.", "Port a Shadertoy shader to your target engine, replacing iTime and iResolution with real uniforms."],
+      "drills": ["Port three of your Shadertoy shaders to an engine, with working uniforms and a timing comparison.", "Build a 100000 particle compute simulation and keep it above 60 frames per second."],
+      "mastery": "You ship a project in a real engine that uses custom vertex, fragment and compute shaders and holds a stable frame rate on target hardware.",
+      "mistakes": ["Copying Shadertoy code and not remapping its coordinates and Y axis.", "Mismatched uniform layouts causing wrong values.", "Reading and writing the same buffer without synchronisation."]
+    },
+    {
+      "id": "advanced-rendering", "name": "Advanced Rendering Techniques", "tier": 4, "requires": ["engine-pipeline"], "hours": 50,
+      "summary": "Implement volumetrics, global illumination approximations, path tracing, fluid simulation and stylised rendering from first principles.",
+      "steps": ["Implement volumetric clouds with raymarched density, light marching and Beer's law absorption.", "Write a small path tracer with Monte Carlo sampling, cosine-weighted bounces and accumulation over frames.", "Simulate fluids or reaction-diffusion with ping-pong buffers across multiple passes.", "Build a stylised look such as toon shading, hatching or outlines with edge detection."],
+      "drills": ["Build a path tracer that converges to a clean image in 500 samples, with a Cornell box scene.", "Write a reaction-diffusion simulation with ping-pong buffers that runs at 60 frames per second at 1080p."],
+      "mastery": "You implement one advanced technique from papers or talks, such as volumetric clouds or path tracing, and explain its maths to others.",
+      "mistakes": ["Biased sampling that gives dark or noisy images.", "Not clearing accumulation buffers on camera movement.", "Copying a paper's formula without checking units and signs."]
+    },
+    {
+      "id": "shader-portfolio", "name": "Original Work, Demoscene and Teaching", "tier": 5, "requires": ["advanced-rendering"], "hours": 100,
+      "summary": "Create original shader art or a size-limited demo, publish it, and teach others, which marks a master of the craft.",
+      "steps": ["Design an original scene with a concept, music sync and consistent art direction, not just a tech demo.", "Compete in a size-coding or demoscene compo such as a 4k intro, or a Shadertoy contest or a live coding event.", "Publish your sources, write a breakdown of the techniques and answer questions on the Shadertoy comments.", "Teach a workshop or write a tutorial series that takes a beginner from gradients to raymarching."],
+      "drills": ["Create a 2 minute audio-reactive shader piece and present it at a meetup or online compo.", "Write and publish five tutorials with commented code and live examples."],
+      "mastery": "You release an original piece to a public compo or exhibition, and your tutorials help at least 10 learners publish their first working shaders.",
+      "mistakes": ["Showing off technique with no art direction or concept.", "Publishing code with no explanation for learners.", "Ignoring GPU differences, so the piece fails on other machines."]
+    }
+  ]
+}

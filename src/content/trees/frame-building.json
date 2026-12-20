@@ -1,0 +1,101 @@
+{
+  "hobby": "frame-building",
+  "nodes": [
+    {
+      "id": "workshop-safety", "name": "Workshop Safety & Brazing Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Brazing uses open flame, hot metal and flux fumes. Set up a safe, ventilated workspace before any metal is heated.",
+      "steps": ["Work in a space with good ventilation or extraction, a non-flammable bench and a fire extinguisher within reach.", "Wear eye protection with shade, leather gloves, cotton or leather clothing and closed leather shoes.", "Learn the gas setup: regulators, flashback arrestors, hose checks and how to leak-test with soapy water.", "Take a short torch or brazing course if you can, and never work alone with open flame."],
+      "drills": ["Run a full safety walkthrough of your workspace and write down hazards and fixes.", "Leak-test your gas hoses and fittings three times over a week."],
+      "mastery": "You light, adjust and shut down a torch safely, with a leak-tested system, extinguisher and ventilation in place.",
+      "mistakes": ["Brazing near flammable materials or on a wooden bench.", "Skipping flashback arrestors.", "Breathing flux fumes in an unventilated space."]
+    },
+    {
+      "id": "frame-geometry", "name": "Frame Geometry & Rider Fit", "tier": 1, "requires": ["workshop-safety"], "hours": 8,
+      "summary": "A custom frame starts with numbers. Learn the key angles and lengths and how they relate to a rider's body and riding style.",
+      "steps": ["Learn the terms: top tube, seat tube, head tube angle, seat angle, chainstay length, bottom bracket drop and trail.", "Take your own body measurements: inseam, torso, arm length, and note your current best-fitting bike's numbers.", "Use a free frame design tool to sketch a simple road or touring frame and see how changing one angle affects the others.", "Decide on tyre size and mudguard clearance, since this determines your fork and stay lengths."],
+      "drills": ["Draw three full-size frame diagrams for different riding styles and compare their numbers.", "Measure two bikes you know and record all geometry numbers in a table."],
+      "mastery": "You produce a full geometry drawing for a frame that fits your body, with all angles and tube lengths explained.",
+      "mistakes": ["Copying another frame's numbers without checking fit.", "Forgetting tyre and mudguard clearance.", "Ignoring toe overlap on small frames."]
+    },
+    {
+      "id": "tube-selection", "name": "Tubing & Lug Selection", "tier": 1, "requires": ["frame-geometry"], "hours": 4,
+      "summary": "Different tubes have different wall thicknesses and butting. Choose steel tubing suited to your weight and use.",
+      "steps": ["Learn about common steel tube sets such as chromoly and their butted profiles, where walls are thicker at the ends.", "Match tube diameter and wall thickness to your weight and riding type, such as lighter for road and stronger for touring.", "Choose between lugged and fillet or TIG construction, and understand each one's build method.", "Order a tube set, lugs, dropouts and bottom bracket shell from a supplier, checking all sizes match."],
+      "drills": ["Compare three tube sets from supplier catalogues and write down the weight and use of each.", "Make a parts list for a full frame and check each part against your drawing."],
+      "mastery": "You specify a complete tube set and component list for your frame, with a reason for every choice.",
+      "mistakes": ["Choosing tubes too thin for your weight.", "Ordering mismatched lug and tube sizes.", "Forgetting dropouts and braze-ons."]
+    },
+    {
+      "id": "cutting-and-mitring", "name": "Cutting, Mitring & Cleaning Tubes", "tier": 2, "requires": ["tube-selection"], "hours": 14,
+      "summary": "Accurate tube ends create strong joints. Learn to cut to length and to mitre tube ends to fit round tubes tightly.",
+      "steps": ["Mark each tube from your drawing and cut with a tube saw or a fine-toothed hacksaw in a mitre guide, leaving 1 mm to file.", "Use a tube-notching jig or a mill to cut a mitre, and check the fit against its mating tube.", "File and deburr the ends, then test fit with a gap of no more than 0.1 mm for a strong braze or weld.", "Clean the joints thoroughly with abrasive cloth and degrease with solvent just before brazing."],
+      "drills": ["Cut and mitre 10 practice joints in offcuts, checking each with a feeler gauge.", "Practise cleaning and degreasing a joint, and note how a fingerprint can affect flow."],
+      "mastery": "You mitre three tubes to a gap of 0.1 mm or less, with clean edges and no filing marks.",
+      "mistakes": ["Cutting without leaving material for finish.", "Leaving a gap bigger than the filler can bridge.", "Touching cleaned joints with greasy fingers."]
+    },
+    {
+      "id": "brazing-practice", "name": "Brazing Practice Joints", "tier": 2, "requires": ["cutting-and-mitring", "workshop-safety"], "hours": 20,
+      "summary": "Heat the joint evenly and flow brass or silver filler into the gap by capillary action, producing a smooth, strong fillet.",
+      "steps": ["Apply flux to the joint, assemble in a jig and heat the thicker part first, keeping the flame moving.", "Wait for the flux to turn clear and the metal to glow a dull cherry red before feeding the filler rod.", "Let the filler flow into the joint, then pull the flame away to avoid overheating.", "Cool slowly, then wash off flux residue with hot water and a brush, and inspect with a magnifier."],
+      "drills": ["Braze 10 practice T-joints and cut them open to inspect for filler penetration.", "Braze 10 lugged joints and compare fillets for even flow."],
+      "mastery": "You braze a T-joint that passes a destructive bend test with the tube failing before the joint, and 5 consecutive joints with complete filler flow.",
+      "mistakes": ["Overheating the tube and burning the flux.", "Heating the filler, not the joint.", "Leaving flux on the metal where it will corrode."]
+    },
+    {
+      "id": "jig-and-alignment", "name": "Jig Setup & Alignment", "tier": 2, "requires": ["brazing-practice"], "hours": 12,
+      "summary": "A frame must be straight. Use a jig or surface table to hold tubes in the drawn geometry and check alignment at each step.",
+      "steps": ["Set up the jig to your drawing's dimensions and verify all measurements with a steel rule and angle gauge.", "Tack the main triangle in place with small brazes, checking head tube and seat tube parallelism.", "Check alignment using a string or a laser line along the head tube, seat tube and rear dropouts.", "Re-measure after each stage and correct before the filler sets."],
+      "drills": ["Set up the jig and measure it three times, recording each variation.", "Tack and check a practice triangle, noting any distortion after cooling."],
+      "mastery": "You tack a main triangle that checks within 1 mm of your drawing across all dimensions.",
+      "mistakes": ["Trusting the jig without checking it.", "Fully brazing before tacking and checking.", "Letting heat distort tubes unevenly."]
+    },
+    {
+      "id": "main-triangle", "name": "Building the Main Triangle", "tier": 3, "requires": ["jig-and-alignment"], "hours": 25,
+      "summary": "Join the head tube, top tube, down tube and seat tube into a straight, strong main triangle with clean joints.",
+      "steps": ["Tack the head tube, top tube and down tube in the jig, then tack the seat tube and bottom bracket shell.", "Re-check all angles and lengths, then braze each joint fully, working opposite sides to limit distortion.", "Allow the frame to cool slowly, then remove flux and inspect all joints for gaps and pinholes.", "Check the alignment of the bottom bracket and head tube with a facing and reaming tool."],
+      "drills": ["Build a practice main triangle from cheap tubing and test it for alignment.", "Cut open one practice joint and compare penetration with your plan."],
+      "mastery": "You build a main triangle that measures within 1 mm of your drawing, with complete, clean joints and no pinholes.",
+      "mistakes": ["Brazing one side and letting it pull the frame.", "Skipping a post-braze alignment check.", "Quenching hot joints in cold water."]
+    },
+    {
+      "id": "rear-triangle", "name": "Stays, Dropouts & Rear Triangle", "tier": 3, "requires": ["main-triangle"], "hours": 25,
+      "summary": "Add chainstays, seatstays and dropouts so the rear wheel sits centred, in line with the front, and with correct clearance.",
+      "steps": ["Mitre and crimp or bend the chainstays for tyre and chainring clearance, and braze them to the bottom bracket shell.", "Fit the dropouts and seatstays, aligning the dropouts so that the rear wheel centres in the frame.", "Check rear spacing with a spacing gauge, usually 130 mm for road and 135 mm for touring or mountain.", "Braze in stages and re-check alignment, then add brake bridges and braze-ons."],
+      "drills": ["Check rear wheel dishing and centring with a frame alignment gauge on a practice frame.", "Practise setting stay lengths to within 0.5 mm over three attempts."],
+      "mastery": "You complete a rear triangle with the wheel centred to within 1 mm, correct spacing and full clearance for tyres and mudguards.",
+      "mistakes": ["Pinching the chainstays too much and cracking them.", "Mismatching dropouts.", "Skipping the check of wheel centring."]
+    },
+    {
+      "id": "braze-ons-and-details", "name": "Braze-Ons, Bridges & Cable Routing", "tier": 3, "requires": ["main-triangle"], "hours": 14,
+      "summary": "Add the small parts that make a frame usable: bottle bosses, cable guides, rack mounts and brake bridges, using lower temperatures to protect the tubes.",
+      "steps": ["Mark positions from your drawing and tack each braze-on in place with a drop of flux and a small amount of filler.", "Use silver solder or low-temperature filler near thin butted sections to avoid overheating and weakening the tube.", "Check bottle boss spacing, rack eyelet alignment and cable guide lines before final brazing.", "Clean and inspect each fitting, then test thread depth with the actual bolts."],
+      "drills": ["Braze 10 bottle bosses to a scrap tube and check each against a bolt and gauge.", "Practise low-temperature brazing on thin tube and examine the tube for discolouration."],
+      "mastery": "You fit a full set of braze-ons that align within 1 mm and show no overheating discolouration on the surrounding tube.",
+      "mistakes": ["Overheating thin tube walls near a boss.", "Placing bosses before checking bottle clearance.", "Forgetting to chase threads after brazing."]
+    },
+    {
+      "id": "alignment-finish", "name": "Alignment, Facing & Finishing", "tier": 4, "requires": ["rear-triangle"], "hours": 20,
+      "summary": "Face and chase the frame for components to fit perfectly, align it with a frame table and finish the surfaces.",
+      "steps": ["Face the head tube and bottom bracket shell and chase the threads so that bearings and cups seat true.", "Use an alignment table and gauges to check the frame for twist and offset, and cold-set minor errors.", "File and sand joints to a smooth fillet, removing excess filler without thinning the tubes.", "Degrease and prepare for paint or powder coat, applying a rust inhibitor inside the tubes."],
+      "drills": ["Measure a finished frame for twist at four reference points and record results.", "Sand and finish one joint to a smooth profile, then inspect under raking light."],
+      "mastery": "You deliver a frame that aligns within 1 mm on a table, with all faced surfaces true and a smooth, rust-protected finish.",
+      "mistakes": ["Over-filing tube walls at the joints.", "Cold-setting without measuring first.", "Leaving the inside of the tubes unprotected."]
+    },
+    {
+      "id": "fork-and-fit", "name": "Fork Building & Test Ride", "tier": 4, "requires": ["alignment-finish"], "hours": 20,
+      "summary": "Build or choose a fork with the right rake, assemble the bicycle and test ride it to check handling and fit.",
+      "steps": ["Calculate fork rake to give the trail you designed, then bend or fit blades and braze them into the crown.", "Check the fork for alignment, wheel clearance and steerer length before cutting.", "Assemble the bike with components and carry out a careful pre-ride inspection of all joints and bolts.", "Test ride in a quiet place, noting steering feel, comfort and any rub or flex, and record notes for the next build."],
+      "drills": ["Measure rake and trail on a finished fork and compare to the design numbers.", "Ride three test sessions and log handling notes after each."],
+      "mastery": "You complete a bike with a fork that tracks straight hands-free, with measured trail within 3 mm of your design.",
+      "mistakes": ["Cutting the steerer before checking the fit.", "Riding before inspecting every joint.", "Ignoring a pulling or shimmy as an alignment problem."]
+    },
+    {
+      "id": "custom-practice", "name": "Custom Builds, Commissions & Teaching", "tier": 5, "requires": ["fork-and-fit"], "hours": 60,
+      "summary": "Build frames for other riders to a fit and brief, document your process, and teach what you know to the next builder.",
+      "steps": ["Take a client through a fit session and design brief, including budget, riding goals and clearances.", "Build a frame to their geometry, keeping a build log with photos and measurements at each stage.", "Test and adjust the finished bike with the client and record feedback for future improvements.", "Teach a beginner the safety, cutting and brazing basics, and review their practice joints."],
+      "drills": ["Build 3 frames in a year for different riders and compare the feedback.", "Teach a basic brazing session for a small group and review each person's joint."],
+      "mastery": "You deliver a custom frame to a client that fits, rides well and passes a structural inspection, and have helped another person produce their first sound joint.",
+      "mistakes": ["Skipping the written brief and agreeing a vague design.", "Taking on a commission before your joints are reliable.", "Neglecting to document the build and measurements."]
+    }
+  ]
+}

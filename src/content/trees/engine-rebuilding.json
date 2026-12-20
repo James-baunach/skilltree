@@ -1,0 +1,101 @@
+{
+  "hobby": "engine-rebuilding",
+  "nodes": [
+    {
+      "id": "engine-theory", "name": "Four-Stroke Theory and Engine Anatomy", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Understand how intake, compression, power and exhaust work together and what every major part in the block does.",
+      "steps": ["Learn the four stroke cycle and how the crank, rods, pistons, camshaft and valves are timed together.", "Identify the block, head, crankshaft, main bearings, rod bearings, piston rings, oil pump and timing drive on a diagram.", "Read the workshop manual for your engine and note the specifications for torque, clearances and wear limits.", "Study a cutaway or a stripped spare engine and trace the oil flow through each passage."],
+      "drills": ["Draw the oil path from the pump through the filter, main bearings, crank and head from memory.", "Name and describe the job of 25 engine parts using a labelled exploded diagram."],
+      "mastery": "You can explain the four strokes and trace the oil and coolant path through your engine without referring to notes.",
+      "mistakes": ["Starting a teardown without reading the workshop manual.", "Confusing bearing clearance with ring end gap.", "Ignoring the engine's specific tolerances and using generic numbers."]
+    },
+    {
+      "id": "tools-and-measuring", "name": "Precision Measuring Tools", "tier": 1, "requires": ["engine-theory"], "hours": 10,
+      "summary": "Learn to read and care for micrometers, dial bore gauges, calipers, feeler gauges and plastigauge, because engine rebuilding is measurement.",
+      "steps": ["Learn to read an outside micrometer to 0.01 mm and check it with a standard gauge block.", "Use a dial bore gauge, zeroed against a micrometer set at nominal size, to measure cylinder diameter.", "Use feeler gauges for ring end gap, valve clearance and endplay checks.", "Store tools clean and dry, and measure parts at the same room temperature."],
+      "drills": ["Measure the same crankshaft journal ten times at different positions and aim for a spread under 0.005 mm.", "Check your micrometer against a known standard before every session for a week."],
+      "mastery": "You can measure a 50 mm part to within 0.005 mm repeatedly and show the readings match a standard.",
+      "mistakes": ["Measuring a warm part, which reads larger.", "Over tightening the micrometer and reading a false value.", "Using a worn or uncalibrated tool without checking it."]
+    },
+    {
+      "id": "teardown-inspect", "name": "Teardown and Inspection", "tier": 1, "requires": ["engine-theory"], "hours": 12,
+      "summary": "Remove the engine and strip it in order, labelling everything and looking for the signs of what failed and why.",
+      "steps": ["Mount the engine on a stand with Grade 8 bolts and drain all fluids into labelled containers.", "Photograph each stage, bag and label fasteners, and keep valve train parts in order in a numbered tray.", "Mark rod caps and main caps with matching numbers using a punch, never a scribe on a mating surface.", "Look for scoring, discoloured bearings, a polished cylinder wall or metal in the oil to diagnose the cause of failure."],
+      "drills": ["Strip a spare short block and identify at least three wear patterns on bearings and pistons.", "Re-assemble your labelled valve train mockup in the right order from photos alone."],
+      "mastery": "You have a fully stripped engine, every part labelled and a written note on likely causes of wear or failure.",
+      "mistakes": ["Mixing the rod caps and bearings between cylinders.", "Removing the head bolts in the wrong order and warping the head.", "Throwing away the old parts before comparing with the new ones."]
+    },
+    {
+      "id": "cleaning-crack-check", "name": "Cleaning, Crack Checking and Machine Shop Prep", "tier": 2, "requires": ["teardown-inspect", "tools-and-measuring"], "hours": 14,
+      "summary": "Clean every part to bare metal and decide what needs the machine shop by magnetic particle or dye penetrant checks and measurements.",
+      "steps": ["Hot tank or solvent clean the block and head, then brush every oil gallery and blow them dry.", "Remove the core plugs, check for cracks with dye penetrant and examine the deck for warping.", "Measure block and head flatness with a straight edge and feeler gauge, and note any bow.", "Decide with a machinist what needs boring, honing, decking, line boring or crank grinding."],
+      "drills": ["Check a block deck at six points with a straight edge and record the largest gap.", "Brush and clear all oil galleries and confirm a clean patch of solvent exits each one."],
+      "mastery": "You have clean, inspected parts with a documented list of required machining agreed with your machinist.",
+      "mistakes": ["Leaving grit in the oil galleries, which wrecks new bearings.", "Skipping crack checks on a used block or head.", "Ordering parts before the machining sizes are known."]
+    },
+    {
+      "id": "bore-hone-fit", "name": "Cylinder Bores, Honing and Piston Fit", "tier": 2, "requires": ["cleaning-crack-check"], "hours": 14,
+      "summary": "Measure bore wear, taper and out of round, choose oversize pistons if needed and make sure the final hone gives the right clearance and cross hatch.",
+      "steps": ["Measure each bore at the top, middle and bottom in two directions with a dial bore gauge and compare to the limit.", "Decide on a hone or an oversize bore, with pistons bought to match, with 0.025 to 0.05 mm clearance typical.", "Ask the shop to do the final hone with a torque plate fitted so the bore keeps its shape under load.", "Check each piston's fit and file ring end gap to the specification."],
+      "drills": ["Measure and plot taper and out of round for all cylinders on a spare block.", "Check ring end gap in each bore with the ring squared by an inverted piston and file to spec."],
+      "mastery": "Every bore is within the manual's limits, with documented piston clearance and ring end gap for each cylinder.",
+      "mistakes": ["Honing without a torque plate and getting a distorted bore.", "Reusing rings in a bore that has been honed to a new size.", "Skipping ring end gap checks, which can lead to broken rings."]
+    },
+    {
+      "id": "crank-bearings", "name": "Crankshaft, Rod and Main Bearings", "tier": 2, "requires": ["cleaning-crack-check", "tools-and-measuring"], "hours": 14,
+      "summary": "Check the crankshaft for wear and straightness, pick the right bearing size and set oil clearance with plastigauge.",
+      "steps": ["Measure the main and rod journals for taper and out of round and decide whether to grind to the next undersize.", "Check crankshaft runout on V blocks with a dial gauge and confirm it is within limits.", "Install bearing shells dry and clean, with the tangs seated and oil holes lined up.", "Use plastigauge to check clearance, typically 0.02 to 0.05 mm, then torque caps to spec in stages."],
+      "drills": ["Measure each journal at four points and record taper and ovality against the limit.", "Check oil clearance at all main bearings with plastigauge and note the results."],
+      "mastery": "You have a crank spinning freely in the block with every main and rod bearing clearance inside the specified range.",
+      "mistakes": ["Touching bearing surfaces with greasy fingers.", "Turning the crank with plastigauge in place and smearing it.", "Torquing caps in the wrong sequence."]
+    },
+    {
+      "id": "pistons-short-block", "name": "Assembling the Short Block", "tier": 3, "requires": ["bore-hone-fit", "crank-bearings"], "hours": 16,
+      "summary": "Assemble the pistons, rods, rings and crank into the block with clean hands, correct ring orientation and proper lubrication.",
+      "steps": ["Wash the block in hot soapy water, dry it, and wipe the bores with a clean white cloth until it stays white.", "Fit rings in the right order and direction, with end gaps staggered and the marks pointing up.", "Lubricate bores and bearings with assembly lube and install pistons with a ring compressor.", "Torque rod bolts using the stretch or angle method from the manual, and check that the crank spins freely after each piston."],
+      "drills": ["Fit and remove one piston assembly three times until your ring orientation is always right.", "Check the crank turning torque after each piston is installed and flag any sudden increase."],
+      "mastery": "You have a complete short block that turns smoothly by hand with a steady torque and no tight spots.",
+      "mistakes": ["Installing rings upside down so they pump oil.", "Using dirty tools or rags that leave lint in the bores.", "Reusing stretch rod bolts that must be replaced."]
+    },
+    {
+      "id": "head-valves", "name": "Cylinder Head and Valve Work", "tier": 3, "requires": ["cleaning-crack-check"], "hours": 22,
+      "summary": "Recondition the head with new valve seals, valve lapping or cutting, spring checks and proper deck flatness.",
+      "steps": ["Use a spring compressor safely, with eye protection, to take apart the valve train and keep parts in order.", "Check valve stem to guide clearance and replace worn guides before cutting the seats.", "Lap or have cut the valve seats to the right angle and check contact with engineer's blue.", "Measure spring free length and pressure and replace any weak or uneven springs."],
+      "drills": ["Lap one set of valves and check the seat pattern is a full, even ring with engineer's blue.", "Test a head by filling each combustion chamber with solvent and checking for seepage past each valve."],
+      "mastery": "Every valve seals without leak by solvent test, with guides, seats and springs within spec.",
+      "mistakes": ["Compressing springs without eye protection.", "Lapping with too much compound and rounding the seat.", "Reusing old valve stem seals."]
+    },
+    {
+      "id": "timing-assembly", "name": "Timing, Cams and Final Assembly", "tier": 3, "requires": ["pistons-short-block", "head-valves"], "hours": 20,
+      "summary": "Time the cams to the crank exactly, set valve clearances and finish the engine with new gaskets, oil pump and sealed fasteners.",
+      "steps": ["Align the timing marks as the manual shows, and rotate the engine by hand twice to confirm the marks come back.", "Check piston to valve clearance on interference engines before rotating the engine under power.", "Set valve lash with feeler gauges or shims and recheck after the engine is fully tight.", "Torque the head bolts in the right pattern and stages, using new head gasket and bolts."],
+      "drills": ["Set the timing from cold three times and verify each result by rotating twice and re-checking marks.", "Check and record the valve lash for every valve with the engine at room temperature."],
+      "mastery": "Timing marks align after two full turns, the engine spins freely by hand, and every valve clearance is within spec.",
+      "mistakes": ["Skipping the hand rotation test and bending valves.", "Torquing the head bolts in the wrong order.", "Using old gaskets and sealant that fail later."]
+    },
+    {
+      "id": "first-start-break-in", "name": "First Start and Break-In", "tier": 4, "requires": ["timing-assembly"], "hours": 12,
+      "summary": "Prime the oil system, fire the engine for the first time and run in rings and cams correctly.",
+      "steps": ["Pre fill the filter, prime the oil pump with a drill and check oil pressure at the gauge before the first start.", "Use a break in oil with high zinc if the engine has a flat tappet cam and run it at 2000 to 2500 rpm for 20 minutes.", "Watch for leaks, abnormal noises, overheating and low oil pressure with a fire extinguisher at hand.", "Change the oil and filter after the first hour, cutting open the filter to look for metal."],
+      "drills": ["Run the heat cycle routine with three cool downs and retorque the head if the manual calls for it.", "Compare the cut open filter at 1 hour and 500 km and record any change in debris."],
+      "mastery": "The engine starts first time, holds steady oil pressure, shows no leaks and the first filter shows no metal beyond fine dust.",
+      "mistakes": ["Starting a dry engine without priming the oil system.", "Idling for long periods during the cam break in.", "Skipping the early oil change."]
+    },
+    {
+      "id": "performance-build", "name": "Blueprinting and Performance Builds", "tier": 4, "requires": ["first-start-break-in"], "hours": 40,
+      "summary": "Blueprint the engine to exact specifications, balance the rotating assembly and choose parts for a planned power goal.",
+      "steps": ["Measure and record every clearance and compare with the ideal numbers for your use, not just the limits.", "Balance the crank, rods, pistons and flywheel, with every rod and piston matched in weight to within one gram.", "Select cam, compression ratio and fuelling for your goal and check piston to head and valve clearance.", "Test on a dyno or with wideband air fuel gauge and adjust the tune safely."],
+      "drills": ["Weigh and match all pistons and rods to within 1 g and document the results.", "Run three dyno pulls, compare the power curves and record the air fuel ratio at peak power."],
+      "mastery": "You have built an engine to a measured, documented spec and verified its power and air fuel ratio on a dyno.",
+      "mistakes": ["Chasing power without upgrading oiling and cooling.", "Ignoring balancing and getting vibration at high rpm.", "Choosing mismatched parts that fight each other."]
+    },
+    {
+      "id": "pro-standards", "name": "Professional Standards and Teaching", "tier": 5, "requires": ["performance-build"], "hours": 60,
+      "summary": "Work to a professional standard with documentation, handle difficult engines such as seized and cracked ones, and teach others.",
+      "steps": ["Keep build sheets with every measurement, part number and torque for each engine you rebuild.", "Pursue a recognised qualification such as an engine machinist or automotive technician certificate.", "Take on a damaged engine, such as one with a spun bearing or a cracked head, and plan a repair or replacement.", "Teach a small class or club how to measure and assemble a short block."],
+      "drills": ["Write a complete build sheet for a rebuild and have a peer check it for missing numbers.", "Teach one person how to use a bore gauge and micrometer to a repeatable result."],
+      "mastery": "You deliver a documented rebuild that runs 10,000 km without problems, and you have taught another person to measure an engine properly.",
+      "mistakes": ["Skipping the documentation and being unable to trace faults.", "Teaching shortcuts that skip measuring.", "Taking on paid work without insurance or proper tools."]
+    }
+  ]
+}

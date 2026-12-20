@@ -1,0 +1,101 @@
+{
+  "hobby": "storm-chasing",
+  "nodes": [
+    {
+      "id": "storm-basics", "name": "Thunderstorm Basics", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn what makes a thunderstorm work: instability, moisture and lift. Everything you forecast later rests on this.",
+      "steps": ["Read about the three ingredients of a storm: moisture, instability and a lifting mechanism such as a front or dryline.", "Learn the life cycle of an ordinary cell: towering cumulus, mature stage with updraft and downdraft, then dissipation.", "Learn the difference between single cell, multicell, squall line and supercell storms.", "Watch a few time-lapse videos and name each storm type you see and where the updraft sits."],
+      "drills": ["Sketch a cross-section of a mature thunderstorm from memory, labelling updraft, downdraft, anvil and outflow, 3 times.", "Spend 5 days watching the sky and logging cloud types and whether towers grow past 3 km."],
+      "mastery": "You can explain in two minutes, without notes, why a storm forms and tell a multicell from a supercell in a picture.",
+      "mistakes": ["Thinking dark clouds alone mean severe weather.", "Ignoring the role of the lifting trigger.", "Treating all storms as equally dangerous or equally interesting."]
+    },
+    {
+      "id": "lightning-safety", "name": "Lightning & Storm Safety", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand the real hazards before you drive toward anything: lightning, hail, flash flooding and tornadoes.",
+      "steps": ["Learn the 30-30 rule: take shelter if thunder follows lightning within 30 seconds, and wait 30 minutes after the last thunder.", "Practise that a hard-topped vehicle is shelter from lightning, but an open-air position under a tree or on a hill is not.", "Learn that most storm deaths come from flooding, so never drive through water you cannot see the road under.", "Write a personal safety card covering hail size limits, escape directions and a rule for who can call a retreat."],
+      "drills": ["Memorise the safety card and recite it to a friend until you can do it in under 60 seconds.", "Estimate distance to 10 lightning strikes by counting seconds, then check against a lightning map app."],
+      "mastery": "You can state the lightning, flood and hail rules from memory and describe what you would do if a tornado warning is issued for your location.",
+      "mistakes": ["Standing outside a car to photograph close lightning.", "Believing rubber tyres protect you rather than the metal body.", "Driving into flooded dips because the water looks shallow."]
+    },
+    {
+      "id": "weather-observing", "name": "Weather Observation", "tier": 1, "requires": ["storm-basics"], "hours": 6,
+      "summary": "Learn to read surface observations and the sky, so you can spot changes as a storm day develops.",
+      "steps": ["Learn to read a METAR or surface station plot: temperature, dew point, wind and pressure.", "Track dew point through a day and note how it changes before storms fire.", "Practise identifying wall clouds, shelf clouds, inflow tails and rain-free bases by sight.", "Keep a weather diary with wind direction and cloud notes for two weeks."],
+      "drills": ["Read 20 surface observations from different stations and say whether the air is moist or dry.", "Log dew point and wind every 3 hours for 7 days."],
+      "mastery": "You can read a surface plot, state the dew point and wind shift, and correctly name a shelf cloud versus a wall cloud in 8 of 10 photos.",
+      "mistakes": ["Confusing temperature with dew point when judging moisture.", "Naming every low cloud a wall cloud.", "Skipping the diary and relying on memory."]
+    },
+    {
+      "id": "radar-reading", "name": "Radar Reading", "tier": 2, "requires": ["weather-observing"], "hours": 12,
+      "summary": "Use reflectivity and velocity radar to judge a storm's strength, motion and rotation in real time.",
+      "steps": ["Learn reflectivity colours and the hook echo, bow echo and hail spike signatures.", "Learn velocity data: green is toward the radar, red is away, and tight couplets signal rotation.", "Learn beam height: the farther from the radar, the higher it samples, so low rotation can be missed.", "Compare archived radar loops to storm reports for severe days."],
+      "drills": ["Review 10 archived supercell loops and mark the hook echo and velocity couplet in each.", "Use a radar app live on 5 storm days and note storm motion and speed."],
+      "mastery": "You can identify a supercell from reflectivity and velocity in 8 of 10 unseen radar images and explain beam height limits.",
+      "mistakes": ["Trusting radar rotation far from the site without checking beam height.", "Confusing ground clutter or birds with storm echoes.", "Reading only reflectivity and ignoring velocity."]
+    },
+    {
+      "id": "forecast-models", "name": "Model Forecasting", "tier": 2, "requires": ["storm-basics", "weather-observing"], "hours": 14,
+      "summary": "Use forecast models and outlooks to pick a storm day several days ahead.",
+      "steps": ["Learn to read the Storm Prediction Center convective outlooks and what the risk categories mean.", "Learn to read model maps: 500 mb winds, CAPE, surface dew points and low-level wind.", "Understand deep layer shear above about 40 knots as a key ingredient for supercells.", "Compare two different models and note where they disagree on timing and storm mode."],
+      "drills": ["Make a written forecast 3 days ahead for 10 storm days and grade it against what happened.", "Compare CAPE, shear and dew point maps for 5 past tornado days."],
+      "mastery": "You can write a target-area forecast the day before and be within about 150 km of a storm that becomes severe on at least 6 of 10 attempts.",
+      "mistakes": ["Trusting a single model run.", "Chasing high CAPE with no shear.", "Ignoring capping inversions that stop storms from forming."]
+    },
+    {
+      "id": "navigation-roads", "name": "Navigation & Road Network", "tier": 2, "requires": ["lightning-safety"], "hours": 10,
+      "summary": "Plan routes with road networks, escape options and live data so you can position safely.",
+      "steps": ["Study road grids in your chase region and learn where rivers, forests and hills limit visibility.", "Set up a live navigation and radar app with a mount that lets you check it without touching it while driving.", "Plan two escape routes before you commit to a position.", "Learn local laws about parking, private land and road closures."],
+      "drills": ["Plan a route for 5 past storm days and mark the escape roads, bridges and dead ends.", "Practise a 'reposition' of 30 km in rural areas using only your planned route."],
+      "mastery": "You can plan a route to a target storm, point out two escape roads and avoid dead ends without stopping to read the map.",
+      "mistakes": ["Choosing a road with no side exits near the storm.", "Looking at the phone while driving instead of pulling over.", "Parking on narrow shoulders or private property."]
+    },
+    {
+      "id": "storm-structure", "name": "Storm Structure Recognition", "tier": 3, "requires": ["radar-reading", "forecast-models"], "hours": 25,
+      "summary": "Read a storm visually and with radar together, and know where its hazards are.",
+      "steps": ["Learn the layout of a classic supercell: forward flank, rear flank downdraft, inflow region and the safe 'south and east' view for a typical northern hemisphere storm.", "Identify a wall cloud, hook, clear slot and rain-free base while on the road.", "Track hail and tornado risks relative to the updraft and rain core.", "Practise comparing radar and what you see to decide if the storm is strengthening or weakening."],
+      "drills": ["Observe 10 storms and sketch their structure, labelling the inflow and the core.", "Mark where hail fell on a map for 5 storms and compare with radar."],
+      "mastery": "You can identify the updraft, inflow and likely hail zone of a live supercell and place yourself in a safe viewing position in 5 consecutive chases.",
+      "mistakes": ["Positioning in the hail core to get closer.", "Misjudging a rain-wrapped tornado as nothing there.", "Ignoring storm motion and getting cut off by new cells."]
+    },
+    {
+      "id": "photo-lightning", "name": "Storm & Lightning Photography", "tier": 3, "requires": ["radar-reading", "lightning-safety"], "hours": 20,
+      "summary": "Capture lightning and storm structure with correct camera settings from a safe place.",
+      "steps": ["Use a tripod and shoot lightning with a bulb or 5 to 30 second exposure at f/5.6 to f/8 and ISO 100.", "Trigger exposures with a remote or lightning trigger, never holding metal tripods in an exposed spot.", "Shoot structure wide with a 14 to 24 mm lens and show scale with foreground.", "Review exposures and trim noise carefully in post."],
+      "drills": ["Shoot 3 storms and keep at least 5 sharp lightning frames from each.", "Take 20 wide structure photos and pick the 3 best composed ones."],
+      "mastery": "You deliver 10 sharp, correctly exposed lightning photos from a safe position, with no shots taken under dangerous conditions.",
+      "mistakes": ["Setting too long an exposure so bolts blow out.", "Holding a tripod in the open during strikes.", "Missing focus because auto focus hunts in the dark."]
+    },
+    {
+      "id": "chase-strategy", "name": "Chase Strategy & Positioning", "tier": 3, "requires": ["storm-structure", "navigation-roads"], "hours": 25,
+      "summary": "Combine forecast, radar and road data into a decision about where to be and when to leave.",
+      "steps": ["Choose a target at dawn, then update it with fresh data through the day.", "Decide a 'first storm' versus 'long-term' pick and a time to give up on poor targets.", "Practise leaving the storm early as it approaches, rather than staying in its path.", "Debrief afterwards: what the forecast said, what you did and how it turned out."],
+      "drills": ["Run 5 chases with a written target and a decision log, and score your calls afterward.", "Practise a 20 minute 'bailout' plan with a partner for a storm that turns toward you."],
+      "mastery": "You complete 5 chases where you reach a mature storm, keep an escape route, and can explain each major decision in a debrief.",
+      "mistakes": ["Staying with a bad target out of sunk cost.", "Chasing alone with no one to watch the radar.", "Skipping the debrief so mistakes repeat."]
+    },
+    {
+      "id": "skywarn-spotter", "name": "Spotter Training & Reporting", "tier": 4, "requires": ["chase-strategy"], "hours": 30,
+      "summary": "Train as a certified storm spotter and report accurate observations to the weather service.",
+      "steps": ["Attend a local SKYWARN or equivalent spotter course run by your weather service.", "Learn standard reporting criteria for hail size, wind damage, funnels and flooding.", "Report observations by radio, app or phone with location, time and size reference objects.", "Learn when to relay and when to stand back, so you do not become a casualty."],
+      "drills": ["Make 10 timely and accurate reports during real storms and check them against the weather service logs.", "Describe hail to a partner using coin and ball sizes until your estimates are correct 8 of 10 times."],
+      "mastery": "You hold current spotter certification and your last 10 reports were accepted as accurate by the local weather service.",
+      "mistakes": ["Reporting guesses with no time or location.", "Overstating hail size.", "Forgetting to update or cancel a report."]
+    },
+    {
+      "id": "tornado-intercept", "name": "Advanced Intercepts & Risk Management", "tier": 4, "requires": ["chase-strategy", "skywarn-spotter"], "hours": 60,
+      "summary": "Handle fast-moving supercell intercepts with a partner and a clear safety margin.",
+      "steps": ["Set a minimum safe distance and a rule to back out as the storm approaches, for example at least 1 km from a tornado.", "Use a navigator to monitor radar and tell the driver about cores, new cells and road changes.", "Practise a 'cut-off' scenario: how you lose a road to hail or flooding and where you go next.", "Review every near-miss and update your safety rules afterward."],
+      "drills": ["Run 5 intercepts with a written minimum distance, then review whether you broke it.", "Rehearse emergency actions for hail, flooding and tornado approach in a parked car."],
+      "mastery": "You complete 10 intercepts in a row without a safety rule violation and can explain each retreat decision.",
+      "mistakes": ["Getting close to a rain-wrapped tornado because you cannot see it.", "Chasing in a car with bald tyres or low fuel.", "Letting a convoy pressure you into risk."]
+    },
+    {
+      "id": "chase-mentor", "name": "Expedition Leader & Mentor", "tier": 5, "requires": ["tornado-intercept", "photo-lightning"], "hours": 80,
+      "summary": "Lead chases, teach safe practice and share your work with the community.",
+      "steps": ["Lead a small group of newer chasers on a planned day, with briefings before and after.", "Publish a debrief with maps, radar, photos and honest mistakes for others to learn from.", "Teach a workshop on forecasting, radar and storm safety to a local club.", "Contribute verified reports and photos to research groups or weather services."],
+      "drills": ["Lead 3 chases with newer members and collect feedback from each.", "Give 2 public talks with Q and A on chase safety."],
+      "mastery": "You lead groups for a full season with zero safety incidents and your published debriefs are used by other chasers.",
+      "mistakes": ["Taking guests into risks you would avoid yourself.", "Selling the thrill and skipping the safety message.", "Posting dangerous behaviour as an example to copy."]
+    }
+  ]
+}

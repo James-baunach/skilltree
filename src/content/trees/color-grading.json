@@ -1,0 +1,101 @@
+{
+  "hobby": "color-grading",
+  "nodes": [
+    {
+      "id": "resolve-interface", "name": "Resolve Interface & Project Setup", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Set up DaVinci Resolve with the right project settings so your colour work is accurate from the start. A clean setup prevents hard-to-find problems later.",
+      "steps": ["Create a project at your footage's frame rate and resolution, and import clips into the Media page.", "Open the Color page and find the viewer, nodes, scopes, wheels and gallery panels.", "Set the project's colour science and timeline colour space deliberately, such as DaVinci YRGB Colour Managed or Rec.709.", "Make a test timeline of five clips and save a still of each so you can compare later."],
+      "drills": ["Set up three new projects with different frame rates, 24, 25 and 30, and check each plays correctly.", "Import one shot and label its colour space, bit depth and codec in your notes."],
+      "mastery": "You set up a project from scratch, pick a colour space on purpose and reach the Color page with the correct scopes open in under 5 minutes.",
+      "mistakes": ["Grading in the wrong colour space without realising.", "Using a laptop display straight from the box as a reference.", "Ignoring the frame rate of the source clips."]
+    },
+    {
+      "id": "reading-scopes", "name": "Reading Scopes", "tier": 1, "requires": ["resolve-interface"], "hours": 6,
+      "summary": "Learn to read the waveform, parade, vectorscope and histogram. Scopes show what your eyes and monitor cannot be trusted to see.",
+      "steps": ["Open the waveform and note that 0 to 100 percent means black to white, and that clipping appears flat against the top.", "Use the RGB parade to find colour casts, where one channel sits higher or lower than the others.", "Use the vectorscope and find the skin tone line, which sits between red and yellow at about 11 o'clock.", "Adjust a clip's lift, gamma and gain and watch how each moves the scopes."],
+      "drills": ["Spend 20 minutes moving each wheel on one shot and describing the scope change aloud.", "Identify the colour cast in 10 test images using only the parade."],
+      "mastery": "You correct a shot with a green cast using only the parade and vectorscope, with the image neutral and no clipping on the waveform.",
+      "mistakes": ["Judging exposure by eye in a bright room.", "Letting whites clip hard at 100 percent.", "Ignoring the skin tone line on the vectorscope."]
+    },
+    {
+      "id": "primary-correction", "name": "Primary Correction", "tier": 1, "requires": ["reading-scopes"], "hours": 8,
+      "summary": "Fix exposure, contrast and white balance with lift, gamma, gain and offset. Primary correction gives you a neutral, balanced base for every shot.",
+      "steps": ["Set black point with lift until the lowest shadows sit near 0 to 5 percent on the waveform.", "Set white point with gain so highlights reach about 90 to 95 percent without clipping.", "Adjust gamma to place mid-tones, then use the temperature and tint sliders to neutralise colour casts.", "Add a small amount of saturation and contrast and compare to the original with a before and after toggle."],
+      "drills": ["Correct 10 different clips to a neutral base in under 3 minutes each.", "Take one badly exposed clip and bring it into range three different ways."],
+      "mastery": "You balance a mixed set of five clips so black and white points match and no clip has a visible colour cast on the parade.",
+      "mistakes": ["Pushing contrast so far that shadows and highlights clip.", "Fixing white balance with saturation instead of temperature.", "Grading a clip without checking neighbouring clips."]
+    },
+    {
+      "id": "shot-matching", "name": "Shot Matching", "tier": 2, "requires": ["primary-correction"], "hours": 10,
+      "summary": "Make shots from different cameras, angles and times of day look like part of one scene. Matching is the first test of a professional colourist.",
+      "steps": ["Pick a hero shot in the scene and save a still to the gallery as your reference.", "Split-screen the gallery still with the next clip and match exposure, then white balance and saturation.", "Use the vectorscope and waveform to confirm skin tones and brightness are in the same place across shots.", "Play the whole sequence at speed and fix any shot that jumps in brightness or tint."],
+      "drills": ["Match a scene of 8 clips shot at different times in under 45 minutes.", "Match footage from two different cameras, a phone and a mirrorless, to look alike."],
+      "mastery": "You match a ten-shot dialogue scene so cuts are invisible on playback, with skin tones within a narrow band on the vectorscope.",
+      "mistakes": ["Matching by eye and not checking scopes.", "Matching every clip to the one before, which drifts.", "Forgetting shots that were exposed differently by the camera auto mode."]
+    },
+    {
+      "id": "nodes-and-structure", "name": "Node Structure & Workflow", "tier": 2, "requires": ["primary-correction"], "hours": 8,
+      "summary": "Organise your grade in serial, parallel and layer nodes so each adjustment has one purpose. Good structure lets you change your mind late in a project.",
+      "steps": ["Build a standard chain, such as balance, exposure, contrast, creative look and finishing, with each node labelled.", "Add a parallel node for a secondary correction and a layer mixer for combining looks.", "Use compound nodes or grouped clips to apply one grade across a whole scene at once.", "Save the node tree as a still with its grade so it can be reused on later projects."],
+      "drills": ["Rebuild one grade in a labelled 5-node chain and then disable each node to see its effect.", "Apply a group grade to 12 clips and fix only the two that need a tweak."],
+      "mastery": "You hand a graded timeline to another colourist and they can understand and change every node without asking you any questions.",
+      "mistakes": ["Piling every adjustment into a single node.", "Leaving nodes unlabelled so you forget what each does.", "Making creative changes before the shot is balanced."]
+    },
+    {
+      "id": "secondary-corrections", "name": "Secondaries & Qualifiers", "tier": 3, "requires": ["nodes-and-structure", "shot-matching"], "hours": 12,
+      "summary": "Isolate parts of the image using HSL qualifiers, power windows and masks so you can change skies, skin or a single object without touching the rest.",
+      "steps": ["Use the HSL qualifier to pick a sky, widen the selection and soften the edges until the mask looks clean.", "Draw a power window around a face and track it so the correction follows the actor through the shot.", "Warm or lift skin tones in the window while keeping the background untouched, and check the vectorscope.", "Use the matte finesse controls, such as blur radius and denoise, to remove noisy edges."],
+      "drills": ["Isolate and shift the colour of a car or a shirt in 5 different shots.", "Track and brighten a face through a 10 second moving shot."],
+      "mastery": "You change a sky and relight a face in one shot with no visible mask edges, and the effect holds through the full moving clip.",
+      "mistakes": ["Leaving hard mask edges that shimmer.", "Pulling skin tones so far they look painted.", "Forgetting to track a window on a moving subject."]
+    },
+    {
+      "id": "looks-and-luts", "name": "Looks, LUTs & Colour Management", "tier": 3, "requires": ["nodes-and-structure", "reading-scopes"], "hours": 10,
+      "summary": "Use LUTs and colour management to convert log footage and build creative looks without damaging image quality.",
+      "steps": ["Learn what a technical LUT does, such as converting S-Log or V-Log to Rec.709, versus a creative LUT.", "Apply a conversion LUT or use colour management, then balance the image before adding any look.", "Place a creative LUT in its own node at reduced strength, around 30 to 60 percent, and check the scopes.", "Export a custom look as a LUT from your own grade and test it on a different camera's footage."],
+      "drills": ["Grade a log clip three ways, with LUT, with colour management and by hand, and compare.", "Make your own cube LUT and test it on 5 clips from different scenes."],
+      "mastery": "You convert log footage to a correct, balanced base and add a creative look that holds up across five shots without clipping or banding.",
+      "mistakes": ["Applying a creative LUT to un-normalised footage.", "Using a LUT at full strength so it crushes the image.", "Mixing the wrong LUT for the camera's log format."]
+    },
+    {
+      "id": "skin-tones-and-beauty", "name": "Skin Tones & Beauty Work", "tier": 3, "requires": ["secondary-corrections"], "hours": 10,
+      "summary": "Make faces look healthy and natural across ethnicities and lighting. Skin tone is where audiences notice mistakes first.",
+      "steps": ["Check that skin tones land along the vectorscope skin line for all skin types, with brightness varying rather than hue.", "Use a qualifier and soft mask to smooth blotchy areas and remove excess redness at low strength.", "Add a slight glow with a blurred highlight layer on beauty shots, at around 5 to 10 percent opacity.", "Compare to a reference of a real photographed face to judge whether the result looks natural."],
+      "drills": ["Grade skin in 6 clips of different subjects until every face sits on the skin line.", "Do a before-and-after beauty pass on 3 close-ups, then show it to someone not told what changed."],
+      "mastery": "You grade a multi-person scene with different skin tones so all faces look healthy and natural, with no waxy or orange look.",
+      "mistakes": ["Pushing everyone toward the same orange.", "Over-smoothing until skin loses texture.", "Ignoring mixed light that gives faces a green tint."]
+    },
+    {
+      "id": "monitoring-and-calibration", "name": "Monitoring & Calibration", "tier": 2, "requires": ["reading-scopes"], "hours": 6,
+      "summary": "Set up a trustworthy viewing environment so your grade holds up on other screens. A calibrated display and neutral room are the colourist's foundation.",
+      "steps": ["Use a colorimeter such as an X-Rite or Calibrite probe and calibration software to set the display to Rec.709, gamma 2.4 and 100 nits.", "Paint the room walls neutral grey and keep ambient light low and constant, around 5 to 10 percent of screen brightness.", "Place a neutral grey surround behind the monitor so your eyes do not adapt to a coloured wall.", "Compare your grade on a phone, a TV and a laptop and note where each one differs."],
+      "drills": ["Calibrate your display, then check a grey ramp for banding or tints in 15 minutes.", "View one finished grade on 4 different devices and write down what shifts on each."],
+      "mastery": "You calibrate a display and show that a grey ramp stays neutral with no tint, and your grade translates to three other screens without surprises.",
+      "mistakes": ["Grading with bright windows or coloured walls in view.", "Trusting an uncalibrated gaming monitor with boosted saturation.", "Never re-calibrating, so the display drifts over months."]
+    },
+    {
+      "id": "hdr-and-delivery", "name": "HDR & Delivery Standards", "tier": 4, "requires": ["looks-and-luts", "skin-tones-and-beauty"], "hours": 15,
+      "summary": "Prepare grades for different outputs such as web, broadcast, cinema and HDR, with the correct colour space, levels and codecs.",
+      "steps": ["Learn the main delivery colour spaces: Rec.709 for web and broadcast, P3 for cinema, Rec.2020 PQ for HDR10.", "Set up an HDR project with colour management and monitor with a true HDR display or a scope reading in nits.", "Run a trim pass to create an SDR version from the HDR master and check highlights and saturation.", "Check broadcast safe limits and export with the correct codec, such as ProRes 422 HQ for a master."],
+      "drills": ["Create HDR and SDR deliveries from one project and compare in a side by side review.", "Export the same grade in 3 codecs and check each for banding on a gradient."],
+      "mastery": "You deliver both an HDR master and a matching SDR version of a short film that pass a technical check with no clipping or gamut errors.",
+      "mistakes": ["Grading HDR on an SDR monitor.", "Exporting with the wrong colour tags so players show washed-out colours.", "Skipping the SDR trim and letting highlights blow out."]
+    },
+    {
+      "id": "client-sessions-and-notes", "name": "Client Sessions & Collaboration", "tier": 4, "requires": ["secondary-corrections", "looks-and-luts"], "hours": 12,
+      "summary": "Work with directors and cinematographers, take colour notes and interpret vague language like 'warmer but not orange'. Communication is half the craft.",
+      "steps": ["Meet the director and cinematographer before grading to collect references, mood boards and any on-set LUTs used.", "Present two or three looks on a few hero shots and discuss before grading the full film.", "Translate notes into specific changes, such as lift shadows by 3 percent or cool the highlights slightly.", "Keep a versioned log of every revision and export review stills with timecodes."],
+      "drills": ["Practise a mock client session with a friend giving vague notes and implement them within 20 minutes.", "Build a reference board for three projects and write down the colour palette each suggests."],
+      "mastery": "You run a grading session with a client from references to sign-off, delivering the approved look within two revision rounds.",
+      "mistakes": ["Grading the entire film before agreeing on a look.", "Taking vague notes at face value without asking questions.", "Not keeping earlier versions when a client changes their mind."]
+    },
+    {
+      "id": "signature-style-and-teaching", "name": "Signature Style & Teaching", "tier": 5, "requires": ["hdr-and-delivery", "client-sessions-and-notes"], "hours": 40,
+      "summary": "Develop a recognisable colour voice, grade a festival-level project and teach others. Master colourists are known for their taste as much as their technique.",
+      "steps": ["Study the colour of films you love, freeze frames and reproduce their look from scratch to understand the choices.", "Grade a short film for a festival or a client, from dailies through to final HDR or SDR deliverables.", "Build a showreel of 90 seconds with before-and-after cuts that show the work you did, not just the finished look.", "Teach a workshop or write a tutorial series on one technique, and pursue Blackmagic's official DaVinci Resolve certification."],
+      "drills": ["Recreate the look of five reference films from scratch and compare your results to the originals.", "Grade one short film end to end over 4 weeks, and log every creative decision."],
+      "mastery": "You grade a complete short film that is accepted to a festival or a paid commercial release, and you have taught your method to others.",
+      "mistakes": ["Copying one popular look on every project.", "Showing only final grades and not the before images.", "Chasing trendy teal and orange regardless of the story."]
+    }
+  ]
+}

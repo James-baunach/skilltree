@@ -1,0 +1,109 @@
+{
+  "hobby": "herping",
+  "nodes": [
+    {
+      "id": "know-herps", "name": "Know Your Reptiles and Amphibians", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn which species live near you, which are protected or venomous, and what they look like, before you head out.",
+      "steps": ["Use a regional field guide or national recording site to list the 8 to 12 species of reptile and amphibian found within an hour of home.", "Mark which species are venomous, which are legally protected and which are non native.", "Learn the basic split: amphibians have moist skin and breed in water, reptiles have dry scaly skin and bask in the sun.", "Read your country's wildlife law so you know what handling, photographing or disturbing is allowed."],
+      "drills": ["Make flashcards of 10 local species with a photo on one side and the name and key feature on the other.", "Quiz yourself until you get 10 of 10 right twice in a row."],
+      "mastery": "You can name 10 local herp species from photos and say which are venomous or legally protected.",
+      "mistakes": ["Assuming all snakes in your area are harmless.", "Ignoring local laws on disturbing protected species.", "Learning only the rare species and missing the common ones you will actually meet."]
+    },
+    {
+      "id": "kit-safety", "name": "Kit and Field Safety", "tier": 1, "requires": ["know-herps"], "hours": 1.5,
+      "summary": "Pack sensible gear and learn the safety rules that keep you and the animals unharmed.",
+      "steps": ["Wear sturdy boots and long trousers, and carry a torch, water, a charged phone and a basic first aid kit.", "Tell someone your route and return time, especially when visiting remote ground or searching at dusk.", "Learn the first aid advice for a venomous bite in your region: keep still, call emergency services and do not cut or suck the wound.", "Wash your hands and clean boots and nets between sites to avoid spreading amphibian disease such as chytrid fungus."],
+      "drills": ["Pack and weigh your kit bag twice, trimming it each time until it holds only what you used.", "Do a dry run of calling for help with GPS coordinates from your phone."],
+      "mastery": "You can show a complete kit and describe the correct response to a venomous bite and the hygiene routine between sites.",
+      "mistakes": ["Wearing trainers in long grass or on rocky ground.", "Reaching under logs or rocks with bare hands.", "Going alone without telling anyone your plans."]
+    },
+    {
+      "id": "first-finds", "name": "First Finds in the Garden and Park", "tier": 1, "requires": ["kit-safety"], "hours": 4, "partyTrick": 10,
+      "summary": "Start with easy wins: common frogs, toads, newts and lizards in places close to home.",
+      "steps": ["Visit a garden pond or a nearby park pond in spring and look for frogs, toads and newts at the water's edge in the evening.", "Walk slowly along sunny walls, rock piles and path edges in the morning when lizards bask to warm up.", "Look but do not touch, and watch from a few metres with binoculars when possible.", "Photograph what you find from a respectful distance and note the date and weather."],
+      "drills": ["Do 5 visits of 30 minutes each at different times of day and tally the species seen.", "Photograph 3 different species and add each to a notebook with date and place."],
+      "mastery": "You find and correctly name at least 3 species in the wild without disturbing them.",
+      "mistakes": ["Searching in the cold middle of the day when animals stay hidden.", "Picking animals up and handling them for a photo.", "Moving rocks and logs and not putting them back exactly as found."]
+    },
+    {
+      "id": "habitat-timing", "name": "Habitat, Season and Weather", "tier": 2, "requires": ["first-finds"], "hours": 5,
+      "summary": "Work out when and where each group is active, from hibernation to breeding to basking, to improve your find rate.",
+      "steps": ["Learn the calendar: amphibians breed in early spring, reptiles emerge from hibernation as temperatures climb, and many are most active at 12 to 22 degrees Celsius.", "Look for key habitats such as ponds, heathland, south facing banks, old walls and rough grassland.", "Search in warm, overcast or lightly sunny conditions rather than baking midday heat.", "Use records on national atlases to find known sites near you."],
+      "drills": ["Visit the same site on 6 mornings across spring and note how the number of animals changes.", "Compare finds in sunny and overcast weather on 4 visits."],
+      "mastery": "You can predict the best time and place to find 3 target species and succeed on at least 2 of 3 attempts.",
+      "mistakes": ["Searching in midsummer midday when reptiles hide from the heat.", "Overlooking edges and transition zones where habitats meet.", "Not checking recent records and visiting unsuitable sites."]
+    },
+    {
+      "id": "search-craft", "name": "Search Craft: Cover, Sight and Sound", "tier": 2, "requires": ["habitat-timing"], "hours": 5,
+      "summary": "Find animals efficiently with slow scanning, listening for rustles, and checking natural cover without damaging it.",
+      "steps": ["Walk slowly, stopping every few metres to scan ahead for shapes and movement before you step.", "Listen for rustling in leaf litter, plops into water and frog and toad calls on warm evenings.", "Lift cover objects such as tin or felt only where allowed, lift away from you, lower gently and leave exactly as found.", "Use a torch at night to look for eyeshine from amphibians along ponds and wet lanes."],
+      "drills": ["Do a 20 minute slow scan walk on 4 occasions and compare finds with your usual pace.", "Practise lifting and replacing a cover object 10 times at a permitted site."],
+      "mastery": "You find at least 5 animals in a 1 hour visit using slow scanning and cover checking, and leave every site unchanged.",
+      "mistakes": ["Walking quickly and scaring off basking reptiles.", "Leaving cover objects flipped over, which exposes the animals under them.", "Using a bright torch straight into pond water for long periods."]
+    },
+    {
+      "id": "photo-field", "name": "Photographing Herps in Habitat", "tier": 2, "requires": ["first-finds"], "hours": 6,
+      "summary": "Take sharp, ethical photos with a long lens or a close approach, showing the animal in its natural setting.",
+      "steps": ["Use a macro or telephoto lens so you can keep your distance and not crowd the animal.", "Approach slowly at a low angle, stopping when the animal shows any sign of tension such as head raised or tongue flicking.", "Focus on the eye and shoot at animal eye level for a more striking image.", "Never move an animal to a nicer perch or chill it to slow it down."],
+      "drills": ["Shoot 50 frames of one cooperative species and pick the 3 sharpest.", "Photograph the same animal from 3 different angles and compare how each shows its habitat."],
+      "mastery": "You produce 5 sharp, in focus photos of wild herps taken without moving or stressing the animal.",
+      "mistakes": ["Getting too close, causing the animal to flee into cover.", "Posing the animal by moving it.", "Using flash straight at amphibian eyes at night."]
+    },
+    {
+      "id": "id-skills", "name": "Identifying Similar Species", "tier": 3, "requires": ["search-craft"], "hours": 8,
+      "summary": "Separate lookalikes using scale patterns, head shape, pupils and markings, such as adder versus grass snake or smooth versus palmate newt.",
+      "steps": ["Study the key features for each pair of lookalikes: zig zag marking and vertical pupils on adders, yellow collar on grass snakes.", "Learn the difference between male and female and breeding colours, which can change an animal's look.", "Use photos taken from a distance and compare against a good guide before confirming.", "Keep a log of confident and uncertain identifications."],
+      "drills": ["Do a blind quiz of 20 photos with 2 lookalike pairs and aim for 90 percent.", "Check 10 of your own photos against a recognised atlas or expert."],
+      "mastery": "You correctly identify 18 of 20 lookalike photos and can explain the distinguishing features aloud.",
+      "mistakes": ["Relying on colour alone when it varies hugely.", "Confusing slow worms with snakes, which are legless lizards.", "Trying to catch an unidentified snake to check."]
+    },
+    {
+      "id": "night-surveys", "name": "Night and Wet Weather Searching", "tier": 3, "requires": ["search-craft"], "hours": 8,
+      "summary": "Find nocturnal amphibians and newts by torchlight on mild, damp nights, which is where much of the action happens.",
+      "steps": ["Choose warm, damp nights above 8 degrees Celsius, especially after rain in spring when amphibians migrate to ponds.", "Use a strong torch to scan pond margins for newts and eyeshine, moving slowly and avoiding trampling the bank.", "Never go into water or unsafe ground alone at night and always wear a headtorch to keep hands free.", "Take care on roads where toads cross in large numbers, and follow local toad patrol guidance."],
+      "drills": ["Do 4 torchlit pond surveys of 45 minutes and count animals seen per visit.", "Record the temperature and humidity at each visit."],
+      "mastery": "You carry out 4 safe night surveys and record counts of at least 2 amphibian species with weather notes.",
+      "mistakes": ["Entering deep or unfamiliar water in the dark.", "Disturbing breeding animals with prolonged bright light.", "Walking on a road in dark clothing with no hi vis."]
+    },
+    {
+      "id": "recording-sharing", "name": "Recording and Sharing Records", "tier": 3, "requires": ["id-skills"], "hours": 5,
+      "summary": "Turn your sightings into useful data by submitting records with date, place and photographic evidence.",
+      "steps": ["Use a recording app or national site and enter species, date, grid reference, number seen and life stage.", "Attach a clear photo so verifiers can confirm the identification.", "Respect sensitive species by not publishing exact locations of rare animals.", "Check records you have submitted for verifier comments and learn from corrections."],
+      "drills": ["Submit 20 records over a season with photos and coordinates.", "Review verifier feedback on 5 records and note what you got wrong."],
+      "mastery": "You have 20 verified records on a recognised platform with at least 90 percent confirmed identifications.",
+      "mistakes": ["Publishing exact locations of rare or persecuted species.", "Submitting records without date or place.", "Ignoring verifier corrections."]
+    },
+    {
+      "id": "survey-method", "name": "Standard Survey Methods", "tier": 4, "requires": ["night-surveys", "recording-sharing"], "hours": 12,
+      "summary": "Use accepted techniques such as transects, artificial cover refuges and pond torch counts to produce reliable population data.",
+      "steps": ["Lay out artificial refuges, such as corrugated tin or roofing felt, along a fixed transect and check them at consistent times.", "Count animals under each refuge using a standard protocol with at least 7 visits a season.", "Record weather, time and observer on every visit for comparability.", "Obtain landowner permission and any licence your country requires for survey of protected species."],
+      "drills": ["Lay 10 refuges at a permitted site and check them 7 times across spring.", "Compare counts between morning and late afternoon visits."],
+      "mastery": "You complete a seven visit refuge survey with a consistent protocol and produce a summary table of counts by visit.",
+      "mistakes": ["Placing refuges without permission.", "Checking at different times each visit so counts cannot be compared.", "Handling protected species without a licence."]
+    },
+    {
+      "id": "conservation-work", "name": "Habitat and Conservation Work", "tier": 4, "requires": ["survey-method"], "hours": 10,
+      "summary": "Help herps directly by creating ponds, hibernacula and basking sites, and join local conservation groups.",
+      "steps": ["Dig a wildlife pond with shallow sloped edges, no fish and plenty of native plants, following advice from a national amphibian charity.", "Build a log and rubble hibernaculum for amphibians and reptiles to overwinter in.", "Join a local Amphibian and Reptile Group work party to clear scrub from reptile habitat.", "Monitor how animals use the new habitat over the next two seasons."],
+      "drills": ["Spend 3 work party days on habitat management and note changes.", "Survey your new pond monthly for 6 months."],
+      "mastery": "You help create or manage a herp habitat and record at least one species using it within two seasons.",
+      "mistakes": ["Adding fish or non native plants to ponds.", "Moving spawn or animals between sites, which spreads disease.", "Disturbing hibernating animals while working."]
+    },
+    {
+      "id": "lead-teach", "name": "Leading and Teaching", "tier": 4, "requires": ["id-skills", "survey-method"], "hours": 6,
+      "summary": "Introduce others to herping safely and responsibly through guided walks and talks.",
+      "steps": ["Plan a family friendly walk at a site where animals are likely, with a clear safety briefing.", "Teach newcomers the hands off rule and the reason for disease hygiene.", "Prepare a short talk with photographs of local species and what to do if you find a snake.", "Collect group records and submit them afterwards."],
+      "drills": ["Lead a trial walk for 3 friends and ask for feedback.", "Give a 10 minute talk to a local group."],
+      "mastery": "You run a guided walk for at least 6 people with a clean safety record and submit their sightings.",
+      "mistakes": ["Letting children handle or chase animals.", "Over promising sightings.", "Skipping the safety briefing."]
+    },
+    {
+      "id": "herp-master", "name": "Expert Field Herpetologist", "tier": 5, "requires": ["conservation-work", "lead-teach"], "hours": 30,
+      "summary": "Reach the standard of a trusted regional recorder, with multi season datasets, licences where applicable and contributions to local conservation.",
+      "steps": ["Build a long term dataset across several sites and years and analyse trends in your counts.", "Train towards a survey licence or a great crested newt style qualification where your country offers one.", "Present your results at a local or national herpetological meeting.", "Mentor new volunteers and review their identifications."],
+      "drills": ["Analyse 3 years of count data and chart seasonal and annual trends.", "Prepare a 15 minute conference style presentation."],
+      "mastery": "You have a multi year dataset, hold or are training for the relevant licence, and have presented or published your results.",
+      "mistakes": ["Surveying protected species without the proper licence.", "Drawing trends from too few visits.", "Neglecting biosecurity while moving between sites."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "circuit-bending",
+  "nodes": [
+    {
+      "id": "safe-toy-selection", "name": "Choosing Safe Donor Toys", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Pick the right toy to bend and learn the one rule that keeps you safe: battery power only, never mains.",
+      "steps": ["Choose a cheap toy with a speaker that runs on 3 to 9 volts of batteries, such as a Speak & Spell clone or a toy keyboard.", "Check the label and battery bay to confirm it has no mains adapter jack or plug.", "Remove the batteries before you open the case, then unscrew it and photograph the board from both sides."],
+      "drills": ["Sort 10 toys from a charity shop into 'safe to bend' and 'never open' piles, writing down your reason for each.", "Open one donor toy and draw the board layout on paper, labelling the speaker, battery leads and main chip."],
+      "mastery": "You can look at any toy and correctly say whether it is safe to bend, and explain why mains and wall-powered gear is off limits.",
+      "mistakes": ["Opening anything that plugs into the wall, which can kill you.", "Leaving batteries in while poking around the board.", "Picking toys with a sealed black blob chip and no accessible traces."]
+    },
+    {
+      "id": "multimeter-basics", "name": "Multimeter Basics", "tier": 1, "requires": ["safe-toy-selection"], "hours": 2,
+      "summary": "A multimeter is your map reader. Learn to check voltage and continuity so you know what each point on the board does.",
+      "steps": ["Set the meter to DC volts, put the black probe on battery negative and measure the battery pack to confirm its voltage.", "Use continuity mode (the beep setting) to trace which pads connect to the battery, the speaker and the switches.", "Touch the red probe to different pads on a powered toy and note how the voltage changes when you press buttons."],
+      "drills": ["Measure and record the voltage of 6 different batteries, new and used.", "Beep out 15 connections on one donor board and mark them on your drawing."],
+      "mastery": "You can find battery positive, ground and the speaker pads on an unknown toy board in under 5 minutes using only a meter.",
+      "mistakes": ["Measuring voltage with the meter set to resistance, which can blow its fuse.", "Testing continuity with the toy powered on.", "Forgetting to mark which pad is ground."]
+    },
+    {
+      "id": "soldering-basics", "name": "Soldering Wires to Boards", "tier": 1, "requires": ["safe-toy-selection"], "hours": 3,
+      "summary": "Bending means making many small, clean joints on delicate traces. Good soldering stops you from lifting pads and shorting pins.",
+      "steps": ["Set your iron to about 320 C, tin the tip and heat both the wire and the pad for two seconds before feeding in solder.", "Pre-tin each wire end so it flows quickly, then tack it on in under 3 seconds to avoid lifting the pad.", "Wear eye protection, work in ventilated space and rest the hot iron in its stand, never on the bench."],
+      "drills": ["Solder 20 wires onto a scrap perfboard, then tug-test each one.", "Remove and resolder 5 joints with a desoldering pump or braid."],
+      "mastery": "You can solder 10 wires to a toy board with shiny, cone-shaped joints and no solder bridges or lifted pads.",
+      "mistakes": ["Holding the iron on a pad too long and peeling it off the board.", "Using far too much solder and bridging neighbouring pins.", "Soldering to a trace with no flux or tinning."]
+    },
+    {
+      "id": "body-contacts", "name": "Body Contacts and Probing", "tier": 1, "requires": ["multimeter-basics"], "hours": 2,
+      "summary": "The classic first bending technique: use your own skin to link two points and hear what changes. This is how you find bends before any soldering.",
+      "steps": ["With the toy powered on, hold a wire from battery negative (or a probe) and touch your finger to it and the other hand to different pads.", "Slowly drag a metal probe across the board's solder points and listen for pitch shifts, glitches or loops.", "Note every spot that gives an interesting result with a sticker, or mark it on your board photo."],
+      "drills": ["Probe every exposed pad on one board and log at least 8 audible changes.", "Rank your 3 favourite finds and re-test each one 3 times to confirm it repeats."],
+      "mastery": "You can find and reproduce at least 5 distinct sound changes on an unfamiliar toy within 20 minutes of probing.",
+      "mistakes": ["Probing with the toy powered from a large battery pack, which can damage chips.", "Not marking promising points, so you lose them.", "Touching points near a capacitor you have not discharged."]
+    },
+    {
+      "id": "momentary-switches", "name": "Switches and Pitch Bends", "tier": 2, "requires": ["body-contacts", "soldering-basics"], "hours": 4, "partyTrick": 20,
+      "summary": "Turn your best discoveries into controls. A toggle or push button lets you switch a bend on and off while playing.",
+      "steps": ["Solder two wires from the bend point and ground to a momentary push button, then test it before closing the case.", "Add a latching toggle for bends you want to leave on, and drill a neat hole in the case with a step bit.", "Label each control with a marker or a printed sticker so you remember what it does."],
+      "drills": ["Wire 4 separate switches to one toy and play a 60 second improvisation using them.", "Move one bend to a different pad and compare the sound."],
+      "mastery": "You can add 3 working switches to a toy, each reliably triggering a different sound change, with the case closing properly.",
+      "mistakes": ["Connecting a switch across the battery rails and shorting the power.", "Drilling the case before testing the bend.", "Using flimsy switches that fail after 100 presses."]
+    },
+    {
+      "id": "pots-and-variable", "name": "Potentiometers and Variable Bends", "tier": 2, "requires": ["momentary-switches"], "hours": 5,
+      "summary": "Swap a fixed bend for a smooth sweep with a potentiometer. This gives you continuous pitch and tempo control instead of on/off.",
+      "steps": ["Pick a bend point that changed pitch, wire a 100K linear pot in series with a wire to it, and sweep slowly.", "Experiment with other values such as 10K, 500K and 1M, noting which range gives the best sweep.", "Add a 1K resistor in series so the pot cannot short the point to ground at its end of travel."],
+      "drills": ["Test 5 pot values on one bend point and record the useful range of each.", "Add 2 pots to one toy and play a 2 minute piece controlling both."],
+      "mastery": "You can install a pot that sweeps a usable pitch or speed range with no dead spot, and describe why you chose that value.",
+      "mistakes": ["Wiring the pot with both outer legs swapped so the control works backwards.", "Skipping the series resistor and crashing the circuit at zero ohms.", "Choosing a log pot where a linear one is needed."]
+    },
+    {
+      "id": "photocells-sensors", "name": "Photocells and Sensors", "tier": 2, "requires": ["pots-and-variable"], "hours": 4,
+      "summary": "Replace hands with light and touch. Photoresistors and touch pads let the world modulate your instrument.",
+      "steps": ["Replace a pot in your circuit with a light-dependent resistor (LDR) and watch how a torch or your hand changes the sound.", "Make a touch plate from two bare copper contacts and bridge them with your fingers to complete the bend.", "Mount the sensor on the outside of the case behind a clear window or a hole."],
+      "drills": ["Fit an LDR to one toy and play a 30 second tune using a torch beam.", "Build and compare 2 different touch plate layouts."],
+      "mastery": "You can make a toy respond smoothly to light or touch, and play it across its full range deliberately.",
+      "mistakes": ["Placing the LDR where case shadows block it.", "Not testing at the same lighting you will use on stage.", "Making touch plates too close, so sweat shorts them."]
+    },
+    {
+      "id": "patch-bay", "name": "Patch Bays and Jacks", "tier": 3, "requires": ["pots-and-variable"], "hours": 6, "partyTrick": 30,
+      "summary": "A patch bay lets you connect any bend points to each other with cables, giving you thousands of possible sounds rather than a few fixed ones.",
+      "steps": ["Wire 8 interesting bend points to 3.5 mm mono jacks mounted on the case, labelling each one.", "Make short patch cables and connect any two jacks together while the toy plays.", "Use a 1K resistor between each jack and its bend point so wrong patches cannot damage the chip."],
+      "drills": ["Try every pair of 6 jacks and record the 5 best combinations.", "Perform a 3 minute set using only patch cable changes."],
+      "mastery": "You can patch between any two jacks safely and reproduce your 5 favourite sounds from your notes.",
+      "mistakes": ["Wiring jacks without protection resistors so patching cooks the chip.", "Using jacks with no labels, so patches cannot be repeated.", "Soldering jack tips and sleeves the wrong way round."]
+    },
+    {
+      "id": "line-out-audio", "name": "Line Out and Amplification", "tier": 3, "requires": ["patch-bay"], "hours": 4,
+      "summary": "Get your sound out of the toy's tiny speaker and into a mixer, amp or recorder cleanly.",
+      "steps": ["Add an output jack wired in parallel with the speaker via a 1K resistor and a 10 uF capacitor to block DC.", "Use a stereo jack with a switch so the speaker mutes when you plug in.", "Lower the level with a 10K trim pot and run it into a DI box, mixer or interface."],
+      "drills": ["Record 5 minutes of one bent toy through the output into a laptop and review it for hum or clipping.", "Compare the sound with and without the capacitor."],
+      "mastery": "You can record your toy cleanly into a DAW with no hum, DC offset or clipping at a healthy level.",
+      "mistakes": ["Wiring the speaker straight to a line input, which can overload it.", "Leaving out the DC blocking capacitor.", "Setting the input gain too high and distorting the take."]
+    },
+    {
+      "id": "circuit-reading", "name": "Reading Schematics and Chips", "tier": 3, "requires": ["line-out-audio", "photocells-sensors"], "hours": 8,
+      "summary": "Understand what the circuit is actually doing. Reading the board and datasheets lets you plan bends rather than only stumble on them.",
+      "steps": ["Identify the main chip, search its part number for a datasheet, and read the pinout and typical application.", "Trace oscillator sections: look for resistor and capacitor pairs that set a clock or pitch.", "Replace a clock capacitor with a different value and predict, then confirm, how the pitch changes."],
+      "drills": ["Decode 3 different toy boards and draw a block diagram of each.", "Predict 4 bends from the schematic, then test your predictions."],
+      "mastery": "You can map the clock and output sections of an unfamiliar board and correctly predict at least 3 bends before testing.",
+      "mistakes": ["Assuming all toys use the same chip layout.", "Ignoring datasheet voltage ratings.", "Changing several components at once, so you cannot learn from the result."]
+    },
+    {
+      "id": "adding-circuits", "name": "Adding Oscillators and Effects", "tier": 4, "requires": ["circuit-reading"], "hours": 10, "partyTrick": 45,
+      "summary": "Go beyond bending the toy's own circuit by adding new parts: a 555 timer as an LFO, a filter or a distortion stage.",
+      "steps": ["Build a 555 timer astable oscillator on breadboard to produce a square wave running between 0.5 and 20 Hz.", "Feed that LFO into a bend point through a resistor to modulate pitch or tempo automatically.", "Add a simple op amp filter or diode clipping stage between the toy output and the jack.", "Power the add-ons from the toy's own battery, checking the current draw first."],
+      "drills": ["Build 3 different LFO speeds and record how each one changes the same toy.", "Put a filter on a bent toy and play a 2 minute performance."],
+      "mastery": "You can design, breadboard and install an added circuit that works from the toy's own power and improves its sound.",
+      "mistakes": ["Overloading a small battery pack with extra circuits.", "Connecting new circuits without a common ground.", "Skipping the breadboard and soldering untested designs."]
+    },
+    {
+      "id": "enclosure-design", "name": "Custom Enclosures and Finish", "tier": 4, "requires": ["adding-circuits"], "hours": 8,
+      "summary": "A reliable instrument needs a tough, tidy case. Good layout and strain relief stop wires breaking mid-gig.",
+      "steps": ["Plan control layout on paper, marking the switches, pots and jacks so they do not collide with the board.", "Drill and file the case with a pilot hole first, using a vice to hold it and eye protection on.", "Add hot glue or cable ties as strain relief, and insulate exposed joints with heat shrink.", "Paint or decal the case, and add a rubber feet or a stand if needed."],
+      "drills": ["Rebuild one old project into a clean new case and test it by dropping it from 30 cm.", "Check every joint for wiggle after a 20 minute play session."],
+      "mastery": "You can deliver a bent instrument with clean wiring and labelled controls that survives a full gig bag trip without failing.",
+      "mistakes": ["Drilling holes straight over the circuit board.", "Leaving loose wires where the lid closes on them.", "Skipping strain relief on battery and jack wires."]
+    },
+    {
+      "id": "live-performance", "name": "Performing with Bent Gear", "tier": 4, "requires": ["enclosure-design"], "hours": 10, "partyTrick": 60,
+      "summary": "Take your instrument on stage. Performance means reliability, planning your set and handling the chaos that bent toys bring.",
+      "steps": ["Write a set list of 3 to 5 pieces, noting which bends and patches each one uses.", "Carry spare batteries, patch cables, a soldering kit and a backup toy to every show.", "Soundcheck with a DI box and set levels so loud noise bursts do not clip the PA.", "Rehearse the full set 3 times, timing it to its slot."],
+      "drills": ["Play a 10 minute set for friends and note every failure.", "Perform a short open mic slot and record it for review."],
+      "mastery": "You can play a 15 minute set for an audience with fewer than 2 technical failures and a clear structure.",
+      "mistakes": ["Using unsecured wires that detach on stage.", "Turning up with no spare batteries.", "Sending a very hot signal into the PA with no limiter."]
+    },
+    {
+      "id": "teach-and-build-original", "name": "Original Designs and Teaching", "tier": 5, "requires": ["live-performance"], "hours": 20,
+      "summary": "The master stage is making original instruments from scratch and passing on the craft safely to others.",
+      "steps": ["Design a complete noise instrument with your own oscillator, filter and sequencer, built on a custom perfboard or PCB.", "Document it with a schematic, parts list and photos, and share it online or at a maker meet-up.", "Run a beginner workshop with a safety briefing covering battery-only rules, soldering burns and eye protection.", "Mentor a first-time bender through their first working bend."],
+      "drills": ["Build 2 complete original instruments and play both live.", "Teach a 90 minute workshop to 5 beginners."],
+      "mastery": "You have built an original instrument with documented schematics and taught a group of beginners to make at least one safe bend each.",
+      "mistakes": ["Teaching without a firm battery-only rule.", "Releasing designs with no schematic.", "Over-complicating original builds before the basics are reliable."]
+    }
+  ]
+}

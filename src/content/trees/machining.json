@@ -1,0 +1,109 @@
+{
+  "hobby": "machining",
+  "nodes": [
+    {
+      "id": "shop-safety-and-setup", "name": "Shop Safety and Machine Setup", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Learn the safe habits that keep your fingers and eyes intact around spinning metal, and set up your first lathe or mill.",
+      "steps": ["Wear safety glasses, tie back long hair, remove rings and watches, and never wear gloves or loose sleeves near a rotating machine.", "Find the emergency stop on each machine, and always remove the chuck key before you start the spindle.", "Clean the machine, oil the ways and check the gibs, and keep chips away from your hands with a brush or hook, not a rag.", "Check that the workpiece and tool are clamped firmly before starting the machine, and stand clear of the line of rotation."],
+      "drills": ["Do a full start-up and shutdown check on your machine 5 times, naming each safety item aloud.", "Practise finding the emergency stop without looking, 10 times, with the machine off."],
+      "mastery": "You perform a pre-start checklist from memory, with the chuck key removed and the guards in place, on 5 consecutive sessions.",
+      "mistakes": ["Leaving the chuck key in the chuck and starting the lathe.", "Using a rag or glove near a rotating part.", "Clearing chips by hand rather than with a hook or brush."]
+    },
+    {
+      "id": "measuring-and-layout", "name": "Measuring and Layout", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Use the calipers, micrometers and rules that let you work to a hundredth of a millimetre, and mark out parts accurately.",
+      "steps": ["Learn to read a vernier or digital caliper, an outside micrometer and a steel rule, and zero each tool before every measurement.", "Measure a test piece in several places along its length to check for taper, and note the result in a notebook.", "Use layout dye, a scribe and a centre punch to mark out holes and cuts on a plate with an accuracy of 0.1 mm.", "Check your tools against a gauge block or a known standard, and keep them clean and stored in a case."],
+      "drills": ["Measure 10 gauge pins or rods with a micrometer and compare them to the stated size.", "Mark out and punch a 6 hole pattern on a plate and verify it with a caliper within 0.1 mm."],
+      "mastery": "You measure a 25 mm test piece with a micrometer to within 0.01 mm of a reference gauge, repeating the result on 5 attempts.",
+      "mistakes": ["Pushing the micrometer thimble instead of using the ratchet.", "Measuring a warm part straight from the machine.", "Not zeroing the calipers before the measurement."]
+    },
+    {
+      "id": "lathe-facing-and-turning", "name": "Facing and Straight Turning", "tier": 1, "requires": ["shop-safety-and-setup", "measuring-and-layout"], "hours": 15,
+      "summary": "Learn to hold a bar in the chuck, face the end square and turn a straight diameter to size, the base skill of all lathe work.",
+      "steps": ["Grip a bar in the 3 jaw chuck with about 3 times its diameter sticking out, and tighten the chuck in all 3 key holes.", "Set the tool on centre height by comparing the tip to the centre in the tailstock, and lock the tool post firmly.", "Face the end with a series of light cuts from the centre outward, and set the dial to zero on the face.", "Turn a straight diameter with a roughing pass of 0.5 mm then a finishing pass of 0.1 mm, checking the size with a micrometer."],
+      "drills": ["Turn 5 test pins from 25 mm bar to a diameter of 20 mm and measure each one.", "Face 10 bar ends and check them for flatness with a straight edge."],
+      "mastery": "You turn a 20 mm diameter to within 0.03 mm over a length of 50 mm with no visible taper or chatter marks.",
+      "mistakes": ["Setting the tool above or below centre height.", "Taking cuts that are too deep for the machine and the tool.", "Forgetting to compensate for backlash in the dial."]
+    },
+    {
+      "id": "speeds-feeds-and-cutting-tools", "name": "Speeds, Feeds and Cutting Tools", "tier": 2, "requires": ["lathe-facing-and-turning"], "hours": 12,
+      "summary": "Choose the right spindle speed, feed rate and tool for each metal, which determines the surface finish and tool life.",
+      "steps": ["Calculate the spindle speed from the surface speed of the material divided by the diameter, using a chart for steel, aluminium and brass.", "Select the tool: HSS or carbide, with the correct nose radius and rake for each material, and use a sharp tool for aluminium.", "Use cutting fluid or oil for steel and brass, and a lubricant such as kerosene or WD-40 for aluminium to prevent built-up edge.", "Listen and look: a clean ribbon of chips and a smooth sound mean the speed and feed are about right, while squeal means a change is needed."],
+      "drills": ["Turn the same bar in aluminium, brass and steel at 3 different speeds each and compare the surface finish.", "Calculate the speed for 10 combinations of material and diameter, then check them against a chart."],
+      "mastery": "You select speeds and feeds for 3 different metals and produce a surface finish with no chatter and a smooth sheen on each.",
+      "mistakes": ["Running too slow in aluminium and getting a poor finish.", "Using a dull tool and pushing harder to make it cut.", "Dry cutting steel and burning the tool tip."]
+    },
+    {
+      "id": "drilling-boring-and-reaming", "name": "Drilling, Boring and Reaming", "tier": 2, "requires": ["lathe-facing-and-turning"], "hours": 15,
+      "summary": "Make accurate holes with a centre drill, twist drill, boring bar and reamer, so that bearings and pins fit as intended.",
+      "steps": ["Start each hole with a centre drill in the tailstock, then follow with a twist drill at a lower speed and peck to clear the chips.", "Use a boring bar to open the hole to size, taking light cuts and checking the diameter with a bore gauge or telescoping gauge.", "Finish the hole with a reamer at a low speed with cutting oil, and never turn the reamer backward.", "Check the bore for taper and bell-mouth with a gauge at the front and back of the hole."],
+      "drills": ["Bore and ream 5 holes to 10 mm H7 and test each with a go no-go gauge or a pin.", "Drill and bore a 25 mm deep hole, then measure the taper at 3 depths."],
+      "mastery": "You produce a bored and reamed hole that is within 0.02 mm of nominal and accepts a standard 10 mm pin with a snug sliding fit.",
+      "mistakes": ["Starting a twist drill without a centre drill and having the hole wander.", "Running a reamer in reverse, which dulls the edges.", "Skipping the bore check at both ends of the hole."]
+    },
+    {
+      "id": "threading-and-knurling", "name": "Threading and Knurling", "tier": 2, "requires": ["speeds-feeds-and-cutting-tools"], "hours": 18,
+      "summary": "Cut external and internal threads on the lathe and add a grip with a knurling tool, two skills that make parts usable.",
+      "steps": ["Set the gearbox or change gears for the thread pitch, and use a thread pitch gauge to check the thread form.", "Set the compound at 29 degrees and feed in 0.05 mm per pass with the thread dial for repeatable engagement of the half nut.", "Check the fit with a nut or a thread ring gauge, and clean up the thread with a file if needed.", "Mount a knurling tool at centre height, apply plenty of oil, and press until a clear diamond pattern forms."],
+      "drills": ["Cut 5 external threads in M10 x 1.5 and test each with a nut.", "Knurl 3 bars in brass, steel and aluminium, and compare the quality of the pattern."],
+      "mastery": "You cut an M10 x 1.5 thread that screws a standard nut on smoothly by hand with no play and no tight spots, repeatably on 3 parts.",
+      "mistakes": ["Disengaging the half nut at the wrong point and ruining the thread.", "Taking cuts that are too deep and tearing the thread.", "Knurling without enough oil and seizing the knurl wheels."]
+    },
+    {
+      "id": "milling-basics", "name": "Milling Basics", "tier": 2, "requires": ["speeds-feeds-and-cutting-tools"], "hours": 20,
+      "summary": "Use a vertical mill to machine flat surfaces, slots, steps and pockets, and learn to hold the work in a vise.",
+      "steps": ["Square a block in the vise using parallels and a soft hammer, and use an edge finder to set the zero position.", "Use a face mill or end mill to make a flat face, taking light cuts and using climb or conventional milling as appropriate.", "Cut a slot or step with an end mill, setting the depth with the quill or the knee and checking it with a depth micrometer.", "Mill a block to size on all 6 faces so that it is square and parallel to within 0.02 mm."],
+      "drills": ["Mill 3 blocks square to 40 x 40 x 20 mm, then measure each face for squareness.", "Cut 5 slots in aluminium to a width of 8 mm and a depth of 4 mm, and verify the dimensions."],
+      "mastery": "You mill a block to 40 mm x 40 mm x 20 mm with all faces square and parallel to within 0.02 mm.",
+      "mistakes": ["Clamping the work on a rocking surface without parallels.", "Using the mill too fast and burning an end mill in steel.", "Letting an end mill pull out of the collet by using the wrong holder."]
+    },
+    {
+      "id": "fits-and-tolerances", "name": "Fits and Tolerances", "tier": 3, "requires": ["drilling-boring-and-reaming", "threading-and-knurling"], "hours": 20,
+      "summary": "Understand limits and fits, so that parts slide, press or lock together as intended, and read engineering drawings with tolerances.",
+      "steps": ["Learn the ISO fit system with letter and number codes, such as H7 for holes and g6 for shafts, and what each means in micrometres.", "Read a drawing with dimensions, tolerances and surface finish symbols, and plan the order of the machining operations.", "Machine a shaft and a hole for a clearance fit, then a transition fit, then an interference fit, and measure the results.", "Use a press or heat the part to assemble an interference fit, and know the safe limits for the material you are working with."],
+      "drills": ["Make 3 shaft and hole pairs with clearance, transition and press fits, and test each one.", "Read 5 drawings and write a plan of operations for each part."],
+      "mastery": "You make a shaft and hole pair with an H7/g6 sliding fit that slides freely with no perceptible play, repeated on 2 pairs.",
+      "mistakes": ["Machining to the nominal size and ignoring the tolerance.", "Forgetting that heat changes the size of the part.", "Skipping the order of operations and losing a datum."]
+    },
+    {
+      "id": "workholding-and-fixtures", "name": "Workholding and Fixtures", "tier": 3, "requires": ["milling-basics"], "hours": 18,
+      "summary": "Hold awkward parts securely with 4 jaw chucks, collets, steady rests, clamps and custom fixtures, so the work is accurate and safe.",
+      "steps": ["Use a 4 jaw chuck and a dial indicator to centre a square or odd-shaped part to within 0.02 mm.", "Use a steady rest or a follower rest to support long, slender work, and a collet for small precise parts.", "Clamp parts to the mill table with strap clamps and T-bolts, placing the stud near the work and the clamp bar level.", "Design and make a simple fixture or soft jaws for a batch of repeat parts, so each part is held in the same position."],
+      "drills": ["Centre a square bar in a 4 jaw chuck to within 0.02 mm on 5 attempts.", "Make a set of soft jaws and bore them to hold a 30 mm disc."],
+      "mastery": "You centre a part in a 4 jaw chuck to within 0.02 mm TIR and hold it safely for a facing and boring job.",
+      "mistakes": ["Over-tightening clamps and distorting thin parts.", "Placing a clamp bar so the load is on the end rather than on the work.", "Running a long bar through the headstock without support."]
+    },
+    {
+      "id": "taper-turning-and-profiling", "name": "Taper Turning and Profiling", "tier": 3, "requires": ["fits-and-tolerances"], "hours": 20,
+      "summary": "Turn tapers, radii and contours on the lathe and mill, as used for Morse tapers, engine parts and decorative work.",
+      "steps": ["Set the compound slide to the half angle of the taper and cut it by hand feeding, checking with a taper gauge or a marking dye.", "Cut a radius or ball end with a radius tool or a form tool, or by hand using a series of small steps and filing.", "Use the tailstock offset or a taper attachment for long, gentle tapers, and check the angle with a sine bar.", "Use a ball end mill and a rotary table on the mill to create arcs, bolt circles and contoured surfaces."],
+      "drills": ["Turn 3 tapers of 5 degrees, using the compound, and test them against a gauge.", "Mill an arc of 30 mm radius on the rotary table and check it with a template."],
+      "mastery": "You turn a taper that fits a Morse taper gauge with at least 80 percent of the dye wiped away along its length.",
+      "mistakes": ["Setting the compound to the full angle instead of the half angle.", "Forgetting to set the tool at centre height when turning a taper.", "Not locking the carriage during a facing cut."]
+    },
+    {
+      "id": "precision-work-and-grinding", "name": "Precision Work and Grinding", "tier": 4, "requires": ["taper-turning-and-profiling", "workholding-and-fixtures"], "hours": 40,
+      "summary": "Work at the 0.005 mm level with careful temperature control, finishing cuts, grinding and lapping, as used in toolmaking and instruments.",
+      "steps": ["Control temperature by letting parts and the machine reach room temperature, and measure at the same temperature each time.", "Use a tool post grinder or surface grinder to finish hardened parts to size, dressing the wheel and using a light cut of 0.005 mm.", "Lap a bore or shaft to a perfect fit with a fine lapping compound, checking the fit often and cleaning the part between checks.", "Use a dial test indicator and a sine bar to check parallelism and angles to within 0.005 mm."],
+      "drills": ["Grind 3 pieces of tool steel to 10.000 mm plus or minus 0.005 mm and measure them with a micrometer.", "Lap a shaft and bore pair until the fit shows no visible play."],
+      "mastery": "You finish a part to a tolerance of plus or minus 0.005 mm on a critical dimension and verify it with a calibrated micrometer.",
+      "mistakes": ["Measuring a part before it has cooled to room temperature.", "Using a dirty or worn grinding wheel and burning the part.", "Skipping a wheel dressing between grinding cuts."]
+    },
+    {
+      "id": "complex-projects-and-cnc", "name": "Complex Projects and CNC Conversion", "tier": 4, "requires": ["precision-work-and-grinding"], "hours": 80,
+      "summary": "Build a multi-part project such as a small engine, a tool or a clock, and learn CNC and CAM to repeat the work with a program.",
+      "steps": ["Choose a project with at least 10 parts, such as a Stirling engine, a tool post or a vice, and plan the order of work.", "Create a drawing of each part and a process sheet that lists each operation, the tool, the speed and the feed.", "Learn the basics of CAM and G-code, then program a part and run a test cut in wax or aluminium on a CNC mill or a converted manual machine.", "Assemble the project, test its function and fix any parts that do not fit or run smoothly."],
+      "drills": ["Write a process sheet for 3 different parts with the order of operations and the tooling.", "Run 5 CNC test programs in wax or soft aluminium and compare the finished sizes to the drawing."],
+      "mastery": "You finish a multi-part machined assembly that runs or functions as designed, with at least 10 parts made by you to the drawing tolerances.",
+      "mistakes": ["Starting to cut without a drawing and process plan.", "Running a CNC program for the first time at full speed on real stock.", "Forgetting to leave a finishing allowance and having no room to correct."]
+    },
+    {
+      "id": "teaching-and-professional-skills", "name": "Teaching, Certification and Original Design", "tier": 5, "requires": ["complex-projects-and-cnc"], "hours": 120,
+      "summary": "Teach others at a makerspace or college, gain a recognised qualification, and design and make your own precision tools and machines.",
+      "steps": ["Take a recognised machining course or apprenticeship, such as a City and Guilds or NIMS credential, to document your skills.", "Volunteer at a makerspace or club to give safe machine inductions, and prepare a one page safety sheet for each machine.", "Design an original project with your own drawings and tolerances, such as a custom tool, a clock or a working model engine.", "Document the build with photos and a written process, and share it at a club meeting, a model engineering show or online."],
+      "drills": ["Give 3 machine inductions to beginners, using a checklist and a short test of safe habits.", "Write a full set of drawings for a new part and check the tolerances with a peer."],
+      "mastery": "You hold a recognised machining credential or have taught at least 3 beginners to safe, independent use of a lathe or mill, and have finished an original design.",
+      "mistakes": ["Teaching without a clear safety checklist.", "Making a design without checking the tolerance stack.", "Assuming your habits are enough without a formal check of your skills."]
+    }
+  ]
+}

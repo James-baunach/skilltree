@@ -1,0 +1,101 @@
+{
+  "hobby": "wearable-tech",
+  "nodes": [
+    {
+      "id": "circuit-basics-leds", "name": "Circuit Basics and LEDs", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand voltage, current and polarity well enough to light an LED from a coin cell or battery pack without burning it out.",
+      "steps": ["Learn that an LED has an anode and a cathode, and identify the longer leg and flat edge on a few real LEDs.", "Use Ohm's law to pick a resistor for a 3V coin cell and a red LED, aiming for about 10 mA.", "Light an LED on a breadboard, then swap the polarity and note what happens.", "Test a circuit with a multimeter on continuity and DC voltage modes before ever stitching it into fabric."],
+      "drills": ["Light 5 LEDs of different colours from one battery and measure each current.", "Wire a coin cell holder with a switch and a single LED on a breadboard."],
+      "mastery": "You can build a battery, switch and LED circuit that works first time, and name each part's polarity.",
+      "mistakes": ["Connecting LEDs backwards and thinking they are broken.", "Skipping the resistor on a higher voltage supply.", "Never testing with a multimeter before sewing."]
+    },
+    {
+      "id": "hand-sewing-and-fabric", "name": "Hand Sewing and Fabric Choices", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Wearables are mostly sewing. Learn neat running stitches, backstitch, knots and which fabrics suit electronics.",
+      "steps": ["Thread a needle, tie a secure knot and practise running stitch and backstitch on scrap cotton felt.", "Compare felt, cotton, neoprene and stretch knit, noting how each affects stitch lines and the strain on a circuit.", "Sew a snap or hook-and-loop fastener so parts can be removed for washing.", "Practise stitching with 3 evenly spaced loops at 5 mm intervals to attach small items."],
+      "drills": ["Sew 3 straight lines of backstitch each 15 cm long with even 3 mm stitches.", "Attach 4 snaps on a felt scrap and test they hold after 20 clicks."],
+      "mastery": "You can sew an even, secure backstitch line 20 cm long and attach a snap that survives 50 pulls.",
+      "mistakes": ["Pulling stitches so tight the fabric puckers.", "Using slippery fabric for the first circuit.", "Short thread tails that unravel."]
+    },
+    {
+      "id": "conductive-thread-stitching", "name": "Sewing with Conductive Thread", "tier": 1, "requires": ["circuit-basics-leds", "hand-sewing-and-fabric"], "hours": 5, "partyTrick": 10,
+      "summary": "Stainless conductive thread works as flexible wire, but loose strands and crossed paths cause shorts, so careful technique matters.",
+      "steps": ["Cut about 60 cm of conductive thread, double it only if needed, and knot it firmly and seal knots with a dab of clear nail varnish or fabric glue.", "Stitch a path between a battery holder and a sewable LED with small neat stitches and a few loops through each pad.", "Keep positive and negative paths at least 5 mm apart and never let them cross without insulation.", "Test with a multimeter for resistance along each thread run and for shorts between the two paths."],
+      "drills": ["Stitch 5 different lengths of thread and record resistance for each.", "Build a felt bracelet with an LED, battery and switch using only conductive thread."],
+      "mastery": "You can sew a working LED circuit with conductive thread and show no short between positive and negative with a multimeter.",
+      "mistakes": ["Fraying thread ends touching a neighbouring path.", "Using too thin a stitch gap near the battery.", "Forgetting the thread's resistance on longer runs."]
+    },
+    {
+      "id": "sewable-microcontroller-basics", "name": "Sewable Microcontrollers and Code", "tier": 2, "requires": ["conductive-thread-stitching"], "hours": 8,
+      "summary": "Boards like the Adafruit Flora, Gemma M0 or Circuit Playground Express run code that controls LEDs and reads sensors, all designed to be sewn in.",
+      "steps": ["Install the Arduino IDE or MakeCode, add the board package, and upload the Blink example over USB.", "Identify the numbered sewable pads, power pins (3.3V, VBAT, GND) and which pins support PWM and analogue input.", "Write a sketch that fades an LED using analogWrite and then add a button to change patterns.", "Use a LiPo battery with the board's JST connector and a power switch, checking your battery's polarity first."],
+      "drills": ["Write 5 different LED patterns, such as blink, fade, chase, twinkle and heartbeat.", "Time how long a 500 mAh LiPo powers your pattern and note it."],
+      "mastery": "You can code, upload and run a light pattern on a sewable board powered by a battery, and explain each pin you used.",
+      "mistakes": ["Reversing LiPo polarity and damaging the board.", "Using delay() in ways that make buttons feel laggy.", "Forgetting to select the right board and port."]
+    },
+    {
+      "id": "addressable-leds-neopixels", "name": "Addressable LEDs and NeoPixels", "tier": 2, "requires": ["sewable-microcontroller-basics"], "hours": 8, "partyTrick": 15,
+      "summary": "NeoPixels (WS2812 style) put hundreds of colours on a single data wire, the heart of most glowing costumes.",
+      "steps": ["Install the Adafruit NeoPixel library and drive a strip of 8 pixels with colour wipes and rainbow cycles.", "Calculate current at 60 mA per pixel at full white, and set brightness limits so your battery and wiring cope.", "Add a 300 to 500 ohm resistor on the data line and a large capacitor across power for stable startup.", "Sew sew-on NeoPixel rings or sequin pixels with data in, data out, power and ground paths mapped before sewing."],
+      "drills": ["Create 4 animations with different speeds and measure the current draw of each.", "Wire and test a 10 pixel chain in a line on felt before attaching to any garment."],
+      "mastery": "You can run a 20 pixel animated chain safely, with a calculated current budget and brightness cap, for at least 2 hours on a battery.",
+      "mistakes": ["Running all pixels at full white and overheating thin thread.", "Wiring data direction backwards.", "Skipping a shared ground between the controller and the strip."]
+    },
+    {
+      "id": "sensors-and-interaction", "name": "Sensors and Interaction", "tier": 2, "requires": ["sewable-microcontroller-basics"], "hours": 10,
+      "summary": "Make wearables respond: accelerometers, light sensors, capacitive touch, flex sensors and heart rate pulse sensors.",
+      "steps": ["Read an analogue light sensor or thermistor and print the values over the serial monitor to see the range.", "Use an accelerometer such as the LIS3DH to detect a shake, tilt or step, and map movement to LED brightness.", "Set up capacitive touch pads on conductive fabric or thread, with thresholds tuned for dry and damp skin.", "Add smoothing and a threshold with hysteresis so a sensor does not flicker on and off."],
+      "drills": ["Log 60 seconds of accelerometer data while walking and identify the step peaks.", "Build 3 different input methods, button, touch and tilt, that each trigger the same animation."],
+      "mastery": "You can build a wearable that reacts reliably to motion or touch, with a false trigger rate under 1 in 20 over a 5 minute test.",
+      "mistakes": ["Using raw sensor readings without any smoothing.", "Not calibrating thresholds for the wearer.", "Mounting sensors where fabric flexes unpredictably."]
+    },
+    {
+      "id": "garment-integration-and-washability", "name": "Garment Integration, Insulation and Washability", "tier": 3, "requires": ["addressable-leds-neopixels", "sensors-and-interaction"], "hours": 12,
+      "summary": "Make electronics comfortable, insulated and removable so the garment can be worn, cleaned and repaired.",
+      "steps": ["Plan the layout on the garment with paper templates, marking battery pocket, controller, sensors and routes before stitching.", "Insulate conductive paths with fabric patches, iron-on interfacing or fabric paint, especially where the body presses on them.", "Use snaps, magnetic connectors or JST plugs so the electronics detach before washing.", "Add strain relief with loops of slack thread and anchor stitches at every connector."],
+      "drills": ["Remove, wash by hand and re-test a prototype swatch 3 times, recording any failures.", "Wear a prototype for 2 hours and note every discomfort or snag."],
+      "mastery": "You can build a garment with removable electronics that survives 5 wear sessions and a hand wash of the fabric portion with no failure.",
+      "mistakes": ["Washing a garment with the battery still attached.", "Placing a battery pack against bare skin without a pocket.", "Letting stitched connections carry all the strain."]
+    },
+    {
+      "id": "power-management-and-battery-safety", "name": "Power Management and Battery Safety", "tier": 3, "requires": ["addressable-leds-neopixels"], "hours": 8,
+      "summary": "LiPo cells store a lot of energy and can ignite if mistreated. Learn to size, charge, protect and carry them safely on a body.",
+      "steps": ["Calculate battery capacity needed from your current draw and desired run time, and add a 30 percent margin.", "Use batteries with built-in protection circuits, charge them only with a proper LiPo charger and never unattended.", "Add a fuse or polyfuse and a power switch, and keep the battery in a pocket away from sharp objects and skin pressure.", "Inspect cells before every event for swelling, dents or heat, and retire damaged ones at a battery recycling point."],
+      "drills": ["Measure run time for 3 different battery sizes on the same project.", "Write a one-page safety checklist for pre-wear and charging and use it for a month."],
+      "mastery": "You can specify a battery, charger, switch and protection for a project and show your run time calculation matches a real test within 20 percent.",
+      "mistakes": ["Charging LiPos unattended or on fabric.", "Ignoring puffy or punctured cells.", "Using an unprotected cell against the body."]
+    },
+    {
+      "id": "soldering-and-wire-management", "name": "Soldering and Wire Management", "tier": 3, "requires": ["sensors-and-interaction"], "hours": 8,
+      "summary": "Solder reliable joints to boards and wires so connections survive movement, and route cables neatly along the body.",
+      "steps": ["Tin the wire and pad first, then join them with a 320 C iron in under 3 seconds so the pad does not lift.", "Use stranded silicone wire for body runs because it flexes far better than solid core, and cover each joint with heat-shrink tubing.", "Bundle runs with small fabric channels, and add a loop of slack at every joint that crosses an elbow or shoulder.", "Work in a ventilated area, rest the iron in its stand, and wash your hands after handling leaded solder."],
+      "drills": ["Solder 10 wire to pad joints, then tug each with 1 kg of force and record failures.", "Wire a 3 board chain with strain relief and flex it 200 times, checking continuity after each 50."],
+      "mastery": "You can solder 10 joints in a row that all pass a gentle pull test and stay continuous after 200 flexes.",
+      "mistakes": ["Using solid core wire where it flexes and snaps.", "Holding the iron on a pad too long and lifting it.", "Leaving the hot iron unattended on a fabric table."]
+    },
+    {
+      "id": "custom-pcb-and-flexible-electronics", "name": "Custom Boards and Flexible Electronics", "tier": 4, "requires": ["garment-integration-and-washability", "power-management-and-battery-safety"], "hours": 25,
+      "summary": "Move beyond off-the-shelf boards: design small boards, use flexible PCBs and e-textile materials that last.",
+      "steps": ["Design a compact wearable PCB in KiCad with a microcontroller, LED driver and battery charging, in a shape that fits the garment.", "Order a flexible or rigid-flex board, or small rigid boards with castellated holes, and assemble them with a hot air station.", "Experiment with stretchable conductors, conductive fabric traces, and heat-transfer or stencilled conductive ink for flat circuits.", "Encapsulate soldered joints with silicone or heat-shrink to make them flex tolerant and sweat-resistant."],
+      "drills": ["Build 2 versions of a pulse sensor board, one rigid and one flexible, and compare comfort.", "Flex-test a joint 500 times and inspect for cracks or intermittent connections."],
+      "mastery": "You can wear a custom-designed board for a full day, 8 hours or more, with no connection failures or discomfort noted.",
+      "mistakes": ["Stiff boards at joints that flex constantly.", "Leaving solder joints unprotected from sweat.", "Over-sizing a board for a tight garment area."]
+    },
+    {
+      "id": "wireless-and-smart-wearables", "name": "Wireless Control and Smart Behaviour", "tier": 4, "requires": ["sensors-and-interaction", "garment-integration-and-washability"], "hours": 25, "partyTrick": 30,
+      "summary": "Connect your garment to phones or other garments using Bluetooth Low Energy, ESP-NOW or radio, and add smarter behaviour.",
+      "steps": ["Use a BLE board such as the Adafruit Feather nRF52 or ESP32, and control colours from a phone through Bluefruit Connect.", "Sync multiple garments over ESP-NOW or radio so a group show animates in time.", "Write code that reacts to music with a microphone and an FFT, or to heart rate from a pulse sensor.", "Manage power by sleeping the microcontroller between events and dimming when the battery gets low."],
+      "drills": ["Synchronise 3 devices to within 100 ms, measured against a video clip of the lights.", "Run a BLE-controlled design for 4 hours and graph battery voltage over time."],
+      "mastery": "You can run a group of at least 3 wireless wearables in sync for a 10 minute performance with no dropouts.",
+      "mistakes": ["Ignoring radio interference in crowded venues.", "Draining the battery with always-on radios.", "Having no manual fallback if the wireless link fails."]
+    },
+    {
+      "id": "show-pieces-and-teaching", "name": "Show Pieces, Documentation and Teaching", "tier": 5, "requires": ["custom-pcb-and-flexible-electronics", "wireless-and-smart-wearables"], "hours": 50, "partyTrick": 45,
+      "summary": "Create a polished, original piece for performance or exhibition, document it so others can build it, and teach the techniques.",
+      "steps": ["Design an original wearable for a runway, cosplay contest, dance performance or maker faire, with a storyboard, bill of materials and build log.", "Prototype, test with the wearer through rehearsal and fix every failure point, and carry spares and repair kits to the event.", "Publish a full tutorial with schematic, code, photos and safety notes on a site such as Instructables, Adafruit Learn or GitHub.", "Run a beginners' workshop on e-textiles at a library or makerspace, and gather feedback from participants."],
+      "drills": ["Run a full dress rehearsal of 30 minutes with the wearer moving, and log every failure.", "Teach a 90 minute session with at least 6 attendees who each leave with a lit sewn circuit."],
+      "mastery": "You have worn or shown an original piece at a public event, published build instructions someone else has reproduced, and taught a workshop.",
+      "mistakes": ["Debuting an untested piece on the day.", "Leaving out safety notes on batteries in tutorials.", "Forgetting a backup power plan and repair kit."]
+    }
+  ]
+}

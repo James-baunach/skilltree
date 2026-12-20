@@ -1,0 +1,101 @@
+{
+  "hobby": "gliding",
+  "nodes": [
+    {
+      "id": "club-and-daily-inspection", "name": "Club Life and Pre-Flight Checks", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Join a gliding club, learn how a flying day runs, and master the pre-flight checks that keep a glider safe to launch.",
+      "steps": ["Join a club with qualified instructors and help with ground handling, wing running and retrieving gliders on your first few days.", "Learn the daily inspection with an instructor: control surfaces, tow release, canopy, tyre, and a check for damage to wing and tail.", "Practise the positive control check with a helper: stick and rudder movements are opposed by the helper and every surface moves the right way.", "Learn the cockpit checklist in your club's mnemonic, such as CBSIFTCBE, and say it aloud before every launch."],
+      "drills": ["Walk through the full cockpit checklist aloud 10 times on the ground without notes.", "Do 5 positive control checks with a helper and name each surface as you test it."],
+      "mastery": "You carry out a full cockpit check and positive control check on a glider from memory, with no items missed, while an instructor watches.",
+      "mistakes": ["Rushing the checks because other pilots are waiting.", "Trusting that someone else already checked the glider.", "Forgetting to check the tow release and rope or cable before hooking on."]
+    },
+    {
+      "id": "how-a-glider-flies", "name": "How a Glider Flies", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Understand lift, drag, glide ratio, speed to fly and the effects of controls, so every flight makes sense to you from the first launch.",
+      "steps": ["Read a primary gliding text or your national syllabus and learn the four forces, glide ratio and what a polar curve shows.", "Learn the primary effects of elevator, ailerons and rudder, and the further effect of each, such as roll causing yaw.", "Study stalling: the angle of attack, why a wing stalls at any speed, and the signs of an approaching stall.", "Learn the safe approach speed rule: add half the headwind and a margin for gusts, and know why you never fly slow low down."],
+      "drills": ["Draw a sketch of the forces in a steady glide and label them from memory, 3 times over 3 days.", "Explain to a friend why a glider that is slowed down by pulling back descends faster, using the polar curve."],
+      "mastery": "You can explain, without notes, why a stall happens at the stall angle of attack and what a glide ratio of 1 in 30 means over 3 km of height.",
+      "mistakes": ["Believing a wing stalls because speed is low rather than because the angle of attack is too high.", "Using the elevator to hold a height instead of holding a pitch attitude.", "Ignoring the effect of headwind on glide distance over the ground."]
+    },
+    {
+      "id": "aerotow-and-winch-launch", "name": "Aerotow and Winch Launch", "tier": 1, "requires": ["club-and-daily-inspection"], "hours": 8,
+      "summary": "Fly the launch phase safely, keeping station behind a tug or climbing on a cable, and practise the launch failure drills that matter most.",
+      "steps": ["Fly aerotows with your instructor, learning to hold the glider in the high tow position with small, early corrections on the stick.", "Learn the signals for the launch: wing level, take up slack, all out, and the release rope signals between glider and tug.", "Practise a rope break at a safe height with your instructor: lower the nose, release, and land ahead or make a safe turn.", "On a winch launch, learn to hold the climb attitude and ease forward as the glider reaches the top of the launch to release the cable."],
+      "drills": ["Fly 10 aerotows, holding position in the correct place relative to the horizon on at least 8 of them.", "Brief and rehearse a launch failure plan aloud before each of your next 15 launches."],
+      "mastery": "You fly 5 consecutive aerotows holding station without instructor input and carry out a simulated launch failure correctly with the nose lowered within 3 seconds.",
+      "mistakes": ["Over-correcting on tow so the glider oscillates behind the tug.", "Forgetting the launch failure brief and freezing when the rope breaks.", "Releasing the rope at the wrong time because of distraction by the view."]
+    },
+    {
+      "id": "circuits-and-landing", "name": "Circuits and Landings", "tier": 2, "requires": ["aerotow-and-winch-launch", "how-a-glider-flies"], "hours": 14,
+      "summary": "Fly a controlled circuit and land on a chosen spot, using airbrakes to control the final approach and the flare to touch down gently.",
+      "steps": ["Fly a standard circuit with downwind, base and final legs, picking a point to turn base from using your instructor's key position.", "Practise using the airbrakes to control the glide angle on final while holding a steady approach speed rather than changing attitude.", "Learn the round-out and hold-off: a gentle backward pressure on the stick to bleed speed just above the grass.", "Fly with a deliberate overshoot and undershoot, so you learn to recognise and correct for both before you reach the flare."],
+      "drills": ["Fly 20 circuits, landing within 50 metres of an agreed mark on 15 of them.", "Practise 5 landings with the airbrakes at full open, half open and closed to feel the difference in the glide angle."],
+      "mastery": "You fly a full circuit and land within 30 metres of a chosen mark on three flights in a row, unassisted, with a stable speed on final.",
+      "mistakes": ["Chasing the airspeed with the elevator on final and creating a porpoise.", "Turning base too late and trying to save the approach with a steep turn low down.", "Keeping the airbrakes closed too long and landing long."]
+    },
+    {
+      "id": "stall-spin-and-recovery", "name": "Stalls, Spin and Recovery", "tier": 2, "requires": ["how-a-glider-flies", "aerotow-and-winch-launch"], "hours": 6,
+      "summary": "Experience stalls and spins safely with an instructor, so the recovery becomes an automatic reaction that could save your life.",
+      "steps": ["Fly a series of stalls at a safe height with your instructor, learning the signs: a soft stick, a high nose and a buffet.", "Recover by easing the stick forward to unstall the wing and then regain speed before levelling the wings with aileron.", "Practise the spin recovery from your instructor's brief: opposite rudder, stick forward to stop the autorotation, then level and pull out.", "Practise a stall in a turn, so you learn to recognise a wing drop and recover without overusing aileron."],
+      "drills": ["Do 6 stalls and recoveries on 3 different dual flights, each from a different attitude.", "Do 3 spin recoveries on dual flights, calling the recovery actions aloud."],
+      "mastery": "You recognise an incipient spin and recover to level flight, losing less than 100 feet of height in a stall exercise, on three separate dual flights.",
+      "mistakes": ["Using aileron to pick up a stalled wing, which can deepen the stall.", "Pulling back too early during recovery, which keeps the glider stalled.", "Practising stalls without enough height or without a safety brief."]
+    },
+    {
+      "id": "first-solo", "name": "First Solo", "tier": 2, "requires": ["circuits-and-landing", "stall-spin-and-recovery"], "hours": 4,
+      "summary": "Complete your first solo flight after a check by an instructor, a milestone that marks you as a safe pilot in the club's eyes.",
+      "steps": ["Complete a pre-solo check flight in which your instructor simulates a rope break, a stall and a poor approach.", "Fly a short solo circuit in a two-seater with an empty back seat or in a single-seater, in calm weather agreed with the instructor.", "Fly your own briefing for the launch, including the plan for a rope break at each height band.", "Land and log the flight, then debrief with your instructor on what you did well and what to improve."],
+      "drills": ["Fly 3 solo circuits in a row with a landing within 50 metres of the mark.", "Brief yourself aloud on the rope break plan before each solo flight."],
+      "mastery": "You fly solo for 3 consecutive circuits, land safely and complete the paperwork, with the instructor signing off the flight.",
+      "mistakes": ["Flying solo in conditions you did not discuss with the instructor.", "Skipping the launch failure brief because you are excited.", "Assuming that one solo flight means you can skip the habit of checks."]
+    },
+    {
+      "id": "thermalling", "name": "Thermalling", "tier": 3, "requires": ["first-solo"], "hours": 25,
+      "summary": "Find rising air from cumulus clouds and ground clues, then circle in it to climb, which is the skill that turns a short glide into a long flight.",
+      "steps": ["Learn the signs of thermals: cumulus clouds with flat bases, birds circling, dust devils, and ground that heats well in the sun.", "Fly into lift with a shallow turn and centre the thermal by tightening the turn where the lift is strongest, using the variometer.", "Hold a steady bank of 30 to 45 degrees and a constant speed, a few knots above the stall, to keep a tight, efficient circle.", "Use a lookout routine on each circle to watch for other gliders in the thermal, and follow the rule that the first glider sets the turn direction."],
+      "drills": ["Fly 10 thermal climbs and note the height gained and time spent in each one.", "Practise circling at 40 degrees of bank for 5 minutes with a speed that varies by no more than 5 knots."],
+      "mastery": "You climb at least 2,000 feet in a thermal on three separate flights, staying centred and holding speed within 5 knots.",
+      "mistakes": ["Banking too steeply and wasting lift by circling in a sink.", "Letting the speed fall until the glider is close to a stall in a thermal.", "Forgetting to look out for other gliders sharing the same thermal."]
+    },
+    {
+      "id": "ridge-and-wave-lift", "name": "Ridge and Wave Soaring", "tier": 3, "requires": ["first-solo"], "hours": 20,
+      "summary": "Use air deflected up a hill, or the standing waves downwind of mountains, to stay up on days with no thermals.",
+      "steps": ["Learn the ridge rules: the glider with the hill on its right has right of way, and you always pass on the outside of the other pilot.", "Fly along the lift band parallel to the slope, staying within a safe distance of the terrain and at a safe speed with room to turn away.", "Learn how wave forms, with lenticular clouds, rotor and the smooth lift band, and plan your entry into wave from a tow or thermal.", "Know the oxygen and airspace rules for higher altitude flights and brief your plan with an experienced pilot before attempting wave."],
+      "drills": ["Fly 5 ridge flights, holding a position within the lift band for at least 20 minutes each time.", "Practise 10 turns away from the hill with a bank angle of 30 degrees, without losing more than 100 feet."],
+      "mastery": "You soar a ridge for 30 minutes with consistent height, give way correctly to other gliders and make a safe turn away from the hill at the end.",
+      "mistakes": ["Flying too close to the slope and having no room to turn away in turbulence.", "Turning into the hill rather than away from it when you need to reverse.", "Entering wave without a plan for oxygen or airspace."]
+    },
+    {
+      "id": "cross-country-basics", "name": "Cross-Country Basics", "tier": 3, "requires": ["thermalling"], "hours": 30,
+      "summary": "Fly from one thermal to the next, plan a route, and learn to choose a field in good time in case you cannot reach home.",
+      "steps": ["Plan a short out-and-return task of 50 km, noting airspace, restricted areas, landmarks and the weather forecast for the day.", "Use the McCready ring or speed-to-fly guidance to choose a glide speed between thermals, flying faster in sink and slower in lift.", "Keep an escape plan: always have a suitable field in glide range below a safe height, and check it for slope, crops, wires and livestock.", "Brief your retrieve crew or club with your task and expected times, and use your radio to report if you land away."],
+      "drills": ["Fly 3 cross-country tasks of at least 50 km and note the distance and time for each.", "Identify and describe a safe field from 2,000 feet on 10 separate flights, then check it on the ground if you can."],
+      "mastery": "You complete a 50 km cross-country flight with a pre-planned route, a safe field choice at each stage and a return to the home airfield or a safe outlanding.",
+      "mistakes": ["Leaving the choice of a field until it is too late to reach one.", "Following another glider without checking your own route and airspace.", "Flying fast between thermals without allowing for the wind drift."]
+    },
+    {
+      "id": "outlanding-and-field-selection", "name": "Outlanding in a Field", "tier": 4, "requires": ["cross-country-basics"], "hours": 15,
+      "summary": "Land safely away from an airfield when the thermals die, a skill that all serious cross-country pilots must practise and keep current.",
+      "steps": ["Choose a field by size, slope, wind direction, surface, crops and obstacles, and plan a circuit with a final approach into the wind.", "Fly a simulated outlanding with an instructor from 1,500 feet, completing the choice, circuit and approach with the same discipline as at the airfield.", "Land with airbrakes and a short hold-off, then secure the glider, speak to the landowner, and report to your club for retrieve.", "Practise rolling out to a stop in a short field with the brakes and wheel brake, and learn what to do if you land with a crop or livestock."],
+      "drills": ["Do 6 simulated outlandings with an instructor, choosing the field and circuit from 1,500 feet each time.", "Land within 100 metres of a chosen point on 5 simulated fields."],
+      "mastery": "You choose a field, fly a complete circuit and land safely and within 100 metres of your chosen touchdown point on 3 simulated outlandings checked by an instructor.",
+      "mistakes": ["Choosing a field that looks green but has a ditch or wire at the boundary.", "Trying to stretch the glide to reach a better field and arriving with no height for a circuit.", "Leaving the glider unsecured in the wind after landing."]
+    },
+    {
+      "id": "silver-and-gold-badges", "name": "Silver and Gold Badge Flights", "tier": 4, "requires": ["cross-country-basics", "ridge-and-wave-lift"], "hours": 40,
+      "summary": "Earn the internationally recognised FAI badge flights: a 5 hour duration, a 50 km distance and a 1,000 metre height gain for Silver, with longer distances and larger gains for Gold.",
+      "steps": ["Read the FAI Sporting Code requirements for each leg and declare the flight to an official observer before you take off if it is required.", "Use an approved flight logger and have the trace checked after landing, since the badge claim is based on the logged data.", "Plan the 5 hour duration flight on a day with reliable ridge or thermal conditions, and the 50 km distance on a day with strong cumulus.", "Plan the 1,000 metre height gain with a thermal or wave climb and record the start and end heights on the logger."],
+      "drills": ["Fly three 2 hour local flights to build stamina, keeping a log of your comfort, hydration and concentration.", "Plan a 100 km task on paper, including turnpoints, airspace and a fallback landing for each leg."],
+      "mastery": "You hold a Silver badge claim with a valid logger trace for duration, distance and height gain, and have a plan for a 300 km Gold distance flight.",
+      "mistakes": ["Forgetting to declare the flight or arrange a logger before launching.", "Planning a flight longer than the weather allows and hurrying decisions.", "Neglecting food, water and comfort on a long flight, which reduces concentration."]
+    },
+    {
+      "id": "instructor-and-competition", "name": "Instructing and Competition Flying", "tier": 5, "requires": ["silver-and-gold-badges", "outlanding-and-field-selection"], "hours": 100,
+      "summary": "Fly in club or national gliding competitions, or qualify as an instructor and teach others, which are the highest ways to give back to the sport.",
+      "steps": ["Enter a regional competition, flying set tasks with other pilots, with a start line, turnpoints and a finish, scored on speed and distance.", "Study tactics with experienced pilots: when to leave a thermal, how to gamble on a line of clouds, and how to stay with a gaggle.", "Complete your national instructor course, which includes teaching a lesson plan, giving a briefing and an assessment of your teaching.", "Teach 10 launches to a student under supervision, giving structured feedback and keeping to the safety rules of the club."],
+      "drills": ["Fly 5 competition days, review each trace and write down your decisions on the thermals you chose.", "Deliver 5 practice briefings to another pilot on a single topic, such as stalls or circuits, and ask for feedback."],
+      "mastery": "You complete a gliding competition with a finish on at least half of the task days, or you hold a valid instructor rating and have taught a student to first solo.",
+      "mistakes": ["Flying too aggressively in competition and taking risks with low height.", "Teaching what you do rather than what the syllabus requires.", "Ignoring the debrief and missing the chance to learn from each flight."]
+    }
+  ]
+}
