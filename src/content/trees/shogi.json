@@ -1,0 +1,101 @@
+{
+  "hobby": "shogi",
+  "nodes": [
+    {
+      "id": "board-and-pieces", "name": "Board, Pieces and Moves", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn the 9x9 board, the starting setup and how the king, rook, bishop, gold, silver, knight, lance and pawn move.",
+      "steps": ["Set up the 20 pieces per side on the 9x9 board, with the king in the centre of the back rank and rook and bishop on the second rank.", "Learn each piece's move by playing a pawn-only mini game on a 5x5 area, then adding one new piece at a time.", "Memorise that the knight jumps two forward and one sideways and can never move backward, while lances and pawns only go forward.", "Practise reading the kanji on traditional pieces, or switch to a set with international symbols while you learn."],
+      "drills": ["Set up the full board from memory 5 times in a row without checking the diagram, then verify every square.", "Do 20 flash-card moves: name a piece and square, then say every square it can reach."],
+      "mastery": "You can set up the board from memory and list every legal move of any piece placed on a random square, 10 out of 10 times.",
+      "mistakes": ["Moving the knight backward or sideways, which is never legal.", "Forgetting that the silver moves diagonally backward but not straight back.", "Mixing up the gold and silver generals."]
+    },
+    {
+      "id": "capture-and-promotion", "name": "Captures and Promotion", "tier": 1, "requires": ["board-and-pieces"], "hours": 3,
+      "summary": "Understand the three-rank promotion zone and how each piece changes when it promotes, which drives most of the game's tactics.",
+      "steps": ["Mark the three far ranks as the promotion zone and practise promoting a pawn by walking it into rank 7 from your side.", "Learn that a promoted silver, knight, lance and pawn all move like a gold general, while a dragon and horse keep their old move plus one step.", "Play practice games where the only goal is to promote a piece, noting that promotion is optional except when a piece would have no legal moves.", "Flip pieces to the promoted side by moving into, within or out of the zone, and see that capture restores them to the unpromoted side."],
+      "drills": ["Run 15 short drills where you must promote one pawn or silver and capture a piece in the promotion zone.", "Quiz yourself on all eight promotions with flash cards, twice a day for 3 days."],
+      "mastery": "You can state the promoted move of all six promotable pieces without hesitation and play a full game promoting correctly each time.",
+      "mistakes": ["Forgetting that kings and golds never promote.", "Failing to promote a rook or bishop when you easily could.", "Leaving a pawn or lance on the last rank where it cannot move."]
+    },
+    {
+      "id": "drops-and-rules", "name": "Drops and Special Rules", "tier": 1, "requires": ["capture-and-promotion"], "hours": 4,
+      "summary": "Master the feature that makes shogi unique: every captured piece goes into your hand and can be dropped back onto any empty square as your own.",
+      "steps": ["Place captured pieces on your komadai and, on your turn, choose to drop one on any empty square instead of moving.", "Learn the three drop restrictions: no nifu (two unpromoted pawns on one file), no dead-end drops, and no pawn-drop mate.", "Understand repetition (sennichite) and perpetual check: the player giving repeated check loses the game.", "Play three complete games against a beginner engine, at the lowest setting, and use drops to rescue lost positions."],
+      "drills": ["Play 10 games where you must make at least one drop to fork two pieces.", "Set up 8 positions with a hand piece and find the winning drop in under 2 minutes each."],
+      "mastery": "You can finish a game against an easy engine, using drops and obeying the nifu, dead-end and pawn-drop-mate rules without any illegal move.",
+      "mistakes": ["Dropping a second pawn on a file that already holds your unpromoted pawn.", "Dropping a pawn that gives checkmate, which is illegal.", "Ignoring pieces in hand until it is too late."]
+    },
+    {
+      "id": "tsume-short", "name": "Short Tsume (Mating Problems)", "tier": 2, "requires": ["drops-and-rules"], "hours": 12,
+      "summary": "Solve checkmate puzzles of 1, 3 and 5 moves, where every move by the attacker must be check. This is the fastest way to sharpen shogi calculation.",
+      "steps": ["Start with 1-move tsume books and write down the final mate position and the king's escape squares before moving.", "Move to 3-move tsume, listing every check available and checking each for how the king can respond.", "Always try the checks that reduce the king's flight squares first, including drops adjacent to the king.", "Solve problems with no board in front of you, only the diagram, to build visual calculation."],
+      "drills": ["Solve 10 one-move and 5 three-move tsume daily for 14 days.", "Time yourself: solve 20 three-move problems in under 30 minutes."],
+      "mastery": "You solve 90 percent of a random set of 20 three-move tsume within 90 seconds each, without moving pieces on a board.",
+      "mistakes": ["Giving checks at random instead of looking for reductions in escape squares.", "Forgetting that dropped pieces can be used as interposers by the defender.", "Skipping check by pieces in hand because they are not on the board."]
+    },
+    {
+      "id": "opening-basics", "name": "Static Rook Opening and Castles", "tier": 2, "requires": ["drops-and-rules"], "hours": 14,
+      "summary": "Learn the basic Static Rook (Ibisha) opening and how to build a simple Mino or Yagura castle around your king before attacking.",
+      "steps": ["Play pawn 7th file, 6th file and bishop exchange as a basic Static Rook structure, understanding why the bishop is traded early.", "Build a Mino castle: king to 28 (or the equivalent square), golds and silver around it, in the correct order.", "Learn the Yagura structure and its core move order, then play 5 games with each castle to feel the difference.", "Review a simple Static Rook versus Ranging Rook opening illustrated in a beginner opening book."],
+      "drills": ["Play 15 games from move 1 building the same castle and note the number of moves it took each time.", "Build the Mino castle on a blank board 5 times from memory in under 90 seconds."],
+      "mastery": "You can build a Mino castle in 10 to 12 moves in a real game against a 15 kyu opponent, without leaving your king exposed during construction.",
+      "mistakes": ["Attacking before the castle is finished.", "Moving the king into the castle too early and getting hit by the rook.", "Copying castle shapes without understanding which squares the golds must cover."]
+    },
+    {
+      "id": "piece-value-tactics", "name": "Piece Values and Core Tactics", "tier": 2, "requires": ["capture-and-promotion", "drops-and-rules"], "hours": 14,
+      "summary": "Learn approximate piece values and the core tactics: fork (fu-dori and kinzuke), pinning, the pawn-drop tricks and the importance of a piece in hand.",
+      "steps": ["Learn the rough values: pawn 1, lance and knight 3, silver and gold 5, bishop 8, rook 9 on a drop-adjusted scale.", "Study the dangling pawn (tarefu), joining pawn (tsugi-fu) and edge pawn tactics in a tactics primer.", "Recognise a fork with a dropped knight on a king and rook, and how to dodge it with a retreat.", "Review one lost game and mark every material loss from a missed fork or drop."],
+      "drills": ["Solve 30 tactical positions in one week and log mistakes by type.", "Play 10 blitz games and name every tactic after the game."],
+      "mastery": "You score 80 percent or higher on a 25-problem tactics set without hints, and name each pattern you used.",
+      "mistakes": ["Trading a rook for two golds without thinking about drops.", "Neglecting the knight, which is easy to fork.", "Ignoring your opponent's hand pieces when counting threats."]
+    },
+    {
+      "id": "ranging-rook", "name": "Ranging Rook (Furibisha) Openings", "tier": 3, "requires": ["opening-basics", "piece-value-tactics"], "hours": 25,
+      "summary": "Move your rook off its home file to attack from a different line. Learn Fourth File, Third File and Opposing Rook structures and how they fight Static Rook.",
+      "steps": ["Play the Fourth File Rook and learn the matching Mino and Kani castles, with the key rook swing on move 5 or 6.", "Study how the Static Rook player attacks the Ranging Rook player's castle with the bishop line, and how to guard it.", "Learn the Opposing Rook structure and its race to breach the opponent's pawns on the 2nd file.", "Play 20 games with Ranging Rook and 20 against it, taking notes on how each side wins."],
+      "drills": ["Play 20 timed 10-minute games with Fourth File Rook and record each result and key moment.", "Replay 5 professional kifu with a Ranging Rook opening and predict each move before it appears."],
+      "mastery": "You can play both Ranging Rook and Static Rook sides at a 5 kyu level, with a win rate above 50 percent against online players near that rating.",
+      "mistakes": ["Swinging the rook before your bishop line is covered.", "Copying joseki without understanding when to deviate.", "Keeping the rook passive and letting the opponent seize the initiative."]
+    },
+    {
+      "id": "endgame-speed", "name": "Endgame and Tsume Speed", "tier": 3, "requires": ["tsume-short", "piece-value-tactics"], "hours": 25,
+      "summary": "Develop the speed rule (the 'tempo' count) and the 'brink' judgement that lets you choose between defending and launching a mating attack.",
+      "steps": ["Learn the concept of 'speed count', comparing how many moves until the king is mated against how many until yours is.", "Practise 5-move and 7-move tsume until you can find the key check in under 30 seconds.", "Study yose (endgame) technique, including taking a pawn to reduce an opponent's hand while keeping your own king safe.", "Run 10 positions on a shogi engine and compare its evaluation to your own judgement."],
+      "drills": ["Solve 15 five-move tsume per day for 10 days, tracking speed.", "Play 10 blitz endgames from set positions where you start one tempo behind."],
+      "mastery": "You solve 80 percent of 7-move tsume under 3 minutes each and correctly judge 8 of 10 race positions as win, lose or defend.",
+      "mistakes": ["Launching a mating attack that is one tempo too slow.", "Over-defending when you actually have a faster forced mate.", "Forgetting to check whether your own king can be mated first."]
+    },
+    {
+      "id": "kifu-study", "name": "Kifu and Joseki Study", "tier": 3, "requires": ["opening-basics", "piece-value-tactics"], "hours": 30,
+      "summary": "Replay and annotate professional game records and learn a handful of standard joseki so you can recognise middle-game plans.",
+      "steps": ["Replay one professional kifu per day on a shogi app for 30 days, covering Static Rook and Ranging Rook games.", "Cover the next move on the board and guess it before you reveal it, scoring your match rate.", "Annotate five games with notes on each key turning point and what plan each side followed.", "Compare each opening to its theoretical line and mark where you would deviate."],
+      "drills": ["Replay 30 kifu and track the percentage of moves you correctly predicted.", "Write a half-page summary after 10 games on the plan, castle and decisive move."],
+      "mastery": "You predict at least 40 percent of professional moves in the opening and early middle game and can explain the plan of each side in three sentences.",
+      "mistakes": ["Replaying games without guessing, which teaches little.", "Studying only the opening and never the endgame.", "Memorising lines without understanding their purpose."]
+    },
+    {
+      "id": "dan-level-play", "name": "Dan Level Play and Time Control", "tier": 4, "requires": ["ranging-rook", "endgame-speed", "kifu-study"], "hours": 80,
+      "summary": "Reach shodan (1 dan), the first major rank, with consistent results on a rated server such as Shogi Club 24 or 81Dojo, under realistic 10 minute and byo-yomi time controls.",
+      "steps": ["Play 200 rated games on 81Dojo or Shogi Club 24, aiming at a rating where you win 50 percent against higher kyu opponents.", "Review every loss with an engine and mark the first move where the evaluation drops by more than 300 points.", "Practise byo-yomi time management: play 30 games using the 30-second countdown without blundering in time trouble.", "Prepare two full opening systems for each colour and refine them from your game history."],
+      "drills": ["Play 100 rated games and review at least half with an engine, logging the top three recurring errors.", "Do a 10-minute daily tsume session at 5-move and 7-move difficulty."],
+      "mastery": "You reach a stable 1 dan rating (about 1800 on 81Dojo or its equivalent) over 50 consecutive rated games with a win rate above 50 percent.",
+      "mistakes": ["Playing tired and losing games to simple blunders.", "Resigning too early or too late.", "Never reviewing losses, so the same error returns."]
+    },
+    {
+      "id": "engine-prep", "name": "Engine Analysis and Original Prep", "tier": 4, "requires": ["dan-level-play"], "hours": 60,
+      "summary": "Use strong open-source shogi engines to study positions and build your own repertoire, while keeping your own judgement as the final voice.",
+      "steps": ["Install a free GUI such as ShogiGUI with a modern engine and learn to read evaluation scores and principal variations.", "Analyse 20 of your own games, noting where the engine disagrees with you and why.", "Build a personal opening tree: one white and one black line, with notes for each branching decision.", "Test your prepared lines in 30 rated games and revise them where they fail."],
+      "drills": ["Analyse 3 games per week with an engine for 8 weeks and keep a mistake log by category.", "Write a 15-position opening deck and review it using flash cards daily."],
+      "mastery": "You hold a written personal repertoire of 2 openings per colour and score at least 55 percent with it across 40 rated games.",
+      "mistakes": ["Trusting engine scores without understanding the plan.", "Copying engine lines you cannot explain.", "Using engines during a rated game, which is cheating."]
+    },
+    {
+      "id": "teach-and-compete", "name": "Teaching and Tournament Play", "tier": 5, "requires": ["dan-level-play", "engine-prep"], "hours": 120,
+      "summary": "Compete in live tournaments, teach beginners and earn a recognised rank, such as a certificate from the Japan Shogi Association or your national federation.",
+      "steps": ["Join a local shogi club or national federation and enter at least two in-person tournaments with a standard time control.", "Apply for an amateur dan certificate from the Japan Shogi Association or a recognised national body, following their entry rules.", "Teach 10 complete beginners the rules and basic tactics, using a graded set of tsume and handicap games.", "Write annotated game commentary for three of your own tournament games and share it with your club."],
+      "drills": ["Play 30 tournament-length games, 90 minutes or more, with full note-keeping of your clock use.", "Run 6 beginner lessons of 60 minutes, each with a 10-minute quiz on the previous lesson."],
+      "mastery": "You hold a recognised dan certificate or tournament result and have taught at least 5 players from the rules to a complete game.",
+      "mistakes": ["Teaching too many rules in one session.", "Under-preparing for the physical stamina of long games.", "Ignoring proper tournament etiquette, such as silent handling of pieces."]
+    }
+  ]
+}

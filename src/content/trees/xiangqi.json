@@ -1,0 +1,101 @@
+{
+  "hobby": "xiangqi",
+  "nodes": [
+    {
+      "id": "board-and-setup", "name": "Board, River and Palace", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the 9x10 board with its intersections, the central river and the two palaces, plus the starting position of all 16 pieces.",
+      "steps": ["Place pieces on the line intersections, not squares, and set up the 16 pieces per side, with the general in the palace centre.", "Learn the names: general, advisor, elephant, horse, chariot, cannon and soldier, with red and black characters if you use a traditional set.", "Mark the palace as the 3x3 zone where the general and advisors must stay, and the river as a barrier for elephants.", "Set up the board from memory 5 times in a row until it feels automatic."],
+      "drills": ["Set up the board from memory 5 times, then check every piece against a diagram.", "Name the piece and its home intersection for all 16 pieces within 60 seconds."],
+      "mastery": "You can set up the board without a reference and identify any piece by name in a random position within 2 seconds.",
+      "mistakes": ["Placing pieces in the squares instead of on the intersections.", "Forgetting that advisors and generals cannot leave the palace.", "Letting the river vanish mentally and moving elephants across it."]
+    },
+    {
+      "id": "piece-moves", "name": "How Every Piece Moves", "tier": 1, "requires": ["board-and-setup"], "hours": 4,
+      "summary": "Understand the unusual moves: horses can be blocked at the leg, cannons capture by jumping, elephants cannot cross the river and soldiers gain sideways movement after crossing.",
+      "steps": ["Practise the horse's move: one step orthogonally then one diagonal, and notice it is blocked if the first step is occupied (hobbling the horse leg).", "Learn the cannon: it slides like a chariot to move, but needs exactly one piece between itself and its target to capture.", "Learn that the elephant moves two diagonal steps, can be blocked at its eye, and never crosses the river.", "Walk a soldier across the river and note it can then move sideways, but never backward."],
+      "drills": ["Do 20 flash cards where you place a piece and name all its legal moves, including blocked ones.", "Play 5 games with only horses and chariots to feel the leg-block rule."],
+      "mastery": "You can list every legal move for a horse, cannon and elephant on a random position with blocks, 10 out of 10 times.",
+      "mistakes": ["Ignoring the horse leg and moving through a blocked piece.", "Capturing with a cannon without a screen piece.", "Moving an elephant across the river."]
+    },
+    {
+      "id": "check-and-flying-general", "name": "Check, Mate and the Flying General", "tier": 1, "requires": ["piece-moves"], "hours": 3,
+      "summary": "Learn how checkmate works and the unique flying general rule: two generals may never face each other on an open file with no piece between.",
+      "steps": ["Practise recognising check from a chariot, cannon, horse and soldier, and the three ways to respond: capture, block or move.", "Learn the flying general rule and how it can force a mate or illegal move in an endgame.", "Play 3 games to a finish, learning that stalemate is a loss for the player who cannot move.", "Review the repetition rules, noting that the side giving perpetual check or chase usually must stop."],
+      "drills": ["Solve 20 one-move mate positions with chariot, horse or cannon.", "Play 5 practice endgames with only generals and a chariot, and finish them without any illegal move."],
+      "mastery": "You can play a complete game against a beginner engine, giving and escaping check correctly, with no illegal moves over 5 games.",
+      "mistakes": ["Leaving generals facing each other on an open file.", "Forgetting that stalemate loses the game.", "Moving a pinned piece that exposes your own general."]
+    },
+    {
+      "id": "opening-principles", "name": "Opening Principles and Common Openings", "tier": 2, "requires": ["check-and-flying-general"], "hours": 10,
+      "summary": "Learn the Central Cannon opening, the Screen Horse defence and why you should activate chariots early and keep your advisors and elephants at home.",
+      "steps": ["Play the Central Cannon opening, placing the cannon on the central file, aiming at the opposing general's side.", "Learn the Screen Horse defence, with horses guarding the centre, as the main reply.", "Study chariot development: open the file by moving a soldier or horse, then bring the chariot to a rank where it controls space.", "Play 20 games with each side of this line and record the position at move 10."],
+      "drills": ["Play 20 games with Central Cannon and mark the first 10 moves each time.", "Memorise 5 main-line first 8-move sequences and test yourself with flash cards."],
+      "mastery": "You can play the first 10 moves of Central Cannon versus Screen Horse from memory and explain the plan of each side.",
+      "mistakes": ["Developing the cannon before the horses.", "Leaving the chariots in the corners for too long.", "Moving advisors and elephants early, weakening the palace."]
+    },
+    {
+      "id": "tactics-forks-skewers", "name": "Tactics: Forks, Pins and Discovered Attacks", "tier": 2, "requires": ["piece-moves", "check-and-flying-general"], "hours": 12,
+      "summary": "Master the main tactical motifs in xiangqi: horse forks, cannon screens, discovered checks and double chariot attacks.",
+      "steps": ["Study horse forks, where one horse attacks the general and a chariot at once, and how to defend by blocking the horse leg.", "Practise cannon pins using a screen piece, then move the screen to reveal a cannon capture (discovered attack).", "Learn the double-chariot attack along the opponent's second rank, a standard mating pattern.", "Solve tactics from a graded puzzle collection, logging the motif of each problem."],
+      "drills": ["Solve 30 tactics puzzles in a week and categorise each by motif.", "Play 10 blitz games and identify one tactic per game afterwards."],
+      "mastery": "You solve 80 percent of a 25-problem tactical set in under 60 seconds each, naming the motif used.",
+      "mistakes": ["Missing that a horse leg can be blocked to stop a fork.", "Moving the screen piece in a way that exposes your own piece.", "Forgetting the opponent's cannon when counting attackers."]
+    },
+    {
+      "id": "elementary-endgames", "name": "Elementary Endgames", "tier": 2, "requires": ["tactics-forks-skewers"], "hours": 12,
+      "summary": "Learn the standard winning and drawing endgames: chariot versus advisors, chariot and cannon, and horse and soldier combinations.",
+      "steps": ["Study the chariot versus advisors-and-elephants endgame and the typical drawing fortress.", "Learn that a chariot and cannon usually beat a lone chariot with a pair of defenders if they coordinate.", "Practise the basic win with two soldiers on the opponent's bottom rank and an advisor.", "Play each endgame 5 times against an engine, in both attacking and defending roles."],
+      "drills": ["Play 5 repetitions each of 6 core endgames against an engine.", "Solve 15 endgame problems from a book or app, writing the winning plan in a sentence each."],
+      "mastery": "You win the basic chariot-plus-cannon endgame and hold the drawing fortress against it in at least 4 of 5 attempts each.",
+      "mistakes": ["Trading down into drawn endgames when you were winning.", "Advancing soldiers without support.", "Forgetting the 60-move draw rules in your local competition."]
+    },
+    {
+      "id": "middle-game-strategy", "name": "Middle Game Strategy and Coordination", "tier": 3, "requires": ["opening-principles", "elementary-endgames"], "hours": 25,
+      "summary": "Learn to coordinate chariots, horses and cannons for an attack, balance attack and defence and use tempo to break a palace.",
+      "steps": ["Study pieces working in pairs, such as chariot plus cannon on the same file and horse plus cannon on the flank.", "Learn to judge when to trade chariots, and why two chariots usually outweigh the other pieces.", "Review 10 master games and mark each key plan, such as flank attack, central breakthrough or soldier advance.", "Play 30 games with a clear plan declared at move 12, then check if you followed it."],
+      "drills": ["Annotate 10 master games with the plan of each side at moves 10, 20 and 30.", "Play 30 timed games and write a one-line plan before move 15 each time."],
+      "mastery": "You win at least 55 percent of rated online games against opponents at a similar level and can explain your plan in each game.",
+      "mistakes": ["Moving pieces without a plan.", "Trading chariots without calculating the resulting position.", "Attacking the palace with too few pieces."]
+    },
+    {
+      "id": "advanced-openings", "name": "Advanced Openings and Repertoire", "tier": 3, "requires": ["opening-principles", "middle-game-strategy"], "hours": 25,
+      "summary": "Expand to the Same Direction Cannons, Opposite Direction Cannons, Pawn Opening and Elephant Opening, and choose a repertoire that fits your style.",
+      "steps": ["Learn the Same Direction Cannons and Opposite Direction Cannons with their main continuations.", "Study the Pawn Opening (Xianshou) and its counter, plus the Elephant Opening for solid play.", "Build a repertoire of two openings per colour and write the first 12 moves with a plan for each.", "Test each opening in 20 rated games and keep win-loss data."],
+      "drills": ["Play 20 rated games per opening and log the result and critical position.", "Memorise 5 mainlines to move 12 using flash cards for 2 weeks."],
+      "mastery": "You have a documented repertoire of two openings per colour and win 55 percent or more with it in 40 rated games.",
+      "mistakes": ["Switching openings after every loss.", "Learning lines without learning the typical middle-game plans.", "Ignoring your opponent's most likely deviation."]
+    },
+    {
+      "id": "soldier-and-palace-play", "name": "Soldiers, Advisors and Palace Defence", "tier": 3, "requires": ["elementary-endgames", "middle-game-strategy"], "hours": 20,
+      "summary": "Learn how crossed soldiers, advisors and elephants form a defensive shell, and how to break or hold a palace under attack.",
+      "steps": ["Study the standard defensive shapes: two advisors with two elephants, and how a cannon behind the general weakens them.", "Practise attacking a palace with a chariot on the back rank, a horse on the flank and a soldier on the edge.", "Learn the hollow cannon and the horse behind the general (horse in the palace corner) mating patterns.", "Replay 10 master games that ended in palace attacks and mark which defender move failed."],
+      "drills": ["Solve 20 palace-attack mate problems and write the key first move of each.", "Play 10 games where you must keep both advisors and both elephants until move 30."],
+      "mastery": "You hold a palace defence against an engine at a mid level for 30 moves in 4 of 5 games, and finish 15 of 20 palace mates correctly.",
+      "mistakes": ["Moving advisors forward for a quick attack and exposing the general.", "Leaving the central file unguarded against a hollow cannon.", "Pushing soldiers without chariot support."]
+    },
+    {
+      "id": "competitive-rating", "name": "Competitive Rating and Time Control", "tier": 4, "requires": ["advanced-openings", "middle-game-strategy"], "hours": 70,
+      "summary": "Reach a strong online amateur rating on a platform such as Xiangqi.com or Play OK, with solid time management and reliable calculation.",
+      "steps": ["Play 200 rated games on a major platform and reach a rating a full level above where you started.", "Review every loss with an engine, finding the first evaluation drop of more than one pawn.", "Practise time management with 10 minute plus 5 second games, avoiding time trouble.", "Study 20 endgame positions with exact engine evaluations, recording the key technique."],
+      "drills": ["Play 100 rated games and review at least half with an engine, logging the three most common mistakes.", "Solve 15 tactical puzzles a day for 3 weeks."],
+      "mastery": "You hold a stable online rating in the top 15 percent of active players, sustained over 50 games.",
+      "mistakes": ["Playing when tired and giving away games.", "Neglecting endgame practice.", "Playing bullet only, which hides calculation weaknesses."]
+    },
+    {
+      "id": "engine-and-prep", "name": "Engine Analysis and Opening Prep", "tier": 4, "requires": ["competitive-rating"], "hours": 50,
+      "summary": "Use a free engine such as Pikafish to study your games and prepare opening novelties, while staying honest about what you can actually understand.",
+      "steps": ["Install a GUI that supports a strong open-source xiangqi engine and learn to read depth, evaluation and principal variation.", "Analyse 20 of your own games and list every position where the engine's top line surprised you.", "Create a prepared opening tree with notes at every branching point, and test it in 30 rated games.", "Record three original ideas you found, each with a position and a reason."],
+      "drills": ["Analyse 3 games a week for 8 weeks and log the error types.", "Build a flash-card deck of 20 critical positions and review it daily for 2 weeks."],
+      "mastery": "You hold a personal opening file covering your whole repertoire and score 55 percent or higher with it across 40 rated games.",
+      "mistakes": ["Following the engine blindly without understanding the plan.", "Using an engine during a rated game, which is cheating.", "Ignoring your own style in favour of engine lines."]
+    },
+    {
+      "id": "tournaments-and-teaching", "name": "Tournaments and Teaching", "tier": 5, "requires": ["competitive-rating", "engine-and-prep"], "hours": 100,
+      "summary": "Play in over-the-board tournaments, earn a national federation rating and teach beginners from the rules to a complete game.",
+      "steps": ["Join a local xiangqi club or a national body such as the World Xiangqi Federation and play at least two in-person tournaments.", "Record your games with proper notation, using the standard Chinese or WXF numbering.", "Teach 10 beginners using a graded plan of rules, tactics and one opening, each session 45 minutes.", "Write annotated commentary on three of your tournament games and share it with your club."],
+      "drills": ["Play 30 tournament-length games of at least 60 minutes each, keeping a full score sheet.", "Run 6 beginner lessons, each with a 10-minute quiz on the previous lesson."],
+      "mastery": "You hold a federation rating or a tournament placing and have taught at least 5 players from the rules to a complete game.",
+      "mistakes": ["Teaching too many rules in one session.", "Neglecting notation, so games cannot be reviewed.", "Underestimating the stamina needed for long games."]
+    }
+  ]
+}

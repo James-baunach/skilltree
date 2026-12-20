@@ -1,0 +1,101 @@
+{
+  "hobby": "formal-logic",
+  "nodes": [
+    {
+      "id": "propositions-and-arguments", "name": "Propositions and Arguments", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn to separate statements that can be true or false from questions and commands, and to split any argument into premises and a conclusion.",
+      "steps": ["Read ten short newspaper paragraphs and underline every sentence that could be true or false, ignoring questions, commands and exclamations.", "Mark the conclusion in each argument using indicator words such as therefore, hence and because, then list the premises beneath it.", "Practise rewriting messy sentences into clean declarative form so that each proposition says exactly one thing.", "Learn the difference between an argument, an explanation and a mere list of claims."],
+      "drills": ["Take 15 editorial paragraphs and write each one as numbered premises plus a conclusion, taking about 3 minutes each.", "Write five pairs of sentences where one is a proposition and one only looks like one, and explain the difference aloud."],
+      "mastery": "You can take any 100 word argument and lay it out as numbered premises and a single conclusion in under 3 minutes, with a friend agreeing it is faithful.",
+      "mistakes": ["Treating a question or an opinion word like 'should' as a plain statement of fact.", "Mistaking an explanation of why something happened for an argument that it did.", "Burying two claims in one sentence and then treating them as one premise."]
+    },
+    {
+      "id": "validity-and-soundness", "name": "Validity and Soundness", "tier": 1, "requires": ["propositions-and-arguments"], "hours": 4,
+      "summary": "Understand the central idea of logic: a valid argument is one where the conclusion must be true if the premises are, and a sound one also has true premises.",
+      "steps": ["Learn the definition of validity and test it by trying to imagine the premises true and the conclusion false.", "Build four example arguments: valid and sound, valid and unsound, invalid with true parts, invalid with false parts.", "Study how a single counterexample situation shows an argument form to be invalid.", "Distinguish deductive validity from inductive strength so you stop mixing the two vocabularies."],
+      "drills": ["Classify 30 short arguments from a textbook as valid or invalid, writing the counterexample for each invalid one.", "Invent 10 valid arguments with absurd but false premises to prove to yourself that validity is about form, not truth."],
+      "mastery": "You correctly classify 25 of 30 unseen arguments as valid or invalid and give a counterexample for every invalid one.",
+      "mistakes": ["Calling an argument valid because its conclusion happens to be true.", "Calling an argument invalid because you dislike a premise.", "Using 'valid' to mean 'well supported' in everyday speech and carrying that habit into logic."]
+    },
+    {
+      "id": "categorical-syllogisms", "name": "Categorical Syllogisms", "tier": 1, "requires": ["validity-and-soundness"], "hours": 5,
+      "summary": "Work with the classical All, No, Some and Some-not statements and learn why only 15 or so of the 256 syllogism forms are valid.",
+      "steps": ["Memorise the four statement types A, E, I and O and draw each one as an overlapping circle diagram.", "Learn the three terms of a syllogism: major, minor and middle, and the four figures determined by the middle term's position.", "Test syllogisms with three overlapping Venn circles by shading the premises first and checking whether the conclusion is forced.", "Learn the classic rules, such as the middle term must be distributed at least once."],
+      "drills": ["Test 25 syllogisms with Venn diagrams, spending no more than 4 minutes on each.", "Recite the names of the valid forms Barbara, Celarent, Darii and Ferio with an example of each."],
+      "mastery": "You judge 20 unfamiliar syllogisms with Venn diagrams in 90 minutes or less and make no more than two errors.",
+      "mistakes": ["Shading the wrong region when drawing 'Some' versus 'All' statements.", "Reading 'All A are B' as also meaning 'All B are A'.", "Ignoring existential import and getting confused when a term has no members."]
+    },
+    {
+      "id": "propositional-connectives", "name": "Connectives and Truth Tables", "tier": 2, "requires": ["validity-and-soundness"], "hours": 6,
+      "summary": "Move to propositional logic: symbolise sentences with not, and, or, if-then and if-and-only-if, then compute their truth with tables.",
+      "steps": ["Learn the symbols for negation, conjunction, disjunction, the conditional and the biconditional, and write out each truth table from memory.", "Translate English sentences into symbols, paying close attention to 'unless', 'only if' and 'neither nor'.", "Build full truth tables for compound formulas with up to three variables, working column by column.", "Classify formulas as tautologies, contradictions or contingencies from the final column."],
+      "drills": ["Symbolise 30 English sentences and check each one against a textbook answer key.", "Build 12 three variable truth tables by hand, each in under 6 minutes."],
+      "mastery": "You build an eight row truth table for a formula with three variables in under 5 minutes with zero errors, and label it a tautology, contradiction or contingency.",
+      "mistakes": ["Treating 'if P then Q' as false when P is false.", "Reading English 'or' as always exclusive.", "Translating 'P only if Q' backwards as 'if Q then P'."]
+    },
+    {
+      "id": "equivalences-and-normal-forms", "name": "Equivalences and Normal Forms", "tier": 2, "requires": ["propositional-connectives"], "hours": 5,
+      "summary": "Learn the standard laws that let you rewrite formulas without changing their meaning, the algebra of propositional logic.",
+      "steps": ["Prove De Morgan's laws, double negation, contraposition and distribution with truth tables so they feel obvious, not memorised.", "Rewrite a conditional as a disjunction and use it to simplify messy formulas.", "Convert formulas to negation normal form, then to conjunctive and disjunctive normal form by hand.", "Check each transformation by comparing truth tables before and after."],
+      "drills": ["Convert 15 formulas into conjunctive normal form and verify each with a truth table.", "Simplify 10 long formulas down to the shortest equivalent form you can find in 5 minutes each."],
+      "mastery": "You convert any four variable formula into conjunctive normal form on paper in under 10 minutes and a truth table check confirms it.",
+      "mistakes": ["Forgetting to flip and and or when pushing a negation through brackets.", "Assuming the converse of a conditional is equivalent to the original.", "Dropping brackets and changing the formula's scope by accident."]
+    },
+    {
+      "id": "natural-deduction-basics", "name": "Natural Deduction Basics", "tier": 2, "requires": ["propositional-connectives"], "hours": 8,
+      "summary": "Replace brute force tables with step by step proofs using introduction and elimination rules, the way logicians really reason.",
+      "steps": ["Learn the rules modus ponens, modus tollens, conjunction, simplification, addition and disjunctive syllogism with one example each.", "Write proofs as numbered lines with a justification column citing line numbers and rules.", "Add conditional proof: assume the antecedent, derive the consequent, then discharge the assumption.", "Practise working backwards from the goal to see what you need on the line above."],
+      "drills": ["Complete 20 short propositional proofs of 3 to 8 lines from a textbook, never peeking at the solution for 15 minutes.", "Redo 5 solved proofs from memory a week later to test retention."],
+      "mastery": "You prove 8 of 10 unseen propositional arguments of up to 10 lines in 90 minutes with every line correctly justified.",
+      "mistakes": ["Applying a rule to part of a line when it only works on the whole formula.", "Forgetting to close an assumption and using it outside its subproof.", "Citing a rule name without checking that the line numbers actually fit it."]
+    },
+    {
+      "id": "predicate-logic-and-quantifiers", "name": "Predicate Logic and Quantifiers", "tier": 3, "requires": ["natural-deduction-basics", "categorical-syllogisms"], "hours": 10,
+      "summary": "Add predicates, variables and the quantifiers for all and there exists, letting you say things propositional logic cannot, such as 'every student read some book'.",
+      "steps": ["Learn to symbolise with predicates, constants, variables and the universal and existential quantifiers.", "Practise translating the four categorical forms and nested statements like 'everyone loves someone' versus 'someone is loved by everyone'.", "Learn the quantifier negation rules: not-all becomes some-not, and not-some becomes none.", "Interpret formulas in small finite models drawn on paper to test truth."],
+      "drills": ["Translate 40 English sentences into predicate logic, focusing on 15 with two quantifiers.", "Draw a small model with 3 or 4 objects for 10 formulas and evaluate each one."],
+      "mastery": "You correctly symbolise 18 of 20 sentences containing nested quantifiers and show with a model that swapping the order of two quantifiers changes the meaning.",
+      "mistakes": ["Using 'and' inside a universal when the statement needs a conditional.", "Using a conditional inside an existential when the statement needs 'and'.", "Reading nested quantifiers left to right inconsistently and swapping their order."]
+    },
+    {
+      "id": "quantifier-proofs", "name": "Quantifier Proofs", "tier": 3, "requires": ["predicate-logic-and-quantifiers"], "hours": 12,
+      "summary": "Extend natural deduction with the rules for universal and existential instantiation and generalisation, and learn the restrictions that keep proofs sound.",
+      "steps": ["Learn universal instantiation, universal generalisation, existential instantiation and existential generalisation, including each rule's side conditions.", "Prove standard theorems such as the quantifier negation equivalences and the distribution of the universal over and.", "Use fresh names for existential instantiation and never reuse them in the same proof.", "Practise spotting why a flawed generalisation, like from some to all, is blocked by the rule restrictions."],
+      "drills": ["Complete 15 quantifier proofs of 6 to 15 lines and annotate every line with its rule.", "Find the error in 6 deliberately broken proofs and explain which restriction was violated."],
+      "mastery": "You prove 7 of 10 unseen predicate logic arguments, each up to 15 lines, in two hours with all rule restrictions respected.",
+      "mistakes": ["Generalising from a name that was introduced by an undischarged assumption.", "Instantiating an existential claim with a name already used earlier in the proof.", "Moving a quantifier across a connective where the equivalence does not hold."]
+    },
+    {
+      "id": "tableaux-and-resolution", "name": "Semantic Tableaux and Resolution", "tier": 3, "requires": ["equivalences-and-normal-forms", "natural-deduction-basics"], "hours": 9,
+      "summary": "Learn mechanical proof methods that search for a counterexample and so decide validity, the same ideas that power automated theorem provers.",
+      "steps": ["Build a semantic tableau by writing the premises and the negated conclusion, then branching on disjunctions.", "Close branches when you meet a formula and its negation and read off a counterexample from any open branch.", "Learn resolution: convert to clause form and repeatedly resolve complementary literals until the empty clause appears.", "Compare the methods and decide which suits a given problem best."],
+      "drills": ["Test 15 propositional arguments with tableaux and double check each against a truth table.", "Prove 8 arguments by resolution, writing the clause set and each resolvent on its own line."],
+      "mastery": "You test a six premise propositional argument by tableau in under 10 minutes, and correctly extract a counterexample when it is invalid.",
+      "mistakes": ["Forgetting to negate the conclusion before starting the tableau.", "Closing a branch on two formulas that are not actually contradictory.", "Resolving on two complementary literals at once and producing an invalid clause."]
+    },
+    {
+      "id": "metalogic-soundness-completeness", "name": "Metalogic: Soundness and Completeness", "tier": 4, "requires": ["quantifier-proofs", "tableaux-and-resolution"], "hours": 25,
+      "summary": "Stop using logic and start proving things about it: show that your proof system proves only valid arguments and proves all of them.",
+      "steps": ["Learn the language of induction on formula structure and on proof length, since nearly every metalogical result uses one of them.", "Prove soundness of a propositional natural deduction system by checking that each rule preserves truth.", "Work through the proof of completeness, using maximal consistent sets or the tableau construction, from a standard text.", "State the compactness theorem and Lowenheim-Skolem and explain what each implies for first order theories."],
+      "drills": ["Write out a full proof of propositional soundness by induction, 1 to 2 pages, from memory.", "Explain the completeness proof aloud to a study partner in 15 minutes without notes and field their questions."],
+      "mastery": "You reproduce a full proof of propositional soundness and completeness on a blank page in under 90 minutes and explain every inductive step.",
+      "mistakes": ["Confusing the object language you study with the metalanguage you reason in.", "Skipping the base case of an induction because it looks trivial.", "Mixing up syntactic provability and semantic entailment in your notation."]
+    },
+    {
+      "id": "incompleteness-and-computability", "name": "Incompleteness and Computability", "tier": 4, "requires": ["metalogic-soundness-completeness"], "hours": 30,
+      "summary": "Understand the limits of formal systems: arithmetisation, the halting problem and Godel's two incompleteness theorems.",
+      "steps": ["Study primitive recursive functions and Godel numbering so that statements about proofs become statements about numbers.", "Walk through the diagonal lemma and see how it builds a sentence that asserts its own unprovability.", "Learn Turing machines and the halting problem, and relate undecidability of validity in first order logic to it.", "Read a careful book length treatment, then write a two page summary in your own words of both incompleteness theorems and their exact hypotheses."],
+      "drills": ["Compute the Godel number of a short formula by hand using a prime power coding.", "Give a 20 minute talk on the first incompleteness theorem to people unfamiliar with it, and note every question you could not answer."],
+      "mastery": "You explain the first incompleteness theorem with its precise hypotheses and correct the three most common popular misreadings, to the satisfaction of a logician.",
+      "mistakes": ["Claiming Godel proved that some truths can never be known, which is far stronger than the theorem.", "Applying the theorems to systems too weak to encode arithmetic.", "Treating the halting problem as a practical limit rather than a statement about a general decision procedure."]
+    },
+    {
+      "id": "logic-teaching-and-research", "name": "Teaching and Original Work", "tier": 5, "requires": ["incompleteness-and-computability", "metalogic-soundness-completeness"], "hours": 60,
+      "summary": "Reach mastery by formalising real arguments, using proof assistants, and explaining logic clearly to others or contributing original results.",
+      "steps": ["Install a proof assistant such as Lean or Coq and formalise a short theorem, for example a simple fact about natural numbers, with a full machine checked proof.", "Tutor a beginner through a complete introductory course and refine your explanations from their mistakes.", "Pick a non classical system such as modal or intuitionistic logic and write up its semantics, proof system and one soundness proof.", "Write a short paper or blog series that formalises a real philosophical or legal argument and finds a hidden premise."],
+      "drills": ["Complete 10 exercises from the official tutorial of a proof assistant, each verified by the machine.", "Run 6 tutoring sessions of 45 minutes each and record the three questions that stumped you after each."],
+      "mastery": "You deliver a machine checked formal proof of a nontrivial theorem and tutor a novice to pass a university level introductory logic exam.",
+      "mistakes": ["Formalising so loosely that the proof assistant accepts something you did not mean.", "Explaining logic to novices only in symbols without any motivating examples.", "Jumping into modal or other non classical logics before you are fluent with classical first order proofs."]
+    }
+  ]
+}

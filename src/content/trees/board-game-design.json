@@ -1,0 +1,101 @@
+{
+  "hobby": "board-game-design",
+  "nodes": [
+    {
+      "id": "analyse-games", "name": "Analysing Games You Love", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn to break a game into core loop, mechanics, components and player decisions so you can design with intention.",
+      "steps": ["Pick three published games you enjoy and write the core loop of each in one sentence.", "List each game's mechanics using a vocabulary such as worker placement, drafting, set collection or area control.", "Note where the decisions are interesting and where players have no meaningful choice.", "Compare the three and write down what you want your own game to feel like."],
+      "drills": ["Analyse 5 games in a notebook using the same one-page template.", "Teach one game to a friend in under 5 minutes and note where they got confused."],
+      "mastery": "You can describe any game you know in the core loop, three mechanics and the main decision type, in under 2 minutes.",
+      "mistakes": ["Copying a game you like without understanding why it works.", "Listing components instead of player decisions.", "Starting with a theme and no mechanic."]
+    },
+    {
+      "id": "paper-prototype", "name": "Your First Paper Prototype", "tier": 1, "requires": ["analyse-games"], "hours": 6,
+      "summary": "Build a rough, playable prototype in a single afternoon using index cards, dice and tokens, so you can test the idea quickly.",
+      "steps": ["Write a one-line pitch, such as who the players are and what they are trying to do.", "Make cards from index cards or sleeves with pencil, so changes are cheap, and use coins or dice as tokens.", "Write a one-page rules sheet with setup, turn structure and the end condition.", "Play the game solo, acting as each player, and note where the rules break."],
+      "drills": ["Make a 20-card prototype in one sitting and play it solo three times.", "Rewrite the rules sheet until a friend can start playing with only that page."],
+      "mastery": "You have a prototype and a one-page rules sheet that a stranger can set up and finish a game with, with no help from you.",
+      "mistakes": ["Spending hours on artwork before the game works.", "Writing long rules before playing once.", "Adding mechanics instead of fixing a broken one."]
+    },
+    {
+      "id": "rules-writing", "name": "Writing Clear Rules", "tier": 1, "requires": ["paper-prototype"], "hours": 5,
+      "summary": "Write rules that a new player can follow without you in the room, with consistent terms and examples of play.",
+      "steps": ["Structure the rules in the order players use them: goal, components, setup, turn, end of game.", "Use one term per concept and define it once, in bold on first use.", "Add a worked example for every non-obvious rule, with a small picture.", "Cold-read the rules with a stranger and mark every question they ask."],
+      "drills": ["Rewrite your rules page until a cold reader asks fewer than 3 questions.", "Draft a one-page quick-reference sheet with turn order and key icons."],
+      "mastery": "A stranger learns and finishes your game from the rules alone, asking no more than 2 questions.",
+      "mistakes": ["Using two names for the same thing.", "Leaving out an example for the trickiest rule.", "Assuming players read the rules in order."]
+    },
+    {
+      "id": "playtesting-basics", "name": "Playtesting with Friends", "tier": 2, "requires": ["rules-writing"], "hours": 15,
+      "summary": "Run structured playtests, watch without helping, and capture honest feedback on fun, clarity and pacing.",
+      "steps": ["Run a first playtest with friends and stay silent, taking notes on where they pause or argue.", "Ask three questions afterward: what was fun, what was confusing and what would you change.", "Change one thing at a time and playtest again, to see what each change did.", "Keep a log with the version number, player count, game length and notes."],
+      "drills": ["Run 10 playtests across 3 versions and fill in the log after each.", "Time 5 games and aim to hit your target length within 10 minutes."],
+      "mastery": "You have a playtest log of at least 10 sessions, with at least 3 design changes traced to specific feedback.",
+      "mistakes": ["Explaining the rules out loud during play.", "Changing five things at once.", "Testing only with people who want to be kind."]
+    },
+    {
+      "id": "balance-and-math", "name": "Balance, Probability and Math", "tier": 2, "requires": ["paper-prototype"], "hours": 14,
+      "summary": "Use probability, cost curves and spreadsheets to make cards, factions and strategies fair and interesting.",
+      "steps": ["Learn basic probability for dice and card draws, such as the chance of at least one six on 3 dice.", "Build a spreadsheet of card costs and values, and look for outliers that are too strong or too weak.", "Look for a dominant strategy by simulating 20 plays on paper or with a simple script.", "Adjust costs and re-test, recording the win rate for each option."],
+      "drills": ["Calculate odds for 10 dice or card scenarios and check them with a simulation.", "Build a card cost sheet for 20 cards and flag the top and bottom 3 as outliers."],
+      "mastery": "You can show with data that no single strategy or faction wins more than 55 percent of plays across 20 test games.",
+      "mistakes": ["Balancing only by gut feeling.", "Making everything equal so nothing feels different.", "Ignoring the first-player advantage."]
+    },
+    {
+      "id": "player-experience", "name": "Player Experience and Decisions", "tier": 2, "requires": ["playtesting-basics"], "hours": 12,
+      "summary": "Shape engagement by managing downtime, choice overload, tension and player interaction so every turn feels meaningful.",
+      "steps": ["Measure downtime: time between a player's turns, aiming under 90 seconds at 4 players.", "Reduce analysis paralysis by limiting options per turn to 3 to 5 meaningful choices.", "Add interaction through shared resources, blocking, trading or simultaneous actions.", "Check the end of the game for a satisfying climax rather than a slow fade."],
+      "drills": ["Time turns in 5 games and record the longest wait for a player.", "Cut or merge two options from your game and test if play speeds up."],
+      "mastery": "In 5 playtests no player waits more than 90 seconds on average, and testers report wanting to play again.",
+      "mistakes": ["Leaving players with nothing to do between turns.", "Giving too many choices.", "Letting the leader run away with an unstoppable lead."]
+    },
+    {
+      "id": "advanced-mechanisms", "name": "Mechanism Design Techniques", "tier": 3, "requires": ["balance-and-math", "player-experience"], "hours": 25,
+      "summary": "Combine mechanics purposefully, with techniques for catch-up, hidden information, engine building and scoring.",
+      "steps": ["Study how a catch-up mechanic works in a game you know and add a gentle one to your own.", "Add hidden information such as secret goals or hand-held cards and test if it adds tension.", "Design a scoring system with multiple paths and test that they stay within 10 percent of each other.", "Remove one mechanic from your game and see if it improves."],
+      "drills": ["Test 3 variants of a scoring system across 10 games each and compare average scores.", "Design 5 new card effects and playtest each for 3 sessions."],
+      "mastery": "Your game has at least two viable winning paths whose scores are within 10 percent across 20 playtests.",
+      "mistakes": ["Adding mechanics to fix a weak core.", "Making catch-up so strong that leading is pointless.", "Making scoring so complex players cannot track it."]
+    },
+    {
+      "id": "blind-playtesting", "name": "Blind Testing and Feedback Groups", "tier": 3, "requires": ["playtesting-basics", "rules-writing"], "hours": 20,
+      "summary": "Test with strangers who have only the rules, at game design meetups, conventions or online with Tabletop Simulator.",
+      "steps": ["Join a local design group or a convention playtest hall such as at a regional game convention.", "Send a print-and-play copy and rules to groups who test without you present.", "Collect structured feedback with a short questionnaire on clarity, fun and length.", "Fix the top three issues and send out a revised version."],
+      "drills": ["Run 5 blind tests with different groups and summarise the top 3 problems.", "Build a Tabletop Simulator module and test it with 3 remote groups."],
+      "mastery": "Five independent groups finish your game with only the rules, and at least four of them rate it 7 out of 10 or higher.",
+      "mistakes": ["Defending your design rather than listening.", "Ignoring feedback that repeats across groups.", "Sending a prototype with unclear rules."]
+    },
+    {
+      "id": "visual-design-production", "name": "Visual Design and Production", "tier": 3, "requires": ["playtesting-basics"], "hours": 20,
+      "summary": "Create clear iconography, layouts and a print-ready prototype, understanding what manufacturers need from you.",
+      "steps": ["Design cards with a clear hierarchy: name, cost and effect readable at arm's length.", "Create a consistent icon set and colour palette, checking contrast for colour-blind players.", "Use a tool such as Inkscape, Affinity or Figma to build templates for cards and boards.", "Request quotes from at least two manufacturers and compare cost per unit at 500 and 1000 copies."],
+      "drills": ["Make a card template and print 18 cards, then check legibility from 1 metre.", "Test your icons with 5 people and see if they can guess the meaning without help."],
+      "mastery": "A tester reads every card and icon correctly at arm's length, and you hold two manufacturer quotes for 1000 copies.",
+      "mistakes": ["Using colour alone to carry meaning.", "Tiny type that is hard to read.", "Skipping a printed test before ordering."]
+    },
+    {
+      "id": "theme-and-narrative", "name": "Theme, Narrative and Integration", "tier": 3, "requires": ["player-experience", "paper-prototype"], "hours": 15,
+      "summary": "Fit theme to mechanics so that actions on the board feel like what the story says is happening, and players remember the game.",
+      "steps": ["List your game's main actions and write what each represents in the setting, then change any that feel arbitrary.", "Rewrite card text so names and flavour reinforce the effect rather than hiding it.", "Check that the end condition and scoring match the theme's goal, such as winning by reputation in a trading game.", "Playtest with the theme swapped to see if the mechanics still make sense, and keep the better fit."],
+      "drills": ["Write a one-sentence theme justification for 10 cards or actions and revise 3 weak ones.", "Ask 5 testers to describe what the game is about after playing, and compare their words to your pitch."],
+      "mastery": "Four of five new testers describe your game's theme correctly after one play, and can name two actions that felt thematic.",
+      "mistakes": ["Pasting a theme onto abstract mechanics.", "Making rule exceptions to protect a flavour idea.", "Using a theme that contradicts the scoring."]
+    },
+    {
+      "id": "publishing-paths", "name": "Publishing Paths: Pitch or Self-Publish", "tier": 4, "requires": ["advanced-mechanisms", "blind-playtesting", "visual-design-production"], "hours": 60,
+      "summary": "Decide between pitching to a publisher and self-publishing, then prepare a pitch pack or a crowdfunding campaign with real costs.",
+      "steps": ["Prepare a pitch pack: one-page summary, rules, a short video of play and a prototype copy, then submit to publishers who accept pitches.", "Build a budget for self-publishing, including manufacturing, shipping, taxes, and a contingency of 15 percent.", "Plan a crowdfunding campaign on Kickstarter or Gamefound, with a funding goal based on your costs.", "Meet publishers at a convention such as Gen Con or Spiel, with your prototype and a 2 minute pitch."],
+      "drills": ["Pitch your game out loud 10 times in 2 minutes and record yourself.", "Build a spreadsheet with unit cost at 1000, 2000 and 3000 copies, and the break-even point."],
+      "mastery": "You hold a complete pitch pack or a funded campaign plan with a costed budget and at least 3 pitch meetings or submissions done.",
+      "mistakes": ["Ignoring shipping and tax costs.", "Launching a campaign with no existing audience.", "Pitching a game with no blind playtesting."]
+    },
+    {
+      "id": "ship-and-mentor", "name": "Ship a Game and Mentor Others", "tier": 5, "requires": ["publishing-paths"], "hours": 150,
+      "summary": "Release a finished game to the public, manage production and fulfilment, then help other designers improve theirs.",
+      "steps": ["Finalise artwork, rules and files, check the manufacturer's proof and sign off on a pre-production copy.", "Manage production, freight and fulfilment, communicating with backers or distributors at each milestone.", "Collect post-release reviews and plan a patch of rules clarifications or a second printing.", "Mentor at least three new designers through their first prototype, giving structured feedback on each."],
+      "drills": ["Inspect a pre-production copy against a 20-point checklist before approving print.", "Hold 3 mentor sessions of 60 minutes, each with a written list of action items."],
+      "mastery": "You have shipped a finished game to at least 300 customers or a publisher and mentored 3 other designers through a playable prototype.",
+      "mistakes": ["Signing off on a proof without checking every component.", "Underestimating freight and customs delays.", "Giving mentees a list of changes but no reasons."]
+    }
+  ]
+}

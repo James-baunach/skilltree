@@ -1,0 +1,101 @@
+{
+  "hobby": "aquaponics",
+  "nodes": [
+    {
+      "id": "nitrogen-cycle", "name": "The Nitrogen Cycle", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Aquaponics runs on bacteria turning fish ammonia into nitrite and then nitrate for plants, so this cycle is the foundation of everything else.",
+      "steps": ["Learn the chain: fish waste gives ammonia, Nitrosomonas bacteria make nitrite, Nitrobacter and Nitrospira make nitrate, and plants absorb it.", "Know that ammonia and nitrite are toxic to fish even at low levels, while nitrate is relatively safe up to about 100 ppm.", "Buy a liquid freshwater master test kit and practise reading ammonia, nitrite, nitrate and pH on tap water and on a jar of aged water."],
+      "drills": ["Draw the nitrogen cycle from memory three times with no notes.", "Run all four tests on 3 water samples and record the readings."],
+      "mastery": "You can explain the cycle aloud in under two minutes and read all four water tests correctly.",
+      "mistakes": ["Adding fish before bacteria are established.", "Treating nitrate as the toxic one.", "Using out-of-date test kits and trusting the colours."]
+    },
+    {
+      "id": "system-types", "name": "Choosing a System Type", "tier": 1, "requires": ["nitrogen-cycle"], "hours": 4,
+      "summary": "Media beds, deep water culture and nutrient film technique each suit different goals and budgets, and your first choice shapes everything later.",
+      "steps": ["Compare media bed, DWC raft and NFT designs on cost, complexity, plant range and maintenance needs.", "Start with a small media bed system as a beginner, because gravel or clay pebbles provide a forgiving biofilter and support for many plants.", "Use a rule of thumb of about 1 to 2 grow bed volume to 1 fish tank volume for media beds, and check a design guide for ratios.", "Draw a layout with tank, pump, grow bed, drain and return plumbing before you buy anything."],
+      "drills": ["Draw three layouts for the same garage corner and list the cost of each.", "Calculate fish tank and bed volumes for a 200 litre starter system."],
+      "mastery": "You choose a design with written reasons and produce a plan with volumes, flow rate and parts list.",
+      "mistakes": ["Building too big a system as a first project.", "Picking NFT without a strong biofilter.", "Skipping the plan and buying parts that do not fit."]
+    },
+    {
+      "id": "plumbing-and-pumps", "name": "Plumbing, Pumps & Electrics", "tier": 1, "requires": ["system-types"], "hours": 6,
+      "summary": "Reliable water movement keeps fish and plants alive, so learn to size pumps, build leak-free plumbing and handle electricity safely around water.",
+      "steps": ["Pick a pump with a flow rate that turns over the tank volume about once per hour, and allow for height loss, called head.", "Use food-safe PVC, hose and fittings with no copper, brass or galvanised metal, which can poison fish.", "Test the whole loop with plain water for 48 hours and fix every drip before adding fish.", "Plug all equipment into a GFCI or RCD protected outlet, keep sockets above water level, and use drip loops on cables."],
+      "drills": ["Build and leak test a pump loop in a bucket.", "Time how long the pump takes to move the full tank volume."],
+      "mastery": "Your system runs 48 hours with zero leaks, correct flow and all power on a protected circuit.",
+      "mistakes": ["Using metal fittings that leach into the water.", "Running mains power without a GFCI.", "Choosing a pump based only on price."]
+    },
+    {
+      "id": "fishless-cycling", "name": "Fishless Cycling", "tier": 2, "requires": ["plumbing-and-pumps"], "hours": 10,
+      "summary": "Growing the bacteria colony before any fish arrive keeps animals from suffering through ammonia spikes, and takes about 4 to 6 weeks.",
+      "steps": ["Fill the system with dechlorinated water and add pure ammonia or fish food to reach about 2 to 4 ppm ammonia.", "Test daily and record ammonia, nitrite, nitrate and pH, and keep the pH between 6.8 and 7.2 for the bacteria.", "Keep water warm, around 22 to 28 degrees Celsius, and aerate well, since the bacteria need oxygen.", "Declare the cycle finished when ammonia and nitrite both read zero within 24 hours of dosing and nitrate is rising."],
+      "drills": ["Keep a daily test log for the full cycle, 30 or more days.", "Dose ammonia back to 2 ppm and confirm it clears within 24 hours."],
+      "mastery": "Your system turns 2 ppm ammonia to zero ammonia and zero nitrite within 24 hours, proven in your log.",
+      "mistakes": ["Adding fish at the first sign of nitrate.", "Letting pH crash below 6 and stalling the cycle.", "Using ammonia products with soap or perfumes."]
+    },
+    {
+      "id": "fish-selection-and-care", "name": "Fish Selection & Care", "tier": 2, "requires": ["fishless-cycling"], "hours": 8,
+      "summary": "Tilapia, goldfish, koi, trout and catfish suit different climates and rules, and good husbandry keeps both fish and system healthy.",
+      "steps": ["Check local laws, since some species such as tilapia are restricted or banned in many places, and pick a legal species for your climate.", "Match species to water temperature, for example trout cold, goldfish and koi moderate, tilapia warm, and plan heating or shade as needed.", "Stock lightly at first, about 1 kg of fish per 100 to 200 litres of water, and introduce fish slowly after temperature acclimation.", "Feed what fish eat in about 5 minutes, once or twice a day, and remove uneaten food and dead fish quickly."],
+      "drills": ["Research and write a one page legality and suitability check for 3 species.", "Acclimate and add the first batch of fish over 1 hour using the floating bag method."],
+      "mastery": "You keep fish healthy for 8 weeks with no deaths, steady ammonia and nitrite, and a weekly feeding log.",
+      "mistakes": ["Buying a species that is illegal in your area.", "Overfeeding and fouling the water.", "Stocking a full load on day one."]
+    },
+    {
+      "id": "plant-selection", "name": "Growing Plants", "tier": 2, "requires": ["fishless-cycling"], "hours": 8,
+      "summary": "Leafy greens and herbs thrive in new aquaponic systems, while fruiting crops need a more mature, nutrient-rich system.",
+      "steps": ["Start with lettuce, basil, kale, watercress and mint, which grow fast on the low nutrient load of a young system.", "Plant seedlings with roots gently washed and set into the medium, and keep them damp until they establish.", "Add fruiting crops like tomatoes, peppers and cucumbers only once the system has been running for 3 to 6 months with a healthy fish load.", "Space plants for airflow and light, and choose a spot with 6 to 8 hours of sun or add LED grow lights."],
+      "drills": ["Plant 12 lettuce seedlings and track harvest weight over 6 weeks.", "Photograph the same plant weekly and note leaf colour."],
+      "mastery": "You harvest a full crop of leafy greens from your system, with healthy dark green growth and no deficiency signs.",
+      "mistakes": ["Planting heavy feeders in a new system.", "Crowding plants and encouraging mildew.", "Putting root vegetables in a media bed that is too shallow."]
+    },
+    {
+      "id": "water-chemistry", "name": "Water Chemistry & pH", "tier": 3, "requires": ["fish-selection-and-care", "plant-selection"], "hours": 10,
+      "summary": "Keeping pH, alkalinity and temperature balanced is the heart of running a stable system, and nitrification itself pushes pH down over time.",
+      "steps": ["Test pH daily at first and aim for about 6.8 to 7.0 as a compromise between fish, plants and bacteria.", "Raise pH and buffer with potassium bicarbonate or calcium hydroxide in small doses, since nitrification acidifies the water.", "Measure carbonate hardness (KH) weekly and keep it above about 60 ppm to prevent pH crashes.", "Top up evaporation with dechlorinated or rain water and keep a thermometer in the tank, adjusting heating or shading for temperature swings."],
+      "drills": ["Raise pH by 0.3 using bicarbonate in measured doses, retesting after 1 hour.", "Log pH, KH and temperature every day for 4 weeks."],
+      "mastery": "You hold pH within 6.6 to 7.2 and KH above 60 ppm for 4 weeks without a crash, shown by your log.",
+      "mistakes": ["Adding large pH adjustments in one go.", "Using chlorinated tap water.", "Ignoring KH and then chasing swinging pH."]
+    },
+    {
+      "id": "nutrient-management", "name": "Nutrient Management", "tier": 3, "requires": ["water-chemistry"], "hours": 10,
+      "summary": "Fish feed does not supply everything plants need, so you learn to spot deficiencies and supplement iron, calcium and potassium safely.",
+      "steps": ["Recognise deficiency signs: yellow new leaves for iron, blossom end rot for calcium, and leaf edge browning for potassium.", "Add chelated iron (Fe-DTPA at pH under 7.5) at about 2 ppm and keep to the recommended doses for fish safety.", "Add calcium hydroxide or potassium hydroxide as pH buffers, which also supply Ca and K.", "Never use pesticides or fertilisers not rated as fish safe, and quarantine any new additions."],
+      "drills": ["Identify the deficiency in 5 photos of plant problems and say the fix.", "Test and dose iron on one bed and compare growth with an undosed bed for 3 weeks."],
+      "mastery": "You correct a nutrient deficiency within 2 weeks and show matching test readings and healthy new growth.",
+      "mistakes": ["Using standard fertiliser that harms fish.", "Overdosing iron and tinting the water.", "Confusing a pH lockout with a missing nutrient."]
+    },
+    {
+      "id": "pest-and-disease", "name": "Pests, Disease & Biosecurity", "tier": 3, "requires": ["plant-selection", "fish-selection-and-care"], "hours": 8,
+      "summary": "You cannot use normal pesticides in a system with fish, so you rely on prevention, biological control and quick action.",
+      "steps": ["Inspect plants and fish daily, and quarantine new fish in a separate tank for at least 2 to 4 weeks before adding them.", "Control aphids and whitefly by hand picking, water sprays, sticky traps and introducing ladybirds or lacewings.", "Use only fish-safe sprays such as neem at low doses, and keep sprays off the water surface.", "Wash hands and equipment between tanks, and know the signs of white spot, fin rot and gill disease."],
+      "drills": ["Set up a quarantine tank and run a 2 week test quarantine.", "Do a daily 5 minute inspection checklist for 30 days."],
+      "mastery": "You detect and fix a pest or disease issue within a week without losing fish or using banned chemicals.",
+      "mistakes": ["Spraying pesticide near the water.", "Adding new fish straight into the main tank.", "Ignoring early signs like flicking or gasping at the surface."]
+    },
+    {
+      "id": "scaling-and-automation", "name": "Scaling Up & Automation", "tier": 4, "requires": ["nutrient-management", "pest-and-disease"], "hours": 25,
+      "summary": "Moving to a larger or coupled system adds the need for auto-siphons, timers, backup power and sensors, so failures do not become disasters.",
+      "steps": ["Add a bell siphon or timer for flood and drain beds, and size the siphon to the pump flow rate.", "Install a backup aerator, a battery or generator for outages, and alarms for temperature and water level.", "Add sensors for pH, temperature and dissolved oxygen, and log data to a simple controller or app.", "Expand into decoupled or multiple bed designs, and add a sump, clarifier and mineralisation tank for solids."],
+      "drills": ["Test a power cut by turning off pumps, timing how long fish stay safe with backup aeration.", "Install a solids filter and measure ammonia and nitrate changes over 3 weeks."],
+      "mastery": "Your system survives a simulated 4 hour power outage with no fish loss, and sensors log data for at least a month.",
+      "mistakes": ["Relying on one pump with no backup.", "Scaling without increasing biofiltration.", "Letting solids build up and cause anaerobic zones."]
+    },
+    {
+      "id": "food-safety-and-compliance", "name": "Food Safety & Compliance", "tier": 4, "requires": ["nutrient-management", "pest-and-disease"], "hours": 12,
+      "summary": "Selling fish or produce brings food safety, permit and labelling rules, so learn what applies locally before you share or sell anything.",
+      "steps": ["Check with local authorities about aquaculture permits, fish sales and zoning, since rules differ widely by region and country.", "Follow good agricultural practice: wash hands, keep fish and animals away from leafy greens, and rinse all produce before eating.", "Keep records of feed, treatments and water tests to show traceability.", "Never eat fish treated with medication during the withdrawal period, and never feed raw manure or waste to the system."],
+      "drills": ["Write a one page compliance checklist for your local area.", "Keep a harvest and treatment record for 2 months."],
+      "mastery": "You hold a written, locally correct compliance checklist and a clean record of treatments and tests for at least 2 months.",
+      "mistakes": ["Selling produce without checking local rules.", "Using unlicensed medications in food fish.", "Not washing leafy greens grown near fish water."]
+    },
+    {
+      "id": "closed-loop-mastery", "name": "Closed-Loop Production", "tier": 5, "requires": ["scaling-and-automation", "food-safety-and-compliance"], "hours": 40,
+      "summary": "At master level the whole system runs for a year or more as a balanced loop, producing fish and crops, and you can teach or consult for others.",
+      "steps": ["Grow your own fish food supplements such as duckweed, black soldier fly larvae or azolla to reduce bought inputs.", "Run a full production year with records for feed in, fish and plant weight out, and compute your feed conversion ratio and yields per square metre.", "Breed your own fish, such as tilapia or goldfish, if legal, and plan harvests staggered across the year.", "Teach a workshop or mentor a new builder through a first system, and publish your design and data."],
+      "drills": ["Run a 12 month production log with monthly summaries.", "Teach or mentor one new builder through their first 3 months."],
+      "mastery": "You document a full year of stable production with calculated yield and feed conversion ratio, and have helped another person build a working system.",
+      "mistakes": ["Skipping records and being unable to improve.", "Harvesting all fish at once and crashing the biofilter.", "Teaching with no data to back up claims."]
+    }
+  ]
+}

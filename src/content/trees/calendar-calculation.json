@@ -1,0 +1,101 @@
+{
+  "hobby": "calendar-calculation",
+  "nodes": [
+    {
+      "id": "weekday-numbers", "name": "Weekday Numbers", "tier": 1, "requires": [], "hours": 0.5,
+      "summary": "Assign numbers to weekdays and learn to add them modulo 7. Every later step is arithmetic on this seven-day loop.",
+      "steps": ["Number the days with Sunday as 0, Monday 1, Tuesday 2, Wednesday 3, Thursday 4, Friday 5 and Saturday 6.", "Practise adding any number to a weekday, such as Tuesday plus 10 equals Friday, by dividing by 7 and keeping the remainder.", "Say the days aloud and count forward and backward by 3, 4 and 5 days from any starting day.", "Learn the shortcut that adding 7 changes nothing, so you can always reduce large numbers."],
+      "drills": ["Answer 30 flash questions such as 'Thursday plus 19 days' in under 5 seconds each.", "Count back from Saturday by 8, 15 and 22 days and say the weekday each time."],
+      "mastery": "You solve 20 weekday plus offset questions in a row with no error and about 3 seconds each.",
+      "mistakes": ["Counting the starting day as day 1, which gives an answer one day off.", "Forgetting that 7 or 14 days later is the same weekday.", "Mixing up which number stands for which day."]
+    },
+    {
+      "id": "month-doomsdays", "name": "Month Doomsdays", "tier": 1, "requires": ["weekday-numbers"], "hours": 1.5,
+      "summary": "Memorise one anchor date in each month that always falls on the same weekday in a given year, called the doomsday. These dates are your landmarks.",
+      "steps": ["Learn the even-month pairs: 4/4, 6/6, 8/8, 10/10 and 12/12 all share the same weekday in any year.", "Learn the odd-month pairs: 5/9, 9/5, 7/11 and 11/7, remembered as 'nine to five at the 7-Eleven'.", "Learn that 3/14 (Pi day) matches, as does the last day of February, the 28th or 29th in a leap year.", "Learn January 3 in a normal year or January 4 in a leap year, the only awkward month."],
+      "drills": ["Recite all 12 doomsday dates in order 10 times without error.", "Answer 25 random prompts such as 'doomsday in September' with the date in under 2 seconds."],
+      "mastery": "You give the doomsday date for any month instantly, 12 of 12 correct, and state the leap-year exceptions.",
+      "mistakes": ["Using January 3 in leap years, when it is January 4.", "Mixing 9/5 with 5/9, which both work, but forgetting the second pair.", "Using February 28 in a leap year instead of 29."]
+    },
+    {
+      "id": "century-anchors", "name": "Century Anchor Days", "tier": 1, "requires": ["weekday-numbers"], "hours": 1,
+      "summary": "Each century has an anchor weekday, and they repeat every 400 years. Knowing them lets you work with any date in recorded history.",
+      "steps": ["Memorise the anchors: 1700s Sunday, 1800s Friday, 1900s Wednesday, 2000s Tuesday and 2100s Sunday.", "Notice the pattern of dropping 2 days per century, and 5 per 400 years that wrap back to the start.", "Create a mnemonic such as 'Sun Fri Wed Tue' and attach a picture to each century.", "Practise converting a year to its century in the right number, so 1984 is in the 1900s."],
+      "drills": ["Answer 30 flash questions naming the anchor weekday for a given century, aiming for 3 seconds each.", "Extend backwards to 1600 and 1500 by using the 400 year rule, 10 questions."],
+      "mastery": "You name the anchor weekday for any year from 1600 to 2199 with no hesitation, 20 of 20 correct.",
+      "mistakes": ["Applying the anchor to the wrong century for years ending in 00.", "Forgetting that 1900 was not a leap year but 2000 was.", "Learning the days by rote without a mnemonic and forgetting them within a day."]
+    },
+    {
+      "id": "year-doomsday-twelves", "name": "Year Doomsday by Twelves", "tier": 2, "requires": ["century-anchors", "weekday-numbers"], "hours": 2,
+      "summary": "Find the doomsday of any year using the last two digits and Conway's 'twelves' rule. This is the core calculation of the method.",
+      "steps": ["Take the last two digits of the year, say 87, and divide by 12 to get 7 with a remainder of 3.", "Divide the remainder by 4 and drop the fraction, which gives 0 here.", "Add the three numbers, 7 plus 3 plus 0 equals 10, and reduce modulo 7 to get 3.", "Add the result to the century anchor day to get the year's doomsday weekday."],
+      "drills": ["Work out the doomsday for 20 random years in the 2000s using the twelves rule, checking against a calendar.", "Time 10 years and aim to bring the average from 20 seconds to 10."],
+      "mastery": "You find the doomsday of any year in the 1900s and 2000s in under 10 seconds, with 20 of 20 correct.",
+      "mistakes": ["Not dropping the fraction in the divide by 4 step.", "Forgetting to add the century anchor day at the end.", "Adding the numbers but forgetting to reduce modulo 7."]
+    },
+    {
+      "id": "leap-year-rules", "name": "Leap Year Rules", "tier": 2, "requires": ["month-doomsdays"], "hours": 1,
+      "summary": "Spot leap years instantly, including the century exceptions, because they change January and February doomsdays.",
+      "steps": ["Learn that years divisible by 4 are leap, except century years, which must be divisible by 400.", "Test a few examples: 1996 yes, 1900 no, 2000 yes, 2100 no, and 2024 yes.", "Remember the effect: in a leap year January's doomsday is the 4th and February's is the 29th.", "Add a check at the start of every calculation: 'leap or not' before you pick a month anchor."],
+      "drills": ["Judge 40 random years as leap or not, in 2 seconds each, with 100 percent accuracy.", "State the January and February doomsdays for 20 random years."],
+      "mastery": "You classify any year from 1600 to 2400 as leap or not instantly, and apply the right January and February anchors.",
+      "mistakes": ["Calling 1900 or 2100 leap years.", "Using the wrong anchors for January in a leap year.", "Forgetting that the leap day itself is also on the doomsday in February."]
+    },
+    {
+      "id": "full-date-solve", "name": "Solve a Full Date", "tier": 2, "requires": ["year-doomsday-twelves", "leap-year-rules"], "hours": 3, "partyTrick": 2,
+      "summary": "Combine all the parts into one routine: century anchor, year offset, month anchor and distance to the target date.",
+      "steps": ["Step one: find the year's doomsday weekday using the anchor and the twelves rule.", "Step two: pick the month's doomsday date, adjusting January and February for leap years.", "Step three: count the distance from that date to your target date, reduce modulo 7 and add to the doomsday weekday.", "Say the answer and then verify against a real calendar to confirm each stage."],
+      "drills": ["Solve 30 random dates between 1950 and 2050 with a checking calendar, noting the stage of each error.", "Do 10 random birthdays of friends and announce their weekday of birth."],
+      "mastery": "You work out the weekday for any date from 1900 to 2099 in under 20 seconds, 18 of 20 correct.",
+      "mistakes": ["Counting the wrong number of days to the target date from the doomsday.", "Using last year's doomsday after a month change in a leap year.", "Rushing the first stage and carrying the error through."]
+    },
+    {
+      "id": "speed-under-ten", "name": "Under Ten Seconds", "tier": 3, "requires": ["full-date-solve"], "hours": 6,
+      "summary": "Compress the routine into a fast flow by pre-computing year offsets and recognising patterns, so most dates take under ten seconds.",
+      "steps": ["Memorise the offsets for years 00 to 99 for the most-used century, in tables of 12 years at a time.", "Practise nearby-date counting: from a doomsday of 6/6, find 6/20 as plus 14 and 6/17 as plus 11.", "Say each stage out loud only at first, then mute it to a 1 second internal check.", "Run timed sets of 20 dates and eliminate the slowest stage each week."],
+      "drills": ["Do 5 sets of 20 random dates in the 1900s and 2000s, logging total time for each.", "Run 10 sets of nearby dates with doomsday pairs, aiming at 3 seconds each."],
+      "mastery": "You answer 20 random dates from 1900 to 2099 in under 10 seconds each, with 19 of 20 correct.",
+      "mistakes": ["Speeding up before the base method is reliable.", "Skipping the leap year check when in a hurry.", "Memorising year offsets in a random order, making retrieval slow."]
+    },
+    {
+      "id": "odd-plus-eleven", "name": "The Odd Plus Eleven Method", "tier": 3, "requires": ["year-doomsday-twelves"], "hours": 4,
+      "summary": "Learn a second, faster way to get the year offset using halving and adding eleven for odd numbers. It is a staple of top calculators.",
+      "steps": ["Take the two-digit year, and if it is odd add 11.", "Halve the result, and if that is odd add 11 again.", "Take the number modulo 7, then subtract it from 7 to get the offset, which you add to the century anchor.", "Test it on 20 years and compare against your twelves answers to check both methods agree."],
+      "drills": ["Calculate the doomsday of 30 years using this method, comparing with the twelves rule.", "Time a set of 20 years, aiming at 5 seconds each."],
+      "mastery": "You compute a year's doomsday by the odd plus eleven method in under 5 seconds, 20 of 20 correct.",
+      "mistakes": ["Skipping the second odd check after halving.", "Reducing by 7 incorrectly and not subtracting from 7.", "Switching methods halfway through a calculation."]
+    },
+    {
+      "id": "mixed-centuries", "name": "Mixed Centuries", "tier": 3, "requires": ["century-anchors", "speed-under-ten"], "hours": 5,
+      "summary": "Move fluently across the 1600s to 2300s, including the Gregorian switch. Competitions mix centuries without warning.",
+      "steps": ["Extend your anchors back to the 1500s and forward to 2300 using the 400-year repeat.", "Learn the Gregorian reform of October 1582, and that earlier dates need a different method.", "Practise random dates from 1600 to 2399 so century changes become routine.", "Review the most error-prone cases, such as dates in 1800, 1900 and 2100."],
+      "drills": ["Solve 30 mixed-century dates in 10 minutes and record accuracy per century.", "Do 15 dates for historical events and verify them against a source."],
+      "mastery": "You answer random dates in the 1600 to 2399 range in under 15 seconds each, with 18 of 20 correct.",
+      "mistakes": ["Applying the Gregorian rules to dates before October 1582.", "Mixing up the 1800 and 2100 anchors.", "Not noticing a century year when it is not a leap year."]
+    },
+    {
+      "id": "sub-three-seconds", "name": "Sub Three Second Dates", "tier": 4, "requires": ["speed-under-ten", "odd-plus-eleven", "mixed-centuries"], "hours": 20,
+      "summary": "Reach elite speed by turning every stage into automatic recall. At this level, you recognise years and months as instantly as faces.",
+      "steps": ["Build a full 100-year offset table in your head for the active centuries, drilled until instant.", "Learn the monthly offsets relative to the year doomsday so the month anchor is a single number.", "Use quick additions of the day number, treating the 7-day groups visually with a mental calendar grid.", "Drill with a timer in daily sprints of 50 dates, discarding any answer that took more than 3 seconds."],
+      "drills": ["Run 50 date sprints per day for 4 weeks, logging mean time and errors.", "Practise with spoken dates from a recording, answering without writing."],
+      "mastery": "You average under 3 seconds on 50 random dates from 1900 to 2099, with at least 48 correct.",
+      "mistakes": ["Training only on easy dates and being slow on the hard ones.", "Letting accuracy drop to chase a lower time.", "Not testing yourself on dates read aloud, which takes longer to process."]
+    },
+    {
+      "id": "competition-calendar", "name": "Competition Calendar Calculation", "tier": 5, "requires": ["sub-three-seconds"], "hours": 25,
+      "summary": "Compete in calendar calculation events, such as the dates discipline at a mental calculation championship, under formal rules and time limits.",
+      "steps": ["Study the format of the Mental Calculation World Cup or a national event, which tests many dates in a fixed time.", "Train for the mix of 1600 to 2100 dates they use, and practise their entry style with a pen and paper sheet.", "Plan pacing, such as 50 dates in 5 minutes, and practise skipping a date that stalls.", "Debrief after each mock round and fix the most common error type."],
+      "drills": ["Run 5 mock rounds of 50 dates in 5 minutes with official-style sheets.", "Do a weekly 10 minute round with the strictest scoring, with penalties for wrong answers."],
+      "mastery": "You score at least 45 correct out of 50 dates in 5 minutes on a mock official sheet, three rounds in a row.",
+      "mistakes": ["Guessing when stuck instead of skipping, which costs points.", "Not practising on paper, which feels different from the screen.", "Overtraining in the last days and arriving tired."]
+    },
+    {
+      "id": "teaching-doomsday", "name": "Teaching Doomsday", "tier": 5, "requires": ["sub-three-seconds"], "hours": 10,
+      "summary": "Explain the Doomsday method to beginners and give demonstrations, from a classroom lesson to a party act that wows an audience.",
+      "steps": ["Prepare a 30 minute lesson that covers weekday numbers, month doomsdays and one year calculation, with handouts.", "Run a live demo where the audience calls out dates, and narrate your method in short steps.", "Use feedback to replace jargon, using familiar mnemonics such as 'nine to five at the 7-Eleven'.", "Follow up with 5 practice dates for learners and assess their success."],
+      "drills": ["Teach the method to 3 different people and measure how many dates they can solve in 30 minutes.", "Perform a 5 minute demo of 10 audience dates, solving each aloud."],
+      "mastery": "A beginner you teach solves 5 dates correctly in under 30 seconds each after a single 30 minute lesson.",
+      "mistakes": ["Teaching all the century anchors on day one.", "Performing too quickly for the audience to follow.", "Not providing a real calendar to check answers."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "crossword-construction",
+  "nodes": [
+    {
+      "id": "grid-anatomy", "name": "Grid Anatomy and Rules", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn what makes a grid a proper American-style crossword: symmetry, connectivity, minimum word length and standard sizes.",
+      "steps": ["Solve a few published 15x15 puzzles and mark the black squares to see the 180-degree rotational symmetry in each one.", "Check that every white square is crossed in both directions, with no word shorter than three letters.", "Confirm the whole grid is one connected region, so you can travel between any two white squares without crossing a black one.", "Learn the vocabulary: entry, slot, block, stack, theme entry and fill."],
+      "drills": ["Draw five blank 15x15 grids by hand, each with rotationally symmetric black squares and a block count between 36 and 40.", "Take a published grid, cover its letters, and list every rule it obeys in under ten minutes."],
+      "mastery": "You can draw a legal, symmetric, fully connected 15x15 grid with no two-letter words and 38 or fewer blocks in under five minutes.",
+      "mistakes": ["Breaking symmetry with a single stray black square.", "Leaving cut-off corners that split the grid into separate regions.", "Using too many blocks, which makes the grid easy but dull."]
+    },
+    {
+      "id": "software-setup", "name": "Construction Software Basics", "tier": 1, "requires": ["grid-anatomy"], "hours": 3,
+      "summary": "Get comfortable with a construction tool such as Crossfire, CrossFire-style editors or the free Crosserville and Phil, so the grid does the bookkeeping for you.",
+      "steps": ["Install one construction program and work through its tutorial until you can place blocks with automatic symmetry.", "Load a starter word list and watch how the fill suggestions update as you type letters into a slot.", "Learn the keyboard shortcuts for switching direction, clearing a slot and undoing your last fill.", "Export a finished test grid to the PUZ format and open it in a solving app."],
+      "drills": ["Fill a wide-open 5x5 grid completely using only the suggestion panel, three times, until each takes under ten minutes.", "Practise ten undo and redo cycles while hand-filling a corner, to build speed with the controls."],
+      "mastery": "You can build a valid 5x5 mini and export it as a working PUZ file that opens and solves correctly in a separate solving app.",
+      "mistakes": ["Ignoring automatic symmetry and fixing black squares by hand.", "Trusting the first word the software offers without checking its quality.", "Forgetting to save versions, then losing a good partial fill."]
+    },
+    {
+      "id": "word-lists", "name": "Understanding Word Lists", "tier": 1, "requires": ["software-setup"], "hours": 4,
+      "summary": "Fill quality depends on your word list, so learn to read scores, spot junk entries and add good words of your own.",
+      "steps": ["Open a scored word list such as the Spread the Word(list) or a similar community list and learn what its 0 to 100 scores mean.", "Sort entries by score and read the bottom of the list to see which entries are obscure, abbreviations or partial phrases.", "Add ten fresh phrases you like, such as modern slang or brand names you know solvers will recognise, with a sensible score.", "Set a minimum score threshold in your software so it only suggests words above it."],
+      "drills": ["Rate fifty random entries from your list as keep, maybe or cut, then compare your ratings to their scores.", "Write down thirty strong 7 to 9 letter entries you would be proud to see in a grid."],
+      "mastery": "You can explain why ten given entries should score high or low, and your word list contains at least twenty custom additions you have vetted.",
+      "mistakes": ["Letting the software fill with any scored entry, including obscure ones.", "Adding words you only half know, which produces unfair crossings.", "Treating all scores as objective when they are only a community opinion."]
+    },
+    {
+      "id": "fill-a-grid", "name": "Filling a Clean Grid", "tier": 2, "requires": ["word-lists"], "hours": 8,
+      "summary": "Build a complete 15x15 grid from a blank pattern, balancing common letters, crossings and smooth fill throughout.",
+      "steps": ["Start fill in the most constrained corners and long entries first, then work towards the open middle.", "Check each partial fill for dead ends by scanning the crossing slots for letter patterns with no legal answers.", "Back out early when a section has only poor options; replace a single bad entry rather than patching around it.", "Review every entry at the end and replace any that fall under your chosen quality threshold."],
+      "drills": ["Fill three themeless 15x15 grids with a word-count cap of 78, noting where you got stuck.", "Redo a stuck corner four times with different seed entries and record which choice gave the cleanest result."],
+      "mastery": "You can complete a 15x15 grid in under two hours with no entries below your quality threshold and no unchecked squares.",
+      "mistakes": ["Filling top to bottom and trapping yourself in the final corner.", "Accepting glue entries such as obscure abbreviations just to finish.", "Stacking too many uncommon letters like Q, J and X in one area."]
+    },
+    {
+      "id": "clue-writing", "name": "Clue Writing Fundamentals", "tier": 2, "requires": ["word-lists"], "hours": 6,
+      "summary": "Write fair, tidy clues that match the tense, number and part of speech of each answer and can be solved from the crossings.",
+      "steps": ["Write a plain definition clue for each entry first, then rewrite it to match the answer's tense, plurality and part of speech exactly.", "Mark wordplay clues with a question mark, and keep straight clues free of one so solvers are not misled.", "Vary clue style across the grid using fill-in-the-blank, trivia, cross references and misdirection.", "Check each clue against reference sources so every fact and spelling is correct."],
+      "drills": ["Clue a 5x5 mini in three different tones, plain, punny and trivia-based, and compare how they solve.", "Write ten clues for the same word, such as ERA, and rank them from dull to delightful."],
+      "mastery": "You can clue a full 15x15 grid where a test solver finds no unfair clue and flags no tense or number mismatches.",
+      "mistakes": ["Giving a plural answer a singular clue.", "Reusing the same clue style for many entries in a row.", "Putting too much obscure trivia on crossing entries so solvers get stuck."]
+    },
+    {
+      "id": "theme-ideas", "name": "Developing Theme Ideas", "tier": 2, "requires": ["grid-anatomy", "clue-writing"], "hours": 6,
+      "summary": "Find a theme that is consistent, surprising and satisfying, such as a letter change, hidden word or pun set.",
+      "steps": ["Brainstorm wordplay patterns like added letters, homophone puns, hidden words and rebus squares, and list ten examples of each.", "Test whether each theme has at least four strong entries that all follow exactly the same rule.", "Check symmetry: theme entries must pair up by length across the center, with the longest theme answer often in the middle.", "Write a revealer entry that explains the theme, and make sure it is also a good phrase on its own."],
+      "drills": ["Generate a list of fifteen candidate entries for one theme concept and cut it to the best five.", "Write three theme ideas per week for four weeks, even if you discard most of them."],
+      "mastery": "You can present a theme with a clear rule, at least four consistent entries with matching lengths and a revealer, all approved by a test solver.",
+      "mistakes": ["Letting one theme entry break the rule slightly.", "Choosing a theme that has already been done many times.", "Using theme answers of lengths that cannot be placed symmetrically."]
+    },
+    {
+      "id": "themed-puzzle", "name": "Building a Themed 15x15", "tier": 3, "requires": ["fill-a-grid", "theme-ideas"], "hours": 12,
+      "summary": "Combine a theme, a grid pattern, clean fill and clues into a complete, solvable weekday-style puzzle.",
+      "steps": ["Lay out the theme entries symmetrically, usually in rows 3, 8, 13 or similar, and design blocks around them.", "Fill the grid with theme entries locked in, avoiding any new fill that repeats theme material.", "Clue the puzzle with a consistent difficulty and one or two clever clues for strong entries.", "Run the grid through a duplicate checker and a final proofread for typos and cross references."],
+      "drills": ["Build a complete themed grid in two weekends from start to proofread, tracking the hours you spend.", "Pick one weak patch of fill in a finished grid and try five alternative fills for it."],
+      "mastery": "You can deliver a finished themed 15x15 with fill average score above your target and clues solved without help by two independent test solvers.",
+      "mistakes": ["Committing to a theme layout before checking the fill is feasible.", "Rushing the proofread, which leaves typos in published clues.", "Skipping test solves because the puzzle felt fine to you."]
+    },
+    {
+      "id": "themeless-and-stacks", "name": "Themeless Grids and Stacks", "tier": 3, "requires": ["fill-a-grid"], "hours": 14,
+      "summary": "Construct open, low-word-count grids built around stacked long entries, where the fill itself is the showpiece.",
+      "steps": ["Pick a seed entry of 15 letters, then add stacked parallel entries of 9 to 15 letters in the center or corners.", "Use a low block count with a word cap of 64 to 72, keeping every entry lively and the crossings fair.", "Study how published themeless puzzles use triple and quad stacks, and note which crossings they keep easy.", "Replace weak crossings by adjusting black-square placement slightly rather than using bad entries."],
+      "drills": ["Build a triple stack of 15-letter entries with legal crossings, three different times.", "Fill a themeless grid under 70 words and give every entry a score of at least 50."],
+      "mastery": "You can complete a 15x15 themeless grid with a stack of three long entries and all fill scoring 50 or higher, with no obscure crossing.",
+      "mistakes": ["Using long entries that are dull phrases just because they fit.", "Creating crossing pairs where two obscure words meet.", "Chasing a low word count at the cost of overall fill quality."]
+    },
+    {
+      "id": "test-solving", "name": "Test Solving and Editing", "tier": 3, "requires": ["themed-puzzle"], "hours": 8,
+      "summary": "Recruit test solvers, collect structured feedback and revise your puzzle with an editor's honesty.",
+      "steps": ["Send your puzzle to three solvers of different skill, asking them to record where they slowed down and which clues annoyed them.", "Ask what time they took and compare against the target difficulty for the day of the week.", "Group feedback into fairness problems, factual errors and style notes, and fix the first two categories without exception.", "Test-solve at least five other constructors' puzzles and write specific notes in return."],
+      "drills": ["Solve and critique five peers' puzzles, writing at least three actionable comments for each.", "Revise one of your own grids using feedback from three test solvers and record every change you made."],
+      "mastery": "You can show a revision history in which at least three pieces of outside feedback led to specific, documented improvements in one puzzle.",
+      "mistakes": ["Defending clues instead of listening to confused solvers.", "Asking only friends who will say it is great.", "Fixing symptoms in one clue when the real problem is the crossing."]
+    },
+    {
+      "id": "advanced-themes", "name": "Advanced Theme Mechanics", "tier": 4, "requires": ["themed-puzzle", "test-solving"], "hours": 20,
+      "summary": "Execute ambitious ideas such as rebus squares, grid art, layered wordplay or meta answers that elevate a puzzle beyond the ordinary.",
+      "steps": ["Design a theme with a second layer, such as hidden letters that spell a secondary answer or a pattern across the grid.", "Plan the black squares and cross-checks on paper before filling, because tricky themes remove flexibility.", "Verify that the theme works in both across and down directions and in common solving apps, including how rebus squares display.", "Keep the rest of the fill polished, since a clever theme will not excuse poor crossings."],
+      "drills": ["Build one rebus-themed puzzle where at least four squares hold multi-letter entries across and down.", "Create a meta puzzle where the circled letters spell an answer, and test it on five solvers without hints."],
+      "mastery": "You can complete a puzzle with a second-layer mechanic that a new solver can discover unaided, with all crossings fair and the fill clean.",
+      "mistakes": ["Adding a gimmick that solvers cannot discover or verify.", "Forgetting how the mechanic exports to PUZ, JPZ or the target app.", "Letting the fill suffer because the theme took all your attention."]
+    },
+    {
+      "id": "submit-and-publish", "name": "Submitting to Outlets", "tier": 4, "requires": ["test-solving", "themeless-and-stacks"], "hours": 15,
+      "summary": "Prepare puzzles to professional standards and send them to editors, who will judge theme, fill, clues and originality.",
+      "steps": ["Read the submission guidelines of your target outlet, such as the New York Times, Wall Street Journal or indie sites, and match the format exactly.", "Check your theme against published puzzles using a database like XWord Info so you are not repeating an earlier idea.", "Write a short cover note giving the theme, intended difficulty and why the puzzle works, then submit by the stated method.", "Handle rejection professionally by recording feedback, revising and moving the puzzle to the next outlet."],
+      "drills": ["Submit three puzzles to different outlets within a month, each with a tailored cover note.", "Search a puzzle database for your five best fill entries to see how often and when they appeared in print."],
+      "mastery": "You have submitted at least five puzzles to professional or indie outlets, and one has been accepted or received a detailed editor revision request.",
+      "mistakes": ["Sending a puzzle without checking if the theme has been done.", "Ignoring the outlet's house style for clues and difficulty.", "Giving up after the first rejection instead of revising."]
+    },
+    {
+      "id": "constructor-mentor", "name": "Constructing at a Professional Level", "tier": 5, "requires": ["advanced-themes", "submit-and-publish"], "hours": 40,
+      "summary": "Publish regularly, develop a recognisable style and teach others, becoming a constructor whose work editors and solvers seek out.",
+      "steps": ["Build a portfolio of published or widely solved puzzles showing at least three distinct themes and one themeless.", "Develop an original signature element, such as a clue voice, structural trick or word-list approach, and use it consistently.", "Mentor two newer constructors through full puzzle development, giving specific edits and teaching test-solving etiquette.", "Contribute to the community by running a workshop, publishing a tutorial or editing a collaborative or charity puzzle pack."],
+      "drills": ["Produce one polished puzzle every month for a year and track each submission's outcome.", "Lead a two-hour workshop where participants each leave with a legal grid and a theme concept."],
+      "mastery": "You have at least three published puzzles in recognised outlets and have mentored a newer constructor to submit their own first puzzle.",
+      "mistakes": ["Copying a successful theme format until it feels stale.", "Mentoring by rewriting their puzzles instead of explaining principles.", "Burning out by chasing constant publication rather than steady quality."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "hobby": "poetry-memorization",
+  "nodes": [
+    {
+      "id": "choose-first-poem", "name": "Choose Your First Poem", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Pick a short poem that you love and that suits your ear. Motivation and good fit matter more than difficulty at the start.",
+      "steps": ["Browse an anthology and read ten short poems of 8 to 16 lines aloud, noting which ones you want to keep hearing.", "Pick one with a regular rhyme or strong rhythm, such as a sonnet or a ballad stanza, for your first attempt.", "Look up unfamiliar words and read a short note on the poem so you understand each sentence.", "Copy the poem by hand once, slowly, noticing line breaks and punctuation."],
+      "drills": ["Read your chosen poem aloud 5 times in a row, once per sitting for 2 days.", "Tell a friend in your own words what each stanza says, in 1 sentence per stanza."],
+      "mastery": "You can paraphrase every line of your chosen poem and explain why you picked it in 30 seconds.",
+      "mistakes": ["Starting with a long, obscure poem that you only half understand.", "Choosing by reputation rather than by what you enjoy hearing.", "Skipping the meaning of hard words and then memorising sounds with no sense."]
+    },
+    {
+      "id": "line-by-line-chaining", "name": "Line by Line Chaining", "tier": 1, "requires": ["choose-first-poem"], "hours": 3, "partyTrick": 2,
+      "summary": "Learn a poem in cumulative chunks, each new line joined to the ones before it. It is the simplest reliable method and works for any poem.",
+      "steps": ["Say line 1 aloud five times without looking, then add line 2 and say both five times.", "Add one line at a time, always restarting from the first line of the stanza when you add a new one.", "Cover the text and recite the stanza, peeking only when you stall, and mark where you peeked with a pencil dot.", "Do a second sitting that day for the dotted lines only, then recite the full stanza once more."],
+      "drills": ["Learn one 4 line stanza per sitting, 3 sittings a day for 2 days.", "Test yourself the next morning before looking at the text, scoring lines recalled out of 4."],
+      "mastery": "You recite a 12 line poem from memory with no more than 2 hesitations, a day after learning it.",
+      "mistakes": ["Reading the poem silently and not saying it aloud.", "Learning every line separately and never joining them.", "Checking the text too fast instead of giving your memory 5 seconds to retrieve."]
+    },
+    {
+      "id": "rhythm-and-sound", "name": "Rhythm and Sound", "tier": 1, "requires": ["choose-first-poem"], "hours": 2,
+      "summary": "Use metre, rhyme and sound patterns as hooks. Knowing the beat of a line makes the right word almost inevitable.",
+      "steps": ["Mark the stressed syllables in each line with a pencil, for example five stresses in an iambic pentameter line.", "Tap the beat on a table as you speak the line so the rhythm sits in your body.", "Underline the rhyme words and say the rhyme scheme as letters, such as ABAB, before you recite.", "Note repeated sounds such as alliteration and assonance, and exaggerate them in your first read-through."],
+      "drills": ["Scan 10 lines of a poem and mark every stress, checking against a printed edition or a recording.", "Recite 8 lines while tapping the beat without losing it, 5 times."],
+      "mastery": "You can state the metre and rhyme scheme of your poem and recite 14 lines keeping an even beat, with a friend checking.",
+      "mistakes": ["Forcing a sing-song voice that hides the actual sense of the lines.", "Ignoring places where the poet deliberately breaks the metre.", "Marking stresses on words you are mispronouncing."]
+    },
+    {
+      "id": "imagery-and-meaning", "name": "Imagery and Meaning", "tier": 2, "requires": ["line-by-line-chaining"], "hours": 4,
+      "summary": "Turn the poem into a film in your head. When each line is a vivid picture, the next image pulls the next words after it.",
+      "steps": ["Read each line and picture one concrete image for it, such as a river, a face, a field in snow.", "Link the pictures in order as a sequence of scenes, like storyboard frames, and sketch rough thumbnails if helpful.", "Recite by watching the film, not by reading the words, and note where the film goes blank.", "Strengthen weak scenes by adding colour, movement or an emotion that matches the line."],
+      "drills": ["Create a 12 frame storyboard for one poem and recite it from the pictures alone, 3 times.", "Describe each frame of a stanza aloud before reciting the words, over 4 sessions."],
+      "mastery": "You recite a 16 line poem from your mental film alone, and can say which image goes with each line.",
+      "mistakes": ["Using vague images that could belong to any poem.", "Trying to picture abstract words literally instead of finding a matching symbol.", "Ignoring tone, so the film looks right but the recitation sounds flat."]
+    },
+    {
+      "id": "spaced-recall", "name": "Spaced Recall Schedule", "tier": 2, "requires": ["line-by-line-chaining"], "hours": 4,
+      "summary": "Review poems at growing intervals so they stay for months without constant rehearsal. It is how you keep a collection and not just a single poem.",
+      "steps": ["Recite a new poem the same day, then again after 1 day, 3 days, 7 days, 14 days and 30 days.", "Write the dates in a notebook or a repeat-reminder app so reviews are never forgotten.", "When a review fails, go back one interval and relearn the weak lines using the chaining method.", "Add a new poem only when the previous one has reached the 7 day review."],
+      "drills": ["Maintain a schedule for 3 poems for 30 days, ticking every review.", "Recite each poem while walking or washing up, without any text, on review days."],
+      "mastery": "You recall 3 poems of 12 or more lines after 30 days with at most 1 stumble in each.",
+      "mistakes": ["Cramming a poem into one long session and expecting it to last.", "Skipping reviews when the poem still feels fresh.", "Reviewing only by reading, never by retrieving from memory."]
+    },
+    {
+      "id": "memory-palace-for-poems", "name": "Memory Palace for Poems", "tier": 2, "requires": ["imagery-and-meaning"], "hours": 5,
+      "summary": "Place each stanza on a stop of a mental journey so long poems keep their order and you can enter them at any point.",
+      "steps": ["Choose a route of 12 stops in a familiar place, such as the rooms and furniture of your home.", "Assign one stanza to each stop and place its main image there, big and moving.", "Walk the route and recite each stanza at its stop, then walk it backwards to test random access.", "Reuse the same route for a new poem only after a gap of at least a week."],
+      "drills": ["Place a 48 line poem on a 12 stop route and recite it twice from memory.", "Jump into the poem at three random stops on request and continue to the end."],
+      "mastery": "You recite a 40 line poem and start at any stanza on demand, with at most 3 errors.",
+      "mistakes": ["Packing a whole stanza onto a single object without a clear main image.", "Using a route you walk daily so the scenes fade.", "Forgetting the first words of each stanza, where recall most often breaks."]
+    },
+    {
+      "id": "expressive-recitation", "name": "Expressive Recitation", "tier": 3, "requires": ["rhythm-and-sound", "spaced-recall"], "hours": 6, "partyTrick": 3,
+      "summary": "Deliver a poem as a performance, with pace, pauses and emphasis that reveal its meaning. Memory is the base; delivery is the art.",
+      "steps": ["Mark breath points and pauses on a printed copy, and note where the sense runs past a line break.", "Record yourself reciting, then listen for speed, monotone passages and rushed endings.", "Try three readings of the same stanza, such as quiet, urgent and wry, and choose the one that suits the poem.", "Practise standing, with your posture open and your eyes lifted from the page, with a friend as audience."],
+      "drills": ["Record 5 recitations of one poem over a week, improving one flaw each time.", "Recite to 3 different listeners and ask each for one comment."],
+      "mastery": "You recite a 20 line poem to an audience without notes, with clear pauses and varied pace, and listeners can retell its meaning.",
+      "mistakes": ["Reciting at a steady rush through the whole poem.", "Dropping your voice at the end of each line, regardless of the sense.", "Staring at the floor, which breaks the contact with listeners."]
+    },
+    {
+      "id": "sonnets-and-ballads", "name": "Sonnets and Ballads", "tier": 3, "requires": ["memory-palace-for-poems", "rhythm-and-sound"], "hours": 8,
+      "summary": "Learn the classic fixed forms, sonnets, ballads and villanelles, and use their structure to memorise faster.",
+      "steps": ["Learn the shape of a Shakespearean sonnet: three quatrains rhyming ABAB CDCD EFEF and a closing couplet GG.", "Memorise one sonnet by quatrain, saying how each turns the thought, with the turn or volta at line 9 or 13.", "Learn a ballad of 20 lines, noting the 4 3 4 3 stress pattern and the repeated refrain.", "Compare a villanelle's repeating lines and mark them on a grid to see how few distinct lines you must learn."],
+      "drills": ["Memorise 3 different sonnets over 3 weeks, each reviewed on the spaced schedule.", "Learn one ballad and one villanelle and recite both without notes."],
+      "mastery": "You recite one sonnet, one ballad and one villanelle from memory, and can point out the structure in each.",
+      "mistakes": ["Treating a sonnet as 14 unrelated lines and ignoring its argument.", "Missing the volta, so the recitation has no turn.", "Learning the refrain in a villanelle once and then forgetting where it recurs."]
+    },
+    {
+      "id": "long-poem-strategy", "name": "Long Poem Strategy", "tier": 4, "requires": ["memory-palace-for-poems", "sonnets-and-ballads"], "hours": 25,
+      "summary": "Commit a poem of 100 lines or more, such as a Shakespeare soliloquy, a ballad cycle or a canto, using planned daily quotas and structure.",
+      "steps": ["Divide the poem into units of 8 to 12 lines, matching sense breaks, and give each unit a name and a stop on your route.", "Set a quota of 4 new lines a day and review the previous 3 days before adding new ones.", "Record the whole poem in sections and listen on walks to test your internal prompt.", "Run a weekly full recitation, noting each stall and drilling it with chaining until clean."],
+      "drills": ["Learn 100 lines over 6 weeks with a daily log of new and review lines.", "Do a full run of the poem every Sunday, timing it and counting hesitations."],
+      "mastery": "You recite a 100 line poem from start to finish without prompts, with fewer than 5 hesitations.",
+      "mistakes": ["Increasing the daily quota when you feel good and then collapsing in week 3.", "Learning in order only and being unable to resume after a stumble.", "Skipping review days because the new lines are more exciting."]
+    },
+    {
+      "id": "personal-repertoire", "name": "Personal Repertoire", "tier": 4, "requires": ["long-poem-strategy", "expressive-recitation"], "hours": 30,
+      "summary": "Build and maintain a repertoire of 20 or more poems that you can call up on request, in different moods and lengths.",
+      "steps": ["Choose 20 poems across short, medium and long, and across eras and voices, so you can answer any occasion.", "Group them by theme such as love, grief, humour and nature, and write a one line cue for each.", "Run a rotating review so each poem gets at least one full recitation every 30 days.", "Maintain a catalogue with titles, lengths, date learned and last review, and prune poems you no longer love."],
+      "drills": ["Recite 5 randomly chosen poems from the list in one sitting without notes.", "Prepare a 10 minute themed set and deliver it to an audience of at least 5 people."],
+      "mastery": "You recite any 10 poems from your list on request, with a clean first line and ending, in a single evening.",
+      "mistakes": ["Collecting poems without maintaining them, so most fade in a few months.", "Choosing only one style, which narrows your range.", "Learning poems you admire rather than love, which kills the motivation to review."]
+    },
+    {
+      "id": "poetry-night-performance", "name": "Poetry Night Performance", "tier": 5, "requires": ["personal-repertoire"], "hours": 20,
+      "summary": "Perform memorised poems at a live event, open mic or recitation contest, with audience awareness and nerve control.",
+      "steps": ["Pick a 5 minute set that moves in mood, and rehearse the opening and the close until they are automatic.", "Register for an open mic or a recitation contest such as a Poetry Out Loud style competition, and learn its rules on length and accuracy.", "Do three dress rehearsals standing and projecting, with someone holding the book to catch mistakes.", "After the event, ask for feedback and write down what held attention and what lost it."],
+      "drills": ["Perform your set for a friend group 3 times before the live event.", "Practise a recovery line to use after a blank, then deliberately drop a line and recover 10 times."],
+      "mastery": "You perform a 5 minute memorised set at a public event without notes, and recover from at least one slip without breaking flow.",
+      "mistakes": ["Over-rehearsing in a monotone and arriving with no energy.", "Rushing the first stanza from nerves.", "Choosing a set for what you think impresses rather than what you can deliver well."]
+    },
+    {
+      "id": "teaching-recitation", "name": "Teaching Recitation", "tier": 5, "requires": ["personal-repertoire"], "hours": 15,
+      "summary": "Teach others to learn and recite poems by heart, passing on your methods in a class, a club or a one-to-one setting.",
+      "steps": ["Plan a 45 minute session that takes a group from a blank page to reciting a 4 line poem using chaining and imagery.", "Show the spaced schedule and help each learner set up a review calendar for the next month.", "Give feedback on delivery, focusing on one change at a time, such as pause or pace.", "Follow up after 2 weeks and ask each learner to recite, then adjust your approach based on what stuck."],
+      "drills": ["Teach 3 sessions to different groups of at least 4 people and collect written feedback.", "Coach one learner through a full 16 line poem over 5 sessions."],
+      "mastery": "You teach a class, and at least 80 percent of the learners recite a 4 line poem from memory by the end of the session.",
+      "mistakes": ["Teaching only your own method when learners need alternatives.", "Overloading beginners with long poems on day one.", "Skipping the follow-up, where most forgetting shows itself."]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hobby": "shorthand",
+  "nodes": [
+    {
+      "id": "choose-system", "name": "Choose Your System", "tier": 1, "requires": [], "hours": 1.5,
+      "summary": "Pick between Teeline, a streamlined alphabet system popular with UK journalists, and Gregg, a phonetic, flowing system popular in the US, then set up your tools.",
+      "steps": ["Compare Teeline and Gregg: Teeline simplifies letters of the standard alphabet, Gregg uses curves based on sound.", "Choose one system and stay with it, since mixing causes confusion.", "Buy a spiral reporter's notebook with ruled lines and a smooth gel or fountain pen.", "Sit with your back straight and the notebook angled so your wrist rests lightly."],
+      "drills": ["Spend 20 minutes writing flowing loops and strokes across a page to warm your hand.", "Time how many ordinary longhand words you write in one minute as a baseline."],
+      "mastery": "You can name your chosen system, show your equipment and give your baseline longhand speed in words per minute.",
+      "mistakes": ["Switching between systems after two weeks.", "Using a scratchy pen that slows the hand.", "Gripping the pen too tightly."]
+    },
+    {
+      "id": "alphabet-strokes", "name": "The Basic Alphabet", "tier": 1, "requires": ["choose-system"], "hours": 4,
+      "summary": "Learn the shorthand alphabet, where each letter is a simplified stroke that joins easily to the next.",
+      "steps": ["Learn the letters in groups of five, writing each 20 times in a row.", "Learn the shape and direction of each stroke, starting at the same baseline.", "Quiz yourself with flashcards in both directions, from letter to stroke and stroke to letter.", "Write your own name and 20 simple words using only the alphabet."],
+      "drills": ["Write the full alphabet 10 times in each of 3 sessions.", "Write 30 three-letter words and check them against the textbook."],
+      "mastery": "You write all 26 letters from memory in random order and read back 30 shorthand letters shown to you with no errors.",
+      "mistakes": ["Making strokes too large and slow.", "Lifting the pen between letters of one word.", "Skipping the check against the textbook."]
+    },
+    {
+      "id": "vowels-and-joins", "name": "Vowels and Joining Strokes", "tier": 1, "requires": ["alphabet-strokes"], "hours": 4,
+      "summary": "Learn how to treat vowels, which are often dropped or shown by the way strokes join, so words stay short but readable.",
+      "steps": ["Learn the rule that most vowels in the middle of a word are omitted.", "Learn how first and last vowels are written, where they appear at all.", "Practise joining consonants smoothly, paying attention to the direction of each join.", "Write 50 common words that need vowel handling and check them against your textbook."],
+      "drills": ["Write 50 words twice, first slowly and then at speed.", "Read back a list of 30 words you wrote a day earlier."],
+      "mastery": "You write 40 common words in shorthand and read them back correctly the next day with at most 2 errors.",
+      "mistakes": ["Adding every vowel as in longhand.", "Making joins angular and slow.", "Writing a word so quickly you cannot read it back."]
+    },
+    {
+      "id": "brief-forms", "name": "Brief Forms and Common Words", "tier": 2, "requires": ["vowels-and-joins"], "hours": 12, "partyTrick": 10,
+      "summary": "Learn the short outlines for the most frequent English words, which account for around half of all spoken words.",
+      "steps": ["Learn the first 50 brief forms such as 'the', 'and', 'of', 'that' and 'which'.", "Use spaced repetition with a flashcard app or paper box over several weeks.", "Write simple sentences made only of brief forms to build speed.", "Add 20 new forms each week until you hold the first 200."],
+      "drills": ["Write the 50 brief forms five times each every day for a week.", "Read 10 sentences of brief forms aloud at a steady pace without a pause."],
+      "mastery": "You write and read 100 brief forms from memory with at least 95 percent accuracy in a timed 5-minute test.",
+      "mistakes": ["Learning new forms before earlier ones are secure.", "Confusing similar outlines.", "Never testing yourself from shorthand back to English."]
+    },
+    {
+      "id": "word-beginnings-endings", "name": "Prefixes, Suffixes and Word Building", "tier": 2, "requires": ["brief-forms"], "hours": 10,
+      "summary": "Learn the shortcut signs for common word beginnings and endings such as 'ing', 'tion', 'ment', 'com-' and 'trans-'.",
+      "steps": ["Study the list of standard endings in your textbook and learn five at a time.", "Write 10 words per ending to see how it attaches to different stems.", "Write sentences using several affixes to practise combining them.", "Check your outlines against the dictionary of your system."],
+      "drills": ["Write 100 words, including at least 40 with prefixes or suffixes, in each of three sessions.", "Re-read yesterday's page and mark any outline you could not decode."],
+      "mastery": "You write a 150-word dictated passage using prefix and suffix signs with at least 95 percent of outlines correct.",
+      "mistakes": ["Using an ending sign where it is not accepted.", "Inventing signs inconsistent with the system.", "Not reviewing old pages."]
+    },
+    {
+      "id": "speed-30-to-60", "name": "Speed to 60 WPM", "tier": 2, "requires": ["word-beginnings-endings"], "hours": 20,
+      "summary": "Build from slow, careful writing to a steady 60 words per minute, enough for note-taking in meetings and lectures.",
+      "steps": ["Use dictation recordings at 30, 40, 50 and 60 words per minute, available from many shorthand websites.", "Start at a speed you can write comfortably and move up only after two clean runs.", "Write continuously and leave gaps rather than stopping when you miss a word.", "Transcribe each dictation into longhand within the hour and mark errors."],
+      "drills": ["Do 15 minutes of timed dictation daily for 4 weeks, increasing by 10 wpm each time you pass.", "Do one 3-minute test at 60 wpm per week and score the transcript."],
+      "mastery": "You take a 3-minute dictation at 60 wpm and transcribe it with at least 95 percent accuracy.",
+      "mistakes": ["Pausing to fix a poorly written outline.", "Increasing speed before accuracy is stable.", "Never transcribing the notes you took."]
+    },
+    {
+      "id": "phrasing", "name": "Phrasing and Intersections", "tier": 3, "requires": ["speed-30-to-60"], "hours": 15,
+      "summary": "Join common word sequences into single fluid outlines, such as 'I will' or 'as soon as', so the pen lifts less often.",
+      "steps": ["Learn the standard phrases for your system, starting with 20 of the most common.", "Practise writing each phrase 10 times without lifting the pen.", "Use phrasing in dictation only after each phrase feels automatic.", "Build a personal phrase list for your own work, such as 'in the meeting' or 'chief executive'."],
+      "drills": ["Write 20 standard phrases five times each daily for two weeks.", "Take a 3-minute dictation at 80 wpm using at least 15 phrases."],
+      "mastery": "You use 30 phrase outlines in a 5-minute dictation at 80 wpm and read back every one correctly.",
+      "mistakes": ["Creating long phrases that cannot be read back.", "Using a phrase only when you remember it.", "Phrasing across natural pauses where meaning changes."]
+    },
+    {
+      "id": "specialist-vocabulary", "name": "Specialist Vocabulary", "tier": 3, "requires": ["word-beginnings-endings"], "hours": 12,
+      "summary": "Develop outlines for the names and jargon of your own field, such as legal, medical, council or financial terms.",
+      "steps": ["Collect the 100 most common terms and names in the area you write about.", "Create consistent outlines for each, using short forms that differ clearly from similar words.", "Add them to a personal dictionary with date and context.", "Test them by reading the list cold after a week."],
+      "drills": ["Add 15 terms to your personal dictionary each session, for 7 sessions.", "Take a 2-minute dictation of text dense in your field's vocabulary."],
+      "mastery": "You hold a personal dictionary of 100 outlines and read back 95 of them correctly in a cold test a week later.",
+      "mistakes": ["Making outlines that clash with standard forms.", "Not adding names, which cost the most time in real notes.", "Skipping the cold review."]
+    },
+    {
+      "id": "speed-100", "name": "Speed to 100 WPM", "tier": 4, "requires": ["phrasing", "speed-30-to-60"], "hours": 60, "partyTrick": 20,
+      "summary": "Reach the standard speed required for many professional journalism and secretarial exams, which is often 100 words per minute.",
+      "steps": ["Take progressive dictation from 70 up to 100 wpm in 5 wpm steps.", "Practise reading and writing tricky outlines until they flow without conscious thought.", "Use varied material such as news, speeches and interviews.", "Time every transcription and keep a score chart."],
+      "drills": ["Do 30 minutes of dictation five days a week for 8 weeks, with a 5-minute test every Saturday.", "Take three full 5-minute tests at 100 wpm and transcribe each one."],
+      "mastery": "You take a 5-minute dictation at 100 wpm and transcribe it with at least 98 percent accuracy.",
+      "mistakes": ["Training at speed only, with no reading practice.", "Using sloppy outlines that you cannot transcribe later.", "Ignoring finger and hand fatigue, which leads to strain."],
+      "resources": [{ "title": "National Council for the Training of Journalists", "kind": "site", "by": "NCTJ", "url": "https://www.nctj.com" }]
+    },
+    {
+      "id": "real-world-notes", "name": "Live Note-Taking", "tier": 4, "requires": ["specialist-vocabulary", "speed-100"], "hours": 30,
+      "summary": "Apply shorthand to real events: interviews, council meetings, lectures and courtrooms, where speakers are unpredictable.",
+      "steps": ["Take notes at a live meeting or lecture, then transcribe within 24 hours.", "Mark key quotes with a margin symbol and record exact times as you write.", "Use a recorder, with permission, to check accuracy afterwards.", "Develop a quick layout, with a line space between speakers and a margin for names."],
+      "drills": ["Take shorthand notes at five different live events and transcribe each fully.", "Compare each transcript against a recording and count missed words."],
+      "mastery": "You transcribe a 20-minute live interview from your notes with at least 95 percent of the words and all quotes accurate against a recording.",
+      "mistakes": ["Recording without permission where consent is required.", "Writing everything and capturing nothing in context.", "Leaving transcription for days when the notes fade."]
+    },
+    {
+      "id": "shorthand-exam", "name": "Pass a Recognised Exam", "tier": 5, "requires": ["real-world-notes"], "hours": 40,
+      "summary": "Earn a recognised qualification, such as the NCTJ 100 wpm shorthand certificate or the Gregg Shorthand speed test, to prove your skill.",
+      "steps": ["Find the exam body for your system and region, and read its syllabus and format.", "Book a mock test and complete at least three timed practice papers.", "Take the exam with practice dictation from the official materials.", "Review feedback and correct recurring outline errors."],
+      "drills": ["Complete 10 mock dictations of the correct length and difficulty and score each.", "Retest outlines you missed twice and rewrite them 10 times."],
+      "mastery": "You pass a recognised 100 wpm shorthand exam or an equivalent certified speed test with the required accuracy.",
+      "mistakes": ["Entering before you pass mock tests consistently.", "Not reading the exam rules on tools and paper.", "Practising only with familiar material."]
+    },
+    {
+      "id": "teach-shorthand", "name": "Teach and Create Original Outlines", "tier": 5, "requires": ["shorthand-exam", "phrasing"], "hours": 40,
+      "summary": "Share your skill by tutoring beginners, and extend the system with consistent original outlines for new words and names.",
+      "steps": ["Offer to tutor a student or run a small after-work class, following a structured scheme of 20 lessons.", "Prepare dictation sets at graded speeds with answer keys.", "Create a style guide for your personal outlines so they follow system logic.", "Review your students' notebooks and correct recurring faults."],
+      "drills": ["Teach one student for 10 weekly sessions of 45 minutes and track their wpm.", "Write 50 new outlines for modern terms and check each reads back without ambiguity."],
+      "mastery": "A student you teach reaches 60 wpm with 95 percent accuracy after your 20-lesson scheme.",
+      "mistakes": ["Teaching shortcuts before the basics are secure.", "Letting students invent outlines at random.", "Giving dictation too fast to be useful."]
+    }
+  ]
+}
