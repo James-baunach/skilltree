@@ -1,0 +1,117 @@
+{
+  "hobby": "rc-planes",
+  "nodes": [
+    {
+      "id": "flight-sim-and-controls", "name": "Simulator and Control Basics", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Learn the four control channels and fly hundreds of safe virtual flights before risking a real model.",
+      "steps": ["Set up a simulator with your own transmitter or a USB adapter, and pick a high-wing trainer model.", "Learn the controls: elevator for pitch, ailerons for roll, rudder for yaw and throttle for power.", "Fly with the plane facing away from you first, then practise turning left and right by small stick movements.", "Practise take-offs, straight and level flight, and gentle landings at a virtual field."],
+      "drills": ["Fly 20 simulated circuits, landing within 20 metres of a marker each time.", "Fly 30 minutes a day for 10 days, logging crashes and landings."],
+      "mastery": "You can fly 10 simulator circuits and land on a marked strip 8 times out of 10 without a crash.",
+      "mistakes": ["Starting on a real plane without any simulator time.", "Moving the sticks too much and too fast.", "Flying only with the plane pointing away."]
+    },
+    {
+      "id": "regulations-and-field-safety", "name": "Rules and Field Safety", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Understand the law, club rules and safe field behaviour so you fly legally and keep people safe.",
+      "steps": ["Check your national aviation rules: registration, maximum height, line of sight and distance from people.", "Join a model aircraft club and ask for an instructor and an insurance cover.", "Learn the field rules: pilot box, frequency control, flight line and a no-fly zone over people.", "Fly only in good light and weather, with a pre-flight check and a safe spot for spectators."],
+      "drills": ["Read your national rules and write a one-page checklist for your flying site.", "Attend one club day as an observer and note the field rules and signals."],
+      "mastery": "You can list the legal limits for your area, hold insurance, and explain the field flight-line rules to a new flier.",
+      "mistakes": ["Flying over roads or people.", "Skipping insurance or registration.", "Switching on a transmitter without checking the frequency is clear."]
+    },
+    {
+      "id": "trainer-assembly-and-preflight", "name": "Trainer Assembly and Pre-Flight", "tier": 1, "requires": ["regulations-and-field-safety"], "hours": 6,
+      "summary": "Assemble a foam or balsa trainer, bind the radio and run a complete pre-flight check each time.",
+      "steps": ["Assemble the wing, tail, motor and servos following the manual, using the right glue for foam such as foam-safe CA or epoxy.", "Bind the receiver to the transmitter and set the control throws as listed in the manual.", "Balance the plane at the centre of gravity marked in the manual by moving the battery.", "Do a range check, a control check and check the propeller and battery before every flight."],
+      "drills": ["Do a full pre-flight check 10 times, finishing in under 5 minutes.", "Balance the plane on your fingertips at the centre of gravity mark within 3 mm."],
+      "mastery": "You can assemble, balance and check a trainer and complete the pre-flight in 5 minutes with no missed items.",
+      "mistakes": ["Flying with the centre of gravity too far back.", "Skipping the range check.", "Using the wrong glue and melting foam."]
+    },
+    {
+      "id": "first-flights-with-instructor", "name": "First Flights with an Instructor", "tier": 1, "requires": ["flight-sim-and-controls", "trainer-assembly-and-preflight"], "hours": 8,
+      "summary": "Fly your first real flights on a buddy box with an instructor ready to take over at any moment.",
+      "steps": ["Connect the transmitter to your instructor's with a trainer cable or wireless link.", "Take off into the wind, climb gently to about 50 metres, and level out.", "Make wide turns and keep the plane in front of you, with the instructor ready to take over.", "Approach to land into the wind, with the throttle low, and flare gently at the end."],
+      "drills": ["Fly 5 sessions, each with 3 take-offs and landings.", "Hold straight and level flight for 30 seconds three times per session."],
+      "mastery": "You can take off, fly two circuits and land safely with the instructor not needing to take over in 3 flights in a row.",
+      "mistakes": ["Pulling back hard on the elevator and stalling.", "Flying too far away to see the plane's orientation.", "Landing downwind."]
+    },
+    {
+      "id": "solo-circuits-and-landings", "name": "Solo Circuits and Landings", "tier": 2, "requires": ["first-flights-with-instructor"], "hours": 14,
+      "summary": "Fly rectangular circuits and consistent approaches by yourself, the base for every later skill.",
+      "steps": ["Fly a rectangular pattern: upwind, crosswind, downwind and base leg, then a final approach into the wind.", "Keep your altitude steady and use a small throttle change to manage descent on the approach.", "Practise missed approaches and go-arounds when you are too high or low.", "Handle a crosswind landing by crabbing into the wind and straightening in the flare."],
+      "drills": ["Fly 10 circuits in a flight with the same altitude within 10 metres.", "Do 10 landings aiming to touch down within a 10 metre box."],
+      "mastery": "You can fly 10 solo circuits and land within 10 metres of a target 8 times in a row.",
+      "mistakes": ["Landing with too much speed.", "Turning back too low on the base leg.", "Flying a go-around too late."]
+    },
+    {
+      "id": "slow-flight-and-trimming", "name": "Trimming and Slow Flight", "tier": 2, "requires": ["first-flights-with-instructor"], "hours": 8,
+      "summary": "Trim the plane to fly hands-off and learn how it behaves at slow speed so landings become calm and repeatable.",
+      "steps": ["At altitude, use the transmitter trims or sub-trims until the plane holds level flight with the sticks centred.", "Check the plane's response at half throttle and note the speed at which it begins to feel mushy.", "Fly slow passes at a safe height to learn how rudder and aileron work together near the stall.", "Set a repeatable approach speed using throttle, and use the same setting for every landing."],
+      "drills": ["Trim the plane to hold level flight hands-off for 10 seconds on 5 consecutive passes.", "Fly 10 slow passes at 30 metres height, holding the speed steady with throttle alone."],
+      "mastery": "You can trim a new plane in two flights and fly it level and hands-off for 10 seconds, then land at the same approach speed 5 times in a row.",
+      "mistakes": ["Fixing a pull to one side with stick input instead of trim.", "Flying slow passes too close to the ground.", "Changing trim and power together so you cannot tell what helped."]
+    },
+    {
+      "id": "stalls-spins-and-recovery", "name": "Stalls, Spins and Recovery", "tier": 2, "requires": ["solo-circuits-and-landings"], "hours": 8,
+      "summary": "Learn how and why a plane stalls, and recover calmly so a mistake at low altitude does not become a crash.",
+      "steps": ["At a safe height of at least 100 metres, reduce power gently until the nose drops in a stall.", "Recover by lowering the nose, adding power and levelling the wings with rudder and aileron.", "Learn the signs of a tip stall in turns and avoid them by keeping speed up on the turn to final.", "Practise on the simulator first and then on a trainer with an instructor."],
+      "drills": ["Do 10 stall entries and recoveries, losing less than 20 metres of height each.", "Do 5 recoveries from a banked turn stall on the simulator."],
+      "mastery": "You can recover from a stall in under 3 seconds and with less than 20 metres of height loss 8 times in 10.",
+      "mistakes": ["Pulling back harder on the elevator during a stall.", "Practising stalls below 50 metres.", "Using aileron alone to pick up a dropped wing."]
+    },
+    {
+      "id": "aerobatic-basics", "name": "Basic Aerobatics", "tier": 2, "requires": ["stalls-spins-and-recovery"], "hours": 16,
+      "summary": "Fly loops, rolls and stall turns on a more capable aerobatic plane with controlled, consistent shapes.",
+      "steps": ["Move to a low-wing or 3D foam plane with rates and exponential set up in the transmitter.", "Fly a loop by entering level at full power, pulling smoothly, and rolling out at the same altitude.", "Do an aileron roll with a steady stick and a touch of elevator at the inverted point.", "Practise the stall turn by climbing vertically and kicking rudder at the stop."],
+      "drills": ["Fly 10 loops that start and end at the same altitude within 5 metres.", "Fly 10 aileron rolls without a heading change of more than 10 degrees."],
+      "mastery": "You can fly 5 loops and 5 rolls in a row, each shape round and ending on the entry heading.",
+      "mistakes": ["Starting a loop with too little speed.", "Practising aerobatics too low.", "Forgetting to reduce power on a downline."]
+    },
+    {
+      "id": "building-and-repair", "name": "Building and Repair", "tier": 3, "requires": ["trainer-assembly-and-preflight", "solo-circuits-and-landings"], "hours": 30,
+      "summary": "Build a kit or scratch plane and repair crash damage, so you can keep flying without constantly replacing models.",
+      "steps": ["Learn to cut and sand balsa, lay out ribs and spars, and use CA and epoxy, wearing eye and breathing protection.", "Cover with film or fabric using a heat iron, avoiding too much heat on the structure.", "Repair foam with foam-safe glue and carbon rods, and fix broken wings by splicing in a replacement.", "Install the motor, ESC, servos and receiver, and test everything before covering the final panels."],
+      "drills": ["Repair 2 crash-damaged foam planes using glue and carbon rods and fly each afterwards.", "Cover a wing panel with film with no wrinkles and a good seal on the edges."],
+      "mastery": "You can build a balsa kit plane and fly it successfully, and repair a crash-damaged model to flying condition.",
+      "mistakes": ["Using too much glue so the plane is nose-heavy.", "Skipping eye protection while sanding and cutting.", "Sealing a model with the controls not tested."]
+    },
+    {
+      "id": "electric-power-systems", "name": "Electric Power Systems", "tier": 3, "requires": ["trainer-assembly-and-preflight"], "hours": 14,
+      "summary": "Match motor, propeller, ESC and LiPo battery for the plane, and handle the batteries safely.",
+      "steps": ["Learn motor KV, battery cell count, propeller size and pitch, and how they set thrust and current.", "Use a watt meter to check current and power on the ground, keeping within the ESC and battery limits.", "Charge LiPo batteries in a fireproof bag, on a balance charger, never unattended, and storage-charge after flying.", "Set a timer to land with at least 20 percent of the battery capacity left."],
+      "drills": ["Test 3 propeller sizes on a watt meter and list the current and thrust for each.", "Fly 5 flights, landing each at a set timer with 20 percent battery left."],
+      "mastery": "You can select a power system for a new plane, test it with a watt meter, and fly it with a safe timer and battery care routine.",
+      "mistakes": ["Running the ESC beyond its rated current.", "Flying the battery until the plane slows.", "Leaving LiPo batteries charging unattended."]
+    },
+    {
+      "id": "advanced-aerobatics-and-3d", "name": "Advanced Aerobatics and 3D", "tier": 3, "requires": ["aerobatic-basics", "electric-power-systems"], "hours": 40,
+      "summary": "Fly precise sequences and 3D manoeuvres like knife-edge, torque rolls and harriers with strong control.",
+      "steps": ["Learn knife-edge flight, holding the plane on its side with the rudder and a bit of elevator mix.", "Practise rolling circles, snap rolls and inverted flight at a safe altitude.", "Try 3D moves such as harriers and hovers on a high-thrust plane, with a high start altitude for safety.", "Fly practice sequences from a published schedule, and review video for errors."],
+      "drills": ["Fly 10 knife-edge passes of at least 50 metres each, holding altitude within 5 metres.", "Hold a hover for 10 seconds, 5 times in a row, above a safe altitude."],
+      "mastery": "You can fly a 3 minute aerobatic routine of 10 manoeuvres, including knife-edge and a snap roll, with consistent altitude and clear lines.",
+      "mistakes": ["Attempting 3D moves close to the ground.", "Not using a spotter or a clear flying area.", "Over-controlling the sticks."]
+    },
+    {
+      "id": "gliders-and-thermal-soaring", "name": "Gliders and Thermal Soaring", "tier": 4, "requires": ["solo-circuits-and-landings", "stalls-spins-and-recovery"], "hours": 40,
+      "summary": "Fly sailplanes by reading air, finding lift and staying aloft with minimal power.",
+      "steps": ["Learn to launch a glider by hand, bungee or electric launch, and to trim it for a steady glide.", "Read the air by watching sun-heated ground, birds circling and sudden lifts and sinks in the plane.", "Circle in a thermal by turning towards the lifting wing and centring the core.", "Land at a set point with a spot-landing approach and use airbrakes or flaps to control the descent."],
+      "drills": ["Fly 10 flights, staying aloft for at least 5 minutes using thermals on 5 of them.", "Make 10 spot landings within a 5 metre circle."],
+      "mastery": "You can stay up for 10 minutes in a thermal and land within 5 metres of a spot in 4 of 5 flights.",
+      "mistakes": ["Turning away from a thermal as soon as the plane sinks.", "Flying too far downwind of the field.", "Overlooking the wind on landing."]
+    },
+    {
+      "id": "scale-and-warbirds", "name": "Scale and Warbirds", "tier": 4, "requires": ["building-and-repair", "advanced-aerobatics-and-3d"], "hours": 60,
+      "summary": "Build and fly detailed scale models, with retracts, flaps and realistic flying behaviour.",
+      "steps": ["Choose a scale model with good flying manners, and research the original's markings and details.", "Install retracts, flaps and lights, and set the mixing for each in the transmitter.", "Fly at scale speed, with realistic circuits and gentle turns, practising low-speed approach control.", "Handle higher wing loading carefully: keep speed up on approach to avoid a stall near the ground."],
+      "drills": ["Do 5 test flights of a new model at altitude to check stall behaviour before landing.", "Fly a scale pattern with take-off, a fly-by, a touch and go and a landing on 3 flights."],
+      "mastery": "You can build or finish a scale warbird, test it safely, and fly a realistic scale flight with retracts and flaps in front of an audience.",
+      "mistakes": ["Skipping the high-altitude stall test on a new heavy model.", "Landing with too little speed.", "Forgetting to check the retract and flap function before take-off."]
+    },
+    {
+      "id": "competition-and-instructing", "name": "Competition and Instructing", "tier": 5, "requires": ["gliders-and-thermal-soaring", "scale-and-warbirds"], "hours": 80,
+      "summary": "Compete in a model aviation event and train newcomers as a club instructor, using your own judgement and safety experience.",
+      "steps": ["Join a competition class such as pattern, soaring, scale or racing, and read the official schedule and scoring.", "Train a specific sequence over 20 sessions, review video and adjust for judges' marks.", "Complete your club's instructor training and learn to handle buddy-box take-overs calmly.", "Teach a new pilot from simulator to first solo, with a lesson plan and safety briefing."],
+      "drills": ["Fly the full competition schedule 20 times, recording scores and the three weakest manoeuvres.", "Teach one student through 10 flights, noting their errors and your take-over moments."],
+      "mastery": "You can compete in a sanctioned event with a completed schedule and have taught at least one pilot to solo flight under your supervision.",
+      "mistakes": ["Entering a contest without practising the exact schedule.", "Taking over from a student too late.", "Skipping the safety briefing before a lesson."]
+    }
+  ]
+}

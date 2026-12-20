@@ -1,0 +1,117 @@
+{
+  "hobby": "small-engine-repair",
+  "nodes": [
+    {
+      "id": "workshop-safety", "name": "Workshop Safety and Fuel Handling", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a safe space and handle petrol, oil and hot parts correctly, because most injuries in this hobby come from fuel, blades and carelessness.",
+      "steps": ["Work outdoors or in a well ventilated space, away from pilot lights and sparks, with a dry powder fire extinguisher within reach.", "Store petrol only in approved, labelled containers, and never refuel a hot engine or smoke nearby.", "Always pull the spark plug lead, and for electric start engines disconnect the battery, before touching blades or the drive.", "Wear safety glasses, nitrile gloves and ear defenders, and tie back loose hair and clothing."],
+      "drills": ["Walk through your workspace and list 8 hazards you can remove, then fix them.", "Practise draining a tank into an approved container 3 times, without any spills.", "Say the shutdown routine aloud: stop, cool, plug lead off, tip correctly."],
+      "mastery": "You can describe and show a safe shutdown, drain and fuel storage routine, with plug lead off and extinguisher placed before every job.",
+      "mistakes": ["Tipping a mower with the carburettor side down and flooding the engine.", "Working with the spark plug lead still attached.", "Leaving old petrol in open cans in a hot shed."]
+    },
+    {
+      "id": "how-engines-work", "name": "How a Four-Stroke and Two-Stroke Engine Works", "tier": 1, "requires": ["workshop-safety"], "hours": 4,
+      "summary": "Understand intake, compression, power and exhaust, plus the fuel, air and spark every engine needs, so you can diagnose faults logically.",
+      "steps": ["Draw the four-stroke cycle: intake, compression, power, exhaust, and mark where the valves, piston and spark plug act.", "Learn how a two-stroke differs, with fuel and oil mixed, ports in the cylinder and no separate oil sump.", "Memorise the three needs of any engine: compression, fuel and spark, and use them as a diagnostic triangle.", "Find these parts on your own engine: air filter, carburettor, fuel tank, flywheel, coil, spark plug and muffler."],
+      "drills": ["Draw both cycles from memory, 3 times each, then compare with a diagram.", "Label 12 parts on a photo of a lawn mower engine.", "Turn the engine by hand with the plug out and feel the compression stroke 5 times."],
+      "mastery": "You can explain the four-stroke cycle to a friend and name 12 parts on your engine without a diagram.",
+      "mistakes": ["Mixing up two-stroke and four-stroke fuel and filling the wrong tank.", "Forgetting that the engine needs all three: compression, fuel and spark.", "Ignoring the model number when ordering parts."]
+    },
+    {
+      "id": "basic-tools-and-manuals", "name": "Tools, Torque and Service Manuals", "tier": 1, "requires": ["workshop-safety"], "hours": 3,
+      "summary": "Build a small tool kit and learn to read a service manual, so you work with correct torque and parts instead of guessing.",
+      "steps": ["Collect a socket set, spanners, a spark plug socket, screwdrivers, pliers, feeler gauges and a torque wrench.", "Find the make, model and serial number on the engine, and download the service manual or parts diagram.", "Learn to set torque on spark plugs, flywheel nuts and blade bolts, using the figures in the manual.", "Photograph every step of a disassembly and bag and label bolts from each section."],
+      "drills": ["Take apart a spare air filter housing, label the screws and reassemble it, 3 times.", "Look up the torque figures for 5 fasteners on your engine.", "Gap a spark plug with feeler gauges to the manual spec, 5 times."],
+      "mastery": "You can find the model number, locate its manual and use a torque wrench and feeler gauge to the correct spec.",
+      "mistakes": ["Overtightening a spark plug in an aluminium head and stripping the thread.", "Mixing up bolts from different areas.", "Using pliers on a rounded bolt instead of the right socket."]
+    },
+    {
+      "id": "routine-maintenance", "name": "Oil, Air Filter and Spark Plug Service", "tier": 1, "requires": ["how-engines-work", "basic-tools-and-manuals"], "hours": 5,
+      "summary": "Carry out the basic service that fixes most small engines: fresh oil, a clean air filter and a good spark plug.",
+      "steps": ["Warm the engine, drain the old oil into a tray, and refill with the grade and quantity in the manual.", "Clean or replace the air filter, washing foam elements in soapy water and re-oiling them lightly.", "Remove the spark plug, read its colour, clean or replace it and set the gap before refitting it.", "Dispose of used oil and filters at a recycling point, and record the date and hours in a log."],
+      "drills": ["Complete 3 full services on a mower or a generator, each in under 45 minutes.", "Read 5 different spark plugs and say what each colour tells you.", "Check oil level and filter after every 5 hours of use for a month."],
+      "mastery": "You can do an oil, filter and plug service on a small engine without help, and describe what a sooty or white plug means.",
+      "mistakes": ["Overfilling the oil, which causes smoke and fouled plugs.", "Using the wrong oil grade for the temperature.", "Washing a paper air filter with water."]
+    },
+    {
+      "id": "diagnosing-no-start", "name": "Diagnosing a No-Start", "tier": 2, "requires": ["routine-maintenance"], "hours": 8,
+      "summary": "Work through spark, fuel and compression in a clear order to find why an engine will not start, instead of replacing parts at random.",
+      "steps": ["Check the obvious first: fuel in the tank, fuel tap open, kill switch off, choke and primer set, plug lead on.", "Test for spark by holding the plug against the engine block with insulated pliers while you pull the cord.", "Check fuel flow by looking at the line, filter and carburettor bowl, and compression by feel or with a gauge.", "Record each test and its result in a note, and change only one thing at a time."],
+      "drills": ["Diagnose 3 different engines, writing a one-page checklist for each.", "Perform a spark test and a compression test on 5 engines and note the readings.", "Have a friend sabotage a good engine with a loose plug lead, and find the fault in 10 minutes."],
+      "mastery": "You can take a no-start engine and say, within 20 minutes, whether it lacks spark, fuel or compression, with the test that proves it.",
+      "mistakes": ["Replacing the carburettor before checking for spark.", "Testing for spark with the plug removed and fuel pooled around it.", "Skipping the simple checks such as kill switch and fuel tap."]
+    },
+    {
+      "id": "fuel-system-and-carburettor", "name": "Fuel System and Carburettor Cleaning", "tier": 2, "requires": ["diagnosing-no-start"], "hours": 12,
+      "summary": "Stale fuel clogs jets in minutes, so learn to strip, clean and rebuild a carburettor, the most common repair on small engines.",
+      "steps": ["Drain the old fuel, remove the air filter, and take photos of the linkage, throttle cable and choke before removing the carburettor.", "Remove the float bowl, main jet, needle and float, and clean passages with carb cleaner and compressed air, never wire.", "Fit a rebuild kit with new gaskets, needle and bowl seal, and set the float height to the manual.", "Refit and adjust the idle speed and mixture screws using the manual's starting settings, then run for 10 minutes."],
+      "drills": ["Strip and clean 3 carburettors, labelling and bagging parts each time.", "Set a float height with a ruler within 1 mm of spec, 5 times.", "Replace a fuel line and filter and check for leaks over 2 days."],
+      "mastery": "You can clean and rebuild a float carburettor so that the engine starts in 3 pulls and idles steadily for 10 minutes.",
+      "mistakes": ["Poking jets with wire and enlarging them.", "Losing small jets and springs when the bowl comes off.", "Using too much carb cleaner on rubber parts."]
+    },
+    {
+      "id": "ignition-and-electrical", "name": "Ignition, Coil and Electrical Faults", "tier": 2, "requires": ["diagnosing-no-start"], "hours": 8,
+      "summary": "Diagnose weak spark, bad coils, flywheel keys and kill switch faults with a multimeter and a feeler gauge.",
+      "steps": ["Learn the ignition system: flywheel magnets, coil, kill wire, spark plug cap and plug.", "Measure primary and secondary coil resistance with a multimeter and compare with the manual spec.", "Check the flywheel key for shear, and set the air gap between the coil and flywheel with a paper or feeler gauge.", "Trace kill switch wiring for shorts, and check the battery, starter and solenoid on electric-start engines."],
+      "drills": ["Test 5 coils and record readings against spec.", "Set the coil air gap to spec on 3 engines.", "Trace a kill wire fault on a practice engine in under 15 minutes."],
+      "mastery": "You can test a coil, set its gap and find a kill circuit fault using a multimeter, and prove it with readings.",
+      "mistakes": ["Pulling the flywheel with a hammer instead of a puller.", "Ignoring a sheared key that alters ignition timing.", "Working on a live starter circuit without disconnecting the battery."]
+    },
+    {
+      "id": "recoil-and-governor", "name": "Recoil Starter, Governor and Throttle Linkage", "tier": 2, "requires": ["routine-maintenance"], "hours": 6,
+      "summary": "Fix pull cords, broken recoil springs and sticky throttle linkages, the mechanical faults that make a good engine feel dead.",
+      "steps": ["Release spring tension safely before opening a recoil housing, wearing safety glasses and gloves, as the spring can unwind violently.", "Replace a frayed cord, rewind the spring in the right direction and check the pawls engage the flywheel cup.", "Inspect the governor arm, spring and throttle cable, and set the top speed to the manual figure with a tachometer.", "Lubricate cable ends and pivots lightly, and test the stop switch and throttle at several settings."],
+      "drills": ["Replace a recoil cord and spring on 2 engines, each in under 30 minutes.", "Set governed speed on 3 engines within 100 rpm of spec.", "Adjust a throttle cable until the lever travels fully with no slack."],
+      "mastery": "You can rebuild a recoil starter and set governed speed to within 100 rpm of the manual figure, with a smooth throttle.",
+      "mistakes": ["Letting go of a wound recoil spring and having it snap out.", "Over-revving the engine by bending the governor linkage.", "Rewinding the spring the wrong way."]
+    },
+    {
+      "id": "blades-and-drive", "name": "Blades, Belts and Drive Systems", "tier": 3, "requires": ["routine-maintenance"], "hours": 10,
+      "summary": "Service cutting blades, belts, pulleys and drive systems on mowers, tillers and chainsaws, with the plug lead off and blades blocked.",
+      "steps": ["Remove the spark plug lead, tilt the mower air filter side up and block the blade with a wooden block.", "Remove, inspect and balance the blade, and sharpen it with a file or grinder at the original angle.", "Replace a worn drive belt, checking pulleys and tension, and adjust cables to give the right slack.", "Sharpen a chainsaw chain with a round file and depth gauge, and check the bar, oiler and chain brake."],
+      "drills": ["Sharpen and balance 3 mower blades to within 2 grams of balance.", "Replace a belt in under 30 minutes on 2 machines.", "File a chainsaw chain, matching every cutter within 0.5 mm."],
+      "mastery": "You can remove, sharpen, balance and refit a mower blade, and replace a belt, with the machine cutting cleanly afterwards.",
+      "mistakes": ["Leaving the plug lead connected while working on the blade.", "Sharpening one side more than the other, causing vibration.", "Refitting the blade upside down."]
+    },
+    {
+      "id": "compression-and-top-end", "name": "Compression and Top-End Repair", "tier": 3, "requires": ["fuel-system-and-carburettor", "ignition-and-electrical"], "hours": 15,
+      "summary": "When compression is low, work on the valves, piston rings and head gasket to bring the engine back to full power.",
+      "steps": ["Test compression cold with a gauge, and compare to the manual figure, then add a teaspoon of oil to see if the rings are worn.", "Remove the head, inspect the gasket, valves, seats and piston crown, and measure valve clearance with feeler gauges.", "Lap or replace valves, fit a new head gasket and torque the head bolts in sequence to spec.", "Rebuild a two-stroke top end, fitting new rings and checking the cylinder bore for scoring."],
+      "drills": ["Run 5 compression tests, noting wet and dry results.", "Set valve clearances on 3 engines within the manual tolerance.", "Replace a head gasket and torque in sequence on a practice engine."],
+      "mastery": "You can diagnose low compression from test readings, replace a head gasket, and reset valves so the engine reaches spec.",
+      "mistakes": ["Tightening head bolts in the wrong order.", "Reusing an old head gasket.", "Forgetting to re-set valve clearance after lapping."]
+    },
+    {
+      "id": "storage-and-seasonal-prep", "name": "Seasonal Storage and Preventive Care", "tier": 3, "requires": ["fuel-system-and-carburettor"], "hours": 6,
+      "summary": "Stop faults before they start with proper winterising, fuel stabiliser and a yearly service plan.",
+      "steps": ["Add fuel stabiliser, run the engine for 5 minutes to circulate it, or drain the tank and run the carburettor dry.", "Change oil before storage so acidic combustion by-products do not sit in the sump, and fog the cylinder if recommended.", "Clean the deck, sharpen the blade and store the machine upright in a dry place, with the battery on a trickle charger.", "Create a yearly checklist and a service log for each machine."],
+      "drills": ["Winterise 2 machines using different methods and compare them in spring.", "Create a service log for 3 machines, recording hours and parts.", "Do a spring start-up on each machine and note any problem."],
+      "mastery": "You have a written yearly plan for each machine, and they all start on the first or second pull after storage.",
+      "mistakes": ["Leaving ethanol petrol in the tank for months.", "Storing a mower tilted so oil enters the cylinder.", "Forgetting to disconnect the battery for long storage."]
+    },
+    {
+      "id": "four-stroke-overhaul", "name": "Full Engine Overhaul", "tier": 4, "requires": ["compression-and-top-end", "blades-and-drive"], "hours": 30,
+      "summary": "Strip a four-stroke engine to the crankcase, measure wear, and rebuild it to specification, returning it to like-new performance.",
+      "steps": ["Use the service manual to remove the engine, drain fluids, and disassemble in order, photographing and labelling each part.", "Measure the cylinder bore, piston, rings, crank journals and valve guides with a micrometer and a bore gauge, and compare to wear limits.", "Replace worn parts, hone the cylinder, fit new rings and seals, and reassemble with assembly lube and the manual torque values.", "Break in the engine with light loads and an early oil change, and log the results."],
+      "drills": ["Disassemble and reassemble an engine twice, noting parts and torque steps.", "Measure 10 critical dimensions with a micrometer and record each against spec.", "Run a break-in session of 5 hours, checking for leaks and compression."],
+      "mastery": "You can complete a full overhaul on a four-stroke engine, with measurements within spec and the engine running smoothly under load.",
+      "mistakes": ["Skipping measurement and replacing parts that are still good.", "Not cleaning the cylinder after honing.", "Skipping the break-in and loading the engine hard immediately."]
+    },
+    {
+      "id": "advanced-diagnostics-and-business", "name": "Advanced Diagnostics and Repair for Others", "tier": 4, "requires": ["four-stroke-overhaul", "storage-and-seasonal-prep"], "hours": 25,
+      "summary": "Work on varied brands and faults efficiently, handle EFI and safety systems, and repair equipment for friends, neighbours or a small business.",
+      "steps": ["Learn small EFI systems: sensors, fuel pump, ECU fault codes and the specialist tools needed to read them.", "Build a parts stock list of plugs, filters, gaskets and belts for the common models you see, and keep a notebook of fixes.", "Quote jobs honestly, with parts, time and a limit, and never promise repairs on safety critical systems you cannot test.", "Test every repaired machine under load, check its safety devices such as kill switch and blade brake, and record the results."],
+      "drills": ["Repair 10 machines for others, logging time, parts and the problem.", "Read fault codes on an EFI engine and clear 3 faults.", "Time a standard service, and aim to cut it by 20 percent over 5 jobs."],
+      "mastery": "You can diagnose and repair most common faults on 5 different brands of small engine, and return each with a tested safety check.",
+      "mistakes": ["Skipping the safety device tests after a repair.", "Underquoting and then cutting corners.", "Ignoring emission or noise regulations for your area."]
+    },
+    {
+      "id": "teaching-and-restoration", "name": "Restoration and Teaching Others", "tier": 5, "requires": ["advanced-diagnostics-and-business"], "hours": 50,
+      "summary": "Restore vintage engines to running order and teach others the craft, keeping old machines alive and passing on safe habits.",
+      "steps": ["Source a vintage engine or machine, research its history and parts, and plan a restoration with a budget and timeline.", "Fabricate or source unavailable parts through machining, 3D printing or specialist suppliers, and finish with correct paint and period details.", "Run a workshop for beginners covering safety, a routine service and a basic carburettor clean, with each person on their own engine.", "Document your work with photos and notes, and share it through a club, rally or online forum."],
+      "drills": ["Restore one vintage engine to running order over 3 months, with weekly photo logs.", "Teach a 2 hour service class to 4 people and gather feedback.", "Write a one-page guide for a common repair that a beginner can follow."],
+      "mastery": "You have restored a vintage engine to running order and taught at least 4 people a complete routine service safely.",
+      "mistakes": ["Using modern fuel in a vintage engine without checking compatibility.", "Teaching without insisting on plug lead off and eye protection.", "Over-restoring an item and destroying its original value."]
+    }
+  ]
+}

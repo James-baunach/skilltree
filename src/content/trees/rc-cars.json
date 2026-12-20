@@ -1,0 +1,117 @@
+{
+  "hobby": "rc-cars",
+  "nodes": [
+    {
+      "id": "lipo-battery-safety", "name": "LiPo Battery Safety", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn to charge, store and use lithium polymer batteries safely, the most important safety skill in the hobby.",
+      "steps": ["Charge only with a balance charger set to the correct cell count and capacity, never a cheap fixed charger.", "Charge inside a LiPo-safe bag on a non-flammable surface and never leave a charging pack unattended.", "Stop using any puffed, punctured or hot pack and discharge it in salt water before disposal.", "Store packs at about 3.8 volts per cell, in a cool place, not fully charged for more than a day."],
+      "drills": ["Charge, balance and storage-charge 3 packs, checking cell voltages with the charger each time.", "Check 5 packs for puffing, damaged wires and warm spots, and log the result on a card."],
+      "mastery": "You can set up a balance charge, state the correct storage voltage per cell, and explain what to do with a damaged pack, without notes.",
+      "mistakes": ["Leaving a pack charging overnight.", "Running a pack flat, which damages the cells.", "Charging a damaged or swollen battery."]
+    },
+    {
+      "id": "basic-driving-and-controls", "name": "Basic Driving and Controls", "tier": 1, "requires": ["lipo-battery-safety"], "hours": 4,
+      "summary": "Get used to the transmitter, throttle and steering, and drive smoothly in a straight line and around simple corners.",
+      "steps": ["Check the radio and receiver: switch on the transmitter first, then the car, and test steering and throttle with the wheels off the ground.", "Practise gentle throttle control on a flat, open area, without full speed.", "Drive a simple oval, braking before the turn and accelerating out.", "Reverse the car and learn which way the steering moves when it is facing you."],
+      "drills": ["Drive 10 laps of a cone oval without hitting any cone.", "Drive 20 metres straight 10 times, stopping within 1 metre of a marker."],
+      "mastery": "You can drive 10 laps of a cone oval with no crashes and stop within 1 metre of a marker 8 times out of 10.",
+      "mistakes": ["Turning on the car before the transmitter.", "Using full throttle on slippery ground.", "Steering the wrong way when the car faces you."]
+    },
+    {
+      "id": "car-types-and-setup", "name": "Car Types and Basic Setup", "tier": 1, "requires": ["basic-driving-and-controls"], "hours": 4,
+      "summary": "Understand buggies, short course trucks, monster trucks, touring cars and crawlers, and choose the type that suits your goals.",
+      "steps": ["Learn the main drive types: 2WD, 4WD, belt or shaft, brushed or brushless.", "Match the car to where you drive: a buggy for tracks, a truck for bashing, a crawler for rocks.", "Check the shock oil, tyre type and ride height with the manual before the first run.", "Set the steering trim and throttle endpoints on the transmitter until the car drives straight."],
+      "drills": ["Test drive the same car on grass, tarmac and gravel and note the differences in grip.", "Set the trim so the car tracks straight along 20 metres of flat ground."],
+      "mastery": "You can explain the differences between 4 car types and set the trim so your car tracks straight over 20 metres without steering input.",
+      "mistakes": ["Buying a car that does not suit where you will drive.", "Never checking screws after the first runs.", "Adjusting several settings at once."]
+    },
+    {
+      "id": "post-run-maintenance", "name": "Post-Run Maintenance", "tier": 1, "requires": ["basic-driving-and-controls"], "hours": 4,
+      "summary": "Clean and inspect your car after each run to catch wear early and keep it driving well.",
+      "steps": ["Remove the battery, then blow off dust and brush off mud, avoiding water on bearings and electronics unless waterproof.", "Check for loose screws, cracked parts, worn driveshafts and torn dust boots.", "Check the gear mesh between the pinion and spur gear, leaving a little play.", "Add a drop of oil to metal bearings and replace noisy ones."],
+      "drills": ["Do a full clean and check after 5 runs, writing down any parts that are worn.", "Set the gear mesh using a piece of paper between the gears 3 times."],
+      "mastery": "You can strip, clean and re-check a car after a run in 20 minutes, and set the gear mesh correctly on the first try.",
+      "mistakes": ["Hosing down a car that is not waterproof.", "Setting the gear mesh too tight.", "Ignoring a small noise until a part breaks."]
+    },
+    {
+      "id": "cornering-and-braking-technique", "name": "Cornering and Braking", "tier": 2, "requires": ["basic-driving-and-controls", "car-types-and-setup"], "hours": 10,
+      "summary": "Brake and turn at the right moments to keep speed through corners and avoid spinning out.",
+      "steps": ["Brake in a straight line before the corner, then release the brake as you turn in.", "Take the racing line: wide on entry, close to the apex, wide on exit.", "Apply throttle smoothly from the apex, avoiding wheelspin.", "Use a smaller steering input at speed and open the steering more as you slow."],
+      "drills": ["Drive 20 laps of a chicane course, keeping each lap within 1 second of the last.", "Do 10 hairpin corners and aim to exit on the throttle without a spin."],
+      "mastery": "You can drive 20 laps of a track with a lap time consistent within 1 second and no spins.",
+      "mistakes": ["Braking while turning, which causes spins.", "Applying full throttle too early on exit.", "Using too much steering at speed."]
+    },
+    {
+      "id": "transmitter-setup-and-tuning", "name": "Transmitter Setup and Tuning", "tier": 2, "requires": ["basic-driving-and-controls"], "hours": 6,
+      "summary": "Programme your radio for a car that feels predictable, using exponential, dual rate and endpoints to match your driving style.",
+      "steps": ["Set steering and throttle endpoints so the servo does not strain at full lock.", "Add exponential on steering so small inputs near centre are gentle and big inputs still turn sharply.", "Set dual rate or steering limits to match the track, with less steering on fast tracks and more on tight ones.", "Use throttle expo and a brake limit so the car does not lock up under heavy braking on loose ground."],
+      "drills": ["Test 3 steering expo values over 5 laps each and pick the one that gives the smoothest line.", "Set the brake limit so the car stops straight from full speed within 5 metres, 5 times in a row."],
+      "mastery": "You can set endpoints, expo and dual rate from scratch and explain why you chose each value for your track.",
+      "mistakes": ["Leaving the servo straining against its end stop.", "Adding too much expo so the car feels vague.", "Changing radio settings in the middle of a race day."]
+    },
+    {
+      "id": "jumps-and-landing", "name": "Jumps and Landings", "tier": 2, "requires": ["cornering-and-braking-technique"], "hours": 8,
+      "summary": "Jump ramps and landings smoothly by controlling throttle in the air and balancing the car's pitch.",
+      "steps": ["Start with a low ramp and approach straight with a steady speed.", "In the air, use a tap of the throttle to lift the nose or a brake tap to drop it.", "Aim to land flat or slightly nose-first, on the downslope.", "Check suspension arms, screws and shock mounts after each session of heavy jumping."],
+      "drills": ["Jump a small ramp 20 times and land flat at least 15 times.", "Land on a marked spot 5 times in a row using throttle control."],
+      "mastery": "You can land a mid-size jump flat 10 times in a row, using throttle and brake in the air.",
+      "mistakes": ["Landing on the nose and breaking suspension parts.", "Jumping at an angle and rolling on landing.", "Jumping with an unbalanced car because of a loose screw."]
+    },
+    {
+      "id": "suspension-setup", "name": "Suspension Setup", "tier": 2, "requires": ["car-types-and-setup", "post-run-maintenance"], "hours": 8,
+      "summary": "Tune shock oil, springs, ride height and camber to make the car handle predictably on your track surface.",
+      "steps": ["Set ride height first, with the car level on a setup stand, using the shock collars or spring preload.", "Change shock oil in 5 weight steps: thicker oil for jumps and bumps, thinner for smooth tracks.", "Adjust camber so the tyres wear flat, usually about 1 to 2 degrees negative on the front.", "Make one change at a time and test over at least 5 laps."],
+      "drills": ["Test 3 shock oil weights over 5 laps each, noting the feel and lap times.", "Check and set camber on all four wheels using a gauge, in 15 minutes."],
+      "mastery": "You can set ride height, camber and shock oil on all four corners and show a 0.5 second lap time or handling improvement from your notes.",
+      "mistakes": ["Changing several things at once.", "Uneven left and right settings.", "Forgetting to refill shocks to the same level."]
+    },
+    {
+      "id": "brushless-and-electronics", "name": "Brushless and Electronics", "tier": 3, "requires": ["suspension-setup", "lipo-battery-safety"], "hours": 14,
+      "summary": "Understand motors, speed controllers, receivers, servos and gearing, and how to match and wire them.",
+      "steps": ["Learn the difference between brushed and brushless motors, sensored and sensorless, and the KV rating.", "Match the ESC to the motor's current and voltage, and solder connectors with a clean joint.", "Set the gearing with the pinion and spur ratio, and check motor temperature after a run.", "Programme ESC settings such as brake strength, punch and timing using the card or app."],
+      "drills": ["Solder 4 connectors with clean joints and no cold solder, testing each with a meter.", "Change pinion by 2 teeth and measure motor temperature after 5 minutes of driving each time."],
+      "mastery": "You can wire a new motor and ESC, set the gearing so the motor stays below 80 degrees Celsius after a 5 minute run, and programme the ESC.",
+      "mistakes": ["Over-gearing so the motor overheats.", "Soldering with too little heat and making a weak joint.", "Mixing up motor wires on a sensored motor."]
+    },
+    {
+      "id": "track-racing-basics", "name": "Track Racing Basics", "tier": 3, "requires": ["cornering-and-braking-technique", "jumps-and-landing"], "hours": 14,
+      "summary": "Compete in a club race, from practice and qualifying to marshalling and race-day etiquette.",
+      "steps": ["Register for a club day, bring your transmitter, a spare battery and basic tools, and check the class rules.", "Practise during the open sessions, learning the track and the best line.", "Listen for the driver's briefing and use your assigned marshal station when you are not racing.", "Drive to finish: keep your lines clean, and accept being passed if you are on a slower lap."],
+      "drills": ["Race in 3 club events, finishing every race and logging your lap times and position.", "Marshal for at least 2 races and note common crash areas."],
+      "mastery": "You can complete 3 club races without a retirement, with consistent lap times and no contact penalties.",
+      "mistakes": ["Overdriving and crashing in the first lap.", "Ignoring marshalling duties.", "Arriving without spare parts or a charged battery."]
+    },
+    {
+      "id": "3d-printed-parts-and-upgrades", "name": "Upgrades and 3D-Printed Parts", "tier": 3, "requires": ["suspension-setup", "post-run-maintenance"], "hours": 12,
+      "summary": "Upgrade your car with aluminium parts, bearings and printed components, choosing upgrades that fix real problems.",
+      "steps": ["Identify what breaks most often on your car and replace it with a stronger or spare part.", "Learn to design simple parts such as body mounts or bumpers in CAD and print them in PETG or nylon.", "Fit ball bearings and a stronger driveshaft to reduce friction and breakage.", "Test every upgrade by itself on a track and decide if it was worth the cost."],
+      "drills": ["Print and fit a bumper or body post in a tough material, then test it with a crash at low speed.", "Replace all bushings with bearings and compare coasting distance before and after."],
+      "mastery": "You can design, print and fit a working part, and show a test result proving it is stronger or lighter than the part it replaced.",
+      "mistakes": ["Upgrading for looks, not need.", "Printing structural parts in brittle PLA.", "Fitting metal parts that overload plastic ones."]
+    },
+    {
+      "id": "advanced-tuning-and-data", "name": "Advanced Tuning and Data", "tier": 4, "requires": ["brushless-and-electronics", "track-racing-basics"], "hours": 24,
+      "summary": "Use lap data, tyre choice and detailed setup changes to adapt your car to any track and surface.",
+      "steps": ["Use a lap timer or transponder and compare your times with a log of setup changes.", "Choose tyres and inserts for the surface, such as clay, carpet or tarmac, and for the temperature.", "Adjust differentials, toe, caster and roll centres to fix understeer or oversteer.", "Keep a setup sheet for each track and update it after each race day."],
+      "drills": ["Fix an understeer problem with 3 different changes, testing each for 5 laps with timing.", "Keep a setup sheet for 5 race days and review the trends in your times."],
+      "mastery": "You can show a log of at least 5 race days with a lap time gain of 1 second or more per lap from documented setup changes.",
+      "mistakes": ["Chasing a setup without a baseline.", "Ignoring tyre wear.", "Not recording changes."]
+    },
+    {
+      "id": "race-craft-and-qualifying", "name": "Race Craft and Qualifying", "tier": 4, "requires": ["track-racing-basics", "advanced-tuning-and-data"], "hours": 24,
+      "summary": "Manage a full race meeting: qualifying runs, tactics, pit stops and consistency in a main final.",
+      "steps": ["Plan a qualifying run by warming the tyres, choosing a clear lane, and finding a gap in traffic.", "In a main final, hold a consistent line and avoid crashes rather than chase the lead early.", "Prepare a pit box with spare tyres, batteries, tools and a plan for fast repairs.", "Review video or lap charts after each race to find where you lost time."],
+      "drills": ["Do 3 qualifying simulations of 5 minutes each, aiming for a lap-time spread under 0.7 seconds.", "Practise a 30 second battery swap and tyre change 10 times."],
+      "mastery": "You can qualify in the top half of a club field and finish a 5 minute main without a crash on 3 consecutive race days.",
+      "mistakes": ["Pushing too hard in qualifying and crashing.", "Not preparing spares.", "Ignoring track changes during the day."]
+    },
+    {
+      "id": "build-and-mentor", "name": "Scratch Builds and Mentoring", "tier": 5, "requires": ["advanced-tuning-and-data", "race-craft-and-qualifying"], "hours": 50,
+      "summary": "Build or heavily modify an original car and help newer drivers get started safely and with confidence.",
+      "steps": ["Design a custom chassis or a scale rock crawler using CAD and tested materials such as carbon fibre or aluminium.", "Build it in stages, testing each system before adding the next, and log all your design decisions.", "Run a club beginners' day with a battery safety talk, simple setup help and a short race.", "Share your build and setup notes with the club or on a forum, with photos and data."],
+      "drills": ["Complete a scratch build of a car or a major modification and test it for 10 hours of driving.", "Run 2 beginner sessions with at least 5 people, including a LiPo safety briefing each time."],
+      "mastery": "You can run a custom-built or heavily modified car at a club race and have taught at least 3 newcomers LiPo safety and basic setup.",
+      "mistakes": ["Building without a design plan.", "Skipping safety talks for beginners.", "Overcomplicating a build before testing the basics."]
+    }
+  ]
+}

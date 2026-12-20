@@ -1,0 +1,117 @@
+{
+  "hobby": "flying",
+  "nodes": [
+    {
+      "id": "discovery-flight", "name": "Discovery Flight and Choosing a School", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Take a trial lesson, find a flight school you trust, and sort out the medical and paperwork needed before real training begins.",
+      "steps": ["Book a discovery flight at two or three approved flight schools and compare instructors, aircraft, fees and how easily you can book regular slots.", "Ask what licence the school trains for in your country, such as PPL, NPPL or LAPL, and what the minimum hours and exams are.", "Book the aviation medical with an approved examiner and arrange a student pilot licence or permit if one is required.", "Buy a headset, a logbook and a kneeboard, and record your first flight in your logbook."],
+      "drills": ["Write a list of 10 questions to ask each school, then compare answers in a table.", "Sit in a parked aircraft for 20 minutes and name every control, gauge and switch on the panel."],
+      "mastery": "You hold the required medical, are enrolled at an approved school, and can name the primary controls and six main flight instruments.",
+      "mistakes": ["Paying for a large block of lessons before you have tried the school.", "Leaving the medical until late and finding out you have an issue.", "Choosing a school only on price, and not on instructor availability."]
+    },
+    {
+      "id": "principles-of-flight", "name": "Principles of Flight and Aircraft Systems", "tier": 1, "requires": ["discovery-flight"], "hours": 12,
+      "summary": "Understand lift, drag, stability and how the engine, fuel and electrical systems work, so each action in the cockpit makes sense.",
+      "steps": ["Study the four forces, angle of attack and the stall, and sketch how lift changes with airspeed and flap setting.", "Learn the effect of each control surface, including the primary and secondary effects of the rudder and ailerons.", "Study your trainer's engine, carburettor icing, fuel system, magnetos and electrical system from the pilot operating handbook.", "Sit the first theory exams or mock tests and note the topics you miss for review."],
+      "drills": ["Draw the forces on an aircraft in a climb, a descent and a steep turn from memory, 3 times.", "Complete 50 practice questions on principles of flight and score at least 80 percent.", "Walk around a parked aircraft with an instructor and name every moving part and system."],
+      "mastery": "You can explain, without notes, why an aircraft stalls, how carb ice forms and what each control does, scoring 80 percent on a theory mock.",
+      "mistakes": ["Memorising answers without understanding the cause and effect.", "Thinking a stall depends on speed alone and not on angle of attack.", "Ignoring the engine and fuel system until the exam."]
+    },
+    {
+      "id": "preflight-and-checklists", "name": "Pre-flight Inspection and Checklists", "tier": 1, "requires": ["discovery-flight"], "hours": 5,
+      "summary": "Check the aircraft and yourself before every flight, and use checklists as a discipline that keeps you safe.",
+      "steps": ["Learn the walk-round: drain fuel to check for water, look at oil, tyres, control surfaces, pitot tube and the airframe for damage.", "Use the I'M SAFE checklist for yourself: illness, medication, stress, alcohol, fatigue, eating.", "Read the aircraft documents, weight and balance and the fuel needed, and brief the plan with your instructor.", "Use the printed checklists for start, taxi, run-up, before take off and after landing, reading each item aloud."],
+      "drills": ["Complete 10 full pre-flight inspections, each time spotting at least one item before the instructor.", "Write a weight and balance sheet for your trainer with two people and full fuel, 3 times.", "Run the cockpit checklists on the ground, flow then check, 5 times."],
+      "mastery": "You can do a complete pre-flight and weight and balance calculation unassisted, and find any planted fault your instructor sets up.",
+      "mistakes": ["Skipping the fuel drain because the aircraft was just flown.", "Reading a checklist from memory instead of from the card.", "Rushing the inspection when you are late."]
+    },
+    {
+      "id": "radio-and-phraseology", "name": "Radio and Phraseology", "tier": 1, "requires": ["principles-of-flight"], "hours": 8,
+      "summary": "Speak clearly and concisely on the radio so air traffic control and other pilots always know what you are doing.",
+      "steps": ["Learn the phonetic alphabet, standard readbacks, and the structure of calls: who you are calling, who you are, where, what you want.", "Listen to live ATC on a scanner or website to hear how real calls sound at your local airfield.", "Write scripts for a circuit call, an inbound call and a radio failure, and practise them aloud.", "Sit the radio licence exam or practical test if your country requires one."],
+      "drills": ["Practise 10 circuit calls aloud with a stopwatch, keeping each under 8 seconds.", "Role play a full flight with a friend acting as ATC, 3 times.", "Listen to 30 minutes of live ATC and write down every readback you hear."],
+      "mastery": "You can make a full set of circuit and departure calls without notes and pass the radio telephony test or mock to the pass mark.",
+      "mistakes": ["Stepping on others by speaking before listening.", "Reading back only part of a clearance.", "Using slang instead of standard phraseology."]
+    },
+    {
+      "id": "straight-and-level-and-turns", "name": "Straight and Level, Climbs, Descents and Turns", "tier": 2, "requires": ["preflight-and-checklists", "radio-and-phraseology"], "hours": 8,
+      "summary": "The first real flying skills: holding attitude, power and trim so the aircraft flies exactly where you point it.",
+      "steps": ["Learn the visual attitude on the horizon for level flight, then fine tune with the attitude indicator and altimeter.", "Use trim so the aircraft stays in balance without a heavy hand, and practise one power setting at a time.", "Fly climbs and descents at set speeds and heading, using the sequence of attitude, power, trim.", "Fly medium level turns at 30 degrees bank, keeping altitude within 100 feet and rolling out on heading."],
+      "drills": ["Fly 5 minutes of straight and level within 100 feet and 10 degrees heading, 5 times.", "Do 10 level 360 degree turns left and right, rolling out within 10 degrees.", "Fly 5 climbs and 5 descents to named altitudes, levelling off on target."],
+      "mastery": "You can hold altitude within 100 feet, heading within 10 degrees, and complete a 360 degree turn back to your start heading, across a full lesson.",
+      "mistakes": ["Fixating on the instruments and not on the horizon.", "Chasing the altimeter with big pitch changes.", "Forgetting to trim after every change of power."]
+    },
+    {
+      "id": "slow-flight-and-stalls", "name": "Slow Flight, Stalls and Recovery", "tier": 2, "requires": ["straight-and-level-and-turns"], "hours": 6,
+      "summary": "Learn how the aircraft behaves near the edge of its envelope and how to recover quickly and calmly.",
+      "steps": ["Do HASELL or equivalent checks before every stall exercise: height, airframe, security, engine, location, lookout.", "Fly slow flight with the stall warning sounding and hold altitude using power and attitude.", "Practise power-off and power-on stalls, recovering by lowering the nose, adding power and levelling the wings.", "Learn spin awareness and incipient spin recovery with your instructor, and never practise stalls below your minimum height."],
+      "drills": ["Fly 5 slow flight sections of 2 minutes each, holding altitude within 100 feet.", "Perform 6 stalls clean, each recovered with less than 100 feet of height lost.", "Do 3 stall recoveries while in a turn, with your instructor watching."],
+      "mastery": "You can perform a stall and recover with minimal height loss and no secondary stall, and describe the signs of an impending stall.",
+      "mistakes": ["Pulling back to stop the descent while stalled.", "Practising stalls without clearing the area and checking height.", "Using rudder inputs that induce a spin during recovery."]
+    },
+    {
+      "id": "circuits-and-landings", "name": "Circuits, Take-offs and Landings", "tier": 2, "requires": ["straight-and-level-and-turns"], "hours": 15,
+      "summary": "The heart of early training: flying the airfield circuit and landing the aircraft safely every time, in different wind conditions.",
+      "steps": ["Learn the standard circuit legs: upwind, crosswind, downwind, base, final, with target altitudes and speeds for your aircraft.", "Practise the take-off roll, rotation, and the climb out at the correct speed, keeping straight with rudder.", "Fly stable approaches, use the flare to reduce descent rate, and hold the nose up through touchdown.", "Practise go-arounds from every leg and crosswind landings with your instructor, and flap-less and glide approaches."],
+      "drills": ["Fly 10 circuits in a lesson, aiming to touch down in the first third of the runway.", "Make 5 go-arounds from different points on the approach.", "Fly 5 crosswind landings with a wind of at least 8 knots across the runway."],
+      "mastery": "You can fly a complete circuit and land within the first third of the runway in controlled conditions, 5 times in a row, with a stable approach.",
+      "mistakes": ["Flaring too high and ballooning the landing.", "Not going around from an unstable approach.", "Looking down at the nose rather than the far end of the runway."]
+    },
+    {
+      "id": "emergency-procedures", "name": "Emergency Procedures and Forced Landings", "tier": 2, "requires": ["slow-flight-and-stalls", "circuits-and-landings"], "hours": 6,
+      "summary": "Practise engine failure, fire, electrical faults and precautionary landings so that your response is automatic and calm.",
+      "steps": ["Memorise the engine failure drill: pitch for best glide, choose a field, check cause, restart attempt, mayday call, then secure the aircraft.", "Learn the checklists for engine fire, electrical failure and radio failure from the aircraft handbook.", "Practise simulated engine failures at altitude and in the circuit, with your instructor, down to a go-around height.", "Plan a precautionary landing, choosing a field and flying the overhead join, and learn the signs of a good field."],
+      "drills": ["Fly 6 simulated engine failures from different altitudes and pick a field in under 20 seconds.", "Recite the engine failure and fire checklists aloud on the ground 10 times.", "Do 3 simulated forced landings, descending to 500 feet before the go-around."],
+      "mastery": "You can recite emergency checklists from memory, pick a landing field within 30 seconds and set up a safe approach during a simulated failure.",
+      "mistakes": ["Wasting height trying to restart before choosing a field.", "Stretching the glide to reach a runway that is too far.", "Forgetting to fly the aircraft while dealing with the problem."]
+    },
+    {
+      "id": "first-solo", "name": "First Solo", "tier": 3, "requires": ["emergency-procedures"], "hours": 4,
+      "summary": "The moment your instructor steps out and you take the aircraft around the circuit alone, a milestone you will remember forever.",
+      "steps": ["Complete the pre-solo checks with your instructor: consistent circuits, handling of go-arounds, emergency drills and crosswind limits.", "Sit the pre-solo exam on air law, local procedures and aircraft limits, and pass the required mark.", "Fly three circuits alone, calling every leg on the radio, with weather inside your personal limits and a clear plan to go around.", "Log the flight and debrief with your instructor, noting what changed when the seat next to you was empty."],
+      "drills": ["Fly 10 circuits in the days before solo and note the best three landings.", "Brief your own go-around decision point out loud before each circuit.", "Review the local circuit and noise abatement rules and write them on your kneeboard."],
+      "mastery": "You complete a first solo circuit session safely, with a normal landing and logged hours, and your instructor signs your logbook.",
+      "mistakes": ["Flying solo when the wind or visibility is outside your own limits.", "Rushing the circuit because you are nervous.", "Forgetting that the aircraft climbs faster and floats more without an instructor's weight."]
+    },
+    {
+      "id": "navigation-and-flight-planning", "name": "Navigation and Flight Planning", "tier": 3, "requires": ["first-solo", "radio-and-phraseology"], "hours": 15,
+      "summary": "Plan and fly a cross-country route using maps, headings, time and fuel, and keep track of where you are at every moment.",
+      "steps": ["Learn to plot a route on a chart, measure track and distance, and calculate heading, ground speed, time and fuel from the wind.", "Check weather, NOTAMs, airspace, alternates and fuel reserves before every flight, and write a complete nav log.", "Fly using pilotage and dead reckoning, ticking off landmarks and checking time, heading and fuel at each waypoint.", "Practise diversions and lost procedures, using the five Cs: confess, climb, communicate, comply, conserve."],
+      "drills": ["Plan 5 routes of 50 to 100 nautical miles and compare your times with an app.", "Fly one cross-country leg and record the actual time at each waypoint against plan.", "Work 10 wind triangle problems with a flight computer or whizz wheel."],
+      "mastery": "You can plan a complete cross-country flight, and fly it with your estimated times within 3 minutes and fuel within the plan.",
+      "mistakes": ["Relying on GPS only and not tracking position by chart.", "Planning with zero fuel reserve or no alternate.", "Ignoring the forecast wind at altitude."]
+    },
+    {
+      "id": "solo-cross-country", "name": "Solo Cross-Country and Airspace", "tier": 3, "requires": ["navigation-and-flight-planning"], "hours": 10,
+      "summary": "Fly a longer route alone, landing at other airfields and coping with different radios, runways and airspace.",
+      "steps": ["Plan a solo cross-country with at least two landings at other airfields, filing a flight plan or telling someone your route.", "Phone ahead for prior permission, and brief the circuit, runway and procedures at each destination.", "Fly the route, managing time, fuel, weather and radio calls, with a clear decision point to divert or turn back.", "Debrief afterwards: compare your plan with the flight and write down at least 3 lessons."],
+      "drills": ["Fly 2 solo cross-country flights of 60 nautical miles with one landing away each.", "Practise 3 different airfield joins at unfamiliar fields.", "Brief and use a personal minimum weather card on each flight."],
+      "mastery": "You complete a solo cross-country with at least two landings away, logging accurate times and fuel with no diversion errors.",
+      "mistakes": ["Pressing on in worsening weather to make the destination.", "Not confirming runway in use before the join.", "Letting fuel go below your planned reserve."]
+    },
+    {
+      "id": "instrument-and-night-skills", "name": "Basic Instrument and Advanced Handling", "tier": 4, "requires": ["solo-cross-country"], "hours": 20,
+      "summary": "Fly by reference to instruments alone for short periods, and handle steep turns, unusual attitudes and degraded conditions with control.",
+      "steps": ["Fly under a hood with an instructor, holding straight and level, climbs, descents and turns using only the instruments.", "Practise unusual attitude recovery, steep turns at 45 degrees bank and spiral dive recovery.", "Learn to use radio navigation aids, such as VOR or GPS, and to fly a simple instrument approach.", "Understand what to do if you enter cloud by accident: pitch, power, 180 degree turn, and call for help."],
+      "drills": ["Fly 5 hooded legs of 10 minutes each, holding altitude within 100 feet.", "Perform 10 unusual attitude recoveries with eyes closed during setup.", "Fly 6 steep turns within 100 feet of altitude and 10 knots of speed."],
+      "mastery": "You can fly 10 minutes of instrument flight within 100 feet and 10 degrees, and recover from unusual attitudes without exceeding limits.",
+      "mistakes": ["Trusting the sensations of your inner ear over your instruments.", "Skipping the scan and fixating on a single gauge.", "Continuing visual flight into worsening cloud."]
+    },
+    {
+      "id": "skills-test", "name": "Skills Test and Licence", "tier": 4, "requires": ["solo-cross-country", "emergency-procedures"], "hours": 10,
+      "summary": "Pass the final practical test with an examiner and earn your licence, showing the full range of skills you have built.",
+      "steps": ["Complete all required hours and exams, and get a recommendation from your instructor and a mock test with another instructor.", "Review the test standards and make a list of every manoeuvre, tolerance and oral question you may face.", "On the day, prepare the route, weather and paperwork carefully, and brief the examiner on your plan.", "Fly each manoeuvre to the standard, talk through your decisions and be ready to say when you are unsure."],
+      "drills": ["Fly 3 full mock test flights with a second instructor and score yourself on each tolerance.", "Practise the oral exam with a friend asking 30 random questions, until answers are crisp.", "Plan a test route from scratch in under 45 minutes."],
+      "mastery": "You pass the licence skills test and hold your private pilot licence with the required hours and ratings.",
+      "mistakes": ["Taking the test without a mock check ride.", "Staying silent instead of explaining your decisions to the examiner.", "Letting a minor mistake early in the test upset the rest of the flight."]
+    },
+    {
+      "id": "advanced-ratings-and-mentoring", "name": "Advanced Ratings and Passing It On", "tier": 5, "requires": ["skills-test", "instrument-and-night-skills"], "hours": 60,
+      "summary": "Grow beyond the first licence by adding ratings such as night, instrument, tailwheel or aerobatics, and help others begin their own journey.",
+      "steps": ["Choose a rating that fits your goal: night, instrument, multi-engine, tailwheel, mountain, aerobatic or seaplane, and talk to a specialist instructor.", "Build hours with purpose, setting a yearly plan that keeps you current and covers different airfields and conditions.", "Join a flying club or safety group, attend safety seminars and share lessons from your own flights.", "Mentor a student pilot with ground school help, mock radio calls or sitting in on a debrief."],
+      "drills": ["Fly 12 hours a year on varied missions to stay current, tracking each one in your logbook.", "Complete a flight review with an instructor every year and write down 3 lessons.", "Give one talk of 20 minutes at your club on a safety topic."],
+      "mastery": "You hold at least one further rating or endorsement, fly regularly within currency, and have supported a student toward their first solo.",
+      "mistakes": ["Letting your currency lapse and flying rusty.", "Adding a rating without enough hours to use it safely.", "Becoming complacent after the licence and skipping briefings."]
+    }
+  ]
+}
