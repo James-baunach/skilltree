@@ -1,0 +1,101 @@
+{
+  "hobby": "goat-keeping",
+  "nodes": [
+    {
+      "id": "goat-breeds-and-planning", "name": "Breeds, Laws and Planning", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Decide what you want from goats, check local rules and choose a breed that fits your land and goals.",
+      "steps": ["Compare dairy breeds like Nubian and Saanen, meat breeds like Boer, fiber breeds like Angora and pet breeds like Pygmy.", "Check zoning, fencing rules and any premises ID or movement requirements for goats where you live.", "Plan at least 2 goats, because they are herd animals, and allow about 200 square feet of outdoor space per goat.", "Find a vet who treats goats and a nearby experienced keeper for advice."],
+      "drills": ["Write a plan listing breed, number of goats, space, budget for the first year and your vet's name.", "Visit two goat farms and ask each how they handle winter, kidding and parasite control."],
+      "mastery": "You can explain why you picked your breed and numbers and show a one-year budget with feed, vet and fencing.",
+      "mistakes": ["Buying one goat that will cry from loneliness.", "Not checking local zoning or livestock rules first.", "Buying a breed that does not match your goals."]
+    },
+    {
+      "id": "goat-fencing-shelter", "name": "Fencing and Shelter", "tier": 1, "requires": ["goat-breeds-and-planning"], "hours": 15,
+      "summary": "Build strong fencing and a dry, draft-free shelter, because goats escape through almost any weakness.",
+      "steps": ["Use woven wire or cattle panels at least 1.2 meters high with strong posts, or electric netting as an added deterrent.", "Provide a shelter with a dry floor, good ventilation but no drafts, and about 15 square feet per goat.", "Add raised platforms to climb on, as goats love to climb and need an outlet.", "Remove anything toxic from their reach, such as rhododendron, azalea, wild cherry and cut-yew."],
+      "drills": ["Walk the fence line and check each post, wire and gate every week for a month.", "Test the shelter for drafts on a windy day and fix any gaps you find."],
+      "mastery": "Your goats stay inside the fence for 3 months with no escapes and the shelter stays dry through heavy rain.",
+      "mistakes": ["Using a low or loose fence that goats climb or squeeze through.", "Making the shelter airtight, causing pneumonia.", "Leaving toxic plants within reach."]
+    },
+    {
+      "id": "goat-feeding", "name": "Feeding and Minerals", "tier": 2, "requires": ["goat-breeds-and-planning", "goat-fencing-shelter"], "hours": 15,
+      "summary": "Feed goats as browsers with quality hay, forage and loose minerals, and avoid the mistakes that cause bloat and urinary stones.",
+      "steps": ["Offer good grass or alfalfa hay as the base, and add browse such as brambles, willow and hedge prunings.", "Provide a loose goat-specific mineral with copper, which sheep minerals lack, and access to clean water.", "Limit grain, especially to wethers and bucks, because too much causes bloat and urinary calculi.", "Change feeds slowly over 7 to 10 days, and never feed lawn clippings or moldy hay."],
+      "drills": ["Keep a weekly feed log for 8 weeks, measuring hay in kilograms and minerals per goat.", "Condition-score each goat monthly by feeling over the spine and ribs."],
+      "mastery": "Your goats hold a body condition score of 2.5 to 3.5 for 3 months on a steady, balanced diet with no digestive upsets.",
+      "mistakes": ["Feeding too much grain and risking bloat.", "Using sheep minerals that poison goats with copper.", "Changing feed suddenly."]
+    },
+    {
+      "id": "goat-health-basics", "name": "Routine Health Care", "tier": 2, "requires": ["goat-feeding"], "hours": 20,
+      "summary": "Handle vaccinations, hoof trimming, FAMACHA parasite checks and daily health monitoring.",
+      "steps": ["Learn healthy signs: bright eyes, active chewing, normal temperature of about 39 degrees and firm pellets.", "Vaccinate for CD&T on your vet's schedule and learn to give subcutaneous injections.", "Trim hooves every 6 to 8 weeks with hoof shears, trimming flat to the sole without cutting the quick.", "Check eye membranes with the FAMACHA chart and run fecal egg counts before deworming."],
+      "drills": ["Trim all four hooves on each goat every 6 weeks and compare before and after photos.", "Check each goat's eyelid color and temperature weekly and log the results."],
+      "mastery": "You trim hooves, check FAMACHA scores and give an injection correctly while a vet or mentor watches.",
+      "mistakes": ["Deworming on a calendar and building resistance.", "Trimming too deep and causing bleeding.", "Skipping the daily health glance."]
+    },
+    {
+      "id": "goat-handling-behavior", "name": "Handling and Behavior", "tier": 2, "requires": ["goat-breeds-and-planning"], "hours": 10,
+      "summary": "Handle goats calmly, understand herd behavior and train them to lead, stand and accept care.",
+      "steps": ["Approach calmly from the side, speak softly and use treats to build trust.", "Train goats to lead on a collar, stand on a milking stand and load into a trailer.", "Learn herd dynamics: butting for rank, bonding and signs of bullying or illness.", "Learn to restrain a goat safely by supporting its chest and hips, and avoid grabbing horns."],
+      "drills": ["Lead each goat on a collar for 5 minutes a day for 2 weeks.", "Practice a stand-still on a stand for 5 minutes with each goat, 10 sessions."],
+      "mastery": "You can catch, lead and hold every goat in your herd calmly for a 5 minute task.",
+      "mistakes": ["Handling goats by the horns.", "Chasing goats instead of using treats.", "Ignoring bullying that leaves one goat injured."]
+    },
+    {
+      "id": "pasture-and-parasite-management", "name": "Pasture and Parasite Management", "tier": 3, "requires": ["goat-health-basics", "goat-feeding"], "hours": 25,
+      "summary": "Rotate grazing and use targeted deworming to control worms while preserving the drugs that still work.",
+      "steps": ["Divide pasture into paddocks and move goats before they graze below 10 centimeters.", "Rest each paddock for at least 30 to 60 days, longer in wet weather, to break the parasite cycle.", "Use FAMACHA, body condition and fecal egg counts to decide which goats to treat.", "Cull or rehome chronically wormy animals and select resilient breeders."],
+      "drills": ["Create a 4-paddock rotation plan and move goats every 7 days for a month.", "Run fecal egg counts on each goat before and after a deworming and log the drop."],
+      "mastery": "You keep fecal egg counts under control for a full grazing season while dosing fewer than a third of your goats.",
+      "mistakes": ["Overgrazing so goats eat larvae near the soil.", "Deworming every goat on a schedule.", "Underdosing, which speeds up resistance."]
+    },
+    {
+      "id": "goat-emergencies", "name": "Emergencies and First Aid", "tier": 3, "requires": ["goat-health-basics"], "hours": 15,
+      "summary": "Recognize and act fast on bloat, urinary blockage, goat polio and injuries before the vet arrives.",
+      "steps": ["Learn the signs of bloat: a swollen left flank, grinding teeth and distress, and give anti-bloat treatment as your vet advises.", "Spot urinary blockage in bucks and wethers by straining, crying and dribbling, and call the vet immediately.", "Keep a kit with a thermometer, electrolytes, probiotics, vet wrap, B vitamins and your vet's number.", "Take a goat's temperature, check rumen sounds and gum color so you can report them clearly by phone."],
+      "drills": ["Take each goat's temperature and listen for rumen sounds weekly for a month.", "Practice wrapping a mock leg wound with vet wrap and tape in under 3 minutes, 5 times."],
+      "mastery": "You can describe your response to bloat, urinary blockage and a deep wound, and your kit is stocked and in date.",
+      "mistakes": ["Waiting a day to see if a blocked wether improves.", "Giving drugs by guesswork with no vet advice.", "Keeping an out-of-date emergency kit."]
+    },
+    {
+      "id": "goat-brush-clearing", "name": "Browsing and Land Clearing", "tier": 2, "requires": ["goat-fencing-shelter", "goat-feeding"], "hours": 12,
+      "summary": "Use goats to clear brush and invasive plants with portable fencing, while protecting them from poisonous plants.",
+      "steps": ["Survey the site for toxic plants such as rhododendron, oleander and yew before the goats arrive.", "Use electric netting to cordon a small area and move goats every few days to avoid overgrazing.", "Provide water, shade and mineral at the work site every day, and check goats each morning.", "Supplement with hay if browse is thin, since clearing alone does not meet their nutrition."],
+      "drills": ["Clear a 100 square meter plot with 3 goats and record the days required.", "Set up and move electric netting 5 times in a session until it takes under 15 minutes."],
+      "mastery": "You clear a defined brush plot with your goats in a set time, with no escapes and no goats showing poisoning signs.",
+      "mistakes": ["Turning goats onto land without a plant check.", "Leaving them without water in a remote clearing.", "Using fencing that is not electrified or tensioned."]
+    },
+    {
+      "id": "milking", "name": "Milking and Dairy Handling", "tier": 3, "requires": ["goat-handling-behavior", "goat-health-basics"], "hours": 40,
+      "summary": "Milk does cleanly twice a day, and handle fresh milk safely so it tastes good and keeps.",
+      "steps": ["Use a stand and a clean routine: wash the udder, strip the first squirts and use clean teat dip.", "Learn the closed-fist milking motion, pinching the top first so milk does not flow back up.", "Strain and chill the milk quickly in a clean steel or glass container.", "Check for mastitis with a California Mastitis Test and keep the milking area and equipment sanitized."],
+      "drills": ["Milk a doe twice daily for 14 days, tracking yield and cleanliness each time.", "Run a CMT on each half of the udder weekly and note any changes."],
+      "mastery": "You milk a doe out cleanly in under 10 minutes, with no mastitis and milk that chills below 4 degrees within an hour.",
+      "mistakes": ["Skipping udder cleaning and spreading bacteria.", "Pulling instead of squeezing the teat.", "Not chilling the milk fast enough."]
+    },
+    {
+      "id": "breeding-and-kidding", "name": "Breeding and Kidding", "tier": 4, "requires": ["milking", "pasture-and-parasite-management"], "hours": 50,
+      "summary": "Plan breedings, manage pregnancy and assist kidding safely, and care for newborn kids.",
+      "steps": ["Breed does at 7 to 10 months when large enough, using a healthy, tested buck or artificial insemination.", "Provide extra feed and minerals in late pregnancy, vaccinate with CD&T 4 weeks before kidding and prepare a kidding kit.", "Know the signs of labor, normal presentation of two front hooves and a nose, and when to call a vet.", "Dip navels in iodine, make sure kids nurse colostrum within hours and monitor warmth and weight."],
+      "drills": ["Make a kidding kit with towels, iodine, gloves, lubricant and a heat lamp, and check it monthly.", "Rehearse a malpresentation scenario with a mentor, talking through each step."],
+      "mastery": "You manage a kidding season with healthy kids, bonded does and a written plan for every complication.",
+      "mistakes": ["Breeding young, underfed does.", "Pulling kids too early or too forcefully.", "Failing to ensure colostrum within a few hours."]
+    },
+    {
+      "id": "goat-products", "name": "Dairy and Fiber Products", "tier": 4, "requires": ["milking", "goat-health-basics"], "hours": 40,
+      "summary": "Turn milk, fiber and meat into cheese, soap and other products safely and legally.",
+      "steps": ["Learn the legal rules for selling raw milk, cheese, soap and meat in your area.", "Make fresh chevre, yogurt and a simple pressed cheese, using clean tools and pasteurization when needed.", "Make cold-process goat milk soap, wearing gloves and goggles when handling lye.", "Handle fiber animals' shearing or combing, and arrange humane slaughter through licensed processors."],
+      "drills": ["Make 3 batches of chevre and note the yield and texture of each.", "Make a small batch of cold-process goat milk soap and test its pH after 4 weeks of curing."],
+      "mastery": "You produce a cheese, a soap and a clean milk supply to your local legal standard and can document the process for each.",
+      "mistakes": ["Selling milk or meat without checking the law.", "Handling lye without eye protection.", "Using unclean equipment for cheese."]
+    },
+    {
+      "id": "herd-management-and-mentoring", "name": "Herd Management and Mentoring", "tier": 5, "requires": ["breeding-and-kidding", "goat-products"], "hours": 100,
+      "summary": "Run a productive herd, keep records, improve genetics and help other new keepers succeed.",
+      "steps": ["Keep detailed records of milk yields, kidding, weights, treatments and pedigrees for each animal.", "Select breeders for production, hardiness and parasite resilience and register animals with a breed association.", "Show goats or join milk testing programs such as DHIR to benchmark your herd.", "Mentor new keepers through fencing, feeding, health and kidding, and lead a local goat club or workshop."],
+      "drills": ["Review one year of records and set 3 measurable goals for next year.", "Host a farm visit for 4 beginners, covering fencing, hoof trimming and health checks."],
+      "mastery": "You have improved your herd's performance over 2 seasons using records, and have taught at least 3 new keepers.",
+      "mistakes": ["Keeping animals with no records or purpose.", "Overstocking and breeding for quantity.", "Giving advice outside your experience without a vet."]
+    }
+  ]
+}

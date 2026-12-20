@@ -1,0 +1,101 @@
+{
+  "hobby": "flintknapping",
+  "nodes": [
+    {
+      "id": "knap-safety-setup", "name": "Safety and Workspace Setup", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Set up a workspace that protects your eyes, lungs and hands from razor-sharp flakes and fine silica dust.",
+      "steps": ["Wear safety glasses or a face shield every time you strike stone, as flakes can travel several metres.", "Work over a tarp or a heavy cloth so you can collect and dispose of waste flakes safely.", "Wear a dust mask when working dry stone and consider working outdoors or damp to reduce silica dust.", "Keep a first aid kit and a small brush nearby, and never brush flakes away with your bare hand."],
+      "drills": ["Set up your workspace and check every item on a written safety checklist before each session for 5 sessions.", "Sweep and bag every flake from a 20 minute session and dispose of it in a sealed container."],
+      "mastery": "You can set up a complete safe station in under 5 minutes and never knap without eye protection and a collection tarp.",
+      "mistakes": ["Skipping eye protection because it is only a short session.", "Leaving loose flakes on the floor where pets or children can step on them.", "Breathing fine dust in an enclosed room."]
+    },
+    {
+      "id": "knap-stone-tools", "name": "Stone, Hammerstones and Pads", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand which stones fracture conchoidally and choose the right hammerstones, antler and leather pads for each task.",
+      "steps": ["Learn the idea of conchoidal fracture, where glassy stone breaks with smooth curved surfaces and sharp edges.", "Compare flint, chert, obsidian, jasper and glass bottle bases for hardness, grain and workability.", "Select a round quartzite or granite hammerstone that fits comfortably in your fist.", "Cut a leather pad to cover your thigh or palm, and prepare a copper-tipped or antler tool for later pressure flaking."],
+      "drills": ["Break 5 pieces of bottle glass or cheap practice stone with a hammerstone and note which angles produce long flakes.", "Sort 20 flakes by size and examine each one for platform, bulb of percussion and edge."],
+      "mastery": "You can name three flintknapping materials, explain conchoidal fracture and select a hammerstone and pad that suit a given task.",
+      "mistakes": ["Using river rocks that shatter or contain water and may explode.", "Choosing a hammerstone that is too heavy for the stone.", "Starting on expensive obsidian before learning on cheap material."]
+    },
+    {
+      "id": "knap-platforms-angles", "name": "Platforms, Angles and the Flake Anatomy", "tier": 1, "requires": ["knap-safety-setup", "knap-stone-tools"], "hours": 6,
+      "summary": "Learn the three things that control every flake: where you strike, the angle of the edge and how much force you give.",
+      "steps": ["Identify the striking platform, a flat surface where the edge meets the face at less than 90 degrees.", "Practise striking a thick cobble with a hammerstone, hitting about 5 to 10 mm in from the edge.", "Observe how a flake carries a bulb of percussion on its ventral face and a ripple pattern.", "Strike with a follow-through, directing the blow slightly past the core instead of stopping at the surface."],
+      "drills": ["Remove 20 flakes from a practice nodule, aiming each flake to travel at least 4 cm across the surface.", "Test platform angles by striking from 60, 70 and 80 degree edges and record which gives the longest flakes."],
+      "mastery": "You can remove a flake that travels at least a third of the way across a cobble in 7 out of 10 strikes.",
+      "mistakes": ["Striking too close to the edge, which crumbles the platform.", "Hitting with a stiff arm instead of using the swing from your elbow.", "Using a platform angle greater than 90 degrees, which will not release a flake."]
+    },
+    {
+      "id": "knap-percussion-thinning", "name": "Percussion Flaking and Edging", "tier": 2, "requires": ["knap-platforms-angles"], "hours": 12,
+      "summary": "Use a hammerstone to turn a rough cobble into a thin, centred biface blank ready for refining.",
+      "steps": ["Edge the cobble by removing flakes alternately from one face and then the other, creating a sinuous edge.", "Isolate platforms by rubbing the edge with an abrader stone to strengthen them before striking.", "Aim for flakes that cross the centreline of the piece to thin it without leaving a thick hump.", "Check the blank's width to thickness ratio, targeting about 3 to 1 or better before moving on."],
+      "drills": ["Make 5 biface blanks from cheap stone or glass, each with a width to thickness ratio of at least 2.5 to 1.", "Repeat the edging and abrading sequence for 30 minutes each session for 4 sessions."],
+      "mastery": "You can produce a lenticular blank 10 cm long with a 3 to 1 width to thickness ratio and a centred edge in under 45 minutes.",
+      "mistakes": ["Skipping edge abrasion so the platform crushes.", "Removing flakes from only one side, creating a lopsided piece.", "Hammering harder when a strike fails instead of adjusting the angle."]
+    },
+    {
+      "id": "knap-antler-billet", "name": "Antler Billet Technique", "tier": 2, "requires": ["knap-percussion-thinning"], "hours": 14,
+      "summary": "Switch to a softer billet of antler or copper to remove long thin flakes that hammerstones cannot.",
+      "steps": ["Choose a dense antler billet or copper-tipped tool and hold it loosely so the swing, not the grip, does the work.", "Strike the prepared platform at a glancing angle so the billet brushes off the edge rather than stopping.", "Set up each strike with a small amount of platform preparation by grinding the edge with a stone.", "Alternate sides, using the ridge left by the previous flake to guide the next one."],
+      "drills": ["Thin a blank with 20 billet flakes and measure the thickness before and after, aiming for a drop of at least 30 percent.", "Practise 50 platform preparations and strikes in a session, keeping a log of successes and hinge fractures."],
+      "mastery": "You can thin a blank using a billet until it is under 1 cm thick at the centre without breaking it in 3 out of 5 attempts.",
+      "mistakes": ["Gripping the billet too tightly and losing the swing.", "Hitting straight down instead of with a glancing blow.", "Pushing through a hinge fracture instead of correcting it from the opposite side."]
+    },
+    {
+      "id": "knap-hafting-use", "name": "Hafting and Testing Tools", "tier": 3, "requires": ["knap-antler-billet"], "hours": 10,
+      "summary": "Mount your points and blades on shafts and handles, then test how they cut so you learn what good design means.",
+      "steps": ["Split a straight shaft or handle and fit the stone into the slot, checking the base sits flat.", "Bind it with wet sinew or strong cord and seal it with pine pitch glue warmed gently over a flame.", "Test a flake knife by cutting rope, cardboard and meat to see how long the edge stays sharp.", "Wear leather gloves and eye protection while testing, and always cut away from your body."],
+      "drills": ["Haft 3 flake blades onto handles and cut 10 metres of rope with each, noting edge wear.", "Compare a stone blade and a steel blade on 5 identical cutting tasks and note the differences."],
+      "mastery": "You can haft a point or blade so it survives 20 firm cuts or shots without loosening, and explain what you would change.",
+      "mistakes": ["Using dry sinew that does not tighten properly as it dries.", "Overheating the pitch glue until it burns.", "Testing a blade with bare hands."]
+    },
+    {
+      "id": "knap-pressure-flaking", "name": "Pressure Flaking", "tier": 3, "requires": ["knap-antler-billet"], "hours": 20,
+      "summary": "Press a copper or antler tip against the edge to detach small, controlled flakes that shape and sharpen the point.",
+      "steps": ["Hold the piece on a leather pad in your palm, protecting your hand with a thick pad or a glove.", "Place the tip on a prepared edge and press inward and down with a smooth, firm increasing force.", "Remove flakes across the face to create a diamond or lenticular cross-section with a sharp edge.", "Work from the base toward the tip in a sequence, alternating faces, for a symmetrical outline."],
+      "drills": ["Pressure flake 30 edge flakes on a spare blank, aiming for each flake to run past the centre line.", "Complete 5 edge sharpening passes on a blade and cut a sheet of paper to test the edge."],
+      "mastery": "You can finish a symmetrical dart or arrow point of 5 cm with continuous flaking on both faces in under 60 minutes.",
+      "mistakes": ["Pressing straight down instead of in and down, which crushes the edge.", "Flaking without a thick leather pad and cutting your palm.", "Continuing to thin an edge that has become too steep."]
+    },
+    {
+      "id": "knap-arrowhead", "name": "Finished Arrowhead with Notches", "tier": 3, "requires": ["knap-pressure-flaking"], "hours": 25,
+      "summary": "Produce a complete, symmetrical arrowhead with side notches, a flat base and a sharp, well-shaped tip.",
+      "steps": ["Select a thin, well-centred blank and mark the notch locations about 1 cm up from the base with a pencil.", "Notch with a pressure tool, rocking and pressing small flakes from each side until the notch is deep enough for sinew.", "Shape the base so it is straight or slightly concave to sit squarely in the shaft.", "Refine the tip and edges with fine pressure flaking and check the symmetry with a ruler."],
+      "drills": ["Make 5 notched points in a row and compare the symmetry of each against your best, aiming for within 2 mm.", "Complete 3 notches on spare blanks in under 10 minutes each without breaking the base."],
+      "mastery": "You can complete a 4 cm side-notched arrowhead from a flake blank in under 90 minutes, with symmetry within 2 mm and no remaining cortex.",
+      "mistakes": ["Breaking the base while notching from the wrong angle.", "Making the notches too deep and weakening the tang.", "Leaving one side much thicker than the other."]
+    },
+    {
+      "id": "knap-obsidian-blades", "name": "Obsidian and Prismatic Blades", "tier": 4, "requires": ["knap-arrowhead"], "hours": 35,
+      "summary": "Work glassy obsidian and strike long parallel-sided blades from a prepared core, a skill used by ancient cultures worldwide.",
+      "steps": ["Prepare an obsidian core by shaping a flat striking platform and a ridge down one face.", "Remove blades by striking along the ridge with a copper-tipped punch or a billet at a consistent angle.", "Handle obsidian with extra care, as its edges can be sharper than a surgical scalpel, and use leather or cut-resistant gloves.", "Maintain the core's shape after each blade so the next one runs parallel to the last."],
+      "drills": ["Strike 10 blades from a prepared core, each at least 3 times as long as it is wide.", "Practise holding and dressing the core with 30 minutes of platform preparation work each session."],
+      "mastery": "You can strike at least 5 parallel-sided blades of 8 cm or longer from a single prepared obsidian core.",
+      "mistakes": ["Handling fresh obsidian flakes without gloves.", "Letting the ridge wander so blades twist off sideways.", "Using too much force and shattering the core."]
+    },
+    {
+      "id": "knap-heat-treat", "name": "Heat Treating Stone", "tier": 4, "requires": ["knap-arrowhead"], "hours": 25,
+      "summary": "Slowly heat suitable chert and flint to improve their flaking quality, a technique used for thousands of years.",
+      "steps": ["Choose stone known to respond to heat, such as many cherts, and check it for cracks or internal water pockets first.", "Bury the pieces in sand in a fire pit or an electric kiln and raise the heat slowly, around 100 to 150 degrees per hour.", "Hold at the peak temperature, often 250 to 350 degrees Celsius, for several hours and then cool slowly for 12 hours or more.", "Test a piece by flaking it: heat-treated stone has a waxy lustre and flakes more easily."],
+      "drills": ["Heat treat 3 batches of small test pieces at different peak temperatures and compare their flaking quality with an untreated control.", "Log temperature, hold time and cooling rate for each batch in a notebook."],
+      "mastery": "You can reliably heat treat a batch of chert so that at least 8 out of 10 pieces show improved lustre and flaking without cracks or potlids.",
+      "mistakes": ["Heating too quickly, which causes the stone to explode.", "Heating wet stone, and not drying it first.", "Standing too close or without eye protection when opening the fire."]
+    },
+    {
+      "id": "knap-large-bifaces", "name": "Large Bifaces and Replication", "tier": 4, "requires": ["knap-obsidian-blades", "knap-arrowhead"], "hours": 40,
+      "summary": "Replicate archaeological types such as Clovis, Folsom or Solutrean points, with careful thinning and fluting or outre passe flaking.",
+      "steps": ["Study published drawings and photographs of a point type, noting its length, width, thickness and flaking pattern.", "Select a large, flawless piece of stone and plan the thinning sequence before you strike.", "Thin the biface with billet strikes to a width to thickness ratio of 4 to 1 or better.", "Finish the point with pressure flaking and, if replicating a fluted type, remove the flute with a prepared platform."],
+      "drills": ["Replicate one archaeological point type per month for 4 months and photograph each next to a reference image.", "Measure your finished piece against the original dimensions, aiming to be within 5 percent."],
+      "mastery": "You can replicate a published point type to within 5 percent of the original dimensions, with matching flake scar pattern.",
+      "mistakes": ["Rushing the thinning stage and leaving a thick centre that cannot be fixed.", "Copying a shape without understanding the flaking sequence behind it.", "Using a weak or flawed block that fails mid-project."]
+    },
+    {
+      "id": "knap-teach-demonstrate", "name": "Teaching and Demonstration", "tier": 5, "requires": ["knap-large-bifaces", "knap-heat-treat"], "hours": 50,
+      "summary": "Share your craft with others through safe demonstrations, workshops and collaboration with museums or archaeologists.",
+      "steps": ["Develop a safety-first workshop plan with eye protection, gloves, tarps and a clear cleanup procedure for every participant.", "Prepare a hands-on lesson, such as making a flake knife from glass, that a beginner can finish in 60 minutes.", "Contact a local museum, historical society or archaeology programme about giving a demonstration or consulting on replicas.", "Join a knap-in event to learn from experienced makers and exchange material and techniques."],
+      "drills": ["Teach a group of 6 beginners a 90-minute safe flaking lesson and gather written feedback on safety and clarity.", "Prepare a display of 5 pieces showing each stage from raw cobble to finished point, with a card explaining each step."],
+      "mastery": "You can run a complete beginners' workshop for at least 6 people with no injuries and every participant leaving with a usable flake tool.",
+      "mistakes": ["Letting participants work without eye protection.", "Selling replicas as genuine artefacts, which is illegal in many places.", "Collecting stone from protected sites or without landowner permission."]
+    }
+  ]
+}

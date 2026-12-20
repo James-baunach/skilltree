@@ -1,0 +1,109 @@
+{
+  "hobby": "celestial-navigation",
+  "nodes": [
+    {
+      "id": "coordinates-and-the-celestial-sphere", "name": "Coordinates and the Celestial Sphere", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Understand latitude, longitude and the celestial sphere, the model that turns a star's position in the sky into a line on a chart.",
+      "steps": ["Learn latitude and longitude, with one degree equal to 60 nautical miles and one minute of latitude equal to one nautical mile.", "Picture the celestial sphere: celestial equator, declination, Greenwich Hour Angle and sidereal hour angle.", "Understand the geographic position, the point on Earth directly below a body at a given moment.", "Convert degrees, minutes and decimal minutes by hand until it feels automatic."],
+      "drills": ["Plot 10 positions on a chart from given latitude and longitude, to the nearest tenth of a minute.", "Convert 20 angles between degrees-minutes and decimal degrees without a calculator."],
+      "mastery": "You explain the geographic position of a star and plot any latitude and longitude on a chart within one mile.",
+      "mistakes": ["Confusing minutes of arc with minutes of time.", "Treating longitude minutes as a fixed distance.", "Mixing up declination with latitude."]
+    },
+    {
+      "id": "time-and-the-almanac", "name": "Time and the Nautical Almanac", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Celestial position depends on exact time. Learn UTC, watch error and how to look up bodies in the Nautical Almanac.",
+      "steps": ["Set a reliable watch to UTC and record its error against a time signal such as WWV or a GPS clock.", "Understand that 4 seconds of time error equals about one nautical mile of longitude error at the equator.", "Find the daily pages of the Nautical Almanac and pull GHA and declination for the sun, moon, planets and stars.", "Use the increments and corrections tables for minutes and seconds, and the SHA table for stars."],
+      "drills": ["Look up GHA and declination for the sun at 10 different times, checking each twice.", "Check watch error against a time signal each day for a week, and log the rate."],
+      "mastery": "You pull correct GHA and declination values for any body and time in under 3 minutes, with no errors.",
+      "mistakes": ["Working in local time instead of UTC.", "Forgetting to apply watch error.", "Using the wrong day's page near midnight."]
+    },
+    {
+      "id": "using-the-sextant", "name": "Using the Sextant", "tier": 1, "requires": [], "hours": 8,
+      "summary": "The sextant measures the angle between a body and the horizon. Learn to hold, adjust and read it accurately.",
+      "steps": ["Learn the parts: frame, index arm, micrometer drum, index and horizon mirrors, shades and telescope.", "Check and adjust for perpendicularity, side error and index error, recording index error each session.", "Bring the sun down to the horizon, rock the sextant in an arc to find the lowest point and mark the time.", "Always use shades on the sun, and never point an unshaded sextant at it."],
+      "drills": ["Take 20 sun sights from a stable spot and compare their spread.", "Measure index error 5 times in a session and average the result."],
+      "mastery": "Your repeated sun sights from a fixed spot agree within 1 minute of arc, with index error corrected.",
+      "mistakes": ["Looking at the sun without shades.", "Skipping the index error check.", "Holding the sextant tilted rather than vertical."]
+    },
+    {
+      "id": "sight-reduction-with-tables", "name": "Sight Reduction with Tables", "tier": 2, "requires": ["coordinates-and-the-celestial-sphere", "time-and-the-almanac", "using-the-sextant"], "hours": 10,
+      "summary": "Reduce a sextant sight to an intercept and azimuth using standard tables such as HO 229, then draw a line of position.",
+      "steps": ["Correct the sextant altitude, called Hs, for index error, dip, refraction and semi-diameter to find observed altitude, Ho.", "Pick an assumed position so that local hour angle and latitude are whole degrees.", "Enter HO 229 with latitude, declination and LHA to find computed altitude, Hc, and azimuth, Zn.", "Compare Ho to Hc to find the intercept, then plot it toward or away from the body on the plotting sheet."],
+      "drills": ["Reduce 10 practice sun sights from the almanac's worked examples and check each answer.", "Plot 5 lines of position on a plotting sheet and measure each intercept to 0.1 mile."],
+      "mastery": "You reduce a sun sight and plot its line of position in under 10 minutes, ending within 2 miles of the answer key.",
+      "mistakes": ["Adding the dip correction instead of subtracting it.", "Drawing the intercept in the wrong direction.", "Using the wrong sign for declination."]
+    },
+    {
+      "id": "noon-sight-and-latitude", "name": "The Noon Sight and Latitude", "tier": 2, "requires": ["using-the-sextant", "time-and-the-almanac"], "hours": 6,
+      "summary": "The meridian passage of the sun gives latitude with simple arithmetic, a basic method that has fed centuries of voyaging.",
+      "steps": ["Begin taking sun sights about 10 minutes before local apparent noon, and keep following the sun as it climbs.", "Note the maximum altitude, when the sun just stops rising, and record the time of that peak.", "Correct for index error, dip and refraction, then compute zenith distance as 90 degrees minus Ho.", "Add or subtract declination depending on whether you and the sun are on the same side of the equator."],
+      "drills": ["Take a noon sight on 5 consecutive days and compare each latitude to GPS.", "Calculate latitude from 10 worked examples with the sun north and south of you."],
+      "mastery": "Your noon sight latitudes land within 3 nautical miles of the true value on 4 of 5 days.",
+      "mistakes": ["Missing the peak because you started too late.", "Applying declination with the wrong sign.", "Skipping the dip correction."]
+    },
+    {
+      "id": "dead-reckoning-and-plotting", "name": "Dead Reckoning and Plotting", "tier": 2, "requires": ["coordinates-and-the-celestial-sphere"], "hours": 6,
+      "summary": "Dead reckoning gives the position you start from. Track course, speed and time, and plot an estimated position for each sight.",
+      "steps": ["Keep a log with time, course, speed, log reading and notes on wind and current.", "Plot the DR position at each sight time from course and distance run, using dividers and parallel rulers.", "Account for set and drift of current and leeway from wind, adjusting to an estimated position.", "Use the DR position as your assumed position when selecting latitude for sight reduction."],
+      "drills": ["Plot a 24-hour DR track from a sample log and check it against the answer.", "Keep a DR plot during a one-day boat trip and compare it with GPS at three points."],
+      "mastery": "Your DR plot after 24 hours stays within 5 nautical miles of GPS on a typical day trip or exercise.",
+      "mistakes": ["Letting the log lapse during watches.", "Ignoring current.", "Confusing true and magnetic courses."]
+    },
+    {
+      "id": "star-and-planet-identification", "name": "Star and Planet Identification", "tier": 3, "requires": ["sight-reduction-with-tables"], "hours": 8,
+      "summary": "Twilight is the time to get multiple stars at once. Learn the navigational stars and planets and how to find them quickly.",
+      "steps": ["Learn the 57 navigational stars, beginning with a dozen bright ones such as Sirius, Vega, Capella and Arcturus.", "Use a star finder, such as the 2102-D, or a planisphere to preset altitude and azimuth of each target.", "Shoot stars at nautical twilight when both the stars and the horizon are visible, pre-computing the best three.", "Check each pick against the planet positions in the almanac to avoid a bright planet being mistaken for a star."],
+      "drills": ["Identify 15 stars by name on a clear night, then confirm with a star finder.", "Pre-compute altitude and azimuth for three stars before twilight and compare the real sights."],
+      "mastery": "You identify 20 navigational stars by sight and predict their altitude within 1 degree.",
+      "mistakes": ["Picking stars too close in azimuth.", "Starting after the horizon fades.", "Mistaking Venus or Jupiter for a star."]
+    },
+    {
+      "id": "star-fix-and-running-fix", "name": "The Star Fix and Running Fix", "tier": 3, "requires": ["star-and-planet-identification", "dead-reckoning-and-plotting"], "hours": 10,
+      "summary": "Combine several lines of position into a fix. A twilight star fix uses three or four stars, and a running fix advances earlier lines.",
+      "steps": ["Shoot 3 or 4 stars in rapid sequence, noting the time of each and picking widely separated azimuths.", "Reduce each sight and plot the lines of position, then find the point they bound.", "For a sun running fix, advance the morning line of position by the run to cross the noon line.", "Evaluate the cocked hat, the small triangle of the lines, and accept the fix only when it is small."],
+      "drills": ["Take a full twilight fix of 3 stars at least 10 times and compare each to GPS.", "Practice 5 running fixes using morning and noon sun sights."],
+      "mastery": "Your three-star fix falls within 2 nautical miles of GPS on 8 out of 10 attempts.",
+      "mistakes": ["Choosing stars on near-identical bearings.", "Forgetting to advance the earlier line by the run.", "Ignoring a large cocked hat."]
+    },
+    {
+      "id": "moon-and-planet-sights", "name": "Moon and Planet Sights", "tier": 3, "requires": ["sight-reduction-with-tables", "star-and-planet-identification"], "hours": 8,
+      "summary": "The moon and planets add extra bodies to your fix, though they need additional corrections for parallax and phase.",
+      "steps": ["Find the moon's GHA and declination in the almanac, with corrections tabulated for each minute.", "Apply the moon's altitude correction table that includes parallax, refraction and semi-diameter.", "Choose the limb, upper or lower, and take the sight using the shaded horizon mirror.", "Use planet corrections for Venus and Mars, which are tiny, and avoid sights lower than 10 degrees."],
+      "drills": ["Take 10 moon sights over a month at different phases, reducing each one.", "Combine a moon line with a star line for a two-body fix and compare with GPS."],
+      "mastery": "You plot a moon line of position within 2 miles of the true position on 8 of 10 sights.",
+      "mistakes": ["Ignoring the moon's large parallax.", "Choosing the wrong limb in the table.", "Using low-altitude sights near the horizon."]
+    },
+    {
+      "id": "long-distance-passage-navigation", "name": "Long-Distance Passage Navigation", "tier": 4, "requires": ["star-fix-and-running-fix", "moon-and-planet-sights"], "hours": 20,
+      "summary": "Put it all together on a real passage: a rhythm of morning, noon and evening sights and routine plotting for days at sea.",
+      "steps": ["Establish a daily routine: a morning sun line, noon sight for latitude, afternoon line and evening star fix.", "Maintain a navigation log with every sight, correction, DR and current estimate, and cross-check each fix.", "Keep a compact kit with a spare sextant, tables, a spare watch and charts, and protect them from salt.", "Treat celestial as a backup to GPS: compare daily and know the error pattern of your own sights."],
+      "drills": ["Navigate a 3-day coastal passage by celestial only, then compare your final position to GPS.", "Keep a navigation log for 7 consecutive days at sea or on a mock passage."],
+      "mastery": "You complete a multi-day passage, arriving within 5 nautical miles of your planned landfall using celestial only.",
+      "mistakes": ["Letting the watch error drift between sights.", "Failing to keep a log and losing track of the DR.", "Relying on one sight with no cross-check."]
+    },
+    {
+      "id": "sight-reduction-by-calculation", "name": "Sight Reduction by Calculation", "tier": 4, "requires": ["star-fix-and-running-fix"], "hours": 12,
+      "summary": "Use the trigonometric formula and a calculator or tables of logarithms to reduce a sight without books of tables, a vital backup.",
+      "steps": ["Learn the formula: sin Hc equals sin Lat times sin Dec plus cos Lat times cos Dec times cos LHA.", "Calculate azimuth with the matching formula, picking the correct quadrant from LHA and latitude.", "Program or use a scientific calculator, and check the results against HO 229 for a dozen sights.", "Learn the haversine method for use with a plain calculator."],
+      "drills": ["Reduce 15 sights by formula and compare each to the table result.", "Time yourself reducing a star sight, aiming for under 5 minutes."],
+      "mastery": "Your calculated intercepts match HO 229 results within 0.2 miles on 15 test sights.",
+      "mistakes": ["Setting a calculator to radians.", "Using the wrong sign for west longitude.", "Misreading the azimuth quadrant."]
+    },
+    {
+      "id": "teaching-and-certification", "name": "Teaching and Certification", "tier": 5, "requires": ["long-distance-passage-navigation", "sight-reduction-by-calculation"], "hours": 20,
+      "summary": "Teach others, and seek recognised credentials such as a celestial navigation course from a sailing school or a power squadron.",
+      "steps": ["Join an organisation such as the US Power Squadrons or a national navigation institute and take its advanced celestial course.", "Run a workshop for a local sailing club, covering sextant use and a worked noon sight.", "Prepare handouts and worked examples for each topic, and test learners with graded practice sights.", "Offer to serve as navigator for a club or ocean race, and review the logs afterwards."],
+      "drills": ["Teach a 4-hour class on noon sights and check that each student gets latitude within 5 miles.", "Grade 10 sets of student sights and write specific feedback."],
+      "mastery": "You teach a class in which most students obtain a latitude and a fix within the accuracy expected of a beginner.",
+      "mistakes": ["Teaching without any hands-on sextant time.", "Skipping worked examples.", "Assuming learners understand time corrections."]
+    },
+    {
+      "id": "ocean-crossing-and-contingency", "name": "Ocean Crossing and Contingency Navigation", "tier": 5, "requires": ["long-distance-passage-navigation"], "hours": 25,
+      "summary": "Navigate an ocean passage as a primary or backup navigator, ready to fix your position if electronics fail.",
+      "steps": ["Plan a crossing with GPS as primary and celestial as a daily check, writing a position into the log twice a day.", "Prepare a failure plan: paper charts, tables, a spare sextant, and a hand-held compass.", "Drill with the crew a full GPS-out scenario, and navigate for 24 hours using celestial only.", "Debrief afterwards, comparing every celestial fix to GPS and finding patterns in your errors."],
+      "drills": ["Run a 48-hour no-GPS exercise on a coastal passage with a crew member checking you.", "Compile a table of your fix errors over a month, finding your average bias."],
+      "mastery": "You navigate an ocean passage with celestial fixes that average within 3 nautical miles of GPS.",
+      "mistakes": ["Packing only one sextant.", "Trusting electronics with no manual check.", "Not rehearsing the failure plan."]
+    }
+  ]
+}

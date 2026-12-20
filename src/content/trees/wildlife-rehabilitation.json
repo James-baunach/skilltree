@@ -1,0 +1,101 @@
+{
+  "hobby": "wildlife-rehabilitation",
+  "nodes": [
+    {
+      "id": "law-and-ethics", "name": "Law, Licensing and Ethics", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Learn why wild animals are handled only under a permit, and what a rehabber's ethics are: release is the goal, not companionship.",
+      "steps": ["Find out which permits your region requires, and which centres operate legally under them before you offer help.", "Read your centre's volunteer handbook and sign its code of conduct, including confidentiality about patients and finders.", "Learn the core principle: wild animals are held only as long as needed, then released, never kept as pets.", "Study which species are protected, and which are off limits to volunteers such as rabies vector species."],
+      "drills": ["Write a one page summary of your local licensing rules and check it against the centre's coordinator.", "List five situations where you would decline to take an animal and refer the finder elsewhere."],
+      "mastery": "You can explain the permit rules, the release goal and your centre's limits to a member of the public in under two minutes without notes.",
+      "mistakes": ["Taking a wild animal home to help it before contacting a licensed centre.", "Posting patient photos online with locations or finder details.", "Treating a patient as a pet and talking to it or petting it."]
+    },
+    {
+      "id": "biosecurity-hygiene", "name": "Hygiene and Zoonotic Safety", "tier": 1, "requires": ["law-and-ethics"], "hours": 4,
+      "summary": "Protect yourself and the patients by controlling disease: wild animals carry parasites, bacteria and viruses that spread both ways.",
+      "steps": ["Wash hands with soap for 20 seconds before and after every animal, even when you wore gloves.", "Wear dedicated clothes and shoes, and keep clean and dirty zones separate, working from youngest and healthiest to sickest.", "Learn the zoonoses relevant to your region, such as salmonella, ringworm, leptospirosis and rabies, and their symptoms.", "Clean cages with a diluted disinfectant your centre approves, and rinse thoroughly, never mixing chemicals."],
+      "drills": ["Practise a full glove on, glove off and handwash routine 10 times until it is automatic.", "Mix disinfectant to the correct dilution three times and have the supervisor check each batch."],
+      "mastery": "You complete a full shift of cage cleaning following the clean-to-dirty order, with no cross-contamination noted by a supervisor.",
+      "mistakes": ["Eating or drinking in animal areas.", "Using the same towel or bucket for healthy and sick patients.", "Skipping a tetanus update or reporting a bite late."]
+    },
+    {
+      "id": "intake-and-triage", "name": "Intake, Triage and Safe Handling", "tier": 1, "requires": ["law-and-ethics"], "hours": 6,
+      "summary": "Receive a found animal calmly, judge whether it needs help, and restrain it without hurting it or yourself.",
+      "steps": ["Ask the finder structured questions: where, when, injuries, whether pets or cats were involved, and what has already been fed.", "Use gloves, a towel or a box, and approach from behind or above for birds and small mammals, keeping your face away from beaks and teeth.", "Place the patient in a dark, quiet, warm ventilated container and do not offer food or water at first contact.", "Record species, weight, findings and time on the intake form, and note any obvious fractures, bleeding or breathing difficulty."],
+      "drills": ["Role play 5 finder phone calls with a mentor using a short question checklist.", "Practise towel restraint on a stuffed animal 10 times, keeping the head covered and the body supported."],
+      "mastery": "You complete an intake form for a live patient in under 10 minutes, with safe restraint and correct container set up, signed off by a supervisor.",
+      "mistakes": ["Handling a stressed animal longer than needed, which risks shock.", "Giving water or milk to a cold or injured patient.", "Holding a bird's chest so tightly it cannot breathe."]
+    },
+    {
+      "id": "husbandry-basics", "name": "Housing and Daily Husbandry", "tier": 2, "requires": ["biosecurity-hygiene", "intake-and-triage"], "hours": 8,
+      "summary": "Provide caging, heat, quiet and routine so patients recover, while keeping them wild and unstressed.",
+      "steps": ["Set up enclosures to species standards: size, perches or hides, non-slip substrate, and a heat source with a cooler zone to move away.", "Cover cages and keep noise low, avoiding talking, radios and visual contact with people or predators.", "Weigh patients at the same time each day on a gram scale and log intake, droppings and behaviour.", "Clean around the animal quickly, spot cleaning rather than moving it, and replace soiled bedding with soft non-looped material."],
+      "drills": ["Set up and break down 5 different enclosure types from the centre's list.", "Record daily weights and a droppings check for 10 consecutive shifts without missing an entry."],
+      "mastery": "You run a full husbandry round for 6 patients in one shift, with correct housing, heat, logs and no patient unduly disturbed.",
+      "mistakes": ["Using towels with loops that snag claws or toes.", "Overheating a patient with no cooler area.", "Showing patients to visitors or letting them see their handlers."]
+    },
+    {
+      "id": "species-nutrition", "name": "Species Diets and Feeding", "tier": 2, "requires": ["husbandry-basics"], "hours": 8,
+      "summary": "Wild young and adults need exact formulas and foods; the wrong diet causes aspiration, metabolic bone disease and death.",
+      "steps": ["Learn the approved formula and feeding schedule for each common species, such as mammal milk replacer or insectivore bird diets.", "Prepare formula at the right concentration and temperature, testing on your wrist, and discard leftovers after the time limit.", "Feed using the correct tool, such as a syringe, nipple or tweezers, with the head level and never on the back.", "Weigh before and after a feeding, and record the amount to spot poor intake early."],
+      "drills": ["Prepare 5 batches of formula to the exact ratio and have a mentor check the first and last.", "Shadow and then perform 10 supervised feedings, noting posture, speed and any coughing."],
+      "mastery": "You correctly prepare and deliver a full day of feedings for 3 different species, with a supervisor confirming no aspiration signs.",
+      "mistakes": ["Feeding a cold or dehydrated patient before warming and rehydration.", "Using cow's milk or bread as a convenient substitute.", "Feeding too fast, so formula comes out of the nose."]
+    },
+    {
+      "id": "basic-first-aid", "name": "Stabilisation and First Aid", "tier": 2, "requires": ["intake-and-triage"], "hours": 8,
+      "summary": "Under veterinary direction, treat shock, hypothermia, dehydration and minor wounds before a patient can be examined fully.",
+      "steps": ["Warm cold patients gradually using a heating pad on low, set on one side of the container, before any fluids or food.", "Give subcutaneous or oral fluids only as your supervisor or vet directs, in the amount per body weight.", "Control bleeding with gentle pressure and wrap suspected fractures lightly so the limb is immobile, never forcing it straight.", "Recognise open mouth breathing, bleeding from the nose or glassy eyes as emergencies and call the vet immediately."],
+      "drills": ["Practise a figure of eight wing wrap on a model 10 times in under 2 minutes.", "Calculate fluid doses for 5 example patient weights and have them checked by a vet or lead."],
+      "mastery": "You stabilise a mock or real patient with warming, fluids and wrapping in a protocol correct order, with a vet or lead approving the result.",
+      "mistakes": ["Giving fluids to a patient that is too cold.", "Wrapping a wing too tightly and restricting breathing.", "Treating beyond your training instead of calling the vet."]
+    },
+    {
+      "id": "orphan-rearing", "name": "Orphan Rearing and Imprint Prevention", "tier": 3, "requires": ["species-nutrition", "basic-first-aid"], "hours": 12,
+      "summary": "Raise infant birds and mammals so they develop normal behaviour and fear of humans, ready for life outside.",
+      "steps": ["Follow the species schedule for feeding intervals, often every 2 to 3 hours for birds in the first weeks, including night feeds where needed.", "Use puppets, masks or minimal talking so patients do not bond to people, and group same species siblings for company.", "Stimulate urination and defecation of mammals with a warm damp cotton ball after feeds, and log every output.", "Move patients through weaning stages using natural foods and larger enclosures as they gain independence."],
+      "drills": ["Complete a week of scheduled feedings across 3 shifts, including at least one early morning round.", "Track weight gain for one litter or brood daily and chart it, flagging any day below the expected trend."],
+      "mastery": "You raise a group of orphans from intake to weaning with steady weight gain, no imprinting concerns and a complete log reviewed by a lead.",
+      "mistakes": ["Letting a baby bird become used to people and cuddling it.", "Keeping weaning animals in a small cage that stops flight or climbing practice.", "Missing night feeds and skipping the weight log."]
+    },
+    {
+      "id": "injury-wound-care", "name": "Wound, Fracture and Medication Care", "tier": 3, "requires": ["basic-first-aid"], "hours": 12,
+      "summary": "Assist with ongoing treatment: cleaning wounds, bandage changes, pain relief and antibiotic schedules prescribed by the vet.",
+      "steps": ["Read each treatment sheet and double check drug name, dose, route and time with a second person before giving anything.", "Clean wounds with the prescribed solution, removing debris gently and watching for maggots, swelling or heat.", "Change bandages with the animal restrained by a helper, sparing the patient with short sessions of under 5 minutes.", "Track pain and healing, and report changes in appetite, droppings or posture the same day."],
+      "drills": ["Perform 10 supervised bandage changes on a model or patient, aiming for under 5 minutes each.", "Fill out 5 medication logs, each with a second person verification signature."],
+      "mastery": "You administer a full day of prescribed medications and dressings for 2 patients with zero dosing errors, verified by the vet's checklist.",
+      "mistakes": ["Giving a drug from memory instead of the sheet.", "Pulling away scabs or dressings too early.", "Overhandling a patient so it overheats or panics."]
+    },
+    {
+      "id": "pre-release-conditioning", "name": "Conditioning and Pre-Release Assessment", "tier": 3, "requires": ["orphan-rearing", "injury-wound-care"], "hours": 10,
+      "summary": "Make sure a patient can really survive: it must fly, run, hunt, avoid people and keep its weight before any release.",
+      "steps": ["Move recovered patients to large flight cages or outdoor pens where they can exercise and meet natural weather.", "Test species specific skills, such as flight over a set distance, live prey capture or foraging for natural food.", "Record weight, muscle tone and feather or coat condition, and compare them with release criteria set by the vet.", "Hold patients away from human sight, and confirm they show wary, wild behaviour when you or others approach."],
+      "drills": ["Run 5 flight or climbing assessments on different patients and note the distance, height and quality of each.", "Observe a patient behind a one way screen for 30 minutes and score its natural behaviours."],
+      "mastery": "You complete a pre-release assessment for a patient with all criteria checked and a vet or lead agreeing it is fit for release.",
+      "mistakes": ["Releasing an animal because the cage is full.", "Skipping live prey tests for a predator and assuming it will learn.", "Letting an animal stay tame through too much human contact."]
+    },
+    {
+      "id": "release-planning", "name": "Release Site and Timing", "tier": 4, "requires": ["pre-release-conditioning"], "hours": 12,
+      "summary": "Choose where, when and how to release so each animal has food, shelter, territory and the best chance of survival.",
+      "steps": ["Pick a site within the species' home range, away from roads and hazards, with permission from the landowner and licence conditions met.", "Check weather and season: avoid release during storms, extreme cold, or before natural food is available, and pick the time of day carefully.", "Plan soft release for species that need it, with an acclimation pen, supplemental food and gradual opening over several days.", "Record the release location and date for your regulator and follow your centre's post-release monitoring plan, such as tags or checks."],
+      "drills": ["Draft 3 release plans for different species, each with site, date, weather limits and soft release steps, and have a lead critique them.", "Assist with 3 supervised releases, noting the transport, handling and observations you make after the release."],
+      "mastery": "You plan and lead a release that meets licence conditions and centre protocol, with all paperwork complete and a lead's approval.",
+      "mistakes": ["Releasing near the centre in unsuitable habitat for convenience.", "Ignoring weather and releasing at night when the species is diurnal.", "Failing to file release records for the regulator."]
+    },
+    {
+      "id": "volunteer-leadership", "name": "Training and Leading Volunteers", "tier": 4, "requires": ["husbandry-basics", "release-planning"], "hours": 12,
+      "summary": "Pass on safe handling and good ethics by coaching new volunteers and keeping a team consistent through a busy season.",
+      "steps": ["Build a short orientation covering law, hygiene, handling and the dos and don'ts of communicating with finders.", "Demonstrate each task, watch the trainee do it, then give feedback at once on safety and animal welfare.", "Run busy season rosters so feeds, cleaning and medications are covered, with a clear handover log between shifts.", "Debrief after death or euthanasia events, supporting volunteers with compassion fatigue and referring them to centre resources."],
+      "drills": ["Deliver a 45 minute orientation to a group of new volunteers and collect written feedback.", "Observe 5 trainee shifts and give each a written list of 2 strengths and 2 improvements."],
+      "mastery": "You train 3 volunteers to independent sign off with no safety incidents, and your rosters run a full season with no missed feeds.",
+      "mistakes": ["Letting new volunteers handle species beyond their training.", "Giving vague feedback instead of specific corrections.", "Ignoring burnout and grief within the team."]
+    },
+    {
+      "id": "wildlife-centre-contribution", "name": "Senior Rehabilitator and Education", "tier": 5, "requires": ["volunteer-leadership", "release-planning"], "hours": 25,
+      "summary": "Work toward a rehabilitator role: managing caseloads, advising the public, contributing to data and pursuing recognised qualifications.",
+      "steps": ["Study for or complete your region's rehabilitator licence or certification, and the apprenticeship hours it requires under a licensed mentor.", "Manage a full seasonal caseload across several species, coordinating vet visits, euthanasia decisions and release schedules.", "Lead public education: talks on living with wildlife, prevention of orphaning and what to do with a found animal.", "Contribute data on causes of admission and release outcomes to your centre's annual report or a regional wildlife database."],
+      "drills": ["Deliver 3 community talks of 30 minutes each and refine them with audience questions.", "Compile a season summary of admissions, outcomes and release rates, and present it to the centre board."],
+      "mastery": "You hold or are eligible for a rehabilitator licence and run a season caseload with documented outcomes and a mentor's endorsement.",
+      "mistakes": ["Taking on more patients than space and staff allow.", "Delaying euthanasia for an animal that cannot be released humanely.", "Giving advice outside your licence or species training."]
+    }
+  ]
+}

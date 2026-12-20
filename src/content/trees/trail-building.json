@@ -1,0 +1,101 @@
+{
+  "hobby": "trail-building",
+  "nodes": [
+    {
+      "id": "tb-join-crew", "name": "Join a Volunteer Crew", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Find a local trail organisation and spend your first days working under an experienced crew leader.",
+      "steps": ["Search for a trail association, land trust or park volunteer programme in your area and sign up for a beginner work day.", "Attend the safety briefing and learn who the crew leader and first aid person are.", "Learn the land manager's rules about where you can dig, cut or camp, and what permits apply.", "Bring water, lunch, sunscreen, gloves and sturdy boots, and stay with the group."],
+      "drills": ["Complete 3 volunteer work days and write down the main tasks done on each.", "Ask the crew leader to explain the goal of each work day and the order of tasks."],
+      "mastery": "You can explain the aims of a trail work day, follow the crew leader's instructions and complete a full shift safely.",
+      "mistakes": ["Arriving without enough water or food.", "Wandering off without telling the crew.", "Starting a project without land manager permission."]
+    },
+    {
+      "id": "tb-tools-ppe", "name": "Hand Tools and Protective Gear", "tier": 1, "requires": ["tb-join-crew"], "hours": 6,
+      "summary": "Learn to use and carry the core hand tools safely, such as the McLeod, Pulaski, loppers, rock bar and shovel.",
+      "steps": ["Wear a hard hat, eye protection, gloves, long trousers and sturdy boots on every work day.", "Learn the proper grip and swing for each tool, keeping a clear space of at least 3 metres around you when swinging.", "Carry tools with the sharp edge down and covered, on the downhill side of your body.", "Keep tools sharp with a file and learn how to put a guard on a blade for travel."],
+      "drills": ["Practise swinging a Pulaski and a McLeod into a dirt pile for 15 minutes, keeping a clear space around you.", "File and sharpen a tool edge to 30 degrees and test it by shaving a fingernail-sized curl from a stick."],
+      "mastery": "You can name and use 6 trail tools correctly, carry them safely and sharpen a cutting edge.",
+      "mistakes": ["Working too close to other people.", "Using a dull tool that bounces or glances.", "Walking with a tool on the uphill side where a fall could injure you."]
+    },
+    {
+      "id": "tb-trail-basics", "name": "Sustainable Trail Principles", "tier": 1, "requires": ["tb-join-crew"], "hours": 5,
+      "summary": "Understand why trails fail and the simple principles that make them last: water, grade and tread.",
+      "steps": ["Learn that water is the main enemy and a trail should shed it quickly rather than carry it.", "Learn the half rule: a trail's grade should be no more than half the grade of the hillside it crosses.", "Learn the 10 percent average grade guideline and the idea of a maximum sustained grade.", "Walk a well-built and a poorly built trail and note erosion, ruts, widening and braiding."],
+      "drills": ["Walk a 2 km trail and note 5 places where water is damaging the trail and how you would fix them.", "Measure the grade of 5 sections with a clinometer or a phone app and compare them to the hillside slope."],
+      "mastery": "You can explain the half rule and the 10 percent guideline and spot 5 drainage problems on a real trail.",
+      "mistakes": ["Building a trail straight up a slope, the fall line.", "Believing a trail is fine because it is dry today.", "Ignoring the effect of trail users on the surface."]
+    },
+    {
+      "id": "tb-brushing-clearing", "name": "Brushing and Corridor Clearing", "tier": 2, "requires": ["tb-tools-ppe", "tb-trail-basics"], "hours": 10,
+      "summary": "Clear branches and vegetation so a trail corridor is open to the right width and height without harming healthy trees.",
+      "steps": ["Learn the standard corridor for your trail type, such as 1.2 metres wide and 2.4 metres high for hiking.", "Cut limbs flush with the trunk using loppers or a pruning saw, without leaving stubs or tearing bark.", "Throw cuttings downhill and out of sight, at least 3 metres from the trail.", "Leave live trees and rare plants alone, and check with your leader before cutting anything large."],
+      "drills": ["Brush 200 metres of trail in a work session, keeping the corridor to the correct width and height.", "Measure the corridor at 10 spots with a tape and correct any that are too narrow."],
+      "mastery": "You can clear 200 metres of trail to standard in a half day, leaving clean cuts and a tidy edge.",
+      "mistakes": ["Leaving ragged stubs that collect water and rot.", "Piling cut brush right at the trail edge.", "Cutting a limb without checking what it is holding up."]
+    },
+    {
+      "id": "tb-drainage-features", "name": "Drainage: Outslope, Grade Reversals and Drains", "tier": 2, "requires": ["tb-trail-basics", "tb-tools-ppe"], "hours": 14,
+      "summary": "Build the features that shed water off the trail so it does not turn into a gully.",
+      "steps": ["Outslope the tread by about 5 percent so water runs off the downhill side instead of along the trail.", "Build a grade reversal, a short rise in the trail that makes water leave the tread.", "Dig a rolling dip or a drain with a stable outlet that spreads the water into the forest.", "Clear and maintain existing drains by removing silt, leaves and debris before the wet season."],
+      "drills": ["Build or restore 5 drains in a work session, each draining to a stable spot at least 3 metres from the trail.", "Check outslope at 10 spots with a level and a ruler, correcting any that are under 3 percent."],
+      "mastery": "You can build a grade reversal and a drain that sheds water correctly and still works after a heavy rain.",
+      "mistakes": ["Draining water onto another trail or a neighbour's land.", "Building a drain that is too shallow and fills with silt.", "Insloping the trail so it becomes a ditch."]
+    },
+    {
+      "id": "tb-maintenance-survey", "name": "Maintenance Rounds and Condition Reports", "tier": 2, "requires": ["tb-trail-basics", "tb-tools-ppe"], "hours": 8,
+      "summary": "Walk a trail with a purpose, fixing small problems on the spot and recording bigger ones before they get costly.",
+      "steps": ["Walk the trail with a small tool kit, including a folding saw, loppers and a trowel, and fix minor issues as you go.", "Record issues such as blocked drains, fallen trees, erosion, missing signs and braided paths with a photo and a GPS point.", "Rank each issue by safety risk, damage risk and cost to fix, and pass the list to the land manager.", "Check for hazards such as hazard trees, bees and washed-out sections, and report them before users do."],
+      "drills": ["Walk and survey 3 km of trail and log at least 10 issues with photos and locations.", "Clear 5 blocked drains and 3 small fallen limbs during one round and time how long each took."],
+      "mastery": "You can survey 5 km of trail in a day, produce a ranked issue list with photos and fix the smallest items on the way.",
+      "mistakes": ["Sawing a fallen tree that is under tension without a plan.", "Logging problems without a location.", "Ignoring small drainage problems until winter."]
+    },
+    {
+      "id": "tb-tread-construction", "name": "Building New Tread", "tier": 3, "requires": ["tb-drainage-features", "tb-brushing-clearing"], "hours": 25,
+      "summary": "Cut a new bench into a hillside with a firm, durable surface and correct backslope.",
+      "steps": ["Dig into the hillside from the top down, working uphill, keeping a flat or slightly outsloped bench.", "Cut a backslope of about 1 to 1 or flatter so the slope above the trail is stable.", "Remove roots, rocks and organic material from the tread so it compacts into a hard mineral surface.", "Compact the tread by tamping and walking on it, then rake the edge clean."],
+      "drills": ["Build 50 metres of new tread on a side slope with a consistent width and outslope.", "Check the tread with a clinometer every 10 metres, aiming for a grade within 2 percent of plan."],
+      "mastery": "You can build 50 metres of benched tread to the design width and grade in a day, with a firm surface that passes the leader's inspection.",
+      "mistakes": ["Leaving organic soil in the tread, which turns to mud.", "Building a tread that is too wide and too flat.", "Throwing excavated soil onto the downhill side without compacting it."]
+    },
+    {
+      "id": "tb-rock-work", "name": "Rock Work and Steps", "tier": 3, "requires": ["tb-tread-construction"], "hours": 30,
+      "summary": "Move heavy rocks safely to build retaining walls, steps and water crossings that last decades.",
+      "steps": ["Learn safe lifting, using your legs and a grip hoist, rock bar, or a rigging system, never your back alone.", "Choose large, flat anchor rocks and bury at least a third of each one so it cannot shift.", "Build rock steps, each with a firm base and a rise of about 15 to 20 cm, and a slight outslope.", "Build a retaining wall with the largest rocks at the base and each course set back against the slope."],
+      "drills": ["Set 10 rock steps in a work session, each one stable under a person's full weight and jumping.", "Build a 2 metre dry stone retaining wall with no mortar, and test it by pushing on each rock."],
+      "mastery": "You can build a short staircase of 8 stable steps and a dry stone wall that a crew leader signs off.",
+      "mistakes": ["Lifting heavy rocks alone with a bent back.", "Placing rocks on top of the ground without burying them.", "Using small rocks that shift and become hazards."]
+    },
+    {
+      "id": "tb-bridges-crossings", "name": "Bridges, Boardwalks and Stream Crossings", "tier": 4, "requires": ["tb-rock-work", "tb-tread-construction"], "hours": 40,
+      "summary": "Design and build structures that carry people safely across wet ground and water.",
+      "steps": ["Learn the main crossing types: stepping stones, puncheon, boardwalk, culvert and bridge, and when each is appropriate.", "Plan the location by choosing a straight, stable stretch of stream and a firm foundation on each bank.", "Build with treated or naturally rot-resistant timber, sized for the load, with safe railings or edges where needed.", "Follow the land manager's specifications and have an engineer or experienced builder review any large structure."],
+      "drills": ["Build a 3 metre puncheon or boardwalk section with a crew, checking the level and spacing of each stringer.", "Calculate the span and load for a small footbridge using a published table, and check it with an experienced builder."],
+      "mastery": "You can lead the construction of a 3 to 6 metre crossing, built to the specification, that passes a safety inspection by the land manager.",
+      "mistakes": ["Building without checking permits for work near water.", "Using undersized timber that sags or cracks.", "Placing footings in soft ground that washes out."]
+    },
+    {
+      "id": "tb-design-layout", "name": "Trail Design and Layout", "tier": 4, "requires": ["tb-tread-construction", "tb-trail-basics"], "hours": 45,
+      "summary": "Plan a new trail from a map and then flag it on the ground, balancing grade, views, drainage and user experience.",
+      "steps": ["Study contour maps and aerial images to find controls such as passes, viewpoints, wet areas and cliffs.", "Walk the proposed route and flag it with a clinometer and tape, adjusting around trees and rocks.", "Follow the half rule and the maximum sustained grade, and add grade reversals at regular intervals.", "Write a short design brief that covers the trail's purpose, users, difficulty, and maintenance needs."],
+      "drills": ["Flag 500 metres of centreline on a slope and check that the grade stays under 10 percent for 90 percent of its length.", "Review another designer's flagged line and write down 5 improvements."],
+      "mastery": "You can flag a 1 km trail that meets the half rule, the grade limits and a drainage plan, and have it accepted by the land manager.",
+      "mistakes": ["Following the shortest line rather than the sustainable one.", "Ignoring sensitive habitat or cultural sites.", "Designing for experts only and forgetting beginners."]
+    },
+    {
+      "id": "tb-mountain-bike-features", "name": "Mountain Bike Trail Features", "tier": 4, "requires": ["tb-design-layout"], "hours": 40,
+      "summary": "Build berms, rollers and jumps that flow and drain properly, with safe sightlines and a progression of difficulty.",
+      "steps": ["Study the flow principles: speed management, sightlines, consistent corner radius and rhythm.", "Build a berm with a compacted supported outside wall and a drained floor, usually with a radius of at least 3 metres.", "Shape rollers and tabletops with consistent heights and safe landings, and add optional lines around harder features.", "Test ride each feature at low and high speed, and adjust until it is safe and fun."],
+      "drills": ["Build a 5 berm sequence and ride it 10 times to check the flow and the drainage.", "Measure the corner radius and slope on 5 berms and compare them with the design."],
+      "mastery": "You can build a rideable berm and roller sequence that passes an inspection for sightlines, landing zones and drainage.",
+      "mistakes": ["Building features too steep for the audience.", "Ignoring how water behaves in a berm.", "Creating hidden hazards beyond a blind crest."]
+    },
+    {
+      "id": "tb-crew-leader", "name": "Crew Leader and Trail Steward", "tier": 5, "requires": ["tb-bridges-crossings", "tb-design-layout", "tb-mountain-bike-features"], "hours": 80,
+      "summary": "Lead volunteer crews, run safe work days, manage maintenance plans and work with agencies to look after a trail system for the long term.",
+      "steps": ["Take a crew leader training course covering risk assessment, tool safety, first aid and group management.", "Plan a work day with a clear objective, tool list, job hazard analysis and a briefing for volunteers.", "Assess a whole trail system, producing a condition report with a priority list of repairs and a budget.", "Build partnerships with the land manager, user groups and funders to secure ongoing support and permits."],
+      "drills": ["Lead a 20-person work day with a written plan, a morning safety briefing and an end-of-day debrief.", "Produce a one-page condition survey of 5 km of trail with photos and ranked repair tasks."],
+      "mastery": "You can lead a crew of 10 or more through a full work day with no injuries, meeting a clear objective and a documented plan.",
+      "mistakes": ["Skipping the safety briefing when pressed for time.", "Taking on more work than the crew and the land manager can support.", "Neglecting to thank volunteers and keep them coming back."]
+    }
+  ]
+}

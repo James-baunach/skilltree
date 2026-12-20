@@ -1,0 +1,101 @@
+{
+  "hobby": "tree-climbing",
+  "nodes": [
+    {
+      "id": "tc-safety-culture", "name": "Safety Mindset and Instruction", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Understand the risks of climbing living trees and find a certified instructor before you touch a rope.",
+      "steps": ["Find a certified recreational tree climbing instructor or a reputable club in your area, and book a first lesson.", "Learn the main hazards: falls, dead limbs, power lines, wasps, lightning and rope or gear failure.", "Agree on a pre-climb checklist and a clear emergency plan, including who can call for help.", "Never climb alone as a beginner, and always have a ground person who can see you."],
+      "drills": ["Write out your own pre-climb checklist and review it with your instructor, then use it before every session for 5 climbs.", "Practise explaining your emergency plan out loud to a partner in under 2 minutes."],
+      "mastery": "You can state the main hazards of a climb, run a full pre-climb checklist and describe your rescue plan without notes.",
+      "mistakes": ["Learning from videos alone and skipping real instruction.", "Climbing a tree you have not inspected from the ground.", "Ignoring weather such as wind, rain or approaching thunder."]
+    },
+    {
+      "id": "tc-gear-inspection", "name": "Gear and Inspection", "tier": 1, "requires": ["tc-safety-culture"], "hours": 4,
+      "summary": "Know your harness, helmet, rope, carabiners and friction device and how to check each one before every climb.",
+      "steps": ["Learn the parts of a tree climbing harness, including the belay or lanyard attachment points and leg loops.", "Inspect a rope for cuts, flat spots, glazing, discolouration and stiff sections along its whole length.", "Check carabiners and pulleys for cracks, sharp edges, bent gates and corrosion, and test that gates close and lock.", "Record the age and use of each item in a gear log, and retire anything damaged, shock loaded or of unknown history."],
+      "drills": ["Inspect a full set of gear using a checklist and find at least 3 things you would check on every climb.", "Run through a complete harness fit check on a partner in under 3 minutes, with all buckles doubled back."],
+      "mastery": "You can inspect and correctly don your entire kit in under 10 minutes and explain why you would retire any item.",
+      "mistakes": ["Using an old rope that has been dropped or shock loaded.", "Wearing a harness with twisted straps or unfinished buckles.", "Using rock climbing gear that is not rated for the load direction."]
+    },
+    {
+      "id": "tc-core-knots", "name": "Core Knots and Hitches", "tier": 1, "requires": ["tc-safety-culture"], "hours": 5,
+      "summary": "Tie the handful of knots every climber uses, until you can do them quickly and correctly by feel.",
+      "steps": ["Learn the figure-eight follow-through, bowline, double fisherman's, clove hitch and a friction hitch such as the Blake's or Distel.", "Practise tying each knot with a short length of rope, dressing and setting it so it is neat and tight.", "Learn to check each knot by its shape and tail length, with a tail of at least 10 cm.", "Tie knots with gloves on, in the dark and with your eyes closed."],
+      "drills": ["Tie each of the core knots 10 times, dressed and checked, until each takes less than 20 seconds.", "Tie the same 3 knots blindfolded 5 times each without errors."],
+      "mastery": "You can tie all core knots correctly in under 20 seconds each, with your eyes closed, and spot an incorrectly tied one at a glance.",
+      "mistakes": ["Leaving tails too short so the knot can slip.", "Tying a knot that looks right but is cross-loaded.", "Not retesting a knot after loading it."]
+    },
+    {
+      "id": "tc-tree-assessment", "name": "Tree and Anchor Assessment", "tier": 2, "requires": ["tc-gear-inspection", "tc-core-knots"], "hours": 8,
+      "summary": "Judge whether a tree and the chosen branch are healthy and strong enough to take your weight.",
+      "steps": ["Walk around the tree and look for dead wood, cracks, fungal fruiting bodies, cavities, lean and root damage.", "Choose a tree with a sound trunk, a healthy canopy and a branch union with a good attachment angle.", "Check the surroundings for power lines, ant nests, wasp nests and ground hazards.", "Pick an anchor branch of a suitable diameter, usually at least 15 cm, and a high crotch that will not pinch your rope."],
+      "drills": ["Assess 10 different trees and write down your reasons for accepting or rejecting each, then compare notes with your instructor.", "Identify 5 defects on photographs of trees and explain the risk each presents."],
+      "mastery": "You can assess a tree, name its defects, choose a safe anchor and justify your choice to an instructor.",
+      "mistakes": ["Trusting a tree because it looks big.", "Ignoring signs of rot such as mushrooms at the base.", "Setting an anchor over a rough bark crotch that will fray the rope."]
+    },
+    {
+      "id": "tc-throw-line", "name": "Throw Line and Rope Setting", "tier": 2, "requires": ["tc-tree-assessment"], "hours": 8,
+      "summary": "Place a climbing rope over a high branch using a throw bag and light line without hitting anyone or damaging the tree.",
+      "steps": ["Learn to throw a weighted bag on a thin line using an underhand or a throwing-sock technique from a clear spot.", "Aim over the chosen crotch, watching for people, pets and branches that could snag or deflect the line.", "Use the throw line to pull up the climbing rope and set it, with the rope end tied securely to the ground.", "Check the rope runs freely and sits in the crotch with no tight bends or tangles."],
+      "drills": ["Make 20 throws at a target branch 8 to 10 metres high and land the line over the right crotch on at least 12.", "Set the climbing rope over a chosen branch 5 times in under 10 minutes each."],
+      "mastery": "You can place a climbing line on a chosen anchor within 3 throws, 4 times out of 5, without disturbing wildlife or damaging bark.",
+      "mistakes": ["Throwing with others standing underneath.", "Pulling a snagged line instead of freeing it safely.", "Setting the rope over a dead or weak branch."]
+    },
+    {
+      "id": "tc-ground-support", "name": "Ground Person and Belay Role", "tier": 2, "requires": ["tc-core-knots", "tc-gear-inspection"], "hours": 6,
+      "summary": "Act as the ground partner who watches the climber, manages the rope and is ready to call for help.",
+      "steps": ["Learn to keep your eyes on the climber and stay clear of the drop zone below them.", "Learn to manage a tail line or belay so there is no slack and no tangle around feet or equipment.", "Agree clear voice and hand signals before each climb, such as climbing, up rope, tension and down.", "Know the emergency plan, the location of the first aid kit, and how to give your address to a dispatcher."],
+      "drills": ["Run 5 practice climbs as ground person, using the agreed signals every time.", "Keep a tail line tight with no slack through 10 ascents and descents of 5 metres."],
+      "mastery": "You can run the ground role for a full climb, keeping the rope clear and giving correct signals without prompts.",
+      "mistakes": ["Looking at your phone while someone climbs.", "Standing under the climber.", "Using vague calls that are lost in wind."]
+    },
+    {
+      "id": "tc-ascent-methods", "name": "Footlock and Ascender Systems", "tier": 3, "requires": ["tc-throw-line"], "hours": 15,
+      "summary": "Climb the rope using a mechanical or friction system such as SRT, DdRT or a footlock, and descend under control.",
+      "steps": ["Learn your instructor's chosen system: single rope technique with mechanical ascenders, or a friction hitch method on doubled rope.", "Practise ascending a short distance close to the ground, with your ground person holding a belay line.", "Ascend a few metres at a time, stopping to rest and recheck your connections.", "Learn to lock off and descend in a controlled way, with a clear stop point and a way to manage rope tension."],
+      "drills": ["Climb a 10 metre rope 5 times, resting only when needed, and keep a log of your time and effort.", "Practise a locked-off pause and a controlled descent from 3 metres, 10 times."],
+      "mastery": "You can ascend and descend a 15 metre rope smoothly, stop and lock off at any point, and recover from a mistake without panic.",
+      "mistakes": ["Moving up too fast and neglecting a check of the knots.", "Letting the friction hitch slip because it is too loose or wet.", "Descending without a plan to stop."]
+    },
+    {
+      "id": "tc-canopy-movement", "name": "Moving in the Canopy", "tier": 3, "requires": ["tc-ascent-methods"], "hours": 15,
+      "summary": "Travel between branches while staying tied in, using a lanyard and your rope to keep two points of attachment.",
+      "steps": ["Learn to use a second tie-in point, such as a lanyard or a second hitch, whenever you move from one place to another.", "Practise positioning your rope with a redirect so a fall would swing you away from the trunk.", "Learn to rest comfortably in a branch union with your weight shared between the rope and the tree.", "Plan your route first, staying low and close to the trunk until you are confident."],
+      "drills": ["Climb to a canopy and move between 3 branches while never unclipping both connections at the same time.", "Spend 20 minutes in the canopy practising balanced positions and resetting your rope after each move."],
+      "mastery": "You can travel through a canopy route of 20 metres of branch moves with two points of attachment at all times, with a spotter confirming.",
+      "mistakes": ["Unclipping before the next connection is secure.", "Standing on a thin or dead limb.", "Moving with a rope that has been left slack."]
+    },
+    {
+      "id": "tc-rescue-self", "name": "Rescue and Self-Rescue", "tier": 4, "requires": ["tc-canopy-movement"], "hours": 25,
+      "summary": "Rescue a climber from the canopy and get yourself out of trouble, which is the skill that decides how safe you really are.",
+      "steps": ["Take a tree climbing rescue course that practices ground-based and aerial rescue with a mannequin and a real person.", "Learn to descend an incapacitated climber using a second rope, a lowering system and a rescuer who climbs up to them.", "Practise self-rescue from a stuck hitch, a tangled rope or a lost grip, while at a low height.", "Rehearse calling emergency services, giving a precise location and keeping the ground area clear."],
+      "drills": ["Complete 5 mannequin rescues in under 10 minutes each from a height of 6 metres, with an instructor supervising.", "Practise changing over from ascent to descent under pressure, 10 times, at a low height."],
+      "mastery": "You can complete a mannequin rescue from a canopy position in under 10 minutes with correct communication and technique, signed off by an instructor.",
+      "mistakes": ["Skipping rescue practice because it is uncomfortable.", "Attempting a rescue with untested gear.", "Failing to call emergency services early."]
+    },
+    {
+      "id": "tc-big-trees-advanced", "name": "Big Trees and Advanced Rigging", "tier": 4, "requires": ["tc-canopy-movement", "tc-rescue-self"], "hours": 30,
+      "summary": "Climb very tall trees 30 metres or more, using multiple anchors, redirects and advanced rope handling.",
+      "steps": ["Learn to build a redirect anchor and a second point to reduce rope wear and bring a fall closer to the trunk.", "Set the rope over a very high branch with a bow and arrow or a slingshot line launcher, taught by an instructor.", "Plan the climb carefully for rest points, weather windows and a retreat route.", "Climb in stages, resting often and checking your connections after each change of rope."],
+      "drills": ["Climb a tree of at least 25 metres with an instructor, using a redirect, and complete 3 transitions between ascent and descent.", "Practise a rope walk and a lowering of a pack of equal weight to your own from a height of 10 metres."],
+      "mastery": "You can plan and complete a 30 metre climb with a redirect and a documented rescue plan, with an experienced climber observing.",
+      "mistakes": ["Climbing very tall trees before mastering the basics.", "Skipping rest breaks and tiring at height.", "Underestimating wind speeds high in the canopy."]
+    },
+    {
+      "id": "tc-canopy-camping", "name": "Canopy Hammock and Platform Camping", "tier": 5, "requires": ["tc-big-trees-advanced"], "hours": 25,
+      "summary": "Spend a night in the canopy on a hammock or portaledge, with the tree, the rope and the weather all managed carefully.",
+      "steps": ["Rig a canopy hammock or tree tent with load-rated slings and keep a separate safety line attached to your harness.", "Choose a tree and a branch union that can hold your weight, gear and any movement, with a margin well beyond the load.", "Plan for night, weather and a possible emergency descent, and keep a headlamp and radio within reach.", "Descend in daylight, leaving no trace on the tree, and remove all slings and wedges."],
+      "drills": ["Set up and take down a canopy hammock 3 times in a daytime session, and time yourself for a target of under 30 minutes.", "Practise a night-time emergency descent from your sleeping position at a low height, 3 times."],
+      "mastery": "You can safely rig, sleep in and descend from a canopy hammock at height, with a documented plan and a ground contact.",
+      "mistakes": ["Sleeping in a tree without a secondary safety line.", "Using ratchet straps or slings rated for lower loads.", "Camping in a tree during a storm or high winds."]
+    },
+    {
+      "id": "tc-instructor-stewardship", "name": "Instructor and Tree Stewardship", "tier": 5, "requires": ["tc-big-trees-advanced", "tc-canopy-camping"], "hours": 40,
+      "summary": "Become a certified climbing instructor and look after the trees that make the hobby possible.",
+      "steps": ["Complete a recognised recreational tree climbing instructor course and hold current first aid and rescue qualifications.", "Assist an experienced instructor on at least 3 courses before leading one on your own.", "Learn to protect trees by using rope protectors, avoiding sensitive trees and following local rules and permissions.", "Join a tree conservation or arboriculture group to understand tree health and support planting or care projects."],
+      "drills": ["Teach a 3-hour introductory session to 4 people, with written safety briefings and checks of every participant's gear.", "Run a debrief after each class, noting 3 improvements for the next session."],
+      "mastery": "You hold an instructor qualification and have led a full introductory session with no incidents and a documented review.",
+      "mistakes": ["Teaching without current certification or insurance.", "Climbing trees on private land without permission.", "Damaging bark and cambium by using abrasive gear."]
+    }
+  ]
+}
