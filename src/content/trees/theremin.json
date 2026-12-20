@@ -1,0 +1,102 @@
+{
+  "hobby": "theremin",
+  "nodes": [
+    {
+      "id": "setup-and-posture", "name": "Setup and Posture", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Place the theremin, amp and your body so the instrument is stable and your hands move freely. Good setup prevents most early frustration.",
+      "steps": ["Put the theremin on a solid stand at elbow height, away from walls, and keep the amp a metre or more behind or beside it.", "Stand with feet shoulder width apart, relaxed knees, and the pitch antenna on your right if you are right handed.", "Keep metal objects such as watches, rings and belt buckles off or still, and note that your whole body affects the field.", "Switch on, let the instrument warm up for 10 minutes, and keep your hands out of the fields while you do."],
+      "drills": ["Set up and break down your whole rig 5 times, timing yourself until it takes under 3 minutes.", "Stand still for 2 minutes in playing position and notice whether the pitch drifts as you shift your weight."],
+      "mastery": "You can set up the instrument from scratch in under 5 minutes and hold a still playing stance for 2 minutes with no unwanted pitch drift.",
+      "mistakes": ["Standing too close to the amp so feedback and body capacitance blur the pitch.", "Locking the knees and swaying, which moves the pitch without your hands.", "Setting up beside a wall or metal shelf that bends the field."]
+    },
+    {
+      "id": "calibration-and-fields", "name": "Calibration and Field Mapping", "tier": 1, "requires": ["setup-and-posture"], "hours": 3,
+      "summary": "Tune the instrument to your body and learn where the pitch and volume fields begin and end. Everything you play depends on this map.",
+      "steps": ["Follow your model's manual to null the pitch with your hand 60 cm from the antenna, using the zero beat tuning knob.", "Move one finger slowly toward the pitch antenna and listen as the tone rises from silence to a high whine.", "Do the same with the volume loop, noting the point where the sound cuts out completely.", "Mark the antenna with removable tape at the distances where an octave starts to change, to build a mental map."],
+      "drills": ["Recalibrate 3 times in a row from scratch and check that your open hand at rest gives silence each time.", "Sweep your hand from far to near the pitch antenna 20 times, singing the pitch you hear as it moves."],
+      "mastery": "You can calibrate unaided in under 2 minutes and sweep one octave smoothly in both directions without the tone jumping.",
+      "mistakes": ["Calibrating while wearing different clothes or shoes than you will play in.", "Forgetting that your pitch hand's rest position needs to be re-checked after moving.", "Cranking the volume to fix a weak tone instead of correcting position."]
+    },
+    {
+      "id": "first-tones-and-glides", "name": "Long Tones and Glides", "tier": 1, "requires": ["calibration-and-fields"], "hours": 4, "partyTrick": 5,
+      "summary": "Produce steady, clean notes and slide between them. Controlled glides are the instrument's signature sound and the base of every later technique.",
+      "steps": ["Hold your pitch hand still and sustain a single note for 10 seconds with your fingers relaxed and the wrist as the pivot.", "Use the volume hand by raising it slowly to swell the note, and lower it to fade without clicks.", "Glide from one note to a note a fifth higher over 3 seconds, keeping the speed even.", "Reverse the glide back down, aiming for the starting pitch within a semitone."],
+      "drills": ["Hold 5 long tones of 10 seconds each, using a tuner app and trying to stay within 20 cents.", "Do 10 slow glides up and down a fifth, timing each with a metronome at 60 bpm."],
+      "mastery": "You can sustain a note for 10 seconds within 20 cents of target and glide a fifth in both directions in 3 seconds each.",
+      "mistakes": ["Using the whole arm for tiny pitch changes instead of the fingers and wrist.", "Letting the volume hand drift so the note pumps in loudness.", "Rushing the glide so it sounds like a siren."]
+    },
+    {
+      "id": "finding-notes", "name": "Finding Notes by Ear", "tier": 2, "requires": ["first-tones-and-glides"], "hours": 8,
+      "summary": "Without frets or keys, your ear and muscle memory find every pitch. Learn to land on a note and correct it before anyone hears the correction.",
+      "steps": ["Play a reference note on a piano or app, then reproduce it on the theremin and compare how it sits against the reference.", "Learn the hand shapes for C, G and the octave, using a fixed finger pose and a fixed wrist angle at each.", "Sing the note first, then move to it, so your inner pitch leads your hand.", "Practise approaching each target from below and from above, adjusting by small finger movements rather than arm moves."],
+      "drills": ["Play the major scale up and down 10 times against a drone, checking each note on a tuner.", "Random note game: have an app name a note, then land on it within 2 seconds, 30 attempts."],
+      "mastery": "You can play a one octave major scale against a drone with every note within 25 cents, three times in a row.",
+      "mistakes": ["Looking at the antenna instead of listening.", "Chasing pitch by moving the whole arm so each correction overshoots.", "Practising without a reference, which lets your intonation slowly drift."]
+    },
+    {
+      "id": "articulation-and-volume", "name": "Articulation with the Volume Hand", "tier": 2, "requires": ["first-tones-and-glides"], "hours": 6,
+      "summary": "The volume hand shapes each note's attack and release. Clean articulation turns a stream of tones into phrases that sound sung or bowed.",
+      "steps": ["Practise a quick lift and drop of the volume hand to create detached notes with a crisp attack.", "Rest the hand against the volume loop gently, closing it for staccato, and open it slowly for legato.", "Play repeated notes using finger flicks at the volume antenna, 4 repeats per beat at 80 bpm.", "Shape a phrase with a crescendo and a diminuendo of 4 beats each, listening for evenness."],
+      "drills": ["Play 8 repeated notes at 80 bpm with each note equally loud, recording and checking by ear.", "Alternate 4 staccato and 4 legato notes on one pitch for 3 minutes."],
+      "mastery": "You can play 16 repeated eighth notes at 100 bpm with even attacks and a clean silence between each.",
+      "mistakes": ["Raising the volume hand too high so the sound never fully stops.", "Letting pitch hand sag while the volume hand works.", "Attacking every note with the same force regardless of the phrase."]
+    },
+    {
+      "id": "vibrato-control", "name": "Vibrato", "tier": 2, "requires": ["finding-notes"], "hours": 8,
+      "summary": "A hand vibrato adds warmth and life to long notes. Done well it sounds like a voice or a violin, done badly it sounds seasick.",
+      "steps": ["Wiggle your fingers in small, even motions while holding a note, aiming for a width of about a quarter tone.", "Start at 4 oscillations per second and speed up to 6 or 7, counting aloud with a metronome subdivision.", "Delay the vibrato by one beat after the attack so the note begins pure and then blooms.", "Practise a wrist based vibrato as well, switching between finger and wrist to find which is more natural."],
+      "drills": ["Hold a note for 8 seconds with vibrato at 5.5 Hz, checking with a tuner app for even width.", "Do 3 sets of 4 notes, each with vibrato that begins after one beat."],
+      "mastery": "You can hold a note for 8 seconds with a steady vibrato of about 5 to 6 Hz that stays centred on the target pitch.",
+      "mistakes": ["Making the vibrato too wide so the pitch seems wrong.", "Starting vibrato on the attack so every note sounds wobbly.", "Tensing the arm, which makes the vibrato speed uneven."]
+    },
+    {
+      "id": "melodies-and-scales", "name": "Melodies, Scales and Intervals", "tier": 3, "requires": ["finding-notes", "articulation-and-volume"], "hours": 12,
+      "summary": "Play real music: full scales, arpeggios and simple melodies with both hands working together. This is where you start to sound like a musician.",
+      "steps": ["Learn major and natural minor scales over two octaves, working one octave at a time with a drone under you.", "Play wide intervals such as fifths and octaves, using a quick glide as the bridge between the notes.", "Learn a simple tune like Ode to Joy by ear, then add dynamics and a shaped phrase.", "Play along with a backing track at 70 bpm, aiming to lock the rhythm without losing pitch accuracy."],
+      "drills": ["Play three 2 octave scales a day, each at 80 bpm and each with every note within 25 cents.", "Learn 1 new short melody per week, performing it 5 times in a row without a stop."],
+      "mastery": "You can perform a 16 bar melody with dynamics and a drone behind you, with most notes within 25 cents and no hesitation.",
+      "mistakes": ["Skipping the drone and slowly going flat or sharp.", "Treating each interval as a jump instead of a shaped glide.", "Choosing too fast a tempo before the pitch is reliable."]
+    },
+    {
+      "id": "ear-and-intonation", "name": "Intonation Under Pressure", "tier": 3, "requires": ["vibrato-control", "melodies-and-scales"], "hours": 14,
+      "summary": "Keep your pitch right when the room, the temperature or your nerves change. Pros adjust constantly and quietly, usually before the audience notices.",
+      "steps": ["Retune the zero point after 15 minutes of playing since the instrument and your body temperature drift.", "Practise in different rooms and with different amp positions to see how the field behaves near walls and people.", "Play with a pianist or a recording, adjusting vibrato width to blend with the other sound.", "Record yourself and mark each note that is more than 30 cents off, then fix those places slowly."],
+      "drills": ["Play a 3 minute piece against a piano track and count your out of tune notes, aiming for under 5.", "Retune and replay the same exercise in 3 different rooms, noting how each room changes the feel."],
+      "mastery": "You can play a 3 minute piece with a piano accompaniment with fewer than 5 notes more than 30 cents off, in a room you have not practised in.",
+      "mistakes": ["Assuming the instrument stays in tune once it is calibrated.", "Ignoring how people moving near the stage change the field.", "Fixing pitch with the whole arm rather than finger adjustments."]
+    },
+    {
+      "id": "expressive-phrasing", "name": "Expressive Phrasing and Dynamics", "tier": 3, "requires": ["melodies-and-scales", "vibrato-control"], "hours": 14,
+      "summary": "Move from correct notes to musical ones. Shape rise and fall, breathe between phrases, and let both hands tell a story.",
+      "steps": ["Mark phrase peaks in a melody and plan a crescendo to each peak and a gentle release after it.", "Vary the speed and width of vibrato across a phrase, tighter on climaxes and slower at the cadence.", "Use portamento selectively, gliding only on expressive intervals, and play the others clean.", "Record two versions of the same tune, one flat and one shaped, and compare them honestly."],
+      "drills": ["Take a 16 bar tune and play it 5 times with a different emotional character each time, from tender to fierce.", "Practise 3 sets of breathing rests, leaving a silent beat between phrases."],
+      "mastery": "You can play a 16 bar tune twice with clearly different, intentional phrasing that a listener can describe as, for example, tender versus dramatic.",
+      "mistakes": ["Using vibrato and glides on every note so nothing stands out.", "Playing every phrase at the same volume.", "Ignoring silence, which is half of phrasing."]
+    },
+    {
+      "id": "repertoire-and-performance", "name": "Repertoire and Performance", "tier": 4, "requires": ["ear-and-intonation", "expressive-phrasing"], "hours": 30,
+      "summary": "Build a set of pieces and perform them reliably. The theremin is unforgiving on stage, so preparation and routine are everything.",
+      "steps": ["Build a 10 minute program of 3 pieces from classical, film music and an original or folk tune.", "Write a pre show routine: warm up for 10 minutes, calibrate, check sound, and run the opening phrase twice.", "Perform for 3 different small audiences, such as friends, an open mic and a family event, and record each.", "Review the recordings and list the 3 biggest issues, then fix them in the next performance."],
+      "drills": ["Play the full 10 minute program once a day for 2 weeks without stopping, whatever happens.", "Perform at 2 real events and review a recording of each one within 24 hours."],
+      "mastery": "You can perform a 10 minute set to a live audience with stable intonation and expressive phrasing and recover from a mistake without stopping.",
+      "mistakes": ["Skipping a sound check, so feedback or field interference ambushes you.", "Choosing pieces that are too fast for your pitch accuracy.", "Not planning for audience movement near the instrument."]
+    },
+    {
+      "id": "ensemble-and-sound-design", "name": "Ensemble Playing and Sound Design", "tier": 4, "requires": ["ear-and-intonation", "expressive-phrasing"], "hours": 30,
+      "summary": "Play with others and shape your tone with effects. Reverb, delay and an amp choice change how you sit in a mix.",
+      "steps": ["Rehearse with a pianist or small group, agreeing on tuning reference A and listening for blend over showing off.", "Experiment with reverb and a gentle delay, keeping effects subtle enough that pitch remains clear.", "Learn the basics of connecting to a PA or recording interface and gain staging so the signal does not clip.", "Create a short improvised piece over a drone or a loop, exploring register, dynamics and silence."],
+      "drills": ["Rehearse 2 pieces with another musician for 4 sessions of 45 minutes each, recording the last one.", "Make 3 different effect presets and play the same phrase through each, noting how it changes the feel."],
+      "mastery": "You can play a duet with another musician, hold your intonation against theirs, and deliver a clean recording with tasteful effects.",
+      "mistakes": ["Using heavy reverb that smears fast notes and hides pitch errors.", "Not agreeing a tuning reference before playing with a piano.", "Forgetting that other performers on stage change your field."]
+    },
+    {
+      "id": "mastery-original-work", "name": "Original Work, Teaching and Advanced Mastery", "tier": 5, "requires": ["repertoire-and-performance", "ensemble-and-sound-design"], "hours": 60,
+      "summary": "Compose or arrange for the theremin, teach others, and perform at a high level. Mastery means a personal voice and the ability to pass the craft on.",
+      "steps": ["Compose or arrange 2 pieces that exploit the instrument's strengths, such as long glides, wide leaps and delicate dynamics.", "Teach at least 2 beginners over 4 lessons each, with a written plan for setup, calibration, long tones and scales.", "Perform a 20 minute recital that includes original work, or enter a theremin festival or competition.", "Study the techniques of historic players, such as Clara Rockmore's fingering approach, and adapt ideas to your own playing."],
+      "drills": ["Play a 20 minute set twice in 1 week with every note within 25 cents and no stops.", "Record a finished original piece with a clean mix and share it with at least 3 musicians for feedback."],
+      "mastery": "You can give a 20 minute public recital including original work and demonstrate to a beginner how to set up, calibrate and play a first melody.",
+      "mistakes": ["Relying on effects to hide shaky pitch.", "Teaching beginners before you can explain calibration clearly.", "Neglecting daily long tone and scale practice once you start performing."],
+      "resources": [{ "title": "Moog Music", "kind": "site", "by": "Moog Music Inc.", "url": "https://www.moogmusic.com" }]
+    }
+  ]
+}

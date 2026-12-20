@@ -1,0 +1,101 @@
+{
+  "hobby": "stage-lighting",
+  "nodes": [
+    {
+      "id": "lx-safety-and-power", "name": "Electrical and Working-at-Height Safety", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Learn the safety rules that keep you and your cast alive around mains power, hot lamps and ladders.",
+      "steps": ["Never plug or unplug a fixture with power flowing, and always check cables for cuts before use.", "Learn the load limit of dimmer channels and circuits and never exceed them, since overloading causes fires.", "Use a stable ladder or access tower with a second person footing it, and secure every lantern with a safety bond.", "Let hot lamps cool for 10 minutes before touching, and wear gloves for handling focus."],
+      "drills": ["Calculate watts divided by volts to find the amps for five fixtures and check against a 10A circuit.", "Practise tying a safety bond on a lantern five times and have an experienced tech check each.", "Inspect 10 cables and list the faults you find."],
+      "mastery": "You can state the safety rules for power, heights and heat from memory and a technician watching you rig finds no unsafe practice.",
+      "mistakes": ["Climbing a ladder alone to focus a lantern.", "Daisy-chaining too many fixtures on one circuit.", "Touching a lamp that was recently on."]
+    },
+    {
+      "id": "lx-fixture-types", "name": "Fixture Types and Their Uses", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Know the lanterns on a typical rig and what each does, so you can pick the right tool for every look.",
+      "steps": ["Identify a Fresnel, profile or ellipsoidal spot, PAR can, flood and LED wash and note the beam shape each throws.", "Learn that profiles can take gobos and shutters, Fresnels give a soft-edged wash and PARs give punchy colour.", "Learn how to read fixture wattage, beam angle and the position of the lens.", "Try each type on a blank wall and sketch the pool of light it makes."],
+      "drills": ["Light a mannequin or friend with each of five fixtures and photograph the results.", "Label a photo of a rig with the correct name for every fixture type in 10 minutes.", "Compare beam spread of a Fresnel at spot and flood settings with a tape measure."],
+      "mastery": "You can name and describe 6 fixture types and choose the right one for a hard edge, soft wash and projected pattern.",
+      "mistakes": ["Using a flood when a profile with shutters would keep light off scenery.", "Confusing a Fresnel with a profile.", "Ignoring beam angle when choosing a spot."]
+    },
+    {
+      "id": "lx-light-theory", "name": "Light, Colour and Angle Theory", "tier": 1, "requires": [], "hours": 5,
+      "summary": "Understand direction, intensity, colour and movement, the four controllable qualities of light on stage.",
+      "steps": ["Light a face from the front, 45 degrees above, the side, below and behind and note how each changes the mood.", "Learn the colour wheel, colour temperature and how warm and cool washes affect skin tone and scenery.", "Study how gel filters subtract colour from white light, so a blue gel cannot make a red costume glow.", "Read about the McCandless method of lighting each area from two angles at 45 degrees, warm from one side, cool from the other."],
+      "drills": ["Light a friend's face from 6 angles and write a one-line mood for each.", "Test 5 gel colours on a white sheet and a red shirt and record what changes.", "Sketch a McCandless setup for a four-area stage in 15 minutes."],
+      "mastery": "You can explain why a chosen angle and colour create a mood, and predict the colour of a costume under a given gel.",
+      "mistakes": ["Lighting everything from the front, which flattens faces.", "Using saturated colour on faces and losing expression.", "Ignoring how gels change skin tones."]
+    },
+    {
+      "id": "lx-reading-plans", "name": "Reading Plans and Rigging Plots", "tier": 2, "requires": ["lx-fixture-types", "lx-safety-and-power"], "hours": 8,
+      "summary": "Read and draw a lighting plan, with symbols for fixtures, positions, circuit numbers and focus notes.",
+      "steps": ["Learn standard symbols for each lantern type on a plan, drawn to scale over the ground plan and section.", "Add a legend with channel numbers, circuit numbers, colour, gobo and focus area for each fixture.", "Draw the plan in pencil first, with bar positions and rigging heights marked in metres.", "Use free or paid CAD software such as Vectorworks or a free alternative, once you can draw by hand."],
+      "drills": ["Draw a rig plan for a 6 by 4 metre stage with 16 fixtures in 90 minutes.", "Take a plan from a real show and tabulate every fixture with its channel and colour.", "Check a plan for overloads by adding wattage on every dimmer."],
+      "mastery": "You produce a scaled lighting plan and instrument schedule that a technician can rig and patch with no questions.",
+      "mistakes": ["Drawing fixtures with no circuit or channel numbers.", "Not drawing to scale so positions do not fit.", "Forgetting rigging bars have a weight limit."]
+    },
+    {
+      "id": "lx-rigging-and-focus", "name": "Rigging, Patching and Focusing", "tier": 2, "requires": ["lx-reading-plans"], "hours": 12,
+      "summary": "Hang, connect and aim lanterns precisely so every area is lit exactly as planned.",
+      "steps": ["Hang lanterns on a bar with a rated clamp, tighten it fully, and add a safety bond before you let go.", "Patch each fixture to its dimmer and DMX channel in the desk and check each one individually.", "Focus each lantern on its target area, sharpening the edge with the lens and trimming with shutters.", "Record focus notes and cross-check that all pools overlap evenly at head height without hitting the audience."],
+      "drills": ["Rig and focus 12 lanterns on a practice bar in under 2 hours with a partner.", "Focus 4 lanterns to cover four equal areas with blended edges.", "Run a patch check on a full rig in 20 minutes and find every wrong channel."],
+      "mastery": "You rig, patch and focus a 16-fixture rig in 3 hours with all lanterns correct, bonded and shuttered with no spill on the scenery.",
+      "mistakes": ["Leaving a clamp finger-tight.", "Forgetting the safety bond on a lantern.", "Focusing from the floor without checking head height."]
+    },
+    {
+      "id": "lx-desk-programming", "name": "Desk Programming Basics", "tier": 2, "requires": ["lx-rigging-and-focus"], "hours": 14,
+      "summary": "Use a lighting console to build looks, record them as cues and play them back in order.",
+      "steps": ["Learn your desk layout: faders, channel selection, intensity, colour and the difference between live and blind.", "Build a look by selecting channels and setting levels, then record it as a cue with a number and a fade time.", "Edit cues with update and track options so a change does not alter later cues unintentionally.", "Save show files often, label them with dates and keep a backup on a USB stick."],
+      "drills": ["Record 10 cues for a 3-minute scene with fades between 2 and 6 seconds.", "Rebuild a full show file from your notes in 45 minutes.", "Practise tracking changes by editing cue 3 and checking cues 4 to 6 stay as intended."],
+      "mastery": "You can program and play back a 30-cue show on a console, with correct fades and no lost data, from a blank file in under 2 hours.",
+      "mistakes": ["Not saving the show file and losing an hour of work.", "Editing a cue and forgetting that tracking changes later ones.", "Using snap cues where a fade is needed."]
+    },
+    {
+      "id": "lx-design-concept", "name": "Design Concept and Script Analysis", "tier": 3, "requires": ["lx-light-theory", "lx-reading-plans"], "hours": 15,
+      "summary": "Turn a script and the director's vision into a coherent lighting concept with a clear visual idea.",
+      "steps": ["Read the script twice and list every time, place, weather, mood and source of light, such as a window or lamp.", "Meet the director and set designer and agree on a key idea, a palette and a few unmistakable looks.", "Create a cue list draft with a number, a page reference, a mood and a fade for each moment.", "Make a mood board and a storyboard of key states, with colour swatches and reference photos."],
+      "drills": ["Analyse a one-act play and write a 2-page lighting concept in one evening.", "Create 8 storyboard frames showing the main looks of a scene.", "Present your concept to a friend in 5 minutes and answer three questions."],
+      "mastery": "You can present a written lighting concept and cue draft that a director approves with only minor changes.",
+      "mistakes": ["Lighting the page instead of the story.", "Choosing a palette that clashes with costume or set.", "Not discussing your ideas with the set designer."]
+    },
+    {
+      "id": "lx-gobos-colour-effects", "name": "Gobos, Colour Mixing and Special Effects", "tier": 3, "requires": ["lx-desk-programming", "lx-light-theory"], "hours": 12,
+      "summary": "Add texture and movement with patterns, colour mixing and effects such as haze and chases.",
+      "steps": ["Place a gobo in a profile, focus it until it is sharp or deliberately soft, and rotate it for the intended orientation.", "Mix colour with LED fixtures using RGB or CMY values and compare to gel references for each look.", "Use haze, but only with approval from the venue, and check fire alarm sensitivity first.", "Program effects such as a flicker for fire or a slow colour fade and check they do not distract from the actors."],
+      "drills": ["Create five colour looks on a test wall by mixing values and recording them.", "Program a candle flicker effect on a single channel with a realistic rate and depth.", "Test a gobo at three focus settings and choose the best for a window shadow."],
+      "mastery": "You build a scene with a gobo, a mixed colour and an effect that reads clearly to an audience at the back of the house.",
+      "mistakes": ["Using haze without telling the venue and setting off alarms.", "Running an effect so fast it distracts.", "Putting a gobo in backwards."]
+    },
+    {
+      "id": "lx-technical-rehearsal", "name": "Plotting Session and Technical Rehearsal", "tier": 3, "requires": ["lx-design-concept", "lx-desk-programming"], "hours": 18,
+      "summary": "Work through the plotting session and tech with the director and stage manager, building the show in the room.",
+      "steps": ["Prepare a cue skeleton in advance, so the plotting session is for refining looks and not building from nothing.", "During tech, move quickly, label cues clearly and communicate with the stage manager about timing and warnings.", "Keep notes for each cue, listing changes you want in the next break, and prioritise issues that affect safety or visibility.", "Check that cues make sense from the back of the house, from the sides and from the first row."],
+      "drills": ["Plot a 25-cue scene in under 90 minutes with a friend acting as director.", "Run a 20-minute notes session and update cues after each scene.", "Walk the auditorium and check visibility from 5 different seats."],
+      "mastery": "You plot and finish a full show in the available tech time, with cues that the director and stage manager approve with few changes.",
+      "mistakes": ["Spending an hour on one cue and running out of time.", "Not checking sightlines from the audience.", "Ignoring notes from the stage manager."]
+    },
+    {
+      "id": "lx-moving-lights-and-pixel", "name": "Moving Lights, DMX and Networking", "tier": 4, "requires": ["lx-gobos-colour-effects", "lx-technical-rehearsal"], "hours": 25,
+      "summary": "Control intelligent fixtures and understand the data systems behind modern rigs, from DMX addressing to Art-Net.",
+      "steps": ["Learn fixture personalities, DMX addressing and modes, and how a universe contains 512 channels.", "Program positions, colour, gobo and focus palettes so you can recall them without rebuilding each cue.", "Set up a simple network using Art-Net or sACN, with correct IP addresses and a managed switch.", "Troubleshoot data faults by checking cables, terminators, address clashes and the mode on each fixture."],
+      "drills": ["Address and patch 8 moving lights in a fresh show file in 45 minutes.", "Build 12 palettes and use them to program a 10-cue sequence.", "Find and fix three deliberate DMX faults set by a friend."],
+      "mastery": "You program and run a show with at least 8 moving fixtures and solve a data fault during tech within 10 minutes.",
+      "mistakes": ["Giving two fixtures the same address.", "Forgetting a DMX terminator at the end of the line.", "Programming everything as absolute values instead of palettes."]
+    },
+    {
+      "id": "lx-original-design", "name": "Original Design for a Full Production", "tier": 4, "requires": ["lx-technical-rehearsal", "lx-gobos-colour-effects"], "hours": 40,
+      "summary": "Design lighting for a full production from first meeting to closing night, at amateur or semi-professional level.",
+      "steps": ["Work with the director and set designer from the first production meeting and keep a design diary with sketches and notes.", "Produce a plan, instrument schedule, colour list and cue sheets on time, and revise them as the set develops.", "Manage the budget for gel, lamps and hire equipment, and check the venue's limits before you finalise anything.", "Run the show or hand over a clear programming file to the operator, with notes on each cue."],
+      "drills": ["Design lighting for a complete 60-minute show from a script, including plot and cue sheet.", "Do a post-show review with the director and write down five things to improve.", "Document the design with photographs of each major cue."],
+      "mastery": "You have designed lighting for at least two complete productions, delivered on schedule, and received written feedback from the director.",
+      "mistakes": ["Over-designing beyond the venue's rig and budget.", "Not documenting the design so no one can reproduce it.", "Failing to visit the venue before drawing the plan."]
+    },
+    {
+      "id": "lx-professional-pathway", "name": "Professional Practice and Teaching", "tier": 5, "requires": ["lx-original-design", "lx-moving-lights-and-pixel"], "hours": 60,
+      "summary": "Work at a professional standard, teach others and build a portfolio that could lead to paid commissions or accreditation.",
+      "steps": ["Build a portfolio with plans, photographs, cue sheets and references for at least five productions.", "Seek training, such as a technical theatre course, a console manufacturer course or an apprenticeship in a theatre.", "Assist an experienced designer on a larger production and learn how they handle budget, communication and pressure.", "Teach a workshop or mentor a student designer, breaking down your process into clear steps."],
+      "drills": ["Prepare a 10-page portfolio and ask two professionals to review it.", "Run a 2-hour workshop on basic rigging and focus for 6 beginners.", "Assist on a professional or high-quality semi-professional production for a full tech week."],
+      "mastery": "You have paid or professionally credited lighting work, a reviewed portfolio and at least one student you have trained to rig and focus safely.",
+      "mistakes": ["Presenting a portfolio with no photographs of the result.", "Ignoring safety certification for work at height.", "Taking on a design bigger than your experience without support."]
+    }
+  ]
+}

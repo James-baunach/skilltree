@@ -1,0 +1,101 @@
+{
+  "hobby": "luthiery",
+  "nodes": [
+    {
+      "id": "tonewoods-and-grain", "name": "Tonewoods and Grain Reading", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Choosing and reading wood decides how an instrument sounds and whether it survives. Quarter-sawn, stable, dry wood is the foundation of everything else.",
+      "steps": ["Learn the main tonewoods: spruce and cedar for tops, mahogany, maple and rosewood for backs and sides.", "Identify quarter-sawn, rift-sawn and flat-sawn boards by looking at the end grain.", "Tap a board while holding it loosely, and listen for a clear, ringing tone.", "Check the moisture content with a meter, aiming for roughly 6 to 8 percent before building."],
+      "drills": ["Examine five boards and sketch the end grain of each, labelling the cut type.", "Tap-test three top blanks and rank them by ring and stiffness."],
+      "mastery": "You can look at a board and tell its cut, check its moisture, and say whether it suits a top, back or neck.",
+      "mistakes": ["Buying flat-sawn wood for a soundboard.", "Using wood that has not acclimatised to your workshop.", "Ignoring runout and cutting across the grain on a neck."]
+    },
+    {
+      "id": "sharpening-and-hand-tools", "name": "Sharpening and Hand Tools", "tier": 1, "requires": [], "hours": 10,
+      "summary": "Luthiery runs on razor-sharp chisels, planes and scrapers. Sharpening skill is the first real step towards clean, tear-free work.",
+      "steps": ["Flatten the back of a chisel on a 1000 grit stone, then work up through 4000 and 8000 grit.", "Hone a 25 degree bevel using a guide until you raise a burr, then remove it on the back.", "Set a small block plane for a very fine shaving, and plane with the grain.", "Sharpen a cabinet scraper by burnishing a hook, and test it on a scrap of hardwood."],
+      "drills": ["Sharpen a chisel until it shaves the hair on your forearm, and repeat on two more chisels.", "Plane a 30 cm board until you can take a shaving as thin as paper from end to end."],
+      "mastery": "You can sharpen a chisel and plane to shave thin, continuous curls from spruce without any tear-out.",
+      "mistakes": ["Rocking the blade and rounding the bevel.", "Skipping the back of the chisel.", "Working with dull tools and forcing the cut, which risks slipping and cutting yourself."]
+    },
+    {
+      "id": "measuring-and-templates", "name": "Measuring, Templates and Plans", "tier": 1, "requires": ["sharpening-and-hand-tools"], "hours": 6,
+      "summary": "Accurate measuring and well-made templates make instruments repeatable. Scale length and symmetry errors cannot be fixed later.",
+      "steps": ["Learn to read a plan and find the scale length, body outline and the bridge position.", "Make a centreline on every blank with a marking gauge, and use it as the reference for all measurements.", "Cut a template from 6 mm MDF, and refine it with files until the curves are fair.", "Check symmetry by flipping the template and looking for gaps."],
+      "drills": ["Make a template for a ukulele body outline and test it flipped over for symmetry.", "Mark out and check a 650 mm scale length with a steel rule, repeating it 5 times."],
+      "mastery": "You can make a template that matches the plan to within 0.5 mm and stays symmetrical when flipped.",
+      "mistakes": ["Measuring from the edge instead of the centreline.", "Trusting a plastic ruler.", "Rushing the template, which copies every error into every instrument."]
+    },
+    {
+      "id": "ukulele-build", "name": "First Build: A Simple Ukulele", "tier": 2, "requires": ["tonewoods-and-grain", "measuring-and-templates"], "hours": 40,
+      "summary": "A ukulele introduces nearly every luthier skill in a small package: joining plates, bending sides, bracing, and gluing a box.",
+      "steps": ["Join two book-matched halves for top and back, and thickness them to about 2.5 mm with a plane and scraper.", "Bend sides over a hot pipe or bending iron, wearing gloves and keeping the iron under 150 degrees.", "Glue the sides to the neck block and tail block in a mould, and add linings.", "Brace the top and back, then close the box with clamps, checking squareness as you go."],
+      "drills": ["Thickness a top plate to a uniform 2.5 mm, checking at nine points with a caliper.", "Bend three side blanks from scrap wood before using good timber."],
+      "mastery": "You can complete a ukulele body that is square and glued without gaps or twist.",
+      "mistakes": ["Burning the wood on the bending iron.", "Leaving the plates uneven in thickness.", "Using too much glue, which squeezes out and ruins finishing."]
+    },
+    {
+      "id": "bending-sides", "name": "Bending and Binding Sides", "tier": 2, "requires": ["ukulele-build"], "hours": 14,
+      "summary": "Good side bending avoids cracks and spring-back. Binding then protects the edge and adds beauty.",
+      "steps": ["Thickness sides to 2 mm, and mist the wood lightly before touching a hot bending iron.", "Bend the waist first, then the bouts, easing the wood slowly without forcing it.", "Hold the bent shape in a mould for several hours and let it cool completely.", "Cut a binding channel with a router, glue binding strips, and scrape them flush."],
+      "drills": ["Bend 6 sides from rosewood or maple offcuts and note how many crack, and why.", "Cut a binding channel 2 mm deep and 3 mm wide, with no tear-out, on a scrap."],
+      "mastery": "You can bend a full set of sides with no cracks, and fit binding with tight corners.",
+      "mistakes": ["Pushing the wood too fast around tight curves.", "Using water that soaks rather than mists.", "Routing against the grain and chipping the edge."]
+    },
+    {
+      "id": "joinery-and-gluing", "name": "Joinery, Glue and Clamping", "tier": 2, "requires": ["ukulele-build"], "hours": 8,
+      "summary": "Strong, invisible joints come from well-fitted wood and the right glue. Hide glue is the traditional choice because it is reversible for repairs.",
+      "steps": ["Shoot plate edges with a long plane and a shooting board until two halves meet with no light showing through.", "Warm hide glue to about 60 C, brush it on thinly, and clamp or tape the joint straight away.", "Use cauls and go-bar sticks to apply even pressure across a brace or a binding.", "Clean squeeze-out with a damp cloth before it hardens, and let joints cure overnight."],
+      "drills": ["Join two spruce halves and hold the glued board up to a light to check for any gap.", "Glue 6 test blocks with hide glue and PVA, then break them and see where each fails."],
+      "mastery": "You can join a two-piece plate with a seam that is invisible against the light and strong enough to bend without opening.",
+      "mistakes": ["Using too much glue so it squeezes out and stains the wood.", "Clamping a joint that has gaps, which only hides the problem.", "Letting hide glue overheat and lose its strength."]
+    },
+    {
+      "id": "bracing-and-voicing", "name": "Bracing and Tap-Tone Voicing", "tier": 3, "requires": ["bending-sides"], "hours": 25,
+      "summary": "Bracing controls both strength and sound. Voicing means scraping braces while testing the plate's tap tone to tune it.",
+      "steps": ["Choose a bracing pattern, such as X-bracing for a steel-string, and cut braces from quartered spruce.", "Glue braces on a curved dish or go-bar deck to give the top its dome.", "Tap the plate, listen to its pitch, and scrape the brace tops to lower the tone gently.", "Record the plate's thickness and tap tones at each step in a build notebook."],
+      "drills": ["Tap-test the top at three stages: bare, braced, and trimmed, and write down each pitch.", "Carve a scalloped X-brace and compare its stiffness with an unscalloped one by flexing by hand."],
+      "mastery": "You can brace a guitar top and voice it to a documented tap tone, with notes that explain every cut.",
+      "mistakes": ["Over-scraping and weakening the top.", "Gluing braces without clamping pressure so they lift later.", "Not keeping notes, so results cannot be repeated."]
+    },
+    {
+      "id": "neck-and-fretboard", "name": "Neck Carving and Fretboard", "tier": 3, "requires": ["bending-sides"], "hours": 24,
+      "summary": "A neck must be straight, comfortable and strong. Cutting accurate fret slots makes the instrument play in tune across the board.",
+      "steps": ["Cut a neck blank with a slight angle for the headstock, and add a scarf joint or a carved volute for strength.", "Carve the profile with a spokeshave and rasps, checking against a thumb-fit template every few minutes.", "Mark fret positions with a fret calculator, and cut slots to 0.6 mm with a fret saw.", "Press the frets in with a hammer or press, and dress the ends smooth and flush."],
+      "drills": ["Carve three neck profiles, C, D and V, and compare how each feels in the hand.", "Cut 20 fret slots and measure each against the calculated position, aiming for under 0.2 mm error."],
+      "mastery": "You can build a neck whose frets are within 0.2 mm of the calculated positions and which holds a true, straight relief.",
+      "mistakes": ["Carving past the truss rod channel.", "Cutting fret slots at the wrong depth.", "Skipping the fret-end dressing, which leaves sharp edges."]
+    },
+    {
+      "id": "finishing-and-french-polish", "name": "Finishing and French Polish", "tier": 3, "requires": ["bracing-and-voicing"], "hours": 20,
+      "summary": "A thin finish protects the wood without choking the tone. Shellac and French polish give a classic, repairable result.",
+      "steps": ["Sand through grits up to 400, wipe the surface, and raise the grain with a damp cloth before the final sanding.", "Seal pores with grain filler, then apply a first coat of shellac with a cotton pad.", "Build thin coats in circular passes, adding a few drops of oil to the pad, and let each coat harden.", "Work in a ventilated space, wear a respirator for solvents, and store rags flat to dry because they can ignite."],
+      "drills": ["Polish a scrap board with 20 thin coats and compare it with 5 thick coats.", "Do three sessions on a test top and note the sheen after each."],
+      "mastery": "You can apply a thin, even French polish to a full top without runs, orange peel or visible pad marks.",
+      "mistakes": ["Applying thick coats that dull the tone.", "Leaving solvent-soaked rags bunched up, which is a fire risk.", "Skipping dust control and trapping specks in the finish."]
+    },
+    {
+      "id": "setup-and-intonation", "name": "Setup, Action and Intonation", "tier": 4, "requires": ["neck-and-fretboard", "finishing-and-french-polish"], "hours": 25,
+      "summary": "A well-built instrument still needs a setup: neck relief, string height, nut slots and bridge compensation make it comfortable and in tune.",
+      "steps": ["Set neck relief with the truss rod using a feeler gauge, aiming for around 0.2 mm at the middle.", "File nut slots to the right depth with proper nut files, so strings sit just above the first fret.", "Set action at the twelfth fret, then compensate the saddle for each string.", "Check intonation with a tuner by comparing the open string to the twelfth-fret harmonic and fretted note."],
+      "drills": ["Do a full setup on an instrument and record the measurements before and after.", "Cut a bone nut from scratch and fit it so no string buzzes or pinches."],
+      "mastery": "You can set up an instrument to plan, with action within 0.25 mm of target and intonation within 3 cents at the twelfth fret.",
+      "mistakes": ["Cutting nut slots too deep, which cannot be undone.", "Over-tightening the truss rod and cracking the neck.", "Ignoring intonation compensation on the saddle."]
+    },
+    {
+      "id": "guitar-build", "name": "Full Steel-String or Classical Guitar", "tier": 4, "requires": ["bracing-and-voicing", "neck-and-fretboard"], "hours": 120,
+      "summary": "A full guitar combines every skill: plate voicing, neck joints, rosette inlay, binding, bridge gluing and finishing, all within tight tolerances.",
+      "steps": ["Plan the full build in order and gather all templates, moulds and materials before cutting wood.", "Build the body, rosette, bridge and neck, and join the neck with a dovetail or bolt-on joint.", "Glue the bridge with accurate placement and clamp it well, as the string pull is strong.", "Finish, set up, and play-test, then listen for weak notes and note what to change next time."],
+      "drills": ["Make a rosette from five rings of wood or purfling, with joints under 0.3 mm.", "Fit a dovetail neck joint so it needs no gap filler and sits at the right angle."],
+      "mastery": "You can build a complete guitar that plays in tune up the neck, sounds balanced, and holds its setup for at least six months.",
+      "mistakes": ["Placing the bridge even a few millimetres off.", "Skipping the neck-angle check before gluing.", "Over-stringing with a heavy gauge before the glue has fully cured."]
+    },
+    {
+      "id": "violin-family-or-advanced", "name": "Advanced Instrument: Archtop or Violin Family", "tier": 5, "requires": ["guitar-build", "setup-and-intonation"], "hours": 250,
+      "summary": "Carving arched plates by hand and graduating them by tone is the pinnacle of the craft, and demands precise judgement of thickness and stiffness.",
+      "steps": ["Carve the outside arching with gouges and planes, using a set of arching templates to check every section.", "Hollow the inside to a graduation map, checking thickness with a caliper and tapping for tone.", "Fit the bass bar or braces, then carve the f-holes with a knife and fine files.", "Varnish in thin layers with oil or spirit varnish, and have a player test the finished instrument."],
+      "drills": ["Carve one set of plates to a published graduation map, and compare tap tones with the aim.", "Cut a pair of f-holes that are mirror images, with edges clean under a 10x loupe."],
+      "mastery": "You can build a fully carved instrument that a professional player judges as good in tone and response.",
+      "mistakes": ["Carving too thin and ruining the plate.", "Rushing varnish layers so they trap solvent.", "Ignoring feedback from players after the first trial."]
+    }
+  ]
+}

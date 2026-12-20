@@ -1,0 +1,102 @@
+{
+  "hobby": "piano-tuning",
+  "nodes": [
+    {
+      "id": "piano-anatomy", "name": "Piano Anatomy and Tools", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Learn what is inside an upright or grand piano and what each tuning tool does. You need this vocabulary before you touch a pin.",
+      "steps": ["Open an upright and identify strings, tuning pins, the pinblock, bridges, soundboard and the plate, naming each aloud.", "Learn the tuning lever, its head types and handle lengths, plus felt strip mutes, Papps wedge mutes and a tuning fork.", "Count the notes, strings per note and how the bass wound strings differ from the plain steel trichords.", "Study how string tension totals roughly 18 tons, and why careless handling of pins can crack a plate or break a string."],
+      "drills": ["Label a diagram of a piano from memory 3 times until you get every part right.", "Handle your lever on a practice pin board for 20 minutes, seating and removing it 50 times."],
+      "mastery": "You can name 20 piano parts, describe the job of each tuning tool, and seat your lever correctly on a pin without wobble.",
+      "mistakes": ["Pulling on a pin without a firm seat on the lever and slipping off.", "Ignoring the danger of snapped strings flying toward your face.", "Buying cheap tools that bend or round off the pin head."]
+    },
+    {
+      "id": "pitch-and-beats", "name": "Pitch, Intervals and Beats", "tier": 1, "requires": ["piano-anatomy"], "hours": 8,
+      "summary": "Tuning is about listening to beats, the slow pulsing of two near pitches. Learn to hear and count them before you adjust anything.",
+      "steps": ["Strike two strings slightly apart in pitch and listen for the pulses, counting beats per second.", "Study equal temperament and why the fifths are narrow and the thirds are wide in each octave.", "Play perfect octaves on a piano or app and learn to hear the shimmer vanish as they come into tune.", "Use a tuner app to check how many cents each beat represents, but trust your ear for the final result."],
+      "drills": ["Detune a synth or a tuning app by 2 to 8 Hz of beat, and count beats over 10 seconds, 10 times.", "Listen to 20 pairs of octaves, deciding if they are pure or beating, then check against an app."],
+      "mastery": "You can count beat rates between 1 and 8 per second in a pair of notes and tell whether an octave is pure or beating.",
+      "mistakes": ["Trusting a tuner app and never training your ear.", "Counting beats while others notes are ringing nearby.", "Confusing a vibrato or room echo with an actual beat."]
+    },
+    {
+      "id": "mutes-and-setup", "name": "Muting and Setup", "tier": 1, "requires": ["piano-anatomy"], "hours": 5,
+      "summary": "Isolate one string at a time with felt and rubber mutes. Clean muting is the quiet discipline behind every accurate tuning.",
+      "steps": ["Feed a felt strip between the strings of the middle section so only the centre string of each note can sound.", "Place Papps or rubber wedges in the upper treble to mute the outer strings of a trichord.", "Strike with a consistent touch using the same finger and the same force on each key.", "Check that the piano is safe to work on, with the music stand, key cover and lid out of your way."],
+      "drills": ["Mute and unmute a full temperament octave 5 times, aiming for under 3 minutes each.", "Play a single muted string 20 times with the same force and listen for consistent volume."],
+      "mastery": "You can lay a temperament strip across one octave and sound a single string at a time on every note without any sympathetic ringing.",
+      "mistakes": ["Leaving a stray string unmuted so unwanted beating confuses you.", "Using too much muting force and shifting nearby strings.", "Varying your touch so the beats are impossible to compare."]
+    },
+    {
+      "id": "pin-setting", "name": "Setting the Pin", "tier": 2, "requires": ["pitch-and-beats", "mutes-and-setup"], "hours": 15,
+      "summary": "Moving a pin without it springing back is the physical heart of tuning. You learn the twist, the flex and the settle.",
+      "steps": ["Seat the lever firmly on the pin and keep the lever angle consistent, about 10 to 15 degrees from vertical on an upright.", "Move the pin in tiny steps, using pull and a slight turn so the pin and string stay under steady tension.", "Pull the note a touch sharp, then lower it to the target pitch to remove the slack in the wire at the bridge.", "Test the set by striking the key hard, then soft, and check that the pitch is stable."],
+      "drills": ["Tune a single unison on a practice piano 20 times, making sure it holds when you play hard.", "Raise a string by 10 cents and lower it back 10 times, testing stability each time."],
+      "mastery": "You can tune a unison to zero beats and have it hold after 10 hard blows, with no string slipping on 9 of 10 attempts.",
+      "mistakes": ["Over-torquing the pin and breaking a string.", "Setting pitch without releasing tension in the string over the bridge, so it drifts back.", "Using the wrong lever angle and loosening the pinblock over time."]
+    },
+    {
+      "id": "unisons", "name": "Tuning Unisons", "tier": 2, "requires": ["pin-setting"], "hours": 12,
+      "summary": "Make two or three strings of one note sound as a single, clean pitch. Good unisons give a piano its focus and sustain.",
+      "steps": ["Tune the first string of a note to the reference, then unmute and tune the second until the beating stops.", "Add the third string of a trichord and tune it against the first two until they blend into one tone.", "Listen for a slow pulse when the unison is almost clean, and a pure ring when it is truly zero.", "Check each unison after the next one is done, since neighbouring strings can shift them."],
+      "drills": ["Tune the unisons of 3 full octaves, checking each against a reference after you finish.", "Do a speed trial: tune 12 unisons in under 12 minutes with no beats remaining."],
+      "mastery": "You can tune all the unisons in one piano octave to zero beats with strings stable after a hard test blow.",
+      "mistakes": ["Tuning strings against each other instead of the reference note.", "Leaving a slight beat and assuming no one will hear it.", "Ignoring a loose pin that lets one string wander."]
+    },
+    {
+      "id": "temperament-octave", "name": "Setting the Temperament", "tier": 3, "requires": ["unisons"], "hours": 25,
+      "summary": "Set the 12 notes of the middle octave using fifths and thirds with exact beat rates. Everything else in the piano is tuned from this foundation.",
+      "steps": ["Set A4 at 440 Hz from a fork or an electronic reference, and tune A3 as a pure octave below it.", "Tune up a cycle of fourths and fifths from F3 to F4 using the standard temperament sequence.", "Check each fifth for a very slow beat and each major third for a faster beat that rises up the octave.", "Verify with contrasting tests such as major thirds, minor thirds and tenths, correcting any outliers."],
+      "drills": ["Set a full temperament 10 times on a practice piano, aiming for under 25 minutes each time.", "Check each third and fifth by ear and note which beat rates you got wrong, then repeat."],
+      "mastery": "You can set an even temperament across the middle octave in under 25 minutes with thirds that beat progressively faster from F3 to A4.",
+      "mistakes": ["Setting beats by counting them wrong and never checking with a test interval.", "Leaving the temperament octave uneven and trying to fix it from the outside notes.", "Letting the A4 reference drift during a long session."]
+    },
+    {
+      "id": "full-keyboard", "name": "Tuning the Whole Keyboard", "tier": 3, "requires": ["temperament-octave"], "hours": 30,
+      "summary": "Extend from the temperament octave to all 88 keys using octave tests and stretch. This is a full professional tuning.",
+      "steps": ["Tune upward in octaves from the temperament, using 4:2 and 6:3 octave tests to find the right stretch.", "Tune the bass downward, noting that wound strings have greater inharmonicity and need a wider stretch.", "Tune the treble by balancing double and triple octaves, listening for clean, bright but not harsh tops.", "Run through the keyboard with chords and melodies to check overall evenness before you finish."],
+      "drills": ["Tune a whole practice piano from A440 in under 90 minutes, five times over several weeks.", "Test with major triads on each root across the keyboard and note any note that sounds rough."],
+      "mastery": "You can complete a full 88 key tuning in under 90 minutes that stays within a few cents on a recheck the next day.",
+      "mistakes": ["Tuning pure octaves and ending up with a flat sounding top end.", "Skipping unison checks in the bass, where beats are slow and easy to miss.", "Not rechecking the temperament after tuning the extremes."]
+    },
+    {
+      "id": "pitch-raising", "name": "Pitch Raising and Problem Pianos", "tier": 4, "requires": ["full-keyboard"], "hours": 40,
+      "summary": "Many pianos arrive far flat. Raising pitch safely and handling old or damaged instruments separates technicians from hobbyists.",
+      "steps": ["Measure how many cents flat the piano is with a tuner app and decide if a rough pitch raise pass is needed.", "Do a fast first pass that overshoots slightly, followed by a fine tuning pass, so tension evens out across the plate.", "Identify loose pins, cracked bridges and rusted strings, and learn when to recommend a repair or a rebuild.", "Learn to replace a broken bass or treble string, including measuring the old wire and tying a coil at the pin."],
+      "drills": ["Do 3 pitch raises on pianos that are 30 cents or more flat, followed by a fine tuning.", "Replace 2 treble strings on a practice piano, timing yourself and checking stability after 1 day."],
+      "mastery": "You can raise a piano that is 50 cents flat to A440 and fine tune it, and replace a broken string, all within one visit.",
+      "mistakes": ["Skipping the pitch raise and tuning a very flat piano once, which drifts back immediately.", "Forcing a loose pin instead of recommending repair.", "Working on a damaged plate or cracked soundboard without warning the owner."]
+    },
+    {
+      "id": "regulation-basics", "name": "Regulation and Voicing Basics", "tier": 4, "requires": ["full-keyboard"], "hours": 40,
+      "summary": "Tuning is only part of a piano's sound and touch. Learn simple regulation and voicing so you can improve how the instrument plays and sounds.",
+      "steps": ["Learn the action: hammers, wippens, dampers, let off and drop, and how each adjustment alters touch.", "Level keys and set key dip at about 10 mm, using key paper punchings under the key frames.", "Check hammer line and hammer to string distance, and address obvious problems like sticking keys and noisy dampers.", "Voice a hammer lightly by needling the shoulder to soften a harsh note, always testing a little at a time."],
+      "drills": ["Regulate let off and drop on 12 notes of an upright, measuring each adjustment.", "Needle voice 5 hammers by a small amount, comparing the tone before and after."],
+      "mastery": "You can level and regulate an octave of keys to within 0.25 mm on key dip and let off, and soften a bright hammer without damaging the felt.",
+      "mistakes": ["Over-needling a hammer so the tone becomes dull and cannot be restored.", "Making regulation changes without measuring the starting point.", "Ignoring tuning after regulation, which shifts the piano slightly."]
+    },
+    {
+      "id": "business-and-ethics", "name": "Working with Customers", "tier": 4, "requires": ["pitch-raising"], "hours": 25,
+      "summary": "A good tuner is also a good communicator. Learn to quote honestly, explain what you did, and look after other people's treasured instruments.",
+      "steps": ["Write a clear service sheet that lists tuning, pitch raise, minor repairs and charges, with a visit time estimate.", "Practise explaining humidity, regular tuning schedules and why a piano goes out of tune, in plain English.", "Carry insurance, protect floors and instruments, and keep your tools tidy and counted before leaving each job.", "Keep records for each piano: date, pitch found, pitch left, repairs and advice you gave."],
+      "drills": ["Role play 3 customer conversations about cost and condition with a friend, getting feedback.", "Write a service record for 5 tunings, including notes on humidity and the next recommended visit."],
+      "mastery": "You can quote, perform and document a tuning visit, and explain your findings to the owner in under 5 minutes without jargon.",
+      "mistakes": ["Over promising results on a piano with a cracked pinblock.", "Leaving without telling the owner about a serious fault.", "Not recording what you found, so the next visit starts blind."]
+    },
+    {
+      "id": "stability-and-humidity", "name": "Stability, Humidity and Tuning Hygiene", "tier": 3, "requires": ["unisons"], "hours": 10,
+      "summary": "A tuning only lasts if the piano is stable. Learn how humidity moves the soundboard and how to make your work hold.",
+      "steps": ["Read a hygrometer in the room and note how pitch drifts between dry winter air and humid summer air.", "Learn about humidity control systems that sit inside the piano, and when to recommend one to a client.", "Set each pin with a firm test blow so the string seats evenly across the bridge and the nut.", "Advise owners to keep the piano away from heaters, windows and outside walls, and to tune twice a year."],
+      "drills": ["Log pitch and humidity for one practice piano weekly over 8 weeks and plot the drift.", "Tune the same piano twice in different seasons and compare how many cents it moved."],
+      "mastery": "You can explain in plain terms why a piano drifts with the seasons and show on a logged piano that your tunings hold within 5 cents over one month.",
+      "mistakes": ["Tuning a piano straight after it moved from a cold room, before it has acclimatised.", "Ignoring a very dry room that is cracking the soundboard.", "Promising a tuning will last a year in an unstable room."]
+    },
+    {
+      "id": "mastery-certification", "name": "Certification and Concert Level Work", "tier": 5, "requires": ["regulation-basics", "business-and-ethics"], "hours": 80,
+      "summary": "Reach professional level, ideally with a recognised exam. Concert and recording work demands a fast, accurate and stable tuning every time.",
+      "steps": ["Prepare for an exam such as the Piano Technicians Guild registered technician exams, practising each section under timed conditions.", "Learn to tune a concert grand in under 60 minutes, with attention to unison stability and a clean, even top end.", "Work with a mentor or a piano shop for supervised tunings, repairs and a full action regulation.", "Offer a training session or write a guide for new technicians, teaching what you wish you had known."],
+      "drills": ["Do 5 timed full tunings of a grand piano at under 60 minutes, rechecking drift after 24 hours.", "Complete a mock exam tuning and have a skilled technician grade it note by note."],
+      "mastery": "You can tune a grand piano to professional exam standards in under an hour, and pass a recognised technician assessment or have a mentor sign it off.",
+      "mistakes": ["Rushing the tuning to hit the clock and leaving unstable unisons.", "Skipping real concert experience and assuming practice pianos are enough.", "Never asking for a critical listening by another technician."],
+      "resources": [{ "title": "Piano Technicians Guild", "kind": "site", "by": "Piano Technicians Guild", "url": "https://www.ptg.org" }]
+    }
+  ]
+}

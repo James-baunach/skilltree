@@ -1,0 +1,101 @@
+{
+  "hobby": "modular-synths",
+  "nodes": [
+    {
+      "id": "signal-basics", "name": "Audio, CV and Gate Signals", "tier": 1, "requires": [], "hours": 4,
+      "summary": "A modular patch moves three kinds of signal: audio, control voltage (CV) and gates or triggers. Knowing which is which keeps you from patching nonsense.",
+      "steps": ["Identify jack types on your case: inputs and outputs, usually 3.5mm mono.", "Learn that audio runs at about 10 volts peak to peak, while CV commonly ranges 0 to 5 or minus 5 to 5 volts.", "Understand gates as on/off signals and triggers as short pulses.", "Read each module's front panel and label what each jack does in a notebook."],
+      "drills": ["Take a basic module and label every jack as audio, CV or gate in ten minutes.", "Patch an oscillator into a mixer and out to speakers, then into headphones, to hear a raw audio signal."],
+      "mastery": "You can look at three unfamiliar modules and correctly label every jack as audio, CV or gate.",
+      "mistakes": ["Plugging outputs into outputs.", "Sending a full-level modular signal into a quiet speaker input.", "Assuming all jacks accept any signal."]
+    },
+    {
+      "id": "case-power-safety", "name": "Cases, Power and Safe Handling", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Eurorack modules need correct power and ribbon-cable orientation. A wrong connection can destroy a module in a second.",
+      "steps": ["Learn that the red stripe on the ribbon cable marks negative 12 volts, matching the -12V pin on the module.", "Turn the case off and unplug it before connecting or removing any module.", "Check total current draw in milliamps against your power supply's rating.", "Leave space above and below modules for airflow."],
+      "drills": ["Make a power budget sheet for your planned modules and total each rail in milliamps.", "Practise inspecting a ribbon connector and describing the orientation aloud before each install."],
+      "mastery": "You can install a module with the case unplugged, the red stripe correct, and a power budget that stays under 80 percent of your supply.",
+      "mistakes": ["Plugging the ribbon in backwards.", "Adding modules with the case switched on.", "Overloading the power supply and getting noise or failures."]
+    },
+    {
+      "id": "vco-vcf-vca", "name": "The Voice: VCO, VCF, VCA", "tier": 1, "requires": ["signal-basics"], "hours": 8,
+      "summary": "The voltage-controlled oscillator, filter and amplifier are the building blocks of every classic synth voice. Patching them in sequence teaches the whole architecture.",
+      "steps": ["Patch the oscillator output to the filter input, then the filter output to the amplifier and out.", "Sweep the filter cutoff while holding a note and hear the harmonics change.", "Open and close the amplifier by hand using its gain knob.", "Switch oscillator waveforms between saw, square, triangle and sine and compare."],
+      "drills": ["Record a 30 second sweep of cutoff on each of the four waveforms and describe each in a note.", "Rebuild the VCO to VCF to VCA chain from memory three times."],
+      "mastery": "You can patch a complete oscillator, filter and amplifier chain from scratch in under 2 minutes and explain what each stage does.",
+      "mistakes": ["Leaving the amplifier closed and thinking the patch is broken.", "Pushing the filter resonance to maximum and clipping.", "Forgetting to listen to each waveform in isolation."]
+    },
+    {
+      "id": "envelopes-adsr", "name": "Envelopes and Gates", "tier": 1, "requires": ["vco-vcf-vca"], "hours": 8,
+      "summary": "An envelope turns a gate into a shape of rising and falling voltage. ADSR envelopes make notes that pluck, swell or sustain.",
+      "steps": ["Patch a gate source to the envelope's gate input.", "Send the envelope output to the amplifier's CV input so the note shape follows it.", "Adjust attack, decay, sustain and release one at a time and listen to each effect.", "Send a second envelope to the filter cutoff for a classic bass pluck."],
+      "drills": ["Make five sounds with the same patch using only envelope changes: pluck, pad, stab, swell and drone.", "Set an envelope for a 2 millisecond attack and 200 millisecond decay and play 20 plucks."],
+      "mastery": "You can patch two envelopes to amp and filter and make a pluck, pad and bass sound in 5 minutes.",
+      "mistakes": ["Setting sustain to zero and wondering why notes stop.", "Using the wrong envelope output polarity.", "Forgetting the gate must be held for the sustain stage to be heard."]
+    },
+    {
+      "id": "lfo-modulation", "name": "LFOs and Modulation", "tier": 2, "requires": ["envelopes-adsr"], "hours": 15,
+      "summary": "Low-frequency oscillators create slow movement such as vibrato, tremolo and filter sweeps. Modulation is what makes a modular patch feel alive.",
+      "steps": ["Patch an LFO to the oscillator's frequency input at low depth for vibrato.", "Send the LFO to the filter cutoff for a repeating wah effect.", "Attenuate the modulation depth using an attenuator or attenuverter module.", "Try different LFO shapes and see how they change the pattern."],
+      "drills": ["Create three different modulations from one LFO with a splitter or multiple.", "Set an LFO to 0.25 Hz and sweep a filter for 2 minutes while recording."],
+      "mastery": "You can add vibrato, tremolo and filter movement to a patch with precisely set depths, in under 5 minutes.",
+      "mistakes": ["Modulating too deep and making the pitch seasick.", "Forgetting an attenuator, so CV overwhelms the target.", "Running multiple LFOs at the same rate so the motion feels static."]
+    },
+    {
+      "id": "sequencer-clock", "name": "Clocks and Step Sequencers", "tier": 2, "requires": ["envelopes-adsr"], "hours": 20,
+      "summary": "A clock sets the tempo and a sequencer sends pitch and gate steps in order. Together they produce the rhythmic patterns modular is famous for.",
+      "steps": ["Patch a clock to the sequencer's clock input and its pitch output to the oscillator's 1V/oct input.", "Set the sequencer's pitch knobs for 8 steps and tune them to a scale with a quantizer.", "Send the sequencer's gate output to the envelope to articulate each note.", "Change the step count to create polyrhythms against another sequencer."],
+      "drills": ["Program three 8-step melodies in a minor scale and note each as you go.", "Set clock to 120 bpm and create one pattern with four different lengths of step, from 3 to 7 steps."],
+      "mastery": "You can build a running 16-step bassline with pitch, gate and envelope in under 10 minutes, quantised to a scale.",
+      "mistakes": ["Not connecting the gate output so every step is held.", "Leaving the sequencer unquantised and off-key.", "Mixing up the clock and reset inputs."]
+    },
+    {
+      "id": "quantizer-scales", "name": "Quantizers and Tuning", "tier": 2, "requires": ["sequencer-clock"], "hours": 12,
+      "summary": "The 1V per octave standard maps each semitone to 1/12 of a volt. A quantizer snaps voltages to notes in a chosen scale so melodies stay musical.",
+      "steps": ["Learn the 1V/oct standard and how it maps CV to pitch.", "Patch a random or LFO source into a quantizer and then into the oscillator.", "Select minor, major, pentatonic or whole-tone scales and compare.", "Use a tuner to check that your oscillator tracks accurately over several octaves."],
+      "drills": ["Run a random voltage through five different scales and note which feels most stable.", "Tune an oscillator across 4 octaves and write down the cents error at each C."],
+      "mastery": "You can quantise a random source to a scale of your choice and keep the oscillator in tune across 3 octaves.",
+      "mistakes": ["Skipping oscillator calibration so intervals drift.", "Setting the quantizer to chromatic and still hearing wrong notes.", "Forgetting to give the oscillator time to warm up."]
+    },
+    {
+      "id": "mixing-effects", "name": "Mixing, Effects and Space", "tier": 3, "requires": ["lfo-modulation", "quantizer-scales"], "hours": 25,
+      "summary": "Modular systems need mixers, delays, reverbs and distortion to shape their final sound. Learn gain staging so the patch sounds clean or deliberately dirty.",
+      "steps": ["Mix several voices with a mixer module, watching the output level meter.", "Add a delay with feedback and a reverb with a send-and-return style routing.", "Use a wavefolder or distortion for harmonic movement.", "Control the effect parameters with LFOs and envelopes."],
+      "drills": ["Create a 3-voice patch and set levels so none clip at the output.", "Make a feedback delay patch and tame it before the feedback runs away."],
+      "mastery": "You can mix four voices with effects and keep the output peaking at a safe level with no unintended clipping.",
+      "mistakes": ["Turning delay feedback fully up and blowing speakers or ears.", "Clipping the mixer and blaming the oscillators.", "Applying reverb to every voice and losing clarity."]
+    },
+    {
+      "id": "fm-sync-complex", "name": "FM, Sync and Complex Oscillators", "tier": 3, "requires": ["lfo-modulation"], "hours": 30,
+      "summary": "Frequency modulation, oscillator sync and wavefolding create rich, metallic and evolving timbres from simple sources.",
+      "steps": ["Patch one oscillator into another's FM input at audio rate and listen to sidebands appear.", "Use hard sync on the follower oscillator and sweep its pitch for a classic lead sound.", "Fold a sine wave with a wavefolder and modulate the fold amount with an envelope.", "Document each patch in your notes with a diagram."],
+      "drills": ["Create 5 distinct FM tones by changing the ratio between carrier and modulator.", "Record a 60 second sync sweep with an envelope controlling the pitch."],
+      "mastery": "You can create three different timbres using FM, sync and wavefolding and explain the signal path in each.",
+      "mistakes": ["Using non-integer ratios without expecting inharmonic sound.", "Forgetting that FM sounds change with pitch tracking.", "Pushing every parameter to extremes and getting noise."]
+    },
+    {
+      "id": "generative-patching", "name": "Generative and Self-Playing Patches", "tier": 4, "requires": ["mixing-effects", "fm-sync-complex"], "hours": 60,
+      "summary": "Build patches that compose themselves using random voltages, clock dividers, probability gates and feedback.",
+      "steps": ["Use a sample-and-hold module to sample random noise into a quantizer for random melodies.", "Divide a clock with a clock divider to create polyrhythmic triggers for multiple voices.", "Add probability gates so some steps randomly drop out.", "Patch a slow LFO to alter the scale or probability over time."],
+      "drills": ["Let a generative patch run for 20 minutes and record the best 3 minutes.", "Add one new random source each session and note its effect on the music."],
+      "mastery": "You can build a patch that plays itself coherently for 10 minutes with evolving melody, rhythm and timbre.",
+      "mistakes": ["Letting too many random elements run at once, so nothing is recognisable.", "Not recording the happy accidents.", "Forgetting to anchor with a stable pulse or a drone."]
+    },
+    {
+      "id": "performance-system", "name": "Building a Performance System", "tier": 4, "requires": ["generative-patching"], "hours": 80,
+      "summary": "Turn a patch into a repeatable live rig with reliable cables, controllers and a plan for when things go wrong.",
+      "steps": ["Choose modules for hands-on performance, such as faders, buttons and a touch plate.", "Patch the rig in a reliable layout and label cables or use patch diagrams.", "Prepare a set list of patches with sections and transitions.", "Record rehearsal sessions to test timing and fix weak transitions."],
+      "drills": ["Rehearse a 15 minute set four times, patching from a blank panel each time.", "Practise recovering from a mistake, such as a muted voice, within 10 seconds."],
+      "mastery": "You can patch and perform a 15 minute live set from a blank panel with a clear structure and recoverable mistakes.",
+      "mistakes": ["Taking a rig to a gig that has never been tested end to end.", "Relying on a single cable or module that fails.", "Skipping soundcheck and misjudging the level."]
+    },
+    {
+      "id": "original-release", "name": "Original Release and Teaching", "tier": 5, "requires": ["performance-system"], "hours": 150,
+      "summary": "Complete and release an album or live set of original modular music, and share your techniques with other learners.",
+      "steps": ["Write and record an EP of four tracks with distinct patches and arrangements.", "Mix and master the recordings, or work with a mastering engineer.", "Publish with documentation of your patches, such as diagrams or a short video.", "Teach or present a workshop for newcomers on a technique you developed."],
+      "drills": ["Complete a track from blank panel to final mix in one week.", "Document each patch with a diagram and a 100 word explanation."],
+      "mastery": "You have released a body of original modular work of at least 20 minutes and taught a workshop that others could follow.",
+      "mistakes": ["Endless patching without ever finishing a piece.", "Failing to document the patch so it cannot be recreated.", "Chasing new modules instead of developing your own voice."]
+    }
+  ]
+}
