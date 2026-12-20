@@ -1,0 +1,125 @@
+{
+  "hobby": "mental-models",
+  "nodes": [
+    {
+      "id": "map-vs-territory", "name": "Map vs Territory", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Every belief, chart and theory is a simplified map of reality, never reality itself. Remembering this keeps you open to being wrong.",
+      "steps": ["Pick a map you rely on, such as a budget, an org chart or a weather app, and list what it leaves out.", "Compare the map to the real thing and write down one place where they disagree.", "Ask of any new claim: who drew this map, for what purpose, and when was it last updated?", "Keep a notebook page titled 'Where my map was wrong' and add to it weekly."],
+      "drills": ["Spend 15 minutes comparing a subway or road map to the actual streets and list five omissions.", "For three news headlines this week, write what the underlying reality might contain that the headline cannot."],
+      "mastery": "You can take any model you use at work or home and name at least three important things it ignores and one decision it could distort.",
+      "mistakes": ["Treating a metric or dashboard as the thing it measures.", "Rejecting all maps as useless instead of knowing their limits.", "Assuming an old map still fits after the terrain has changed."]
+    },
+    {
+      "id": "first-principles", "name": "First Principles Thinking", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Break a problem into facts you know are true and rebuild upward, instead of copying what everyone else does by analogy.",
+      "steps": ["Write the problem as a question, then list every assumption hiding inside it.", "Mark each assumption as fact, convention or guess, and cross out the guesses and conventions.", "Rebuild an answer using only the remaining facts, such as physics, costs or hard constraints.", "Compare your rebuilt answer to the conventional one and note where they differ."],
+      "drills": ["Take a monthly bill you pay and rebuild its price from raw costs; spend 20 minutes and note the gap.", "Do this for one workplace process per week for three weeks, writing the assumptions you removed."],
+      "mastery": "You can take a common practice and, in 10 minutes, list its hidden assumptions and propose one alternative built from verified facts.",
+      "mistakes": ["Calling an unexamined hunch a first principle.", "Reinventing everything and ignoring tested conventions that exist for good reasons.", "Stopping at the first layer of 'why' instead of asking it several times."]
+    },
+    {
+      "id": "inversion", "name": "Inversion", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Instead of asking how to succeed, ask how you would guarantee failure, then avoid those things. Charlie Munger's favourite trick.",
+      "steps": ["State your goal, then flip it: write 'How could I make this fail for certain?'", "List at least ten ways to fail, including boring and obvious ones.", "Turn each failure into a rule of what to avoid or a check to run.", "Review the list before starting the project and again at the halfway point."],
+      "drills": ["Run a 10-minute inversion on one upcoming project and produce at least 10 failure causes.", "Invert three personal goals this week, such as sleep, savings and fitness, and pick one avoidance rule each."],
+      "mastery": "You can invert a goal in under 10 minutes and produce a list of failure modes from which you adopt at least three concrete avoidance rules.",
+      "mistakes": ["Listing only dramatic failures and missing slow, boring ones.", "Writing the list and never turning it into actions.", "Using inversion only for problems and never for goals."]
+    },
+    {
+      "id": "circle-of-competence", "name": "Circle of Competence", "tier": 1, "requires": ["map-vs-territory"], "hours": 2,
+      "summary": "Know what you truly understand and where your knowledge ends. Good decisions come from staying honest about that boundary.",
+      "steps": ["Draw three rings: things I know well, things I partly know, things I only think I know.", "Place ten topics from your job and life into the rings, using evidence like past predictions.", "Before any decision, note which ring it sits in and who inside the inner ring could advise you.", "Expand the circle slowly by studying one adjacent topic per month."],
+      "drills": ["Make a 10-topic circle map in one 20-minute sitting and test two items by explaining them aloud for 2 minutes each.", "Record five predictions in your own field and five outside it, then score them after a month."],
+      "mastery": "You can state, for any current decision, whether it falls in your circle, with evidence such as a track record or a tested explanation.",
+      "mistakes": ["Confusing familiarity or confidence with competence.", "Never admitting a decision is outside your circle because it feels weak.", "Treating the circle as fixed instead of something you can grow."]
+    },
+    {
+      "id": "second-order-thinking", "name": "Second-Order Effects", "tier": 2, "requires": ["first-principles"], "hours": 4,
+      "summary": "First-order thinking asks what happens next. Second-order thinking asks and then what? Most bad policies and habits fail at step two.",
+      "steps": ["For any decision, write the immediate result, then the result of that result, then a third layer.", "Ask who else changes behaviour in response, and how those reactions loop back to you.", "Separate effects by time: next week, next year, ten years.", "Pick the option whose second and third layers you can live with, not just the first."],
+      "drills": ["Take a news policy, such as a rent cap or a sugar tax, and write three layers of effects in 15 minutes.", "Apply three-layer analysis to five personal decisions over two weeks and check what actually happened."],
+      "mastery": "You can lay out three layers of consequences for a decision, including at least one reaction by other people, and later show which predictions held.",
+      "mistakes": ["Stopping at the layer that feels good.", "Ignoring how other people adapt to a new rule.", "Inventing endless speculative layers instead of the likely two or three."]
+    },
+    {
+      "id": "opportunity-cost", "name": "Opportunity Cost and Trade-offs", "tier": 2, "requires": ["circle-of-competence"], "hours": 3,
+      "summary": "Every choice costs the best thing you gave up. Seeing the hidden alternative makes spending of time and money far wiser.",
+      "steps": ["For each major commitment, name the next-best use of the same time or money.", "Convert hours into a rough value so that a meeting or a purchase has a visible price.", "Compare options side by side on one page instead of judging each alone.", "Notice when 'free' things cost attention, and treat attention as a budget."],
+      "drills": ["Audit one week of your calendar and write the best alternative use for your five biggest time blocks.", "For your next purchase over a set threshold, list three alternatives it displaces before buying."],
+      "mastery": "You can explain any significant commitment you made this month in terms of what you gave up, with the alternative named and valued.",
+      "mistakes": ["Counting only the cash price and ignoring time.", "Comparing an option to nothing instead of to the best alternative.", "Treating sunk costs as part of the opportunity cost."]
+    },
+    {
+      "id": "incentives-lens", "name": "Incentives Lens", "tier": 2, "requires": ["second-order-thinking"], "hours": 4,
+      "summary": "People, firms and systems do what they are rewarded for. Check the incentives before you trust the story or the numbers.",
+      "steps": ["For any behaviour you find puzzling, ask what each party gains or loses from it.", "Look for gaps between the stated goal and the measured reward, such as sales volume versus customer happiness.", "Check who pays the cost of a decision and who makes it, since a mismatch breeds risk.", "Redesign one incentive in your own team or household and watch how behaviour shifts."],
+      "drills": ["Write the incentive map for three institutions you deal with, such as an insurer, an employer and a retailer, 10 minutes each.", "Predict one person's behaviour from their incentives each day for a week and mark hits."],
+      "mastery": "You can correctly predict, from incentives alone, the response of a person or organisation in three real situations and explain the mechanism.",
+      "mistakes": ["Assuming bad outcomes come from bad character rather than bad design.", "Looking only at money and missing status, safety or convenience.", "Designing a metric without asking how it could be gamed."]
+    },
+    {
+      "id": "probabilistic-thinking", "name": "Probabilistic Thinking", "tier": 2, "requires": ["opportunity-cost"], "hours": 5,
+      "summary": "Replace yes or no with rough percentages. It lets you update beliefs gracefully and judge decisions by process, not just outcome.",
+      "steps": ["Put a number on beliefs, like 70 percent that the project ships on time, and write it down.", "Start from a base rate for similar cases before adjusting for specifics.", "Update your number when new evidence arrives, by small steps, not flips.", "Score your forecasts later with a simple hit rate by confidence band."],
+      "drills": ["Log 20 forecasts across two weeks with confidence levels, then check calibration at month end.", "Practise 10 minutes of estimating base rates for everyday events, such as flight delays or startup survival."],
+      "mastery": "You can show a log of 30 or more forecasts where your 70 percent calls come true between 60 and 80 percent of the time.",
+      "mistakes": ["Using 0 or 100 percent for uncertain things.", "Ignoring base rates and anchoring on the vivid story.", "Judging a decision only by its outcome, not by the odds at the time."]
+    },
+    {
+      "id": "margin-of-safety", "name": "Margin of Safety", "tier": 3, "requires": ["probabilistic-thinking", "inversion"], "hours": 5,
+      "summary": "Build buffers so that errors, bad luck and unknowns do not ruin you. Engineers, investors and pilots rely on it.",
+      "steps": ["Identify where your plan has a single point of failure, such as one income or one supplier.", "Add a buffer sized to your forecast error, for example 30 percent extra time on estimates.", "Stress-test the plan by assuming the worst plausible month and see if it survives.", "Prefer reversible choices when you cannot add margin."],
+      "drills": ["Rebuild one personal budget or project plan with a 25 percent buffer and test it against a bad scenario in 30 minutes.", "Review three past overruns and compute how large a buffer would have saved you."],
+      "mastery": "You can show a plan with explicit buffers and a worked bad-case scenario that it survives, justified by your past estimation error.",
+      "mistakes": ["Making buffers so large nothing gets done.", "Spending the buffer on something else once it exists.", "Protecting against known risks and ignoring unknown ones."]
+    },
+    {
+      "id": "systems-feedback", "name": "Feedback Loops and Systems", "tier": 3, "requires": ["incentives-lens", "second-order-thinking"], "hours": 6,
+      "summary": "Reinforcing and balancing loops explain snowballing, thermostat-like stability and sudden tipping points in markets, teams and habits.",
+      "steps": ["Sketch a causal loop diagram with arrows for variables and a plus or minus on each link.", "Label loops as reinforcing, which amplify, or balancing, which stabilise toward a target.", "Look for delays between action and result, which cause overshoot and oscillation.", "Find the leverage point: the one link where a small push changes the whole loop."],
+      "drills": ["Draw loop diagrams for three situations, such as a viral product, a crowded commute and a workout habit, 15 minutes each.", "Track one delayed feedback in your life for four weeks, such as weight or savings, and note the lag."],
+      "mastery": "You can draw a correct loop diagram of a real situation, label its loops and name one leverage point that a practitioner agrees with.",
+      "mistakes": ["Drawing straight chains and missing the loop that feeds back.", "Ignoring delays and so overcorrecting.", "Pushing hard on a symptom instead of the leverage point."]
+    },
+    {
+      "id": "bias-awareness", "name": "Cognitive Bias Awareness", "tier": 3, "requires": ["probabilistic-thinking", "map-vs-territory"], "hours": 5,
+      "summary": "Confirmation bias, anchoring, loss aversion and others warp judgment predictably. Knowing them lets you add checks where they bite hardest.",
+      "steps": ["Learn ten core biases with a plain example each, such as anchoring on the first price you hear.", "Review a past bad decision and name which biases were most likely involved.", "Create a pre-decision checklist of three questions targeted at your own weak spots.", "Seek one disconfirming source before major decisions."],
+      "drills": ["Write a one-line example from your own life for each of ten biases in one sitting of 30 minutes.", "Run a pre-mortem on two live decisions this month and note what the checklist caught."],
+      "mastery": "You can show a written decision log of at least five decisions with named biases checked and one case where the check changed your choice.",
+      "mistakes": ["Spotting biases in others but never in yourself.", "Believing that knowing a bias makes you immune.", "Memorising names without building any checklist or habit."]
+    },
+    {
+      "id": "latticework", "name": "Building a Latticework", "tier": 4, "requires": ["margin-of-safety", "systems-feedback", "bias-awareness"], "hours": 12,
+      "summary": "Combine models from several fields so that each decision is checked from many angles, as Munger described. The power is in the combination.",
+      "steps": ["Collect core models from physics, biology, psychology, economics and maths, with one example each.", "Write a one-page card per model: definition, a test question, a misuse warning.", "For each real decision, apply at least four models and compare their verdicts.", "Review where models disagree, since that is where your thinking is weakest.", "Retire models that never help you and add ones that fill gaps."],
+      "drills": ["Build a 25-card deck over four weeks and use it on one decision per week, writing a one-page analysis each.", "Do a 20-minute multi-model teardown of a news event with at least five models and compare to later facts."],
+      "mastery": "You can analyse a fresh problem using five or more models from different fields in 30 minutes and produce a decision memo others find useful.",
+      "mistakes": ["Collecting models as trivia without applying them.", "Using only models from your own profession.", "Forcing a favourite model onto every problem."]
+    },
+    {
+      "id": "pre-mortem-decision-journal", "name": "Pre-mortem and Decision Journal", "tier": 4, "requires": ["bias-awareness", "margin-of-safety"], "hours": 10,
+      "summary": "Imagine the plan has already failed and explain why, then log decisions with reasoning so you can learn from process rather than luck.",
+      "steps": ["Before launching, tell your team the plan failed a year from now and have each person write three reasons.", "Group the reasons, rank them by likelihood and impact, and add mitigations to the plan.", "Record each major decision with date, options, reasoning, odds and your emotional state.", "Review the journal quarterly and separate good decisions with bad outcomes from the reverse.", "Adjust your checklists from the patterns you find."],
+      "drills": ["Run one 30-minute pre-mortem with at least three people on a real project and produce five mitigations.", "Keep a journal of 15 decisions over two months and score process and outcome separately."],
+      "mastery": "You can show a journal of 20 or more decisions with a quarterly review that identified at least two recurring process errors and the fixes you adopted.",
+      "mistakes": ["Hindsight-editing journal entries after the outcome.", "Running pre-mortems where only the boss speaks.", "Blaming luck for every loss and skill for every win."]
+    },
+    {
+      "id": "model-selection-judgment", "name": "Choosing the Right Model", "tier": 4, "requires": ["latticework"], "hours": 10,
+      "summary": "Advanced skill is knowing which model fits the situation and when it breaks. Misapplied models cause confident errors.",
+      "steps": ["For each model in your deck, write its boundary conditions: when it applies and when it fails.", "Classify problems by type: complicated, complex, adversarial or random, since each needs different tools.", "Before analysing, spend five minutes choosing two or three candidate models and say why.", "After the outcome, record whether the chosen models helped and refine the boundaries.", "Ask a domain expert to challenge one of your model choices each month."],
+      "drills": ["Take 10 past problems and, in one 60-minute session, assign the best-fit model and the misleading one for each.", "Run a monthly 30-minute review of a model that failed you and rewrite its boundary note."],
+      "mastery": "You can correctly classify ten varied problems by type and justify the model choice, with an expert agreeing on at least eight of them.",
+      "mistakes": ["Using a physics-style model on a reflexive social system.", "Never writing down when a model fails.", "Treating complex systems as if they were merely complicated."]
+    },
+    {
+      "id": "teach-and-apply-models", "name": "Teaching and Original Synthesis", "tier": 5, "requires": ["model-selection-judgment", "pre-mortem-decision-journal"], "hours": 20,
+      "summary": "Mastery shows when you can teach others to use models well and create new frameworks from your own evidence.",
+      "steps": ["Prepare a 45-minute workshop that teaches three models with a live case and an exercise.", "Run it for colleagues or friends and collect written feedback on what changed their decisions.", "Write an essay that proposes your own model or a new combination, with examples and failure cases.", "Publish it, take criticism, and revise the model at least once.", "Mentor one person through a real decision with your toolkit for several sessions."],
+      "drills": ["Deliver three workshops of 45 minutes over two months to different groups and gather feedback forms.", "Write and revise a 1,500-word essay on a new model over four weeks with two external reviews."],
+      "mastery": "You can show a published essay or workshop series where at least five people report a specific decision they changed using your framework.",
+      "mistakes": ["Lecturing on names instead of working real cases.", "Presenting a pet idea as universal without failure cases.", "Ignoring critics who find the model's limits."]
+    }
+  ]
+}

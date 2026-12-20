@@ -1,0 +1,125 @@
+{
+  "hobby": "math-self-study",
+  "nodes": [
+    {
+      "id": "study-setup", "name": "Study Setup and Pencil Habit", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Build a routine and a workspace for doing maths on paper, since maths is learned by writing, not by reading.",
+      "steps": ["Pick one textbook or course and commit to it for eight weeks, rather than sampling five resources and finishing none.", "Keep a bound notebook, a pencil and an eraser at hand, and write every worked example out yourself line by line.", "Schedule four sessions of 45 minutes a week at the same time, with your phone in another room.", "Start each session by redoing two problems from the previous one, which builds recall before new material."],
+      "drills": ["Do a 45 minute session, four times this week, and log the problems attempted and solved.", "Copy out one worked example without looking, then check where your version differed."],
+      "mastery": "You have completed 8 sessions in two weeks and can show a notebook with dated, fully written solutions.",
+      "mistakes": ["Reading solutions and feeling you understood them without trying the problem first.", "Switching books whenever a chapter gets hard.", "Studying in marathon sessions once a week instead of short regular ones."]
+    },
+    {
+      "id": "arithmetic-fluency", "name": "Arithmetic and Fraction Fluency", "tier": 1, "requires": ["study-setup"], "hours": 10,
+      "summary": "Get fast and accurate with fractions, decimals, percentages, negatives and order of operations, since every later topic leans on them.",
+      "steps": ["Revise fractions: common denominators, simplifying, multiplying and dividing, and converting between fractions, decimals and percentages.", "Practise order of operations with brackets and negative numbers until you stop second guessing signs.", "Learn exponent rules for whole numbers, and divisibility tests for 2, 3, 5, 9 and 10.", "Do mixed sets without a calculator, then check with one to find the pattern in your slips."],
+      "drills": ["Solve 20 mixed fraction problems in 15 minutes with no calculator.", "Do 10 order of operations problems containing negatives and brackets, aiming for zero sign errors."],
+      "mastery": "You score 90 percent or better on a 30 question mixed arithmetic and fractions test with no calculator in 30 minutes.",
+      "mistakes": ["Adding fractions by adding numerators and denominators separately.", "Dropping a negative sign when expanding brackets.", "Relying on a calculator so that estimation never develops."]
+    },
+    {
+      "id": "algebra-basics", "name": "Linear Equations and Algebra Basics", "tier": 1, "requires": ["arithmetic-fluency"], "hours": 14, "partyTrick": 5,
+      "summary": "Treat letters as unknown numbers and learn to do the same thing to both sides of an equation, the central move of all algebra.",
+      "steps": ["Solve one step and two step equations, writing each operation applied to both sides on its own line.", "Expand and factor simple expressions, including collecting like terms and the distributive law.", "Rearrange formulas to make a chosen variable the subject, such as turning distance equals speed times time into a time formula.", "Turn short word problems into equations by defining your variables in a sentence first."],
+      "drills": ["Solve 25 linear equations including fractions and variables on both sides, checking each by substitution.", "Write and solve 8 word problems, defining every variable before you start."],
+      "mastery": "You solve 20 varied linear equations with 95 percent accuracy and can explain why each step keeps both sides equal.",
+      "mistakes": ["Moving terms across the equals sign without stating the operation.", "Forgetting to apply an operation to every term on a side.", "Never checking an answer by plugging it back in."]
+    },
+    {
+      "id": "graphs-functions", "name": "Graphs and the Idea of a Function", "tier": 1, "requires": ["algebra-basics"], "hours": 10,
+      "summary": "See an equation as a picture: lines, slopes and intercepts introduce functions, the object calculus will later study.",
+      "steps": ["Plot points and draw lines from y = mx + c, reading slope as rise over run and c as the intercept.", "Find the equation of a line through two points, and of a line parallel or perpendicular to another.", "Define a function as one output per input, and practise reading domain, range and function notation f(x).", "Use free graphing software to check every hand sketch and see how changing m and c moves the line."],
+      "drills": ["Sketch 12 lines from their equations by hand, then verify with graphing software.", "Find equations of 10 lines given two points, or a point and a slope."],
+      "mastery": "You can go between a line's equation, graph and two points in any direction, and evaluate f(x) for any given function at once.",
+      "mistakes": ["Swapping rise and run when reading slope.", "Treating f(x) as f multiplied by x.", "Plotting only two points without checking a third for accuracy."]
+    },
+    {
+      "id": "quadratics-polynomials", "name": "Quadratics and Polynomials", "tier": 2, "requires": ["graphs-functions"], "hours": 16,
+      "summary": "Master factoring, completing the square and the quadratic formula, and link roots to the shape of a parabola.",
+      "steps": ["Factor quadratics by inspection, then learn why the quadratic formula works by deriving it from completing the square.", "Use the discriminant to predict whether a quadratic has two, one or no real roots before solving.", "Sketch parabolas showing roots, vertex and intercept, and connect each feature to the algebra.", "Extend to cubic polynomials using the factor theorem and polynomial long division."],
+      "drills": ["Solve 20 quadratics, using at least three different methods, and match each answer to a sketch.", "Divide 6 cubics by linear factors using long division and confirm with the remainder theorem."],
+      "mastery": "You solve any quadratic three different ways, derive the quadratic formula from memory, and factor a cubic given one root.",
+      "mistakes": ["Forgetting the plus or minus when taking a square root.", "Memorising the formula without knowing where it comes from.", "Cancelling a common factor that contains the variable and losing a root."]
+    },
+    {
+      "id": "exponents-logs", "name": "Exponentials and Logarithms", "tier": 2, "requires": ["quadratics-polynomials"], "hours": 14,
+      "summary": "Understand growth and decay, and see the logarithm as the inverse that lets you solve for an exponent.",
+      "steps": ["Review index laws, then graph y = 2^x and y = (1/2)^x to see growth and decay.", "Define log base b of x as the exponent you need, and work through the product, quotient and power laws.", "Solve equations like 3^x = 20 by taking logs, then check with a calculator.", "Model real data such as compound interest or half life, and meet e as the natural base."],
+      "drills": ["Solve 15 exponential and logarithmic equations, checking each answer by substitution.", "Model a savings balance with 5 percent annual growth and find when it doubles."],
+      "mastery": "You solve exponential equations by logs, apply all three log laws without notes, and explain why logs turn multiplication into addition.",
+      "mistakes": ["Writing log(a + b) as log a plus log b.", "Forgetting the argument of a log must be positive.", "Mixing up the base and the argument."]
+    },
+    {
+      "id": "trigonometry", "name": "Trigonometry and the Unit Circle", "tier": 2, "requires": ["graphs-functions"], "hours": 16,
+      "summary": "Relate angles to ratios in triangles, then to the unit circle and the wave shapes that appear throughout science.",
+      "steps": ["Use sine, cosine and tangent in right triangles, and learn the sine and cosine rules for any triangle.", "Work in radians, and build the unit circle by deriving values for 30, 45 and 60 degrees from simple triangles.", "Sketch sine and cosine graphs, noting amplitude, period and phase shift.", "Prove and use sin squared plus cos squared equals 1, then the angle addition formulas."],
+      "drills": ["Fill in a blank unit circle with exact values in under 5 minutes.", "Solve 12 triangles using the sine and cosine rules, including the ambiguous case."],
+      "mastery": "You reproduce the unit circle from memory, convert freely between degrees and radians, and sketch y = a sin(bx + c) correctly.",
+      "mistakes": ["Leaving the calculator in degree mode during a radian problem.", "Memorising unit circle values with no geometric picture.", "Missing the second solution when solving sin x = k."]
+    },
+    {
+      "id": "proof-basics", "name": "Reading and Writing Proofs", "tier": 2, "requires": ["algebra-basics"], "hours": 18, "partyTrick": 5,
+      "summary": "Learn to argue rigorously from definitions, which turns maths from recipes into understanding.",
+      "steps": ["Learn the vocabulary: definition, theorem, lemma, converse, counterexample, and the logic of if and only if.", "Write direct proofs, such as showing the sum of two odd numbers is even, from the definition of oddness.", "Practise proof by contradiction with the irrationality of root 2, and induction with the sum of the first n integers.", "Have a friend or online forum read one proof a week and point out every gap."],
+      "drills": ["Write out 10 short proofs, each with a clear first line stating what is assumed and what is to be shown.", "Find counterexamples for 6 false statements you invent yourself."],
+      "mastery": "You prove, unaided, the irrationality of root 2, the infinitude of primes and a simple induction result, in clear prose.",
+      "mistakes": ["Starting from the conclusion and calling it a proof.", "Testing a few examples and treating that as proof.", "Skipping the base case in induction."]
+    },
+    {
+      "id": "limits-derivatives", "name": "Limits and Derivatives", "tier": 3, "requires": ["exponents-logs", "trigonometry"], "hours": 24,
+      "summary": "Understand instantaneous rate of change through limits, then learn the rules that make differentiation mechanical.",
+      "steps": ["Build the idea of the limit from secant lines closing in on a tangent, with numerical tables and graphs.", "Derive the derivative of x squared from the limit definition, then state the power, product, quotient and chain rules.", "Differentiate trig, exponential and log functions, then use implicit differentiation.", "Apply derivatives to tangent lines, optimisation and related rates in real word problems."],
+      "drills": ["Differentiate 40 mixed functions in 40 minutes, stressing the chain rule.", "Solve 6 optimisation problems, such as the cheapest can that holds a given volume."],
+      "mastery": "You differentiate a composite function with product and chain rules without errors, and solve a full optimisation word problem from scratch.",
+      "mistakes": ["Omitting the inner derivative in the chain rule.", "Treating a limit as just plugging in a value.", "Optimising without checking endpoints or the second derivative."]
+    },
+    {
+      "id": "integrals", "name": "Integration and the Fundamental Theorem", "tier": 3, "requires": ["limits-derivatives"], "hours": 24,
+      "summary": "Learn to accumulate quantities such as area, and see why integration and differentiation undo each other.",
+      "steps": ["Approximate area under a curve using Riemann sums, then see the definite integral as their limit.", "Learn both parts of the fundamental theorem and use antiderivatives to evaluate definite integrals.", "Master substitution and integration by parts, practising on dozens of examples until you can choose the right method.", "Apply integrals to areas between curves, volumes of revolution and average value."],
+      "drills": ["Evaluate 30 integrals, tagging each with the technique used, until you can pick one in seconds.", "Compute 5 volumes of revolution by both discs and shells."],
+      "mastery": "You evaluate integrals requiring substitution or parts, and explain the fundamental theorem in your own words with a diagram.",
+      "mistakes": ["Forgetting the constant of integration on indefinite integrals.", "Failing to change limits after a substitution.", "Counting area below the axis as positive."]
+    },
+    {
+      "id": "linear-algebra", "name": "Linear Algebra", "tier": 3, "requires": ["quadratics-polynomials", "proof-basics"], "hours": 30,
+      "summary": "Study vectors, matrices and linear maps, the language underneath data science, graphics and much of modern maths.",
+      "steps": ["Work with vectors, dot products and systems of equations, using Gaussian elimination by hand on 3 by 3 systems.", "Study matrix multiplication as composing transformations, and visualise it with 2D examples.", "Learn determinants, inverses, rank, span and linear independence as ideas, not just calculations.", "Compute eigenvalues and eigenvectors of 2 by 2 and 3 by 3 matrices and interpret them geometrically."],
+      "drills": ["Row reduce 10 systems by hand and classify each as unique, none or infinitely many solutions.", "Find the eigenpairs of 8 matrices and verify that Av equals lambda v."],
+      "mastery": "You explain what a matrix does geometrically, and find and interpret eigenvalues for a 3 by 3 matrix without software.",
+      "mistakes": ["Assuming matrix multiplication commutes.", "Calculating a determinant without knowing what it measures.", "Making arithmetic slips in elimination by skipping steps."]
+    },
+    {
+      "id": "series-multivariable", "name": "Sequences, Series and Multivariable Calculus", "tier": 4, "requires": ["integrals", "linear-algebra"], "hours": 40,
+      "summary": "Extend calculus to infinite sums and functions of several variables, the point where undergraduate maths gets serious.",
+      "steps": ["Test series with the ratio, comparison and alternating tests, and find radii of convergence for power series.", "Derive Taylor series for e^x, sin x and cos x, and bound the error with the remainder term.", "Move to partial derivatives, gradients and the Lagrange multiplier method for constrained optimisation.", "Compute double and triple integrals, switching to polar or spherical coordinates when the region suits it."],
+      "drills": ["Test 20 series for convergence, naming the test used and why alternatives fail.", "Set up and evaluate 8 double integrals over non rectangular regions, sketching each region first."],
+      "mastery": "You determine the convergence of an unfamiliar series, build a Taylor polynomial with error bound, and evaluate a double integral in polar form.",
+      "mistakes": ["Applying the ratio test where it is inconclusive and stopping there.", "Reversing integration limits when changing the order of integration.", "Forgetting the Jacobian factor when changing coordinates."]
+    },
+    {
+      "id": "differential-equations", "name": "Differential Equations and Modelling", "tier": 4, "requires": ["integrals", "linear-algebra"], "hours": 36,
+      "summary": "Model change over time with equations that involve rates, linking the maths to physics, biology and economics.",
+      "steps": ["Solve separable and first order linear equations by an integrating factor, and sketch slope fields to see solutions.", "Solve second order linear equations with constant coefficients and interpret oscillation and damping.", "Write a model yourself, such as logistic population growth or a cooling cup of tea, and fit it to measured data.", "Solve a system of linear equations using eigenvalues, and classify the phase portrait as a node, saddle or spiral."],
+      "drills": ["Solve 20 first order equations, classifying each by type before attempting it.", "Collect 15 cooling temperature readings, fit Newton's law and compare the prediction with a fresh reading."],
+      "mastery": "You build a differential equation model of a real system, solve it analytically, and compare the prediction with data you measured.",
+      "mistakes": ["Forgetting the initial condition when fixing the constant.", "Choosing a method before classifying the equation.", "Trusting a model outside the range of your data."]
+    },
+    {
+      "id": "real-analysis", "name": "Real Analysis", "tier": 5, "requires": ["series-multivariable", "proof-basics"], "hours": 80,
+      "summary": "Rebuild calculus from rigorous definitions, learning why limits, continuity and integrals truly work.",
+      "steps": ["Work through epsilon delta proofs of limits and continuity until you can create them for unfamiliar functions.", "Study completeness of the reals, sequences, Cauchy sequences and the Bolzano Weierstrass theorem.", "Prove the main theorems: intermediate value, mean value and the fundamental theorem of calculus.", "Study uniform convergence and the Riemann integral, then do at least one problem set per week with full proofs."],
+      "drills": ["Write 15 full epsilon delta proofs, checking each with a study partner or online forum.", "Prove 10 theorems from memory of the idea, then compare your proof to the text and fix any gaps."],
+      "mastery": "You independently prove the mean value theorem and a limit of a sequence with epsilon, and a stranger can follow every line.",
+      "mistakes": ["Choosing delta without checking it works for every x.", "Using intuition about graphs where a proof needs definitions.", "Reading a proof once and thinking you could reproduce it."]
+    },
+    {
+      "id": "teach-and-apply", "name": "Teaching Maths and Original Problems", "tier": 5, "requires": ["differential-equations", "real-analysis"], "hours": 60, "partyTrick": 10,
+      "summary": "Prove you understand by teaching others and solving problems nobody gave you a recipe for.",
+      "steps": ["Tutor a younger learner or write a blog explanation of one topic each month, and revise it when they get confused.", "Enter a problem solving contest or work past papers from a competition such as the Putnam, or a national olympiad, timed.", "Choose a personal project, such as analysing a dataset or modelling a sport, and write up the maths cleanly.", "Read one proof based book, such as a number theory or combinatorics text, and present its ideas to a group."],
+      "drills": ["Solve 3 competition problems per week, giving each 45 minutes before looking at a hint.", "Give two 20 minute talks on a topic and note every question you could not answer."],
+      "mastery": "You score above the median on a past competition paper, and have taught a topic that a beginner then passed a quiz on.",
+      "mistakes": ["Explaining by reciting steps rather than motivating the idea.", "Looking at the solution after five minutes of struggle.", "Choosing projects too large to finish and write up."]
+    }
+  ]
+}

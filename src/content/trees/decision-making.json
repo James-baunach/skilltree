@@ -1,0 +1,117 @@
+{
+  "hobby": "decision-making",
+  "nodes": [
+    {
+      "id": "decision-journal", "name": "Starting a Decision Journal", "tier": 1, "requires": [], "hours": 3,
+      "summary": "Record decisions and your reasoning before the outcome, so that you can learn from results instead of rewriting history.",
+      "steps": ["Create a simple template: the decision, the options, your reasoning, your confidence in percent and the date.", "Log every decision above a threshold, for example anything that costs over 100 dollars or an hour of planning.", "Write down what you expect to happen and a review date at which you will check the result.", "At each review, mark whether you made a good decision, got a good outcome, or both."],
+      "drills": ["Log 15 decisions over two weeks, each with a confidence percentage.", "Review 5 entries and sort each into good decision or bad decision, and good outcome or bad outcome."],
+      "mastery": "You have a journal of at least 20 entries with reasoning and confidence, and have reviewed 10 of them honestly.",
+      "mistakes": ["Writing the entry after the result is known.", "Logging only big choices and missing patterns.", "Judging a decision purely by how it turned out."]
+    },
+    {
+      "id": "frame-the-decision", "name": "Framing the Real Question", "tier": 1, "requires": ["decision-journal"], "hours": 3,
+      "summary": "Define what you are actually deciding, and what you want, before comparing options.",
+      "steps": ["Write the decision as a question, such as which job offer best fits what I want in five years.", "List your goals and rank them, so that you know what you would trade away.", "Generate at least 3 options, including the do nothing option and a hybrid you had not first considered.", "Ask if the decision is reversible: a door you can walk back through needs less analysis than a one way door."],
+      "drills": ["Reframe 5 past decisions as a clear question with 3 or more options.", "For 10 upcoming decisions, label each as reversible or hard to reverse and set a time limit accordingly."],
+      "mastery": "For any new decision, you write a one sentence question, ranked goals and at least 3 options in 10 minutes.",
+      "mistakes": ["Treating a choice as yes or no when there are more options.", "Spending days on a reversible choice.", "Mixing several decisions together in one question."]
+    },
+    {
+      "id": "pros-cons-weighted", "name": "Pros, Cons and Weighted Scoring", "tier": 1, "requires": ["frame-the-decision"], "hours": 3,
+      "summary": "Compare options with a transparent scoring matrix, which exposes what you truly value.",
+      "steps": ["List your criteria, such as cost, time, risk and happiness, and give each a weight from 1 to 5.", "Score every option from 1 to 10 against each criterion, writing a short reason.", "Multiply scores by weights, sum them, and compare totals with your gut feeling.", "If the result surprises you, investigate which weight or score is off, since the mismatch holds information."],
+      "drills": ["Build a weighted matrix for a real purchase of over 200 dollars, with 5 criteria and 3 options.", "Rescore the same matrix a day later and see which numbers change."],
+      "mastery": "You build a weighted matrix in 15 minutes, and can explain how the result changes if one weight is altered by 1.",
+      "mistakes": ["Changing weights until the preferred option wins.", "Using too many criteria so that none matter.", "Ignoring the matrix when it disagrees with you, with no further thought."]
+    },
+    {
+      "id": "cognitive-biases", "name": "Recognising Cognitive Biases", "tier": 1, "requires": ["decision-journal"], "hours": 6,
+      "summary": "Learn the common ways judgement fails, so you can spot them in your own decisions.",
+      "steps": ["Study eight key biases: confirmation, anchoring, sunk cost, loss aversion, availability, overconfidence, hindsight and framing.", "For each, write down a recent example from your own life.", "Create a short checklist of bias questions to run before big decisions, such as what would change my mind.", "Read Thinking, Fast and Slow by Daniel Kahneman for the research behind these effects."],
+      "drills": ["Find the bias in 10 news stories or past decisions, naming it and explaining why.", "Before three decisions, run the checklist and note whether it changed anything."],
+      "mastery": "You can define 8 biases from memory, and point to one of your own journal entries as an example of each.",
+      "mistakes": ["Believing that knowing about biases makes you immune.", "Seeing biases in other people but not in yourself.", "Naming a bias after the fact to justify a decision."]
+    },
+    {
+      "id": "expected-value", "name": "Expected Value and Probabilities", "tier": 2, "requires": ["pros-cons-weighted"], "hours": 8, "partyTrick": 5,
+      "summary": "Weigh uncertain outcomes by how likely they are and how much they matter, the basic tool of rational choice under risk.",
+      "steps": ["Calculate the expected value of a bet: probability of each outcome times its payoff, summed over the outcomes.", "Practise on simple cases such as a raffle ticket or an insurance policy, to see where intuition fails.", "Use ranges, for example 20 to 40 percent, instead of false precision when estimating chances.", "Account for risk of ruin: avoid bets where a bad outcome is unrecoverable, even if expected value is positive."],
+      "drills": ["Compute the expected value of 10 real or hypothetical bets and decide which you would take.", "Estimate the probability of 10 uncertain events in your life and record whether each occurs."],
+      "mastery": "You calculate expected value for a three outcome decision in 5 minutes, and explain when to refuse a positive expected value bet.",
+      "mistakes": ["Ignoring downside that cannot be recovered.", "Treating a guess like 50 percent as a fact.", "Mixing up expected value with the most likely outcome."]
+    },
+    {
+      "id": "base-rates-calibration", "name": "Base Rates and Calibration", "tier": 2, "requires": ["expected-value", "cognitive-biases"], "hours": 12,
+      "summary": "Start from how often things happen in general, and learn whether your confidence matches reality.",
+      "steps": ["Before judging a case, find the reference class and its base rate, such as how many new restaurants survive five years.", "Adjust the base rate with specifics, making smaller updates than you feel inclined to.", "Make 100 predictions with probabilities and score them using a calibration chart or Brier score.", "Use a tool such as Good Judgment Open or a forecasting app to practise and compare against others."],
+      "drills": ["Answer 50 trivia questions with a confidence level and plot how often you were right at each level.", "Make 20 forecasts about events in the next month and score them when resolved."],
+      "mastery": "Your 70 percent predictions come true between 60 and 80 percent of the time across at least 50 forecasts.",
+      "mistakes": ["Ignoring the base rate because the case feels special.", "Using only 50 percent or 90 percent and nothing between.", "Never scoring predictions, so overconfidence persists."]
+    },
+    {
+      "id": "pre-mortem", "name": "Pre-Mortems and Regret Checks", "tier": 2, "requires": ["frame-the-decision", "cognitive-biases"], "hours": 5,
+      "summary": "Imagine the decision has failed and work backwards to find the reason, which surfaces risks that optimism hides.",
+      "steps": ["Imagine it is one year from now and the decision has failed badly, and write the story of how it happened.", "List the 5 most plausible causes and rank them by likelihood and by cost.", "For the top 3 causes, add a mitigation step or an early warning sign you can monitor.", "Apply a regret check, picturing yourself at 80 and asking which choice you would regret not having made."],
+      "drills": ["Run a pre mortem on 3 real plans and compare with what actually went wrong.", "Run a pre mortem with a group of 4 and see how many risks others raised that you missed."],
+      "mastery": "A pre mortem gives you at least 5 specific failure causes and 3 mitigations for a decision, completed in 20 minutes.",
+      "mistakes": ["Listing vague risks such as it might not work.", "Doing the pre mortem after already committing.", "Listing risks but adding no response to them."]
+    },
+    {
+      "id": "mental-models", "name": "Mental Models and Second Order Thinking", "tier": 3, "requires": ["base-rates-calibration", "pre-mortem"], "hours": 15,
+      "summary": "Build a toolkit of reusable ideas, such as opportunity cost and incentives, and look past the first consequence.",
+      "steps": ["Learn 10 models: opportunity cost, incentives, compounding, margin of safety, inversion, Chesterton's fence, Pareto, regression to the mean, circle of competence and second order effects.", "For each model, write one example from a real decision of yours.", "For each major choice, ask and then what, three times, to follow consequences down the chain.", "Apply inversion by asking how to guarantee failure, and then avoid those things."],
+      "drills": ["Apply 3 different models to the same decision and note which gave new insight.", "Write a 3 step consequence chain for 6 current decisions."],
+      "mastery": "You apply at least three relevant models to a major decision, and a friend finds a consequence you had not considered.",
+      "mistakes": ["Collecting models without using them.", "Forcing a model onto a problem that does not fit.", "Stopping at the first order effect of a choice."]
+    },
+    {
+      "id": "decision-trees", "name": "Decision Trees and Sensitivity", "tier": 3, "requires": ["expected-value", "pre-mortem"], "hours": 12,
+      "summary": "Map sequential choices and uncertain events in a tree, and test how robust the answer is to your estimates.",
+      "steps": ["Draw a tree with decision nodes as squares, chance nodes as circles and payoffs at the leaves.", "Assign probabilities to each chance branch, and roll expected values back from the leaves to the first decision.", "Change each probability and payoff by 20 percent and note which changes flip the result.", "Include the value of information: ask what a test or a second opinion would be worth before deciding."],
+      "drills": ["Build trees for 4 real decisions, such as a job change or a house purchase, with at least 8 leaves each.", "Run a sensitivity check on each and name the one number that matters most."],
+      "mastery": "You build a 10 leaf decision tree, identify the key uncertain assumption, and explain what information would change your choice.",
+      "mistakes": ["Trusting precise outputs from rough probabilities.", "Leaving out the option of waiting for more information.", "Ignoring costs of the decision process itself."]
+    },
+    {
+      "id": "group-decisions", "name": "Deciding With Others", "tier": 3, "requires": ["mental-models", "pre-mortem"], "hours": 12,
+      "summary": "Make joint decisions that use the knowledge of all members and avoid groupthink.",
+      "steps": ["Have everyone write down their view and confidence privately before discussing, which prevents anchoring on the leader.", "Assign a devil's advocate for each key decision, and rotate the role between meetings.", "Agree upfront how the decision will be made: consensus, majority vote or one decider after consultation.", "Record the decision, the reasoning and a review date, and share them with everyone."],
+      "drills": ["Run 3 group decisions using silent writing first and compare to your usual process.", "Keep a decision log for a team for 8 weeks and review 5 entries together."],
+      "mastery": "You facilitate a group decision where every member's view was heard before discussion, and the reasoning was documented and reviewed later.",
+      "mistakes": ["Letting the most senior voice speak first.", "Confusing agreement with silence.", "Making decisions that nobody writes down or reviews."]
+    },
+    {
+      "id": "high-stakes-process", "name": "A Repeatable Process for High Stakes Choices", "tier": 4, "requires": ["decision-trees", "group-decisions"], "hours": 25,
+      "summary": "Combine your tools into one checklist you use for major choices such as careers, houses and investments.",
+      "steps": ["Build a personal checklist: frame, goals, options, base rate, pre mortem, expected value, bias check and sleep on it.", "Use it on three major decisions over a year, noting the time spent and whether each step added value.", "Seek out a domain expert to challenge your assumptions and pay for advice if the stakes justify it.", "Set decision rules in advance, for example a stop loss for an investment or a limit for a house budget."],
+      "drills": ["Run the full checklist on 3 major decisions and record the time for each.", "Write pre commitment rules for 5 recurring choices, such as purchases above a threshold."],
+      "mastery": "You document three major decisions, each following your checklist, and your later review shows the reasoning held up even where the outcome was unlucky.",
+      "mistakes": ["Applying the heavy process to trivial choices.", "Doing the analysis after the gut decision.", "Dropping the rules in the moment of stress."]
+    },
+    {
+      "id": "decisions-under-uncertainty", "name": "Decisions Under Deep Uncertainty", "tier": 4, "requires": ["decision-trees", "mental-models"], "hours": 25,
+      "summary": "Handle situations where probabilities are unknown, using scenario planning, robustness and optionality.",
+      "steps": ["Build 3 to 4 scenarios for the future of a decision, spanning the plausible range rather than the likely one.", "Rate each option across all scenarios and prefer options that hold up in most, or avoid disaster in all.", "Prefer reversible steps, small experiments and options that keep future choices open.", "Use minimax regret as a rule, picking the option whose worst regret is smallest."],
+      "drills": ["Write 3 scenarios for your career over 5 years and test 3 options against each.", "Design a small cheap experiment for 3 uncertain choices before committing fully."],
+      "mastery": "You choose among options in a situation with unknown probabilities using scenarios, and your choice holds up in at least 3 of 4 scenarios.",
+      "mistakes": ["Giving precise numbers to unknowable events.", "Planning for only one future.", "Avoiding any action because certainty is not available."]
+    },
+    {
+      "id": "decision-coaching", "name": "Coaching Others and Organisational Decisions", "tier": 5, "requires": ["high-stakes-process", "decisions-under-uncertainty"], "hours": 40,
+      "summary": "Help others and organisations decide well, by teaching the process and improving how decisions are made at scale.",
+      "steps": ["Coach a friend or colleague through a real decision using your checklist, without telling them what to choose.", "Run a workshop on pre mortems, calibration or decision journals for a team, with exercises and follow up.", "Introduce decision records in a team, and measure how often decisions are reviewed and revisited.", "Study Annie Duke's Thinking in Bets and Superforecasting by Tetlock and Gardner to refine your teaching."],
+      "drills": ["Coach 3 people through a decision each and ask what changed for them.", "Run a team calibration exercise with 20 questions and share the results."],
+      "mastery": "You help at least three people or a team to use a structured process, and a follow up three months later shows they still do.",
+      "mistakes": ["Telling people what to decide.", "Introducing a heavy process with no buy in.", "Judging the coaching by outcomes alone."]
+    },
+    {
+      "id": "forecasting-mastery", "name": "Expert Forecasting and Track Record", "tier": 5, "requires": ["high-stakes-process", "decisions-under-uncertainty"], "hours": 60,
+      "summary": "Build a public, scored track record as a forecaster, which is the clearest proof of good judgement.",
+      "steps": ["Join a forecasting platform such as Good Judgment Open or Metaculus and forecast at least 10 questions per month.", "Break each question into sub questions, find base rates and update in small steps as news arrives.", "Write a short rationale for each forecast and read the rationales of top forecasters after resolution.", "Track your Brier score over 100 or more resolved questions and aim to beat the crowd median."],
+      "drills": ["Resolve 100 forecasts and compute your average Brier score against the crowd.", "Write 20 rationales and review each against the actual outcome for errors in reasoning."],
+      "mastery": "Over at least 100 resolved forecasts, your average score beats the crowd median on the platform you use.",
+      "mistakes": ["Forecasting only on topics you already feel sure about.", "Updating too much on each new headline.", "Not reviewing misses to find the reason."]
+    }
+  ]
+}

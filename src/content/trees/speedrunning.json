@@ -1,0 +1,125 @@
+{
+  "hobby": "speedrunning",
+  "nodes": [
+    {
+      "id": "pick-game-category", "name": "Choose a Game and Category", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Pick a game you enjoy replaying and a category with clear rules, such as Any% or 100%, on speedrun.com.",
+      "steps": ["Browse speedrun.com for games you already like and read the rules of each category carefully.", "Compare Any%, 100% and glitchless categories, and choose the one with the lowest barrier to start.", "Check the leaderboard for the game version and platform, because rules differ between them.", "Join the game's Discord and read its resources channel for routes, glossaries and setup guides."],
+      "drills": ["Watch two complete world-record runs of your chosen category and note every major skip.", "Write down the exact rules for the start and end of the timer in your own words."],
+      "mastery": "You can state your category's rules, timing method, banned techniques and platform requirements without looking them up.",
+      "mistakes": ["Choosing a hard game with a huge trick list as your first run.", "Ignoring the version rules and running a patch the leaderboard bans.", "Not reading the category rules and getting a run rejected later."]
+    },
+    {
+      "id": "timer-setup", "name": "Timer and Recording Setup", "tier": 1, "requires": ["pick-game-category"], "hours": 2,
+      "summary": "Install LiveSplit, create splits and set up recording so every run can be verified and compared against your personal best.",
+      "steps": ["Install LiveSplit and load the splits file the community recommends for your category.", "Configure hotkeys so split, undo and reset work even when the game window has focus.", "Set up OBS or a capture card to record at least 30 frames per second with the timer visible.", "Learn the timing method, such as real time or in-game time, that your leaderboard uses."],
+      "drills": ["Do ten practice splits through the first level using only hotkeys and check the timer matches the footage.", "Record a 5 minute test clip and confirm that audio, timer and gameplay stay in sync."],
+      "mastery": "You can start, split and reset a timer by hotkey with no misclicks across 10 attempts, and your recording plays back in sync.",
+      "mistakes": ["Leaving hotkeys unbound when the game is focused, so splits never register.", "Recording at low frame rates that moderators cannot verify frame by frame.", "Forgetting to save splits after a personal best."]
+    },
+    {
+      "id": "baseline-run", "name": "Complete a Baseline Run", "tier": 1, "requires": ["timer-setup"], "hours": 6,
+      "summary": "Finish the game start to end once with the basic route. It gives you a first time to beat and teaches you where the game costs time.",
+      "steps": ["Follow a written route or video guide and play at a steady pace, resetting only if the run is truly lost.", "Note every time you stopped to think or took damage, as these mark places to improve.", "Finish the run with the timer on and compare your splits with a known good run.", "Save the recording and mark the three segments where you lost the most time."],
+      "drills": ["Complete 3 full runs in a week and write the three worst segments of each.", "Retry the single worst segment 10 times in practice mode."],
+      "mastery": "You finish a full run of your category within 150 percent of the world record time, without major mistakes.",
+      "mistakes": ["Resetting at every small mistake and never practising the late game.", "Playing too fast and making unforced errors.", "Skipping the review of your own splits."]
+    },
+    {
+      "id": "route-reading", "name": "Read and Memorise the Route", "tier": 1, "requires": ["baseline-run"], "hours": 6,
+      "summary": "The route is the order of everything you do. Learn the community route until you can recite it without a prompt.",
+      "steps": ["Break the route into 10 to 20 named segments, each with a clear start and finish.", "Write a short cheat sheet listing key items, upgrades and checkpoints in order.", "Practise each segment alone using save states or checkpoints until you know every input.", "Quiz yourself by narrating a segment aloud before running it."],
+      "drills": ["Recite the route out loud from memory twice and correct any missing step.", "Practise each of your first 5 segments 15 times in isolation."],
+      "mastery": "You can run your category from start to finish with no guide on screen or on paper and make no route errors in 3 runs.",
+      "mistakes": ["Relying on a guide open on a second monitor during real runs.", "Learning the route in one long run instead of in segments.", "Memorising the order but not the reasons, so you cannot adapt."]
+    },
+    {
+      "id": "movement-tech", "name": "Core Movement Techniques", "tier": 2, "requires": ["route-reading"], "hours": 15,
+      "summary": "Most games have a few core movement tricks that save the most time. Learn them separately with practice tools before using them in a run.",
+      "steps": ["List the movement techniques the route needs and rank them by time saved.", "Practise each one in a short loop, using practice ROMs, savestates or a training mode when allowed.", "Slow down input videos frame by frame to see exactly when the button presses land.", "Add each technique to the run only after you land it 8 times out of 10 in practice."],
+      "drills": ["Do 100 attempts of your hardest movement trick and record the success rate.", "Run a segment with the trick 20 times and compare the time with the safe version."],
+      "mastery": "You land your category's three most important movement techniques at least 80 percent of the time in practice.",
+      "mistakes": ["Adding a trick that only works 30 percent of the time and losing more than it saves.", "Practising an entire level when only one jump needs work.", "Playing through frustration and building bad muscle memory."]
+    },
+    {
+      "id": "split-analysis", "name": "Split Analysis and Golds", "tier": 2, "requires": ["baseline-run"], "hours": 8,
+      "summary": "Use your splits to find where time is lost. Golds, your best individual segments, add up to a sum-of-best that shows your potential.",
+      "steps": ["Compare your splits with a faster runner's and rank segments by time lost.", "Track your sum of best segments and note which golds are old and easy to beat.", "Review the recording of your five slowest segments and identify the cause of each loss.", "Set a goal each week such as saving 5 seconds in one named segment."],
+      "drills": ["Retry your worst-ranked segment 30 times and record the average and best.", "Update a spreadsheet after every 5 runs with PB, sum of best and resets by segment."],
+      "mastery": "Your personal best is within 10 percent of your sum of best, and you can name the cause of every large time loss.",
+      "mistakes": ["Fixating on total time and ignoring segment data.", "Assuming a lucky gold is repeatable.", "Never reviewing recordings of your own runs."]
+    },
+    {
+      "id": "reset-discipline", "name": "Reset Strategy and Consistency", "tier": 2, "requires": ["split-analysis"], "hours": 10,
+      "summary": "Knowing when to reset and when to finish a bad run affects your results. Build a habit of practising late sections too.",
+      "steps": ["Decide in advance which mistakes, such as losing 10 seconds or missing a key item, trigger a reset.", "Use partial run practice, such as starting from late-game saves, to rehearse the later sections.", "Alternate between full-run attempts and segment practice in each session.", "Track your reset-by-segment counts and set a goal to reduce early deaths."],
+      "drills": ["Complete 10 late-game segments from save for every 5 full run attempts.", "Log every reset reason in a notes file for one week."],
+      "mastery": "You complete at least 1 of every 10 attempts and you can state your own reset rules for each segment.",
+      "mistakes": ["Always resetting in the first level and never practising the ending.", "Playing out hopeless runs for hours.", "Practising only in perfect-save conditions that do not match a full run."]
+    },
+    {
+      "id": "mental-game", "name": "Handling Pressure and Tilt", "tier": 2, "requires": ["reset-discipline"], "hours": 6,
+      "summary": "Runs often fall apart when a pace looks good. Learn breathing, pacing and break habits so nerves do not cost you a personal best.",
+      "steps": ["Notice the pace point where you start to tense, and plan a deliberate breath before it.", "Set a session limit, such as 2 hours or 3 bad runs in a row, and take a break when you hit it.", "Keep a log that includes mood, sleep and caffeine alongside times.", "Practise dealing with a mistake by continuing the run for 30 seconds after each one."],
+      "drills": ["Do 10 runs where you must finish after a mistake, to build recovery habits.", "Take a 5 minute break after every third reset for one full week."],
+      "mastery": "You finish at least 60 percent of runs that are on PB pace without a late-game collapse over a 10 run sample.",
+      "mistakes": ["Grinding for 6 hours after your focus is gone.", "Treating a bad run as proof you cannot improve.", "Skipping sleep and food before a big attempt."]
+    },
+    {
+      "id": "advanced-skips", "name": "Advanced Skips and Glitches", "tier": 3, "requires": ["movement-tech"], "hours": 40,
+      "summary": "High-level routes use precise glitches, such as clips, wrong warps and frame-perfect inputs. Learn them safely with tools and community notes.",
+      "steps": ["Read the community write-up for each glitch and learn its setup, input window and failure state.", "Practise with frame advance or input display when the rules allow, to see the window in frames.", "Learn the recovery for each failure so a miss does not cost the whole run.", "Add the glitch to your run only when you can hit it 70 percent of the time or better."],
+      "drills": ["Land a frame-perfect input 50 times in a loop and note the hit rate each set of 10.", "Run the glitch inside the full segment 20 times and log the time saved or lost."],
+      "mastery": "You hit your category's hardest glitch with at least 70 percent consistency in practice and have a known recovery for each failure.",
+      "mistakes": ["Using a glitch the category rules ban.", "Practising it out of context so it fails in the live run.", "Not learning the recovery and resetting on every miss."]
+    },
+    {
+      "id": "route-optimisation", "name": "Route Optimisation", "tier": 3, "requires": ["split-analysis", "movement-tech"], "hours": 25,
+      "summary": "Compare alternate routes, item orders and risk levels. A faster route is only better if you can execute it reliably.",
+      "steps": ["Test two alternative paths through a segment 20 times each and compare average, best and failure rates.", "Compute expected time, which is the average time including resets, for risky and safe versions.", "Use a simple spreadsheet or a script to model each option.", "Share your findings with the community and ask experienced runners to review your assumptions."],
+      "drills": ["Run both versions of a trick 40 times each and tabulate time saved against risk.", "Document one route change with a video, a table and your reasoning."],
+      "mastery": "You have found, tested and documented one route change that saves at least 1 second on average, and your reasoning holds when others test it.",
+      "mistakes": ["Choosing the theoretically fastest route over the one you can finish.", "Testing too few attempts to see the real rate.", "Skipping peer review and spreading a flawed route."]
+    },
+    {
+      "id": "rng-manipulation", "name": "RNG Management", "tier": 3, "requires": ["advanced-skips"], "hours": 25,
+      "summary": "Many games use random number generators. Learn how to read, manipulate or avoid bad RNG, and how to adapt when luck goes against you.",
+      "steps": ["Learn how your game generates random numbers, using community documentation of seeds, frame counters or timers.", "Practise manipulation techniques, such as waiting a set number of frames, in a controlled environment.", "Build decision trees for bad luck, so you know whether to continue or reset.", "Record outcomes to estimate the true probability of key events in your run."],
+      "drills": ["Practise a manipulation setup 50 times and record how often the target result appears.", "Write a one page decision tree for the three most common bad RNG outcomes."],
+      "mastery": "You can consistently manipulate or control your game's key RNG event at least 80 percent of the time, and have a plan for every bad outcome.",
+      "mistakes": ["Hoping for good luck rather than building a strategy.", "Wasting hours on a manipulation that gives only a tiny gain.", "Not recording enough attempts to know the real odds."]
+    },
+    {
+      "id": "submit-and-verify", "name": "Submit Runs and Get Verified", "tier": 3, "requires": ["reset-discipline", "timer-setup"], "hours": 8,
+      "summary": "Submitting to speedrun.com requires accurate timing, clear video and honest documentation. Verification builds your reputation.",
+      "steps": ["Check the leaderboard rules for required evidence, such as input display, splits file or hand cam.", "Retime your recording frame by frame to confirm your submission time.", "Write a short run description that lists any tricks, version and platform.", "Respond politely to moderator feedback and resubmit if asked."],
+      "drills": ["Retime three of your runs frame by frame and compare to your timer.", "Prepare a submission checklist and use it for the next five runs."],
+      "mastery": "You have a verified run on a leaderboard, and your timing matched the moderator's within 0.1 seconds.",
+      "mistakes": ["Submitting without the required proof.", "Using the wrong timing method.", "Arguing with moderators instead of reading the rule."]
+    },
+    {
+      "id": "world-record-pace", "name": "Competing for Top Times", "tier": 4, "requires": ["route-optimisation", "rng-manipulation", "submit-and-verify"], "hours": 150,
+      "summary": "At the top, every second matters. Refine every segment, every reset and every stream of attempts to chase a leaderboard rank or world record.",
+      "steps": ["Define target splits from the world record and find the segments where you lose the most.", "Run weekly practice blocks of 3 hours with a fixed ratio of segment work to full attempts.", "Study the top 5 runners' recordings and compare their inputs against yours in every segment.", "Schedule dedicated attempts, with rest and routines, when you are at your best."],
+      "drills": ["Do 20 full attempts a week for 6 weeks and track your PB trend.", "Beat the world-record time in at least 5 individual segments in practice."],
+      "mastery": "You place in the top 10 of your category leaderboard or finish within 3 percent of the world record in a verified run.",
+      "mistakes": ["Chasing small gains while ignoring the biggest loss.", "Ignoring rest and burning out before a big attempt.", "Never studying how top runners make decisions."]
+    },
+    {
+      "id": "tools-and-tas-study", "name": "Tools, TAS and Research", "tier": 4, "requires": ["advanced-skips", "route-optimisation"], "hours": 40,
+      "summary": "Tool-assisted speedruns show what is possible by pushing a game to its limits frame by frame. Study them to find new tricks for human runs.",
+      "steps": ["Watch TAS movies of your game on TASVideos and note techniques humans have not yet used.", "Use an emulator with frame advance and memory viewer to look at game state during key moments.", "Test whether a TAS technique can be done by a human with practice, within the category's rules.", "Document your findings with video, frame data and exact inputs for the community."],
+      "drills": ["Document one new trick with frame data and a human-feasibility rating.", "Reproduce 5 short TAS segments in a practice tool to see if a human can match them."],
+      "mastery": "You have discovered or documented a new trick, setup or route idea that other runners have verified and tried.",
+      "mistakes": ["Assuming every TAS technique can be done by a person.", "Claiming a discovery without video proof.", "Using tool-assisted tools in a live submission when the category forbids them."]
+    },
+    {
+      "id": "community-leader", "name": "Moderate, Teach and Organise", "tier": 5, "requires": ["world-record-pace", "tools-and-tas-study"], "hours": 80,
+      "summary": "At the highest level you give back: mentor new runners, moderate a leaderboard, run community races or help organise a marathon event.",
+      "steps": ["Write or update a guide for your category that covers setup, route, tricks and common errors.", "Offer coaching to new runners by reviewing their recordings and giving three specific changes each.", "Volunteer as a leaderboard moderator and apply the rules fairly and consistently.", "Take part in or help organise a charity marathon event such as Games Done Quick, with an accurate schedule and tested setups."],
+      "drills": ["Review 10 submitted runs from newer runners and give written notes on each.", "Run a community race with 8 or more entrants, with a clear ruleset and fair countdown."],
+      "mastery": "A runner you coached sets a personal best or gets verified, and a guide you wrote is adopted by the game's community.",
+      "mistakes": ["Moderating alone without a clear written standard.", "Giving advice that is too long and unfocused.", "Taking credit for community discoveries."]
+    }
+  ]
+}

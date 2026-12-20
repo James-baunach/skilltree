@@ -1,0 +1,117 @@
+{
+  "hobby": "morse-code",
+  "nodes": [
+    {
+      "id": "sound-not-dots", "name": "Learn the Sound, Not the Dots", "tier": 1, "requires": [], "hours": 2, "partyTrick": 3,
+      "summary": "Morse is a language of rhythm, so learn each character as a sound pattern from the start. Visual dot and dash charts slow you down later.",
+      "steps": ["Pick a method such as Koch or Farnsworth and a free trainer app, and set the character speed at 18 to 20 words per minute.", "Listen to the first two characters until you can tell them apart, then add one new character at a time.", "Say each character as 'dit' and 'dah' aloud, for example A is 'di-dah', so the pattern lives in your ear.", "Cover any chart and never look at the dots while listening."],
+      "drills": ["Do 10-minute sessions twice a day, copying a random string of your first 5 characters.", "Hum the rhythm of 10 characters while walking, no chart."],
+      "mastery": "You copy a random 50-character string of your first 5 letters at 18 words per minute character speed with at least 90 percent accuracy.",
+      "mistakes": ["Memorising dot and dash charts and counting them in your head.", "Practising at slow character speed, which trains you to count.", "Learning in alphabetical order instead of by sound."]
+    },
+    {
+      "id": "first-letters", "name": "The First Ten Letters", "tier": 1, "requires": ["sound-not-dots"], "hours": 5,
+      "summary": "Add letters steadily through the Koch method until you have about ten solid characters. Each new letter is added only after you copy the earlier ones accurately.",
+      "steps": ["Start with the Koch order of K, M, R, S, U, A, P, T, L, O, and add one letter only when you reach 90 percent copy on the current set.", "Type or write what you hear in real time on paper, one character per sound, without going back.", "If you miss a character, leave a blank and keep going rather than dwelling on it.", "Keep each session between 10 and 15 minutes to avoid fatigue."],
+      "drills": ["Copy 5 minutes of random groups using your current set and score the result at the end of each session.", "Do 3 sessions a day for a week, adding a new letter after each 90 percent score."],
+      "mastery": "You copy 5 minutes of random five-character groups from your first 10 letters at 90 percent accuracy at 18 words per minute character speed.",
+      "mistakes": ["Adding letters too fast before the earlier ones are automatic.", "Stopping to think about a missed letter, causing you to miss the next two.", "Practising for an hour at a time and getting tired."]
+    },
+    {
+      "id": "full-alphabet-numbers", "name": "Full Alphabet and Numbers", "tier": 1, "requires": ["first-letters"], "hours": 8,
+      "summary": "Finish the alphabet, then learn the ten digits. Numbers are long, regular patterns and appear in every call sign and report.",
+      "steps": ["Continue adding Koch letters until all 26 are included, keeping the same 90 percent rule for each addition.", "Learn the digits 0 to 9 as a pattern of five elements, noticing how they count up from one dit to five dits and then reverse.", "Practise mixed text of letters and numbers, such as simple call-sign-like strings.", "Start writing in capital letters and block numbers so your notes are readable."],
+      "drills": ["Copy 10 minutes of random letters and digits daily for 10 days.", "Copy 20 fake call signs such as K1ABC and W9XYZ and check them against the list."],
+      "mastery": "You copy 10 minutes of random letters and digits at 18 words per minute character speed with 90 percent accuracy and no chart.",
+      "mistakes": ["Confusing similar numbers like 6 and 7 or 0 and 9 and not drilling them.", "Neglecting the digits until you meet them in a real exchange.", "Writing so fast that you cannot read your own notes."]
+    },
+    {
+      "id": "sending-basics", "name": "Sending with a Straight Key", "tier": 1, "requires": ["first-letters"], "hours": 6, "partyTrick": 10,
+      "summary": "Learn to send clean, evenly timed Morse with a straight key or a tap on a surface. Good sending is about rhythm and spacing, not speed.",
+      "steps": ["Rest your forearm on the table and use a relaxed wrist motion with thumb and two fingers, keeping the key gap near 1 mm.", "Remember the timing: a dah is three dits long, the gap inside a letter is one dit, between letters three, between words seven.", "Send slowly and precisely, and record yourself to compare with the trainer's rhythm.", "Use a code practice oscillator or app that shows your timing so you can see errors."],
+      "drills": ["Send each letter 10 times at 10 words per minute, checking the timing.", "Send the sentence 'THE QUICK BROWN FOX' 10 times and record the last three attempts."],
+      "mastery": "You send a 50-character message at 12 words per minute that a trainer app or a friend copies with no errors.",
+      "mistakes": ["Making dahs too short so they sound like dits.", "Running letters together with no space between them.", "Tensing the arm, which tires you and makes your timing wobble."]
+    },
+    {
+      "id": "word-recognition", "name": "Hearing Words, Not Letters", "tier": 2, "requires": ["full-alphabet-numbers"], "hours": 15,
+      "summary": "Shift from copying single letters to hearing whole common words as one sound. This is the jump that takes you past about 12 words per minute.",
+      "steps": ["Practise with the 100 most common English words, played at full speed, and try to hear each as one rhythm like 'THE' or 'AND'.", "Copy plain English text with a delay of a few characters, letting your brain run slightly behind the sound.", "Use a trainer that plays words with extra spacing between them (Farnsworth timing), then shrink the gap over weeks.", "Practise from a short book passage and compare your copy with the text."],
+      "drills": ["Copy 10 minutes of common words daily for 3 weeks.", "Do a 5-minute copy session in your head only, with no paper, while commuting."],
+      "mastery": "You copy plain English text at 15 words per minute for 5 minutes with 95 percent accuracy.",
+      "mistakes": ["Trying to write every letter at once and falling behind.", "Panicking when you miss a letter and losing the rest of the word.", "Practising only random characters and never real words."]
+    },
+    {
+      "id": "prosigns-and-abbreviations", "name": "Prosigns, Q-Codes and Abbreviations", "tier": 2, "requires": ["full-alphabet-numbers"], "hours": 8,
+      "summary": "Learn the procedural signals and shorthand used in real contacts, including AR, SK, BT, K, and Q-codes like QTH and QSL. Fluent operators use these constantly.",
+      "steps": ["Learn the main prosigns: AR (end of message), SK (end of contact), BT (break), K (go ahead), and the error signal of eight dits.", "Memorise 15 Q-codes such as QRM (interference), QRN (static), QRS (send slower), QSL (received) and QTH (location).", "Learn common abbreviations such as CQ, DE, RST, TNX, 73 and 88 and the punctuation signs.", "Copy sample exchanges that use them and write what each line means."],
+      "drills": ["Copy 20 short sample QSOs that include these items and check your understanding.", "Write 10 fake contacts using all the prosigns and Q-codes you have learnt."],
+      "mastery": "You copy a 30-line sample QSO at 15 words per minute and correctly explain every prosign, Q-code and abbreviation in it.",
+      "mistakes": ["Sending Q-codes as questions and answers incorrectly (QRS? versus QRS).", "Using prosigns with a gap between the letters.", "Using abbreviations that nobody else knows."]
+    },
+    {
+      "id": "iambic-keyer", "name": "Paddles and the Iambic Keyer", "tier": 2, "requires": ["sending-basics"], "hours": 12,
+      "summary": "Switch to a paddle key with an electronic keyer so the machine makes perfect dits and dahs. Paddle sending is faster and easier on the hand.",
+      "steps": ["Learn the hand position: squeeze with thumb on one paddle and index finger on the other, using small movements.", "Practise single-paddle letters first, such as E and T, then letters with alternating elements like C and R.", "Learn squeeze keying on iambic mode A or B so a squeeze makes alternating dits and dahs.", "Set the keyer speed to 15 words per minute and move up by 2 words per minute each week."],
+      "drills": ["Send each letter and digit 5 times with perfect spacing.", "Send a 100-word paragraph at 15 words per minute and listen to your recording for errors."],
+      "mastery": "You send a 100-word paragraph with a paddle at 18 words per minute with no extra or missing elements as judged by a decoder app.",
+      "mistakes": ["Squeezing both paddles at the wrong time and sending extra dits.", "Pressing too hard so the paddle chatters.", "Increasing keyer speed before your spacing is clean."]
+    },
+    {
+      "id": "copy-in-head", "name": "Copying in Your Head", "tier": 3, "requires": ["word-recognition", "prosigns-and-abbreviations"], "hours": 25,
+      "summary": "Stop writing and copy by listening only, holding words and sentences in your head. It frees you to hold a real conversation.",
+      "steps": ["Start with the words you recognise easily and stop writing, only listening and speaking them back quietly.", "Move to full phrases of 4 to 5 words, answering a simple question or writing only the key facts.", "Listen to slow real QSOs and follow the meaning, writing down only call signs and numbers.", "Build up to 20 words per minute with a trainer, then try beacons and real traffic."],
+      "drills": ["Listen to 10 minutes of plain text daily with no pencil and write a summary afterwards.", "Follow a live or recorded QSO and note the other operator's name, QTH and signal report."],
+      "mastery": "You listen to a 5-minute QSO at 20 words per minute, write nothing, and then correctly report both call signs, names, locations and signal reports.",
+      "mistakes": ["Going back to writing everything whenever you get lost.", "Leaping to high speed before the head-copy habit is stable.", "Trying to translate each letter into a word after you hear it."]
+    },
+    {
+      "id": "first-contact", "name": "Your First Real Contact", "tier": 3, "requires": ["iambic-keyer", "prosigns-and-abbreviations"], "hours": 10, "partyTrick": 15,
+      "summary": "Make a real two-way contact on the air or on a practice network. You need a radio licence for amateur bands in most countries, so check this first.",
+      "steps": ["Check your local rules: in most countries you need an amateur radio licence before transmitting, so study for and pass that exam first.", "Listen for a few days to slow CQ calls and how a standard QSO flows: CQ, call sign exchange, RST report, name, QTH, 73.", "Write out a template exchange you can read from, then answer a slow CQ with your call sign twice.", "Log every contact with the date, time, frequency, call sign and report."],
+      "drills": ["Do 5 practice QSOs with a friend or practice net, reading from your template.", "Complete 3 contacts without the template."],
+      "mastery": "You complete a full legal QSO of 6 or more exchanges on air or on a practice network and log it correctly.",
+      "mistakes": ["Transmitting without a valid licence or call sign.", "Replying to a call faster than you can copy.", "Not logging contacts."]
+    },
+    {
+      "id": "noise-and-qrm", "name": "Copying Through Noise and Interference", "tier": 3, "requires": ["word-recognition"], "hours": 20,
+      "summary": "Learn to pull a signal out of static, fading and neighbouring stations. This is a real skill that separates fair copy from reliable copy.",
+      "steps": ["Use a trainer with adjustable noise and add static until you copy at about 85 percent accuracy.", "Learn to use narrow filters on a receiver or a software-defined radio to isolate one tone.", "Listen for the pitch and rhythm of your target and ignore other tones.", "Practise with recordings of weak signals from real bands, working your way up in difficulty."],
+      "drills": ["Do 10 sessions of 10 minutes with the trainer noise set to a moderate level.", "Copy 5 real weak-signal recordings and compare your copy to a text version."],
+      "mastery": "You copy a 5-minute weak-signal recording at 18 words per minute with at least 90 percent accuracy in noise that makes the signal hard to hear.",
+      "mistakes": ["Raising the volume instead of narrowing the filter.", "Chasing a missed letter and losing the next ones.", "Practising only with clean computer audio."]
+    },
+    {
+      "id": "speed-building", "name": "Speed to 25 Words Per Minute", "tier": 4, "requires": ["copy-in-head", "noise-and-qrm"], "hours": 60,
+      "summary": "Push your copy and sending speed past 25 words per minute. At this speed you hear words and phrases, not letters, and you can handle contests and nets.",
+      "steps": ["Raise the trainer speed in steps of 2 words per minute only after you hit 90 percent at the current speed over three sessions.", "Practise short bursts of 3 to 5 minutes at the next speed up, then return to the comfortable speed.", "Use real recorded contest exchanges and rag-chews to train your recognition of patterns.", "Match your sending to your copy speed and use a paddle with a well-tuned keyer."],
+      "drills": ["Do 15 minutes at your target speed daily for 6 weeks.", "Copy 3 recorded contest runs of 10 minutes each and score them."],
+      "mastery": "You copy plain text for 10 minutes at 25 words per minute with 95 percent accuracy and send at that speed with no errors.",
+      "mistakes": ["Hitting a plateau and quitting instead of varying your practice.", "Using the same recordings so you memorise them.", "Letting your sending speed outrun your copy speed."]
+    },
+    {
+      "id": "contesting", "name": "Contesting and Pileups", "tier": 4, "requires": ["first-contact", "speed-building"], "hours": 40,
+      "summary": "Take part in CW contests, where you exchange short reports at high speed under pressure. They are the best way to build accuracy and stamina.",
+      "steps": ["Choose a contest such as the CQ WW CW or ARRL CW, read its rules and learn the exchange (usually a signal report plus a zone or serial number).", "Practise with a contest logging program and a simulator that replays pileups.", "Learn to pick out a call sign from several callers and send your reply clearly.", "Take a part-time effort of 2 to 4 hours first, and save logs for review."],
+      "drills": ["Run a contest simulator for 30 minutes at least 6 times.", "Work a real contest for 3 hours and log at least 50 contacts."],
+      "mastery": "You log at least 100 valid contacts in a real contest with fewer than 3 percent errors after cross-checking.",
+      "mistakes": ["Not reading the contest rules and sending the wrong exchange.", "Sending your call sign too fast for others to copy.", "Operating for too long without breaks and making errors."]
+    },
+    {
+      "id": "signal-lamp-and-tap", "name": "Light, Sound and Tap Signalling", "tier": 3, "requires": ["sending-basics", "prosigns-and-abbreviations"], "hours": 8, "partyTrick": 10,
+      "summary": "Send Morse without a radio, using a torch, a whistle or taps on a pipe. It is a useful emergency skill and a great demo for friends.",
+      "steps": ["Practise sending with a torch by switching on for one dit and three dits for a dah, keeping the gaps even.", "Send slowly, about 5 words per minute, so a receiver watching from a distance can copy each letter.", "Learn the distress pattern SOS (three dits, three dahs, three dits) and send it with repeated gaps between groups.", "Never point a bright torch at aircraft, vehicles or boats, and use signalling only for genuine emergencies or agreed practice."],
+      "drills": ["Send a 20-character message with a torch to a friend across a room or field and have them copy it.", "Tap a short phrase on a table or pipe 10 times and see whether a listener gets it first time."],
+      "mastery": "A friend 50 metres away copies a 20-character torch message from you at 5 words per minute with no errors.",
+      "mistakes": ["Sending too fast for a visual receiver to read.", "Making dits and dahs nearly the same length.", "Shining a torch at traffic or aircraft."]
+    },
+    {
+      "id": "teaching-morse", "name": "Teaching Morse to Others", "tier": 5, "requires": ["speed-building", "contesting"], "hours": 40,
+      "summary": "Help a beginner go from nothing to a first contact by teaching sound-first methods. Teaching shows you where the method really works.",
+      "steps": ["Learn the Koch and Farnsworth methods thoroughly enough to explain why they work.", "Set up a lesson plan for 8 weeks with short daily sessions, a progress chart and a first on-air contact at the end.", "Run a live class or online session, or volunteer to coach a club's CW class.", "Ask students to log their daily practice and adjust their speed rather than pushing them."],
+      "drills": ["Coach one student for 8 weeks with at least 3 sessions per week.", "Run a CW practice net or class for 5 sessions."],
+      "mastery": "A student you taught reaches 15 words per minute copy and completes a first contact within 12 weeks.",
+      "mistakes": ["Teaching with visual charts that cause counting.", "Pushing speed instead of accuracy.", "Not letting students make their own first contact."]
+    }
+  ]
+}

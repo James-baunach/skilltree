@@ -1,0 +1,117 @@
+{
+  "hobby": "quizzing",
+  "nodes": [
+    {
+      "id": "quiz-formats", "name": "Quiz Formats and Rules", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Understand how quizzes differ: pub quizzes, quiz bowl, University Challenge style, Mastermind and online leagues.",
+      "steps": ["Watch two full matches in different formats, such as quiz bowl and a UK style buzzer show.", "Note rules for buzzing, negative marking, bonus rounds and tie breakers in each format.", "Choose one format as your main target, for example a local pub league or school quiz bowl.", "Find where your format meets: local leagues, online platforms and national bodies."],
+      "drills": ["Write a table comparing 4 formats on speed, depth and scoring.", "Answer 30 questions from a past paper in your target format and note which type you miss."],
+      "mastery": "You explain scoring and strategy in your target format and name its biggest differences from two others.",
+      "mistakes": ["Studying before knowing the format.", "Ignoring negative marking.", "Treating all quizzes as general knowledge."]
+    },
+    {
+      "id": "general-knowledge", "name": "General Knowledge Base", "tier": 1, "requires": ["quiz-formats"], "hours": 8,
+      "summary": "Build a broad foundation across history, geography, science, literature, arts, sport and pop culture.",
+      "steps": ["Sort past questions into 10 categories and count how often each appears.", "Read a one page summary on each of the top 20 topics, such as the Tudors or the periodic table.", "Make a list of 100 gaps you found, ranked by how often they appear.", "Add 10 facts per day to a flashcard deck, always as a question with a short precise answer."],
+      "drills": ["Add 10 cards per day for 14 days.", "Take a 50 question mixed paper every Sunday and log the weakest category."],
+      "mastery": "You score 70 percent on a mixed paper aimed at club level without preparation for that paper.",
+      "mistakes": ["Reading passively without testing yourself.", "Writing cards that are paragraphs.", "Memorising trivia in one narrow area only."]
+    },
+    {
+      "id": "spaced-repetition", "name": "Spaced Repetition Habit", "tier": 1, "requires": ["general-knowledge"], "hours": 6,
+      "summary": "Use an app such as Anki to schedule reviews so facts move into long-term memory with the least time spent.",
+      "steps": ["Install a flashcard app and learn how its scheduling works, including again, hard, good and easy buttons.", "Write cards that ask one thing each, with an image or cue where possible.", "Set a daily review limit of 50 to 100 cards and never skip more than one day.", "Prune or rewrite any card you fail more than 3 times."],
+      "drills": ["Review daily for 30 days and log the retention rate shown in the app.", "Rewrite your 10 worst cards using a mnemonic or picture."],
+      "mastery": "You maintain a 30 day streak with a retention rate of at least 85 percent on mature cards.",
+      "mistakes": ["Adding hundreds of cards a day and burning out.", "Making vague, multi-answer cards.", "Letting reviews pile up for a week."]
+    },
+    {
+      "id": "reading-the-question", "name": "Reading the Question", "tier": 1, "requires": ["quiz-formats"], "hours": 4,
+      "summary": "Learn how questions are built so you can answer from the first clue: lead-ins, pyramidal clues and giveaway words.",
+      "steps": ["Study how pyramidal quiz bowl questions begin with obscure clues and end with easy ones.", "Learn common question forms such as 'name the X' and 'which Y' and what each expects.", "Underline the key noun and the type of answer demanded: a person, place, date or title.", "Practise giving partial but informed guesses when the clue is half recognised."],
+      "drills": ["Read 40 pyramidal questions and mark the earliest clue you could have answered.", "Answer 30 questions per session while stating the answer type before the answer."],
+      "mastery": "You answer 60 percent of pyramidal questions before the last two clues in a 40 question set.",
+      "mistakes": ["Answering before the question ends when the format penalises it.", "Missing qualifiers such as 'first' or 'only'.", "Giving a person when the question asks for a title."]
+    },
+    {
+      "id": "memory-techniques", "name": "Memory Techniques", "tier": 2, "requires": ["spaced-repetition"], "hours": 10,
+      "summary": "Use mnemonics, the memory palace and chunking to hold lists such as monarchs, prime ministers and elements.",
+      "steps": ["Learn the method of loci by placing 10 items along a route you know well.", "Learn the peg system or a major system for numbers and dates.", "Make acronyms and sentences for ordered lists such as the planets or Henry VIII's wives.", "Combine each technique with spaced repetition so lists stay after a month."],
+      "drills": ["Memorise the British monarchs since 1066 in 3 days using a palace.", "Recall a 20 item list in order after a 24 hour gap."],
+      "mastery": "You recall a 30 item ordered list with at most 2 errors after one week without any review.",
+      "mistakes": ["Using vague images.", "Building palaces with too many similar rooms.", "Stopping reviews after the first success."]
+    },
+    {
+      "id": "history-focus", "name": "History Deep Dive", "tier": 2, "requires": ["general-knowledge"], "hours": 15,
+      "summary": "History is a staple category, so learn timelines, rulers, wars, treaties and famous documents in useful chunks.",
+      "steps": ["Build timelines for ancient, medieval, early modern and modern periods with 20 key dates each.", "Learn lists that quizzes love: kings and queens, presidents, prime ministers and dynasties.", "Learn treaties and battles by pairing each with year, place and result.", "Read one narrative history to give your facts context so they stick."],
+      "drills": ["Test yourself on 50 dates per session, 3 times a week.", "Write 20 original questions from a chapter you have read."],
+      "mastery": "You score 80 percent on a hard 50 question history paper at university quiz level.",
+      "mistakes": ["Learning dates without events.", "Ignoring non-European history.", "Confusing similar named rulers."]
+    },
+    {
+      "id": "science-arts-focus", "name": "Science, Arts and Literature", "tier": 2, "requires": ["general-knowledge"], "hours": 15,
+      "summary": "Cover scientists, discoveries, elements, painters, composers, authors and awards that fill the middle of a quiz.",
+      "steps": ["Learn all 118 elements with symbol and number for the first 36.", "Learn major scientists, their discoveries and nationalities.", "Learn 50 famous paintings with artist, date and gallery.", "Learn Nobel Prize in Literature and Booker winners over the last 20 years, plus classic novel openings."],
+      "drills": ["Sort 40 artworks by artist after one week of study.", "Take a 60 question sciences and arts paper every week for 4 weeks."],
+      "mastery": "You score 75 percent in a sciences, arts and literature paper at club quiz level.",
+      "mistakes": ["Mixing up artist and movement.", "Learning only British or American names.", "Skipping music and film."]
+    },
+    {
+      "id": "buzzer-technique", "name": "Buzzer and Speed Technique", "tier": 3, "requires": ["reading-the-question", "memory-techniques"], "hours": 15,
+      "summary": "Win the buzz: decide when to commit, how to protect against negs and how to answer under pressure.",
+      "steps": ["Practise with a real or app based buzzer, aiming for a reaction under 300 ms.", "Decide a confidence threshold for buzzing and adjust it for the penalty size.", "Learn to buzz on a clue you know and finish the thought while buzzing.", "Review recorded games to see when you buzzed early, late or wrongly."],
+      "drills": ["Do 100 buzzer questions with a neg count and keep negs under 10.", "Play a 20 question mock against a friend and tally who buzzed first."],
+      "mastery": "You hold a buzz accuracy above 80 percent with at most one neg per 10 questions in a mock match.",
+      "mistakes": ["Buzzing with no answer in mind.", "Never buzzing early enough to earn power points.", "Letting nerves change your threshold."]
+    },
+    {
+      "id": "team-play", "name": "Team Strategy", "tier": 3, "requires": ["history-focus", "science-arts-focus"], "hours": 12,
+      "summary": "Build a team whose strengths cover the paper: assign topics, signal answers and manage confident disagreements.",
+      "steps": ["List each member's strongest 5 categories and assign primary answerer for each.", "Agree rules for challenging an answer and who writes it on the sheet.", "Practise talking quietly and reaching a decision in 20 seconds.", "Track team results by category for 6 weeks and shift roles."],
+      "drills": ["Run 4 full mock quizzes with timing and a scoring sheet.", "After each, discuss every wrong answer in under 10 minutes."],
+      "mastery": "Your team finishes in the top 3 in a local league across 4 consecutive weeks.",
+      "mistakes": ["Letting the loudest member decide.", "Changing a right answer after a second thought.", "Overlapping knowledge with no coverage of weak topics."]
+    },
+    {
+      "id": "current-affairs-pop", "name": "Current Affairs and Pop Culture", "tier": 3, "requires": ["general-knowledge"], "hours": 12,
+      "summary": "Keep up with news, sport, music, film and television, the area where quizzes change every week.",
+      "steps": ["Read a weekly news round-up and note names, places and results.", "Track awards, sport finals, chart winners and box office leaders each season.", "Keep a running deck for the last 12 months of events.", "Learn the common wrong-footers, such as new titles or renamed places."],
+      "drills": ["Make 15 cards per week from the news.", "Answer a weekly online news quiz and aim for 80 percent."],
+      "mastery": "You score 85 percent on a monthly current affairs quiz for 3 months in a row.",
+      "mistakes": ["Only following one source.", "Ignoring sport results.", "Not retiring old news from your deck."]
+    },
+    {
+      "id": "question-writing", "name": "Writing Questions", "tier": 4, "requires": ["team-play", "buzzer-technique"], "hours": 20,
+      "summary": "Writing questions teaches you what makes a question fair, sourced and clear, and sharpens your own recall.",
+      "steps": ["Learn the standards: one correct answer, verified facts, and no ambiguity.", "Write 50 questions in a pyramidal form with four or five clues in descending difficulty.", "Check each against two reliable sources and note the citation.", "Have a tester play your set and fix every question that caused a dispute."],
+      "drills": ["Write 10 questions per week for 10 weeks and have each one reviewed.", "Run one set of 40 questions as quizmaster for a real group."],
+      "mastery": "You write and run a 40 question set where no answer is successfully challenged on the night.",
+      "mistakes": ["Writing trick questions.", "Using a single weak source.", "Making the answer unclear or multiple."]
+    },
+    {
+      "id": "tournament-prep", "name": "Tournament Preparation", "tier": 4, "requires": ["team-play", "current-affairs-pop"], "hours": 30,
+      "summary": "Prepare for national or regional contests: past papers, an opponent plan, rest and nerves.",
+      "steps": ["Collect 10 past tournament sets and classify every miss by topic.", "Create a 12 week schedule with weekly goals per category and one full mock.", "Plan the day: sleep, food, warm-up questions and role at the table.", "Enter a qualifier and review all questions afterwards, including those you got right."],
+      "drills": ["Do one full 100 question timed mock every week for 8 weeks.", "Keep a miss log and clear its top 20 items before each event."],
+      "mastery": "You qualify for or finish in the top third of a regional or national quiz tournament.",
+      "mistakes": ["Cramming the night before.", "Skipping rest and sleep before the event.", "Not learning from questions you got right by luck."]
+    },
+    {
+      "id": "specialist-depth", "name": "Specialist Depth", "tier": 4, "requires": ["history-focus", "science-arts-focus"], "hours": 40,
+      "summary": "Choose two or three specialist subjects, such as opera, Roman history or organic chemistry, to gain points rivals miss.",
+      "steps": ["Choose subjects that appear often in your format but that opponents neglect.", "Read three major books or courses per subject and take cards from them.", "Learn the canonical lists: works, awards, laws, battles or species.", "Test yourself on question sets focused on that subject until you score 90 percent."],
+      "drills": ["Add 20 specialist cards per day for 30 days.", "Take a full specialist paper weekly and note the new gaps."],
+      "mastery": "You answer 90 percent of questions on your specialist subject at national tournament level.",
+      "mistakes": ["Choosing a subject that rarely appears.", "Studying trivia, not the core.", "Neglecting general knowledge."]
+    },
+    {
+      "id": "quiz-champion", "name": "Champion and Coach", "tier": 5, "requires": ["tournament-prep", "specialist-depth", "question-writing"], "hours": 60,
+      "summary": "Compete at national level or on a televised show, and pass the skills on by coaching or running a league.",
+      "steps": ["Aim for a title in a national championship, or an audition for a televised quiz.", "Develop a personal training program with weekly review, mock matches and rest weeks.", "Coach a junior or club team through a season, including question review and buzzer drills.", "Organise a quiz event with at least 8 teams, with sourced questions and clear rules."],
+      "drills": ["Run a 6 week coaching plan with weekly mock matches and a progress sheet.", "Host one public event and gather written feedback from at least 10 players."],
+      "mastery": "You reach the final stages of a national event or a broadcast quiz, or your coached team wins a regional title.",
+      "mistakes": ["Burning out from year round grinding.", "Coaching only strengths.", "Running an event without checked questions."]
+    }
+  ]
+}

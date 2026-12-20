@@ -1,0 +1,117 @@
+{
+  "hobby": "editing",
+  "nodes": [
+    {
+      "id": "grammar-and-punctuation", "name": "Grammar and Punctuation Core", "tier": 1, "requires": [], "hours": 6,
+      "summary": "Editors need a firm grip on the rules before they can decide when to bend them. This node covers the handful of errors that cause most mistakes in real text.",
+      "steps": ["Learn the parts of a sentence: subject, verb, object, clause, and the difference between a phrase and a full sentence.", "Master commas in lists, after introductory clauses, and around nonessential information, and fix comma splices.", "Practise apostrophes, its versus it's, and who versus whom until you can explain each rule aloud.", "Keep a personal list of the rules you forget and review it before each editing session."],
+      "drills": ["Correct 20 deliberately flawed sentences a day for a week and check each answer against a reference such as the Chicago Manual of Style.", "Take one page of published prose and label every comma with the rule that justifies it."],
+      "mastery": "You score 90 percent or better on a 50-sentence grammar and punctuation test and can state the rule behind each correction.",
+      "mistakes": ["Following half-remembered school rules like never starting a sentence with 'and'.", "Adding commas wherever you pause when reading aloud.", "Correcting from memory without checking a reference."]
+    },
+    {
+      "id": "typo-spotting", "name": "Reading for Typos", "tier": 1, "requires": [], "hours": 4, "partyTrick": 5,
+      "summary": "Your eye fills in what it expects to see, so catching typos is a trained skill. You learn techniques that force you to look at what is really on the page.",
+      "steps": ["Read slowly with a ruler or a blank card under each line so your eye cannot skip ahead.", "Change the view: switch the font, enlarge the text, print the page or read it backwards one sentence at a time.", "Check numbers, names, dates and headings separately, because those are the errors that embarrass most.", "Run a spell check last, never first, and remember it misses real words used wrongly such as form and from."],
+      "drills": ["Proofread three pages with 10 planted errors each and record how many you caught on a first pass.", "Do a ten-minute backwards read of a page of text every day for a week and keep a tally of finds."],
+      "mastery": "You find at least 9 of 10 planted errors in a 500-word passage on a first pass, including at least two wrong-but-real words.",
+      "mistakes": ["Proofreading right after writing, when your brain autocorrects.", "Trusting spell check as the only pass.", "Reading fast for sense instead of letter by letter."]
+    },
+    {
+      "id": "proofreading-marks", "name": "Proofreading Marks and Markup", "tier": 1, "requires": ["typo-spotting"], "hours": 3,
+      "summary": "Editors communicate corrections in a shared visual language. Standard marks, or tracked changes, make your fixes unambiguous to authors and typesetters.",
+      "steps": ["Learn the 20 most common proofreader's marks, including delete, insert, transpose, close up, stet and new paragraph.", "Mark corrections in the margin and at the error in the text, in a different colour from the original.", "Practise the same edits in Word or Google Docs using tracked changes and comments.", "Use 'stet' to cancel a mark and always explain unusual changes in a short margin note."],
+      "drills": ["Mark up a printed page containing 15 errors using only standard symbols, then swap with a friend and read each other's marks.", "Redo the same page in Word with tracked changes and compare the two results."],
+      "mastery": "A second person applies your marks to a clean copy and produces exactly the text you intended, with no questions.",
+      "mistakes": ["Using personal squiggles that nobody else can read.", "Marking only in the margin without flagging the spot in the text.", "Making changes in a document without tracking them."]
+    },
+    {
+      "id": "style-guides", "name": "Using a Style Guide", "tier": 1, "requires": ["grammar-and-punctuation"], "hours": 4,
+      "summary": "A style guide settles questions like serial commas, number formats and capitalisation so a text stays consistent. Knowing how to look things up is more important than memorising them.",
+      "steps": ["Choose the guide that fits the work: Chicago for books, AP for news, APA or MLA for academic work, or a house guide.", "Learn how to use its index and table of contents to find an answer in under a minute.", "Create a one-page cheat sheet of the project's key rules on numbers, hyphens, capitals and abbreviations.", "Record each decision on a style sheet as you meet it so you apply it the same way next time."],
+      "drills": ["Look up 15 style questions in your chosen guide and time each one, aiming to find each in under 60 seconds.", "Create a one-page style sheet from a 3000-word text, listing at least 20 decisions."],
+      "mastery": "You can answer a style query with a page citation from the guide and keep a sample text fully consistent across 3000 words.",
+      "mistakes": ["Enforcing your own taste as if it were a rule.", "Mixing two guides within one document.", "Not writing down decisions, so the same term gets spelled two ways."]
+    },
+    {
+      "id": "sentence-level-edit", "name": "Line Editing for Clarity", "tier": 2, "requires": ["grammar-and-punctuation", "style-guides"], "hours": 10,
+      "summary": "Line editing improves the flow, rhythm and precision of individual sentences. The goal is to help the author say what they mean, in their own voice.",
+      "steps": ["Cut wordiness: remove empty openers like 'there is' and 'it is important to note', and turn nominalisations back into verbs.", "Fix dangling and misplaced modifiers, unclear pronouns and mismatched subject and verb.", "Vary sentence length and check that each paragraph has a clear point.", "Preserve the author's voice by querying, not rewriting, anything you are unsure about."],
+      "drills": ["Edit a 1000-word amateur article for concision and aim to cut at least 15 percent without losing facts.", "Find and fix 10 dangling modifiers and 10 vague pronouns in a set of practice sentences."],
+      "mastery": "You trim a 1000-word text by 15 percent, the author confirms no meaning was lost, and the voice still sounds like theirs.",
+      "mistakes": ["Imposing your voice on the author.", "Cutting words so hard that the rhythm becomes choppy.", "Changing meaning without a query."]
+    },
+    {
+      "id": "consistency-and-facts", "name": "Consistency and Fact Checking", "tier": 2, "requires": ["style-guides", "proofreading-marks"], "hours": 8,
+      "summary": "A reader notices when a character's eyes change colour or a date contradicts itself. Editors track details across a whole manuscript and verify claims.",
+      "steps": ["Build a running style sheet of spellings, names, places, timeline points and character details as you read.", "Verify names, dates, quotes, statistics and URLs against primary sources, not only another website.", "Check that cross-references, figure numbers, headings and table of contents agree with the body.", "Flag anything you cannot verify with a margin query rather than guessing."],
+      "drills": ["Edit a 5000-word article, keep a style sheet, and find at least 5 internal inconsistencies.", "Fact check 20 claims in a magazine feature and record the source you used for each."],
+      "mastery": "You deliver a 10,000-word manuscript with a complete style sheet and no remaining internal contradictions or unverified facts.",
+      "mistakes": ["Relying on a single web page to confirm a fact.", "Checking the first mention of a detail but not later ones.", "Silently changing a fact the author may have meant."]
+    },
+    {
+      "id": "author-communication", "name": "Working With Authors", "tier": 2, "requires": ["sentence-level-edit"], "hours": 6,
+      "summary": "Editing is a relationship. Clear queries and kind, specific feedback help authors accept changes and keep control of their work.",
+      "steps": ["Write queries as polite questions with a reason, for example 'Did you mean 1998? The earlier chapter says 1989.'", "Separate must-fix errors from suggestions and label which is which.", "Begin your cover note with what works before the problems, and keep it to one page.", "Agree scope, price, deadline and number of revision rounds in writing before you begin."],
+      "drills": ["Rewrite 10 blunt comments such as 'awkward' into specific, kind queries with a suggested fix.", "Draft a one-page editorial letter on a 3000-word sample, listing three strengths and three priorities."],
+      "mastery": "An author accepts at least 80 percent of your changes and says your notes were clear and respectful.",
+      "mistakes": ["Leaving cryptic notes like 'unclear' with no suggestion.", "Starting work without agreeing scope and fee.", "Taking an author's rejection of a change personally."]
+    },
+    {
+      "id": "copyediting", "name": "Full Copyediting Pass", "tier": 3, "requires": ["sentence-level-edit", "consistency-and-facts"], "hours": 25,
+      "summary": "Copyediting combines grammar, style, consistency and light fact checking in a single systematic pass on a full manuscript. It is the core paid service in publishing.",
+      "steps": ["Prepare: read the brief, set up tracked changes, create a style sheet and do a quick skim of the whole text first.", "Edit in order from front to back, applying the style guide and recording every decision.", "Check front and back matter, notes, bibliography, headings and cross-references against the body.", "Do a final read of the cleaned text, resolve queries and deliver the file with the style sheet and a summary note."],
+      "drills": ["Copyedit a 15,000-word chapter or report with tracked changes, a style sheet and at least 20 author queries.", "Time yourself over three samples and track your pace in words per hour to quote jobs accurately."],
+      "mastery": "You complete a 20,000-word copyedit at a steady pace, with a style sheet and queries, and a second editor finds fewer than 5 errors on review.",
+      "mistakes": ["Over-editing and changing things that were already correct.", "Skipping the initial skim and then meeting surprises late.", "Forgetting to check notes, bibliography and cross-references."]
+    },
+    {
+      "id": "substantive-editing", "name": "Developmental and Structural Editing", "tier": 3, "requires": ["author-communication", "sentence-level-edit"], "hours": 25,
+      "summary": "Big-picture editing deals with structure, argument, pacing, and audience fit. It happens before line editing and may mean reordering or cutting entire chapters.",
+      "steps": ["Read the whole manuscript without editing and write a reverse outline listing the point of every chapter or scene.", "Diagnose problems in structure, pacing, argument gaps, repeated content and unclear audience.", "Write an editorial letter of 3 to 6 pages with ranked priorities and concrete fixes.", "Work with the author through at least one revision round and re-read the new draft against your letter."],
+      "drills": ["Make a reverse outline for a 60,000-word book or long report and list at least 5 structural issues.", "Write a 3-page editorial letter on a sample chapter and have a peer judge its clarity and tone."],
+      "mastery": "You produce an editorial letter that an author uses to restructure a full draft, and the revised draft is measurably stronger.",
+      "mistakes": ["Line editing a draft that still needs structural change.", "Giving a long list of faults without ranking them.", "Offering to fix everything instead of showing the author how."]
+    },
+    {
+      "id": "genre-and-format", "name": "Genre and Format Specialisation", "tier": 3, "requires": ["copyediting"], "hours": 15,
+      "summary": "Fiction, academic, legal, medical and web content each follow their own conventions. Specialists earn more because they know them.",
+      "steps": ["Choose a niche, such as fiction, academic journals, business, medical or web content, and read widely in it.", "Learn the niche conventions: dialogue punctuation for fiction, reference styles for academic work, or plain-language rules for web.", "Build a toolkit of macros and find-and-replace patterns, for example in Word with PerfectIt or Editor's Toolkit.", "Test your edits against published examples to see how professionals handled similar problems."],
+      "drills": ["Copyedit three samples in your chosen niche and compare your choices with the published versions.", "Write a 20-item cheat sheet of conventions specific to your niche."],
+      "mastery": "A practitioner from your niche reviews a sample edit and confirms it follows the field's conventions without corrections.",
+      "mistakes": ["Applying general rules where the field has its own.", "Using a macro blindly without reviewing each change.", "Taking on a niche you have not read in."]
+    },
+    {
+      "id": "freelance-business", "name": "Running an Editing Business", "tier": 4, "requires": ["copyediting", "genre-and-format"], "hours": 30,
+      "summary": "Professional editors win clients, quote accurately and manage their time. The business side decides whether skill turns into a living.",
+      "steps": ["Create a services page, rate card and sample edit, and describe clearly what each service level includes.", "Quote by word count or by the hour using your measured pace, and add a buffer for difficult text.", "Use a written contract with scope, deadline, payment terms, confidentiality and a kill fee.", "Join a professional body such as the Chartered Institute of Editing and Proofreading (CIEP) or the Editorial Freelancers Association (EFA)."],
+      "drills": ["Quote five different sample jobs, then edit one and compare actual hours against your quote.", "Send ten tailored pitches to publishers, agencies or small businesses and track the replies."],
+      "mastery": "You hold a signed contract for paid work, deliver it on time within 10 percent of your quote, and receive a repeat booking or referral.",
+      "mistakes": ["Underquoting and then rushing the work.", "Working without a written contract or deposit.", "Offering unlimited revisions."]
+    },
+    {
+      "id": "advanced-proofing", "name": "Proofreading Typeset Pages", "tier": 4, "requires": ["proofreading-marks", "copyediting"], "hours": 20,
+      "summary": "Proofreading the final layout catches what earlier passes missed and what typesetting introduced. It is a separate skill with its own checks.",
+      "steps": ["Compare proofs against the copyedited version for dropped lines, changed words and wrong fonts.", "Check running heads, page numbers, widows and orphans, bad line breaks, hyphenation and image placement.", "Mark corrections in PDF using standard comment tools or in the margin of the printed proof.", "Limit changes to errors, since late rewrites are costly, and flag any author alterations separately."],
+      "drills": ["Proof 30 typeset pages with a checklist of layout issues and log every error by type.", "Do a 100-word comparison between copy and proof by reading aloud with a partner."],
+      "mastery": "You proof a 200-page layout and a second reader finds no more than 3 remaining errors.",
+      "mistakes": ["Rewriting prose at proof stage, which creates expensive new errors.", "Checking only the text and ignoring the layout.", "Missing a wrong running head repeated on every page."]
+    },
+    {
+      "id": "accredited-editor", "name": "Accreditation and Reputation", "tier": 5, "requires": ["freelance-business", "advanced-proofing"], "hours": 40,
+      "summary": "Master editors prove their standard with recognised tests and references. A track record and credentials bring higher rates and better clients.",
+      "steps": ["Prepare for a recognised certificate such as the CIEP's proofreading and copyediting courses or the University of Chicago's editing certificate.", "Pass any entrance or accreditation test, and keep records of your edited word count and client feedback.", "Collect written testimonials and permission to list your best published titles.", "Join a peer-review group where editors check each other's samples and share difficult queries."],
+      "drills": ["Complete a timed 2000-word accreditation-style editing test and compare your result with a model answer.", "Request feedback from at least five clients and publish three testimonials."],
+      "mastery": "You hold a recognised credential, list at least 20 published or delivered projects, and book work mostly by referral.",
+      "mistakes": ["Counting years of experience instead of showing results.", "Ignoring client feedback after delivery.", "Letting your knowledge of the style guide go out of date."]
+    },
+    {
+      "id": "teach-editing", "name": "Teaching and Mentoring Editors", "tier": 5, "requires": ["substantive-editing", "freelance-business"], "hours": 30,
+      "summary": "Teaching forces you to make your instincts explicit. Mentoring new editors strengthens the profession and your own judgement.",
+      "steps": ["Create a short workshop of 60 to 90 minutes on a single topic, such as queries or comma rules, with exercises and answers.", "Mentor a beginner through two or three real edits, giving feedback with reasons tied to the style guide.", "Write blog posts or a guide documenting your methods, checklists and style sheet templates.", "Speak at an editors' meeting or conference, and gather evaluation forms."],
+      "drills": ["Run a 60-minute workshop for at least six participants and collect written scores.", "Mentor one beginner through three complete edits and track their error rate falling."],
+      "mastery": "Your mentee passes an accreditation test or wins paid work after your coaching, and your workshop scores average 4 out of 5 or better.",
+      "mistakes": ["Teaching rules without showing the reasoning.", "Fixing a beginner's work instead of letting them find the errors.", "Presenting preferences as universal rules."]
+    }
+  ]
+}

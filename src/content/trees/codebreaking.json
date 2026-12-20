@@ -1,0 +1,125 @@
+{
+  "hobby": "codebreaking",
+  "nodes": [
+    {
+      "id": "cipher-vocabulary", "name": "Cipher Vocabulary", "tier": 1, "requires": [], "hours": 1,
+      "summary": "Learn the words codebreakers use: plaintext, ciphertext, key, cipher versus code, and substitution versus transposition.",
+      "steps": ["Write out the difference between a cipher, which works on letters, and a code, which swaps whole words or phrases.", "Learn that substitution changes the letters while transposition keeps the letters but scrambles their order.", "Set up a worksheet habit: ciphertext in capitals, your guessed plaintext in lowercase beneath each letter.", "Strip spaces and punctuation from puzzles and group letters in fives, as real cryptographers do."],
+      "drills": ["Sort ten ciphers you find online into substitution, transposition or code, and note why.", "Rewrite a 100 letter sentence in five-letter groups with no spaces, then restore it."],
+      "mastery": "You can explain plaintext, ciphertext, key, substitution and transposition aloud and classify five unknown ciphers correctly.",
+      "mistakes": ["Calling every secret message a code.", "Working with the original spacing, which leaks word lengths and misleads you.", "Writing guesses over the ciphertext so you cannot undo them."]
+    },
+    {
+      "id": "caesar-shift", "name": "Caesar and Shift Ciphers", "tier": 1, "requires": ["cipher-vocabulary"], "hours": 2,
+      "summary": "Shift every letter by a fixed amount. With only 25 possible keys it teaches the basic idea of brute force.",
+      "steps": ["Write the alphabet twice, one strip offset against the other, and encode a short sentence with a shift of 3.", "Decode by running the shift backwards, remembering that Z wraps round to A.", "Break an unknown shift by trying all 25 keys and looking for readable English.", "Learn ROT13 as the shift of 13, which undoes itself when applied twice."],
+      "drills": ["Decode five Caesar messages of 40 letters each, using brute force on at least two of them.", "Build a paper cipher wheel from two concentric circles and encode a 30 letter message in under 3 minutes."],
+      "mastery": "You can break any Caesar cipher of 30 or more letters in under 2 minutes without a computer.",
+      "mistakes": ["Forgetting to wrap from Z back to A.", "Shifting in the wrong direction when decoding.", "Stopping at the first partly readable result instead of checking the full line."]
+    },
+    {
+      "id": "atbash-and-simple-subs", "name": "Atbash, Keywords and Simple Substitution", "tier": 1, "requires": ["caesar-shift"], "hours": 3,
+      "summary": "Move from fixed shifts to full substitution alphabets, including Atbash and keyword alphabets, where any letter can stand for any other.",
+      "steps": ["Encode with Atbash, where A becomes Z, B becomes Y and so on, and spot that it is its own inverse.", "Build a keyword alphabet by writing the key without repeated letters, then the unused letters in order.", "Encipher a sentence with your keyword alphabet and swap roles with a friend to decode it.", "Count how many possible keys exist for a free substitution, about 4 followed by 26 zeros, to see why brute force fails."],
+      "drills": ["Create three keyword alphabets from different words and encode the same 50 letters with each.", "Decode two Atbash puzzles and two keyword puzzles from a puzzle book or website."],
+      "mastery": "You can encode and decode a 60 letter message with a keyword alphabet in under 10 minutes when you hold the key.",
+      "mistakes": ["Leaving repeated letters in the keyword.", "Assuming brute force will work on a free substitution.", "Mixing up the plain and cipher rows when decoding."]
+    },
+    {
+      "id": "pattern-words", "name": "Spotting Pattern Words and Cribs", "tier": 1, "requires": ["atbash-and-simple-subs"], "hours": 3,
+      "summary": "A crib is a guess at some plaintext. Pattern words like LLAMA or THAT show their repeats through any substitution and give you a foothold.",
+      "steps": ["Memorise common words and their letter patterns, such as the pattern 1-2-1 in 'that' or 'eye' and 1-2-3-3-4 in 'little'.", "Scan ciphertext for single-letter words, which in English are almost always A or I.", "Look for repeated double letters, which are most often LL, EE, SS, OO or TT.", "Place a crib such as 'the' or the sender's likely greeting and test whether the rest stays consistent."],
+      "drills": ["Take 10 ciphertext words and list the English words that fit each pattern.", "Solve two short substitution puzzles by pattern words alone, with no frequency counts."],
+      "mastery": "You can crack a 100 letter spaced substitution cryptogram in under 15 minutes using only patterns and logic.",
+      "mistakes": ["Locking in a guess without checking it against every other occurrence.", "Ignoring apostrophes and word lengths when puzzles keep them.", "Assuming the shortest word is always THE."]
+    },
+    {
+      "id": "frequency-analysis", "name": "Frequency Analysis", "tier": 2, "requires": ["pattern-words"], "hours": 6,
+      "summary": "Count how often each ciphertext letter appears and compare it with English norms: E, T, A, O, I, N, S, H, R lead the table.",
+      "steps": ["Tally every letter in your ciphertext in a table and convert counts to percentages.", "Match the top cipher letter to E as a first guess, then confirm with its neighbours.", "Study bigram and trigram frequencies, such as TH, HE, IN, ER and THE, ING, AND.", "Record which letters sit next to many different letters, a trait of vowels, and which keep a few partners."],
+      "drills": ["Count letters in five different 300 letter ciphertexts and compare each to the English chart.", "Solve three 200 letter cryptograms with no spaces, logging each guess and each retraction."],
+      "mastery": "You can break an unspaced monoalphabetic substitution of 200 letters on paper within 30 minutes.",
+      "mistakes": ["Trusting frequencies on very short texts, where they fail.", "Mapping the most common letter to E without testing other candidates.", "Not using bigram and trigram information once single letters run out."]
+    },
+    {
+      "id": "transposition-ciphers", "name": "Transposition Ciphers", "tier": 2, "requires": ["frequency-analysis"], "hours": 6,
+      "summary": "Scramble the order of letters without changing them: rail fence, columnar and route ciphers. The frequency table looks normal, which is itself a clue.",
+      "steps": ["Encode a message on a rail fence with 3 rails, writing zigzag and reading off each rail.", "Encode with a columnar transposition using a keyword to set the order of columns.", "Recognise transposition because letter frequencies match English but the text is unreadable.", "Attack rail fence by trying 2 to 8 rails, and columnar by guessing column counts from the length factors."],
+      "drills": ["Decode five rail fence messages by trying every rail count from 2 to 6.", "Break one columnar transposition of 60 letters by listing the factor pairs of the length and testing anagram pieces."],
+      "mastery": "You can identify a transposition from its frequencies and solve a 60 letter columnar cipher with a short key in under 20 minutes.",
+      "mistakes": ["Counting frequencies and thinking an English-looking table means plaintext.", "Forgetting padding letters at the end of a grid.", "Reading columns in the wrong order after sorting the keyword."]
+    },
+    {
+      "id": "vigenere-encipher", "name": "Vigenere Encryption by Hand", "tier": 2, "requires": ["frequency-analysis"], "hours": 4,
+      "summary": "A repeating keyword picks a different Caesar shift for each letter, which flattens letter frequencies and fooled people for 300 years.",
+      "steps": ["Copy out a 26 by 26 tabula recta and learn to read it by key letter and plaintext letter.", "Encode a sentence by repeating the keyword above it and shifting each letter by its key letter.", "Decode by finding the key letter's row and reading the column header where the cipher letter sits.", "Try a short key like CAT, then a longer one, and observe how letter frequencies flatten as the key grows."],
+      "drills": ["Encipher a 80 letter paragraph with a 5 letter key and have a friend decode it with the key.", "Decode three Vigenere messages when the key is given, timing each one."],
+      "mastery": "You can encode and decode 100 letters by hand with a known key in under 10 minutes with no errors.",
+      "mistakes": ["Advancing the key on spaces or punctuation.", "Reading the tabula recta row and column the wrong way round.", "Believing Vigenere is unbreakable, which was only true before Kasiski."]
+    },
+    {
+      "id": "kasiski-ic", "name": "Kasiski Examination and Index of Coincidence", "tier": 2, "requires": ["vigenere-encipher"], "hours": 8,
+      "summary": "Find the key length of a Vigenere cipher from repeated fragments and from the index of coincidence, which is about 0.066 for English and 0.038 for random text.",
+      "steps": ["List repeated trigrams in the ciphertext and measure the distances between their occurrences.", "Factor those distances and look for the number that divides most of them, which is probably the key length.", "Confirm by splitting the text into columns and computing the index of coincidence for each guess of length.", "Break each column as a Caesar cipher with frequency analysis and assemble the keyword."],
+      "drills": ["Run Kasiski by hand on a 400 letter Vigenere text and report the likely key length.", "Calculate the index of coincidence for five columns and compare them with the 0.066 target."],
+      "mastery": "You can recover the key and plaintext of a 400 letter Vigenere cipher with an unknown 4 to 8 letter key in under 45 minutes.",
+      "mistakes": ["Counting spurious repeats of two letters, which are mostly chance.", "Accepting a key length that is a multiple of the true one without checking.", "Forgetting that columns need enough letters, about 25 or more, for frequencies to work."]
+    },
+    {
+      "id": "digraph-ciphers", "name": "Playfair and Digraph Ciphers", "tier": 3, "requires": ["kasiski-ic", "transposition-ciphers"], "hours": 10,
+      "summary": "Playfair encrypts pairs of letters using a 5 by 5 key square, so single-letter frequencies tell you almost nothing. It was used in the field in both World Wars.",
+      "steps": ["Build a Playfair square from a keyword, merging I and J, and split plaintext into pairs with X between doubles.", "Apply the three rules: same row shifts right, same column shifts down, otherwise swap rectangle corners.", "Study digraph frequencies, where pairs like TH and HE and their reverses show through the cipher.", "Attack with a probable-word crib and rebuild the square by hand, testing placements in the grid."],
+      "drills": ["Encode and decode 60 letters with a Playfair square you built, then time yourself repeating it.", "Solve a crib-assisted Playfair of 120 letters where one 8 letter word is known."],
+      "mastery": "You can break a 150 letter Playfair with a known crib on paper in under 90 minutes.",
+      "mistakes": ["Forgetting to insert filler letters between doubled letters.", "Wrapping edges incorrectly in the row and column rules.", "Treating the grid as fixed instead of testing alternate placements."]
+    },
+    {
+      "id": "hill-climbing", "name": "Computer-Aided Solving and Hill Climbing", "tier": 3, "requires": ["frequency-analysis"], "hours": 12,
+      "summary": "Write or use simple programs to score candidate keys against English quadgram statistics and climb toward the right answer, the modern way to solve hard ciphers.",
+      "steps": ["Learn to load quadgram counts and score a text by summing log probabilities of each four-letter window.", "Start with a random key, swap two letters, and keep the swap only if the score improves.", "Add random restarts and occasional accepted downhill moves, known as simulated annealing, to escape local peaks.", "Apply the same loop to a Vigenere key, a Playfair square and a columnar permutation."],
+      "drills": ["Code a hill climber for simple substitution and solve a 300 letter cryptogram in under 1 minute of runtime.", "Extend it to Vigenere with a key of 6 letters and compare run times over 10 trials."],
+      "mastery": "Your own program solves an unseen 250 letter substitution cipher correctly in at least 9 of 10 runs.",
+      "mistakes": ["Scoring with plain letter counts rather than quadgrams, which gives weak guidance.", "Using too few restarts and getting stuck on a near-miss.", "Trusting the program output without reading the plaintext for sense."]
+    },
+    {
+      "id": "nomenclators-and-codes", "name": "Nomenclators, Codes and Historical Systems", "tier": 3, "requires": ["digraph-ciphers"], "hours": 10,
+      "summary": "Real historical secrets used codebooks, nulls and homophones. Learn the structures of the Great Cipher, the Zimmermann telegram and homophonic ciphers so you can approach unknown ones.",
+      "steps": ["Study homophonic substitution, where common letters get several symbols, and see how it flattens frequencies.", "Read a published account of a historical break, such as the Babington plot or the Zimmermann telegram, and follow each step.", "Practise on numeric codes by testing digit pairs and groups for repetitions and likely structure.", "Look for nulls and for code groups reused across messages, which expose the underlying codebook."],
+      "drills": ["Work through a published homophonic cipher with 40 symbols and cluster symbols that likely share a letter.", "Reconstruct a mini codebook of 15 entries from 8 messages with known subject matter."],
+      "mastery": "You can break a 300 symbol homophonic cipher given a context hint, and explain the key steps to a beginner.",
+      "mistakes": ["Assuming each symbol maps to exactly one letter.", "Ignoring contextual clues such as date, sender and topic.", "Missing nulls that look like real letters."]
+    },
+    {
+      "id": "enigma-and-rotors", "name": "Rotor Machines: Enigma", "tier": 4, "requires": ["nomenclators-and-codes", "hill-climbing"], "hours": 25,
+      "summary": "Understand the wartime Enigma machine: rotors, reflector, plugboard and stepping. This is the step from classical ciphers to machine cryptanalysis.",
+      "steps": ["Use a software Enigma simulator to trace one letter through plugboard, three rotors, reflector and back.", "Learn that no letter ever encrypts to itself, and why the reflector makes the machine reciprocal.", "Work through the Polish and Bletchley ideas: cribs, menus, loops and the bombe's logic on a small example.", "Break a message with a known crib by hand for a rotor-and-ring setting, then add plugboard steps."],
+      "drills": ["Encrypt a 100 letter message on a simulator, then decrypt it using a second instance with the same settings.", "Build a menu from a 12 letter crib and a 24 letter ciphertext and find which positions are impossible."],
+      "mastery": "You can explain the full Enigma signal path and solve a short message with a known crib using a menu and a simulator.",
+      "mistakes": ["Forgetting rotor stepping and the double step anomaly.", "Placing a crib where a letter would match itself, which is impossible.", "Skipping the plugboard and expecting results that never converge."]
+    },
+    {
+      "id": "modern-cryptanalysis", "name": "Modern Cipher Weaknesses", "tier": 4, "requires": ["hill-climbing"], "hours": 25,
+      "summary": "Study how modern ciphers fail in practice: reused keys, bad padding, weak random numbers and short key spaces. Cryptopals-style challenges teach this hands-on.",
+      "steps": ["Solve single-byte XOR and repeating-key XOR challenges, scoring candidate plaintext by English frequency.", "Break a repeated one-time pad, since key reuse leaks the XOR of two plaintexts.", "Learn the idea of a padding oracle and ECB block repeats, which show patterns in encrypted data.", "Write small tools in Python for each break and note the exact mistake that made it possible."],
+      "drills": ["Complete the first eight Cryptopals challenges, writing each solution yourself.", "Spot repeated 16-byte blocks in a ciphertext sample and explain why ECB mode leaks."],
+      "mastery": "You can break repeating-key XOR on unseen data of 500 or more bytes and explain why proper keys and modes prevent it.",
+      "mistakes": ["Rolling your own cipher for real data, which is almost always weak.", "Using key lengths guessed without hamming distance testing.", "Testing exploits on systems you do not own or have permission to test."]
+    },
+    {
+      "id": "design-and-teach-puzzles", "name": "Design Puzzles and Teach Others", "tier": 4, "requires": ["nomenclators-and-codes", "kasiski-ic"], "hours": 15,
+      "summary": "Writing a fair, solvable cipher puzzle shows true mastery. Construct a trail of ciphers for an event and mentor others as they get stuck.",
+      "steps": ["Design a three-stage puzzle where each stage needs a different technique and each hands over a clue to the next.", "Test it on two newcomers and watch where they stall without giving hints.", "Write tiered hints from a gentle nudge to a near-answer so solvers keep momentum.", "Run a 45 minute workshop on frequency analysis and collect feedback on what confused people."],
+      "drills": ["Create 10 cryptograms from famous quotes, with differing key types, and a solutions sheet.", "Coach a beginner to solve a 150 letter substitution cipher over 3 sessions."],
+      "mastery": "A group of 5 beginners solves your 3-stage puzzle in under 60 minutes using your hints, and you can explain every step.",
+      "mistakes": ["Making puzzles with ambiguous or multiple valid answers.", "Giving away the technique instead of guiding the solver to find it.", "Using texts too short for frequency analysis to work."]
+    },
+    {
+      "id": "unsolved-and-competition", "name": "Unsolved Ciphers and Competition", "tier": 5, "requires": ["enigma-and-rotors", "modern-cryptanalysis", "design-and-teach-puzzles"], "hours": 60,
+      "summary": "Compete in cipher challenges such as the American Cryptogram Association or national events, and research real unsolved problems like the Kryptos fourth section or the Zodiac Z340 history.",
+      "steps": ["Join the American Cryptogram Association or an online cipher challenge community and solve its monthly puzzles.", "Read the published solution history of Zodiac Z340, solved in 2020 with a mix of transposition and homophonic work.", "Take on an unsolved cipher such as a Kryptos section or a Beale cipher, building your own tool for each hypothesis.", "Write up your methods for peer review, with failed hypotheses recorded so others do not repeat them."],
+      "drills": ["Submit solutions to 12 consecutive monthly cipher challenges and track your solve rate.", "Write a 1000 word report on a negative result showing why one hypothesis for an unsolved cipher fails."],
+      "mastery": "You publish a documented solution or a rigorous negative result on a recognised hard cipher, or place in a recognised cipher competition.",
+      "mistakes": ["Seeing patterns in noise, such as claiming solutions from tiny samples.", "Skipping statistical tests to show a result is better than chance.", "Hiding failed approaches rather than documenting them."]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "hobby": "linguistics",
+  "nodes": [
+    {
+      "id": "what-is-language", "name": "What Language Is and Isn't", "tier": 1, "requires": [], "hours": 4,
+      "summary": "Get the big picture: language is a structured, learned system, and linguists describe how people really speak rather than how they should. This mindset shapes everything else.",
+      "steps": ["Read a short introduction to linguistics and note the difference between descriptive and prescriptive approaches.", "List 10 'rules' you were taught in school, such as no split infinitives, and check whether real speakers follow them.", "Learn the core design features: arbitrariness, duality of patterning and productivity, and give one example of each.", "Explain to a friend why 'ain't' is a valid word in a dialect with its own rules."],
+      "drills": ["Write 5 sentences you say daily and mark where they break a school rule yet remain perfectly grammatical.", "Spend 20 minutes listening to a podcast and noting 10 features of spoken language that writing lacks."],
+      "mastery": "You can explain descriptivism, arbitrariness and productivity in under 3 minutes, with an everyday example for each.",
+      "mistakes": ["Treating a prestige dialect as the only correct form.", "Confusing writing with language itself.", "Assuming some languages are more primitive than others."]
+    },
+    {
+      "id": "phonetics-ipa", "name": "Phonetics and IPA", "tier": 1, "requires": [], "hours": 8,
+      "summary": "Phonetics studies how speech sounds are made, heard and measured. Learning the IPA lets you write any language's sounds without being fooled by spelling.",
+      "steps": ["Learn the places of articulation, such as bilabial, alveolar and velar, and manners like stop, fricative and nasal.", "Memorise the IPA consonant chart for English, then add 10 sounds that English lacks, such as /x/, /ɲ/ and /ʔ/.", "Transcribe 30 English words into IPA and check them against a dictionary.", "Make each sound yourself and feel where the tongue touches, using a mirror."],
+      "drills": ["Do 15 minutes a day of IPA transcription for 14 days, using 10 new words each day.", "Produce 20 non-English sounds from audio of a phonetics chart until you can make each on demand."],
+      "mastery": "You describe any consonant in place, manner and voicing, and transcribe a 10-word English sentence in IPA with 90 percent accuracy.",
+      "mistakes": ["Using spelling letters where IPA symbols differ.", "Confusing voicing with loudness.", "Skipping the practice of actually making the sounds."]
+    },
+    {
+      "id": "words-and-morphology", "name": "Words and Morphology", "tier": 1, "requires": ["what-is-language"], "hours": 6,
+      "summary": "Morphology is the study of how words are built from smaller meaningful parts called morphemes. It explains how prefixes, suffixes and roots combine in English and beyond.",
+      "steps": ["Learn the terms morpheme, root, affix, inflection and derivation, with five examples of each.", "Segment 30 English words into morphemes, such as un-break-able, and mark which are free and which bound.", "Compare plural formation in English with irregular nouns and with another language like Turkish or Swahili.", "Note allomorphs, such as the three sounds of -ed in walked, played and wanted."],
+      "drills": ["Segment 10 words a day for 5 days, including at least 3 long words like 'antidisestablishmentarianism'.", "Write an inflection table for one verb in a language you know and mark each morpheme."],
+      "mastery": "You correctly segment 20 unseen words into morphemes and label each as root, derivational or inflectional with 90 percent accuracy.",
+      "mistakes": ["Splitting words by spelling rather than meaning.", "Confusing inflection with derivation.", "Assuming every word has a clear root in English."]
+    },
+    {
+      "id": "syntax-basics", "name": "Syntax: Sentence Structure", "tier": 2, "requires": ["words-and-morphology"], "hours": 10,
+      "summary": "Syntax describes how words group into phrases and sentences. Tree diagrams reveal structure that the eye cannot see in a flat string of words.",
+      "steps": ["Learn the parts of speech and the phrase types: noun phrase, verb phrase, prepositional phrase and clause.", "Draw simple tree diagrams with S, NP and VP for 15 sentences, starting with short ones.", "Test constituents with substitution, movement and coordination, for example replacing a phrase with 'it'.", "Handle ambiguity by drawing two trees for 'I saw the man with the telescope'."],
+      "drills": ["Draw 5 trees a day for 7 days, increasing sentence length each day.", "Find 10 ambiguous news headlines and draw the two trees for each."],
+      "mastery": "You draw a correct tree for a 12-word sentence with an embedded clause and justify each constituent with a test.",
+      "mistakes": ["Grouping words by closeness in the string instead of by structure.", "Skipping constituency tests and trusting intuition.", "Forgetting that structure is hierarchical, not linear."]
+    },
+    {
+      "id": "phonology", "name": "Phonology: Sound Patterns", "tier": 2, "requires": ["phonetics-ipa"], "hours": 10,
+      "summary": "Phonology asks how sounds behave as a system: which ones count as meaningful, and how they change in context. Phonemes and allophones are its core ideas.",
+      "steps": ["Learn the contrast between phonemes and allophones using minimal pairs such as pin and bin.", "Find allophones in English, for example aspirated /pʰ/ in pin versus unaspirated in spin.", "Work out rules in a small data set, for example a Turkish vowel harmony problem, and write them as A to B / C_D.", "Describe processes such as assimilation, deletion and epenthesis in words you say quickly."],
+      "drills": ["Solve 10 phonology problem sets of 5 to 10 data items each, one per day.", "Collect 15 minimal pairs for any language you speak and mark the contrasting feature."],
+      "mastery": "You solve a 15-item phonology problem and state the rule in formal notation, naming the phonemes and their allophones.",
+      "mistakes": ["Confusing phonetic detail with phonemic contrast.", "Writing rules that fit some data but miss exceptions.", "Using spelling to judge what counts as the same sound."]
+    },
+    {
+      "id": "semantics-pragmatics", "name": "Semantics and Pragmatics", "tier": 2, "requires": ["what-is-language", "words-and-morphology"], "hours": 8,
+      "summary": "Semantics covers what words and sentences mean, and pragmatics covers what speakers mean in context. Together they explain implication, politeness and irony.",
+      "steps": ["Learn lexical relations: synonymy, antonymy, hyponymy and polysemy, with examples from real words.", "Study truth conditions and entailment: if 'she ate three apples' is true, 'she ate some apples' is too.", "Apply Grice's maxims of quantity, quality, relation and manner to everyday conversation.", "Analyse 10 indirect speech acts, such as 'Can you pass the salt?'."],
+      "drills": ["Take 10 overheard or transcribed exchanges and find the implicature in each.", "Create 5 pairs of sentences where an entailment holds in one direction only."],
+      "mastery": "You explain the implicature and the maxim being flouted in 5 conversation snippets with accurate terminology.",
+      "mistakes": ["Mixing up what a sentence means with what a speaker means.", "Treating dictionary definitions as complete meanings.", "Ignoring context when judging politeness."]
+    },
+    {
+      "id": "fieldwork-and-data", "name": "Collecting and Glossing Language Data", "tier": 2, "requires": ["phonetics-ipa", "words-and-morphology"], "hours": 8,
+      "summary": "Linguists work from real data. Learn the practice of eliciting words, recording speech ethically and writing interlinear glosses that follow the Leipzig conventions.",
+      "steps": ["Learn the Leipzig Glossing Rules and write a three-line gloss: source text, morpheme-by-morpheme gloss, free translation.", "Elicit 100 words and 10 simple sentences from a speaker of another language, with their informed consent.", "Record with a quiet room and a decent microphone, and name and date every file.", "Spot patterns by sorting data, for example by plural forms or word order."],
+      "drills": ["Gloss 20 sentences from a published grammar of a small language over a week.", "Run two 30-minute elicitation sessions and write up 5 observations each."],
+      "mastery": "You produce a correctly glossed text of 10 sentences from live elicitation and state three patterns it shows.",
+      "mistakes": ["Skipping consent and privacy agreements.", "Asking leading questions that put your language's structure in the speaker's mouth.", "Glossing with no consistent abbreviations."]
+    },
+    {
+      "id": "sociolinguistics", "name": "Sociolinguistics and Variation", "tier": 3, "requires": ["phonology", "semantics-pragmatics"], "hours": 12,
+      "summary": "Language varies by region, class, age, gender and situation. Sociolinguistics measures this variation and asks what it tells us about identity and change.",
+      "steps": ["Read Labov's New York department store study and note how he designed it and what he found about /r/.", "Pick a variable, such as -ing versus -in', and design a small survey with 30 speakers across two groups.", "Code and count variants, then calculate percentages by group and describe the pattern.", "Discuss code-switching, register and language attitudes with examples from your community."],
+      "drills": ["Collect 100 tokens of one variable and tabulate them by age group.", "Write a 500-word summary of a classic sociolinguistic study in your own words."],
+      "mastery": "You run a mini variation study with at least 100 tokens, present the results in a table and explain one social interpretation.",
+      "mistakes": ["Drawing conclusions from a tiny sample.", "Treating variation as error.", "Ignoring the observer's paradox, where being watched changes speech."]
+    },
+    {
+      "id": "historical-linguistics", "name": "Historical Linguistics and Language Change", "tier": 3, "requires": ["phonology", "words-and-morphology"], "hours": 12,
+      "summary": "Languages change in regular ways. The comparative method lets linguists reconstruct ancient ancestors, such as Proto-Indo-European, from modern evidence.",
+      "steps": ["Learn regular sound laws, such as Grimm's Law, which links Latin pater to English father.", "Build cognate sets from three related languages and identify the sound correspondences.", "Reconstruct a proto-form by working backwards from the most plausible common source.", "Separate inheritance from borrowing, using the rule that regular correspondences point to inheritance."],
+      "drills": ["Solve 5 comparative reconstruction problems from a textbook, one per day.", "Collect 20 cognates between English and German, and mark the sound correspondences."],
+      "mastery": "You reconstruct a plausible proto-form for 10 cognate sets, and justify each choice by naming the sound changes involved.",
+      "mistakes": ["Matching words that merely look alike.", "Ignoring semantic change when comparing cognates.", "Mixing up borrowing with inheritance."]
+    },
+    {
+      "id": "typology-and-universals", "name": "Language Typology", "tier": 3, "requires": ["syntax-basics", "fieldwork-and-data"], "hours": 12,
+      "summary": "Typology compares the structures of many languages to see what is common and what varies, from word order to case systems and tone.",
+      "steps": ["Learn basic word-order types, such as SVO, SOV and VSO, and the typical correlations with prepositions and postpositions.", "Compare the same 10 sentences across 5 languages using the World Atlas of Language Structures (WALS).", "Learn alignment systems: nominative-accusative, ergative-absolutive and active-stative.", "Write a one-page typological profile of a language you do not speak, drawing on a published grammar."],
+      "drills": ["Fill in a 20-feature typology sheet for three different languages, one hour each.", "Find 5 language universals and one counter-example for each."],
+      "mastery": "You write a one-page typological profile of an unfamiliar language that covers word order, alignment, morphology type and phoneme inventory.",
+      "mistakes": ["Assuming English structure is the default.", "Overgeneralising from one or two languages.", "Taking absolute universals as exceptionless when most are tendencies."]
+    },
+    {
+      "id": "formal-syntax-theory", "name": "Formal Theories and Argumentation", "tier": 4, "requires": ["typology-and-universals", "sociolinguistics"], "hours": 25,
+      "summary": "At advanced level you learn to argue from data to theory. Formal frameworks, such as X-bar theory or Optimality Theory, give you tools for precise claims.",
+      "steps": ["Read one core text on a formal framework, such as an introduction to generative syntax, and work every exercise.", "Reproduce an argument from a published paper, rewriting its data and logic in your own words.", "Propose a competing analysis for one dataset and list predictions that would tell the two apart.", "Present your analysis to a study group and revise after objections."],
+      "drills": ["Work 30 problem sets from a formal syntax or phonology text over 6 weeks.", "Write a 3-page response to a published analysis, supported by data."],
+      "mastery": "You write a 5-page analysis of a dataset that states a hypothesis, tests alternatives and survives questions from two experienced linguists.",
+      "mistakes": ["Defending a theory by ignoring awkward data.", "Mistaking notation for explanation.", "Not specifying what would falsify your analysis."]
+    },
+    {
+      "id": "corpus-and-computational", "name": "Corpus and Computational Linguistics", "tier": 4, "requires": ["sociolinguistics", "fieldwork-and-data"], "hours": 25,
+      "summary": "Large text collections and simple code let you test claims about language with real numbers. Frequency, collocation and concordance are everyday tools.",
+      "steps": ["Learn a corpus tool, such as AntConc or the English-Corpora.org interface, and run a concordance for a word.", "Compute word frequencies and collocations, for example what verbs follow 'heavy', with a significance measure.", "Write a short Python script that tokenises text and counts words, then compare two genres.", "Report results with sample sizes and caveats, including how the corpus was built."],
+      "drills": ["Run 10 corpus queries on a hypothesis, such as whether 'less' and 'fewer' differ by register.", "Build a small 50,000 word corpus of your own and describe its balance."],
+      "mastery": "You answer a research question with a corpus study of at least 50,000 words, with a table, a significance check and a limitations paragraph.",
+      "mistakes": ["Treating raw frequency as importance.", "Using an unrepresentative corpus.", "Reporting numbers without normalising per million words."]
+    },
+    {
+      "id": "linguistic-research-writing", "name": "Writing and Presenting Linguistic Research", "tier": 4, "requires": ["formal-syntax-theory", "historical-linguistics"], "hours": 25,
+      "summary": "A finished linguistics project needs a clear question, careful data, correct citation and a readable write-up. This is the step from learner to contributor.",
+      "steps": ["Pick a narrow question, such as the distribution of one construction, and survey the 10 most relevant papers.", "Collect and annotate your data, keeping a spreadsheet with source, gloss and judgement for each example.", "Write the paper in standard form: introduction, data, analysis, discussion and conclusion, with numbered examples.", "Present it at a student conference or a local linguistics society, then revise from questions."],
+      "drills": ["Write a 1-page abstract in 3 drafts, cutting 20 percent each time.", "Give a 10-minute talk to a non-specialist audience and a 15-minute talk to specialists."],
+      "mastery": "You complete a 3,000-word paper with at least 10 sources and 30 glossed examples, and present it to an audience with a Q and A.",
+      "mistakes": ["Choosing a question too broad to answer.", "Citing examples without sources or glosses.", "Hiding the actual claim deep in the discussion."]
+    },
+    {
+      "id": "linguist-teaching-and-contribution", "name": "Teaching and Contributing to the Field", "tier": 5, "requires": ["corpus-and-computational", "linguistic-research-writing"], "hours": 60,
+      "summary": "Mastery means making a lasting contribution: teaching clearly, documenting an under-described language, or publishing original analysis that others can build on.",
+      "steps": ["Design and teach a 6-session course on a linguistics topic to adults, with problem sets and feedback.", "Contribute a documented dataset or grammar sketch to an open archive such as the Endangered Languages Archive or Glottolog.", "Submit a paper or poster to a peer-reviewed venue or student conference and respond to reviewer comments.", "Review and mentor at least one newer learner's project over a term."],
+      "drills": ["Teach a 60-minute session and collect written feedback from 10 learners.", "Prepare a 20-minute public talk on a language phenomenon and give it to a library or club audience."],
+      "mastery": "You teach a multi-session course or publish a dataset or paper that others cite, use or learn from.",
+      "mistakes": ["Documenting a language without the community's agreement.", "Teaching jargon without examples.", "Submitting without asking a peer to read the draft first."]
+    }
+  ]
+}

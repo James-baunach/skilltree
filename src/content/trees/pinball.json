@@ -1,0 +1,133 @@
+{
+  "hobby": "pinball",
+  "nodes": [
+    {
+      "id": "flipper-basics", "name": "Flipper Basics and Drain Awareness", "tier": 1, "requires": [], "hours": 2,
+      "summary": "Learn the layout of a machine and how to hit the ball with the flippers without just slapping at it.",
+      "steps": ["Find a machine and study the playfield: flippers, slingshots, inlanes, outlanes, bumpers and the drain in the middle.", "Hold the ball on a flipper by keeping the button held and let it settle before you shoot.", "Flip only when the ball is near the flipper tip or base, depending on where you want it to go.", "Watch which lanes lead to the outlanes and the drain and try to keep the ball in play."],
+      "drills": ["Play 10 games and note your ball time for each.", "Try to hold the ball on the flipper for three seconds before every shot."],
+      "mastery": "You can keep a ball in play for at least 60 seconds on a standard machine in 8 out of 10 games.",
+      "mistakes": ["Hitting both flippers at the same time and losing control.", "Flipping too early and shooting the ball straight back at the drain.", "Playing too fast instead of watching the ball."]
+    },
+    {
+      "id": "nudging-and-tilt", "name": "Nudging and Tilt Awareness", "tier": 1, "requires": ["flipper-basics"], "hours": 3,
+      "summary": "Use gentle body English to save a ball without triggering the tilt mechanism.",
+      "steps": ["Learn that a plumb bob tilt or a modern accelerometer will end the ball if you shake the machine too hard.", "Nudge with a small push from the hips or a slap on the side, not by lifting the machine.", "Use a nudge to move a ball away from an outlane or to jostle a stuck ball.", "Stop nudging after a warning light and let the ball settle."],
+      "drills": ["Do 20 small nudges in a game without a tilt warning.", "Practise nudging away from the left outlane ten times."],
+      "mastery": "You play 10 games and never tilt, while using at least three successful nudges that save a ball.",
+      "mistakes": ["Lifting the front legs of the machine.", "Nudging repeatedly after the warning.", "Holding the flipper button during a tilt and wondering why it dies."]
+    },
+    {
+      "id": "dead-flip-and-trap", "name": "Dead Flip and Trap", "tier": 1, "requires": ["flipper-basics"], "hours": 4,
+      "summary": "Cradle the ball for aiming and take control instead of random flipping.",
+      "steps": ["Catch the ball with a dead flip by letting it hit the flipper while it is down and lifting after it rolls to the tip.", "Trap the ball under a raised flipper by holding the button as it arrives.", "Roll the trapped ball to the base and release it to aim at ramps.", "Practise on both flippers until your movements feel the same."],
+      "drills": ["Do 25 traps on the left flipper and 25 on the right.", "Aim a trapped ball at a target 10 times in a row."],
+      "mastery": "You trap and cradle the ball on at least 8 of 10 attempts on each flipper in live play.",
+      "mistakes": ["Letting the ball bounce off the flipper instead of cushioning it.", "Releasing the trap too late.", "Neglecting the weak side."]
+    },
+    {
+      "id": "rules-and-cards", "name": "Reading Rules and Instruction Cards", "tier": 1, "requires": ["flipper-basics"], "hours": 3,
+      "summary": "Know the goals of each machine so you chase scoring modes rather than random hits.",
+      "steps": ["Read the instruction card at the front of the machine before every game.", "Look for the main objective, whether it is a multiball, a wizard mode or a set of lit shots.", "Check the display to see what is lit and which shot is worth the most.", "Find the rules online or in the manual for machines you play often."],
+      "drills": ["Read the card for five different machines and name each one's main goal.", "Play three games aiming only for the lit shots."],
+      "mastery": "You can explain the top three scoring methods on any machine you play after reading its card.",
+      "mistakes": ["Ignoring the display.", "Shooting the same shot over and over.", "Skipping skill shots at the start of each ball."]
+    },
+    {
+      "id": "post-pass-and-flip-pass", "name": "Post Pass and Live Catch", "tier": 2, "requires": ["dead-flip-and-trap"], "hours": 8,
+      "summary": "Pass the ball between flippers and catch fast balls to stay in control.",
+      "steps": ["Trap the ball on the left flipper, then flick the right flipper to pass it across and trap it there.", "Learn the post pass, where the ball rolls off the flipper to the other one from the slingshot side.", "Practise live catches by raising the flipper just before the ball arrives and cushioning it.", "Build a rhythm of pass, trap, aim and shoot."],
+      "drills": ["Do 20 passes from left to right and 20 from right to left in a row.", "Take 15 live catches on fast balls from the slingshot."],
+      "mastery": "You complete 10 consecutive passes with no drops while the game is live.",
+      "mistakes": ["Holding the button when you should release.", "Passing too hard so the ball bounces away.", "Looking at the flipper instead of the ball."]
+    },
+    {
+      "id": "shot-aiming", "name": "Aiming Ramps, Loops and Orbits", "tier": 2, "requires": ["dead-flip-and-trap", "rules-and-cards"], "hours": 8,
+      "summary": "Make deliberate shots to specific targets from a trapped ball.",
+      "steps": ["Trap the ball and note where it sits on the flipper for each target.", "Release at the right moment, with the ball near the flipper tip for far shots and near the base for close shots.", "Learn the main shots on a machine: left ramp, right orbit, centre target and the bumper lane.", "Track how many of ten attempts hit each target and improve the worst."],
+      "drills": ["Take 30 shots at one ramp from a trapped ball and record hit rate.", "Alternate between two targets for 20 shots."],
+      "mastery": "You hit a chosen ramp or lane at least 7 of 10 times from a trap on a machine you know.",
+      "mistakes": ["Shooting with a bouncing ball instead of a calm one.", "Choosing a hard shot when an easy shot is lit.", "Forgetting where the ball sits on the flipper."]
+    },
+    {
+      "id": "outlane-saves", "name": "Saving Outlane Drains", "tier": 2, "requires": ["nudging-and-tilt", "post-pass-and-flip-pass"], "hours": 7,
+      "summary": "Use nudges, bangbacks and flipper timing to stop the ball going out the sides.",
+      "steps": ["Watch the ball as it comes off the slingshot and decide which lane it will take.", "Nudge toward the middle just as the ball enters the outlane to bring it into the inlane.", "Use a bang back, a hard slap on the front of the cabinet, only where the machine allows it.", "Learn which machines have kickbacks or ball saves and use them."],
+      "drills": ["Practise outlane nudges 20 times over three sessions.", "Count how many outlane drains you suffer per ten games and aim to halve it."],
+      "mastery": "You reduce outlane drains by half over 20 games compared to your first baseline.",
+      "mistakes": ["Nudging too late.", "Using a bang back and tilting.", "Giving up on the ball as it enters the lane."]
+    },
+    {
+      "id": "machine-types-and-eras", "name": "Machine Eras and Maintenance Basics", "tier": 2, "requires": ["rules-and-cards"], "hours": 6,
+      "summary": "Know the difference between electromechanical, solid state and modern DMD or LCD machines and how condition affects play.",
+      "steps": ["Learn to spot eras by the scoring reels, LED lights, dot matrix and full colour displays.", "Check the condition of the machine, including level, flipper strength and dirty playfield.", "Tell staff or the owner about a stuck ball, never open the glass or reach in yourself.", "Adjust your play to the machine's slope and flipper strength."],
+      "drills": ["Play one machine from three different eras and note how each feels.", "Check the levelling of five machines by rolling a ball down the playfield."],
+      "mastery": "You can name the era of five machines on sight and explain one play difference between each.",
+      "mistakes": ["Blaming yourself for a poorly levelled machine.", "Reaching into a machine to free a ball.", "Forgetting that old machines have tight tilt settings."]
+    },
+    {
+      "id": "advanced-flipper-control", "name": "Advanced Flipper Control", "tier": 3, "requires": ["shot-aiming", "outlane-saves"], "hours": 20,
+      "summary": "Master drop catches, bounce passes, tap passes and flipper rolls for tight control.",
+      "steps": ["Learn the drop catch, where you release the flipper just before contact and catch the ball dead.", "Practise tap passes, tapping the flipper to roll the ball slowly across to the other side.", "Use the bounce pass to bring the ball from one slingshot to a trapped flipper.", "Combine moves in a loop until you can keep the ball under control for minutes."],
+      "drills": ["Do 30 drop catches on each flipper with a goal of 24 clean ones.", "Maintain control with passes for five minutes on one ball."],
+      "mastery": "You keep a single ball in play for at least five minutes on a standard machine without using the lit scoring shots.",
+      "mistakes": ["Trying fancy moves on a fast ball.", "Releasing a drop catch too early.", "Using the same technique for every machine."]
+    },
+    {
+      "id": "multiball-and-mode-strategy", "name": "Multiball and Mode Strategy", "tier": 3, "requires": ["shot-aiming", "outlane-saves"], "hours": 20,
+      "summary": "Stack modes, lock balls and plan multiball to reach the big scores.",
+      "steps": ["Learn which modes can be stacked and which will cancel the other.", "Lock balls in the right order and delay starting multiball until you have more modes lit.", "During multiball, keep one ball trapped and shoot with the other to prevent a quick drain.", "Use a ball saver to your advantage and collect jackpots without panic."],
+      "drills": ["Play 10 games and aim to start multiball in at least 7 of them.", "Practise juggling two balls on flippers for two minutes."],
+      "mastery": "You reach a jackpot or super jackpot on a modern machine in at least 3 of 10 games.",
+      "mistakes": ["Starting multiball with nothing lit.", "Chasing every ball instead of trapping one.", "Not learning the ball saver timing."]
+    },
+    {
+      "id": "pinball-skill-shots", "name": "Skill Shots and Plunger Control", "tier": 3, "requires": ["shot-aiming"], "hours": 12,
+      "summary": "Start each ball with a precise plunger pull or launch button for bonus points and good position.",
+      "steps": ["Learn the skill shot for each machine and the plunger distance needed.", "Pull the plunger back by a measured amount and release smoothly for repeatable power.", "For button launch machines, time the hold for a lane or target.", "Record how many skill shots you make per game and improve."],
+      "drills": ["Do 40 plunger launches at one target and record the hit rate.", "Alternate between two skill shots for 20 launches."],
+      "mastery": "You hit the desired skill shot on at least 7 of 10 balls on a machine you know.",
+      "mistakes": ["Pulling the plunger with a jerk.", "Ignoring the skill shot as small points.", "Changing grip every ball."]
+    },
+    {
+      "id": "league-and-tournament-play", "name": "League and Tournament Play", "tier": 4, "requires": ["advanced-flipper-control", "multiball-and-mode-strategy"], "hours": 30,
+      "summary": "Play in organised leagues and tournaments where you face unfamiliar machines and set formats.",
+      "steps": ["Find a local league through a group like IFPA or a local scene and register.", "Learn the common formats: match play, head to head, strike and best game.", "Study each tournament machine's rules quickly during practice time.", "Develop a routine for mental calm and quick adaptation to different slopes."],
+      "drills": ["Play 20 league games and record your points per game.", "Practise a new unfamiliar machine for 15 minutes and aim to reach a mode."],
+      "mastery": "You finish in the top half of a league season of at least 10 players.",
+      "mistakes": ["Playing the same strategy on every machine.", "Skipping practice time.", "Getting angry about a bad bounce."]
+    },
+    {
+      "id": "deep-rules-and-scoring-optimisation", "name": "Deep Rules and Score Optimisation", "tier": 4, "requires": ["multiball-and-mode-strategy"], "hours": 30,
+      "summary": "Study rule sheets, tutorials and tournament strategy to extract maximum points from each machine.",
+      "steps": ["Read the rulesheet of each machine you want to master from beginning to end.", "Learn the scoring rules, such as which feature has the largest value and what extends bonus multipliers.", "Plan each ball for a specific goal, such as completing a wizard mode.", "Watch top player videos and note their order of shots."],
+      "drills": ["Create a one page strategy sheet for three machines.", "Play 10 games on one machine following your strategy sheet exactly."],
+      "mastery": "You reach the machine's main wizard mode or a top scoring feature in at least 2 of 10 games.",
+      "mistakes": ["Following a strategy that no longer fits the code version.", "Chasing a mode that cannot be finished in time.", "Skipping bonus multipliers."]
+    },
+    {
+      "id": "machine-ownership-and-repair", "name": "Machine Ownership and Repair", "tier": 4, "requires": ["machine-types-and-eras"], "hours": 40,
+      "summary": "Own, clean and repair a machine to learn how it really works and how to tune it for good play.",
+      "steps": ["Buy a working used machine, unplug it before working and discharge capacitors before touching electronics.", "Clean the playfield, wax it and replace rubbers, bulbs and balls.", "Replace flipper coils, sleeves and plungers following the manual.", "Learn to read schematics, test switches and diagnose common faults with a multimeter."],
+      "drills": ["Do a full clean and wax and record your before and after ball speed.", "Fix three common faults, such as a dead flipper and a bad switch."],
+      "mastery": "You restore a non working machine to full tournament condition, with every switch and lamp testing correctly.",
+      "mistakes": ["Working on a plugged in machine.", "Using household cleaners that damage the playfield.", "Replacing parts without diagnosing the fault."]
+    },
+    {
+      "id": "pinball-champion", "name": "Competitive Mastery", "tier": 5, "requires": ["league-and-tournament-play", "deep-rules-and-scoring-optimisation"], "hours": 80,
+      "summary": "Compete at national or international events and compete at the top of the rankings.",
+      "steps": ["Qualify for a state or national championship through ranking points.", "Prepare with a list of likely machines and a study plan for each rule set.", "Maintain peak physical and mental condition through long tournament days.", "Review your matches and fix recurring errors in stress situations."],
+      "drills": ["Play three full days of tournament style games and track your average ranking.", "Do 20 timed sessions on likely machines using your strategy sheets."],
+      "mastery": "You qualify for and finish in the top 25 percent of a national or major championship.",
+      "mistakes": ["Over practising one machine.", "Ignoring rest and food.", "Changing strategy mid event."]
+    },
+    {
+      "id": "teaching-and-hosting", "name": "Teaching and Hosting Events", "tier": 5, "requires": ["pinball-champion"], "hours": 40,
+      "summary": "Teach newcomers and run local tournaments to grow the community.",
+      "steps": ["Coach new players on flipper basics and give them one goal per session.", "Organise a small tournament with a clear format, schedule and scoring method.", "Set up the machines to a fair standard and test each one before the event.", "Collect feedback and improve the next event."],
+      "drills": ["Run a four hour beginner clinic for six people.", "Host a 16 player tournament and publish results."],
+      "mastery": "You run an event of at least 16 players that finishes on time with machines in working order and positive feedback.",
+      "mistakes": ["Overloading a beginner with techniques.", "Starting the event with untested machines.", "Ignoring the schedule."]
+    }
+  ]
+}
